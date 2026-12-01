@@ -68,7 +68,7 @@ describe("les dessins au trait, repeints", () => {
     }
   });
   test("un dessin qui dépasse de son carré (la fumée d'une cheminée) n'est pas coupé : son image monte au-dessus du cadre", () => {
-    for (const nom of ["dechets/verrerie", "dechets/usine_chaleur"]) {
+    for (const nom of ["dechets/verrerie"]) {
       const im = ELEMENTS[nom];
       expect(im.cadre).toEqual([110, 110]);
       expect(im.boite[1]).toBeLessThan(-6); // au-dessus du carré de 100 et de sa marge

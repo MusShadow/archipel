@@ -6201,10 +6201,10 @@
   "dechets/eboueur": {
    "fichier": "dechets/eboueur.webp",
    "boite": [
-    22.0,
-    18.0,
-    66.0,
-    83.0
+    30.7,
+    12.7,
+    48.7,
+    90.7
    ],
    "cadre": [
     110,
@@ -6216,10 +6216,10 @@
   "dechets/pompier": {
    "fichier": "dechets/pompier.webp",
    "boite": [
-    22.0,
-    16.0,
-    66.0,
-    85.0
+    30.7,
+    10.7,
+    70.7,
+    92.7
    ],
    "cadre": [
     110,
@@ -6231,10 +6231,10 @@
   "dechets/boulanger": {
    "fichier": "dechets/boulanger.webp",
    "boite": [
-    22.0,
-    9.7,
-    72.7,
-    91.3
+    18.7,
+    6.0,
+    60.7,
+    97.3
    ],
    "cadre": [
     110,
@@ -6246,10 +6246,10 @@
   "dechets/facteur": {
    "fichier": "dechets/facteur.webp",
    "boite": [
-    22.0,
-    18.0,
-    66.0,
-    83.0
+    23.7,
+    12.7,
+    61.7,
+    90.7
    ],
    "cadre": [
     110,
@@ -6295,36 +6295,6 @@
     35.0,
     96.0,
     62.0
-   ],
-   "cadre": [
-    110,
-    110
-   ],
-   "module": "pictos",
-   "rendu": 3
-  },
-  "dechets/usine_chaleur": {
-   "fichier": "dechets/usine_chaleur.webp",
-   "boite": [
-    7.0,
-    -10.7,
-    97.7,
-    107.7
-   ],
-   "cadre": [
-    110,
-    110
-   ],
-   "module": "pictos",
-   "rendu": 3
-  },
-  "dechets/maison_chaude": {
-   "fichier": "dechets/maison_chaude.webp",
-   "boite": [
-    7.0,
-    12.7,
-    96.0,
-    86.3
    ],
    "cadre": [
     110,
@@ -7266,10 +7236,10 @@
   "dechets/rue-eboueur": {
    "fichier": "dechets/rue-eboueur.webp",
    "boite": [
-    110.6,
-    74.2,
-    40.8,
-    51.2
+    116.0,
+    70.8,
+    30.0,
+    56.0
    ],
    "cadre": [
     320,
@@ -8079,6 +8049,531 @@
     16.3,
     81.3,
     81.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/decharge": {
+   "fichier": "dechets/decharge.webp",
+   "boite": [
+    7.0,
+    15.7,
+    96.0,
+    83.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/lait": {
+   "fichier": "tri/lait.webp",
+   "boite": [
+    31.0,
+    8.0,
+    48.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/shampoing": {
+   "fichier": "tri/shampoing.webp",
+   "boite": [
+    36.0,
+    11.0,
+    38.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/dentifrice": {
+   "fichier": "tri/dentifrice.webp",
+   "boite": [
+    13.0,
+    35.0,
+    84.0,
+    40.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/barquette": {
+   "fichier": "tri/barquette.webp",
+   "boite": [
+    15.0,
+    38.0,
+    80.0,
+    57.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/sachet": {
+   "fichier": "tri/sachet.webp",
+   "boite": [
+    24.0,
+    14.0,
+    62.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/boite_oeufs": {
+   "fichier": "tri/boite_oeufs.webp",
+   "boite": [
+    13.0,
+    21.0,
+    84.0,
+    76.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/compote": {
+   "fichier": "tri/compote.webp",
+   "boite": [
+    30.0,
+    8.0,
+    50.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/glace": {
+   "fichier": "tri/glace.webp",
+   "boite": [
+    20.0,
+    25.0,
+    70.0,
+    72.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/gateaux": {
+   "fichier": "tri/gateaux.webp",
+   "boite": [
+    11.0,
+    34.0,
+    88.0,
+    44.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/chaussures": {
+   "fichier": "tri/chaussures.webp",
+   "boite": [
+    12.0,
+    29.0,
+    86.0,
+    66.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/ketchup": {
+   "fichier": "tri/ketchup.webp",
+   "boite": [
+    36.0,
+    7.0,
+    38.0,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/magazine": {
+   "fichier": "tri/magazine.webp",
+   "boite": [
+    21.0,
+    13.0,
+    70.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/feuille": {
+   "fichier": "tri/feuille.webp",
+   "boite": [
+    23.0,
+    17.0,
+    64.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/catalogue": {
+   "fichier": "tri/catalogue.webp",
+   "boite": [
+    19.0,
+    13.0,
+    72.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/calendrier": {
+   "fichier": "tri/calendrier.webp",
+   "boite": [
+    19.0,
+    16.7,
+    72.0,
+    80.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/pot_miel": {
+   "fichier": "tri/pot_miel.webp",
+   "boite": [
+    28.3,
+    22.0,
+    53.3,
+    75.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/petit_pot": {
+   "fichier": "tri/petit_pot.webp",
+   "boite": [
+    32.0,
+    34.0,
+    46.0,
+    63.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/sirop": {
+   "fichier": "tri/sirop.webp",
+   "boite": [
+    37.0,
+    7.0,
+    36.0,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/parfum": {
+   "fichier": "tri/parfum.webp",
+   "boite": [
+    31.0,
+    16.0,
+    54.0,
+    81.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/pate_tartiner": {
+   "fichier": "tri/pate_tartiner.webp",
+   "boite": [
+    28.3,
+    23.0,
+    53.3,
+    74.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/pain": {
+   "fichier": "tri/pain.webp",
+   "boite": [
+    12.7,
+    21.3,
+    78.3,
+    63.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/salade": {
+   "fichier": "tri/salade.webp",
+   "boite": [
+    17.7,
+    32.0,
+    73.7,
+    61.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/orange": {
+   "fichier": "tri/orange.webp",
+   "boite": [
+    17.3,
+    31.0,
+    73.7,
+    66.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/pates": {
+   "fichier": "tri/pates.webp",
+   "boite": [
+    17.0,
+    38.7,
+    76.0,
+    53.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/fleurs": {
+   "fichier": "tri/fleurs.webp",
+   "boite": [
+    12.0,
+    14.3,
+    90.0,
+    84.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/peche": {
+   "fichier": "tri/peche.webp",
+   "boite": [
+    21.0,
+    17.0,
+    68.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/eponge": {
+   "fichier": "tri/eponge.webp",
+   "boite": [
+    17.0,
+    35.0,
+    78.0,
+    54.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/lingette": {
+   "fichier": "tri/lingette.webp",
+   "boite": [
+    18.0,
+    28.3,
+    72.0,
+    55.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/pansement": {
+   "fichier": "tri/pansement.webp",
+   "boite": [
+    18.0,
+    25.0,
+    74.0,
+    60.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/ballon": {
+   "fichier": "tri/ballon.webp",
+   "boite": [
+    31.7,
+    23.0,
+    47.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/crayon": {
+   "fichier": "tri/crayon.webp",
+   "boite": [
+    18.0,
+    29.7,
+    68.7,
+    57.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/tasse": {
+   "fichier": "tri/tasse.webp",
+   "boite": [
+    17.0,
+    37.0,
+    83.0,
+    65.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/miroir": {
+   "fichier": "tri/miroir.webp",
+   "boite": [
+    24.0,
+    12.0,
+    62.0,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "tri/yaourt_verre": {
+   "fichier": "tri/yaourt_verre.webp",
+   "boite": [
+    27.7,
+    35.7,
+    54.7,
+    61.3
    ],
    "cadre": [
     110,

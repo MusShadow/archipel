@@ -1,5 +1,5 @@
 // Dessins du « voyage des déchets » : le camion poubelle et les éboueurs, les endroits où vont les déchets (centre de
-// tri, usine du verre, compost, usine qui chauffe, déchetterie…), ce qu'ils deviennent, et les gestes pour en faire
+// tri, usine du verre, compost, décharge, déchetterie…), ce qu'ils deviennent, et les gestes pour en faire
 // moins. Même style que le grand tri : trait encre, couleurs douces, carré de 100 × 100.
 // Livraison 4 bis : l'appli montre ces dessins, et la rue du camion, repeints par l'atelier
 // (scripts/illustration/pictos.py, qui les lit ici) ; le tracé reste leur source, et le secours si une image manque.
@@ -22,26 +22,70 @@ const TRUCK = `<path d="M10 34 Q10 28 16 28 H64 V74 H10 Z" fill="#34B37A" ${K}/>
   + `<circle cx="24" cy="78" r="9" fill="${INK}"/><circle cx="24" cy="78" r="3.5" fill="#C9CED8"/><circle cx="78" cy="78" r="9" fill="${INK}"/><circle cx="78" cy="78" r="3.5" fill="#C9CED8"/>`;
 
 // ---------- Les personnages (même gabarit, tenues différentes) ----------
-interface Outfit { skin: string; body: string; stripe?: string; legs: string; hat: string; extra?: string }
-const person = (o: Outfit) => `<path d="M40 72 V91 H48 V72 Z M52 72 V91 H60 V72 Z" fill="${o.legs}" ${K2}/><path d="M37 93 H49 M51 93 H63" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`
-  + `<path d="M28 58 Q22 66 24 76" fill="none" stroke="${INK}" stroke-width="11" stroke-linecap="round"/><path d="M28 58 Q22 66 24 76" fill="none" stroke="${o.body}" stroke-width="6" stroke-linecap="round"/>`
-  + `<path d="M72 58 Q78 66 76 76" fill="none" stroke="${INK}" stroke-width="11" stroke-linecap="round"/><path d="M72 58 Q78 66 76 76" fill="none" stroke="${o.body}" stroke-width="6" stroke-linecap="round"/>`
-  + `<path d="M30 76 Q29 46 50 46 Q71 46 70 76 Z" fill="${o.body}" ${K}/>`
-  + (o.stripe ? `<path d="M31 63 H69 M30.5 70 H69.5" stroke="${o.stripe}" stroke-width="3.4"/>` : "")
-  + `<circle cx="24" cy="78" r="4.5" fill="${o.skin}" ${K2}/><circle cx="76" cy="78" r="4.5" fill="${o.skin}" ${K2}/>`
-  + `<circle cx="50" cy="32" r="13" fill="${o.skin}" ${K}/><circle cx="45.5" cy="31.5" r="1.7" fill="${INK}"/><circle cx="54.5" cy="31.5" r="1.7" fill="${INK}"/>`
-  + `<path d="M45 37 Q50 41 55 37" fill="none" stroke="${INK}" stroke-width="2" stroke-linecap="round"/>` + o.hat + (o.extra ?? "");
-const EBOUEUR = person({ skin: "#D9A273", body: "#FF8C42", stripe: "#E6E8EE", legs: "#3D4B66",
-  hat: `<path d="M37 27 Q37 15 50 15 Q63 15 63 27 Z" fill="#FF8C42" ${K2}/><path d="M60 26 H69" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>`,
-  extra: `<circle cx="24" cy="78" r="5" fill="#5B6475" ${K2}/><circle cx="76" cy="78" r="5" fill="#5B6475" ${K2}/>` });
-const POMPIER = person({ skin: "#F2C9A0", body: "#2F3B5C", stripe: "#FFD23F", legs: "#2F3B5C",
-  hat: `<path d="M35 31 Q34 13 50 13 Q66 13 65 31 Z" fill="#E6E8EE" ${K2}/><path d="M50 13 V31" stroke="${INK}" stroke-width="2"/><path d="M36 28 Q50 24 64 28" fill="none" stroke="#FFC145" stroke-width="3"/>` });
-const BOULANGER = person({ skin: "#F2C9A0", body: "#F4F1EA", legs: "#9AA3B5",
-  hat: `<path d="M39 24 Q33 13 41 11 Q44 4 51 8 Q58 4 61 11 Q68 13 62 24 Z" fill="#fff" ${K2}/>`,
-  extra: `<path d="M38 52 H62 V76 H38 Z" fill="#fff" ${K2}/><path d="M64 46 L84 86" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><path d="M64 46 L84 86" stroke="#D9A04F" stroke-width="5.6" stroke-linecap="round"/><path d="M69 54 l4 -1 M73 62 l4 -1 M77 70 l4 -1" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/>` });
-const FACTEUR = person({ skin: "#B97A50", body: "#3D8BEA", stripe: "#FFD23F", legs: "#2F3B5C",
-  hat: `<path d="M37 27 Q37 15 50 15 Q63 15 63 27 Z" fill="#3D8BEA" ${K2}/><path d="M37 25 H63" stroke="#FFD23F" stroke-width="3"/><path d="M60 26 H69" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>`,
-  extra: `<path d="M34 50 L66 72" stroke="#8D6E4C" stroke-width="3"/><rect x="58" y="66" width="22" height="18" rx="3" fill="#FFD23F" ${K2}/><path d="M62 70 H76 V80 H62 Z M62 70 L69 76 L76 70" fill="#fff" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/>` });
+// Retours de l'essai (lot B) : de vrais personnages, plus des bonshommes. Un adulte debout de face, les pieds en bas du
+// carré (y = 94, comme avant : l'éboueur de la rue garde sa place) ; cou, épaules, manches, mains, oreilles, cheveux,
+// sourcils, joues ; chaque métier a sa tenue et son objet (la lance du pompier, les baguettes, la sacoche du facteur).
+interface Tenue {
+  peau: string; cheveux: string; veste: string; pantalon: string; chaussures: string; mains?: string;
+  coiffe?: string; buste?: string; manches?: string; jambes?: string; derriere?: string; devant?: string;
+}
+const trait = (d: string, c: string, w: number) => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w + 3}" stroke-linecap="round" stroke-linejoin="round"/>`
+  + `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const personnage = (t: Tenue) => `<ellipse cx="50" cy="94.5" rx="19" ry="2.6" fill="${INK}" opacity=".12"/>` + (t.derriere ?? "")
+  // les jambes et les chaussures
+  + `<path d="M40.5 66 L39.5 88 H48.5 L49.5 66 Z M50.5 66 L51.5 88 H60.5 L59.5 66 Z" fill="${t.pantalon}" ${K2}/>` + (t.jambes ?? "")
+  + `<path d="M38 87 H49 V91.5 Q49 93.5 47 93.5 H36.5 Q34 93.5 35 91 Q36 87.5 38 87 Z M51 87 H62 Q64 87.5 65 91 Q66 93.5 63.5 93.5 H53 Q51 93.5 51 91.5 Z" fill="${t.chaussures}" ${K2}/>`
+  // le cou, la veste, les manches et les mains
+  + `<path d="M46 31 V38 H54 V31 Z" fill="${t.peau}" ${K2}/>`
+  + `<path d="M37 41 Q37 37.5 41.5 37 L45 36.5 Q50 38.5 55 36.5 L58.5 37 Q63 37.5 63 41 L64 67 Q64 69 62 69 H38 Q36 69 36 67 Z" fill="${t.veste}" ${K}/>` + (t.buste ?? "")
+  + `<path d="M37.5 40 Q31 41 29.6 48 L27.6 61 Q27.4 63.2 29.6 63.4 L33.6 63.7 Q35.6 63.7 35.7 61.6 L36.8 51 Z" fill="${t.veste}" ${K2}/>`
+  + `<path d="M62.5 40 Q69 41 70.4 48 L72.4 61 Q72.6 63.2 70.4 63.4 L66.4 63.7 Q64.4 63.7 64.3 61.6 L63.2 51 Z" fill="${t.veste}" ${K2}/>` + (t.manches ?? "")
+  + `<circle cx="31.6" cy="66" r="3.9" fill="${t.mains ?? t.peau}" ${K2}/><circle cx="68.4" cy="66" r="3.9" fill="${t.mains ?? t.peau}" ${K2}/>`
+  // la tête : oreilles, visage, cheveux, puis la coiffe du métier
+  + `<circle cx="39.3" cy="24.5" r="2.9" fill="${t.peau}" ${K2}/><circle cx="60.7" cy="24.5" r="2.9" fill="${t.peau}" ${K2}/>`
+  + `<ellipse cx="50" cy="23.5" rx="10.8" ry="11.5" fill="${t.peau}" ${K}/>`
+  + `<path d="M39.2 23 Q38.5 11 50 11 Q61.5 11 60.8 23 Q59 17 54 16.5 Q50 19 45 16.5 Q41 17 39.2 23 Z" fill="${t.cheveux}" ${K2}/>`
+  + `<path d="M43.4 20.6 Q45.5 19.3 47.6 20.4 M52.4 20.4 Q54.5 19.3 56.6 20.6" fill="none" stroke="${INK}" stroke-width="1.5" stroke-linecap="round"/>`
+  + `<ellipse cx="45.5" cy="24.2" rx="1.45" ry="1.85" fill="${INK}"/><ellipse cx="54.5" cy="24.2" rx="1.45" ry="1.85" fill="${INK}"/>`
+  + `<circle cx="42.6" cy="28.4" r="2.2" fill="#F08A7A" opacity=".45"/><circle cx="57.4" cy="28.4" r="2.2" fill="#F08A7A" opacity=".45"/>`
+  + `<path d="M50 25.6 Q51.7 27.6 49.8 28.1" fill="none" stroke="${INK}" stroke-width="1.3" stroke-linecap="round" opacity=".55"/>`
+  + `<path d="M46 30.2 Q50 33.4 54 30.2" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>` + (t.coiffe ?? "") + (t.devant ?? "");
+// Une casquette à visière (l'éboueur, le facteur).
+const casquette = (c: string, visiere: string, bande = "") => `<path d="M39 19.5 Q39 9.5 50 9.5 Q61 9.5 61 19.5 Z" fill="${c}" ${K2}/>` + bande
+  + `<path d="M57.5 18.6 Q65 18 68.5 20.2 Q64.5 22 57.5 21 Z" fill="${visiere}" ${K2}/>`;
+// Bandes réfléchissantes : sur la veste, au bas des manches, sur le pantalon.
+const bandes = (c: string, ys: number[]) => ys.map((y) => `<path d="M36.3 ${y} H63.7 V${y + 3.2} H36.3 Z" fill="${c}" stroke="${INK}" stroke-width="1.2"/>`).join("");
+const bandesManches = (c: string) => `<path d="M28.3 56.6 L36.1 57.3 L35.9 60.2 L27.9 59.5 Z M71.7 56.6 L63.9 57.3 L64.1 60.2 L72.1 59.5 Z" fill="${c}" stroke="${INK}" stroke-width="1.2"/>`;
+const bandesJambes = (c: string) => `<path d="M39.8 79.5 H48.8 V82.7 H39.6 Z M51.2 79.5 H60.2 L60.4 82.7 H51.4 Z" fill="${c}" stroke="${INK}" stroke-width="1.2"/>`;
+
+// L'éboueur : tenue orange qui brille la nuit (bandes grises), gants, casquette.
+const EBOUEUR = personnage({ peau: "#C68E5E", cheveux: "#2E2320", veste: "#FF8C42", pantalon: "#3D4B66", chaussures: "#2E2A2A", mains: "#5B6475",
+  buste: `<path d="M50 38.4 V68.5" stroke="${INK}" stroke-width="1.3" opacity=".45"/>` + bandes("#E6E8EE", [52.5, 59]),
+  manches: bandesManches("#E6E8EE"), jambes: bandesJambes("#FF8C42") + `<path d="M39.7 76.6 H48.9 V79.5 H39.8 Z M51.1 76.6 H60.1 L60.2 79.5 H51.2 Z" fill="#E6E8EE" stroke="${INK}" stroke-width="1.2"/>`,
+  coiffe: casquette("#FF8C42", "#E0702A", `<path d="M39.3 16.4 H60.7 V18.6 H39.3 Z" fill="#E6E8EE"/>`) });
+// Le pompier : veste bleu marine à bandes jaunes, casque argenté à visière dorée, la lance à eau.
+const POMPIER = personnage({ peau: "#F2C9A0", cheveux: "#8D5B3C", veste: "#2F3B5C", pantalon: "#2F3B5C", chaussures: "#1E2433",
+  buste: bandes("#FFD23F", [52]) + bandes("#E6E8EE", [55.2]) + `<path d="M50 38.4 V68.5" stroke="#5B6475" stroke-width="1.6"/>`,
+  manches: bandesManches("#FFD23F"), jambes: bandesJambes("#FFD23F"),
+  coiffe: `<path d="M37.6 22.5 Q37 7.5 50 7.5 Q63 7.5 62.4 22.5 Q50 19.6 37.6 22.5 Z" fill="#D7DCE4" ${K2}/><path d="M50 8 V20" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/>`
+    + `<path d="M42 11.5 Q44.5 9.5 47.5 9.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M39.4 18.4 Q50 15.2 60.6 18.4 L60.9 21.6 Q50 18.6 39.1 21.6 Z" fill="#E6B84A" ${K2}/>`,
+  devant: trait("M70 69 Q77 79 70 86 Q63 93 74 93.5 Q85 94 87 86", "#E85D5D", 3.6) + trait("M66.5 64 L77 57", "#C9CED8", 3.6)
+    + `<path d="M79 55 Q85 47 93 48 M79.6 57.4 Q87 53 94 56.5 M78.6 53 Q82 44.5 88 42" fill="none" stroke="#8FD3F0" stroke-width="2.6" stroke-linecap="round"/>` });
+// Le boulanger : veste blanche à deux rangs de boutons, tablier, grande toque, deux baguettes sous le bras.
+const BOULANGER = personnage({ peau: "#E8B48A", cheveux: "#5B3A29", veste: "#FFFFFF", pantalon: "#9AA3B5", chaussures: "#3D2F2A",
+  buste: `<path d="M38.4 55 H61.6 L62.6 74 Q62.6 76 60.6 76 H39.4 Q37.4 76 37.4 74 Z" fill="#F4E3C6" ${K2}/><path d="M44.5 37.4 Q50 40.6 55.5 37.4" fill="none" stroke="${INK}" stroke-width="1.6"/>`
+    + [[46, 43.5], [54, 43.5], [46, 49.5], [54, 49.5]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.4" fill="#C9CED8" stroke="${INK}" stroke-width="1"/>`).join(""),
+  coiffe: `<path d="M40.2 17.5 Q34.5 9.5 40.8 5.6 Q44 1.6 50 3.6 Q56 1.6 59.2 5.6 Q65.5 9.5 59.8 17.5 Z" fill="#fff" ${K2}/><path d="M40.2 14.6 H59.8 V19.4 H40.2 Z" fill="#fff" ${K2}/>`
+    + `<path d="M46 6.5 Q47 10.5 46 14 M54 6.5 Q53 10.5 54 14" fill="none" stroke="#C9CED8" stroke-width="1.4" stroke-linecap="round"/>`,
+  devant: trait("M19 77 L41 45.5", "#D9A04F", 5.4) + trait("M24.5 80 L45 49", "#E6B566", 5.4)
+    + `<path d="M24 69 l3.4 -1 M28 63 l3.4 -1 M32 57.4 l3.4 -1 M36 51.6 l3.2 -1 M29.4 72.6 l3.2 -.9 M33.3 66.8 l3.2 -.9 M37.2 61 l3.2 -.9 M41 55.2 l3.2 -.9" stroke="${INK}" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>` });
+// Le facteur : veste bleue, casquette à bande jaune, sacoche jaune en bandoulière, une lettre à la main.
+const FACTEUR = personnage({ peau: "#8D5B3C", cheveux: "#1E1A1A", veste: "#2F5DA8", pantalon: "#2F3B5C", chaussures: "#1E2433",
+  buste: `<path d="M44.5 37.4 L50 43 L55.5 37.4" fill="#FFD23F" ${K2}/>` + trait("M40 39 L63 62", "#8D6E4C", 2.4),
+  coiffe: casquette("#2F5DA8", "#1E2B4A", `<path d="M39.3 15.8 H60.7 V18.6 H39.3 Z" fill="#FFD23F" stroke="${INK}" stroke-width="1"/>`),
+  devant: `<path d="M58 59 H77 Q78.5 59 78.5 60.5 V74 Q78.5 76 76.5 76 H59.5 Q57.5 76 57.5 74 V60.5 Q57.5 59 58 59 Z" fill="#FFD23F" ${K2}/><path d="M57.6 59.2 H78.4 V65 Q68 69.5 57.6 65 Z" fill="#F2C12E" ${K2}/>`
+    + `<path d="M63 68.5 H73 V74 H63 Z M63 68.5 L68 72 L73 68.5" fill="#fff" stroke="${INK}" stroke-width="1.2" stroke-linejoin="round"/>`
+    + `<path d="M20.5 59 H33.5 V69 H20.5 Z" fill="#fff" ${K2}/><path d="M20.5 59 L27 64.5 L33.5 59" fill="none" stroke="${INK}" stroke-width="1.4" stroke-linejoin="round"/><rect x="29.5" y="60.6" width="3" height="3.4" fill="#E85D9A"/>` });
 
 // ---------- Les endroits ----------
 const RECYCLE = (x: number, y: number, s: number) => `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${INK}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -4 L-3 -14 Q0 -18 3 -14 L7 -8"/><path d="M4 -10 L7 -8 L9 -12"/><path d="M11 0 L5 10 Q3 13 -1 13 L-8 13"/><path d="M-5 10 L-8 13 L-5 16"/><path d="M-12 7 L-15 1 Q-16 -2 -13 -4 L-9 -4"/><path d="M-12 -7 L-9 -4 L-13 -2"/></g>`;
@@ -68,10 +112,18 @@ export const DART: Record<string, string> = {
     + `<path d="M24 74 q4 -5 9 -2 M58 64 q5 -3 8 1" fill="none" stroke="#FFD23F" stroke-width="2.6" stroke-linecap="round"/>`
     + `<path d="M50 52 V36" stroke="#34B37A" stroke-width="3" stroke-linecap="round"/><path d="M50 42 Q40 34 36 40 Q42 46 50 42 Z M50 38 Q58 28 64 34 Q58 42 50 38 Z" fill="#8BCB78" ${K2}/>`
     + `<path d="M22 46 q-3 -5 0 -10 M80 46 q3 -5 0 -10" fill="none" stroke="#C9CED8" stroke-width="2.4" stroke-linecap="round"/>` + ground(),
-  usine_chaleur: `<rect x="6" y="48" width="46" height="42" fill="#C9CED8" ${K}/><rect x="34" y="14" width="11" height="36" fill="#9AA3B5" ${K2}/><path d="M34 20 H45 M34 26 H45" stroke="#E85D5D" stroke-width="3"/>${smoke(39, 10)}`
-    + `<path d="M12 66 H24 V78 H12 Z" fill="#FF8C42" ${K2}/><path d="M15 76 Q18 69 21 76" fill="#FFD23F"/><path d="M52 76 H66" stroke="#E85D5D" stroke-width="5" stroke-linecap="round"/>`
-    + HOUSE(64, 54) + HEAT(70, 50) + ground(),
-  maison_chaude: `<g transform="translate(26 30) scale(1.7)">${HOUSE(0, 0)}</g>` + HEAT(34, 26) + HEAT(52, 26).replace('stroke="#FF7F50"', 'stroke="#E85D5D"') + ground(),
+  // Retours de l'essai (lot B) : la décharge remplace « l'usine qui chauffe », trop abstraite pour un enfant. Une
+  // colline de sacs poubelle, le bulldozer qui les tasse, les mouettes, la clôture.
+  decharge: `<path d="M4 90 Q8 52 32 45 Q50 40 68 45 Q92 52 96 90 Z" fill="#B7A68A" ${K}/>`
+    + [[20, 64, 1.2, "#6B7489"], [31, 53, 1.05, "#4A5468"], [78, 60, 1.15, "#4A5468"], [52, 60, 1.25, "#6B7489"], [28, 77, 1.2, "#4A5468"], [64, 74, 1.15, "#6B7489"], [84, 78, 1.05, "#6B7489"], [45, 79, 1.05, "#4A5468"]]
+      .map(([x, y, k, c]) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-8 6 Q-11 -4 -3 -6 L-4 -10 L0 -8 L4 -11 L3 -6 Q11 -4 8 6 Q0 9 -8 6 Z" fill="${c}" stroke="${INK}" stroke-width="${(2.4 / Number(k)).toFixed(2)}" stroke-linejoin="round"/></g>`).join("")
+    + `<path d="M64 58 l6 -2 l2 5 l-6 2 Z" fill="#E85D5D" ${K2}/><path d="M12 74 l3 -7 h5 l1 7 Z" fill="#34B37A" ${K2}/><path d="M38 66 q3 -5 7 -1 q-2 4 -7 1 Z" fill="#FFD23F" ${K2}/>`
+    + `<rect x="44" y="35" width="26" height="7" rx="3.5" fill="#3D4B66" ${K2}/><circle cx="48.5" cy="38.5" r="2" fill="#C9CED8"/><circle cx="65.5" cy="38.5" r="2" fill="#C9CED8"/>`
+    + `<rect x="49" y="27" width="18" height="9" rx="2" fill="#FFC145" ${K2}/><path d="M53 27 V19 H63 V27 Z" fill="#FFC145" ${K2}/><rect x="55" y="21" width="6" height="5" rx="1" fill="#CFEFFA"/>`
+    + `<path d="M38.5 27 Q41.5 26 42.5 29 L42.5 41 Q39.5 42 37.5 40 Z" fill="#9AA3B5" ${K2}/><path d="M42.5 33 H49" stroke="${INK}" stroke-width="2.4"/>`
+    + `<path d="M12 24 q4 -4 8 0 q4 -4 8 0 M26 14 q3 -3 6 0 q3 -3 6 0 M80 18 q3 -3 6 0 q3 -3 6 0" fill="none" stroke="${INK}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
+    + [8, 24, 40, 56, 72, 88].map((x) => `<rect x="${x - 1.6}" y="76" width="3.2" height="16" rx="1" fill="#C8955F" ${K2}/>`).join("")
+    + `<path d="M6 81 H94 M6 87 H94" stroke="${INK}" stroke-width="1.4" opacity=".55"/>` + ground(),
   magasin: `<rect x="10" y="40" width="80" height="50" fill="#FFF2D6" ${K}/><path d="M6 40 L12 24 H88 L94 40 Z" fill="#fff" ${K}/>`
     + `<path d="M22 24 L18 40 M36 24 L34 40 M50 24 V40 M64 24 L66 40 M78 24 L82 40" stroke="#34B37A" stroke-width="7"/><path d="M6 40 L12 24 H88 L94 40 Z" fill="none" ${K}/>`
     + `<rect x="18" y="56" width="22" height="34" fill="#9AC7E8" ${K2}/><rect x="50" y="52" width="32" height="26" rx="4" fill="#34B37A" ${K2}/>`

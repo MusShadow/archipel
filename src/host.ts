@@ -12,7 +12,8 @@ import { dots, h, icon, sleep, wobble } from "./ui";
 import { imagerEmojis } from "./lexique";
 
 export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number }
-export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number }
+// objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
+export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
 export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number }
 export interface RoundSummary { items: number; firstTry: number; helped: number; errors: number; last: Item | null; learned: string[] }
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
@@ -35,6 +36,9 @@ export interface ActivityModule<I extends Item = Item> {
   // Ce qui fait qu'un exercice est « le même » (le mot « lama », la question du camion…) : un exercice déjà fait ne
   // revient pas dans la séance. Par défaut, sa clé, sinon sa consigne.
   identity?(item: I): string;
+  // Les objets que montre un exercice (les déchets du grand tri…) : l'appli retient quand chacun a été montré, d'une
+  // séance à l'autre (ctx.objets), pour que l'activité choisisse d'abord ceux que l'enfant n'a pas vus depuis longtemps.
+  objets?(item: I): string[];
   // Activité accessible à cet enfant ? (par exemple : lire des phrases demande de connaître assez de sons)
   available?(p: Profile): boolean;
   lockedReason?: string;
@@ -90,6 +94,22 @@ export function memoireExercices(p: { vus?: Record<string, Record<string, number
   };
 }
 
+// Mémoire des objets montrés (voir ActivityModule.objets), gardée dans le profil à côté de celle des exercices.
+export const objetsCle = (id: string) => `${id}:objets`;
+export function memoireObjets(p: { vus?: Record<string, Record<string, number>> }, id: string) {
+  const m = ((p.vus ??= {})[objetsCle(id)] ??= {});
+  return {
+    vus: m,
+    montrer(ids: string[]) {
+      // toujours après les dates déjà gardées : une horloge corrigée en arrière ne fige pas la rotation
+      let t = Math.max(tampon(), ...Object.values(m).map((v) => v + 1));
+      for (const o of ids) m[o] = t++;
+      const cles = Object.keys(m);
+      if (cles.length > MEMOIRE) for (const k of cles.sort((a, b) => m[a] - m[b]).slice(0, cles.length - MEMOIRE)) delete m[k];
+    },
+  };
+}
+
 // Réponses proposées que l'enfant ne sait pas lire : l'étiquette écrite sous l'image d'une carte (ou d'une poubelle), ou
 // un mot donné par l'activité (data-say). Plume les dit après la consigne, chacune brille quand elle est dite ; le petit
 // haut-parleur d'une carte la fait réentendre. Rien à redire quand la consigne les nomme déjà.
@@ -125,6 +145,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const seen: Record<string, number> = app.session ? (app.session.seen[mod.id] ??= {}) : {};
   const debutSeance = app.session?.start ?? Date.now();
   const retenir = memoireExercices(p, mod.id, seen);
+  const objets = mod.objets ? memoireObjets(p, mod.id) : null;
+  if (objets) ctx.objets = objets.vus;
   const t0 = Date.now();
   let index = 0, attempts = 0, hints = 0, errorsInRow = 0, recorded = false, locked = false, itemStart = 0;
   let current: Item | null = null;
@@ -166,6 +188,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     dotsHost.replaceChildren(dots(total, index));
     const item = freshItem(mod, stair.level, ctx, seen, 80, debutSeance);
     retenir();
+    objets?.montrer(mod.objets!(item));
     current = item;
     // Crochet pour les tests de bout en bout (inexistant en usage normal).
     (globalThis as any).__archipelTest?.onItem?.(item, mod.id);

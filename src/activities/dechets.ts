@@ -1,7 +1,7 @@
 // Île des Découvertes — « Le voyage des déchets » : avec Octave, l'enfant suit le camion poubelle et les éboueurs, les
 // héros de tous les jours, jusqu'au bout du voyage de nos déchets.
 // 1. Le camion poubelle : glisser la poubelle jusqu'au camion ; les éboueurs ; rester sur le trottoir.
-// 2. Où va chaque camion : centre de tri, usine du verre, compost, usine qui chauffe les maisons.
+// 2. Où va chaque camion : centre de tri, usine du verre, compost, décharge.
 // 3. Au centre de tri : le tapis roulant (plastique, métal, papier et carton), le gros aimant.
 // 4. Une nouvelle vie : une bouteille devient un pull, une canette un vélo… et le voyage en entier, dans l'ordre.
 // 5. Ni dans le bac jaune ni dans le bac gris : piles, médicaments, vêtements, gros objets.
@@ -75,9 +75,10 @@ export const PLACES: Record<string, { label: string; cest: string }> = {
   centre_tri: { label: "Centre de tri", cest: "Le centre de tri, c'est pour les emballages et les papiers." },
   verrerie: { label: "Usine du verre", cest: "L'usine du verre, c'est pour le verre." },
   compost: { label: "Compost", cest: "Le compost, c'est pour les restes de cuisine." },
-  usine_chaleur: { label: "Usine qui chauffe", cest: "L'usine qui chauffe brûle les déchets qu'on ne recycle pas." },
+  // Retours de l'essai (lot B) : la décharge, que l'enfant comprend, remplace « l'usine qui chauffe les maisons ».
+  decharge: { label: "Décharge", cest: "La décharge, c'est pour les déchets qu'on ne recycle pas." },
 };
-const ROUTE_TO: Record<string, string> = { jaune: "centre_tri", bleu: "centre_tri", verre: "verrerie", cuisine: "compost", reste: "usine_chaleur" };
+const ROUTE_TO: Record<string, string> = { jaune: "centre_tri", bleu: "centre_tri", verre: "verrerie", cuisine: "compost", reste: "decharge" };
 export function routeTxt(b: Bin, s: TriSettings) {
   const truck = `Le camion ${du(b.nom)}`;
   switch (b.id) {
@@ -89,8 +90,9 @@ export function routeTxt(b: Bin, s: TriSettings) {
       why: "Le verre va à l'usine du verre : on le fait fondre pour fabriquer de nouvelles bouteilles." };
     case "cuisine": return { prompt: `${truck} est plein de restes de cuisine. Où va-t-il ?`, clue: "Les restes de cuisine deviennent une terre pour les plantes.",
       why: "Les restes de cuisine vont au compost : ils deviennent une terre très bonne pour les plantes." };
-    default: return { prompt: `${truck} est plein de déchets qu'on ne recycle pas. Où va-t-il, le plus souvent ?`, clue: "Ces déchets, on les brûle, et ça fait de la chaleur.",
-      why: "Le plus souvent, ces déchets vont à l'usine qui les brûle : sa chaleur chauffe des maisons." };
+    // (en France, environ un quart de ces déchets va à la décharge ; les autres sont brûlés dans une usine)
+    default: return { prompt: `${truck} est plein de déchets qu'on ne recycle pas. Où peut-il aller ?`, clue: "Ces déchets ne servent plus à rien : on les entasse, loin des maisons.",
+      why: "Beaucoup de ces déchets vont à la décharge : on les entasse, puis on les recouvre de terre. Les autres sont brûlés dans une usine. C'est pour ça qu'on trie bien !" };
   }
 }
 
@@ -180,7 +182,7 @@ export function voyages(s: TriSettings): Voyage[] {
     { id: "verre", thing: "bouteille_verre", steps: ["bouteille_verre", "bac_verre", "camion", "verrerie", "bouteilles_neuves"], prompt: "Voici le voyage d'une bouteille en verre. Qu'est-ce qui manque ?" },
     { id: "papier", thing: "journal", steps: ["journal", s.papiers === "bleu" ? "bac_bleu" : "bac_jaune", "camion", "centre_tri", "cahier_neuf"], prompt: "Voici le voyage d'un vieux journal. Qu'est-ce qui manque ?" },
     { id: "cuisine", thing: "epluchures", steps: compost ? ["epluchures", "bac_cuisine", "compost", "legumes"] : ["epluchures", "bac_cuisine", "camion", "compost", "legumes"], prompt: "Voici le voyage des épluchures. Qu'est-ce qui manque ?" },
-    { id: "reste", thing: "mouchoir", steps: ["mouchoir", "bac_reste", "camion", "usine_chaleur", "maison_chaude"], prompt: "Voici le voyage d'un mouchoir sale. Qu'est-ce qui manque ?" },
+    { id: "reste", thing: "mouchoir", steps: ["mouchoir", "bac_reste", "camion", "decharge"], prompt: "Voici le voyage d'un mouchoir sale. Qu'est-ce qui manque ?" },
   ];
 }
 export const ORDRE = {
@@ -191,8 +193,8 @@ export const ORDRE = {
   whyPapier: "Les papiers vont au centre de tri : ils deviendront du papier neuf.",
 };
 const STEP_LABEL: Record<string, string> = {
-  camion: "Camion", centre_tri: "Centre de tri", verrerie: "Usine du verre", compost: "Compost", usine_chaleur: "Usine qui chauffe",
-  pull: "Pull", bouteilles_neuves: "Bouteilles neuves", cahier_neuf: "Cahier neuf", legumes: "Légumes", maison_chaude: "Maisons chauffées",
+  camion: "Camion", centre_tri: "Centre de tri", verrerie: "Usine du verre", compost: "Compost", decharge: "Décharge",
+  pull: "Pull", bouteilles_neuves: "Bouteilles neuves", cahier_neuf: "Cahier neuf", legumes: "Légumes",
   bouteille: "Bouteille", bouteille_verre: "Bouteille en verre", journal: "Journal", epluchures: "Épluchures", mouchoir: "Mouchoir",
 };
 
@@ -362,7 +364,7 @@ function byLevel(lv: number, r: Rng, s: TriSettings): DechetsItem {
 // ---------- Présentations des chapitres ----------
 export const INTROS: Record<string, { text: string; art: string[] }> = {
   [CAMION]: { text: "Voici le camion poubelle, et les éboueurs ! Chaque semaine, le camion passe vider nos poubelles. Suis le voyage des déchets avec Octave !", art: ["camion", "eboueur"] },
-  [ROUTE]: { text: "Chaque camion va à un endroit différent : le centre de tri, l'usine du verre, le compost, ou l'usine qui chauffe les maisons.", art: ["centre_tri", "verrerie", "compost", "usine_chaleur"] },
+  [ROUTE]: { text: "Chaque camion va à un endroit différent : le centre de tri, l'usine du verre, le compost, ou la décharge.", art: ["centre_tri", "verrerie", "compost", "decharge"] },
   [CENTRE]: { text: "Au centre de tri, des machines et des agents de tri font le tri, sur un grand tapis : le plastique, le métal, le papier et le carton.", art: ["centre_tri", "aimant"] },
   [VIE]: { text: "Une fois triés, nos déchets ont une nouvelle vie : une bouteille peut devenir un pull, une canette un vélo !", art: ["bouteille", "pull", "canette", "velo"] },
   [AILLEURS]: { text: "Certains déchets ne vont dans aucune poubelle de la maison : les piles, les médicaments, les vieux habits, les gros objets.", art: ["piles", "medicaments", "vetements", "chaise_cassee"] },

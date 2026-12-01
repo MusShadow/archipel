@@ -46,6 +46,41 @@ export const THINGS: Thing[] = [
   T("film", "le film en plastique", "emballages", "Le film en plastique est un emballage : il se recycle !", { trap: true }),
   T("pizza", "la boîte à pizza", "emballages", "La boîte à pizza est un emballage en carton : elle se recycle, même un peu grasse !", { trap: true }),
   T("jouet", "le jouet cassé", "reste", "Le jouet cassé n'est pas un emballage : il ne va pas dans le bac jaune.", { trap: true }),
+  // Livraison 5 (retours de l'essai) : trente-quatre déchets de plus, pour que le tri ne se répète pas (voir objets).
+  T("lait", "la bouteille de lait", "emballages", "La bouteille de lait est un emballage en plastique : elle se recycle !"),
+  T("shampoing", "le flacon de shampoing", "emballages", "Le flacon de shampoing est un emballage en plastique : il se recycle !"),
+  T("dentifrice", "le tube de dentifrice", "emballages", "Le tube de dentifrice est un emballage : il se recycle !"),
+  T("barquette", "la barquette de fraises", "emballages", "La barquette de fraises est un emballage en plastique : elle se recycle !"),
+  T("sachet", "le sachet de bonbons", "emballages", "Le sachet de bonbons est un emballage : il se recycle !"),
+  T("boite_oeufs", "la boîte à œufs", "emballages", "La boîte à œufs est un emballage en carton : elle se recycle !"),
+  T("compote", "la gourde de compote", "emballages", "La gourde de compote est un emballage : elle se recycle !"),
+  T("glace", "le pot de glace", "emballages", "Le pot de glace est un emballage : il se recycle !"),
+  T("gateaux", "le paquet de gâteaux", "emballages", "Le paquet de gâteaux est un emballage : il se recycle !"),
+  T("chaussures", "la boîte à chaussures", "emballages", "La boîte à chaussures est un emballage en carton : elle se recycle !"),
+  T("ketchup", "le flacon de ketchup", "emballages", "Le flacon de ketchup est un emballage en plastique : il se recycle !"),
+  T("magazine", "le magazine", "papiers", "Le magazine est en papier : il se recycle !"),
+  T("feuille", "la feuille gribouillée", "papiers", "La feuille gribouillée est en papier : elle se recycle !"),
+  T("catalogue", "le catalogue de jouets", "papiers", "Le catalogue de jouets est en papier : il se recycle !"),
+  T("calendrier", "le vieux calendrier", "papiers", "Le vieux calendrier est en papier : il se recycle !"),
+  T("pot_miel", "le pot de miel", "verre", "Le pot de miel est en verre."),
+  T("petit_pot", "le petit pot de bébé", "verre", "Le petit pot de bébé est en verre."),
+  T("sirop", "la bouteille de sirop", "verre", "La bouteille de sirop est en verre."),
+  T("parfum", "le flacon de parfum", "verre", "Le flacon de parfum est en verre."),
+  T("pate_tartiner", "le pot de pâte à tartiner", "verre", "Le pot de pâte à tartiner est en verre."),
+  T("pain", "le vieux pain", "cuisine", "Le vieux pain est un reste de cuisine."),
+  T("salade", "les feuilles de salade", "cuisine", "Les feuilles de salade sont des restes de cuisine.", { plur: true }),
+  T("orange", "la peau d'orange", "cuisine", "La peau d'orange est un reste de cuisine."),
+  T("pates", "les restes de pâtes", "cuisine", "Les restes de pâtes deviendront du compost, comme tous les restes de cuisine.", { plur: true }),
+  T("fleurs", "les fleurs fanées", "cuisine", "Les fleurs fanées deviendront du compost, comme les restes de cuisine.", { plur: true }),
+  T("peche", "le noyau de pêche", "cuisine", "Le noyau de pêche est un reste de cuisine."),
+  T("eponge", "la vieille éponge", "reste", "La vieille éponge n'est pas un emballage : elle ne se recycle pas."),
+  T("lingette", "la lingette sale", "reste", "La lingette sale ne se recycle pas."),
+  T("pansement", "le vieux pansement", "reste", "Le vieux pansement ne se recycle pas."),
+  T("ballon", "le ballon crevé", "reste", "Le ballon crevé n'est pas un emballage : il ne se recycle pas."),
+  T("crayon", "le crayon usé", "reste", "Le crayon usé n'est pas un emballage : il ne se recycle pas."),
+  T("tasse", "la tasse cassée", "reste", "La tasse cassée, c'est de la vaisselle : elle ne va pas avec le verre.", { trap: true }),
+  T("miroir", "le miroir cassé", "reste", "Le miroir cassé ne va pas avec les bouteilles : il ne se recycle pas.", { trap: true }),
+  T("yaourt_verre", "le pot de yaourt en verre", "verre", "Ce pot de yaourt est en verre : il va avec les bouteilles et les bocaux.", { trap: true }),
 ];
 export const THING: Record<string, Thing> = Object.fromEntries(THINGS.map((t) => [t.id, t]));
 
@@ -113,13 +148,22 @@ export function introText(chap: string, t: TriSettings): string {
 }
 const introShown = new WeakMap<Ctx, Set<string>>();
 
-export function makeTri(lv: number, r: { next: () => number; pick: <T>(a: T[]) => T; shuffle: <T>(a: T[]) => T[] }, t: TriSettings): TriItem {
+// vus : quand chaque déchet a été montré pour la dernière fois (ctx.objets, gardé d'une séance à l'autre). On tire
+// parmi le tiers des déchets possibles que l'enfant n'a pas vus depuis le plus longtemps : chacun revient le moins
+// souvent possible, sans que l'ordre devienne prévisible.
+export function makeTri(lv: number, r: { next: () => number; pick: <T>(a: T[]) => T; shuffle: <T>(a: T[]) => T[] }, t: TriSettings, vus?: Record<string, number>): TriItem {
   const L = LEVELS[Math.max(0, Math.min(LEVELS.length - 1, lv - 1))];
   const bins = binsFor(t);
   const shown = bins.filter((b) => b.cats.some((c) => L.cats.includes(c)));
   const ok = (x: Thing) => L.cats.includes(x.cat) && (L.traps > 0 || !x.trap);
   const chosen: Thing[] = [];
-  const take = (pool: Thing[]) => { const c = r.shuffle(pool.filter((x) => !chosen.includes(x))); if (c.length) chosen.push(c[0]); };
+  const take = (pool: Thing[]) => {
+    const c = r.shuffle(pool.filter((x) => !chosen.includes(x)));
+    if (!c.length) return;
+    if (!vus) { chosen.push(c[0]); return; }
+    c.sort((a, b) => (vus[a.id] ?? 0) - (vus[b.id] ?? 0)); // tri stable : à égalité, l'ordre du hasard
+    chosen.push(c[Math.floor(r.next() * Math.min(c.length, Math.max(2, Math.ceil(c.length / 3))))]);
+  };
   for (let k = 0; k < L.traps; k++) take(THINGS.filter((x) => x.trap));
   for (const c of L.need) take(THINGS.filter((x) => x.cat === c && !x.trap));
   while (chosen.length < L.n) take(THINGS.filter(ok));
@@ -162,6 +206,7 @@ export const tri: ActivityModule<TriItem> = {
   pitch: "Le grand tri, pour aider Basile à mettre chaque déchet dans la bonne poubelle.",
   startLevel: () => 1,
   identity: (it) => [...it.things].sort().join(","),
+  objets: (it) => it.things,
 
   generate(level, ctx) {
     const r = ctx.rng;
@@ -169,7 +214,7 @@ export const tri: ActivityModule<TriItem> = {
     for (let t = 0; t < 6; t++) {
       // Une manche sur trois revient sur un chapitre déjà vu.
       const lv = level > 1 && r.next() < 0.3 ? 1 + Math.floor(r.next() * (level - 1)) : level;
-      it = makeTri(lv, r, triSettings());
+      it = makeTri(lv, r, triSettings(), ctx.objets);
       if (!recent.includes(it.key)) break;
     }
     recent.push(it!.key); if (recent.length > 4) recent.shift();

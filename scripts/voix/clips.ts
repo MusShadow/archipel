@@ -78,7 +78,7 @@ function numberWords(n: number): string {
   if (n === 100) return "cent";
   return String(n);
 }
-const FEMININE = /^(flèches?|pommes?|fois|cuillères?|faces?|parts?|cases?|bandes?|étoiles?|minutes?)\b/i;
+const FEMININE = /^(flèches?|pommes?|poires?|oranges?|fois|cuillères?|faces?|parts?|cases?|bandes?|étoiles?|minutes?)\b/i;
 export function spoken(text: string): string {
   return text
     .replace(/[«»“”"]/g, "")
@@ -98,7 +98,7 @@ const previous: { key: string; text: string; say: string; pack: string; words: n
   try { return process.env.KEEP === "0" ? [] : JSON.parse(readFileSync(OUT, "utf8")); } catch { return []; }
 })();
 // Sauf pour les activités qui donnent la liste complète de leurs phrases (voiceLines) : un clip absent y est périmé.
-const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:"];
+const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:"];
 const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && !c.fams.every((f) => COMPLETE.some((x) => f.startsWith(x)))
   && !c.fams.some((f) => syllabeSeule(c.text, f))
   // les anciennes phrases du jeu des syllabes qui finissaient par une syllabe sans pause (« Touche u. ») : remplacées

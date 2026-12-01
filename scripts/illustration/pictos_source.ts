@@ -19,7 +19,7 @@ const out: Record<string, Source> = {};
 // Une image de 100 × 100, et une marge de 5 tout autour (certains dessins débordent un peu de leur carré). L'atelier
 // refuse un dessin qui touche le bord de ce cadre : ce qui dépasse serait coupé. Les dessins qui dépassent davantage
 // (la fumée d'une cheminée) ont une toile plus haute ; leur image se pose toujours depuis le coin du carré.
-const DEBORDE: Record<string, number> = { "goutte/neige": 4, "dechets/verrerie": 11, "dechets/usine_chaleur": 13 };
+const DEBORDE: Record<string, number> = { "goutte/neige": 4, "dechets/verrerie": 11 };
 const carre = (nom: string, corps: string): Source => {
   const haut = DEBORDE[nom] ?? 0;
   const vb: [number, number, number, number] = [-5, -5 - haut, 110, 110 + haut];

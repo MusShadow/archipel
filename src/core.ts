@@ -79,7 +79,7 @@ export const SKILLS: SkillDef[] = [
   { id: "DECOUV.TRI.PIEGES", domain: "decouvertes", label: "Déjouer les pièges du tri : vaisselle, verre cassé, couvercle en métal", palier: 3, dRef: 0.9, activity: "tri" },
   { id: "DECOUV.TRI.EXPERT", domain: "decouvertes", label: "Le grand tri : toutes les poubelles à la fois", palier: 3, dRef: 1.0, activity: "tri" },
   { id: "DECOUV.DECHETS.CAMION", domain: "decouvertes", label: "Le camion poubelle et les éboueurs (et rester sur le trottoir)", palier: 1, dRef: -0.5, activity: "dechets" },
-  { id: "DECOUV.DECHETS.ROUTE", domain: "decouvertes", label: "Où va chaque camion : centre de tri, usine du verre, compost, usine qui chauffe", palier: 2, dRef: 0.2, activity: "dechets" },
+  { id: "DECOUV.DECHETS.ROUTE", domain: "decouvertes", label: "Où va chaque camion : centre de tri, usine du verre, compost, décharge", palier: 2, dRef: 0.2, activity: "dechets" },
   { id: "DECOUV.DECHETS.CENTRE", domain: "decouvertes", label: "Au centre de tri : plastique, métal, papier et carton ; l'aimant", palier: 2, dRef: 0.35, activity: "dechets" },
   { id: "DECOUV.DECHETS.VIE", domain: "decouvertes", label: "La nouvelle vie des déchets recyclés, et leur voyage dans l'ordre", palier: 2, dRef: 0.6, activity: "dechets" },
   { id: "DECOUV.DECHETS.AILLEURS", domain: "decouvertes", label: "Piles, médicaments, vêtements, gros objets : où les rapporter", palier: 3, dRef: 0.9, activity: "dechets" },

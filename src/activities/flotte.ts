@@ -32,6 +32,23 @@ export const OBJETS: Obj[] = [
   { e: "🥚", nom: "l'œuf", flotte: false, lvl: 3, why: "Un œuf frais coule au fond de l'eau." },
   { e: "🍇", nom: "le grain de raisin", flotte: false, lvl: 3, why: "Même tout petit, le grain de raisin coule." },
   { e: "🍊", nom: "l'orange", flotte: true, lvl: 3, why: "L'orange flotte grâce à sa peau, pleine de minuscules bulles d'air." },
+  // Retours de l'essai (lot B) : seize objets de plus, pour que les expériences ne se répètent pas d'un jour à l'autre.
+  { e: "🛟", nom: "la bouée", flotte: true, lvl: 1, why: "La bouée est pleine d'air : elle flotte !" },
+  { e: "🌸", nom: "la fleur", flotte: true, lvl: 1, why: "La fleur est toute légère : elle flotte." },
+  { e: "🔨", nom: "le marteau", flotte: false, lvl: 1, why: "Le marteau a une grosse tête en métal : il coule." },
+  { e: "💍", nom: "la bague", flotte: false, lvl: 1, why: "La bague est en métal : même toute petite, elle coule." },
+  { e: "🍋", nom: "le citron", flotte: true, lvl: 2, why: "Le citron flotte, grâce à sa peau pleine de minuscules bulles d'air." },
+  { e: "🎃", nom: "la citrouille", flotte: true, lvl: 2, why: "La citrouille est creuse, pleine d'air : elle flotte !" },
+  { e: "🍄", nom: "le champignon", flotte: true, lvl: 2, why: "Le champignon est plein d'air, comme une éponge : il flotte." },
+  { e: "🪣", nom: "le seau vide", flotte: true, lvl: 2, why: "Le seau vide est creux, comme un bateau : il flotte." },
+  { e: "🍞", nom: "le pain", flotte: true, lvl: 2, why: "Le pain est plein de petits trous d'air : il flotte, puis il devient tout mou." },
+  { e: "🧲", nom: "l'aimant", flotte: false, lvl: 2, why: "L'aimant est en métal, lourd pour sa taille : il coule." },
+  { e: "🥫", nom: "la boîte de conserve pleine", flotte: false, lvl: 2, why: "La boîte de conserve est pleine, sans air dedans : elle coule." },
+  { e: "🐚", nom: "le coquillage", flotte: false, lvl: 2, why: "Le coquillage est dur et lourd pour sa taille : il coule." },
+  { e: "🍌", nom: "la banane", flotte: true, lvl: 3, why: "Surprise : la banane est un peu plus légère que l'eau, alors elle flotte !" },
+  { e: "🍉", nom: "la pastèque", flotte: true, lvl: 3, why: "Même très grosse, la pastèque flotte : ce n'est pas la taille qui compte !" },
+  { e: "🥕", nom: "la carotte", flotte: false, lvl: 3, why: "La carotte est un peu plus lourde que l'eau : elle coule." },
+  { e: "🥔", nom: "la pomme de terre", flotte: false, lvl: 3, why: "Surprise : la pomme flotte, mais la pomme de terre coule !" },
 ];
 const PAIRES: { a: Obj; b: Obj; why: string }[] = [
   { a: { e: "🪵", nom: "la grosse bûche", flotte: true, lvl: 3, why: "", s: 1.3 }, b: { e: "🪨", nom: "le petit caillou", flotte: false, lvl: 3, why: "", s: 0.6 }, why: "Ce n'est pas la taille qui compte ! Le bois flotte, même très gros. La pierre coule, même toute petite." },
@@ -41,8 +58,17 @@ const PAIRES: { a: Obj; b: Obj; why: string }[] = [
 ];
 const recent: string[] = [];
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const FEM = new Set(["la clé", "la feuille", "la plume", "la pièce", "l'ancre", "la pomme", "l'éponge", "la cuillère en métal", "la noix de coco", "la vis", "la brique", "la balle de tennis", "l'orange"]);
+const FEM = new Set(["la clé", "la feuille", "la plume", "la pièce", "l'ancre", "la pomme", "l'éponge", "la cuillère en métal", "la noix de coco", "la vis", "la brique", "la balle de tennis", "l'orange",
+  "la bouée", "la citrouille", "la fleur", "la bague", "la boîte de conserve pleine", "la banane", "la pastèque", "la carotte", "la pomme de terre"]);
 const pron = (o: Obj) => (FEM.has(o.nom) ? "elle" : "il");
+const question = (o: Obj) => `${cap(o.nom)} : est-ce qu'${pron(o)} flotte, ou est-ce qu'${pron(o)} coule ?`;
+const lequel = (a: Obj, b: Obj) => `Lequel va flotter : ${a.nom}, ou ${b.nom} ?`;
+// Une explication qui commence par « Surprise : » (la pomme, le glaçon…) : on l'enlève quand la phrase le dit déjà
+// (« Surprise ! … ») ou quand l'enfant a trouvé (« Oui ! … »).
+const sansSurprise = (why: string) => why.replace(/^Surprise : (\S)/u, (_m, c: string) => c.toUpperCase());
+const surprise = (why: string) => `Surprise ! ${sansSurprise(why)} Touche ce qui s'est vraiment passé.`;
+const bravo = (why: string) => `Oui ! ${sansSurprise(why)}`;
+const INDICE2 = { comparer: "Attention, ce n'est pas forcément le plus petit qui flotte !", predire: "Est-ce que c'est lourd ou léger pour sa taille ? Est-ce qu'il y a de l'air dedans ?" };
 // Livraison 4 : le bassin de verre d'Octave est dessiné (atelier : scripts/illustration/jeux_decouvertes.py). Les objets
 // tombent entre son fond (l'eau, le sable, les plantes) et son devant (les bords de verre, le socle, un voile d'eau) ;
 // la ligne d'eau et le dessus du sable viennent du dessin. Les deux réponses sont de petits bocaux dessinés.
@@ -63,14 +89,14 @@ export const flotte: ActivityModule<FlotteItem> = {
       const p = r.pick(PAIRES);
       const objs = r.shuffle([p.a, p.b]);
       return { kind: "comparer", objs, target: p.a.e, choices: objs.map((o) => o.e), why: p.why, skill: "DECOUV.FLOTTE", difficulty: 1, form: "recit", guess: 1 / 2, level,
-        prompt: `Lequel va flotter : ${objs[0].nom}, ou ${objs[1].nom} ?` };
+        prompt: lequel(objs[0], objs[1]) };
     }
     const pool = OBJETS.filter((o) => (level <= 1 ? o.lvl === 1 : level === 2 ? o.lvl <= 2 : o.lvl >= 2) && !recent.includes(o.e));
     const o = r.pick(pool.length ? pool : OBJETS);
     recent.push(o.e); if (recent.length > 5) recent.shift();
     return { kind: "predire", objs: [o], target: o.flotte ? "flotte" : "coule", choices: ["flotte", "coule"], why: o.why, skill: "DECOUV.FLOTTE",
       difficulty: o.lvl === 1 ? -0.6 : o.lvl === 2 ? 0.2 : 0.8, form: "image", guess: 1 / 2, level,
-      prompt: `${cap(o.nom)} : est-ce qu'${pron(o)} flotte, ou est-ce qu'${pron(o)} coule ?` };
+      prompt: question(o) };
   },
 
   render(item, view) {
@@ -106,7 +132,7 @@ export const flotte: ActivityModule<FlotteItem> = {
         const ok = o.id === item.target;
         await drop();
         busy = false;
-        view.answer(ok, b, ok ? undefined : `Surprise ! ${item.why} Touche ce qui s'est vraiment passé.`);
+        view.answer(ok, b, ok ? undefined : surprise(item.why));
       });
       row.appendChild(b);
     }
@@ -115,13 +141,13 @@ export const flotte: ActivityModule<FlotteItem> = {
 
   hint(item, step, view) {
     if (step === 1) return item.prompt;
-    if (step === 2) return item.kind === "comparer" ? "Attention, ce n'est pas forcément le plus petit qui flotte !" : "Est-ce que c'est lourd ou léger pour sa taille ? Est-ce qu'il y a de l'air dedans ?";
+    if (step === 2) return INDICE2[item.kind];
     if (step === 3) return item.why;
     const right = view.stage.querySelector<HTMLElement>(`[data-t="${item.target}"]`); if (right) glow(right);
     return "C'est celle qui brille.";
   },
 
-  success(item) { return `Oui ! ${item.why}`; },
+  success(item) { return bravo(item.why); },
 
   sticker(summary) {
     const cmp = (summary.last as FlotteItem | null)?.kind === "comparer";
@@ -133,3 +159,21 @@ export const flotte: ActivityModule<FlotteItem> = {
     return "au bain : faites deviner avant chaque essai (une cuillère, une pomme, un bouchon…).";
   },
 };
+
+// Toutes les phrases que l'activité peut dire (pour la voix naturelle) : chaque objet, chaque paire, dans les deux ordres.
+export function voiceLines(): { fam: string; text: string }[] {
+  const seen = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string) => { if (!seen.has(text)) { seen.add(text); out.push({ fam: `flotte:${fam}`, text }); } };
+  for (const t of Object.values(INDICE2)) add("indice", t);
+  add("indice", "C'est celle qui brille.");
+  for (const o of OBJETS) {
+    add("consigne", question(o)); add("indice", o.why); add("reussite", bravo(o.why)); add("erreur", surprise(o.why));
+    add("option", `${cap(pron(o))} flotte.`); add("option", `${cap(pron(o))} coule.`);
+  }
+  for (const p of PAIRES) {
+    add("consigne", lequel(p.a, p.b)); add("consigne", lequel(p.b, p.a));
+    add("indice", p.why); add("reussite", bravo(p.why)); add("erreur", surprise(p.why));
+    add("option", `${cap(p.a.nom)}.`); add("option", `${cap(p.b.nom)}.`);
+  }
+  return out;
+}

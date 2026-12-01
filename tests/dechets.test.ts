@@ -39,7 +39,7 @@ describe("le voyage des déchets", () => {
   });
 
   test("chaque camion va au bon endroit", () => {
-    expect(ROUTE_TO).toEqual({ jaune: "centre_tri", bleu: "centre_tri", verre: "verrerie", cuisine: "compost", reste: "usine_chaleur" });
+    expect(ROUTE_TO).toEqual({ jaune: "centre_tri", bleu: "centre_tri", verre: "verrerie", cuisine: "compost", reste: "decharge" });
     for (const it of all.filter((x) => x.kind === "route")) {
       const bin = it.key.slice("route:".length);
       expect(it.target).toBe(ROUTE_TO[bin]);

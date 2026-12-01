@@ -67,10 +67,11 @@ def solve(page):
         else:
             n = it["n"]
             bags, apples = (n // 10, n % 10) if k == "preparer" else (0, n)
+            # les fruits changent d'une manche à l'autre (pommes, poires, oranges) : on vise le bouton, pas son nom
             for _ in range(bags):
-                page.click('[aria-label="Ajouter un sac de 10 pommes"]')
+                page.click('[data-ajout="sac"]')
             for _ in range(apples):
-                page.click('[aria-label="Ajouter une pomme"]')
+                page.click('[data-ajout="fruit"]')
             page.click("[aria-label=\"C'est prêt\"]")
     elif mod == "syllabes":
         if k == "ecoute":

@@ -1,13 +1,19 @@
 {
- "clips": 5433,
- "octets": 41058789,
- "minutes": 160.3,
+ "clips": 6246,
+ "octets": 47142318,
+ "minutes": 184.0,
  "a_revoir": [
   {
    "key": "dos|.",
    "say": "dos !",
    "heard": "Je dis Do.",
    "per": 0.286
+  },
+  {
+   "key": "hmm regarde encore|.",
+   "say": "Hmm, regarde encore.",
+   "heard": "Hum, regarde encore.",
+   "per": 0.154
   },
   {
    "key": "papi|.",
@@ -34,15 +40,27 @@
    "per": 0.25
   },
   {
+   "key": "le pot de yaourt en verre|.",
+   "say": "Le pot de yaourt en verre.",
+   "heard": "Le podiour en verre.",
+   "per": 0.2
+  },
+  {
    "key": "le pot de yaourt|.",
    "say": "Le pot de yaourt.",
-   "heard": "Le podiour.",
-   "per": 0.273
+   "heard": "Le pot de Your",
+   "per": 0.182
   },
   {
    "key": "pot de yaourt|.",
    "say": "Pot de yaourt.",
-   "heard": "Podiour.",
+   "heard": "peu de your.",
+   "per": 0.333
+  },
+  {
+   "key": "ça se lit|,",
+   "say": "Ça se li :",
+   "heard": "Cecily.",
    "per": 0.333
   },
   {
@@ -88,15 +106,27 @@
    "per": 0.25
   },
   {
-   "key": "oui 5 pommes|.",
-   "say": "Oui, cinq pommes !",
-   "heard": "",
+   "key": "basile voudrait 11 poires|.",
+   "say": "Basile voudrait onze poires.",
+   "heard": "Basile voudrait on se poir.",
+   "per": 0.188
+  },
+  {
+   "key": "oui 11 poires|.",
+   "say": "Oui, onze poires !",
+   "heard": "Oui, on se poire.",
    "per": 0.25
+  },
+  {
+   "key": "oui 16 poires|.",
+   "say": "Oui, seize poires !",
+   "heard": "Oui, c'est soir.",
+   "per": 0.222
   },
   {
    "key": "ça se lit chili|.",
    "say": "Ça se li Chili.",
-   "heard": "Sasti Shidi.",
+   "heard": "Sassy Shidi.",
    "per": 0.3
   },
   {
