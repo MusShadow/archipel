@@ -149,9 +149,10 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
   const { voiceLines } = await import("../../src/activities/atelierdrapeaux");
   if (!ONLY || ONLY.includes("atelierdrapeaux")) for (const x of voiceLines()) add(x.text, x.fam);
 }
-// Le partage du goûter, le marché, flotte ou coule (retours de l'essai, lot B) : la liste complète de leurs phrases,
-// pour chaque gourmandise, chaque fruit et chaque objet (le hasard des séances simulées n'en voit qu'une partie).
-for (const id of ["partage", "marche", "flotte"]) {
+// Le partage du goûter, le marché, flotte ou coule (retours de l'essai, lot B), les visages du théâtre (lot C) : la
+// liste complète de leurs phrases, pour chaque gourmandise, chaque fruit, chaque objet et chaque émotion (le hasard des
+// séances simulées n'en voit qu'une partie).
+for (const id of ["partage", "marche", "flotte", "theatre"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }

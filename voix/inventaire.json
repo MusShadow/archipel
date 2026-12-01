@@ -24778,126 +24778,6 @@
   ]
  },
  {
-  "text": "Ce visage-là a peur. Cherche celui qui est content.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là a peur. Cherche celui qui est en colère.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là a peur. Cherche celui qui est surpris.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là a peur. Cherche celui qui est triste.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est content. Cherche celui qui a peur.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est content. Cherche celui qui est en colère.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est content. Cherche celui qui est surpris.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est content. Cherche celui qui est triste.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est en colère. Cherche celui qui a peur.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est en colère. Cherche celui qui est content.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est en colère. Cherche celui qui est surpris.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est en colère. Cherche celui qui est triste.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est surpris. Cherche celui qui a peur.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est surpris. Cherche celui qui est content.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est surpris. Cherche celui qui est en colère.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est surpris. Cherche celui qui est triste.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est triste. Cherche celui qui a peur.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est triste. Cherche celui qui est content.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est triste. Cherche celui qui est en colère.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
-  "text": "Ce visage-là est triste. Cherche celui qui est surpris.",
-  "src": [
-   "theatre:erreur"
-  ]
- },
- {
   "text": "Ce volcan-là explose très fort. Qu'est-ce qui monte dans le ciel ?",
   "src": [
    "volcan:consigne",
@@ -56405,6 +56285,126 @@
   ]
  },
  {
+  "text": "Là, Pico a peur. Cherche Pico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico a peur. Cherche Pico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico a peur. Cherche Pico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico a peur. Cherche Pico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est content. Cherche Pico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est content. Cherche Pico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est content. Cherche Pico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est content. Cherche Pico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est en colère. Cherche Pico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est en colère. Cherche Pico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est en colère. Cherche Pico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est en colère. Cherche Pico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est surpris. Cherche Pico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est surpris. Cherche Pico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est surpris. Cherche Pico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est surpris. Cherche Pico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est triste. Cherche Pico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est triste. Cherche Pico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est triste. Cherche Pico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Pico est triste. Cherche Pico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
   "text": "la… ma. Compte avec tes doigts.",
   "src": [
    "chants:indice"
@@ -73426,6 +73426,36 @@
   ]
  },
  {
+  "text": "Oui ! Là, Pico a peur.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Pico est content.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Pico est en colère.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Pico est surpris.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Pico est triste.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
   "text": "Oui ! la, pin : 2 morceaux.",
   "src": [
    "chants:reussite"
@@ -79214,36 +79244,6 @@
   "text": "Oui, carré vert !",
   "src": [
    "motifs:reussite"
-  ]
- },
- {
-  "text": "Oui, ce visage a peur !",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui, ce visage est content !",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui, ce visage est en colère !",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui, ce visage est surpris !",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui, ce visage est triste !",
-  "src": [
-   "theatre:reussite"
   ]
  },
  {
@@ -95498,7 +95498,37 @@
   ]
  },
  {
+  "text": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Quand on casse exprès ce qu'on a fait, on se met en colère.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on est en colère, on fronce les sourcils et on met les poings sur les hanches. Ça fume !",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on est triste, on pleure, et les bras tombent. Regarde : il a un petit nuage de pluie au-dessus de la tête.",
   "src": [
    "theatre:indice"
   ]
@@ -101375,44 +101405,44 @@
   ]
  },
  {
-  "text": "Touche le visage qui a peur.",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Touche le visage qui est content.",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Touche le visage qui est en colère.",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Touche le visage qui est surpris.",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Touche le visage qui est triste.",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Touche Océanie, qui brille.",
   "src": [
    "drapeau:indice"
+  ]
+ },
+ {
+  "text": "Touche Pico quand il a peur.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Pico quand il est content.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Pico quand il est en colère.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Pico quand il est surpris.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Pico quand il est triste.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
   ]
  },
  {
@@ -103205,6 +103235,12 @@
  },
  {
   "text": "Tu as fabriqué : pé. On cherche : lot.",
+  "src": [
+   "syllabes:erreur"
+  ]
+ },
+ {
+  "text": "Tu as fabriqué : pé. On cherche : pas.",
   "src": [
    "syllabes:erreur"
   ]
@@ -105503,36 +105539,6 @@
   "text": "Un verre à boire cassé n'est pas un emballage : il ne va pas avec les bouteilles.",
   "src": [
    "tri:indice"
-  ]
- },
- {
-  "text": "Un visage content a un grand sourire.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Un visage en colère a les sourcils froncés, et de la fumée lui sort de la tête.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Un visage qui a peur a les yeux grands ouverts, la bouche qui tremble, et une goutte de sueur.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Un visage surpris a la bouche ronde comme un O.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Un visage triste a la bouche vers le bas, et parfois une larme.",
-  "src": [
-   "theatre:indice"
   ]
  },
  {

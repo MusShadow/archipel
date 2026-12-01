@@ -19,7 +19,7 @@ import vivant as V
 import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
-MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos"]
+MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines"]
 def tous_elements(quoi=None):
     out = {}
     for m in MODULES_ELEMENTS:
@@ -236,7 +236,7 @@ def nettoyer(cat, quoi):
     gardes = {e["fichier"] for e in cat["personnages"].values()} | {e["fichier"] for e in cat.get("elements", {}).values()}
     for d in cat["iles"].values():
         gardes |= {d["base"]["fichier"]} | {x["fichier"] for k in ("remplissages", "lieux", "animes") for x in d[k].values()}
-    parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots"]
+    parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines"]
     for partie in parties:
         if not (SORTIE / partie).exists() or (partie == "personnages" and partie not in quoi) or (partie == "iles" and "iles" not in quoi and not ({q for q in quoi if q in I.DISPOSITIONS})):
             continue
@@ -294,4 +294,7 @@ if __name__ == "__main__":
         (RACINE / "scripts/illustration/visages-ecarts.json").write_text(json.dumps(visages.ecarts(SORTIE), ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     nettoyer(cat, quoi)
     enregistrer(cat)
+    if "figurines" in quoi:  # lisibilité des figurines du théâtre (lot C), vérifiée par les tests de l'appli
+        import figurines
+        (RACINE / "scripts/illustration/figurines-ecarts.json").write_text(json.dumps(figurines.ecarts(SORTIE, cat["elements"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print(f"Fini en {round(time.time() - t)} s : {len(cat['personnages'])} images de personnages, {len(cat['iles'])} île(s), {len(cat.get('elements', {}))} éléments.")

@@ -27,15 +27,21 @@ def _queue_courbe(R, pts, w0, w1, couleur, mat, decal=None):
 MONA, MONA_D, MONA_DD, MONA_V = "#4E7FB0", "#3C679A", "#2D4F7A", "#CFE3F5"
 JET, JET_L = "#5BB8E6", "#BFE8F7"
 
-def mona(R, x, y, s=1.0, expr="content", salut=False):
-    """Mona de profil, tournée vers la droite, (x, y) = milieu du corps. Repère local ~ 280 x 200."""
+def mona(R, x, y, s=1.0, expr="content", salut=False, jet="normal", queue=0.0):
+    """Mona de profil, tournée vers la droite, (x, y) = milieu du corps. Repère local ~ 280 x 200.
+    jet (lot C, théâtre) : normal, haut (surprise), petit (tristesse, déception), aucun (colère, peur) ;
+    queue : la nageoire caudale tourne autour de sa base (degrés, > 0 : elle se relève)."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-150, -112))
     peau = Mat(puff=30, spec=0.18, shin=18, rim=0.35, line_w=1.8)
     # nageoire caudale : un grand V qui se relève
-    queue = R.mask(catmull([(64, 122), (44, 106), (24, 80), (10, 52, "c"), (36, 64), (54, 84), (54, 50, "c"), (68, 78), (78, 112)]))
-    part(R, queue, MONA_D, Mat(puff=9, spec=0.12, line_w=1.6))
+    if queue:
+        R.push(Affine.R(queue, 74, 112))
+    qm = R.mask(catmull([(64, 122), (44, 106), (24, 80), (10, 52, "c"), (36, 64), (54, 84), (54, 50, "c"), (68, 78), (78, 112)]))
+    part(R, qm, MONA_D, Mat(puff=9, spec=0.12, line_w=1.6))
+    if queue:
+        R.pop()
     # nageoire pectorale arrière (derrière le corps)
     part(R, R.mask(catmull([(150, 158), (138, 180), (130, 194, "c"), (150, 184), (166, 162)])), MONA_DD, Mat(puff=5, line_w=1.3))
     # corps en haricot : grosse tête ronde à droite, le corps s'affine vers la queue
@@ -53,16 +59,20 @@ def mona(R, x, y, s=1.0, expr="content", salut=False):
         fin = R.mask(catmull([(170, 144), (152, 168), (142, 184, "c"), (166, 174), (188, 146)]))
     part(R, fin, MONA_D, Mat(puff=7, spec=0.1, line_w=1.4))
     # jet d'eau : une colonne qui s'ouvre en deux gerbes, et des gouttes
-    col = R.mask(ribbon(stroke_pts([(190, 42), (189, 26), (190, 12)], n=8), np.linspace(6.5, 5.0, 17)))
-    gerbes = []
-    for sg in (-1, 1):
-        c = stroke_pts([(190, 12), (190 + sg * 14, 2), (190 + sg * 28, 6), (190 + sg * 34, 20)], n=10)
-        gerbes.append(R.mask(ribbon(c, np.linspace(5.5, 3.2, len(c)))))
-        gerbes.append(R.mask(circle(190 + sg * 34, 21, 4.2)))
-    jm = m_fuse(m_union(col, *gerbes), 1.4 * R.k)
-    part(R, jm, JET, Mat(puff=5, spec=0.35, shin=30, line_w=1.2, rim=0.3), decal=[(R.mask(ellipse(187, 22, 2.4, 12, -4)), JET_L, 1.6)])
-    for gx, gy, gr in ((146, 18, 3.2), (234, 18, 3.0), (152, 34, 2.4), (228, 34, 2.4)):
-        part(R, R.mask(circle(gx, gy, gr)), JET, Mat(puff=2, spec=0.4, line_w=0.9), shadow=False)
+    if jet != "aucun":
+        # haut : le jet monte de 16 de plus ; petit : un filet qui retombe
+        hj, lj = {"normal": (0, 1.0), "haut": (-16, 1.15), "petit": (18, 0.55)}[jet]
+        col = R.mask(ribbon(stroke_pts([(190, 42), (189, 26 + hj * 0.6), (190, 12 + hj)], n=8), np.linspace(6.5, 5.0, 17)))
+        gerbes = []
+        for sg in (-1, 1):
+            c = stroke_pts([(190, 12 + hj), (190 + sg * 14 * lj, 2 + hj), (190 + sg * 28 * lj, 6 + hj), (190 + sg * 34 * lj, 20 + hj + (8 if jet == "petit" else 0))], n=10)
+            gerbes.append(R.mask(ribbon(c, np.linspace(5.5, 3.2, len(c)))))
+            gerbes.append(R.mask(circle(190 + sg * 34 * lj, 21 + hj + (8 if jet == "petit" else 0), 4.2)))
+        jm = m_fuse(m_union(col, *gerbes), 1.4 * R.k)
+        part(R, jm, JET, Mat(puff=5, spec=0.35, shin=30, line_w=1.2, rim=0.3), decal=[(R.mask(ellipse(187, 22 + hj, 2.4, 12 * (lj if jet == "petit" else 1), -4)), JET_L, 1.6)])
+        if jet != "petit":
+            for gx, gy, gr in ((146, 18, 3.2), (234, 18, 3.0), (152, 34, 2.4), (228, 34, 2.4)):
+                part(R, R.mask(circle(190 + (gx - 190) * lj, gy + hj, gr)), JET, Mat(puff=2, spec=0.4, line_w=0.9), shadow=False)
     # joue, œil, sourire
     R.paint(R.mask(ellipse(236, 122, 11, 6.5, -8)), "#E58FA8", Mat(flat=True))
     eye_parts(R, 218, 96, E["oeil"], r=12.5, look=(1.8, 0.6), lid=MONA)
@@ -95,8 +105,18 @@ def mona(R, x, y, s=1.0, expr="content", salut=False):
 RICO, RICO_D, RICO_DD, RICO_L, MASQUE = "#9AA0B4", "#767C92", "#4A4F63", "#F4F1EC", "#3A3F52"
 FOULARD, FOULARD_D = "#8C6BE0", "#6B4FC4"
 
-def rico(R, x, y, s=1.0, expr="content", salut=False):
-    """Rico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 270."""
+# Bras des figurines du théâtre (lot C) : (épaule, coude, main) à droite puis à gauche, selon l'émotion.
+BRAS_RICO = {
+    "joie": (((156, 152), (178, 124), (188, 94)), ((64, 152), (42, 124), (32, 94))),
+    "surprise": (((156, 152), (186, 142), (208, 120)), ((64, 152), (34, 142), (12, 120))),
+    "peur": (((156, 152), (178, 142), (152, 122)), ((64, 152), (42, 142), (68, 122))),
+    "colere": (((156, 152), (184, 172), (162, 194)), ((64, 152), (36, 172), (58, 194))),
+    "triste": (((156, 154), (150, 184), (126, 198)), ((64, 154), (70, 184), (94, 198))),
+    "decu": (((156, 154), (166, 186), (162, 214)), ((64, 154), (54, 186), (58, 214))),
+}
+
+def rico(R, x, y, s=1.0, expr="content", salut=False, pose=None):
+    """Rico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 270. pose : voir BRAS_RICO."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-110, -170))
@@ -155,6 +175,11 @@ def rico(R, x, y, s=1.0, expr="content", salut=False):
     part(R, fm, FOULARD, Mat(puff=6, profile="pillow", line_w=1.4, spec=0.05), decal=[(m_clip(pois, fm), "#E6DEFA", 0.0)])
     part(R, R.mask(ellipse(110, 142, 9, 7)), FOULARD_D, Mat(puff=4, profile="pillow", line_w=1.2), shadow=False)
     # bras : mains sombres de raton laveur
+    if pose in BRAS_RICO:
+        for pts in BRAS_RICO[pose]:
+            _bras(R, *pts, 10, RICO, RICO_DD, 11.5)
+        R.pop()
+        return
     if salut:
         _bras(R, (156, 152), (180, 128), (190, 100), 10, RICO, RICO_DD, 12)
     else:
@@ -240,8 +265,18 @@ def _tentacule(R, pts, w0, couleur, mat, ventouses=True):
             dec = [(m_clip(m_union(*vs), m), VENTOUSE, 0.0)]
     part(R, m, couleur, mat, decal=dec)
 
-def octave(R, x, y, s=1.0, expr="content", salut=False):
-    """Octave de face, (x, y) = milieu de la tête. Repère local ~ 240 x 260."""
+# Tentacules de devant du bord, pour les figurines du théâtre (lot C) : gauche puis droite, selon l'émotion.
+TENTACULES_OCTAVE = {
+    "joie": ([(96, 156), (70, 140), (54, 112), (52, 88), (62, 80), (68, 90)], [(144, 156), (170, 140), (186, 112), (188, 88), (178, 80), (172, 90)]),
+    "surprise": ([(96, 158), (62, 150), (34, 136), (18, 118), (24, 106), (34, 114)], [(144, 158), (178, 150), (206, 136), (222, 118), (216, 106), (206, 114)]),
+    "peur": ([(96, 160), (76, 170), (72, 190), (90, 200), (106, 192), (100, 184)], [(144, 160), (164, 170), (168, 190), (150, 200), (134, 192), (140, 184)]),
+    "colere": ([(96, 160), (64, 170), (46, 158), (50, 142), (62, 144), (60, 156)], [(144, 160), (176, 170), (194, 158), (190, 142), (178, 144), (180, 156)]),
+    "triste": ([(96, 160), (90, 198), (86, 236), (84, 256)], [(144, 160), (150, 198), (154, 236), (156, 256)]),
+    "decu": ([(96, 160), (80, 198), (68, 232), (60, 250), (52, 252)], [(144, 160), (160, 198), (172, 232), (180, 250), (188, 252)]),
+}
+
+def octave(R, x, y, s=1.0, expr="content", salut=False, pose=None):
+    """Octave de face, (x, y) = milieu de la tête. Repère local ~ 240 x 260. pose : voir TENTACULES_OCTAVE."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-120, -110))
@@ -254,7 +289,9 @@ def octave(R, x, y, s=1.0, expr="content", salut=False):
     devant = [[(96, 160), (84, 196), (60, 226), (40, 228), (34, 212), (46, 206)],
               [(112, 166), (108, 206), (100, 238), (86, 250), (74, 242), (82, 232)],
               [(128, 166), (132, 206), (140, 238), (154, 250), (166, 242), (158, 232)]]
-    if salut:
+    if pose in TENTACULES_OCTAVE:
+        devant = [TENTACULES_OCTAVE[pose][0], devant[1], devant[2], TENTACULES_OCTAVE[pose][1]]
+    elif salut:
         devant.append([(150, 156), (180, 140), (200, 108), (204, 82), (194, 72), (186, 82)])
     else:
         devant.append([(144, 160), (156, 196), (180, 226), (200, 228), (206, 212), (194, 206)])
@@ -288,8 +325,20 @@ def octave(R, x, y, s=1.0, expr="content", salut=False):
 KIKI, KIKI_D, KIKI_L, ANNEAU = "#7CC36B", "#4E9A44", "#B6E3A2", "#3E7F35"
 BERET, BERET_D, PEINTURE = "#E85D9A", "#C2477F", "#FFC145"
 
-def kiki(R, x, y, s=1.0, expr="content", salut=False):
-    """Kiki de profil sur sa branche, tournée vers la droite, (x, y) = milieu du corps. Repère local ~ 270 x 230."""
+# La queue de Kiki selon l'émotion (figurines du théâtre, lot C) : enroulée en l'air de joie, dressée de surprise,
+# raide de colère, serrée de peur, pendante de tristesse ou de déception.
+QUEUES_KIKI = {
+    "joie": [(84, 160), (60, 150), (46, 128), (50, 106), (66, 98), (80, 108), (76, 122), (64, 122)],
+    "surprise": [(84, 160), (66, 140), (56, 110), (54, 80), (58, 62), (64, 56)],
+    "colere": [(84, 164), (62, 160), (46, 154), (34, 148)],
+    "peur": [(84, 166), (66, 172), (56, 164), (56, 152), (64, 148), (70, 154), (66, 160)],
+    "triste": [(84, 168), (66, 182), (54, 200), (50, 220), (54, 232)],
+    "decu": [(84, 168), (64, 180), (52, 196), (50, 212), (58, 220), (64, 214)],
+}
+
+def kiki(R, x, y, s=1.0, expr="content", salut=False, queue=None):
+    """Kiki de profil sur sa branche, tournée vers la droite, (x, y) = milieu du corps. Repère local ~ 270 x 230.
+    queue : une émotion du théâtre (QUEUES_KIKI), qui donne la forme de la queue."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-136, -140))
@@ -299,7 +348,7 @@ def kiki(R, x, y, s=1.0, expr="content", salut=False):
     part(R, br, "#9A6A44", Mat(puff=5, line_w=1.4, tex=1.0))
     part(R, R.mask(leaf((60, 212), (40, 192), 12, -0.1)), "#5FAE4C", Mat(puff=3, line_w=1.0))
     # queue enroulée en spirale
-    spir = [(84, 166), (58, 176), (36, 168), (28, 146), (38, 128), (56, 126), (64, 140), (56, 150), (46, 146)]
+    spir = QUEUES_KIKI.get(queue) or [(84, 166), (58, 176), (36, 168), (28, 146), (38, 128), (56, 126), (64, 140), (56, 150), (46, 146)]
     _queue_courbe(R, spir, 13, 4.5, KIKI_D, Mat(puff=8, line_w=1.5, spec=0.08))
     # patte de derrière (côté caché)
     part(R, R.mask(ribbon(stroke_pts([(112, 178), (106, 196), (114, 208)], n=8), np.linspace(8, 6, 17))), KIKI_D, Mat(puff=5, line_w=1.3))
@@ -380,8 +429,18 @@ def kiki(R, x, y, s=1.0, expr="content", salut=False):
 # ============================================================================ Pico, le hérisson (île du Cœur)
 PIC, PIC_D, PIC_L, VISAGE, VISAGE_D = "#8A5A3B", "#6B4129", "#A8754E", "#F1D7B8", "#E2BE96"
 
-def pico(R, x, y, s=1.0, expr="content", salut=False):
-    """Pico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 250."""
+# Bras des figurines du théâtre (lot C) : (épaule, coude, main) à droite puis à gauche, selon l'émotion.
+BRAS_PICO = {
+    "joie": (((146, 176), (170, 150), (182, 118)), ((74, 178), (50, 152), (38, 120))),
+    "surprise": (((146, 176), (178, 166), (200, 146)), ((74, 178), (42, 168), (20, 148))),
+    "peur": (((146, 176), (172, 166), (154, 146)), ((74, 178), (48, 168), (66, 146))),
+    "colere": (((146, 176), (174, 192), (152, 208)), ((74, 178), (46, 194), (68, 208))),
+    "triste": (((146, 178), (138, 202), (120, 214)), ((74, 178), (82, 202), (100, 214))),
+    "decu": (((146, 178), (154, 204), (150, 224)), ((74, 178), (66, 204), (70, 224))),
+}
+
+def pico(R, x, y, s=1.0, expr="content", salut=False, pose=None):
+    """Pico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 250. pose : voir BRAS_PICO."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-110, -160))
@@ -425,6 +484,11 @@ def pico(R, x, y, s=1.0, expr="content", salut=False):
     brow(R, 130, 101 + dy, -13, tilt, PIC_D, 2.4)
     mouth(R, 110, 150, 15, E["bouche"], ink="#6B4129")
     # bras
+    if pose in BRAS_PICO:
+        for pts in BRAS_PICO[pose]:
+            _bras(R, *pts, 8.5, VISAGE_D, VISAGE_D, 9.5)
+        R.pop()
+        return
     if salut:
         _bras(R, (146, 176), (168, 156), (176, 130), 8, VISAGE_D, VISAGE_D, 9)
     else:

@@ -2,6 +2,9 @@
 // espace parent). Dernière feuille de la cascade : elle s'appuie sur les jetons et les composants album.
 export const STYLES_L3 = `
 .pickcard .visage-choix{display:block;width:max(84px,calc(var(--u) * 140));height:max(84px,calc(var(--u) * 140));flex:none}
+/* Retours de l'essai (lot C) : les figurines du théâtre, le personnage en entier dans une carte plus haute que large */
+.pickcard.figcard{width:max(118px,calc(var(--u) * 232));height:max(145px,calc(var(--u) * 282));padding:max(3px,calc(var(--u) * 6))}
+.pickcard .figurine-choix{height:100%;width:auto;max-width:100%}
 .strippanel .who .medaillon,.scene .who .medaillon{box-shadow:0 0 0 max(2px,calc(var(--u) * 3)) #FFFFFF,var(--ombre-posee)}
 /* ---------- carnet d'explorateur : un carnet relié posé sur la table, qu'on feuillette ---------- */
 .carnet2{background:radial-gradient(ellipse at 50% 38%,#F8E9CC 0%,#EBD3A8 62%,#DDBF8F 100%)}

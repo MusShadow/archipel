@@ -101,6 +101,8 @@ const previous: { key: string; text: string; say: string; pack: string; words: n
 const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:"];
 const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && !c.fams.every((f) => COMPLETE.some((x) => f.startsWith(x)))
   && !c.fams.some((f) => syllabeSeule(c.text, f))
+  // les anciennes phrases des « visages » du théâtre (lot C : Pico en entier) : remplacées
+  && !(c.fams.every((f) => f.startsWith("theatre:")) && /^(Touche le visage|Oui, ce visage|Ce visage-là|Cherche celui qui|Un visage)/.test(c.text))
   // les anciennes phrases du jeu des syllabes qui finissaient par une syllabe sans pause (« Touche u. ») : remplacées
   && !(c.fams.some(familleSyllabes) && c.text.trim().split(/\s+/).length > 1 && seule(c.text.replace(/[\s.!?,:;…«»]+$/u, "").split(/\s+/).pop()!)));
 const out = [...kept.map((c) => ({ ...c })), ...[...clips.values()].map((c) => ({

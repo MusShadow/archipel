@@ -77,9 +77,12 @@ def plume(R, x, y, s=1.0, pose="vol", flip=False, eye=None, wing_phase=0, only=N
     if expr:
         eye = EXPRESSIONS[expr]["oeil"]
     eye = eye or {"vol": "ouvert", "salut": "ouvert", "montre": "ouvert", "pense": "haut", "fete": "rieur"}[pose]
-    bec_ouvert = pose == "fete" or expr in ("rieur", "surpris")
-    back_rot, front_rot = {"vol": (-8, 0), "salut": (34, -14), "montre": (-8, 128), "pense": (-10, 130), "fete": (-30, 14)}[pose]
-    front_scale = {"pense": 0.6, "montre": 0.92}.get(pose, 1.0)
+    bec_ouvert = pose in ("fete", "joie", "surprise", "peur") or expr in ("rieur", "surpris")
+    # (lot C) émotions du théâtre : les ailes en disent autant que le visage
+    back_rot, front_rot = {"vol": (-8, 0), "salut": (34, -14), "montre": (-8, 128), "pense": (-10, 130), "fete": (-30, 14),
+                           "joie": (-34, 18), "surprise": (40, 46), "peur": (-4, 112), "colere": (-48, -40),
+                           "triste": (-96, -104), "decu": (-80, -86)}[pose]
+    front_scale = {"pense": 0.6, "montre": 0.92, "peur": 0.82}.get(pose, 1.0)
     if wing_phase:
         back_rot -= 22 * wing_phase
         front_rot -= 24 * wing_phase
@@ -124,7 +127,7 @@ def plume(R, x, y, s=1.0, pose="vol", flip=False, eye=None, wing_phase=0, only=N
 
     # ---------------- écharpe : tour de cou épais + deux pans larges qui flottent, franges au bout
     smat = Mat(puff=5, spec=0.06, rim=0.25, line_w=1.5, profile="pillow")
-    if pose in ("vol", "fete", "salut"):
+    if pose in ("vol", "fete", "salut", "joie", "surprise", "peur", "colere"):
         pans = [([(176, 138), (152, 126), (124, 134), (98, 124), (74, 130)], 16.0, CORAL),
                 ([(174, 146), (154, 158), (130, 166), (106, 158)], 14.0, CORAL_D)]
     else:
@@ -156,6 +159,10 @@ def plume(R, x, y, s=1.0, pose="vol", flip=False, eye=None, wing_phase=0, only=N
     R.pop()
 
 
+# Retours de l'essai (lot C) : les figurines du théâtre de Pico grossissent les traits qui portent l'émotion (yeux,
+# bouche, sourcils), pour qu'ils se lisent sur un personnage en entier, à la taille d'une carte. 1.0 : rien ne change.
+ACCENT = {"oeil": 1.0, "bouche": 1.0, "sourcil": 1.0}
+
 def paupiere(R, sclera, ex, ey, rr, f, lid, pente=0.0):
     """Paupière du haut qui couvre la fraction f de l'œil (0 : ouvert, 1 : fermé), avec son bord encré.
     pente : le bord penche (px par rayon, > 0 : descend vers la droite)."""
@@ -174,6 +181,7 @@ def eye_parts(R, ex, ey, kind="ouvert", r=12.5, look=(2.0, 0.5), lid="#1FA9B5"):
     """Œil : ouvert, haut (regarde en l'air), rieur (arc), surpris (grand rond), doux (paupière mi-close), ferme,
     triste (regarde en bas, une larme), fache (paupière basse), peur (grand ouvert, petite pupille), las (paupière lourde).
     lid : couleur de la paupière (celle du visage) pour doux, triste, fache et las."""
+    r = r * ACCENT["oeil"]
     if kind == "rieur":
         arc = R.line_mask([(ex - r * 0.75, ey + 3), (ex, ey - r * 0.55), (ex + r * 0.75, ey + 3)], max(2.2, r * 0.32))
         flat(R, arc, INK)
@@ -222,6 +230,7 @@ def eye_parts(R, ex, ey, kind="ouvert", r=12.5, look=(2.0, 0.5), lid="#1FA9B5"):
 def mouth(R, x, y, w, kind="sourire", ink="#4A2C1C", inner="#7A2E3A", tongue="#F2899A", lw=None):
     """Bouche : sourire, grand (ouverte, joie), rond (surprise), petit (sourire doux), pensif (moue de côté),
     triste (coins en bas), moue (déception), peur (ondulée), fache (ouverte, les dents serrées)."""
+    w = w * ACCENT["bouche"]
     lw = lw or max(1.6, w * 0.085)
     if kind == "sourire":
         flat(R, R.line_mask([(x - w / 2, y - w * 0.06), (x - w * 0.22, y + w * 0.2), (x + w * 0.22, y + w * 0.2), (x + w / 2, y - w * 0.06)], lw), ink)
@@ -250,6 +259,8 @@ def mouth(R, x, y, w, kind="sourire", ink="#4A2C1C", inner="#7A2E3A", tongue="#F
 
 def brow(R, x, y, w, tilt=0.0, color=INK, width=2.6):
     """Sourcil : petit trait courbe ; tilt > 0 relève le bout intérieur (x croissant vers le centre si w < 0)."""
+    k = ACCENT["sourcil"]
+    w, tilt, width = w * (1 + (k - 1) * 0.5), tilt * k, width * k
     flat(R, R.line_mask([(x - w / 2, y + tilt), (x, y - abs(w) * 0.12), (x + w / 2, y - tilt)], width), color)
 
 # Expressions communes à tous les personnages : yeux, bouche, sourcils (décalage vertical, inclinaison).
@@ -280,8 +291,19 @@ def expr_de(expr):
 FUR, FUR_D, FUR_DD, FUR_L, MUZ = "#A9703F", "#8A5530", "#5E3820", "#D9A877", "#EFD3B0"
 APRON, APRON_D = "#3D8BEA", "#2C6CC4"
 
-def basile(R, x, y, s=1.0, wave=True, full=True, arm="avec", expr="content"):
-    """Basile de face, (x, y) = milieu du ventre. Repère local ~ 220 x 260. expr : voir EXPRESSIONS."""
+# Bras des figurines du théâtre (lot C) : (épaule, coude, main) à droite puis à gauche, selon l'émotion.
+BRAS_BASILE = {
+    "joie": (((156, 150), (180, 122), (192, 90)), ((64, 150), (40, 122), (28, 90))),
+    "surprise": (((156, 150), (188, 140), (212, 118)), ((64, 150), (32, 140), (8, 118))),
+    "peur": (((156, 150), (180, 142), (152, 118)), ((64, 150), (40, 142), (68, 118))),
+    "colere": (((156, 150), (184, 170), (162, 192)), ((64, 150), (36, 170), (58, 192))),
+    "triste": (((156, 152), (150, 182), (126, 196)), ((64, 152), (70, 182), (94, 196))),
+    "decu": (((156, 152), (166, 184), (162, 212)), ((64, 152), (54, 184), (58, 212))),
+}
+
+def basile(R, x, y, s=1.0, wave=True, full=True, arm="avec", expr="content", pose=None):
+    """Basile de face, (x, y) = milieu du ventre. Repère local ~ 220 x 260. expr : voir EXPRESSIONS.
+    pose : une émotion du théâtre (BRAS_BASILE), qui place les deux bras."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-110, -160))
@@ -351,6 +373,12 @@ def basile(R, x, y, s=1.0, wave=True, full=True, arm="avec", expr="content"):
     brow(R, 131, 65 + dy, -14, tilt, FUR_DD, 2.4)
     # bras : l'un salue, l'autre repose
     arm_mat = Mat(puff=8, line_w=1.6, spec=0.04)
+    if pose in BRAS_BASILE:
+        for pts in BRAS_BASILE[pose]:
+            part(R, R.mask(ribbon(stroke_pts(list(pts), n=10), np.linspace(10, 9, 21))), FUR, arm_mat)
+            part(R, R.mask(circle(pts[2][0], pts[2][1], 12.5)), FUR_D, Mat(puff=6, line_w=1.5))
+        R.pop()
+        return
     if wave and arm == "sans":
         pass
     elif wave:

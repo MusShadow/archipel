@@ -1,6 +1,7 @@
 // Île du Cœur — « Le théâtre de Pico » : reconnaître les émotions, comprendre ce qui les cause, savoir aider,
 // puis comprendre que chacun a ses goûts, qu'on peut se tromper (fausse croyance) et cacher ce qu'on ressent.
 import type { Rng } from "../core";
+import { image, vignette } from "../design/dessins";
 import type { ActivityModule, Item, View } from "../host";
 import { emoji } from "../lexique";
 import { glow, h, medallion, portraitHTML } from "../ui";
@@ -9,7 +10,7 @@ import { emojiStickerSVG } from "./chants";
 type Emo = "joie" | "triste" | "colere" | "peur" | "surprise" | "decu";
 type Who = "pico" | "basile" | "mona" | "rico" | "kiki" | "octave" | "plume";
 type Kind = "visage" | "cause" | "aider" | "desir" | "croyance" | "contenu" | "cachee";
-interface Opt { id: string; html: string; label: string }
+interface Opt { id: string; html: string; label: string; fig?: boolean }
 interface TheatreItem extends Item { kind: Kind; who: Who; target: string; choices: string[]; opts: Record<string, Opt>; scene: string[]; line: string; why: string }
 
 export const EMO: Record<Emo, { e: string; etat: [string, string]; qui: string }> = {
@@ -24,10 +25,15 @@ const NAME: Record<Who, string> = { pico: "Pico", basile: "Basile", mona: "Mona"
 const FEM: Record<Who, boolean> = { pico: false, basile: false, mona: true, rico: false, kiki: true, octave: false, plume: true };
 const il = (w: Who) => (FEM[w] ? "elle" : "il");
 const etat = (w: Who, e: Emo) => EMO[e].etat[FEM[w] ? 1 : 0];
-// Les visages du théâtre sont dessinés (livraison 3) : le personnage de la scène, avec chaque émotion.
+// Retours de l'essai (lot C) : le personnage en entier, et l'émotion dans tout le corps (atelier :
+// scripts/illustration/figurines.py). Les figurines d'un même personnage partagent leur cadre : posées côte à côte,
+// elles ont la même taille et la même place. Le portrait de la livraison 3 reste le secours.
+export const figurine = (w: Who, e: Emo) => `figurines/${w}-${e}`;
 const faceOpt = (e: Emo, w: Who): Opt => {
+  const label = `${NAME[w]} ${etat(w, e)}`; // pour les lecteurs d'écran : « Mona est contente »
+  if (image(figurine(w, e))) return { id: e, html: vignette(figurine(w, e), "figurine-choix"), label, fig: true };
   const dessin = portraitHTML(w, e);
-  return { id: e, html: dessin ? `<span class="visage-choix">${dessin}</span>` : emoji(EMO[e].e), label: EMO[e].qui.replace(/^qui /, "") };
+  return { id: e, html: dessin ? `<span class="visage-choix">${dessin}</span>` : emoji(EMO[e].e), label };
 };
 
 // Situations : qui, quoi (dessin), ce qui arrive, l'émotion attendue et des émotions clairement différentes.
@@ -85,6 +91,11 @@ const CACHEES: { who: Who; e: string; s: string; emo: Emo; not: Emo[] }[] = [
   { who: "octave", e: "🎂", s: "Octave n'est pas invité à l'anniversaire de son copain. Il dit « pas grave ». Mais dans son cœur, comment se sent-il ?", emo: "triste", not: ["joie", "surprise"] },
 ];
 
+// Les phrases des exercices « visage » (lot C) : Pico en entier, plus seulement son visage.
+const touche = (e: Emo) => `Touche Pico quand il ${etat("pico", e)}.`;
+const bravoVisage = (e: Emo) => `Oui ! Là, Pico ${etat("pico", e)}.`;
+const erreurVisage = (c: Emo, e: Emo) => `Là, Pico ${etat("pico", c)}. Cherche Pico quand il ${etat("pico", e)}.`;
+
 const recent: string[] = [];
 function fresh<T>(pool: readonly T[], keyOf: (t: T) => string, r: Rng): T {
   const ok = pool.filter((x) => !recent.includes(keyOf(x)));
@@ -101,7 +112,7 @@ function visage(level: number, r: Rng): TheatreItem {
   const target = fresh(pool, (x) => x, r);
   const choices = r.shuffle([target, ...r.shuffle(pool.filter((e) => e !== target)).slice(0, 2)]);
   return { kind: "visage", who: "pico", target, choices, opts: Object.fromEntries(choices.map((c) => [c, faceOpt(c as Emo, "pico")])), scene: [], line: "", why: "",
-    skill: "COEUR.EMOTIONS", difficulty: level <= 1 ? -0.8 : -0.3, form: "image", guess: 1 / 3, level, prompt: `Touche le visage ${EMO[target].qui}.` };
+    skill: "COEUR.EMOTIONS", difficulty: level <= 1 ? -0.8 : -0.3, form: "image", guess: 1 / 3, level, prompt: touche(target) };
 }
 function cause(level: number, r: Rng): TheatreItem {
   const c = fresh(CAUSES, (x) => x.s, r);
@@ -198,7 +209,7 @@ export const theatre: ActivityModule<TheatreItem> = {
     for (const c of item.choices) {
       const o = item.opts[c];
       const withLabel = item.kind === "aider" || item.kind === "desir" || item.kind === "croyance" || item.kind === "contenu";
-      const b = h("button", { type: "button", class: `card pickcard${withLabel ? " labelled" : ""}`, "data-t": c, "aria-label": o.label, html: `${o.html}${withLabel ? `<span class="lab">${o.label}</span>` : ""}` });
+      const b = h("button", { type: "button", class: `card pickcard${withLabel ? " labelled" : ""}${o.fig ? " figcard" : ""}`, "data-t": c, "aria-label": o.label, html: `${o.html}${withLabel ? `<span class="lab">${o.label}</span>` : ""}` });
       b.addEventListener("click", () => {
         const ok = c === item.target;
         view.answer(ok, b, ok ? undefined : retry(item, c));
@@ -230,7 +241,7 @@ export const theatre: ActivityModule<TheatreItem> = {
   },
 
   success(item) {
-    if (item.kind === "visage") return `Oui, ce visage ${EMO[item.target as Emo].qui.replace(/^qui /, "")} !`;
+    if (item.kind === "visage") return bravoVisage(item.target as Emo);
     if (item.kind === "cause") return `Oui, ${NAME[item.who]} ${etat(item.who, item.target as Emo)}. ${item.why}`;
     return `Oui ! ${item.why}`;
   },
@@ -242,7 +253,7 @@ export const theatre: ActivityModule<TheatreItem> = {
   },
 
   tip(item) {
-    if (item.kind === "visage") return "faites ensemble la grimace de l'émotion devant un miroir.";
+    if (item.kind === "visage") return "mimez ensemble l'émotion devant un miroir, avec tout le corps : les bras, les épaules, le visage.";
     if (item.kind === "cause" || item.kind === "cachee") return "demandez-lui : « Et toi, quand est-ce que tu as ressenti ça ? »";
     if (item.kind === "aider") return "racontez une fois où quelqu'un vous a aidé quand vous étiez triste.";
     if (item.kind === "desir") return "jouez à « qu'est-ce que papa/maman préfère ? » avec de vrais goûts de la famille.";
@@ -250,22 +261,36 @@ export const theatre: ActivityModule<TheatreItem> = {
   },
 };
 
+// Ce que montrent les figurines : le visage, et tout le corps.
 function hintFace(e: Emo) {
   return {
-    joie: "Un visage content a un grand sourire.",
-    triste: "Un visage triste a la bouche vers le bas, et parfois une larme.",
-    colere: "Un visage en colère a les sourcils froncés, et de la fumée lui sort de la tête.",
-    peur: "Un visage qui a peur a les yeux grands ouverts, la bouche qui tremble, et une goutte de sueur.",
-    surprise: "Un visage surpris a la bouche ronde comme un O.",
-    decu: "Un visage déçu regarde vers le bas.",
+    joie: "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+    triste: "Quand on est triste, on pleure, et les bras tombent. Regarde : il a un petit nuage de pluie au-dessus de la tête.",
+    colere: "Quand on est en colère, on fronce les sourcils et on met les poings sur les hanches. Ça fume !",
+    peur: "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
+    surprise: "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+    decu: "Quand on est déçu, on regarde par terre, et on soupire.",
   }[e];
 }
 function retry(item: TheatreItem, c: string): string {
-  if (item.kind === "visage") return `Ce visage-là ${EMO[c as Emo].qui.replace(/^qui /, "")}. Cherche celui ${EMO[item.target as Emo].qui}.`;
+  if (item.kind === "visage") return erreurVisage(c as Emo, item.target as Emo);
   if (item.kind === "aider") return `${cap(item.opts[c].label)} ? Ça ne l'aiderait pas. Cherche ce qui lui ferait du bien.`;
   if (item.kind === "desir") return `C'est peut-être ce que toi, tu choisirais. Mais ${NAME[item.who]}, qu'est-ce qu'${il(item.who)} aime ?`;
   if (item.kind === "croyance") return `C'est là que c'est vraiment. Mais ${NAME[item.who]} ne l'a pas vu !`;
   if (item.kind === "contenu") return `C'est ce qu'il y a vraiment. Mais ${NAME[item.who]} n'a pas regardé dedans !`;
   return "Regarde bien la scène, et écoute encore l'histoire.";
+}
+// Les phrases des exercices « visage » (lot C), toutes : consigne, réussite, indices, et chaque erreur possible. Le reste
+// du théâtre est inventorié en jouant (scripts/voix/inventaire.ts).
+export function voiceLines(): { fam: string; text: string }[] {
+  const out: { fam: string; text: string }[] = [];
+  const pool = VISAGES_PICO[2];
+  for (const e of pool) {
+    out.push({ fam: "theatre:consigne", text: touche(e) });
+    out.push({ fam: "theatre:reussite", text: bravoVisage(e) });
+    out.push({ fam: "theatre:indice", text: hintFace(e) });
+    for (const c of pool) if (c !== e) out.push({ fam: "theatre:erreur", text: erreurVisage(c, e) });
+  }
+  return out;
 }
 export const _theatreData = { CAUSES, HELP, DESIRS, CACHEES };

@@ -1709,6 +1709,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ça fume|.": {
+"h": "f7fcbc1688970c4b",
+"say": "Ça fume !",
+"per": 0.0,
+"spelling": null
+},
 "ça ne l'aiderait pas|.": {
 "h": "5bf0008e36bd311a",
 "say": "Ça ne l'aiderait pas.",
@@ -1757,69 +1763,39 @@
 "per": 0.0,
 "spelling": null
 },
-"ce visage-là a peur|.": {
-"h": "aa06620e99f05fcf",
-"say": "Ce visage-là a peur.",
-"per": 0.0,
-"spelling": null
-},
-"ce visage-là est content|.": {
-"h": "159add8226451c63",
-"say": "Ce visage-là est content.",
-"per": 0.0,
-"spelling": null
-},
-"ce visage-là est en colère|.": {
-"h": "135f0a0028e632db",
-"say": "Ce visage-là est en colère.",
-"per": 0.0,
-"spelling": null
-},
-"ce visage-là est surpris|.": {
-"h": "a94e0e55f5caae48",
-"say": "Ce visage-là est surpris.",
-"per": 0.0,
-"spelling": null
-},
-"ce visage-là est triste|.": {
-"h": "6538b0c61b829308",
-"say": "Ce visage-là est triste.",
-"per": 0.0,
-"spelling": null
-},
 "cherche ce qui lui ferait du bien|.": {
 "h": "b08aef4200c01130",
 "say": "Cherche ce qui lui ferait du bien.",
 "per": 0.0,
 "spelling": null
 },
-"cherche celui qui a peur|.": {
-"h": "635e4ef6fbff11c4",
-"say": "Cherche celui qui a peur.",
+"cherche pico quand il a peur|.": {
+"h": "66d8cbe88ba9ef60",
+"say": "Cherche Pico quand il a peur.",
 "per": 0.0,
 "spelling": null
 },
-"cherche celui qui est content|.": {
-"h": "65cb7173a23f975e",
-"say": "Cherche celui qui est content.",
+"cherche pico quand il est content|.": {
+"h": "17242551fb82b2fd",
+"say": "Cherche Pico quand il est content.",
 "per": 0.0,
 "spelling": null
 },
-"cherche celui qui est en colère|.": {
-"h": "2565625b6fbf2a67",
-"say": "Cherche celui qui est en colère.",
+"cherche pico quand il est en colère|.": {
+"h": "700b646f4e97ae52",
+"say": "Cherche Pico quand il est en colère.",
 "per": 0.0,
 "spelling": null
 },
-"cherche celui qui est surpris|.": {
-"h": "8333e9c7d65e11f2",
-"say": "Cherche celui qui est surpris.",
+"cherche pico quand il est surpris|.": {
+"h": "e4e3af0dffbfc822",
+"say": "Cherche Pico quand il est surpris.",
 "per": 0.0,
 "spelling": null
 },
-"cherche celui qui est triste|.": {
-"h": "a2cf92cfd52140ea",
-"say": "Cherche celui qui est triste.",
+"cherche pico quand il est triste|.": {
+"h": "01fa768d50522dfc",
+"say": "Cherche Pico quand il est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -2270,6 +2246,36 @@
 "l'inviter à jouer ou lui dire qu'elle ne peut pas jouer ou faire comme si on ne la voyait pas|?": {
 "h": "01b2be6d3e392592",
 "say": "L'inviter à jouer, ou lui dire qu'elle ne peut pas jouer, ou faire comme si on ne la voyait pas ?",
+"per": 0.0,
+"spelling": null
+},
+"là pico a peur|.": {
+"h": "37fcc0cf7b0a4737",
+"say": "Là, Pico a peur.",
+"per": 0.0,
+"spelling": null
+},
+"là pico est content|.": {
+"h": "a3e427df8916eb72",
+"say": "Là, Pico est content.",
+"per": 0.0,
+"spelling": null
+},
+"là pico est en colère|.": {
+"h": "d802cb399dc81c5c",
+"say": "Là, Pico est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"là pico est surpris|.": {
+"h": "97dfad4083f22440",
+"say": "Là, Pico est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"là pico est triste|.": {
+"h": "ddec96ae9ff7f6ee",
+"say": "Là, Pico est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -2879,36 +2885,6 @@
 "per": 0.0,
 "spelling": null
 },
-"oui ce visage a peur|.": {
-"h": "c26049a2eeb0f3c9",
-"say": "Oui, ce visage a peur !",
-"per": 0.0,
-"spelling": null
-},
-"oui ce visage est content|.": {
-"h": "2fc627db16d2a086",
-"say": "Oui, ce visage est content !",
-"per": 0.0,
-"spelling": null
-},
-"oui ce visage est en colère|.": {
-"h": "8ea3a4ad4ae3c2df",
-"say": "Oui, ce visage est en colère !",
-"per": 0.0,
-"spelling": null
-},
-"oui ce visage est surpris|.": {
-"h": "dccb626cf57e548d",
-"say": "Oui, ce visage est surpris !",
-"per": 0.0,
-"spelling": null
-},
-"oui ce visage est triste|.": {
-"h": "1fcba6b17f4280c6",
-"say": "Oui, ce visage est triste !",
-"per": 0.0,
-"spelling": null
-},
 "oui kiki est surprise|.": {
 "h": "86c7bdee8db9e246",
 "say": "Oui, Kiki est surprise.",
@@ -3503,9 +3479,45 @@
 "per": 0.0,
 "spelling": null
 },
+"quand on a peur on ouvre grand les yeux on met les mains sur les joues et on tremble|.": {
+"h": "bfc8aebf68b7af51",
+"say": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
+"per": 0.0,
+"spelling": null
+},
 "quand on casse exprès ce qu'on a fait on se met en colère|.": {
 "h": "cd7ec2a3eb3b89c7",
 "say": "Quand on casse exprès ce qu'on a fait, on se met en colère.",
+"per": 0.0,
+"spelling": null
+},
+"quand on est content on fait un grand sourire et on lève les bras en l'air|.": {
+"h": "0fc24eae4538d187",
+"say": "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+"per": 0.0,
+"spelling": null
+},
+"quand on est content on sourit très fort et on lève les bras en l'air|.": {
+"h": "ebd79fa994c939c5",
+"say": "Quand on est content, on sourit très fort, et on lève les bras en l'air !",
+"per": 0.0,
+"spelling": null
+},
+"quand on est en colère on fronce les sourcils et on met les poings sur les hanches|.": {
+"h": "696c979c86c5254d",
+"say": "Quand on est en colère, on fronce les sourcils et on met les poings sur les hanches.",
+"per": 0.0,
+"spelling": null
+},
+"quand on est surpris la bouche fait un o et on ouvre grand les bras|.": {
+"h": "3f80c48fbdb5f069",
+"say": "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+"per": 0.056,
+"spelling": null
+},
+"quand on est triste on pleure et les bras tombent|.": {
+"h": "7ab2c83471a50ebb",
+"say": "Quand on est triste, on pleure, et les bras tombe.",
 "per": 0.0,
 "spelling": null
 },
@@ -3561,6 +3573,12 @@
 "h": "6390b2f4f4dbbca8",
 "say": "Regarde bien la scène, et écoute encore l'histoire.",
 "per": 0.0,
+"spelling": null
+},
+"regarde il a un petit nuage de pluie au-dessus de la tête|.": {
+"h": "5d23212df080570b",
+"say": "Regarde : il a un petit nuage de pluie au-dessu de la tête.",
+"per": 0.028,
 "spelling": null
 },
 "rico a construit une tour|.": {
@@ -3815,33 +3833,33 @@
 "per": 0.0,
 "spelling": null
 },
-"touche le visage qui a peur|.": {
-"h": "40ef141a088cb0a1",
-"say": "Touche le visage qui a peur.",
+"touche pico quand il a peur|.": {
+"h": "1f77325aee216627",
+"say": "Touche Pico quand il a peur.",
 "per": 0.0,
 "spelling": null
 },
-"touche le visage qui est content|.": {
-"h": "ba34eef71d8dedca",
-"say": "Touche le visage qui est content.",
+"touche pico quand il est content|.": {
+"h": "e1442c7487ca5f2f",
+"say": "Touche Pico quand il est content.",
 "per": 0.0,
 "spelling": null
 },
-"touche le visage qui est en colère|.": {
-"h": "e5a0f898f0c217ae",
-"say": "Touche le visage qui est en colère.",
+"touche pico quand il est en colère|.": {
+"h": "49a89f5bab71c89a",
+"say": "Touche Pico quand il est en colère.",
 "per": 0.0,
 "spelling": null
 },
-"touche le visage qui est surpris|.": {
-"h": "12ff7741b7328f4c",
-"say": "Touche le visage qui est surpris.",
+"touche pico quand il est surpris|.": {
+"h": "b645e2ea8b0a4754",
+"say": "Touche Pico quand il est surpris.",
 "per": 0.0,
 "spelling": null
 },
-"touche le visage qui est triste|.": {
-"h": "082d03cea01a95eb",
-"say": "Touche le visage qui est triste.",
+"touche pico quand il est triste|.": {
+"h": "35828f06badfdec9",
+"say": "Touche Pico quand il est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -3869,51 +3887,15 @@
 "per": 0.0,
 "spelling": null
 },
+"un petit nuage de pluie arrive au-dessus de la tête|.": {
+"h": "052dbf166d4b398f",
+"say": "Un petit nuage de pluie arrive au-dessu de la tête.",
+"per": 0.032,
+"spelling": null
+},
 "un très gros chien aboie fort devant pico|.": {
 "h": "d53213a9c10dbacc",
 "say": "Un très gros chien aboie fort devant Pico.",
-"per": 0.0,
-"spelling": null
-},
-"un visage content a un grand sourire|.": {
-"h": "2ed5bbc99c469b9c",
-"say": "Un visage content a un grand sourire.",
-"per": 0.0,
-"spelling": null
-},
-"un visage en colère a les sourcils froncés et de la fumée lui sort de la tête|.": {
-"h": "6b2cc70034f65a11",
-"say": "Un visage en colère a les sourcils froncés, et de la fumée lui sort de la tête.",
-"per": 0.0,
-"spelling": null
-},
-"un visage en colère a les sourcils froncés|.": {
-"h": "2023b0c4fa2c76ba",
-"say": "Un visage en colère a les sourcils froncés.",
-"per": 0.0,
-"spelling": null
-},
-"un visage qui a peur a les yeux grands ouverts et la bouche tremblante|.": {
-"h": "f0805262249d340f",
-"say": "Un visage qui a peur a les yeux grands ouverts et la bouche tremblante.",
-"per": 0.0,
-"spelling": null
-},
-"un visage qui a peur a les yeux grands ouverts la bouche qui tremble et une goutte de sueur|.": {
-"h": "337e97105d37a19b",
-"say": "Un visage qui a peur a les yeux grands ouverts, la bouche qui tremble, et une goutte de sueur.",
-"per": 0.0,
-"spelling": null
-},
-"un visage surpris a la bouche ronde comme un o|.": {
-"h": "6b727c724209d90f",
-"say": "Un visage surpris a la bouche ronde comme un O.",
-"per": 0.038,
-"spelling": null
-},
-"un visage triste a la bouche vers le bas et parfois une larme|.": {
-"h": "6430e7518c254b4e",
-"say": "Un visage triste a la bouche vers le bas, et parfois une larme.",
 "per": 0.0,
 "spelling": null
 },

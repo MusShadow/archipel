@@ -2859,6 +2859,16 @@
   ]
  },
  {
+  "key": "ça fume|.",
+  "text": "Ça fume !",
+  "say": "Ça fume !",
+  "pack": "coeur",
+  "words": 2,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
   "key": "ça ne l'aiderait pas|.",
   "text": "Ça ne l'aiderait pas.",
   "say": "Ça ne l'aiderait pas.",
@@ -2939,56 +2949,6 @@
   ]
  },
  {
-  "key": "ce visage-là a peur|.",
-  "text": "Ce visage-là a peur.",
-  "say": "Ce visage-là a peur.",
-  "pack": "coeur",
-  "words": 4,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "ce visage-là est content|.",
-  "text": "Ce visage-là est content.",
-  "say": "Ce visage-là est content.",
-  "pack": "coeur",
-  "words": 4,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "ce visage-là est en colère|.",
-  "text": "Ce visage-là est en colère.",
-  "say": "Ce visage-là est en colère.",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "ce visage-là est surpris|.",
-  "text": "Ce visage-là est surpris.",
-  "say": "Ce visage-là est surpris.",
-  "pack": "coeur",
-  "words": 4,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "ce visage-là est triste|.",
-  "text": "Ce visage-là est triste.",
-  "say": "Ce visage-là est triste.",
-  "pack": "coeur",
-  "words": 4,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
   "key": "cherche ce qui lui ferait du bien|.",
   "text": "Cherche ce qui lui ferait du bien.",
   "say": "Cherche ce qui lui ferait du bien.",
@@ -2999,29 +2959,9 @@
   ]
  },
  {
-  "key": "cherche celui qui a peur|.",
-  "text": "Cherche celui qui a peur.",
-  "say": "Cherche celui qui a peur.",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "cherche celui qui est content|.",
-  "text": "Cherche celui qui est content.",
-  "say": "Cherche celui qui est content.",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:erreur"
-  ]
- },
- {
-  "key": "cherche celui qui est en colère|.",
-  "text": "Cherche celui qui est en colère.",
-  "say": "Cherche celui qui est en colère.",
+  "key": "cherche pico quand il a peur|.",
+  "text": "Cherche Pico quand il a peur.",
+  "say": "Cherche Pico quand il a peur.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -3029,21 +2969,41 @@
   ]
  },
  {
-  "key": "cherche celui qui est surpris|.",
-  "text": "Cherche celui qui est surpris.",
-  "say": "Cherche celui qui est surpris.",
+  "key": "cherche pico quand il est content|.",
+  "text": "Cherche Pico quand il est content.",
+  "say": "Cherche Pico quand il est content.",
   "pack": "coeur",
-  "words": 5,
+  "words": 6,
   "fams": [
    "theatre:erreur"
   ]
  },
  {
-  "key": "cherche celui qui est triste|.",
-  "text": "Cherche celui qui est triste.",
-  "say": "Cherche celui qui est triste.",
+  "key": "cherche pico quand il est en colère|.",
+  "text": "Cherche Pico quand il est en colère.",
+  "say": "Cherche Pico quand il est en colère.",
   "pack": "coeur",
-  "words": 5,
+  "words": 7,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche pico quand il est surpris|.",
+  "text": "Cherche Pico quand il est surpris.",
+  "say": "Cherche Pico quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche pico quand il est triste|.",
+  "text": "Cherche Pico quand il est triste.",
+  "say": "Cherche Pico quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
   "fams": [
    "theatre:erreur"
   ]
@@ -3813,6 +3773,61 @@
   "words": 20,
   "fams": [
    "theatre:consigne"
+  ]
+ },
+ {
+  "key": "là pico a peur|.",
+  "text": "Là, Pico a peur.",
+  "say": "Là, Pico a peur.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là pico est content|.",
+  "text": "Là, Pico est content.",
+  "say": "Là, Pico est content.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là pico est en colère|.",
+  "text": "Là, Pico est en colère.",
+  "say": "Là, Pico est en colère.",
+  "pack": "coeur",
+  "words": 5,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là pico est surpris|.",
+  "text": "Là, Pico est surpris.",
+  "say": "Là, Pico est surpris.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là pico est triste|.",
+  "text": "Là, Pico est triste.",
+  "say": "Là, Pico est triste.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
   ]
  },
  {
@@ -4841,56 +4856,6 @@
   ]
  },
  {
-  "key": "oui ce visage a peur|.",
-  "text": "Oui, ce visage a peur !",
-  "say": "Oui, ce visage a peur !",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:reussite"
-  ]
- },
- {
-  "key": "oui ce visage est content|.",
-  "text": "Oui, ce visage est content !",
-  "say": "Oui, ce visage est content !",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:reussite"
-  ]
- },
- {
-  "key": "oui ce visage est en colère|.",
-  "text": "Oui, ce visage est en colère !",
-  "say": "Oui, ce visage est en colère !",
-  "pack": "coeur",
-  "words": 6,
-  "fams": [
-   "theatre:reussite"
-  ]
- },
- {
-  "key": "oui ce visage est surpris|.",
-  "text": "Oui, ce visage est surpris !",
-  "say": "Oui, ce visage est surpris !",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:reussite"
-  ]
- },
- {
-  "key": "oui ce visage est triste|.",
-  "text": "Oui, ce visage est triste !",
-  "say": "Oui, ce visage est triste !",
-  "pack": "coeur",
-  "words": 5,
-  "fams": [
-   "theatre:reussite"
-  ]
- },
- {
   "key": "oui kiki est surprise|.",
   "text": "Oui, Kiki est surprise.",
   "say": "Oui, Kiki est surprise.",
@@ -5889,6 +5854,16 @@
   ]
  },
  {
+  "key": "quand on a peur on ouvre grand les yeux on met les mains sur les joues et on tremble|.",
+  "text": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
+  "say": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
+  "pack": "coeur",
+  "words": 19,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
   "key": "quand on casse exprès ce qu'on a fait on se met en colère|.",
   "text": "Quand on casse exprès ce qu'on a fait, on se met en colère.",
   "say": "Quand on casse exprès ce qu'on a fait, on se met en colère.",
@@ -5897,6 +5872,56 @@
   "fams": [
    "theatre:indice",
    "theatre:reussite"
+  ]
+ },
+ {
+  "key": "quand on est content on fait un grand sourire et on lève les bras en l'air|.",
+  "text": "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+  "say": "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+  "pack": "coeur",
+  "words": 16,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on est content on sourit très fort et on lève les bras en l'air|.",
+  "text": "Quand on est content, on sourit très fort, et on lève les bras en l'air !",
+  "say": "Quand on est content, on sourit très fort, et on lève les bras en l'air !",
+  "pack": "coeur",
+  "words": 15,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on est en colère on fronce les sourcils et on met les poings sur les hanches|.",
+  "text": "Quand on est en colère, on fronce les sourcils et on met les poings sur les hanches.",
+  "say": "Quand on est en colère, on fronce les sourcils et on met les poings sur les hanches.",
+  "pack": "coeur",
+  "words": 17,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on est surpris la bouche fait un o et on ouvre grand les bras|.",
+  "text": "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+  "say": "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+  "pack": "coeur",
+  "words": 15,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on est triste on pleure et les bras tombent|.",
+  "text": "Quand on est triste, on pleure, et les bras tombent.",
+  "say": "Quand on est triste, on pleure, et les bras tombent.",
+  "pack": "coeur",
+  "words": 10,
+  "fams": [
+   "theatre:indice"
   ]
  },
  {
@@ -5990,6 +6015,16 @@
   "words": 8,
   "fams": [
    "theatre:erreur"
+  ]
+ },
+ {
+  "key": "regarde il a un petit nuage de pluie au-dessus de la tête|.",
+  "text": "Regarde : il a un petit nuage de pluie au-dessus de la tête.",
+  "say": "Regarde : il a un petit nuage de pluie au-dessus de la tête.",
+  "pack": "coeur",
+  "words": 12,
+  "fams": [
+   "theatre:indice"
   ]
  },
  {
@@ -6422,9 +6457,9 @@
   ]
  },
  {
-  "key": "touche le visage qui a peur|.",
-  "text": "Touche le visage qui a peur.",
-  "say": "Touche le visage qui a peur.",
+  "key": "touche pico quand il a peur|.",
+  "text": "Touche Pico quand il a peur.",
+  "say": "Touche Pico quand il a peur.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -6432,9 +6467,9 @@
   ]
  },
  {
-  "key": "touche le visage qui est content|.",
-  "text": "Touche le visage qui est content.",
-  "say": "Touche le visage qui est content.",
+  "key": "touche pico quand il est content|.",
+  "text": "Touche Pico quand il est content.",
+  "say": "Touche Pico quand il est content.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -6442,9 +6477,9 @@
   ]
  },
  {
-  "key": "touche le visage qui est en colère|.",
-  "text": "Touche le visage qui est en colère.",
-  "say": "Touche le visage qui est en colère.",
+  "key": "touche pico quand il est en colère|.",
+  "text": "Touche Pico quand il est en colère.",
+  "say": "Touche Pico quand il est en colère.",
   "pack": "coeur",
   "words": 7,
   "fams": [
@@ -6452,9 +6487,9 @@
   ]
  },
  {
-  "key": "touche le visage qui est surpris|.",
-  "text": "Touche le visage qui est surpris.",
-  "say": "Touche le visage qui est surpris.",
+  "key": "touche pico quand il est surpris|.",
+  "text": "Touche Pico quand il est surpris.",
+  "say": "Touche Pico quand il est surpris.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -6462,9 +6497,9 @@
   ]
  },
  {
-  "key": "touche le visage qui est triste|.",
-  "text": "Touche le visage qui est triste.",
-  "say": "Touche le visage qui est triste.",
+  "key": "touche pico quand il est triste|.",
+  "text": "Touche Pico quand il est triste.",
+  "say": "Touche Pico quand il est triste.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -6514,69 +6549,9 @@
   ]
  },
  {
-  "key": "un très gros chien aboie fort devant pico|.",
-  "text": "Un très gros chien aboie fort devant Pico.",
-  "say": "Un très gros chien aboie fort devant Pico.",
-  "pack": "coeur",
-  "words": 8,
-  "fams": [
-   "theatre:consigne"
-  ]
- },
- {
-  "key": "un visage content a un grand sourire|.",
-  "text": "Un visage content a un grand sourire.",
-  "say": "Un visage content a un grand sourire.",
-  "pack": "coeur",
-  "words": 7,
-  "fams": [
-   "theatre:indice"
-  ]
- },
- {
-  "key": "un visage en colère a les sourcils froncés et de la fumée lui sort de la tête|.",
-  "text": "Un visage en colère a les sourcils froncés, et de la fumée lui sort de la tête.",
-  "say": "Un visage en colère a les sourcils froncés, et de la fumée lui sort de la tête.",
-  "pack": "coeur",
-  "words": 17,
-  "fams": [
-   "theatre:indice"
-  ]
- },
- {
-  "key": "un visage en colère a les sourcils froncés|.",
-  "text": "Un visage en colère a les sourcils froncés.",
-  "say": "Un visage en colère a les sourcils froncés.",
-  "pack": "coeur",
-  "words": 8,
-  "fams": [
-   "theatre:indice"
-  ]
- },
- {
-  "key": "un visage qui a peur a les yeux grands ouverts et la bouche tremblante|.",
-  "text": "Un visage qui a peur a les yeux grands ouverts et la bouche tremblante.",
-  "say": "Un visage qui a peur a les yeux grands ouverts et la bouche tremblante.",
-  "pack": "coeur",
-  "words": 14,
-  "fams": [
-   "theatre:indice"
-  ]
- },
- {
-  "key": "un visage qui a peur a les yeux grands ouverts la bouche qui tremble et une goutte de sueur|.",
-  "text": "Un visage qui a peur a les yeux grands ouverts, la bouche qui tremble, et une goutte de sueur.",
-  "say": "Un visage qui a peur a les yeux grands ouverts, la bouche qui tremble, et une goutte de sueur.",
-  "pack": "coeur",
-  "words": 19,
-  "fams": [
-   "theatre:indice"
-  ]
- },
- {
-  "key": "un visage surpris a la bouche ronde comme un o|.",
-  "text": "Un visage surpris a la bouche ronde comme un O.",
-  "say": "Un visage surpris a la bouche ronde comme un O.",
+  "key": "un petit nuage de pluie arrive au-dessus de la tête|.",
+  "text": "Un petit nuage de pluie arrive au-dessus de la tête.",
+  "say": "Un petit nuage de pluie arrive au-dessus de la tête.",
   "pack": "coeur",
   "words": 10,
   "fams": [
@@ -6584,13 +6559,13 @@
   ]
  },
  {
-  "key": "un visage triste a la bouche vers le bas et parfois une larme|.",
-  "text": "Un visage triste a la bouche vers le bas, et parfois une larme.",
-  "say": "Un visage triste a la bouche vers le bas, et parfois une larme.",
+  "key": "un très gros chien aboie fort devant pico|.",
+  "text": "Un très gros chien aboie fort devant Pico.",
+  "say": "Un très gros chien aboie fort devant Pico.",
   "pack": "coeur",
-  "words": 13,
+  "words": 8,
   "fams": [
-   "theatre:indice"
+   "theatre:consigne"
   ]
  },
  {

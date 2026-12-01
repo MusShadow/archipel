@@ -54,7 +54,8 @@ describe("visages dessinés", () => {
     const id = (s: string) => /clipPath id="([^"]+)"/.exec(s)![1];
     expect(id(a)).not.toBe(id(b));
   });
-  test("le théâtre de Pico propose des visages dessinés : ceux du personnage de la scène, une émotion chacun", async () => {
+  // (retours de l'essai, lot C : les cartes montrent maintenant le personnage en entier, sa figurine)
+  test("le théâtre de Pico propose des personnages dessinés : ceux de la scène, une émotion chacun", async () => {
     const mod = ACTIVITIES.find((m) => m.id === "theatre")!;
     const { makeRng } = await import("../src/core");
     let vus = 0;
@@ -64,7 +65,7 @@ describe("visages dessinés", () => {
         if (!["visage", "cause", "cachee"].includes(item.kind)) continue;
         for (const c of item.choices) {
           expect(EMOTIONS).toContain(c);
-          expect(item.opts[c].html).toContain(`visages/${item.kind === "visage" ? "pico" : item.who}-${c}`);
+          expect(item.opts[c].html).toContain(`figurines/${item.kind === "visage" ? "pico" : item.who}-${c}`);
         }
         vus++;
       }
