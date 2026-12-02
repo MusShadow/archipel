@@ -27,7 +27,7 @@ const tri = await import("../src/activities/tri");
 const dechets = await import("../src/activities/dechets_art");
 const theatre = await import("../src/activities/theatre");
 const marionnette = await import("../src/design/marionnette");
-const { volcan, voiceLines: lignesVolcan, SEANCE, introPremiere } = volcanMod;
+const { volcan, voiceLines: lignesVolcan, SEANCE } = volcanMod;
 const surDisque = (f: string) => existsSync(join(root, "public", f));
 const index = JSON.parse(readFileSync(join(root, "public/voix", readdirSync(join(root, "public/voix")).find((x) => x.startsWith("index-"))!), "utf8"));
 const aSaVoix = (t: string) => !!planText(t, index);
@@ -80,7 +80,7 @@ describe("le volcan d'Octave, refait : la coupe vivante", () => {
     cv.el.remove();
   });
 
-  withDom("au clavier et avec VoiceOver : les parties, la poche de magma et le soleil se déclenchent comme au toucher", () => {
+  withDom("au clavier et avec VoiceOver : les parties se déclenchent comme au toucher", () => {
     reduire(true);
     const entree = (el: Element) => el.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
     const vue = (stage: HTMLElement, reponses: boolean[]) => ({ stage, rng: makeRng(1), say: async () => {}, answer: (ok: boolean) => { reponses.push(ok); }, hintStep: () => 0 }) as never;
@@ -94,30 +94,6 @@ describe("le volcan d'Octave, refait : la coupe vivante", () => {
     for (const z of zones) expect(z.getAttribute("tabindex")).toBe("0");
     entree(stage.querySelector(`[data-t="${it.target}"]`)!);
     expect(reponses).toEqual([true]);
-    stage.remove();
-    // le magma : la poche est un bouton ; Entrée le fait monter, comme un toucher
-    stage = document.createElement("div"); document.body.appendChild(stage); reponses = [];
-    volcan.render({ ...it, kind: "monte" }, vue(stage, reponses));
-    const poche = stage.querySelector('[data-t="chambre"]')!;
-    expect([poche.getAttribute("role"), poche.getAttribute("tabindex")]).toEqual(["button", "0"]);
-    expect(stage.querySelector(".vv svg")!.getAttribute("role")).toBe("group");
-    const haut = () => Number(stage.querySelector(".vmagma")!.getAttribute("y"));
-    const y0 = haut();
-    entree(poche);
-    expect(haut()).toBeLessThan(y0);
-    stage.remove();
-    // le soleil : Entrée le fait avancer d'un bond ; les pointillés de l'indice ne prennent jamais le doigt
-    stage = document.createElement("div"); document.body.appendChild(stage); reponses = [];
-    const item = { ...it, kind: "refroidir" };
-    volcan.render(item, vue(stage, reponses));
-    volcan.hint!(item, 3, vue(stage, reponses));
-    expect(stage.querySelector(".varrow")!.getAttribute("pointer-events")).toBe("none");
-    const soleil = stage.querySelector(".vv-soleil")!;
-    expect([soleil.getAttribute("role"), soleil.getAttribute("tabindex")]).toEqual(["button", "0"]);
-    const x = () => soleil.closest("[data-p]")!.getAttribute("transform")!;
-    const avant = x();
-    entree(soleil);
-    expect(x()).not.toBe(avant);
     stage.remove();
     reduire(false);
   });
@@ -156,75 +132,14 @@ describe("le volcan d'Octave, refait : la coupe vivante", () => {
       cles.get(level)!.add(it.key);
     }
     const tout = new Set([...cles.values()].flatMap((s) => [...s]));
-    for (const k of ["refroidir", "eruption:couches", "lave:brille", "lave:lente", "metier:bottes", "metier:gants", "metier:marteau",
+    for (const k of ["eruption:couches", "lave:brille", "lave:lente", "metier:bottes", "metier:gants", "metier:marteau",
       "monde:pelee", "monde:vesuve", "monde:sakurajima", "monde:kamtchatka", "monde:misti"]) expect({ k, sort: tout.has(k) }).toEqual({ k, sort: true });
-  });
-
-  withDom("Octave s'habille dans l'ordre, et garde ce qu'il a mis : jamais déshabillé au cours d'une partie", () => {
-    reduire(true);
-    const vus = new Set<string>();
-    let commenceParHabiller = 0, commenceHabille = 0;
-    for (let g = 1; g <= 60; g++) {
-      const ctx = nouveauCtx(100 + g);
-      const habits: string[] = [];
-      for (let n = 0; n < 12; n++) {
-        const it = volcan.generate(5, ctx) as never as { key: string; tenue?: string; prompt: string };
-        const intro = volcan.intro!(it as never, ctx);
-        if (n === 0) {
-          if (it.tenue) {
-            // la partie commence par l'habiller : il attend, sans sa combinaison (rien ne l'habille avant la question)
-            commenceParHabiller++;
-            expect(it.tenue).toBe("nu");
-            expect(intro!.text).toEndWith(volcanMod.HABILLER);
-            const op = (pc: string) => intro!.el.querySelector(`.vintro-scene [data-p="${pc}"]`)!.getAttribute("opacity");
-            expect([op("nu"), op("pret"), op("en-combi")]).toEqual(["1", "0", "0"]);
-          } else {
-            commenceHabille++;
-            expect(intro!.text).toStartWith(volcanMod.ENFILE);
-          }
-        }
-        if (it.tenue) { habits.push(it.tenue); vus.add(it.key); expect(it.prompt).toContain("Octave"); }
-      }
-      // les questions d'habit d'une partie : la combinaison, le casque, le masque, dans l'ordre (ou le masque seul, s'il
-      // a été habillé au début), chacune une seule fois
-      const ordre = habits[0] === "nu" ? ["nu", "combi", "casque"] : ["casque"];
-      expect(habits).toEqual(ordre.slice(0, habits.length));
-    }
-    expect(commenceParHabiller).toBeGreaterThan(0);
-    expect(commenceHabille).toBeGreaterThan(0);
-    expect([...vus].sort()).toEqual(["metier:casque", "metier:combinaison", "metier:masque"]);
-    reduire(false);
-  });
-
-  withDom("au métier, la fête attend qu'Octave ait mis ce qu'on a choisi ; pendant ce temps, les cartes attendent", async () => {
-    reduire(true);
-    const ctx = nouveauCtx(7);
-    let it: any;
-    for (let n = 0; n < 200 && !(it && it.tenue === "nu"); n++) it = volcan.generate(5, nouveauCtx(300 + n));
-    expect(it.tenue).toBe("nu");
-    const stage = document.createElement("div"); document.body.appendChild(stage);
-    const reponses: boolean[] = [];
-    volcan.render(it, { stage, rng: makeRng(1), say: async () => {}, answer: (ok: boolean) => { reponses.push(ok); }, hintStep: () => 0 } as never);
-    // l'hôte s'efface : Octave est dans le panneau
-    expect(stage.querySelector("[data-sans-hote]")).not.toBeNull();
-    (stage.querySelector(`[data-t="${it.target}"]`) as HTMLElement).click();
-    const autre = it.choices.find((c: string) => c !== it.target);
-    (stage.querySelector(`[data-t="${autre}"]`) as HTMLElement).click(); // pendant qu'il s'habille : rien
-    expect(reponses).toEqual([]); // pas encore : il s'habille
-    const op = (pc: string) => stage.querySelector(`.vv-habille [data-p="${pc}"]`)!.getAttribute("opacity");
-    expect([op("nu"), op("combi")]).toEqual(["0", "1"]); // la combinaison est mise
-    await new Promise((r) => setTimeout(r, 400));
-    expect(reponses).toEqual([true]);
-    stage.remove();
-    void ctx;
-    reduire(false);
   });
 
   test("toutes les phrases du volcan ont leur voix, et le début de partie aussi", () => {
     const manque = lignesVolcan().map((x) => x.text).filter((t) => !aSaVoix(t));
     expect(manque).toEqual([]);
     expect(lignesVolcan().map((x) => x.text)).toContain(SEANCE);
-    expect(introPremiere("DECOUV.VOLCAN.ERUPTION", true)).toStartWith("Octave enfile sa combinaison argentée. ");
   });
 });
 
@@ -259,26 +174,6 @@ describe("les marionnettes peintes", () => {
     expect(sc.etat("b").o).toBe(1);
     expect(sc.el.querySelector('[data-p="a"]')!.getAttribute("transform")).toBe("translate(45 5) rotate(90) scale(2) translate(-5 -5)");
     sc.el.remove();
-    reduire(false);
-  });
-
-  withDom("au début de chaque partie du volcan, Octave enfile sa combinaison ; ensuite, seulement les chapitres nouveaux", () => {
-    reduire(true);
-    const ctx = nouveauCtx(3);
-    const it1 = volcan.generate(1, ctx);
-    const intro1 = volcan.intro!(it1, ctx)!;
-    expect(intro1.el.querySelector(".vintro-scene svg")).toBeTruthy();
-    // « Réduire les animations » : Octave est prêt dès le départ, sans montrer d'abord la première image
-    const op1 = (p: string) => intro1.el.querySelector(`.vintro-scene [data-p="${p}"]`)!.getAttribute("opacity");
-    expect([op1("pret"), op1("nu"), op1("en-combi"), op1("casque"), op1("combi")]).toEqual(["1", "0", "0", "0", "0"]);
-    expect(intro1.text).toBe(introPremiere(it1.chap, true)); // Octave enfile sa combinaison, et le premier chapitre se présente
-    expect(intro1.text).toStartWith("Octave enfile sa combinaison argentée. ");
-    expect(intro1.text.split(volcanMod.ENFILE).length).toBe(2); // une seule fois
-    expect(volcan.intro!(volcan.generate(1, ctx), ctx)).toBeNull(); // même chapitre, même partie : rien
-    // une autre partie, chapitre déjà connu : Octave s'habille quand même, et Plume dit « en route pour le volcan »
-    const ctx2 = nouveauCtx(4);
-    (ctx2 as any).profile.skills["DECOUV.VOLCAN.PARTIES"] = { n: 12 };
-    expect(volcan.intro!(volcan.generate(1, ctx2), ctx2)!.text).toBe(SEANCE);
     reduire(false);
   });
 

@@ -9,3 +9,4 @@ __pycache__/
 .DS_Store
 tests/e2e/shots6/
 tests/e2e/shots7/
+tests/e2e/shots8/

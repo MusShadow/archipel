@@ -7,7 +7,7 @@
 // s'émerveille, réfléchit. En continu et en douceur : des bulles dans la poche de magma, de la fumée au cratère, de la
 // vapeur où la lave chaude touche la mer. « Réduire les animations » : rien ne bouge, chaque état est posé d'un coup.
 import { image, srcDe } from "../design/dessins";
-import { etincelles, scene, type Geste, type Scene } from "../design/marionnette";
+import { activable, etincelles, scene, sujet as sujetScene, type Geste, type Scene } from "../design/marionnette";
 import { h } from "../ui";
 
 export const VV = { w: 280, h: 160, k: 3 };
@@ -45,14 +45,7 @@ export function imageVV(nom: string, extra = ""): string {
   const [x, y, l, ht] = im.boite.map((v) => v / VV.k);
   return `<image href="${srcDe(im)}" x="${r1(x)}" y="${r1(y)}" width="${r1(l)}" height="${r1(ht)}" preserveAspectRatio="none"${extra}/>`;
 }
-/** Un petit sujet (bombe, fumée, vapeur, soleil) centré en (x, y), de la taille donnée (unités du repère). */
-function sujet(nom: string, x: number, y: number, taille: number, cls = ""): string {
-  const im = image(nom);
-  if (!im) return "";
-  const [, , bl, bh] = im.boite;
-  const k = taille / Math.max(bl, bh);
-  return `<image${cls ? ` class="${cls}"` : ""} href="${srcDe(im)}" x="${r1(x - (bl * k) / 2)}" y="${r1(y - (bh * k) / 2)}" width="${r1(bl * k)}" height="${r1(bh * k)}" preserveAspectRatio="none"/>`;
-}
+const sujet = sujetScene;
 
 const reduit = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 const lisse = (a: number, b: number, x: number) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -70,20 +63,13 @@ export interface CoupeVivante {
   refroidir: (p: number) => void;
   /** Le soleil du temps qui passe, à la place p (de 0 à 1) le long de sa course. */
   soleil: (p: number) => void;
+  /** Lot D bis : la partie touchée réagit (la poche bouillonne, une lueur monte la cheminée, le cratère fume, une
+   *  goutte de lave descend la coulée, des cendres retombent). */
+  reagir: (partie: string) => void;
   stop: () => void;
 }
 
-/** Un bouton dessiné dans le SVG (une zone, le soleil) : il prend le focus, et Entrée ou Espace le déclenchent comme un
- *  toucher (un « click », que VoiceOver envoie aussi). */
-export function activable(g: Element): void {
-  g.setAttribute("tabindex", "0");
-  g.addEventListener("keydown", (e) => {
-    const k = (e as KeyboardEvent).key;
-    if (k !== "Enter" && k !== " ") return;
-    e.preventDefault();
-    g.dispatchEvent(new MouseEvent("click", { bubbles: true }));
-  });
-}
+export { activable } from "../design/marionnette";
 
 /** La coupe vivante. etat : « calme » (avant l'éruption : le magma attend), « apres » (la lave a coulé, le nuage est
  *  là), « eruption » (comme « calme », l'éruption se jouera). parties : les zones touchables (data-t). soleil : le
@@ -205,13 +191,56 @@ export function coupeVivante(o: { etat: EtatVolcan; parties?: boolean; soleil?: 
     const { x0, x1, haut } = VV_SOLEIL;
     sc.poser("soleil", { x: (x1 - x0) * p, y: -haut * Math.sin(Math.PI * p) });
   };
-  return { el, svg, sc, pose, niveau, eruption, refroidir, soleil, stop: () => { clearTimeout(retour); sc.stop(); } };
+  // Lot D bis : chaque partie touchée réagit, environ une seconde, sous Octave et sous les zones.
+  let nReac = 0;
+  const reagir = (partie: string) => {
+    const g: Geste[] = [], noms: string[] = [];
+    const ajoute = (svgPiece: string, pivot: [number, number], etat: Partial<{ x: number; y: number; s: number; o: number }> = { o: 0 }) => {
+      const nom = `reac-${nReac++}`;
+      sc.ajouter({ nom, svg: svgPiece, pivot, etat }, `octave-${POSES[0]}`);
+      noms.push(nom);
+      return nom;
+    };
+    if (partie === "chambre") {
+      [[124, 1.8], [138, 2.3], [152, 1.6], [166, 2.1], [178, 1.7]].forEach(([x, r], i) => {
+        const n = ajoute(`<circle cx="${x}" cy="${143 - (i % 2) * 4}" r="${r}" fill="#FFE9A8"/>`, [x, 143]);
+        const de = i * 90;
+        g.push({ p: n, de, a: de + 120, vers: { o: 1 } }, { p: n, de, a: de + 760, vers: { y: -15 - (i % 3) * 3, s: 1.3 }, courbe: "sortie" },
+          { p: n, de: de + 560, a: de + 760, vers: { o: 0 } });
+      });
+    } else if (partie === "cheminee") {
+      const n = ajoute(`<ellipse cx="${cx}" cy="${bottom - 4}" rx="${w / 2 - 2}" ry="8" fill="#FFE07A" opacity=".85"/>`, [cx, bottom - 4]);
+      g.push({ p: n, de: 0, a: 140, vers: { o: 1 } }, { p: n, de: 0, a: 900, vers: { y: top - bottom + 12 }, courbe: "doux" }, { p: n, de: 760, a: 900, vers: { o: 0 } });
+    } else if (partie === "cratere") {
+      [-5, 5].forEach((dx, i) => {
+        const n = ajoute(sujet("volcan-vivant/fumee", cx + dx, 30, 15), [cx + dx, 30], { o: 0, s: 0.6 });
+        const de = i * 220;
+        g.push({ p: n, de, a: de + 160, vers: { o: 0.95 } }, { p: n, de, a: de + 900, vers: { y: -22, x: dx * 1.6, s: 1.4 }, courbe: "sortie" },
+          { p: n, de: de + 650, a: de + 900, vers: { o: 0 } });
+      });
+    } else if (partie === "coulee") {
+      const n = ajoute(`<circle cx="166" cy="46" r="4.2" fill="#FFE07A"/><circle cx="166" cy="46" r="2.2" fill="#FFF6C8"/>`, [166, 46]);
+      const etapes: [number, number][] = [[185, 62], [205, 82], [225, 99], [238, 104]];
+      g.push({ p: n, de: 0, a: 120, vers: { o: 1 } });
+      etapes.forEach(([x, y], i) => g.push({ p: n, de: 120 + i * 200, a: 320 + i * 200, vers: { x: x - 166, y: y - 46 }, courbe: "lin" }));
+      g.push({ p: n, de: 860, a: 1000, vers: { o: 0 } });
+    } else if (partie === "cendres") {
+      [[124, 24], [134, 30], [146, 27], [156, 31], [166, 25], [176, 29], [140, 33]].forEach(([x, y], i) => {
+        const n = ajoute(`<circle cx="${x}" cy="${y}" r="1.5" fill="#7D8597"/>`, [x, y]);
+        const de = i * 50;
+        g.push({ p: n, de, a: de + 100, vers: { o: 1 } }, { p: n, de, a: de + 850, vers: { y: 26 + (i % 3) * 4, x: (i % 2 ? 3 : -3) }, courbe: "entree" },
+          { p: n, de: de + 680, a: de + 850, vers: { o: 0 } });
+      });
+    }
+    if (g.length) void sc.jouer(g).then(() => noms.forEach((n) => sc.retirer(n)));
+  };
+  return { el, svg, sc, pose, niveau, eruption, refroidir, soleil, reagir, stop: () => { clearTimeout(retour); sc.stop(); } };
 }
 
 /** Octave qui s'habille (question du métier) : sa partie de la scène, en grand. etat : ce qu'il porte déjà. */
 export type Tenue = "nu" | "combi" | "casque" | "masque";
 export const TENUES: Tenue[] = ["nu", "combi", "casque", "masque"];
-export function octaveHabille(porte: Tenue): { el: HTMLElement; mettre: (t: Tenue) => Promise<void> } {
+export function octaveHabille(porte: Tenue): { el: HTMLElement; mettre: (t: Tenue) => Promise<void>; montrer: (habit: "combi" | "casque") => Promise<void> } {
   const sc = scene([VV.w, VV.h], TENUES.map((t) => ({ nom: t, svg: imageVV(`habille-${t}`), pivot: [38, 104] as [number, number], etat: { o: t === porte ? 1 : 0 } })),
     { cls: "vv-habille-svg", vue: [6, 44, 64, 64], label: "Octave, le volcanologue" });
   const el = h("div", { class: "vv-habille", "data-sans-hote": "" });
@@ -226,6 +255,11 @@ export function octaveHabille(porte: Tenue): { el: HTMLElement; mettre: (t: Tenu
         ...etincelles(sc, 38, t === "combi" ? 88 : t === "casque" ? 62 : 76, 80, 9)];
       actuel = t;
       await sc.jouer(g);
+    },
+    // ce qui le protège brille : des étincelles sur sa combinaison ou sur son casque, et un petit saut
+    montrer: async (habit) => {
+      await sc.jouer([{ p: actuel, de: 120, a: 300, vers: { y: -4 }, courbe: "sortie" }, { p: actuel, de: 300, a: 640, vers: { y: 0 }, courbe: "chute" },
+        ...etincelles(sc, 38, habit === "combi" ? 88 : 60, 60, 10, 5)]);
     },
   };
 }
@@ -267,6 +301,8 @@ export const VOLCAN_VIVANT_CSS = `
 .volc-q .wstep .wart{width:max(64px,calc(var(--u) * 118));height:max(64px,calc(var(--u) * 118))}
 .vtenue{padding:max(6px,calc(var(--u) * 10)) max(14px,calc(var(--u) * 30))}
 .volc-q .choices.attend{pointer-events:none}
+/* lot D bis : les scènes du début et de la fin de la partie */
+.vscene{display:flex;align-items:center;justify-content:center;flex:0 0 auto;max-width:100%}
 /* le grand tri : Basile revient du marché */
 .tintro-scene{width:min(84vw,max(320px,calc(var(--u) * 680)));aspect-ratio:480/210;flex:0 0 auto}
 @media (prefers-reduced-motion: reduce){.vv-bulle,.vv-bouffee{opacity:.7;transform:none}}

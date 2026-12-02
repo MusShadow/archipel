@@ -104,14 +104,26 @@ function feuilles(): string {
 // (une carte de réponse sous le lieu qu'on a touché, par exemple), est jeté pendant 400 ms. Le voile du fondu, lui,
 // est inerte : il laisse passer les appuis.
 const GARDE_APPUI = 400;
+const APPUIS = ["pointerdown", "pointerup", "mousedown", "mouseup", "touchstart", "touchend", "click"];
+// Un appui fait pendant la garde mais traité après (l'appareil, occupé à dessiner le nouvel écran, l'a mis en attente
+// plus longtemps que la garde) est jeté aussi : on regarde l'heure de l'appui, pas l'heure où il est traité.
+let gardeJusqua = 0, gardeEcoute = false;
 function gardeAppui(root: HTMLElement) {
   const g = document.createElement("div");
   g.className = "garde-appui";
   g.setAttribute("aria-hidden", "true");
   const jeter = (e: Event) => { if (e.cancelable) e.preventDefault(); e.stopPropagation(); };
-  for (const t of ["pointerdown", "pointerup", "mousedown", "mouseup", "touchstart", "touchend", "click"]) g.addEventListener(t, jeter, { passive: false });
+  for (const t of APPUIS) g.addEventListener(t, jeter, { passive: false });
   root.appendChild(g);
   setTimeout(() => g.remove(), GARDE_APPUI);
+  gardeJusqua = performance.now() + GARDE_APPUI;
+  if (!gardeEcoute) {
+    gardeEcoute = true;
+    // seulement les vrais appuis (pas ceux du clavier ou de VoiceOver, ni ceux des tests)
+    const enRetard = (e: Event) => { if (e.isTrusted && e.timeStamp > 0 && e.timeStamp < gardeJusqua) { if (e.cancelable) e.preventDefault(); e.stopPropagation(); } };
+    // (le toucher reste « passif » : le défilement n'attend pas ce petit contrôle)
+    for (const t of APPUIS) document.addEventListener(t, enRetard, { capture: true, passive: t.startsWith("touch") });
+  }
 }
 
 function fondu(root: HTMLElement, ancien: HTMLElement) {

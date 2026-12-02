@@ -1,6 +1,9 @@
 // Île des Découvertes — « Le voyage des déchets » : avec Octave, l'enfant suit le camion poubelle et les éboueurs, les
 // héros de tous les jours, jusqu'au bout du voyage de nos déchets.
-// 1. Le camion poubelle : glisser la poubelle jusqu'au camion ; les éboueurs ; rester sur le trottoir.
+// Chaque partie commence dans la rue (lot E) : le camion poubelle arrive, l'enfant glisse la poubelle jusqu'au camion,
+// qui la vide et repart ; et elle finit au centre de tri : le gros bouton démarre le tapis, l'aimant attrape le fer
+// (dechets_scene.ts).
+// 1. Les éboueurs ; rester sur le trottoir ; ce qu'on jette à la poubelle.
 // 2. Où va chaque camion : centre de tri, usine du verre, compost, décharge.
 // 3. Au centre de tri : le tapis roulant (plastique, métal, papier et carton), le gros aimant.
 // 4. Une nouvelle vie : une bouteille devient un pull, une canette un vélo… et le voyage en entier, dans l'ordre.
@@ -9,18 +12,19 @@
 // Les poubelles suivent les réglages du grand tri (couleurs de votre commune). Chaque phrase dite est écrite ici ;
 // voiceLines() les donne toutes, pour la voix naturelle.
 import type { Rng } from "../core";
-import { optionText, type ActivityModule, type Ctx, type Item, type View } from "../host";
+import { optionText, type ActivityModule, type Ctx, type Item, type ScenePartie, type View } from "../host";
 import { emoji } from "../lexique";
 import { sfx, type TriSettings } from "../services";
 import { glow, h, medallion, sleep } from "../ui";
 import { DART, RUE, camionPieces, dartSVG, dechetsStickerSVG, rueSVG } from "./dechets_art";
 import { sortBoard, type SortBoard } from "./glisser";
+import { centreDeTri, lignesSceneTri } from "./dechets_scene";
 import { THING, THINGS, binArt, binsFor, triSettings, type Bin } from "./tri";
 import { TART, tartSVG } from "./tri_art";
 
 const CAMION = "DECOUV.DECHETS.CAMION", ROUTE = "DECOUV.DECHETS.ROUTE", CENTRE = "DECOUV.DECHETS.CENTRE",
   VIE = "DECOUV.DECHETS.VIE", AILLEURS = "DECOUV.DECHETS.AILLEURS", MOINS = "DECOUV.DECHETS.MOINS";
-type Kind = "camion" | "qui" | "rue" | "route" | "tapis" | "aimant" | "vie" | "ordre" | "ailleurs" | "moins";
+type Kind = "camion" | "poubelle" | "qui" | "rue" | "route" | "tapis" | "aimant" | "vie" | "ordre" | "ailleurs" | "moins";
 interface Opt { art: string; label: string }
 export interface DechetsItem extends Item {
   kind: Kind; key: string; chap: string; target: string; choices: string[]; opts: Record<string, Opt>;
@@ -63,6 +67,21 @@ const PEOPLE: Record<string, { label: string; retry: string }> = {
 };
 export const QUI = { prompt: "Qui ramasse nos poubelles avec le camion ?", clue: "Cherche la personne avec un gilet orange, qui brille dans la nuit.",
   why: "Ce sont les éboueurs : leur métier, c'est de ramasser nos poubelles. Merci, les éboueurs !" };
+// Lot E : le camion ouvre chaque partie ; au chapitre 1, cette question le remplace : qu'est-ce qu'on jette à la
+// poubelle ? Un déchet, parmi des objets qu'on garde.
+export const POUBELLE = {
+  prompt: "Octave range la maison. Qu'est-ce qu'on jette à la poubelle ?",
+  clue: "Un déchet, c'est ce qu'on ne peut plus utiliser : un emballage vide, un mouchoir sale…",
+  garde: (nom: string) => `Non ! On garde ${nom} : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.`,
+  why: (id: string) => `${cap(THING[id].nom)} ${THING[id].plur ? "vont" : "va"} à la poubelle : on ne peut plus s'en servir.`,
+};
+// (des emballages vides et un mouchoir sale : pas de restes de cuisine, qui vont au compost chez certains)
+export const A_JETER = ["bouteille", "canette", "yaourt", "conserve", "brique", "mouchoir", "compote", "gateaux", "barquette"];
+export const A_GARDER: Record<string, { label: string; nom: string }> = {
+  "🧸": { label: "Nounours", nom: "le nounours" }, "⚽": { label: "Ballon", nom: "le ballon" }, "📚": { label: "Livres", nom: "les livres" },
+  "🚗": { label: "Petite voiture", nom: "la petite voiture" }, "👟": { label: "Baskets", nom: "les baskets" }, "🪁": { label: "Cerf-volant", nom: "le cerf-volant" },
+  "🧩": { label: "Puzzle", nom: "le puzzle" }, "🥄": { label: "Cuillère", nom: "la cuillère" },
+};
 export const RUE_Q = {
   prompt: "Le camion poubelle passe dans la rue. Que fais-tu ?", clue: "Le camion est grand et lourd : on reste loin de lui.",
   why: "On reste sur le trottoir, et on fait coucou aux éboueurs !",
@@ -254,9 +273,18 @@ function base(o: Partial<DechetsItem> & { kind: Kind; key: string; chap: string;
 }
 const binOpt = (s: TriSettings, id: string): Opt => ({ art: `${BAC}${id}`, label: binOf(s, id).label });
 
-export function camionItem(r: Rng, s: TriSettings): DechetsItem {
-  const b = r.pick(truckBins(s));
+export function camionItem(r: Rng, s: TriSettings, binId?: string): DechetsItem {
+  const b = binId ? binOf(s, binId) : r.pick(truckBins(s));
   return base({ kind: "camion", key: `camion:${b.id}`, chap: CAMION, d: -0.6, bin: b.id, prompt: CAMION_TXT.prompt(b), clue: CAMION_TXT.clue, win: CAMION_TXT.win(b) });
+}
+export function poubelleItem(r: Rng, id = r.pick(A_JETER)): DechetsItem {
+  const garde = r.shuffle(Object.keys(A_GARDER)).slice(0, 2);
+  const choices = r.shuffle([id, ...garde]);
+  const opts: Record<string, Opt> = { [id]: { art: id, label: bare(THING[id].nom) } };
+  for (const g of garde) opts[g] = { art: g, label: A_GARDER[g].label };
+  return base({ kind: "poubelle", key: `poubelle:${id}`, chap: CAMION, d: -0.5, target: id, choices, opts, scene: ["🗑"], labels: [""],
+    prompt: POUBELLE.prompt, clue: POUBELLE.clue, why: POUBELLE.why(id), win: `Oui ! ${POUBELLE.why(id)}`,
+    retry: Object.fromEntries(garde.map((g) => [g, POUBELLE.garde(A_GARDER[g].nom)])) });
 }
 export function quiItem(r: Rng): DechetsItem {
   const choices = r.shuffle(["eboueur", ...r.shuffle(["pompier", "boulanger", "facteur"]).slice(0, 2)]);
@@ -352,7 +380,8 @@ export function moinsItem(r: Rng, q = r.pick(MOINS_Q)): DechetsItem {
 function byLevel(lv: number, r: Rng, s: TriSettings): DechetsItem {
   const x = r.next();
   switch (lv) {
-    case 1: return x < 0.6 ? camionItem(r, s) : x < 0.8 ? quiItem(r) : rueItem(r);
+    // le camion à glisser ouvre chaque partie (lot E) : il n'est plus parmi les exercices
+    case 1: return x < 0.4 ? poubelleItem(r) : x < 0.7 ? quiItem(r) : rueItem(r);
     case 2: return routeItem(r, s);
     case 3: return x < 0.65 ? tapisItem(r) : aimantItem(r);
     case 4: return x < 0.6 ? vieItem(r) : ordreItem(r, s);
@@ -582,6 +611,23 @@ function renderCamion(item: DechetsItem, view: View) {
     };
     window.addEventListener("pointermove", move); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
   });
+  // Au clavier (Entrée) et avec VoiceOver (lot E : la rue ouvre chaque partie) : la poubelle et le camion sont des
+  // boutons. Entrée sur la poubelle la vide dans le camion ; activer la poubelle puis le camion aussi.
+  bin.tabIndex = 0;
+  bin.setAttribute("aria-label", `${b.label} : glisse-le jusqu'au camion`);
+  bin.addEventListener("keydown", (e) => {
+    if ((e.key === "Enter" || e.key === " ") && !busy && !done) { e.preventDefault(); void empty(); }
+  });
+  const camion = h("span", { class: "dcamion-cible", role: "button", tabindex: "0", "aria-label": "Le camion : touche-le pour y vider la poubelle" });
+  Object.assign(camion.style, { left: `${(RUE.lift.x / RUE.w) * 100}%`, top: `${(RUE.lift.y / RUE.h) * 100}%`, width: `${(RUE.lift.w / RUE.w) * 100}%`, height: `${(RUE.lift.h / RUE.h) * 100}%` });
+  camion.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (busy || done) return;
+    if (selected) void empty();
+    else { sfx.tap(); view.say(CAMION_TXT.clue); }
+  });
+  camion.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); camion.click(); } });
+  wrap.appendChild(camion);
   // Toucher la poubelle, puis le camion.
   wrap.addEventListener("click", (e) => {
     if (busy || done || e.timeStamp - lastUp.t < 350 && Math.hypot(e.clientX - lastUp.x, e.clientY - lastUp.y) < 4) return;
@@ -610,6 +656,40 @@ function renderCamion(item: DechetsItem, view: View) {
     },
   };
   (view.stage as any)._rue = ctl;
+}
+
+// ---------- Lot E : le camion, au début de chaque partie ----------
+const TIP_CAMION = "regardez ensemble passer le camion poubelle, depuis le trottoir, et faites coucou aux éboueurs : leur métier nous rend service chaque semaine.";
+/** La scène d'ouverture : le camion poubelle arrive ; l'enfant glisse la poubelle jusqu'au camion, qui la vide et repart
+ *  (la rue du chapitre 1, jouée hors des exercices). Plume aide comme dans l'exercice ; au 4e indice, la poubelle y va
+ *  d'elle-même. */
+export function sceneCamion(ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie {
+  // le bac jaune : son camion part au centre de tri, là où la partie finit
+  const item = camionItem(ctx.rng, triSettings(), "jaune");
+  const el = h("div", { class: "dcamion-scene" });
+  let finir!: () => void;
+  const fin = new Promise<void>((r) => (finir = r));
+  let k = 0, fini = false;
+  const view: View = {
+    stage: el, rng: ctx.rng, say: dire, hintStep: () => k,
+    answer: (ok) => { if (!ok || fini) return; fini = true; void dire(item.win).then(finir); },
+  };
+  renderCamion(item, view);
+  const rue = (el as any)._rue as Rue;
+  return {
+    nom: "dechets-camion", el, astuce: TIP_CAMION, fin,
+    get texte() { return fini ? item.win : item.prompt; },
+    indice: () => {
+      if (fini) return "";
+      k = Math.min(4, k + 1);
+      if (k === 1) return item.prompt;
+      if (k === 2) { rue.show(); return item.clue; }
+      if (k === 3) { rue.hint(); return CAMION_TXT.hint3; }
+      // Plume dit son aide, puis la poubelle part dans le camion (son « merci » vient après, sans la couper)
+      void dire(CAMION_TXT.hint4).then(() => { if (el.isConnected) void rue.help(); });
+      return "";
+    },
+  };
 }
 
 // ---------- Les exercices à choisir ----------
@@ -664,6 +744,9 @@ export const dechets: ActivityModule<DechetsItem> = {
   card: `<span style="display:block;width:1.15em;height:1.15em">${dartSVG("camion")}</span>`,
   pitch: "Le voyage des déchets, pour suivre le camion poubelle et découvrir ce que deviennent nos déchets.",
   startLevel: () => 1,
+  // Lot E : chaque partie commence dans la rue, avec le camion, et finit au centre de tri.
+  ouverture: (ctx, dire) => sceneCamion(ctx, dire),
+  cloture: (ctx, dire) => centreDeTri(ctx.rng, dire),
 
   generate(level, ctx) {
     const r = ctx.rng, s = triSettings();
@@ -736,7 +819,7 @@ export const dechets: ActivityModule<DechetsItem> = {
 
   tip(item) {
     switch (item.chap) {
-      case CAMION: return "regardez ensemble passer le camion poubelle, depuis le trottoir, et faites coucou aux éboueurs : leur métier nous rend service chaque semaine.";
+      case CAMION: return TIP_CAMION;
       case ROUTE: return "beaucoup de centres de tri et d'usines se visitent lors de journées portes ouvertes : renseignez-vous auprès de votre commune.";
       case CENTRE: return "avec un aimant de frigo, testez ensemble : il colle à une boîte de conserve (en acier), pas à une canette en aluminium !";
       case VIE: return "le verre se recycle sans fin ; les bouteilles en plastique, elles, deviennent des fibres pour les pulls polaires ou les peluches.";
@@ -758,6 +841,10 @@ export function voiceLines(): { fam: string; text: string }[] {
   for (const k of ["clue", "hint3", "hint4", "tap", "loin"] as const) add("indice", CAMION_TXT[k]);
   choiceLines(QUI, Object.fromEntries(Object.entries(PEOPLE).filter(([k]) => k !== "eboueur").map(([k, v]) => [k, v.retry])));
   choiceLines(RUE_Q, RUE_Q.retry);
+  add("consigne", POUBELLE.prompt); add("indice", POUBELLE.clue);
+  for (const id of A_JETER) { add("reussite", `Oui ! ${POUBELLE.why(id)}`); add("indice", pickHint4(POUBELLE.why(id))); add("option", optionText(bare(THING[id].nom))); }
+  for (const g of Object.values(A_GARDER)) { add("erreur", POUBELLE.garde(g.nom)); add("option", optionText(g.label)); }
+  for (const t of lignesSceneTri()) add("scene", t);
   for (const p of Object.values(PLACES)) add("erreur", p.cest);
   add("consigne", TAPIS.prompt); add("reussite", TAPIS.win);
   for (const [id, m] of Object.entries(MATIERE)) {

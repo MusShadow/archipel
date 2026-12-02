@@ -1,7 +1,8 @@
 """Test de bout en bout (livraison 3) : île des Découvertes, « le voyage des déchets », les six niveaux.
 Glisser la poubelle jusqu'au camion (au doigt, ou toucher la poubelle puis le camion), le tapis du centre de tri,
 les questions à choisir avec une erreur expliquée et des indices, les réglages des poubelles, gommette ; un niveau en
-portrait.
+portrait. Lot E : le camion ouvre chaque partie (une scène, jouée ici aux deux parties du niveau 1, avec le centre de
+tri qui la termine) ; le détail des scènes est testé dans scenes.py.
 
 Usage : python3 tests/e2e/dechets.py [dist/index.html] [dossier_captures]
 """
@@ -30,7 +31,8 @@ def data(level, tri):
 INIT = """
 (() => {
   if (!localStorage.getItem('archipel2.donnees')) localStorage.setItem('archipel2.donnees', %s);
-  window.__archipelTest = { item: null, mod: null, count: 0, onItem(item, mod) { this.item = item; this.mod = mod; this.count++; } };
+  window.__archipelTest = { item: null, mod: null, count: 0, scene: null, onItem(item, mod) { this.item = item; this.mod = mod; this.count++; },
+    onScene(nom) { this.scene = nom; } };
   const fake = { speaking: false, pending: false, onvoiceschanged: null, getVoices: () => [], cancel() {}, pause() {}, resume() {},
     speak(u) { window.__spoken = (window.__spoken || []).concat(u.text); setTimeout(() => u.onend && u.onend(), 20); } };
   Object.defineProperty(window, 'speechSynthesis', { value: fake, configurable: true });
@@ -102,6 +104,30 @@ def suivre_levee(page, ms=2400):
             shots.add("camion-leve"); shot(page, "camion-leve", 0)
         page.wait_for_timeout(60); t += 60
     return chute
+
+def scene(page):
+    return page.evaluate("() => window.__archipelTest.scene")
+
+def svg_point(page, sel, x, y):
+    return page.evaluate("""([sel, x, y]) => { const s = document.querySelector(sel); const p = s.createSVGPoint(); p.x = x; p.y = y;
+      const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""", [sel, x, y])
+
+def play_tri(page, prefix):
+    """La scène de la fin : le gros bouton démarre le tapis ; l'aimant attrape le fer ; tout finit trié."""
+    page.wait_for_selector(".ct svg")
+    page.wait_for_timeout(300)
+    page.mouse.click(*svg_point(page, ".ct svg", 44, 103))
+    try:
+        page.wait_for_function("() => document.querySelector('.ct')?.dataset.etape === 'aimant'", timeout=9000)
+    except Exception:
+        errors.append(f"{prefix} : le tapis du centre de tri ne s'arrête pas sous l'aimant"); return
+    if "tri-aimant" not in shots:
+        shots.add("tri-aimant"); shot(page, f"{prefix}-tri-aimant", 100)
+    page.mouse.click(*svg_point(page, ".ct svg", 150, 46))
+    try:
+        page.wait_for_function("() => window.__archipelTest.scene === null", timeout=20000)
+    except Exception:
+        errors.append(f"{prefix} : la scène du centre de tri ne finit pas")
 
 def play_camion(page, prefix, it, n, mode):
     if f"camion-{prefix}" not in shots:
@@ -217,7 +243,7 @@ def play_choice(page, prefix, it, n, mistake):
     page.wait_for_timeout(500)
 
 def play_round(page, prefix, mistake_at=1, max_steps=60):
-    n, last = 0, None
+    n, last, joues = 0, None, set()
     for _ in range(max_steps):
         page.wait_for_timeout(150)
         if page.locator(".sticker-big").count() or (page.locator(".mapwrap").count() and page.locator(".stage").count() == 0):
@@ -226,6 +252,21 @@ def play_round(page, prefix, mistake_at=1, max_steps=60):
             if f"intro-{prefix}" not in shots:
                 shots.add(f"intro-{prefix}"); shot(page, f"{prefix}-intro", 150)
             page.click('[aria-label="Continuer"]'); page.wait_for_timeout(250)
+        # lot E : les scènes du début (le camion) et de la fin (le centre de tri)
+        sc = scene(page)
+        if sc and sc not in joues:
+            joues.add(sc)
+            if sc == "dechets-camion":
+                page.wait_for_selector(".drue .dbin")
+                page.wait_for_timeout(1500)  # le camion arrive
+                mode = "court" if mistake_at == 0 else "toucher"
+                kinds["scene-camion"] = kinds.get("scene-camion", 0) + 1
+                play_camion(page, prefix, None, n, mode)
+                page.wait_for_function("() => window.__archipelTest.scene === null", timeout=15000)
+            elif sc == "dechets-tri":
+                kinds["scene-tri"] = kinds.get("scene-tri", 0) + 1
+                play_tri(page, prefix)
+            continue
         it = item(page)
         if it is None or it["_n"] == last or page.locator(".stage").count() == 0:
             continue
@@ -256,6 +297,8 @@ with sync_playwright() as pw:
         ctx.add_init_script(GRAINE % (2026 + 17 * i))
         ctx.add_init_script(INIT % json.dumps(json.dumps(data(level, tri))))
         ctx.add_init_script(f"window.__archipelTest.graine = {4051 + 31 * i};")
+        if level == 1:
+            ctx.add_init_script("window.__archipelTest.scenes = true;")  # lot E : le camion, puis le centre de tri
         page = ctx.new_page()
         page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
         page.on("console", lambda m: errors.append(f"console.{m.type}: {m.text}") if m.type == "error" and "polices/" not in m.text and "ERR_" not in m.text and "manifest" not in m.text and "icon-" not in m.text else None)
@@ -288,7 +331,10 @@ elif max(ecarts) > 2.5:
     errors.append(f"la poubelle se décroche du lève-conteneur pendant la levée (jusqu'à {max(ecarts):.1f} px)")
 if len(options_read) < 3:
     errors.append(f"réponses proposées lues dans trop peu d'exercices : {sorted(options_read)}")
-if len(kinds) < 10:
+for k in ("scene-camion", "scene-tri"):
+    if kinds.get(k, 0) < 2:
+        errors.append(f"scène jouée moins de deux fois : {k} ({kinds.get(k, 0)})")
+if len(kinds) < 12:
     errors.append(f"trop peu de types d'exercices vus : {sorted(kinds)}")
 if gestures != {"glisser", "toucher"}:
     errors.append(f"gestes manquants : {sorted(gestures)}")

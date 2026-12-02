@@ -10,6 +10,7 @@ import type { ActivityModule, Ctx, Item } from "../host";
 import { emoji } from "../lexique";
 import { glow, h, medallion } from "../ui";
 import { ART, artSVG, goutteStickerSVG } from "./goutte_art";
+import { lignesScenesGoutte, sceneNature, sceneVille } from "./goutte_scene";
 
 const CYCLE = "DECOUV.EAU.CYCLE", ETATS = "DECOUV.EAU.ETATS", ROBINET = "DECOUV.EAU.ROBINET",
   EPURATION = "DECOUV.EAU.EPURATION", TOUR = "DECOUV.EAU.TOUR", GESTES = "DECOUV.EAU.GESTES";
@@ -391,6 +392,10 @@ export const goutte: ActivityModule<GoutteItem> = {
     return { ...it!, level };
   },
 
+  // Lot E : au début de chaque partie, l'enfant fait voyager Ploc dans la nature (le soleil, la vapeur, le nuage, la
+  // pluie, la rivière) ; à la fin, dans la ville (la pompe, le château d'eau, le robinet, les égouts, la station).
+  ouverture: (_ctx, dire) => sceneNature(dire),
+  cloture: (_ctx, dire) => sceneVille(dire),
   intro(item, ctx) {
     const seen = introShown.get(ctx) ?? new Set<string>();
     introShown.set(ctx, seen);
@@ -496,6 +501,7 @@ export function voiceLines(): { fam: string; text: string }[] {
   const out: { fam: string; text: string }[] = [];
   const add = (fam: string, text: string) => out.push({ fam: `goutte:${fam}`, text });
   for (const x of Object.values(INTROS)) add("intro", x.text);
+  for (const t of lignesScenesGoutte()) add("scene", t); // lot E : les scènes du début et de la fin de la partie
   for (const e of QUIZ) { add("consigne", e.prompt); add("indice", e.clue); add("indice", `C'est celle qui brille. ${e.why}`); add("reussite", `Oui ! ${e.why}`); }
   for (const e of EDGES) { add("reussite", `Oui ! ${e.why}`); add("indice", `C'est celle qui brille. ${e.why}`); }
   for (const s of Object.keys(STEPS) as StepId[]) {

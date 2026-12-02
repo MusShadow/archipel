@@ -1,14 +1,14 @@
 // Île des Découvertes — « Le volcan d'Octave » : Octave enfile sa combinaison argentée ; avec lui, l'enfant devient
-// apprenti volcanologue. Retours de l'essai (lot D) : la coupe vivante (volcan_scene.ts), Octave qui s'habille sous les
-// yeux de l'enfant au début de chaque partie (une marionnette peinte), Octave qui réagit dans la scène, et plus de
-// questions.
+// apprenti volcanologue. Retours de l'essai (lots D et D bis) : la coupe vivante (volcan_scene.ts) qu'on fait vivre à
+// chaque partie : au début, Octave enfile sa combinaison (une marionnette peinte), puis l'enfant réveille le volcan en
+// faisant monter le magma jusqu'au cratère (la fontaine de lave, les coulées, le nuage, les bombes) ; à la fin, il fait
+// passer le temps (le soleil traverse le ciel) : la lave refroidit et devient pierre, l'île grandit, les plantes
+// reviennent. Entre les deux, les questions ; Octave réagit dans la scène, et chaque partie touchée réagit.
 // 1. Dans le volcan : on touche les parties du volcan coupé en deux (poche de magma, cheminée, cratère, lave, cendres).
-// 2. L'éruption : faire monter le magma jusqu'au cratère (au doigt) : la fontaine de lave, les coulées, le nuage, les
-//    bombes ; « et ensuite ? », l'étape qui manque, les couches du volcan.
-// 3. La lave : faire passer les jours (le soleil traverse le ciel) : la lave refroidit et devient pierre, l'île grandit,
-//    les plantes reviennent ; très chaude, elle coule et brille ; lente comme du miel ; la pierre ponce ; le sable noir.
+// 2. L'éruption : « et ensuite ? », l'étape qui manque, les couches du volcan.
+// 3. La lave : très chaude, elle coule et brille ; lente comme du miel ; elle devient pierre ; la pierre ponce ; le sable noir.
 // 4. Volcans rouges, volcans gris ; endormis ou réveillés.
-// 5. Le métier de volcanologue : Octave s'habille (combinaison, casque, masque), puis bottes, gants, marteau ;
+// 5. Le métier de volcanologue : ce qui protège Octave (combinaison, casque), son masque, puis bottes, gants, marteau ;
 //    surveiller (sismomètre, thermomètre, drone), prévenir (on s'éloigne avec les adultes).
 // 6. Les volcans du monde, avec les drapeaux de leurs pays ; le geyser.
 // Chaque phrase dite est écrite ici ; voiceLines() les donne toutes, pour la voix naturelle.
@@ -25,13 +25,16 @@ import { VV_CHEMINEE, VV_POCHE, VV_SOLEIL, activable, coupeVivante, octaveHabill
 
 const PARTIES = "DECOUV.VOLCAN.PARTIES", ERUPTION = "DECOUV.VOLCAN.ERUPTION", LAVE = "DECOUV.VOLCAN.LAVE",
   TYPES = "DECOUV.VOLCAN.TYPES", METIER = "DECOUV.VOLCAN.METIER", MONDE = "DECOUV.VOLCAN.MONDE";
-type Kind = "partie" | "monte" | "suite" | "ordre" | "eruption" | "refroidir" | "lave" | "type" | "metier" | "monde";
+type Kind = "partie" | "suite" | "ordre" | "eruption" | "lave" | "type" | "metier" | "monde";
 interface Opt { art: string; label: string; flag?: boolean }
 export interface VolcanItem extends Item {
   kind: Kind; key: string; chap: string; target: string; choices: string[]; opts: Record<string, Opt>;
   scene: string[]; seq?: string[]; miss?: number; clue: string; why: string; win: string; retry: Record<string, string>;
-  /** Lot D, métier : ce que porte Octave avant la question ; la bonne réponse l'habille un peu plus. */
-  tenue?: Tenue;
+  /** Métier : la pièce de la tenue d'Octave dont parle la question (lot D bis : il est habillé dès le début de la partie ;
+   *  la bonne réponse fait briller sa combinaison ou son casque, ou lui fait mettre son masque). */
+  habit?: Habit;
+  /** Ce qu'il porte quand la question arrive (posé par intro(), d'après la partie). */
+  porte?: Tenue;
 }
 
 // Image : un dessin maison (VART) ou un emoji du système.
@@ -117,7 +120,8 @@ const ORDRE_PROMPT = "Il manque une étape dans l'éruption. Laquelle ?";
 const ordreClue = (a: StepId, b: StepId) => `Avant, il y a ${STEPS[a].nom}. Après, il y a ${STEPS[b].nom}.`;
 
 // Lot D : les couches du volcan (chapitre de l'éruption).
-interface Q { id: string; scene?: string; d: number; prompt: string; clue: string; why: string; target: string; opts: Record<string, Opt>; retry: Record<string, string>; tenue?: Tenue }
+type Habit = "combi" | "casque" | "masque";
+interface Q { id: string; scene?: string; d: number; prompt: string; clue: string; why: string; target: string; opts: Record<string, Opt>; retry: Record<string, string>; habit?: Habit }
 export const COUCHES_Q: Q = {
   id: "couches", scene: "couches", d: 0.6, prompt: "Regarde ce volcan coupé : il est fait de couches, comme un gâteau. D'où viennent ces couches ?",
   clue: "Après chaque éruption, la lave refroidie reste sur le volcan.", why: "Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !", target: "lave",
@@ -206,18 +210,19 @@ export const AUVERGNE = {
 
 // ---------- 5. Le métier de volcanologue ----------
 export const METIER_Q: Q[] = [
-  // Lot D : Octave s'habille sous les yeux de l'enfant (tenue : ce qu'il porte avant la question).
-  { id: "combinaison", d: 0, tenue: "nu", prompt: "Octave va s'approcher de la lave. Quel habit le protège de la chaleur ?",
+  // Lot D bis : Octave a mis sa combinaison et son casque au début de la partie ; on dit à quoi ils servent, et on lui
+  // fait mettre son masque.
+  { id: "combinaison", d: 0, habit: "combi", prompt: "Octave s'approche de la lave. Qu'est-ce qui le protège de la chaleur ?",
     clue: "Il faut un habit brillant, qui renvoie la chaleur comme un miroir.", why: "La combinaison argentée renvoie la chaleur, comme un miroir renvoie la lumière.", target: "argent",
     opts: { argent: { art: "combinaison", label: "La combinaison argentée" }, maillot: { art: "🩱", label: "Le maillot de bain" }, short: { art: "🩳", label: "Le short" } },
     retry: { maillot: "Avec un maillot de bain, il aurait bien trop chaud ! Cherche un habit brillant.",
       short: "Un short ne protège pas de la chaleur de la lave. Cherche un habit brillant." } },
-  { id: "casque", d: -0.4, tenue: "combi", prompt: "Des petites pierres peuvent tomber du ciel. Que met Octave sur sa tête ?",
+  { id: "casque", d: -0.4, habit: "casque", prompt: "Des petites pierres peuvent tomber du ciel. Qu'est-ce qui protège la tête d'Octave ?",
     clue: "Il faut quelque chose de très solide sur la tête.", why: "Un casque bien solide protège sa tête des pierres qui tombent.", target: "casque",
     opts: { casque: { art: "⛑️", label: "Un casque" }, casquette: { art: "🧢", label: "Une casquette" }, couronne: { art: "👑", label: "Une couronne" } },
     retry: { casquette: "Une casquette protège du soleil, pas des pierres ! Cherche quelque chose de très solide.",
       couronne: "Une couronne, c'est joli, mais ça ne protège pas la tête !" } },
-  { id: "masque", d: 0.3, tenue: "casque", prompt: "Le volcan souffle des gaz qui piquent le nez et la gorge. Que met Octave sur son visage ?",
+  { id: "masque", d: 0.3, habit: "masque", prompt: "Le volcan souffle des gaz qui piquent le nez et la gorge. Que met Octave sur son visage ?",
     clue: "Il faut un masque qui nettoie l'air qu'on respire.", why: "Le masque à gaz nettoie l'air : il peut respirer sans tousser.", target: "masque",
     opts: { masque: { art: "masque", label: "Un masque à gaz" }, lunettes: { art: "🕶️", label: "Des lunettes de soleil" }, carnaval: { art: "🎭", label: "Un masque de carnaval" } },
     retry: { lunettes: "Les lunettes de soleil protègent les yeux, pas le nez ni la gorge.",
@@ -311,18 +316,12 @@ export const INTROS: Record<string, { text: string; art: string }> = {
   [MONDE]: { art: "fuji", text: "Il y a des volcans partout dans le monde : au Japon, en Italie, en France… Partons les voir, avec les drapeaux de leurs pays !" },
 };
 const introShown = new WeakMap<Ctx, Set<string>>();
-const habille = new WeakSet<Ctx>();
-// La tenue d'Octave pendant la partie : ce qu'il porte, après la dernière question montrée. Les questions d'habit
-// viennent dans l'ordre (la combinaison, le casque, puis le masque) et ce qu'il a mis, il le garde ; la présentation de
-// la partie l'habille (combinaison et casque), sauf quand la partie commence par l'habiller.
+// La tenue d'Octave pendant la partie : la scène du début l'habille (combinaison et casque) ; la question du masque le
+// lui fait mettre, et il le garde jusqu'à la fin de la partie.
 const tenuePartie = new WeakMap<Ctx, Tenue>();
 export const ENFILE = "Octave enfile sa combinaison argentée.";
+/** Ce que dit Plume au début de chaque partie, pendant qu'Octave s'habille (avant que l'enfant réveille le volcan). */
 export const SEANCE = `${ENFILE} En route pour le volcan !`;
-export const HABILLER = "Octave part au volcan : aide-le à s'habiller !";
-/** Ce que dit Plume au début de la partie : le chapitre s'il est nouveau, sinon « en route pour le volcan ». */
-export const introPremiere = (chap: string, nouveau: boolean) => (!nouveau ? SEANCE : `${ENFILE} ${INTROS[chap].text}`);
-/** La partie commence par habiller Octave (la question de la combinaison) : il attend, sans elle, à côté du portemanteau. */
-export const introHabiller = (nouveau: boolean) => (nouveau ? `${INTROS[METIER].text} ${HABILLER}` : HABILLER);
 
 // ---------- Fabriques d'exercices ----------
 const base = (kind: Kind, key: string, chap: string, d: number, form: Item["form"], guess: number) =>
@@ -334,15 +333,6 @@ function makePartie(r: Rng): VolcanItem {
   return { ...base("partie", `partie:${target}:${PARTS[target].asks.indexOf(ask)}`, PARTIES, ask.d, "image", 1 / 5), target, choices: [...COUPE_PARTS],
     opts: Object.fromEntries(COUPE_PARTS.map((k) => [k, { art: "", label: PART_LABEL[k] }])), scene: ["coupe"], prompt: ask.p, clue: PARTS[target].clue,
     why: PARTS[target].why, win: `Oui ! ${PARTS[target].why}`, retry: Object.fromEntries(COUPE_PARTS.filter((k) => k !== target).map((k) => [k, PART_RETRY(k)])) };
-}
-
-function makeMonte(): VolcanItem {
-  return { ...base("monte", "monte", ERUPTION, -0.2, "manipulation", 0.5), target: "cratere", choices: [], opts: {}, scene: ["coupe"],
-    prompt: MONTE.prompt, clue: MONTE.clue, why: MONTE.why, win: `Bravo ! ${MONTE.why}`, retry: {} };
-}
-function makeRefroidir(): VolcanItem {
-  return { ...base("refroidir", "refroidir", LAVE, 0, "manipulation", 0.5), target: "soleil", choices: [], opts: {}, scene: ["coupe"],
-    prompt: REFROIDIR.prompt, clue: REFROIDIR.clue, why: REFROIDIR.why, win: `Bravo ! ${REFROIDIR.why}`, retry: {} };
 }
 
 function makeSuite(r: Rng, edge: Edge, easy: boolean): VolcanItem {
@@ -382,7 +372,7 @@ function fromQ(kind: Kind, chap: string, q: Q, r: Rng): VolcanItem {
   const choices = r.shuffle(Object.keys(q.opts));
   return { ...base(kind, `${kind}:${q.id}`, chap, q.d, "image", 1 / choices.length), target: q.target, choices, opts: q.opts,
     scene: q.scene ? [q.scene] : [], prompt: q.prompt, clue: q.clue, why: q.why, win: `Oui ! ${q.why}`, retry: q.retry,
-    ...(q.tenue ? { tenue: q.tenue } : {}) };
+    ...(q.habit ? { habit: q.habit } : {}) };
 }
 
 function makeType(r: Rng): VolcanItem {
@@ -415,8 +405,9 @@ function makeMonde(r: Rng): VolcanItem {
 function byLevel(lv: number, r: Rng): VolcanItem {
   const x = r.next();
   if (lv <= 1) return makePartie(r);
-  if (lv === 2) return x < 0.3 ? makeMonte() : x < 0.66 ? makeSuite(r, r.pick(EDGES.filter((e) => e.q)), true) : x < 0.88 ? makeOrdre(r) : fromQ("eruption", ERUPTION, COUCHES_Q, r);
-  if (lv === 3) return x < 0.3 ? makeRefroidir() : fromQ("lave", LAVE, r.pick(LAVE_Q), r);
+  // lot D bis : le magma qui monte et la lave qui refroidit sont les scènes du début et de la fin de chaque partie
+  if (lv === 2) return x < 0.45 ? makeSuite(r, r.pick(EDGES.filter((e) => e.q)), true) : x < 0.8 ? makeOrdre(r) : fromQ("eruption", ERUPTION, COUCHES_Q, r);
+  if (lv === 3) return fromQ("lave", LAVE, r.pick(LAVE_Q), r);
   if (lv === 4) return x < 0.5 ? makeType(r) : x < 0.85 ? makeSommeil(r) : makeAuvergne(r);
   if (lv === 5) return fromQ("metier", METIER, r.pick(METIER_Q), r);
   return x < 0.8 ? makeMonde(r) : fromQ("monde", MONDE, GEYSER_Q, r);
@@ -429,6 +420,7 @@ function renderCoupe(item: VolcanItem, view: View) {
   cv.svg.querySelectorAll<SVGGElement>("[data-t]").forEach((g) => {
     g.addEventListener("click", () => {
       const t = g.getAttribute("data-t")!;
+      cv.reagir(t); // la partie touchée réagit, bonne réponse ou non
       const ok = t === item.target;
       if (ok) cv.pose("waouh", true); else cv.pose("pense", false, 1500);
       view.answer(ok, g, ok ? undefined : item.retry[t] ?? "Regarde bien, et écoute encore.");
@@ -459,8 +451,9 @@ function doigt(cv: CoupeVivante, x: number, y: number) {
 // ---------- Faire monter le magma : glisser le doigt de la poche jusqu'au cratère (ou toucher la poche) ----------
 // Lot D : le volcan gronde de plus en plus, Octave s'étonne ; au cratère, l'éruption : la fontaine, les coulées, le
 // nuage, les bombes de lave ; Octave s'émerveille.
-interface Monte { help: () => void; arrow: () => void }
-function renderMonte(view: View) {
+// Lot D bis : c'est la scène du début de chaque partie (l'enfant réveille le volcan), plus une question parmi d'autres.
+interface Eveil { cv: CoupeVivante; indice: (k: number) => string }
+function eveilVolcan(fini: () => void): Eveil {
   const cv = coupeVivante({ etat: "calme", interactif: true, label: "Un volcan coupé en deux : le magma attend dans sa poche" });
   cv.el.classList.add("vmonte");
   // la zone de la poche (pour l'indice, le toucher, le clavier et VoiceOver) : le reste du volcan ne se touche pas ici
@@ -468,7 +461,6 @@ function renderMonte(view: View) {
     + `<rect class="hit" x="104" y="122" width="92" height="34" rx="14" fill="none"/></g>`);
   const poche = cv.svg.querySelector<SVGGElement>('[data-t="chambre"]')!;
   activable(poche);
-  view.stage.appendChild(cv.el);
   const finger = doigt(cv, VV_CHEMINEE.x - 2, 128);
   finger.classList.add("vf-monte");
   const svg = cv.svg;
@@ -525,36 +517,42 @@ function renderMonte(view: View) {
     sfx.rumble(0.5);
     setTimeout(() => sfx.bang(), 250);
     setTimeout(() => { if (svg.isConnected) cv.pose("waouh", true); }, 700);
-    // la fête attend la fin de l'éruption : l'enfant voit tout (la fontaine, les coulées, le nuage, les bombes)
-    void Promise.all([fin, sleep(1100)]).then(() => { if (view.stage.isConnected) view.answer(true, cv.el); });
+    // la suite attend la fin de l'éruption : l'enfant voit tout (la fontaine, les coulées, le nuage, les bombes)
+    void Promise.all([fin, sleep(1100)]).then(() => { if (svg.isConnected) fini(); });
   }
-  const ctl: Monte = {
-    help: () => {
-      if (done) return;
-      if (mouvementReduit() || typeof requestAnimationFrame !== "function") { setLevel(0.8); return; }
+  // l'aide de Plume : la poche qui brille, la flèche, puis le magma qui monte (et, s'il le faut, jusqu'au bout)
+  const aider = () => {
+    if (done) return;
+    if (mouvementReduit() || typeof requestAnimationFrame !== "function") { setLevel(0.8); }
+    else {
       const from = level, t0 = performance.now();
       const step = (t: number) => { const k = Math.min(1, (t - t0) / 900); setLevel(from + (0.8 - from) * k); if (k < 1 && !done && svg.isConnected) requestAnimationFrame(step); };
       requestAnimationFrame(step);
-    },
-    arrow: () => {
-      if (svg.querySelector(".varrow")) return;
-      svg.insertAdjacentHTML("beforeend", `<g class="varrow" pointer-events="none"><path d="M${cx} 130 V52" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>`
-        + `<path d="M${cx - 8} 60 L${cx} 49 L${cx + 8} 60" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>`);
-    },
+    }
+    setTimeout(() => { if (!done && svg.isConnected) setLevel(1); }, 3200); // il n'y arrive pas : le volcan se réveille quand même
   };
-  (view.stage as any)._monte = ctl;
-  (view.stage as any)._vv = cv;
+  const fleche = () => {
+    if (svg.querySelector(".varrow")) return;
+    svg.insertAdjacentHTML("beforeend", `<g class="varrow" pointer-events="none"><path d="M${cx} 130 V52" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>`
+      + `<path d="M${cx - 8} 60 L${cx} 49 L${cx + 8} 60" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+  };
+  const indice = (k: number) => {
+    if (k <= 1) return MONTE.prompt;
+    if (k === 2) { cv.el.classList.add("hinted"); return MONTE.clue; }
+    if (k === 3) { fleche(); cv.pose("montre", false, 1800); return MONTE.hint3; }
+    aider(); return MONTE.hint4;
+  };
+  return { cv, indice };
 }
 
 // ---------- Faire passer le temps : la lave refroidit ----------
 // Lot D : le soleil traverse le ciel (on le glisse, ou on le touche : il avance d'un bond) ; la lave fonce et devient
 // de la pierre noire, l'île grandit dans la mer, puis les plantes reviennent. Octave regarde, puis se réjouit.
-interface Temps { help: () => void; arc: () => void }
-function renderRefroidir(view: View) {
+// Lot D bis : c'est la scène de la fin de chaque partie.
+function refroidirVolcan(quandFini: () => void): Eveil {
   const cv = coupeVivante({ etat: "apres", soleil: true, label: "Le volcan, et le soleil dans le ciel" });
   cv.sc.poser("nuage", { o: 0 });
   cv.sc.poser("vapeur", { o: 1 });
-  view.stage.appendChild(cv.el);
   const svg = cv.svg;
   const { x0, x1 } = VV_SOLEIL;
   let p = 0, done = false, track = false, moved = false, px0 = 0, py0 = 0, demi = false;
@@ -605,21 +603,24 @@ function renderRefroidir(view: View) {
     done = true;
     svg.querySelector(".varrow")?.remove();
     setTimeout(() => { if (svg.isConnected) cv.pose("waouh", true); }, 200);
-    setTimeout(() => { if (view.stage.isConnected) view.answer(true, cv.el); }, 700);
+    setTimeout(() => { if (svg.isConnected) quandFini(); }, 700);
   }
-  const ctl: Temps = {
-    help: () => { if (!done) avance(1, 2200); },
-    arc: () => {
-      if (svg.querySelector(".varrow")) return;
-      const pts = Array.from({ length: 9 }, (_, i) => { const t = i / 8; return `${(x0 + (x1 - x0) * t).toFixed(1)} ${(VV_SOLEIL.y - VV_SOLEIL.haut * Math.sin(Math.PI * t)).toFixed(1)}`; });
-      // les pointillés ne prennent pas le doigt : le soleil, dessous, se glisse toujours
-      svg.insertAdjacentHTML("beforeend", `<g class="varrow" pointer-events="none"><path d="M${pts.join(" L")}" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="4 5" stroke-linecap="round"/></g>`);
-      const f = doigt(cv, x0 + 2, VV_SOLEIL.y + 6);
-      f.classList.add("vf-soleil");
-    },
+  const arc = () => {
+    if (svg.querySelector(".varrow")) return;
+    const pts = Array.from({ length: 9 }, (_, i) => { const t = i / 8; return `${(x0 + (x1 - x0) * t).toFixed(1)} ${(VV_SOLEIL.y - VV_SOLEIL.haut * Math.sin(Math.PI * t)).toFixed(1)}`; });
+    // les pointillés ne prennent pas le doigt : le soleil, dessous, se glisse toujours
+    svg.insertAdjacentHTML("beforeend", `<g class="varrow" pointer-events="none"><path d="M${pts.join(" L")}" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="4 5" stroke-linecap="round"/></g>`);
+    const f = doigt(cv, x0 + 2, VV_SOLEIL.y + 6);
+    f.classList.add("vf-soleil");
   };
-  (view.stage as any)._temps = ctl;
-  (view.stage as any)._vv = cv;
+  const indice = (k: number) => {
+    if (k <= 1) return REFROIDIR.prompt;
+    if (k === 2) return REFROIDIR.clue;
+    if (k === 3) { arc(); return REFROIDIR.hint3; }
+    if (!done) avance(1, 2200);
+    return REFROIDIR.hint4;
+  };
+  return { cv, indice };
 }
 
 // ---------- Octave enfile sa combinaison (la marionnette du début de partie) ----------
@@ -665,7 +666,6 @@ function marionnetteHabille(joue = true): HTMLElement {
 }
 
 const recent: string[] = [];
-const SUIVANTE: Record<Tenue, Tenue> = { nu: "combi", combi: "casque", casque: "masque", masque: "masque" };
 
 export const volcan: ActivityModule<VolcanItem> = {
   id: "volcan", title: "Le volcan d'Octave", domain: "decouvertes", island: "decouvertes", host: "octave", hoteImages: "octave-volcan",
@@ -684,13 +684,8 @@ export const volcan: ActivityModule<VolcanItem> = {
       it = byLevel(lv, r);
       if (!recent.includes(it.key)) break;
     }
-    // Une question d'habit : celle qui vient dans l'ordre, d'après ce qu'Octave porte déjà ; tout est mis : une autre
-    // question du métier. (La partie commence-t-elle ? La présentation ne l'a pas encore habillé : la combinaison.)
-    if (it!.tenue) {
-      const porte: Tenue = tenuePartie.get(ctx) ?? "nu";
-      const q = METIER_Q.find((x) => x.tenue === porte) ?? r.pick(METIER_Q.filter((x) => !x.tenue));
-      it = fromQ("metier", METIER, q, r);
-    }
+    // Le masque déjà mis dans cette partie : une autre question du métier.
+    if (it!.habit === "masque" && tenuePartie.get(ctx) === "masque") it = fromQ("metier", METIER, r.pick(METIER_Q.filter((x) => x.habit !== "masque")), r);
     recent.push(it!.key); if (recent.length > 4) recent.shift();
     return { ...it!, level };
   },
@@ -700,32 +695,63 @@ export const volcan: ActivityModule<VolcanItem> = {
     introShown.set(ctx, seen);
     const nouveau = !seen.has(item.chap) && (ctx.profile.skills[item.chap]?.n ?? 0) < 6;
     if (nouveau) seen.add(item.chap);
-    const premiere = !habille.has(ctx);
-    habille.add(ctx);
-    // ce qu'Octave porte avant cette question (la présentation de la partie l'habille), puis après
-    const porte: Tenue = item.tenue ?? (premiere ? "casque" : tenuePartie.get(ctx) ?? "casque");
-    tenuePartie.set(ctx, item.tenue ? SUIVANTE[item.tenue] : porte);
-    if (!premiere && !nouveau) return null;
+    // ce qu'Octave porte quand la question arrive (habillé par la scène du début), puis après la question
+    const porte: Tenue = tenuePartie.get(ctx) ?? "casque";
+    item.porte = porte;
+    tenuePartie.set(ctx, item.habit === "masque" ? "masque" : porte);
+    if (!nouveau) return null;
+    // un chapitre nouveau : Octave, dans ce qu'il porte, et le dessin du chapitre
     const x = INTROS[item.chap];
-    // la partie commence par l'habiller : il attend, sans sa combinaison, à côté du portemanteau
-    if (premiere && item.tenue === "nu") {
-      return { text: introHabiller(nouveau), el: h("div", { class: "panel wpanel wintro vintro" }, marionnetteHabille(false)) };
-    }
-    // au début de la partie : Octave enfile sa combinaison (et le dessin du chapitre, s'il est nouveau)
-    if (premiere) {
-      const el = h("div", { class: "panel wpanel wintro vintro" }, marionnetteHabille(),
-        ...(nouveau ? [h("span", { html: pic(x.art, "big") })] : []));
-      return { text: introPremiere(item.chap, nouveau), el };
-    }
-    // un chapitre nouveau en cours de partie : Octave, dans ce qu'il porte, et le dessin du chapitre
     const el = h("div", { class: "panel wpanel wintro vintro" }, octaveHabille(porte).el, h("span", { html: pic(x.art, "big") }));
     return { text: x.text, el };
   },
 
+  // Lot D bis : au début de chaque partie, Octave enfile sa combinaison, puis l'enfant réveille le volcan ; à la fin, il
+  // fait passer le temps, et la lave refroidit.
+  ouverture(ctx, dire) {
+    tenuePartie.set(ctx, "casque");
+    const boite = h("div", { class: "vscene" }, h("div", { class: "panel wpanel wintro vintro" }, marionnetteHabille()));
+    let finir!: () => void;
+    const fin = new Promise<void>((r) => (finir = r));
+    let ev: Eveil | null = null, reveille = false;
+    const coupe = () => {
+      if (ev || !boite.isConnected) return;
+      ev = eveilVolcan(() => { reveille = true; void dire(`Bravo ! ${MONTE.why}`).then(finir); });
+      boite.replaceChildren(ev.cv.el);
+      void dire(MONTE.prompt);
+    };
+    // la marionnette se joue (3,4 s ; tout de suite avec « Réduire les animations »), puis la coupe du volcan
+    setTimeout(coupe, mouvementReduit() ? 2600 : 4000);
+    return {
+      nom: "volcan-eveil", el: boite, fin, astuce: "le magma est de la roche fondue ; quand il monte jusqu'au cratère, c'est l'éruption. Faites-le monter ensemble, du bout du doigt.",
+      get texte() { return reveille ? `Bravo ! ${MONTE.why}` : ev ? MONTE.prompt : SEANCE; },
+      indice: (k: number) => {
+        if (!ev) { coupe(); return MONTE.prompt; }
+        if (reveille) return "";
+        // le 4e indice : Plume dit son aide, puis le magma monte (son « bravo » vient après, sans la couper)
+        if (k >= 4) { const e = ev; void dire(MONTE.hint4).then(() => { if (boite.isConnected) e.indice(4); }); return ""; }
+        return ev.indice(k);
+      },
+    };
+  },
+  cloture(_ctx, dire) {
+    let finir!: () => void;
+    const fin = new Promise<void>((r) => (finir = r));
+    let refroidi = false;
+    const rf = refroidirVolcan(() => { refroidi = true; void dire(`Bravo ! ${REFROIDIR.why}`).then(finir); });
+    const el = h("div", { class: "vscene" }, rf.cv.el);
+    return { nom: "volcan-refroidir", el, fin,
+      get texte() { return refroidi ? `Bravo ! ${REFROIDIR.why}` : REFROIDIR.prompt; },
+      indice: (k: number) => {
+        if (refroidi) return "";
+        if (k >= 4) { void dire(REFROIDIR.hint4).then(() => { if (el.isConnected) rf.indice(4); }); return ""; }
+        return rf.indice(k);
+      },
+      astuce: "faites fondre un carré de chocolat, puis laissez-le refroidir : liquide quand il est chaud, dur en refroidissant, comme la lave." };
+  },
+
   render(item, view) {
     if (item.kind === "partie") { renderCoupe(item, view); return; }
-    if (item.kind === "monte") { renderMonte(view); return; }
-    if (item.kind === "refroidir") { renderRefroidir(view); return; }
     // les questions : en grand (volc-q), dans le même cadre que les autres activités
     const st = h("div", { class: "volc-q" });
     view.stage.appendChild(st);
@@ -749,9 +775,9 @@ export const volcan: ActivityModule<VolcanItem> = {
     } else if (item.kind === "monde" && item.opts[item.target]?.flag) {
       st.appendChild(h("div", { class: "panel wpanel" },
         h("div", { class: "wstep plain" }, h("span", { html: pic(item.scene[0], "big") }), h("span", { class: "wlab" }, item.scene[1]))));
-    } else if (item.tenue) {
-      // Octave s'habille : la bonne réponse le fait porter ce qu'on a choisi
-      tenue = octaveHabille(item.tenue);
+    } else if (item.habit) {
+      // Octave, habillé : la bonne réponse fait briller ce qui le protège, ou lui fait mettre son masque
+      tenue = octaveHabille(item.porte ?? "casque");
       st.appendChild(h("div", { class: "panel wpanel vtenue" }, tenue.el));
     } else if (item.scene.length) {
       st.appendChild(h("div", { class: "panel wpanel" }, h("span", { html: pic(item.scene[0], "big") })));
@@ -769,11 +795,12 @@ export const volcan: ActivityModule<VolcanItem> = {
           slot.classList.remove("wq"); slot.classList.add("pop"); slot.innerHTML = VART[o.art] ? vartSVG(o.art) : emoji(o.art);
           const lab = slot.parentElement?.querySelector(".wlab"); if (lab && item.kind === "ordre") lab.textContent = o.label;
         }
-        if (ok && tenue && item.tenue) {
-          // la fête attend qu'Octave ait mis ce qu'on a choisi (les cartes attendent aussi)
+        if (ok && tenue && item.habit) {
+          // la fête attend qu'Octave ait mis son masque, ou que sa combinaison ou son casque ait brillé (les cartes
+          // attendent aussi)
           row.classList.add("attend");
           b.classList.add("right");
-          await tenue.mettre(SUIVANTE[item.tenue]);
+          await (item.habit === "masque" ? tenue.mettre("masque") : tenue.montrer(item.habit));
           await sleep(300);
           if (!view.stage.isConnected) return;
         }
@@ -787,19 +814,6 @@ export const volcan: ActivityModule<VolcanItem> = {
   hint(item, step, view) {
     if (step === 1) return item.prompt;
     const vv = (view.stage as any)._vv as CoupeVivante | undefined;
-    if (item.kind === "refroidir") {
-      const t = (view.stage as any)._temps as Temps | undefined;
-      if (step === 2) return item.clue;
-      if (step === 3) { t?.arc(); return REFROIDIR.hint3; }
-      t?.help(); return REFROIDIR.hint4;
-    }
-    if (item.kind === "monte") {
-      const m = (view.stage as any)._monte as Monte | undefined;
-      const wrap = view.stage.querySelector(".vmonte");
-      if (step === 2) { wrap?.classList.add("hinted"); return item.clue; }
-      if (step === 3) { m?.arrow(); vv?.pose("montre", false, 1800); return MONTE.hint3; }
-      m?.help(); return MONTE.hint4;
-    }
     if (step === 2) return item.clue;
     if (item.kind === "partie") {
       const g = view.stage.querySelector(`[data-t="${item.target}"]`);
@@ -832,9 +846,9 @@ export const volcan: ActivityModule<VolcanItem> = {
   tip(item) {
     switch (item.kind) {
       case "partie": return "dessinez ensemble un volcan coupé en deux, et nommez chaque partie : poche de magma, cheminée, cratère, lave, cendres.";
-      case "monte": case "suite": case "ordre": return "secouez doucement une bouteille d'eau gazeuse fermée, puis ouvrez-la au-dessus de l'évier : le gaz pousse le liquide vers le haut, comme le magma.";
+      case "suite": case "ordre": return "secouez doucement une bouteille d'eau gazeuse fermée, puis ouvrez-la au-dessus de l'évier : le gaz pousse le liquide vers le haut, comme le magma.";
       case "eruption": return "empilez des couches de pâte à modeler de couleurs différentes, puis coupez la pile en deux : on voit les couches, comme dans un volcan.";
-      case "refroidir": case "lave": return "faites fondre un carré de chocolat, puis laissez-le refroidir : liquide quand il est chaud, dur en refroidissant, comme la lave.";
+      case "lave": return "faites fondre un carré de chocolat, puis laissez-le refroidir : liquide quand il est chaud, dur en refroidissant, comme la lave.";
       case "type": return "le parc Vulcania, en Auvergne, fait découvrir les volcans aux enfants ; la chaîne des Puys se visite à pied.";
       case "metier": return "cherchez ensemble des photos de volcanologues en combinaison argentée : c'est un vrai métier !";
       default: return "sur une carte ou un globe, cherchez ensemble le Japon, l'Italie, Hawaï et l'île de La Réunion.";
@@ -847,10 +861,8 @@ export function voiceLines(): { fam: string; text: string }[] {
   const out: { fam: string; text: string }[] = [];
   const add = (fam: string, text: string) => out.push({ fam: `volcan:${fam}`, text });
   for (const x of Object.values(INTROS)) add("intro", x.text);
-  // lot D : le début de chaque partie (Octave enfile sa combinaison), avec ou sans le chapitre nouveau
-  for (const chap of Object.keys(INTROS)) for (const nouveau of [true, false]) add("intro", introPremiere(chap, nouveau));
-  // … ou qui commence par l'habiller (la question de la combinaison)
-  for (const nouveau of [true, false]) add("intro", introHabiller(nouveau));
+  // lot D bis : la scène du début de chaque partie (Octave enfile sa combinaison, puis l'enfant réveille le volcan)
+  add("intro", SEANCE);
   for (const k of COUPE_PARTS) {
     const p = PARTS[k];
     for (const a of p.asks) add("consigne", a.p);

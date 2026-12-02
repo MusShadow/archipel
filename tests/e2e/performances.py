@@ -1,5 +1,6 @@
 """Performances du décor vivant (livraison 4), mesurées sur chaque île, en paysage (iPad 11 pouces), et pendant les deux
-mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave.
+mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave, et
+(lot E) la pluie de la goutte et le tapis du centre de tri.
 - Chaque animation du décor ne touche que transform et opacity : le navigateur les confie au compositeur, sans
   recalculer la page à chaque image (vérifié animation par animation).
 - Images par seconde et intervalle entre deux images (95e centile, le plus long), pendant 6 s, décor vivant puis animations
@@ -88,45 +89,76 @@ def vol(b):
     return ile, m
 
 def eruption(b):
-    """Le volcan d'Octave, niveau 2 : on répond juste jusqu'à « fais monter le magma », puis on mesure pendant l'éruption."""
+    """Le volcan d'Octave : chaque partie commence par l'éruption (lot D bis, une scène). Octave enfile sa combinaison,
+    puis l'enfant pousse le magma : on mesure pendant qu'il monte et que le volcan entre en éruption."""
     data = json.loads(json.dumps(DATA))
     data["profiles"][0]["stairs"] = {"volcan": {"level": 2, "up": 0, "down": 0}}
     ctx, page = ouvrir(b, data, graine=2043)
+    page.evaluate("() => { window.__archipelTest.scenes = true; }")
     page.click('[data-isl="decouvertes"] .ile-zone', force=True)
     page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
-    page.click('[data-act="volcan"]'); page.wait_for_timeout(500)
-    m, dernier = None, None
-    for _ in range(40):
-        page.wait_for_timeout(200)
-        if page.locator('[aria-label="Continuer"]').count():
-            page.click('[aria-label="Continuer"]'); page.wait_for_timeout(300); continue
-        it = page.evaluate("() => window.__archipelTest.item")
-        if not it or json.dumps(it, sort_keys=True) == dernier or not page.locator(".stage").count():
-            continue
-        if it["kind"] == "monte" and page.locator(".vv.vmonte").count():
-            x, y = page.evaluate("""() => { const s = document.querySelector('.vv svg'); const p = s.createSVGPoint(); p.x = 150; p.y = 140;
-              const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""")
-            page.evaluate(LANCER, 2600)
-            for _ in range(10):
-                page.mouse.click(x, y); page.wait_for_timeout(60)
-                if page.locator(".veruption").count(): break
-            vu = page.locator(".veruption").count() > 0
-            m = page.evaluate("() => window.__mesure")
-            if not vu: echecs.append("éruption : le magma n'est pas arrivé au cratère")
-            break
-        if it["kind"] in ("partie", "monte") and not page.locator(".vv").count():
-            continue
-        if it["kind"] == "refroidir" or it["kind"] != "partie" and not page.locator(".stage [data-t]").count():
-            continue
-        dernier = json.dumps(it, sort_keys=True)
-        if it["kind"] == "partie":
-            bb = page.locator(f'.vv [data-t="{it["target"]}"] .hit').first.bounding_box()
-            page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2)
-        else:
-            page.click(f'.stage [data-t="{it["target"]}"]')
-        page.wait_for_timeout(500)
+    page.click('[data-act="volcan"]')
+    m = None
+    try:
+        page.wait_for_selector(".scene-partie .vv [data-t=chambre]", timeout=9000)
+    except Exception:
+        echecs.append("éruption : la coupe du volcan n'arrive pas au début de la partie")
+    else:
+        page.wait_for_timeout(300)
+        x, y = page.evaluate("""() => { const s = document.querySelector('.vv svg'); const p = s.createSVGPoint(); p.x = 150; p.y = 140;
+          const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""")
+        page.evaluate(LANCER, 2600)
+        for _ in range(10):
+            page.mouse.click(x, y); page.wait_for_timeout(60)
+            if page.locator(".veruption").count(): break
+        vu = page.locator(".veruption").count() > 0
+        page.wait_for_timeout(2700)
+        m = page.evaluate("() => window.__mesure")
+        if not vu: echecs.append("éruption : le magma n'est pas arrivé au cratère")
     ctx.close()
-    if m is None: echecs.append("éruption : aucun exercice « fais monter le magma » rencontré")
+    if m is None and not echecs: echecs.append("éruption : pas de mesure")
+    return m
+
+def scene_lot_e(b, act, nom):
+    """Lot E : les scènes les plus chargées (la pluie de la goutte, le tapis du centre de tri) ; on y arrive au doigt
+    (une partie raccourcie à un exercice), puis on mesure pendant qu'elles bougent."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {act: {"level": 1, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data, graine=2051)
+    page.evaluate("() => { Object.assign(window.__archipelTest, { scenes: true, exercices: 1, scene: null, onScene(n) { this.scene = n; } }); }")
+    page.click('[data-isl="decouvertes"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click(f'[data-act="{act}"]')
+    pt = lambda x, y: page.evaluate("""([x, y]) => { const s = document.querySelector('.sl svg'); const p = s.createSVGPoint(); p.x = x; p.y = y;
+      const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""", [x, y])
+    m = None
+    try:
+        if act == "goutte":
+            page.wait_for_function("() => window.__archipelTest.scene === 'goutte-nature'", timeout=9000); page.wait_for_timeout(500)
+            for _ in range(4):   # le soleil monte d'un quart du ciel à chaque toucher : on le suit
+                bb = page.locator(".gv-soleil .hit").bounding_box()
+                page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2); page.wait_for_timeout(700)
+            page.wait_for_selector(".gv-nuage:not([aria-disabled])", timeout=9000)
+            page.evaluate(LANCER, 2600)
+            page.mouse.click(*pt(92, 25))     # il pleut, Ploc descend la montagne
+        else:
+            page.wait_for_function("() => window.__archipelTest.scene === 'dechets-camion'", timeout=9000)
+            for _ in range(4):
+                page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(200)
+            page.wait_for_function("() => window.__archipelTest.scene === null", timeout=15000)
+            for _ in range(40):
+                page.wait_for_timeout(250)
+                if page.evaluate("() => window.__archipelTest.scene"): break
+                if page.locator('[aria-label="Continuer"]').count(): page.click('[aria-label="Continuer"]'); continue
+                it = page.evaluate("() => window.__archipelTest.item")
+                if it and page.locator(f'.stage [data-t="{it["target"]}"]').count(): page.click(f'.stage [data-t="{it["target"]}"]'); page.wait_for_timeout(600)
+            page.wait_for_selector(".ct svg", timeout=9000); page.wait_for_timeout(500)
+            page.evaluate(LANCER, 2600)
+            page.mouse.click(*pt(44, 103))    # le tapis démarre, les déchets sortent du tas
+        m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
     return m
 
 echecs, lignes = [], []
@@ -170,6 +202,12 @@ with sync_playwright() as pw:
         print(f"éruption du volcan     : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
         juger("éruption du volcan", m)
         lignes.append({"eruption": True, **m})
+    for act, nom in (("goutte", "pluie de la goutte"), ("dechets", "tapis du centre de tri")):
+        m = scene_lot_e(b, act, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"scene": act, **m})
     b.close()
 if len(sys.argv) > 1:
     Path(sys.argv[1]).write_text(json.dumps(lignes, ensure_ascii=False, indent=1) + "\n")

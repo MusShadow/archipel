@@ -208,6 +208,35 @@ export function scene(cadre: [number, number], pieces: Piece[], o: { cls?: strin
   return sc;
 }
 
+const r1 = (n: number) => Math.round(n * 10) / 10;
+/** Une image de l'atelier posée à sa place dans une scène dont le cadre de rendu est k fois plus grand que le repère
+ *  (les coupes du lot D et du lot E : k = 3). extra : des attributs en plus (un masque…). */
+export function calque(nom: string, k: number, extra = ""): string {
+  const im = image(nom);
+  if (!im) return "";
+  const [x, y, l, ht] = im.boite.map((v) => v / k);
+  return `<image href="${srcDe(im)}" x="${r1(x)}" y="${r1(y)}" width="${r1(l)}" height="${r1(ht)}" preserveAspectRatio="none"${extra}/>`;
+}
+/** Un petit sujet de l'atelier (bombe, fumée, vapeur, soleil, Ploc…) centré en (x, y), de la taille donnée (unités). */
+export function sujet(nom: string, x: number, y: number, taille: number, cls = ""): string {
+  const im = image(nom);
+  if (!im) return "";
+  const [, , bl, bh] = im.boite;
+  const k = taille / Math.max(bl, bh);
+  return `<image${cls ? ` class="${cls}"` : ""} href="${srcDe(im)}" x="${r1(x - (bl * k) / 2)}" y="${r1(y - (bh * k) / 2)}" width="${r1(bl * k)}" height="${r1(bh * k)}" preserveAspectRatio="none"/>`;
+}
+/** Un bouton dessiné dans le SVG (une zone, le soleil, le nuage) : il prend le focus, et Entrée ou Espace le déclenchent
+ *  comme un toucher (un « click », que VoiceOver envoie aussi). */
+export function activable(g: Element): void {
+  g.setAttribute("tabindex", "0");
+  g.addEventListener("keydown", (e) => {
+    const k = (e as KeyboardEvent).key;
+    if (k !== "Enter" && k !== " ") return;
+    e.preventDefault();
+    g.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+  });
+}
+
 /** Lance les gestes d'une scène qui vient d'être créée, une fois posée sur l'écran (ms plus tard) ; avec « Réduire les
  *  animations », tout de suite : la scène montre sa dernière image dès le départ, sans montrer la première. */
 export function lancer(sc: Scene, gestes: Geste[], ms = 120): void {

@@ -44,6 +44,23 @@ export interface ActivityModule<I extends Item = Item> {
   // Activité accessible à cet enfant ? (par exemple : lire des phrases demande de connaître assez de sons)
   available?(p: Profile): boolean;
   lockedReason?: string;
+  // Lot D bis : une scène à faire vivre au début de chaque partie (le volcan qu'on réveille, la goutte qui s'envole, le
+  // camion qui vide la poubelle…) et une à la fin. Ce n'est pas une question : rien n'est noté ; Plume aide comme pour
+  // une question. dire : Plume parle pendant la scène.
+  ouverture?(ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie | null;
+  cloture?(ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie | null;
+}
+export interface ScenePartie {
+  /** son nom (pour les tests : data-scene) */
+  nom: string;
+  el: HTMLElement;
+  /** ce que dit Plume en arrivant : la consigne de la scène (le bouton de l'oreille la redit) */
+  texte: string;
+  astuce?: string;
+  /** la scène a été jouée jusqu'au bout */
+  fin: Promise<void>;
+  /** l'aide de Plume, de 1 à 4, comme pour une question (au 4e, la scène se joue d'elle-même) */
+  indice(etape: number): string | void;
 }
 export const isAvailable = (mod: ActivityModule<any>, p: Profile) => !mod.available || mod.available(p);
 
@@ -134,10 +151,12 @@ export const optionsInPrompt = (opts: SpokenOption[], prompt: string) => opts.le
 
 export type ExitReason = "done" | "early" | "calm";
 export function activityScreen(mod: ActivityModule<any>, onExit: (summary: RoundSummary | null, reason: ExitReason) => void, opts: RoundOptions = {}): { el: HTMLElement; cleanup: () => void } {
-  const total = opts.items ?? mod.items;
+  // Les tests de bout en bout peuvent raccourcir une partie (__archipelTest.exercices) sans couper ses scènes.
+  const essai = (globalThis as { __archipelTest?: { graine?: number; exercices?: number } }).__archipelTest;
+  const total = opts.items ?? essai?.exercices ?? mod.items;
   const p = app.profile!;
   // Graine du hasard des exercices ; les tests de bout en bout peuvent la fixer pour rejouer une séance à l'identique.
-  const graine = (globalThis as { __archipelTest?: { graine?: number } }).__archipelTest?.graine;
+  const graine = essai?.graine;
   const rng = makeRng((graine ?? (Date.now() ^ Math.floor(Math.random() * 1e9))) >>> 0);
   const ctx: Ctx = { profile: p, rng, known: knownSet(p.knownK), now: Date.now() };
   let stair = p.stairs[mod.id] ?? { level: mod.startLevel(p), up: 0, down: 0 };
@@ -167,7 +186,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     h("div", { class: "top" },
       boutonRond({ icone: "map", etiquette: "Retour à la carte", onclick: () => askExit() }),
       dotsHost,
-      boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => { if (current) sayPrompt(); } })),
+      boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => { if (scene) void speech.say(scene.texte); else if (current) sayPrompt(); } })),
     stage,
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
@@ -187,9 +206,38 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     app.save();
   }
 
+  // Lot D bis : les scènes du début et de la fin de la partie. Pas pendant le grand départ (une partie courte pour situer
+  // l'enfant) ; dans les tests de bout en bout, seulement s'ils le demandent (__archipelTest.scenes).
+  let scene: ScenePartie | null = null, indicesScene = 0, clos = false;
+  async function jouerScene(faire?: (ctx: Ctx, dire: (t: string) => Promise<void>) => ScenePartie | null) {
+    const test = (globalThis as { __archipelTest?: { scenes?: boolean; onScene?: (nom: string | null) => void } }).__archipelTest;
+    if (!faire || opts.fast || opts.items || (test && !test.scenes)) return;
+    // une scène en panne ne bloque pas la partie : on passe aux exercices (ou à la fin)
+    let sc: ScenePartie | null = null;
+    try { sc = faire.call(mod, ctx, (t) => speech.say(t)); } catch (e) { console.error(e); return; }
+    if (!sc || !alive) return;
+    scene = sc; indicesScene = 0;
+    dotsHost.replaceChildren(dots(total, index));
+    hote?.expr("content");
+    tipText.innerHTML = sc.astuce ? `<b>Astuce parent</b> : ${sc.astuce}` : "";
+    stage.replaceChildren(h("div", { class: "scene-partie", "data-scene": sc.nom }, sc.el));
+    unSeulHote();
+    test?.onScene?.(sc.nom);
+    void speech.say(sc.texte);
+    try { await sc.fin; } catch (e) { console.error(e); }
+    scene = null;
+    test?.onScene?.(null);
+    if (alive) await sleep(450);
+  }
+  async function finir() {
+    // la scène de la fin, après au moins un exercice (pas si le temps de la séance s'est écoulé pendant l'ouverture)
+    if (!clos) { clos = true; if (summary.items > 0) await jouerScene(mod.cloture); }
+    if (alive) finish();
+  }
+
   async function next() {
     if (!alive) return;
-    if (index >= total || (!opts.fast && app.timeUp())) return finish();
+    if (index >= total || (!opts.fast && app.timeUp())) return finir();
     dotsHost.replaceChildren(dots(total, index));
     const item = freshItem(mod, stair.level, ctx, seen, 80, debutSeance);
     retenir();
@@ -306,7 +354,15 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   }
 
   function giveHint(target?: number) {
-    if (!alive || !current || locked) return;
+    if (!alive) return;
+    if (scene) {
+      indicesScene = Math.min(4, target ?? indicesScene + 1);
+      const t = scene.indice(indicesScene);
+      hote?.expr("pensif", false, 2600);
+      if (t) void speech.say(t);
+      return;
+    }
+    if (!current || locked) return;
     stopReading();
     hints = Math.min(4, target ?? hints + 1);
     const text = mod.hint(current, hints, view);
@@ -331,7 +387,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       h("div", { class: "sheet" },
         h("p", { class: "title", style: "font-size:28px;margin:0" }, "Revenir à la carte ?"),
         h("div", { class: "row" },
-          h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); finish(true); } }, "Oui"),
+          // pendant la scène de la fin, les exercices sont faits : la partie compte comme finie (la gommette arrive)
+          h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); finish(!clos); } }, "Oui"),
           h("button", { type: "button", class: "bigbtn alt", onclick: () => ov.remove() }, "Non, je reste"))));
     screen.appendChild(ov);
     speech.say("Tu veux revenir à la carte ?");
@@ -351,7 +408,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     onExit(s, why);
   }
 
-  queueMicrotask(next);
+  queueMicrotask(() => { void jouerScene(mod.ouverture).then(() => { if (alive) void next(); }); });
   return { el: screen, cleanup: () => { alive = false; hote?.fin(); } };
 }
 
@@ -439,6 +496,7 @@ export const CADRE_CSS = `
 @keyframes hote-cligne{0%,96.9%{opacity:0}97%,99.4%{opacity:1}99.5%,100%{opacity:0}}
 .hote[data-hote=mona]{--hote-ratio:1.3}.hote[data-hote=kiki]{--hote-ratio:1.2}.hote[data-hote=octave],.hote[data-hote=octave-volcan],.hote[data-hote=pico]{--hote-ratio:0.87}.hote[data-hote=bip]{--hote-ratio:0.83}
 .hote{transition:opacity var(--duree-moyen) var(--courbe-douce)}.hote.efface{opacity:0}
+.scene-partie{display:contents}
 .sheet-perso{width:max(110px,calc(var(--u) * 150));aspect-ratio:245/234}
 .sheet-perso img{width:100%;height:100%;object-fit:contain}
 .a-rond,.a-pastille,.a-carte,.a-bulle{transition:transform var(--duree-moyen) var(--courbe-rebond),box-shadow var(--duree-appui) var(--courbe-douce)}

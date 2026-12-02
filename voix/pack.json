@@ -10349,6 +10349,12 @@
 "per": 0.0,
 "spelling": null
 },
+"à l'usine on rend l'eau bonne à boire puis ploc monte dans le château d'eau|.": {
+"h": "5f76b69d95e7c119",
+"say": "À l'usine, on rend l'eau bonne à boire; puis Ploc monte dans le château d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "à la maison on l'ouvre et l'eau coule|.": {
 "h": "36750fe292e50eb4",
 "say": "À la maison, on l'ouvre, et l'eau coule !",
@@ -10382,6 +10388,18 @@
 "aide basile à trier ses déchets glisse chacun dans la bonne poubelle|.": {
 "h": "e9ee99f6d514431d",
 "say": "Aide Basile à trier ses déchets, glisse chacun dans la bonne poubelle !",
+"per": 0.0,
+"spelling": null
+},
+"appuie dessus|.": {
+"h": "0b7072fa7ca435be",
+"say": "Appuie dessu.",
+"per": 0.0,
+"spelling": null
+},
+"appuie sur le gros bouton vert le tapis roulant démarre|.": {
+"h": "dff2e1d168eff3fd",
+"say": "Appuie sur le gros bouton vert, le tapis roulant démarre !",
 "per": 0.0,
 "spelling": null
 },
@@ -10574,6 +10592,12 @@
 "attention|.": {
 "h": "fde2c0f3feb0617c",
 "say": "Attention !",
+"per": 0.0,
+"spelling": null
+},
+"au bout le papier et le carton tombent dans leur caisse et un souffle d'air pousse le plastique dans la sienne|.": {
+"h": "3a73cae580387516",
+"say": "Au bout, le papier et le carton tombe dans leur caisse, et un souffle d'air pousse le plastique dans la sienne.",
 "per": 0.0,
 "spelling": null
 },
@@ -10871,6 +10895,12 @@
 "per": 0.0,
 "spelling": null
 },
+"barquette de fraises|.": {
+"h": "c7332327757f41b2",
+"say": "Barquette de fraises.",
+"per": 0.0,
+"spelling": null
+},
 "basile a fait la cuisine|.": {
 "h": "3e2cc2d4a47b9b9f",
 "say": "Basile a fait la cuisine.",
@@ -10899,6 +10929,12 @@
 "h": "155e476ec7b3a302",
 "say": "Basile va au marché.",
 "per": 0.0,
+"spelling": null
+},
+"baskets|.": {
+"h": "15a097d7ae01749e",
+"say": "Baskets.",
+"per": 0.1,
 "spelling": null
 },
 "beaucoup de ces déchets vont à la décharge on les entasse puis on les recouvre de terre|.": {
@@ -11003,6 +11039,12 @@
 "per": 0.0,
 "spelling": null
 },
+"brique de lait|.": {
+"h": "904df09bccb2a0fa",
+"say": "Brique de lait.",
+"per": 0.0,
+"spelling": null
+},
 "briques de lait|.": {
 "h": "d64d8d83e224373e",
 "say": "Briques de lait.",
@@ -11090,6 +11132,12 @@
 "c'est le drapeau du pérou rouge blanc rouge en bandes verticales|.": {
 "h": "90ed75cc3ff3c33c",
 "say": "C'est le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le grand tour de l'eau|.": {
+"h": "8dd31974e0abb7cb",
+"say": "C'est le grand tour de l'eau !",
 "per": 0.0,
 "spelling": null
 },
@@ -11429,6 +11477,12 @@
 "per": 0.0,
 "spelling": null
 },
+"canette|.": {
+"h": "19da725656641872",
+"say": "Canette.",
+"per": 0.0,
+"spelling": null
+},
 "canettes|.": {
 "h": "405e296c62e0c3f4",
 "say": "Canettes.",
@@ -11570,6 +11624,12 @@
 "centre de tri|.": {
 "h": "f891a69caf3161ef",
 "say": "Centre de tri.",
+"per": 0.0,
+"spelling": null
+},
+"cerf-volant|.": {
+"h": "da893c0a762e3866",
+"say": "Cerf-volant.",
 "per": 0.0,
 "spelling": null
 },
@@ -11837,6 +11897,12 @@
 "per": 0.0,
 "spelling": null
 },
+"clac|.": {
+"h": "0fa3bdada208a91e",
+"say": "Clac !",
+"per": 0.0,
+"spelling": null
+},
 "comme plume|.": {
 "h": "689d40f7ff821873",
 "say": "Comme Plume !",
@@ -11877,6 +11943,12 @@
 "h": "ffaf969bf77e82a6",
 "say": "Courir derrière.",
 "per": 0.0,
+"spelling": null
+},
+"cuillère|.": {
+"h": "5c22dc8ae7ab17b9",
+"say": "Cuillère.",
+"per": 0.2,
 "spelling": null
 },
 "d'abord la glace fond et devient de l'eau|.": {
@@ -12497,6 +12569,12 @@
 "per": 0.0,
 "spelling": null
 },
+"fais monter le soleil glisse-le vers le haut du ciel|.": {
+"h": "b96603d50b0e0da9",
+"say": "Fais monter le soleil : glisse-le vers le haut du ciel !",
+"per": 0.0,
+"spelling": null
+},
 "fais passer le temps glisse le soleil dans le ciel et regarde la lave|.": {
 "h": "80f0de24f202f7f6",
 "say": "Fais passer le temps, glisse le soleil dans le ciel, et regarde la lave.",
@@ -12560,6 +12638,12 @@
 "glisse le bac vert jusqu'au camion|.": {
 "h": "13651a532438e055",
 "say": "Glisse le bac vert jusqu'au camion.",
+"per": 0.0,
+"spelling": null
+},
+"gourde de compote|.": {
+"h": "72d411060ac3bcec",
+"say": "Gourde de compote.",
 "per": 0.0,
 "spelling": null
 },
@@ -12767,6 +12851,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il les lâche dans la caisse du métal|.": {
+"h": "f252d1d5993ff455",
+"say": "Il les lâche dans la caisse du métal.",
+"per": 0.0,
+"spelling": null
+},
 "il manque des étapes à toi de les retrouver|.": {
 "h": "b5c96cfa1133bfad",
 "say": "Il manque des étapes, à toi de les retrouver !",
@@ -12782,6 +12872,18 @@
 "il manque une étape dans le voyage de ploc|.": {
 "h": "4571abb766b95732",
 "say": "Il manque une étape dans le voyage de Ploc.",
+"per": 0.0,
+"spelling": null
+},
+"il part dans les égouts jusqu'à la station d'épuration qui nettoie l'eau|.": {
+"h": "d28aa3f30f3db966",
+"say": "Il part dans les égouts, jusqu'à la station d'épuration, qui nettoie l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"il pleut|.": {
+"h": "b4748457b5991fb3",
+"say": "Il pleut !",
 "per": 0.0,
 "spelling": null
 },
@@ -12854,6 +12956,42 @@
 "je t'aide hop dans le camion|.": {
 "h": "4df8d2978928930c",
 "say": "Je t'aide : hop, dans le camion !",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide j'appuie sur le bouton pour toi|.": {
+"h": "65ce8d7542bafaa1",
+"say": "Je t'aide : j'appuie sur le bouton pour toi.",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide je touche l'aimant pour toi|.": {
+"h": "3a01598fed62afb9",
+"say": "Je t'aide : je touche l'aimant pour toi.",
+"per": 0.05,
+"spelling": null
+},
+"je t'aide je touche le nuage pour toi|.": {
+"h": "07d06149c9dd5e73",
+"say": "Je t'aide : je touche le nuage pour toi.",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide la pompe se met en marche|.": {
+"h": "9b739987d3a35b5f",
+"say": "Je t'aide : la pompe se met en marche !",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide le robinet s'ouvre|.": {
+"h": "369b54638fe3914c",
+"say": "Je t'aide : le robinet s'ouvre !",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide le soleil monte|.": {
+"h": "3b5f8d5d7fc9697a",
+"say": "Je t'aide : le soleil monte…",
 "per": 0.0,
 "spelling": null
 },
@@ -13253,10 +13391,22 @@
 "per": 0.0,
 "spelling": null
 },
+"l'aimant attrape la boîte de conserve et le couvercle ils sont en fer|.": {
+"h": "eb55aa2d841b53f6",
+"say": "L'aimant attrape la boîte de conserve et le couvercle : ils sont en fer.",
+"per": 0.0,
+"spelling": null
+},
 "l'aimant est en métal lourd pour sa taille il coule|.": {
 "h": "17b4763087084ceb",
 "say": "L'aimant est en métal, lourd pour sa taille : il coule.",
 "per": 0.0,
+"spelling": null
+},
+"l'aimant rouge pend au-dessus du tapis au milieu|.": {
+"h": "2f5723f06234b4e6",
+"say": "L'aimant rouge pend au-dessu du tapis, au milieu.",
+"per": 0.037,
 "spelling": null
 },
 "l'aimant|,": {
@@ -13547,6 +13697,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la barquette de fraises va à la poubelle on ne peut plus s'en servir|.": {
+"h": "92aa5180514cbd21",
+"say": "La barquette de fraises va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.0,
+"spelling": null
+},
 "la barquette de fraises va dans le bac jaune|.": {
 "h": "b97ffb9a24139fc4",
 "say": "La barquette de fraises va dans le bac jaune.",
@@ -13691,6 +13847,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la boîte de conserve va à la poubelle on ne peut plus s'en servir|.": {
+"h": "2c14f8c5c53ad9ea",
+"say": "La boîte de conserve va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.0,
+"spelling": null
+},
 "la boîte de conserve va dans la caisse du métal|.": {
 "h": "9afda89f1ad82959",
 "say": "La boîte de conserve va dans la caisse du métal.",
@@ -13781,6 +13943,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouteille en plastique va à la poubelle on ne peut plus s'en servir|.": {
+"h": "8f6c447dd230b63f",
+"say": "La bouteille en plastique va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.0,
+"spelling": null
+},
 "la bouteille en plastique va dans la caisse du plastique|.": {
 "h": "73f073303cd890e8",
 "say": "La bouteille en plastique va dans la caisse du plastique.",
@@ -13841,6 +14009,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la brique de lait va à la poubelle on ne peut plus s'en servir|.": {
+"h": "adaecfa6ac3b6d4c",
+"say": "La brique de lait va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.0,
+"spelling": null
+},
 "la brique de lait va dans le bac jaune|.": {
 "h": "6e5627a0c074c33f",
 "say": "La brique de lait va dans le bac jaune.",
@@ -13869,6 +14043,12 @@
 "h": "ac6d48267e9d4805",
 "say": "La canette est un emballage en métal : elle se recycle !",
 "per": 0.0,
+"spelling": null
+},
+"la canette va à la poubelle on ne peut plus s'en servir|.": {
+"h": "96b68ce19ca263e9",
+"say": "La canette va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.061,
 "spelling": null
 },
 "la canette va dans la caisse du métal|.": {
@@ -14081,6 +14261,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la gourde de compote va à la poubelle on ne peut plus s'en servir|.": {
+"h": "a07df34bd6b0095f",
+"say": "La gourde de compote va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.051,
+"spelling": null
+},
 "la gourde de compote va dans le bac jaune|.": {
 "h": "9eb13b29446fabbf",
 "say": "La gourde de compote va dans le bac jaune.",
@@ -14127,6 +14313,12 @@
 "h": "332a5e1e2ab34db2",
 "say": "La grosse pomme.",
 "per": 0.0,
+"spelling": null
+},
+"là l'aimant|.": {
+"h": "cc5428b5d4274899",
+"say": "Là, l'aimant !",
+"per": 0.1,
 "spelling": null
 },
 "la lave a coulé jusqu'à la mer|.": {
@@ -14264,6 +14456,30 @@
 "la lave sort par le cratère le grand trou tout en haut du volcan|.": {
 "h": "776bd514bfb4c473",
 "say": "La lave sort par le cratère, le grand trou tout en haut du volcan.",
+"per": 0.0,
+"spelling": null
+},
+"là le bouton vert|.": {
+"h": "053a17466f4e4ab6",
+"say": "Là, le bouton vert !",
+"per": 0.0,
+"spelling": null
+},
+"là le gros bouton vert|.": {
+"h": "48c1128ef7632a37",
+"say": "Là, le gros bouton vert !",
+"per": 0.0,
+"spelling": null
+},
+"là le nuage|.": {
+"h": "bdf25be09f79d78e",
+"say": "Là, le nuage !",
+"per": 0.0,
+"spelling": null
+},
+"là le robinet|.": {
+"h": "62da17022a12cd80",
+"say": "Là, le robinet !",
 "per": 0.0,
 "spelling": null
 },
@@ -14517,6 +14733,12 @@
 "h": "b782cc6ce17edf74",
 "say": "La pompe a aspiré l'eau, mais elle n'est pas encore bonne à boire.",
 "per": 0.0,
+"spelling": null
+},
+"la pompe aspire ploc|.": {
+"h": "cd845f4b3ca35977",
+"say": "La pompe aspire Ploc.",
+"per": 0.071,
 "spelling": null
 },
 "la radio fait de la musique|.": {
@@ -14840,6 +15062,12 @@
 "le boulanger lui fait le pain|.": {
 "h": "ca18e54add0a75f8",
 "say": "Le boulanger, lui, fait le pain.",
+"per": 0.0,
+"spelling": null
+},
+"le bouton vert est sur la petite maison de la pompe au bord de la rivière|.": {
+"h": "1fcb1bf841610a67",
+"say": "Le bouton vert est sur la petite maison de la pompe, au bord de la rivière.",
 "per": 0.0,
 "spelling": null
 },
@@ -15383,6 +15611,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le gros bouton vert est juste à côté d'octave|.": {
+"h": "ad41594921ec66b7",
+"say": "Le gros bouton vert est juste à côté d'Octave.",
+"per": 0.036,
+"spelling": null
+},
 "le jeter|.": {
 "h": "17e8c9093c16fcae",
 "say": "Le jeter.",
@@ -15611,6 +15845,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le mouchoir sale va à la poubelle on ne peut plus s'en servir|.": {
+"h": "0c759e6b25b9f3e6",
+"say": "Le mouchoir sale va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.027,
+"spelling": null
+},
 "le mouchoir sale va dans le bac gris|.": {
 "h": "4c13934c96e62fc0",
 "say": "Le mouchoir sale va dans le bac gris.",
@@ -15665,6 +15905,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le nuage est tout lourd de gouttes touche-le pour faire pleuvoir|.": {
+"h": "d7fcc47ea78ad298",
+"say": "Le nuage est tout lourd de gouttes, touche-le pour faire pleuvoir !",
+"per": 0.0,
+"spelling": null
+},
 "le nuage est trop lourd les gouttes tombent|.": {
 "h": "9e68ececdfb7a0af",
 "say": "Le nuage est trop lourd, les gouttes tombe.",
@@ -15704,6 +15950,12 @@
 "le paquet de gâteaux est un emballage il se recycle|.": {
 "h": "4330bb7664c0e584",
 "say": "Le paquet de gâteaux est un emballage : il se recycle !",
+"per": 0.0,
+"spelling": null
+},
+"le paquet de gâteaux va à la poubelle on ne peut plus s'en servir|.": {
+"h": "b8317bda6e0d3b14",
+"say": "Le paquet de gâteaux va à la poubelle : on ne peut plus s'en servir.",
 "per": 0.0,
 "spelling": null
 },
@@ -15923,6 +16175,12 @@
 "per": 0.051,
 "spelling": null
 },
+"le pot de yaourt va à la poubelle on ne peut plus s'en servir|.": {
+"h": "db61c342a2b60a51",
+"say": "Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.054,
+"spelling": null
+},
 "le pot de yaourt va dans la caisse du plastique|.": {
 "h": "5b329bd1c7552de8",
 "say": "Le pot de yaourt va dans la caisse du plastique.",
@@ -15993,6 +16251,12 @@
 "h": "7452af33f63e2cfd",
 "say": "Le réparer.",
 "per": 0.0,
+"spelling": null
+},
+"le robinet est dans la maison au-dessus de l'évier|.": {
+"h": "d81e7b790c91ac8c",
+"say": "Le robinet est dans la maison, au-dessu de l'évier.",
+"per": 0.034,
 "spelling": null
 },
 "le sable des volcans c'est de la lave refroidie émiettée en tout petits grains|.": {
@@ -16079,6 +16343,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le soleil chauffe la mer ploc devient de la vapeur et s'envole dans le ciel|.": {
+"h": "2a577dfbcb98f56c",
+"say": "Le soleil chauffe la mer, Ploc devient de la vapeur, et s'envole dans le ciel !",
+"per": 0.0,
+"spelling": null
+},
 "le soleil chauffe la mer ploc s'envole dans le ciel en vapeur|.": {
 "h": "5c473ef82ed87211",
 "say": "Le soleil chauffe la mer, Ploc s'envole dans le ciel, en vapeur.",
@@ -16094,6 +16364,18 @@
 "le soleil chauffe très fort|.": {
 "h": "844a36c138775ea4",
 "say": "Le soleil chauffe très fort.",
+"per": 0.0,
+"spelling": null
+},
+"le tapis repart|.": {
+"h": "8c39616cd6eef9db",
+"say": "Le tapis repart.",
+"per": 0.0,
+"spelling": null
+},
+"le tapis roulant emporte les déchets|.": {
+"h": "1c0287610793c54a",
+"say": "Le tapis roulant emporte les déchets…",
 "per": 0.0,
 "spelling": null
 },
@@ -16286,6 +16568,12 @@
 "le vieux pansement|.": {
 "h": "5ac2b21064dcb8cf",
 "say": "Le vieux pansement.",
+"per": 0.0,
+"spelling": null
+},
+"le voilà tout propre de retour dans la rivière|.": {
+"h": "f49e43417b2cffbf",
+"say": "Le voilà tout propre, de retour dans la rivière !",
 "per": 0.0,
 "spelling": null
 },
@@ -16781,6 +17069,12 @@
 "per": 0.0,
 "spelling": null
 },
+"livres|.": {
+"h": "3e0f75e42f14926d",
+"say": "Livres.",
+"per": 0.0,
+"spelling": null
+},
 "magasin|.": {
 "h": "17f74080cfe77b3f",
 "say": "Magasin.",
@@ -16790,6 +17084,12 @@
 "maintenant elle monte tout en haut d'une grande tour|.": {
 "h": "9f4bc1da122e295c",
 "say": "Maintenant, elle monte tout en haut d'une grande tour.",
+"per": 0.0,
+"spelling": null
+},
+"maintenant ouvre le robinet de la maison|.": {
+"h": "be7a84b5dd1c97f3",
+"say": "Maintenant, ouvre le robinet de la maison !",
 "per": 0.0,
 "spelling": null
 },
@@ -16829,9 +17129,27 @@
 "per": 0.0,
 "spelling": null
 },
+"mets la pompe en marche touche le bouton vert|.": {
+"h": "1f1b3046524bf98c",
+"say": "Mets la pompe en marche : touche le bouton vert !",
+"per": 0.0,
+"spelling": null
+},
 "mets le réservoir plus haut que la maison|.": {
 "h": "4d1ae806ef6e346e",
 "say": "Mets le réservoir plus haut que la maison !",
+"per": 0.0,
+"spelling": null
+},
+"mets ton doigt sur le soleil et monte tout en haut du ciel|.": {
+"h": "f9f279d15cfd2b1b",
+"say": "Mets ton doigt sur le soleil, et monte tout en haut du ciel.",
+"per": 0.0,
+"spelling": null
+},
+"mouchoir sale|.": {
+"h": "bfd70b55c6bf143a",
+"say": "Mouchoir sale.",
 "per": 0.0,
 "spelling": null
 },
@@ -16889,6 +17207,12 @@
 "per": 0.0,
 "spelling": null
 },
+"nounours|.": {
+"h": "269d9bdb8aec76b8",
+"say": "Nounourse.",
+"per": 0.1,
+"spelling": null
+},
 "octave enfile sa combinaison argentée|.": {
 "h": "8e9d42c7bbeb4b88",
 "say": "Octave enfile sa combinaison argentée.",
@@ -16907,15 +17231,15 @@
 "per": 0.0,
 "spelling": null
 },
-"octave part au volcan aide-le à s'habiller|.": {
-"h": "d80b7915a5babe11",
-"say": "Octave part au volcan : aide-le à s'habiller !",
-"per": 0.08,
-"spelling": null
-},
 "octave pose un glaçon au soleil|.": {
 "h": "956f63656a1ff564",
 "say": "Octave pose un glaçon au soleil.",
+"per": 0.0,
+"spelling": null
+},
+"octave range la maison|.": {
+"h": "26eb001ee5873f71",
+"say": "Octave range la maison.",
 "per": 0.0,
 "spelling": null
 },
@@ -16931,9 +17255,9 @@
 "per": 0.0,
 "spelling": null
 },
-"octave va s'approcher de la lave|.": {
-"h": "66e2dc788c87e51f",
-"say": "Octave va s'approcher de la lave.",
+"octave s'approche de la lave|.": {
+"h": "11f78660eed2e790",
+"say": "Octave s'approche de la lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -16955,9 +17279,63 @@
 "per": 0.056,
 "spelling": null
 },
+"on fait la vaisselle avec ploc il devient tout sale|.": {
+"h": "28520531dd185773",
+"say": "On fait la vaisselle avec Ploc : il devient tout sale !",
+"per": 0.0,
+"spelling": null
+},
 "on ferme le robinet pendant le brossage|.": {
 "h": "1b5502b64e40addf",
 "say": "On ferme le robinet pendant le brossage.",
+"per": 0.0,
+"spelling": null
+},
+"on garde la cuillère on s'en sert encore|.": {
+"h": "48b7ee945e1458d1",
+"say": "On garde la cuillère : on s'en sert encore.",
+"per": 0.0,
+"spelling": null
+},
+"on garde la petite voiture on s'en sert encore|.": {
+"h": "501be9fa081db6d8",
+"say": "On garde la petite voiture : on s'en sert encore.",
+"per": 0.0,
+"spelling": null
+},
+"on garde le ballon on s'en sert encore|.": {
+"h": "18fcb86934eb8a5c",
+"say": "On garde le ballon : on s'en sert encore.",
+"per": 0.0,
+"spelling": null
+},
+"on garde le cerf-volant on s'en sert encore|.": {
+"h": "b17340b92cf51675",
+"say": "On garde le cerf-volant, on s'en sert encore.",
+"per": 0.0,
+"spelling": null
+},
+"on garde le nounours on s'en sert encore|.": {
+"h": "f1926c95aed4fb7e",
+"say": "On garde le nounourse : on s'en sert encore.",
+"per": 0.043,
+"spelling": null
+},
+"on garde le puzzle on s'en sert encore|.": {
+"h": "26d84f952ff1e09e",
+"say": "On garde le puzzle : on s'en sert encore.",
+"per": 0.0,
+"spelling": null
+},
+"on garde les baskets on s'en sert encore|.": {
+"h": "4904786894544f7a",
+"say": "On garde les baskets, on s'en sert encore.",
+"per": 0.042,
+"spelling": null
+},
+"on garde les livres on s'en sert encore|.": {
+"h": "d454f6170ddb12a6",
+"say": "On garde les livres, on s'en sert encore.",
 "per": 0.0,
 "spelling": null
 },
@@ -17261,6 +17639,12 @@
 "per": 0.0,
 "spelling": null
 },
+"paquet de gâteaux|.": {
+"h": "f2da66657c42c27f",
+"say": "Paquet de gâteaux.",
+"per": 0.0,
+"spelling": null
+},
 "par où la lave sort-elle du volcan|?": {
 "h": "8a6001cb98c49d1b",
 "say": "Par où la lave sort-elle du volcan ?",
@@ -17369,6 +17753,12 @@
 "per": 0.0,
 "spelling": null
 },
+"petite voiture|.": {
+"h": "8bcdd28993aea3ed",
+"say": "Petite voiture.",
+"per": 0.0,
+"spelling": null
+},
 "petits paquets|.": {
 "h": "e32fd149bb767839",
 "say": "Petits paquets.",
@@ -17417,6 +17807,18 @@
 "per": 0.0,
 "spelling": null
 },
+"ploc est dans la rivière|.": {
+"h": "7a50c9bc17651dcc",
+"say": "Ploc est dans la rivière.",
+"per": 0.0,
+"spelling": null
+},
+"ploc est dans le nuage|.": {
+"h": "273f7925fbd9a9e6",
+"say": "Ploc est dans le nuage.",
+"per": 0.0,
+"spelling": null
+},
 "ploc est revenu chez octave|.": {
 "h": "b3dca307592ab8a7",
 "say": "Ploc est revenu chez Octave !",
@@ -17457,6 +17859,12 @@
 "h": "069e581c62df20d1",
 "say": "Ploc tombe sur la colline.",
 "per": 0.0,
+"spelling": null
+},
+"ploc tombe sur la montagne il descend le ruisseau puis la rivière et revient à la mer|.": {
+"h": "c2973bf6321aee69",
+"say": "Ploc tombe sur la montagne, il descend le ruisseau, puis la rivière… et revient à la mer.",
+"per": 0.019,
 "spelling": null
 },
 "plus l'eau tombe de haut plus elle pousse fort|.": {
@@ -17573,6 +17981,18 @@
 "per": 0.143,
 "spelling": null
 },
+"puzzle|.": {
+"h": "3de83c8df6671f20",
+"say": "Puzzle.",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qu'on jette à la poubelle|?": {
+"h": "a26819daf7979924",
+"say": "Qu'est-ce qu'on jette à la poubelle ?",
+"per": 0.0,
+"spelling": null
+},
 "qu'est-ce qu'on peut jeter dans les toilettes|?": {
 "h": "82d3d20352ea1d99",
 "say": "Qu'est-ce qu'on peut jeter dans les toilettes ?",
@@ -17597,6 +18017,12 @@
 "per": 0.0,
 "spelling": null
 },
+"qu'est-ce qui le protège de la chaleur|?": {
+"h": "d3b836a783c4e7c7",
+"say": "Qu'est-ce qui le protège de la chaleur ?",
+"per": 0.0,
+"spelling": null
+},
 "qu'est-ce qui monte dans le ciel|?": {
 "h": "7502973893736053",
 "say": "Qu'est-ce qui monte dans le ciel ?",
@@ -17606,6 +18032,12 @@
 "qu'est-ce qui monte tout gris dans le ciel|?": {
 "h": "ebcf933cc73ab952",
 "say": "Qu'est-ce qui monte tout gris dans le ciel ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui protège la tête d'octave|?": {
+"h": "0ae279cc3b241182",
+"say": "Qu'est-ce qui protège la tête d'Octave ?",
 "per": 0.0,
 "spelling": null
 },
@@ -17795,12 +18227,6 @@
 "per": 0.0,
 "spelling": null
 },
-"que met octave sur sa tête|?": {
-"h": "148a83482fd81440",
-"say": "Que met Octave sur sa tête ?",
-"per": 0.0,
-"spelling": null
-},
 "que met octave sur son visage|?": {
 "h": "d88dd7cbed717055",
 "say": "Que met Octave sur son visage ?",
@@ -17834,12 +18260,6 @@
 "quel appareil sent la terre trembler|?": {
 "h": "b4a770b871f6c2b8",
 "say": "Quel appareil sent la terre trembler ?",
-"per": 0.0,
-"spelling": null
-},
-"quel habit le protège de la chaleur|?": {
-"h": "48e891eb2d6cc0cb",
-"say": "Quel habit le protège de la chaleur ?",
 "per": 0.0,
 "spelling": null
 },
@@ -18011,9 +18431,27 @@
 "per": 0.0,
 "spelling": null
 },
+"sous le gros aimant rouge il y a deux déchets en fer|.": {
+"h": "a8daed2cdd8dbbb8",
+"say": "Sous le gros aimant rouge, il y a deux déchets en fer.",
+"per": 0.0,
+"spelling": null
+},
 "sous le lit on serait encore tout près du volcan|.": {
 "h": "8bc5a89a90db2f7f",
 "say": "Sous le li, on serait encore tout près du volcan !",
+"per": 0.0,
+"spelling": null
+},
+"stop|.": {
+"h": "82efbe0738c3d075",
+"say": "Stop !",
+"per": 0.0,
+"spelling": null
+},
+"suis la flèche avec le soleil|.": {
+"h": "b1a0f00e4bcd0f27",
+"say": "Suis la flèche, avec le soleil.",
 "per": 0.0,
 "spelling": null
 },
@@ -18095,6 +18533,12 @@
 "per": 0.0,
 "spelling": null
 },
+"touche l'aimant il va les attraper|.": {
+"h": "903e63e4aea29c69",
+"say": "Touche l'aimant, il va les attraper !",
+"per": 0.1,
+"spelling": null
+},
 "touche l'eau qui arrive avant d'être nettoyée|.": {
 "h": "d51661f26404d7d7",
 "say": "Touche l'eau qui arrive, avant d'être nettoyée.",
@@ -18173,6 +18617,12 @@
 "per": 0.0,
 "spelling": null
 },
+"touche le gros nuage là-haut|.": {
+"h": "321292e75879aa30",
+"say": "Touche le gros nuage, là-haut.",
+"per": 0.0,
+"spelling": null
+},
 "touche le nuage de cendres|.": {
 "h": "689e6df3fb457a25",
 "say": "Touche le nuage de cendres.",
@@ -18227,6 +18677,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tout est trié bravo|.": {
+"h": "ad1b022ead1b58e7",
+"say": "Tout est trié, bravo !",
+"per": 0.077,
+"spelling": null
+},
 "tout est trié les emballages peuvent partir à l'usine|.": {
 "h": "657ee30c4970133f",
 "say": "Tout est trié : les emballages peuvent partir à l'usine.",
@@ -18278,6 +18734,18 @@
 "un casque bien solide protège sa tête des pierres qui tombent|.": {
 "h": "e7ab10be7761dd7b",
 "say": "Un casque bien solide protège sa tête des pierres qui tombe.",
+"per": 0.0,
+"spelling": null
+},
+"un déchet c'est ce qu'on ne peut plus utiliser un emballage vide un mouchoir sale|.": {
+"h": "21a58b4e1344dfe2",
+"say": "Un déchet, c'est ce qu'on ne peut plus utiliser, un emballage vide, un mouchoir sale…",
+"per": 0.0,
+"spelling": null
+},
+"un déchet c'est ce qu'on ne peut plus utiliser|.": {
+"h": "e51f7f38aa4e5627",
+"say": "Un déchet, c'est ce qu'on ne peut plus utiliser.",
 "per": 0.0,
 "spelling": null
 },
@@ -18494,6 +18962,12 @@
 "voici le camion poubelle et les éboueurs|.": {
 "h": "06501da09e2687de",
 "say": "Voici le camion poubelle, et les éboueurs !",
+"per": 0.0,
+"spelling": null
+},
+"voici le centre de tri le camion y a vidé les déchets|.": {
+"h": "ea2475df3cdde737",
+"say": "Voici le centre de tri : le camion y a vidé les déchets.",
 "per": 0.0,
 "spelling": null
 },

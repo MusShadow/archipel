@@ -34,7 +34,7 @@ describe("le voyage des déchets", () => {
         expect(art.startsWith("bac_") || !!DART[art] || !!TART[art] || /\p{Extended_Pictographic}/u.test(art)).toBe(true);
         if (c !== it.target) expect(it.retry[c]).toBeTruthy();
       }
-      for (const x of it.scene) if (x !== "?") expect(x.startsWith("bac_") || !!DART[x] || !!TART[x]).toBe(true);
+      for (const x of it.scene) if (x !== "?") expect(x.startsWith("bac_") || !!DART[x] || !!TART[x] || /\p{Extended_Pictographic}/u.test(x)).toBe(true);
     }
   });
 
@@ -107,7 +107,8 @@ describe("le voyage des déchets", () => {
   });
 
   test("tous les chapitres et toutes les compétences sortent", () => {
-    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["camion", "qui", "rue", "route", "tapis", "aimant", "vie", "ordre", "ailleurs", "moins"]));
+    // lot E : le camion à glisser ouvre chaque partie (une scène) ; au chapitre 1, « qu'est-ce qu'on jette ? » le remplace
+    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["poubelle", "qui", "rue", "route", "tapis", "aimant", "vie", "ordre", "ailleurs", "moins"]));
     expect(new Set(items.map((x) => x.skill))).toEqual(new Set(dechets.skills));
     for (const s of dechets.skills) expect(SKILL_BY_ID[s]?.activity).toBe("dechets");
     expect(Object.keys(INTROS).sort()).toEqual([...dechets.skills].sort());

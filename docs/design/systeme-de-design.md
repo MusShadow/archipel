@@ -180,6 +180,24 @@ Plutôt que des vidéos, de petites scènes faites des dessins de l'atelier (`sc
 - La fête attend la fin de ce que l'enfant a déclenché : l'éruption entière, Octave qui met ce qu'on a choisi.
 - Le volcan d'Octave est une coupe vivante (`src/activities/volcan_scene.ts`) : des calques du même cadre (coulées chaudes et refroidies, nouvelle terre, plantes, nuage, fontaine) et Octave dans ses poses. En continu, des bulles dans la poche de magma, de la fumée au cratère, de la vapeur sur la mer, plus lentes que l'aile de Plume. Les zones qu'on touche sont posées par-dessus toutes les images (78 px et plus, en portrait aussi), les pointillés d'un indice ne prennent jamais le doigt ; les zones, la poche de magma et le soleil se déclenchent aussi au clavier et avec VoiceOver.
 
+### Retours de l'essai, lots D bis et E : une scène au début et à la fin de chaque partie
+
+Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que l'enfant fait vivre lui-même, comme le grand tri s'ouvre sur Basile. L'activité les donne (`ouverture`, `cloture`) ; l'hôte les pose à la place des exercices et la partie attend leur fin (`src/host.ts`).
+
+| Activité | Au début | À la fin |
+|---|---|---|
+| Le volcan | Octave enfile sa combinaison, puis l'enfant pousse le magma : l'éruption | le soleil fait passer le temps : la lave refroidit, les plantes reviennent |
+| La goutte | glisser le soleil vers le haut : la mer chauffe, Ploc s'envole avec la vapeur et entre dans le nuage ; toucher le nuage : il pleut, Ploc tombe sur la montagne, descend le ruisseau puis la rivière, revient à la mer | le bouton vert de la pompe : Ploc passe à l'usine, monte au château d'eau, qui se remplit ; le robinet : Ploc coule dans l'évier, se salit, part aux égouts, ressort propre de la station d'épuration et revient à la rivière |
+| Les déchets | glisser le bac jaune jusqu'au camion : il le vide et repart vers le centre de tri (la rue du chapitre 1, qui n'est plus un exercice ; au clavier, Entrée sur la poubelle) | au centre de tri, le gros bouton : le tapis démarre, les déchets sortent du tas ; l'aimant : il attrape les deux déchets en fer et les lâche dans la caisse du métal ; puis le papier et le carton tombent dans leur caisse, un souffle d'air pousse le plastique dans la sienne (les caisses ont les couleurs et les dessins de celles du chapitre 3) |
+
+- Chaque étape a sa consigne (l'oreille la redit, puis ce qui vient de se passer une fois l'étape jouée) et ses quatre indices de Plume : la consigne, l'anneau autour de ce qu'on touche, le doigt de l'imagier (ou la flèche, qui ne prend pas le doigt), puis l'étape se joue d'elle-même : Plume le dit d'abord, et l'explication qui suit n'est jamais coupée. Pendant que la scène joue (Ploc qui voyage, la machine qui trie), Plume se tait. L'astuce des parents est celle de la scène.
+- Les scènes de la goutte et des déchets partagent le repère du volcan (280 × 160, peint trois fois plus grand : `goutte_vivante.py`, `centre_tri.py`) et leurs outils (`src/activities/scenes_communes.ts` : cibles, doigt, chemin à vitesse régulière, étapes). Un test vérifie que la peinture et l'appli parlent des mêmes points (la rivière, les tuyaux, les bassins, le tapis, l'aimant, les bacs).
+- Les cibles font 89 px et plus sur un iPad de 820 points de large, en portrait aussi (81 px sur un iPad mini) ; elles se déclenchent au clavier et avec VoiceOver, et le focus passe de l'une à la suivante ; ce qui n'est pas encore à toucher, ou déjà touché, ne prend ni le doigt ni le clavier.
+- Avec « Réduire les animations », chaque étape d'un voyage se pose d'un coup et reste 1,3 s à l'écran (Ploc dans le ciel, sous la pluie, dans la rivière, dans le bassin sale ; l'aimant avec ses deux boîtes, au-dessus du bac) : on voit le chemin image par image, sans mouvement.
+- Au centre de tri, Octave est dans la scène : l'hôte du coin s'efface.
+- La partie attend la fin des scènes ; la scène de la fin ne se joue qu'après au moins un exercice ; quitter pendant la scène de la fin compte la partie comme finie (la gommette arrive) ; une scène en panne ne bloque pas la partie.
+- Pour les tests de bout en bout : `__archipelTest.scenes` joue les scènes, `__archipelTest.exercices` raccourcit une partie (`tests/e2e/scenes.py`).
+
 ### Bruitages
 
 Tous fabriqués dans le code (`sfx`, `src/services.ts`), en trois timbres doux : le bois (un petit « toc » pour un appui, un bond), le marimba (réussite, essai, fin de séance, fanfare) et les clochettes (gommette). Ils passent par une même sortie, un peu moins forte, dont un filtre doux retire les aigus durs ; les bruits des fêtes sont plus bas qu'avant. La voix de Plume ne passe pas par là.

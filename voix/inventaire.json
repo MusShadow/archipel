@@ -3279,6 +3279,7 @@
  {
   "text": "Ballon.",
   "src": [
+   "dechets:option",
    "options"
   ]
  },
@@ -3424,6 +3425,13 @@
   "text": "Bangladesh",
   "src": [
    "mots"
+  ]
+ },
+ {
+  "text": "Barquette de fraises.",
+  "src": [
+   "dechets:option",
+   "options"
   ]
  },
  {
@@ -8275,6 +8283,13 @@
   ]
  },
  {
+  "text": "Baskets.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "bateau",
   "src": [
    "mots"
@@ -9371,6 +9386,13 @@
   ]
  },
  {
+  "text": "Brique de lait.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "Briques de lait.",
   "src": [
    "dechets:option",
@@ -10178,7 +10200,25 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. La barquette de fraises va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. La boîte à goûter se lave et sert encore : pas d'emballage à jeter !",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. La boîte de conserve va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. La bouteille en plastique va à la poubelle : on ne peut plus s'en servir.",
   "src": [
    "dechets:indice"
   ]
@@ -10202,6 +10242,18 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. La brique de lait va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. La canette va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. La chaise cassée va à la déchetterie, avec les gros objets.",
   "src": [
    "dechets:indice"
@@ -10217,6 +10269,12 @@
   "text": "C'est celle qui brille. La fleur a besoin d'eau pour vivre, comme toi.",
   "src": [
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. La gourde de compote va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
   ]
  },
  {
@@ -10334,6 +10392,12 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. Le mouchoir sale va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. Le mouchoir sale va dans le bac gris.",
   "src": [
    "dechets:indice"
@@ -10352,6 +10416,12 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. Le paquet de gâteaux va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. Le plus souvent, elle avance lentement, comme du miel très épais.",
   "src": [
    "volcan:indice"
@@ -10361,6 +10431,12 @@
   "text": "C'est celle qui brille. Le poisson a besoin d'eau pour vivre, comme toi.",
   "src": [
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:indice"
   ]
  },
  {
@@ -18528,6 +18604,13 @@
   ]
  },
  {
+  "text": "Canette.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "Canettes.",
   "src": [
    "dechets:option",
@@ -26378,6 +26461,13 @@
   ]
  },
  {
+  "text": "Cerf-volant.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "Certains déchets ne vont dans aucune poubelle de la maison : les piles, les médicaments, les vieux habits, les gros objets.",
   "src": [
    "dechets:intro"
@@ -27490,6 +27580,12 @@
   ]
  },
  {
+  "text": "Clac ! L'aimant attrape la boîte de conserve et le couvercle : ils sont en fer. Il les lâche dans la caisse du métal.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
   "text": "clé",
   "src": [
    "mots"
@@ -28497,6 +28593,13 @@
   ]
  },
  {
+  "text": "Cuillère.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "D'abord, un grand rectangle pour les murs.",
   "src": [
    "dessin"
@@ -28907,9 +29010,10 @@
   ]
  },
  {
-  "text": "Des petites pierres peuvent tomber du ciel. Que met Octave sur sa tête ?",
+  "text": "Des petites pierres peuvent tomber du ciel. Qu'est-ce qui protège la tête d'Octave ?",
   "src": [
-   "volcan:consigne"
+   "volcan:consigne",
+   "volcan:indice"
   ]
  },
  {
@@ -46314,6 +46418,13 @@
   ]
  },
  {
+  "text": "Gourde de compote.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "Gourde.",
   "src": [
    "dechets:option",
@@ -46654,6 +46765,12 @@
   "text": "Il ne s'y attendait pas : c'est une surprise.",
   "src": [
    "theatre:indice"
+  ]
+ },
+ {
+  "text": "Il pleut ! Ploc tombe sur la montagne, il descend le ruisseau, puis la rivière… et revient à la mer. C'est le grand tour de l'eau !",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -51944,6 +52061,42 @@
   ]
  },
  {
+  "text": "Je t'aide : j'appuie sur le bouton pour toi.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "text": "Je t'aide : je touche l'aimant pour toi.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "text": "Je t'aide : je touche le nuage pour toi.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Je t'aide : la pompe se met en marche !",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Je t'aide : le robinet s'ouvre !",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Je t'aide : le soleil monte…",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
   "text": "Je t'aide un peu : regarde, le temps passe…",
   "src": [
    "volcan:indice"
@@ -53454,6 +53607,12 @@
   "text": "L'aimant est en métal, lourd pour sa taille : il coule.",
   "src": [
    "flotte:indice"
+  ]
+ },
+ {
+  "text": "L'aimant rouge pend au-dessus du tapis, au milieu.",
+  "src": [
+   "dechets:scene"
   ]
  },
  {
@@ -54991,6 +55150,12 @@
   ]
  },
  {
+  "text": "La combinaison argentée.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "La coque du bateau.",
   "src": [
    "dessin"
@@ -55821,8 +55986,7 @@
  {
   "text": "La lave a coulé jusqu'à la mer. Elle est encore très chaude ! Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
   "src": [
-   "volcan:consigne",
-   "volcan:indice"
+   "volcan:consigne"
   ]
  },
  {
@@ -56221,6 +56385,12 @@
   "src": [
    "goutte:consigne",
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "La pompe aspire Ploc. À l'usine, on rend l'eau bonne à boire ; puis Ploc monte dans le château d'eau.",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -56758,6 +56928,36 @@
   "text": "la, ça commence comme lama.",
   "src": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "text": "Là, l'aimant ! Touche-le.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "text": "Là, le bouton vert ! Touche-le.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Là, le gros bouton vert ! Appuie dessus.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "text": "Là, le nuage ! Touche-le.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Là, le robinet ! Touche-le.",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -59774,6 +59974,12 @@
   ]
  },
  {
+  "text": "Le bouton vert est sur la petite maison de la pompe, au bord de la rivière.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
   "text": "Le cahier, on le fabrique avec de vieux papiers.",
   "src": [
    "dechets:erreur"
@@ -59901,29 +60107,25 @@
  {
   "text": "Le camion poubelle arrive ! Glisse le bac gris jusqu'au camion.",
   "src": [
-   "dechets:consigne",
-   "dechets:indice"
+   "dechets:consigne"
   ]
  },
  {
   "text": "Le camion poubelle arrive ! Glisse le bac jaune jusqu'au camion.",
   "src": [
-   "dechets:consigne",
-   "dechets:indice"
+   "dechets:consigne"
   ]
  },
  {
   "text": "Le camion poubelle arrive ! Glisse le bac marron jusqu'au camion.",
   "src": [
-   "dechets:consigne",
-   "dechets:indice"
+   "dechets:consigne"
   ]
  },
  {
   "text": "Le camion poubelle arrive ! Glisse le bac vert jusqu'au camion.",
   "src": [
-   "dechets:consigne",
-   "dechets:indice"
+   "dechets:consigne"
   ]
  },
  {
@@ -61434,6 +61636,12 @@
   ]
  },
  {
+  "text": "Le gros bouton vert est juste à côté d'Octave.",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
   "text": "le Japon",
   "src": [
    "mots"
@@ -61643,8 +61851,7 @@
  {
   "text": "Le magma est très chaud : il veut sortir ! Fais-le monter : glisse ton doigt de la poche de magma jusqu'au cratère.",
   "src": [
-   "volcan:consigne",
-   "volcan:indice"
+   "volcan:consigne"
   ]
  },
  {
@@ -61664,6 +61871,12 @@
   "text": "Le magma vient de tout au fond, là où il fait si chaud que la roche fond.",
   "src": [
    "volcan:indice"
+  ]
+ },
+ {
+  "text": "Le maillot de bain.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -64311,6 +64524,12 @@
   ]
  },
  {
+  "text": "Le robinet est dans la maison, au-dessus de l'évier.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
   "text": "Le robinet.",
   "src": [
    "options"
@@ -64403,6 +64622,12 @@
   ]
  },
  {
+  "text": "Le short.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Le sismomètre.",
   "src": [
    "options"
@@ -64432,6 +64657,12 @@
   "src": [
    "goutte:consigne",
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "Le soleil chauffe la mer : Ploc devient de la vapeur, et s'envole dans le ciel !",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -64798,6 +65029,18 @@
   "text": "Le sourire, c'est pour les autres. Mais à l'intérieur, qu'est-ce qu'on ressent ?",
   "src": [
    "theatre:indice"
+  ]
+ },
+ {
+  "text": "Le tapis repart. Au bout, le papier et le carton tombent dans leur caisse, et un souffle d'air pousse le plastique dans la sienne. Tout est trié, bravo !",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "text": "Le tapis roulant emporte les déchets…",
+  "src": [
+   "dechets:scene"
   ]
  },
  {
@@ -65840,12 +66083,6 @@
   ]
  },
  {
-  "text": "Les volcanologues surveillent les volcans, avec des habits et des appareils spéciaux. Quand un volcan se réveille, ils préviennent tout le monde. À toi d'essayer ! Octave part au volcan : aide-le à s'habiller !",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
   "text": "Les volcans d'Auvergne, en France, n'ont pas craché de lave depuis des milliers d'années. Sont-ils endormis, ou réveillés ?",
   "src": [
    "volcan:consigne",
@@ -66067,6 +66304,13 @@
   "text": "Lituanie",
   "src": [
    "mots"
+  ]
+ },
+ {
+  "text": "Livres.",
+  "src": [
+   "dechets:option",
+   "options"
   ]
  },
  {
@@ -66350,6 +66594,12 @@
   "text": "main… et tracteur. Écoute bien : la fin n'est pas pareil.",
   "src": [
    "chants:erreur"
+  ]
+ },
+ {
+  "text": "Maintenant, ouvre le robinet de la maison !",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -67758,6 +68008,12 @@
   ]
  },
  {
+  "text": "Mets ton doigt sur le soleil, et monte tout en haut du ciel.",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
   "text": "midi",
   "src": [
    "mots"
@@ -68717,6 +68973,13 @@
   ]
  },
  {
+  "text": "Mouchoir sale.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "mouton",
   "src": [
    "mots"
@@ -68951,6 +69214,54 @@
   ]
  },
  {
+  "text": "Non ! On garde la cuillère : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde la petite voiture : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde le ballon : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde le cerf-volant : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde le nounours : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde le puzzle : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde les baskets : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "text": "Non ! On garde les livres : on s'en sert encore. Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "src": [
+   "dechets:erreur"
+  ]
+ },
+ {
   "text": "Non ! On ne grimpe pas sur les poubelles : on pourrait tomber.",
   "src": [
    "dechets:erreur"
@@ -69023,6 +69334,13 @@
   ]
  },
  {
+  "text": "Nounours.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "nu",
   "src": [
    "mots"
@@ -69065,43 +69383,7 @@
   ]
  },
  {
-  "text": "Octave enfile sa combinaison argentée. Aujourd'hui, Octave est volcanologue ! Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
   "text": "Octave enfile sa combinaison argentée. En route pour le volcan !",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
-  "text": "Octave enfile sa combinaison argentée. Il y a des volcans partout dans le monde : au Japon, en Italie, en France… Partons les voir, avec les drapeaux de leurs pays !",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
-  "text": "Octave enfile sa combinaison argentée. Il y a des volcans rouges, qui laissent couler leur lave, et des volcans gris, qui explosent en lançant des cendres. Et certains volcans sont endormis depuis très longtemps…",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
-  "text": "Octave enfile sa combinaison argentée. La lave, c'est de la roche fondue, plus chaude qu'un four ! Elle coule comme une soupe épaisse… puis elle refroidit, et devient de la pierre.",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
-  "text": "Octave enfile sa combinaison argentée. Les volcanologues surveillent les volcans, avec des habits et des appareils spéciaux. Quand un volcan se réveille, ils préviennent tout le monde. À toi d'essayer !",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
-  "text": "Octave enfile sa combinaison argentée. Tout au fond, sous le volcan, il fait si chaud que la roche fond : c'est le magma. Quand il monte et qu'il sort par le cratère, c'est l'éruption !",
   "src": [
    "volcan:intro"
   ]
@@ -69273,16 +69555,17 @@
   ]
  },
  {
-  "text": "Octave part au volcan : aide-le à s'habiller !",
-  "src": [
-   "volcan:intro"
-  ]
- },
- {
   "text": "Octave pose un glaçon au soleil. Que devient-il : de la glace, de l'eau, ou de la vapeur ?",
   "src": [
    "goutte:consigne",
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "Octave range la maison. Qu'est-ce qu'on jette à la poubelle ?",
+  "src": [
+   "dechets:consigne",
+   "dechets:indice"
   ]
  },
  {
@@ -69489,15 +69772,16 @@
   ]
  },
  {
-  "text": "Octave te fait coucou !",
+  "text": "Octave s'approche de la lave. Qu'est-ce qui le protège de la chaleur ?",
   "src": [
-   "ile"
+   "volcan:consigne",
+   "volcan:indice"
   ]
  },
  {
-  "text": "Octave va s'approcher de la lave. Quel habit le protège de la chaleur ?",
+  "text": "Octave te fait coucou !",
   "src": [
-   "volcan:consigne"
+   "ile"
   ]
  },
  {
@@ -69548,6 +69832,12 @@
   "text": "On est content et fier quand on a réussi quelque chose.",
   "src": [
    "theatre:indice"
+  ]
+ },
+ {
+  "text": "On fait la vaisselle avec Ploc : il devient tout sale ! Il part dans les égouts, jusqu'à la station d'épuration, qui nettoie l'eau. Le voilà tout propre, de retour dans la rivière !",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -72869,6 +73159,12 @@
   ]
  },
  {
+  "text": "Oui ! La barquette de fraises va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
+  ]
+ },
+ {
   "text": "Oui ! La Belgique est en Europe.",
   "src": [
    "drapeau:reussite"
@@ -72887,6 +73183,12 @@
   ]
  },
  {
+  "text": "Oui ! La boîte de conserve va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
+  ]
+ },
+ {
   "text": "Oui ! La bouée est pleine d'air : elle flotte !",
   "src": [
    "flotte:reussite"
@@ -72899,9 +73201,21 @@
   ]
  },
  {
+  "text": "Oui ! La bouteille en plastique va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
+  ]
+ },
+ {
   "text": "Oui ! La brique a la forme d'un pavé.",
   "src": [
    "formes:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La brique de lait va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
   ]
  },
  {
@@ -72974,6 +73288,12 @@
   "text": "Oui ! La cabane et papi.",
   "src": [
    "lis:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La canette va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
   ]
  },
  {
@@ -73136,6 +73456,12 @@
   "text": "Oui ! La glace est un peu plus légère que l'eau, alors le glaçon flotte !",
   "src": [
    "flotte:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La gourde de compote va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
   ]
  },
  {
@@ -75089,6 +75415,12 @@
   ]
  },
  {
+  "text": "Oui ! Le mouchoir sale va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
+  ]
+ },
+ {
   "text": "Oui ! Le mouton est sur la banane.",
   "src": [
    "lis:reussite"
@@ -75395,6 +75727,12 @@
   ]
  },
  {
+  "text": "Oui ! Le paquet de gâteaux va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
+  ]
+ },
+ {
   "text": "Oui ! Le pavé laisse la trace d'un rectangle.",
   "src": [
    "formes:reussite"
@@ -75512,6 +75850,12 @@
   "text": "Oui ! Le porte-voix a la forme d'un cône.",
   "src": [
    "formes:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
+  "src": [
+   "dechets:reussite"
   ]
  },
  {
@@ -81412,6 +81756,13 @@
   "text": "papillon… et sapin. Écoute bien : le début n'est pas pareil.",
   "src": [
    "chants:erreur"
+  ]
+ },
+ {
+  "text": "Paquet de gâteaux.",
+  "src": [
+   "dechets:option",
+   "options"
   ]
  },
  {
@@ -87561,6 +87912,13 @@
   ]
  },
  {
+  "text": "Petite voiture.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
   "text": "Petits paquets.",
   "src": [
    "dechets:option",
@@ -87868,10 +88226,28 @@
   ]
  },
  {
+  "text": "Ploc est dans la rivière. Mets la pompe en marche : touche le bouton vert !",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "text": "Ploc est dans le nuage. Le nuage est tout lourd de gouttes : touche-le pour faire pleuvoir !",
+  "src": [
+   "goutte:scene"
+  ]
+ },
+ {
   "text": "Ploc monte, monte dans le ciel. Là-haut, il fait froid. Que se passe-t-il ?",
   "src": [
    "goutte:consigne",
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "Ploc nage dans la mer. Fais monter le soleil : glisse-le vers le haut du ciel !",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -88129,8 +88505,7 @@
  {
   "text": "Pose la poubelle à l'arrière du camion : l'éboueur va la vider.",
   "src": [
-   "dechets:indice",
-   "dechets:rendu"
+   "dechets:indice"
   ]
  },
  {
@@ -89268,6 +89643,13 @@
  },
  {
   "text": "Pull.",
+  "src": [
+   "dechets:option",
+   "options"
+  ]
+ },
+ {
+  "text": "Puzzle.",
   "src": [
    "dechets:option",
    "options"
@@ -101021,6 +101403,12 @@
   ]
  },
  {
+  "text": "Stop ! Sous le gros aimant rouge, il y a deux déchets en fer. Touche l'aimant : il va les attraper !",
+  "src": [
+   "dechets:scene"
+  ]
+ },
+ {
   "text": "su",
   "src": [
    "mots"
@@ -101036,6 +101424,12 @@
   "text": "Suède",
   "src": [
    "mots"
+  ]
+ },
+ {
+  "text": "Suis la flèche, avec le soleil.",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -102329,6 +102723,12 @@
   "src": [
    "volcan:consigne",
    "volcan:indice"
+  ]
+ },
+ {
+  "text": "Touche le gros nuage, là-haut.",
+  "src": [
+   "goutte:scene"
   ]
  },
  {
@@ -106322,9 +106722,21 @@
   ]
  },
  {
+  "text": "Un casque.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "un cœur",
   "src": [
    "mon-drapeau"
+  ]
+ },
+ {
+  "text": "Un déchet, c'est ce qu'on ne peut plus utiliser : un emballage vide, un mouchoir sale…",
+  "src": [
+   "dechets:indice"
   ]
  },
  {
@@ -106588,6 +107000,12 @@
   ]
  },
  {
+  "text": "Une casquette.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Une cheminée sur le toit.",
   "src": [
    "dessin"
@@ -106597,6 +107015,12 @@
   "text": "Une couronne, c'est joli, mais ça ne protège pas la tête !",
   "src": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Une couronne.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -107071,6 +107495,12 @@
   "text": "Voici le camion poubelle, et les éboueurs ! Chaque semaine, le camion passe vider nos poubelles. Suis le voyage des déchets avec Octave !",
   "src": [
    "dechets:intro"
+  ]
+ },
+ {
+  "text": "Voici le centre de tri : le camion y a vidé les déchets. Appuie sur le gros bouton vert : le tapis roulant démarre !",
+  "src": [
+   "dechets:scene"
   ]
  },
  {

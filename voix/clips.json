@@ -8340,8 +8340,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
-   "mots",
-   "options"
+   "dechets:option",
+   "mots"
   ]
  },
  {
@@ -15269,6 +15269,7 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite",
+   "dechets:reussite",
    "drapeau:reussite",
    "flotte:reussite",
    "formes:reussite",
@@ -18157,6 +18158,16 @@
   ]
  },
  {
+  "key": "à l'usine on rend l'eau bonne à boire puis ploc monte dans le château d'eau|.",
+  "text": "À l'usine, on rend l'eau bonne à boire; puis Ploc monte dans le château d'eau.",
+  "say": "À l'usine, on rend l'eau bonne à boire; puis Ploc monte dans le château d'eau.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "à la maison on l'ouvre et l'eau coule|.",
   "text": "À la maison, on l'ouvre, et l'eau coule !",
   "say": "À la maison, on l'ouvre, et l'eau coule !",
@@ -18214,6 +18225,26 @@
   "words": 12,
   "fams": [
    "tri:consigne"
+  ]
+ },
+ {
+  "key": "appuie dessus|.",
+  "text": "Appuie dessus.",
+  "say": "Appuie dessus.",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "appuie sur le gros bouton vert le tapis roulant démarre|.",
+  "text": "Appuie sur le gros bouton vert : le tapis roulant démarre !",
+  "say": "Appuie sur le gros bouton vert : le tapis roulant démarre !",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -18538,6 +18569,16 @@
   "words": 1,
   "fams": [
    "goutte:erreur"
+  ]
+ },
+ {
+  "key": "au bout le papier et le carton tombent dans leur caisse et un souffle d'air pousse le plastique dans la sienne|.",
+  "text": "Au bout, le papier et le carton tombent dans leur caisse, et un souffle d'air pousse le plastique dans la sienne.",
+  "say": "Au bout, le papier et le carton tombent dans leur caisse, et un souffle d'air pousse le plastique dans la sienne.",
+  "pack": "decouvertes",
+  "words": 21,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -19036,6 +19077,16 @@
   ]
  },
  {
+  "key": "barquette de fraises|.",
+  "text": "Barquette de fraises.",
+  "say": "Barquette de fraises.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "basile a fait la cuisine|.",
   "text": "Basile a fait la cuisine.",
   "say": "Basile a fait la cuisine.",
@@ -19083,6 +19134,16 @@
   "words": 4,
   "fams": [
    "dechets:consigne"
+  ]
+ },
+ {
+  "key": "baskets|.",
+  "text": "Baskets.",
+  "say": "Baskets.",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:option"
   ]
  },
  {
@@ -19259,6 +19320,16 @@
   ]
  },
  {
+  "key": "brique de lait|.",
+  "text": "Brique de lait.",
+  "say": "Brique de lait.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "briques de lait|.",
   "text": "Briques de lait.",
   "say": "Briques de lait.",
@@ -19411,6 +19482,16 @@
   "words": 11,
   "fams": [
    "volcan:reussite"
+  ]
+ },
+ {
+  "key": "c'est le grand tour de l'eau|.",
+  "text": "C'est le grand tour de l'eau !",
+  "say": "C'est le grand tour de l'eau !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -19977,6 +20058,16 @@
   ]
  },
  {
+  "key": "canette|.",
+  "text": "Canette.",
+  "say": "Canette.",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "canettes|.",
   "text": "Canettes.",
   "say": "Canettes.",
@@ -20217,6 +20308,16 @@
   "say": "Centre de tri.",
   "pack": "decouvertes",
   "words": 3,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
+  "key": "cerf-volant|.",
+  "text": "Cerf-volant.",
+  "say": "Cerf-volant.",
+  "pack": "decouvertes",
+  "words": 1,
   "fams": [
    "dechets:option"
   ]
@@ -20666,6 +20767,16 @@
   ]
  },
  {
+  "key": "clac|.",
+  "text": "Clac !",
+  "say": "Clac !",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "comme plume|.",
   "text": "Comme Plume !",
   "say": "Comme Plume !",
@@ -20733,6 +20844,16 @@
   "say": "Courir derrière.",
   "pack": "decouvertes",
   "words": 2,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
+  "key": "cuillère|.",
+  "text": "Cuillère.",
+  "say": "Cuillère.",
+  "pack": "decouvertes",
+  "words": 1,
   "fams": [
    "dechets:option"
   ]
@@ -21811,6 +21932,16 @@
   ]
  },
  {
+  "key": "fais monter le soleil glisse-le vers le haut du ciel|.",
+  "text": "Fais monter le soleil : glisse-le vers le haut du ciel !",
+  "say": "Fais monter le soleil : glisse-le vers le haut du ciel !",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "fais passer le temps glisse le soleil dans le ciel et regarde la lave|.",
   "text": "Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
   "say": "Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
@@ -21918,6 +22049,16 @@
   "words": 6,
   "fams": [
    "dechets:consigne"
+  ]
+ },
+ {
+  "key": "gourde de compote|.",
+  "text": "Gourde de compote.",
+  "say": "Gourde de compote.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "dechets:option"
   ]
  },
  {
@@ -22267,6 +22408,16 @@
   ]
  },
  {
+  "key": "il les lâche dans la caisse du métal|.",
+  "text": "Il les lâche dans la caisse du métal.",
+  "say": "Il les lâche dans la caisse du métal.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "il manque des étapes à toi de les retrouver|.",
   "text": "Il manque des étapes : à toi de les retrouver !",
   "say": "Il manque des étapes : à toi de les retrouver !",
@@ -22294,6 +22445,26 @@
   "words": 9,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "il part dans les égouts jusqu'à la station d'épuration qui nettoie l'eau|.",
+  "text": "Il part dans les égouts, jusqu'à la station d'épuration, qui nettoie l'eau.",
+  "say": "Il part dans les égouts, jusqu'à la station d'épuration, qui nettoie l'eau.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "il pleut|.",
+  "text": "Il pleut !",
+  "say": "Il pleut !",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -22415,6 +22586,66 @@
   "words": 6,
   "fams": [
    "dechets:indice"
+  ]
+ },
+ {
+  "key": "je t'aide j'appuie sur le bouton pour toi|.",
+  "text": "Je t'aide : j'appuie sur le bouton pour toi.",
+  "say": "Je t'aide : j'appuie sur le bouton pour toi.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "je t'aide je touche l'aimant pour toi|.",
+  "text": "Je t'aide : je touche l'aimant pour toi.",
+  "say": "Je t'aide : je touche l'aimant pour toi.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "je t'aide je touche le nuage pour toi|.",
+  "text": "Je t'aide : je touche le nuage pour toi.",
+  "say": "Je t'aide : je touche le nuage pour toi.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "je t'aide la pompe se met en marche|.",
+  "text": "Je t'aide : la pompe se met en marche !",
+  "say": "Je t'aide : la pompe se met en marche !",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "je t'aide le robinet s'ouvre|.",
+  "text": "Je t'aide : le robinet s'ouvre !",
+  "say": "Je t'aide : le robinet s'ouvre !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "je t'aide le soleil monte|.",
+  "text": "Je t'aide : le soleil monte…",
+  "say": "Je t'aide : le soleil monte…",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -23079,6 +23310,16 @@
   ]
  },
  {
+  "key": "l'aimant attrape la boîte de conserve et le couvercle ils sont en fer|.",
+  "text": "L'aimant attrape la boîte de conserve et le couvercle : ils sont en fer.",
+  "say": "L'aimant attrape la boîte de conserve et le couvercle : ils sont en fer.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "l'aimant est en métal lourd pour sa taille il coule|.",
   "text": "L'aimant est en métal, lourd pour sa taille : il coule.",
   "say": "L'aimant est en métal, lourd pour sa taille : il coule.",
@@ -23088,6 +23329,16 @@
    "flotte:erreur",
    "flotte:indice",
    "flotte:reussite"
+  ]
+ },
+ {
+  "key": "l'aimant rouge pend au-dessus du tapis au milieu|.",
+  "text": "L'aimant rouge pend au-dessus du tapis, au milieu.",
+  "say": "L'aimant rouge pend au-dessus du tapis, au milieu.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -23595,6 +23846,17 @@
   ]
  },
  {
+  "key": "la barquette de fraises va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La barquette de fraises va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La barquette de fraises va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "la barquette de fraises va dans le bac jaune|.",
   "text": "La barquette de fraises va dans le bac jaune.",
   "say": "La barquette de fraises va dans le bac jaune.",
@@ -23846,6 +24108,17 @@
   ]
  },
  {
+  "key": "la boîte de conserve va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La boîte de conserve va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La boîte de conserve va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "la boîte de conserve va dans la caisse du métal|.",
   "text": "La boîte de conserve va dans la caisse du métal.",
   "say": "La boîte de conserve va dans la caisse du métal.",
@@ -24001,6 +24274,17 @@
   ]
  },
  {
+  "key": "la bouteille en plastique va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La bouteille en plastique va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La bouteille en plastique va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "la bouteille en plastique va dans la caisse du plastique|.",
   "text": "La bouteille en plastique va dans la caisse du plastique.",
   "say": "La bouteille en plastique va dans la caisse du plastique.",
@@ -24107,6 +24391,17 @@
   ]
  },
  {
+  "key": "la brique de lait va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La brique de lait va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La brique de lait va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "la brique de lait va dans le bac jaune|.",
   "text": "La brique de lait va dans le bac jaune.",
   "say": "La brique de lait va dans le bac jaune.",
@@ -24158,6 +24453,17 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "la canette va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La canette va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La canette va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
   ]
  },
  {
@@ -24532,6 +24838,17 @@
   ]
  },
  {
+  "key": "la gourde de compote va à la poubelle on ne peut plus s'en servir|.",
+  "text": "La gourde de compote va à la poubelle : on ne peut plus s'en servir.",
+  "say": "La gourde de compote va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "la gourde de compote va dans le bac jaune|.",
   "text": "La gourde de compote va dans le bac jaune.",
   "say": "La gourde de compote va dans le bac jaune.",
@@ -24612,6 +24929,16 @@
   "words": 3,
   "fams": [
    "flotte:option"
+  ]
+ },
+ {
+  "key": "là l'aimant|.",
+  "text": "Là, l'aimant !",
+  "say": "Là, l'aimant !",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -24846,6 +25173,46 @@
   "fams": [
    "volcan:indice",
    "volcan:reussite"
+  ]
+ },
+ {
+  "key": "là le bouton vert|.",
+  "text": "Là, le bouton vert !",
+  "say": "Là, le bouton vert !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "là le gros bouton vert|.",
+  "text": "Là, le gros bouton vert !",
+  "say": "Là, le gros bouton vert !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "là le nuage|.",
+  "text": "Là, le nuage !",
+  "say": "Là, le nuage !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "là le robinet|.",
+  "text": "Là, le robinet !",
+  "say": "Là, le robinet !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -25282,6 +25649,16 @@
   "words": 13,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "la pompe aspire ploc|.",
+  "text": "La pompe aspire Ploc.",
+  "say": "La pompe aspire Ploc.",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -25848,6 +26225,16 @@
   "words": 6,
   "fams": [
    "dechets:erreur"
+  ]
+ },
+ {
+  "key": "le bouton vert est sur la petite maison de la pompe au bord de la rivière|.",
+  "text": "Le bouton vert est sur la petite maison de la pompe, au bord de la rivière.",
+  "say": "Le bouton vert est sur la petite maison de la pompe, au bord de la rivière.",
+  "pack": "decouvertes",
+  "words": 16,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -26775,6 +27162,16 @@
   ]
  },
  {
+  "key": "le gros bouton vert est juste à côté d'octave|.",
+  "text": "Le gros bouton vert est juste à côté d'Octave.",
+  "say": "Le gros bouton vert est juste à côté d'Octave.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "le jeter|.",
   "text": "Le jeter.",
   "say": "Le jeter.",
@@ -27169,6 +27566,17 @@
   ]
  },
  {
+  "key": "le mouchoir sale va à la poubelle on ne peut plus s'en servir|.",
+  "text": "Le mouchoir sale va à la poubelle : on ne peut plus s'en servir.",
+  "say": "Le mouchoir sale va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "le mouchoir sale va dans le bac gris|.",
   "text": "Le mouchoir sale va dans le bac gris.",
   "say": "Le mouchoir sale va dans le bac gris.",
@@ -27262,6 +27670,16 @@
   ]
  },
  {
+  "key": "le nuage est tout lourd de gouttes touche-le pour faire pleuvoir|.",
+  "text": "Le nuage est tout lourd de gouttes : touche-le pour faire pleuvoir !",
+  "say": "Le nuage est tout lourd de gouttes : touche-le pour faire pleuvoir !",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "le nuage est trop lourd les gouttes tombent|.",
   "text": "Le nuage est trop lourd : les gouttes tombent.",
   "say": "Le nuage est trop lourd : les gouttes tombent.",
@@ -27333,6 +27751,17 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "le paquet de gâteaux va à la poubelle on ne peut plus s'en servir|.",
+  "text": "Le paquet de gâteaux va à la poubelle : on ne peut plus s'en servir.",
+  "say": "Le paquet de gâteaux va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
   ]
  },
  {
@@ -27705,6 +28134,17 @@
   ]
  },
  {
+  "key": "le pot de yaourt va à la poubelle on ne peut plus s'en servir|.",
+  "text": "Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
+  "say": "Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "dechets:indice",
+   "dechets:reussite"
+  ]
+ },
+ {
   "key": "le pot de yaourt va dans la caisse du plastique|.",
   "text": "Le pot de yaourt va dans la caisse du plastique.",
   "say": "Le pot de yaourt va dans la caisse du plastique.",
@@ -27824,6 +28264,16 @@
   "words": 2,
   "fams": [
    "dechets:option"
+  ]
+ },
+ {
+  "key": "le robinet est dans la maison au-dessus de l'évier|.",
+  "text": "Le robinet est dans la maison, au-dessus de l'évier.",
+  "say": "Le robinet est dans la maison, au-dessus de l'évier.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -27973,6 +28423,16 @@
   ]
  },
  {
+  "key": "le soleil chauffe la mer ploc devient de la vapeur et s'envole dans le ciel|.",
+  "text": "Le soleil chauffe la mer : Ploc devient de la vapeur, et s'envole dans le ciel !",
+  "say": "Le soleil chauffe la mer : Ploc devient de la vapeur, et s'envole dans le ciel !",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "le soleil chauffe la mer ploc s'envole dans le ciel en vapeur|.",
   "text": "Le soleil chauffe la mer : Ploc s'envole dans le ciel, en vapeur.",
   "say": "Le soleil chauffe la mer : Ploc s'envole dans le ciel, en vapeur.",
@@ -28001,6 +28461,26 @@
   "words": 5,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "le tapis repart|.",
+  "text": "Le tapis repart.",
+  "say": "Le tapis repart.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "le tapis roulant emporte les déchets|.",
+  "text": "Le tapis roulant emporte les déchets…",
+  "say": "Le tapis roulant emporte les déchets…",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -28329,6 +28809,16 @@
   "words": 3,
   "fams": [
    "tri:rendu"
+  ]
+ },
+ {
+  "key": "le voilà tout propre de retour dans la rivière|.",
+  "text": "Le voilà tout propre, de retour dans la rivière !",
+  "say": "Le voilà tout propre, de retour dans la rivière !",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -29177,6 +29667,16 @@
   ]
  },
  {
+  "key": "livres|.",
+  "text": "Livres.",
+  "say": "Livres.",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "magasin|.",
   "text": "Magasin.",
   "say": "Magasin.",
@@ -29194,6 +29694,16 @@
   "words": 9,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "maintenant ouvre le robinet de la maison|.",
+  "text": "Maintenant, ouvre le robinet de la maison !",
+  "say": "Maintenant, ouvre le robinet de la maison !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -29263,6 +29773,16 @@
   ]
  },
  {
+  "key": "mets la pompe en marche touche le bouton vert|.",
+  "text": "Mets la pompe en marche : touche le bouton vert !",
+  "say": "Mets la pompe en marche : touche le bouton vert !",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "mets le réservoir plus haut que la maison|.",
   "text": "Mets le réservoir plus haut que la maison !",
   "say": "Mets le réservoir plus haut que la maison !",
@@ -29270,6 +29790,26 @@
   "words": 8,
   "fams": [
    "goutte:erreur"
+  ]
+ },
+ {
+  "key": "mets ton doigt sur le soleil et monte tout en haut du ciel|.",
+  "text": "Mets ton doigt sur le soleil, et monte tout en haut du ciel.",
+  "say": "Mets ton doigt sur le soleil, et monte tout en haut du ciel.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "mouchoir sale|.",
+  "text": "Mouchoir sale.",
+  "say": "Mouchoir sale.",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "dechets:option"
   ]
  },
  {
@@ -29364,6 +29904,16 @@
   ]
  },
  {
+  "key": "nounours|.",
+  "text": "Nounours.",
+  "say": "Nounours.",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "octave enfile sa combinaison argentée|.",
   "text": "Octave enfile sa combinaison argentée.",
   "say": "Octave enfile sa combinaison argentée.",
@@ -29394,16 +29944,6 @@
   ]
  },
  {
-  "key": "octave part au volcan aide-le à s'habiller|.",
-  "text": "Octave part au volcan : aide-le à s'habiller !",
-  "say": "Octave part au volcan : aide-le à s'habiller !",
-  "pack": "decouvertes",
-  "words": 7,
-  "fams": [
-   "volcan:intro"
-  ]
- },
- {
   "key": "octave pose un glaçon au soleil|.",
   "text": "Octave pose un glaçon au soleil.",
   "say": "Octave pose un glaçon au soleil.",
@@ -29411,6 +29951,16 @@
   "words": 6,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "octave range la maison|.",
+  "text": "Octave range la maison.",
+  "say": "Octave range la maison.",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "dechets:consigne"
   ]
  },
  {
@@ -29434,11 +29984,11 @@
   ]
  },
  {
-  "key": "octave va s'approcher de la lave|.",
-  "text": "Octave va s'approcher de la lave.",
-  "say": "Octave va s'approcher de la lave.",
+  "key": "octave s'approche de la lave|.",
+  "text": "Octave s'approche de la lave.",
+  "say": "Octave s'approche de la lave.",
   "pack": "decouvertes",
-  "words": 6,
+  "words": 5,
   "fams": [
    "volcan:consigne"
   ]
@@ -29474,6 +30024,16 @@
   ]
  },
  {
+  "key": "on fait la vaisselle avec ploc il devient tout sale|.",
+  "text": "On fait la vaisselle avec Ploc : il devient tout sale !",
+  "say": "On fait la vaisselle avec Ploc : il devient tout sale !",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "on ferme le robinet pendant le brossage|.",
   "text": "On ferme le robinet pendant le brossage.",
   "say": "On ferme le robinet pendant le brossage.",
@@ -29481,6 +30041,86 @@
   "words": 7,
   "fams": [
    "goutte:erreur"
+  ]
+ },
+ {
+  "key": "on garde la cuillère on s'en sert encore|.",
+  "text": "On garde la cuillère : on s'en sert encore.",
+  "say": "On garde la cuillère : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde la petite voiture on s'en sert encore|.",
+  "text": "On garde la petite voiture : on s'en sert encore.",
+  "say": "On garde la petite voiture : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde le ballon on s'en sert encore|.",
+  "text": "On garde le ballon : on s'en sert encore.",
+  "say": "On garde le ballon : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde le cerf-volant on s'en sert encore|.",
+  "text": "On garde le cerf-volant : on s'en sert encore.",
+  "say": "On garde le cerf-volant : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde le nounours on s'en sert encore|.",
+  "text": "On garde le nounours : on s'en sert encore.",
+  "say": "On garde le nounours : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde le puzzle on s'en sert encore|.",
+  "text": "On garde le puzzle : on s'en sert encore.",
+  "say": "On garde le puzzle : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde les baskets on s'en sert encore|.",
+  "text": "On garde les baskets : on s'en sert encore.",
+  "say": "On garde les baskets : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
+  ]
+ },
+ {
+  "key": "on garde les livres on s'en sert encore|.",
+  "text": "On garde les livres : on s'en sert encore.",
+  "say": "On garde les livres : on s'en sert encore.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "dechets:erreur"
   ]
  },
  {
@@ -29992,6 +30632,16 @@
   ]
  },
  {
+  "key": "paquet de gâteaux|.",
+  "text": "Paquet de gâteaux.",
+  "say": "Paquet de gâteaux.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "par où la lave sort-elle du volcan|?",
   "text": "Par où la lave sort-elle du volcan ?",
   "say": "Par où la lave sort-elle du volcan ?",
@@ -30174,6 +30824,16 @@
   ]
  },
  {
+  "key": "petite voiture|.",
+  "text": "Petite voiture.",
+  "say": "Petite voiture.",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
   "key": "petits paquets|.",
   "text": "Petits paquets.",
   "say": "Petits paquets.",
@@ -30254,6 +30914,26 @@
   ]
  },
  {
+  "key": "ploc est dans la rivière|.",
+  "text": "Ploc est dans la rivière.",
+  "say": "Ploc est dans la rivière.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
+  "key": "ploc est dans le nuage|.",
+  "text": "Ploc est dans le nuage.",
+  "say": "Ploc est dans le nuage.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "ploc est revenu chez octave|.",
   "text": "Ploc est revenu chez Octave !",
   "say": "Ploc est revenu chez Octave !",
@@ -30281,7 +30961,8 @@
   "pack": "decouvertes",
   "words": 5,
   "fams": [
-   "goutte:consigne"
+   "goutte:consigne",
+   "goutte:scene"
   ]
  },
  {
@@ -30323,6 +31004,16 @@
   "words": 5,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "ploc tombe sur la montagne il descend le ruisseau puis la rivière et revient à la mer|.",
+  "text": "Ploc tombe sur la montagne, il descend le ruisseau, puis la rivière… et revient à la mer.",
+  "say": "Ploc tombe sur la montagne, il descend le ruisseau, puis la rivière… et revient à la mer.",
+  "pack": "decouvertes",
+  "words": 17,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -30517,6 +31208,26 @@
   ]
  },
  {
+  "key": "puzzle|.",
+  "text": "Puzzle.",
+  "say": "Puzzle.",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:option"
+  ]
+ },
+ {
+  "key": "qu'est-ce qu'on jette à la poubelle|?",
+  "text": "Qu'est-ce qu'on jette à la poubelle ?",
+  "say": "Qu'est-ce qu'on jette à la poubelle ?",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "dechets:consigne"
+  ]
+ },
+ {
   "key": "qu'est-ce qu'on peut jeter dans les toilettes|?",
   "text": "Qu'est-ce qu'on peut jeter dans les toilettes ?",
   "say": "Qu'est-ce qu'on peut jeter dans les toilettes ?",
@@ -30557,6 +31268,16 @@
   ]
  },
  {
+  "key": "qu'est-ce qui le protège de la chaleur|?",
+  "text": "Qu'est-ce qui le protège de la chaleur ?",
+  "say": "Qu'est-ce qui le protège de la chaleur ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "qu'est-ce qui monte dans le ciel|?",
   "text": "Qu'est-ce qui monte dans le ciel ?",
   "say": "Qu'est-ce qui monte dans le ciel ?",
@@ -30572,6 +31293,16 @@
   "say": "Qu'est-ce qui monte tout gris dans le ciel ?",
   "pack": "decouvertes",
   "words": 8,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "qu'est-ce qui protège la tête d'octave|?",
+  "text": "Qu'est-ce qui protège la tête d'Octave ?",
+  "say": "Qu'est-ce qui protège la tête d'Octave ?",
+  "pack": "decouvertes",
+  "words": 6,
   "fams": [
    "volcan:consigne"
   ]
@@ -30888,16 +31619,6 @@
   ]
  },
  {
-  "key": "que met octave sur sa tête|?",
-  "text": "Que met Octave sur sa tête ?",
-  "say": "Que met Octave sur sa tête ?",
-  "pack": "decouvertes",
-  "words": 6,
-  "fams": [
-   "volcan:consigne"
-  ]
- },
- {
   "key": "que met octave sur son visage|?",
   "text": "Que met Octave sur son visage ?",
   "say": "Que met Octave sur son visage ?",
@@ -30954,16 +31675,6 @@
   "say": "Quel appareil sent la terre trembler ?",
   "pack": "decouvertes",
   "words": 6,
-  "fams": [
-   "volcan:consigne"
-  ]
- },
- {
-  "key": "quel habit le protège de la chaleur|?",
-  "text": "Quel habit le protège de la chaleur ?",
-  "say": "Quel habit le protège de la chaleur ?",
-  "pack": "decouvertes",
-  "words": 7,
   "fams": [
    "volcan:consigne"
   ]
@@ -31252,6 +31963,16 @@
   ]
  },
  {
+  "key": "sous le gros aimant rouge il y a deux déchets en fer|.",
+  "text": "Sous le gros aimant rouge, il y a deux déchets en fer.",
+  "say": "Sous le gros aimant rouge, il y a deux déchets en fer.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "sous le lit on serait encore tout près du volcan|.",
   "text": "Sous le lit, on serait encore tout près du volcan !",
   "say": "Sous le lit, on serait encore tout près du volcan !",
@@ -31259,6 +31980,26 @@
   "words": 10,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "stop|.",
+  "text": "Stop !",
+  "say": "Stop !",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
+  "key": "suis la flèche avec le soleil|.",
+  "text": "Suis la flèche, avec le soleil.",
+  "say": "Suis la flèche, avec le soleil.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "goutte:scene"
   ]
  },
  {
@@ -31394,6 +32135,16 @@
   ]
  },
  {
+  "key": "touche l'aimant il va les attraper|.",
+  "text": "Touche l'aimant : il va les attraper !",
+  "say": "Touche l'aimant : il va les attraper !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "dechets:scene"
+  ]
+ },
+ {
   "key": "touche l'eau qui arrive avant d'être nettoyée|.",
   "text": "Touche l'eau qui arrive, avant d'être nettoyée.",
   "say": "Touche l'eau qui arrive, avant d'être nettoyée.",
@@ -31524,6 +32275,16 @@
   ]
  },
  {
+  "key": "touche le gros nuage là-haut|.",
+  "text": "Touche le gros nuage, là-haut.",
+  "say": "Touche le gros nuage, là-haut.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "goutte:scene"
+  ]
+ },
+ {
   "key": "touche le nuage de cendres|.",
   "text": "Touche le nuage de cendres.",
   "say": "Touche le nuage de cendres.",
@@ -31570,6 +32331,8 @@
   "pack": "decouvertes",
   "words": 1,
   "fams": [
+   "dechets:scene",
+   "goutte:scene",
    "volcan:consigne"
   ]
  },
@@ -31611,6 +32374,16 @@
   "words": 7,
   "fams": [
    "tri:reussite"
+  ]
+ },
+ {
+  "key": "tout est trié bravo|.",
+  "text": "Tout est trié, bravo !",
+  "say": "Tout est trié, bravo !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {
@@ -31704,6 +32477,26 @@
   "fams": [
    "volcan:indice",
    "volcan:reussite"
+  ]
+ },
+ {
+  "key": "un déchet c'est ce qu'on ne peut plus utiliser un emballage vide un mouchoir sale|.",
+  "text": "Un déchet, c'est ce qu'on ne peut plus utiliser : un emballage vide, un mouchoir sale…",
+  "say": "Un déchet, c'est ce qu'on ne peut plus utiliser : un emballage vide, un mouchoir sale…",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "dechets:indice"
+  ]
+ },
+ {
+  "key": "un déchet c'est ce qu'on ne peut plus utiliser|.",
+  "text": "Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "say": "Un déchet, c'est ce qu'on ne peut plus utiliser.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "dechets:erreur"
   ]
  },
  {
@@ -32072,6 +32865,16 @@
   "words": 7,
   "fams": [
    "dechets:intro"
+  ]
+ },
+ {
+  "key": "voici le centre de tri le camion y a vidé les déchets|.",
+  "text": "Voici le centre de tri : le camion y a vidé les déchets.",
+  "say": "Voici le centre de tri : le camion y a vidé les déchets.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "dechets:scene"
   ]
  },
  {

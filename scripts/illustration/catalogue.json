@@ -10279,6 +10279,281 @@
    ],
    "module": "pictos",
    "rendu": 3
+  },
+  "goutte-vivante/nature-fond": {
+   "fichier": "goutte-vivante/nature-fond.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "goutte-vivante/nuage": {
+   "fichier": "goutte-vivante/nuage.webp",
+   "boite": [
+    145.5,
+    21.0,
+    195.5,
+    81.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante"
+  },
+  "goutte-vivante/nuage-pluie": {
+   "fichier": "goutte-vivante/nuage-pluie.webp",
+   "boite": [
+    139.5,
+    18.0,
+    207.0,
+    86.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante"
+  },
+  "goutte-vivante/mer-chaude": {
+   "fichier": "goutte-vivante/mer-chaude.webp",
+   "boite": [
+    619.5,
+    321.5,
+    220.5,
+    59.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante"
+  },
+  "goutte-vivante/ville-fond": {
+   "fichier": "goutte-vivante/ville-fond.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "goutte-vivante/robinet-ouvert": {
+   "fichier": "goutte-vivante/robinet-ouvert.webp",
+   "boite": [
+    603.5,
+    222.5,
+    33.0,
+    66.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "goutte_vivante"
+  },
+  "goutte-vivante/ploc-content": {
+   "fichier": "goutte-vivante/ploc-content.webp",
+   "boite": [
+    13.5,
+    8.0,
+    45.5,
+    69.0
+   ],
+   "cadre": [
+    72,
+    90
+   ],
+   "module": "goutte_vivante",
+   "points": {
+    "milieu": [
+     0.4945,
+     0.6667
+    ]
+   }
+  },
+  "goutte-vivante/ploc-waouh": {
+   "fichier": "goutte-vivante/ploc-waouh.webp",
+   "boite": [
+    13.5,
+    8.0,
+    45.5,
+    69.0
+   ],
+   "cadre": [
+    72,
+    90
+   ],
+   "module": "goutte_vivante",
+   "points": {
+    "milieu": [
+     0.4945,
+     0.6667
+    ]
+   }
+  },
+  "goutte-vivante/ploc-cligne": {
+   "fichier": "goutte-vivante/ploc-cligne.webp",
+   "boite": [
+    13.5,
+    8.0,
+    45.5,
+    69.0
+   ],
+   "cadre": [
+    72,
+    90
+   ],
+   "module": "goutte_vivante",
+   "points": {
+    "milieu": [
+     0.4945,
+     0.6667
+    ]
+   }
+  },
+  "centre-tri/fond": {
+   "fichier": "centre-tri/fond.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "centre-tri/bouton": {
+   "fichier": "centre-tri/bouton.webp",
+   "boite": [
+    116.0,
+    294.0,
+    32.0,
+    32.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri"
+  },
+  "centre-tri/bouton-allume": {
+   "fichier": "centre-tri/bouton-allume.webp",
+   "boite": [
+    92.5,
+    272.5,
+    79.0,
+    79.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri"
+  },
+  "centre-tri/aimant": {
+   "fichier": "centre-tri/aimant.webp",
+   "boite": [
+    415.0,
+    104.5,
+    72.0,
+    60.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri",
+   "points": {
+    "bas": [
+     0.4861,
+     0.8583
+    ]
+   }
+  },
+  "centre-tri/octave-regarde": {
+   "fichier": "centre-tri/octave-regarde.webp",
+   "boite": [
+    2.0,
+    273.0,
+    117.0,
+    132.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri",
+   "points": {
+    "pieds": [
+     0.4957,
+     0.9318
+    ]
+   }
+  },
+  "centre-tri/octave-montre": {
+   "fichier": "centre-tri/octave-montre.webp",
+   "boite": [
+    2.0,
+    273.0,
+    128.0,
+    132.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri",
+   "points": {
+    "pieds": [
+     0.4531,
+     0.9318
+    ]
+   }
+  },
+  "centre-tri/octave-waouh": {
+   "fichier": "centre-tri/octave-waouh.webp",
+   "boite": [
+    2.0,
+    273.0,
+    117.0,
+    132.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "centre_tri",
+   "points": {
+    "pieds": [
+     0.4957,
+     0.9318
+    ]
+   }
   }
  }
 }
