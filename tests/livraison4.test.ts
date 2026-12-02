@@ -24,7 +24,6 @@ const { knownSet } = await import("../src/content");
 const { makeRng } = await import("../src/core");
 const { COLORS, SHAPES } = await import("../src/activities/motifs");
 const { _triData, binArt, binArtTrace } = await import("../src/activities/tri");
-const { coupeSVG } = await import("../src/activities/volcan_art");
 import type { Ctx, View } from "../src/host";
 
 const surDisque = (fichier: string) => existsSync(join(root, "public", fichier));
@@ -97,63 +96,38 @@ describe("les objets dessinés des jeux", () => {
   });
 });
 
-describe("le volcan coupé dessiné", () => {
-  // Les boîtes des images posées dans le volcan (repère 200 × 160) et les zones touchables des cinq parties.
-  const svg = coupeSVG();
-  const boite = (nom: string) => {
-    const m = new RegExp(`<image[^>]*href="[^"]*volcan-${nom}\\.webp[^"]*" x="([\\d.]+)" y="([\\d.]+)" width="([\\d.]+)" height="([\\d.]+)"`).exec(svg);
-    expect(m === null ? `volcan-${nom} : absent` : nom).toBe(nom);
-    const [x, y, l, h] = m!.slice(1).map(Number);
-    return { x0: x, y0: y, x1: x + l, y1: y + h };
-  };
-  const zone = (t: string) => {
-    const m = new RegExp(`data-t="${t}"[^>]*>.*?<rect class="hit" x="([\\d.]+)" y="([\\d.]+)" width="([\\d.]+)" height="([\\d.]+)"`).exec(svg);
-    const [x, y, l, h] = m!.slice(1).map(Number);
-    return { x0: x, y0: y, x1: x + l, y1: y + h };
-  };
-  const dedans = (b: { x0: number; y0: number; x1: number; y1: number }, x: number, y: number) => x >= b.x0 && x <= b.x1 && y >= b.y0 && y <= b.y1;
-  test("les cinq parties sont toujours touchables, chacune avec sa zone généreuse ; les images ne prennent pas le doigt", () => {
-    for (const t of ["chambre", "cheminee", "cratere", "coulee", "cendres"]) expect(svg).toContain(`data-t="${t}"`);
-    expect((svg.match(/class="hit"/g) ?? []).length).toBe(5);
-    // une image SVG se touche sur tout son rectangle : le nuage couvrirait le cratère, la coulée la cheminée
-    const imgs = svg.match(/<image[^>]*>/g) ?? [];
-    expect(imgs.length).toBeGreaterThanOrEqual(4);
-    for (const i of imgs) expect(i).toContain('pointer-events="none"');
-  });
-  test("chaque partie dessinée tombe sous sa zone touchable", () => {
-    const fond = boite("coupe"), lave = boite("cratere-lave"), coulee = boite("coulee"), nuage = boite("nuage");
-    // la poche de magma et la cheminée sont peintes dans le fond
-    const ch = zone("chambre"), che = zone("cheminee");
-    for (const [x, y] of [[ch.x0, ch.y0], [ch.x1, ch.y1], [che.x0, che.y0], [che.x1, che.y1]]) expect(dedans(fond, x, y)).toBe(true);
-    // la lave du cratère est au milieu de la zone du cratère
-    const cr = zone("cratere");
-    expect(dedans(cr, (lave.x0 + lave.x1) / 2, (lave.y0 + lave.y1) / 2)).toBe(true);
-    // la coulée passe par sa zone (le début et la fin du tracé touchable)
-    for (const [x, y] of [[127, 54], [170, 101]]) expect(dedans(coulee, x, y)).toBe(true);
-    // le nuage couvre le milieu de sa zone, et ne dépasse pas le haut du dessin
-    const ce = zone("cendres");
-    expect(dedans(nuage, (ce.x0 + ce.x1) / 2, (ce.y0 + ce.y1) / 2)).toBe(true);
-    expect(nuage.y0).toBeGreaterThanOrEqual(0);
-  });
-  test("avant l'éruption, le cratère est vide : sa lave est cachée, le magma attend en bas de la cheminée", () => {
-    const avant = coupeSVG({ flow: false, cloud: false, level: 0.06 });
-    expect(avant).toMatch(/class="vcratere-lave"[^>]*style="opacity:0"/);
-    expect(avant).not.toContain("volcan-coulee");
-    expect(avant).not.toContain("volcan-nuage");
-    expect(coupeSVG()).not.toContain("opacity:0");
+// Le volcan coupé de la livraison 4 a laissé la place à la coupe vivante du lot D (tests/retours-essai-d.test.ts) :
+// on garde ici ce que la livraison 4 vérifiait, les parties qu'on touche et les images qui ne prennent pas le doigt.
+describe("le volcan coupé dessiné (la coupe vivante, depuis le lot D)", () => {
+  withDom("les cinq parties sont touchables, chacune avec sa zone ; les zones sont posées par-dessus toutes les images", () => {
+    let vu = 0;
+    for (let g = 1; g <= 40 && vu < 3; g++) {
+      const { stage } = rendu("volcan", 1, g);
+      const svg = stage.querySelector(".vv svg");
+      if (!svg || !svg.querySelector("[data-t]")) { stage.remove(); continue; }
+      vu++;
+      for (const t of ["chambre", "cheminee", "cratere", "coulee", "cendres"]) expect(svg.querySelector(`[data-t="${t}"]`)).not.toBeNull();
+      expect(svg.querySelectorAll(".hit").length).toBe(6); // la coulée a deux tracés, un sur chaque pente
+      // une image SVG se touche sur tout son rectangle : le calque des zones est le dernier, au-dessus de tout
+      expect(svg.lastElementChild!.getAttribute("data-p")).toBe("zones");
+      expect(svg.lastElementChild!.querySelectorAll("image").length).toBe(0);
+      stage.remove();
+    }
+    expect(vu).toBe(3);
   });
 });
 
 describe("les jeux redessinés, à tous les niveaux", () => {
   // (le goûter est habillé par la feuille de style : ses assiettes et sa boîte sont vérifiées plus bas)
   const JEUX: [string, number[]][] = [["marche", [1, 2, 3, 4, 5, 6]], ["flotte", [1, 2, 3]], ["motifs", [1, 2, 3, 4, 5]],
-    ["bip", [1, 2, 3, 4, 5]], ["tri", [1, 2, 3, 4, 5, 6]], ["volcan", [1, 2]]]; // volcan : le volcan coupé (parties, magma)
+    ["bip", [1, 2, 3, 4, 5]], ["tri", [1, 2, 3, 4, 5, 6]], ["volcan", [1, 2]]]; // volcan : la coupe vivante (parties, magma)
   withDom("chaque plateau montre des objets dessinés, et chaque image qu'il demande existe", () => {
     for (const [id, niveaux] of JEUX) for (const n of niveaux) for (const g of [3, 8]) {
       const { stage } = rendu(id, n, g * 10 + n);
-      if (id === "volcan" && !stage.querySelector(".vcoupe")) { stage.remove(); continue; } // les autres questions du volcan : des cartes
+      if (id === "volcan" && !stage.querySelector(".vv")) { stage.remove(); continue; } // les autres questions du volcan : des cartes
       const vues = images(stage.innerHTML);
-      expect(vues.some((f) => f.includes("illustrations/activites/")) ? id : `${id} niveau ${n} : aucun objet dessiné`).toBe(id);
+      const dossier = id === "volcan" ? "illustrations/volcan-vivant/" : "illustrations/activites/"; // le volcan : la coupe vivante (lot D)
+      expect(vues.some((f) => f.includes(dossier)) ? id : `${id} niveau ${n} : aucun objet dessiné`).toBe(id);
       for (const f of vues) expect(surDisque(f) ? f : `${f} : introuvable`).toBe(f);
       stage.remove();
     }

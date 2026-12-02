@@ -318,7 +318,8 @@ def _element(nom):
     return e
 
 def _elements():
-    return {nom: _element(nom) for nom in sources()}
+    seuls = [x for x in os.environ.get("ATELIER_SEULS", "").split(",") if x]  # voir fabriquer.py
+    return {nom: _element(nom) for nom in sources() if not seuls or any(nom.startswith(x) for x in seuls)}
 
 class _Paresseux(dict):
     """ELEMENTS se remplit à la première lecture (bun lit les dessins de l'appli) ; rasterise d'un coup avant de peindre."""

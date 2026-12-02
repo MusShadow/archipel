@@ -204,16 +204,30 @@ export const dartSVG = (id: string) => image(`dechets/${id}`) ? picto(`dechets/$
 // La rue : le trottoir, la route, le camion (l'arrière à gauche) et l'éboueur. La zone du lève-conteneur reçoit la
 // poubelle glissée par l'enfant.
 export const RUE = { w: 320, h: 170, lift: { x: 146, y: 54, w: 60, h: 76 }, bin: { x: 16, y: 58, s: 62 } };
-// La rue peinte (livraison 4 bis) : le fond, le camion (il repart : son calque bouge seul), l'éboueur, dans le même cadre
-// que le tracé ; la zone où l'on dépose la poubelle reste la même.
-const RUE_PEINTE = ["dechets/rue-fond", "dechets/rue-camion", "dechets/rue-eboueur"];
-export const rueSVG = () => RUE_PEINTE.every((n) => image(n))
-  ? `<svg viewBox="0 0 ${RUE.w} ${RUE.h}" aria-hidden="true" style="display:block;width:100%;height:100%;overflow:visible">`
+// La rue peinte (livraison 4 bis) : le fond et l'éboueur, dans le même cadre que le tracé ; la zone où l'on dépose la
+// poubelle reste la même. Lot D (retours de l'essai) : le camion est une marionnette peinte, en pièces
+// (scripts/illustration/marionnettes.py) : la caisse, deux roues qui tournent quand il roule, et le lève-conteneur qui
+// tourne autour de son axe en emportant la poubelle. L'éboueur recule un peu : la poubelle s'accroche juste devant lui.
+const RUE_PEINTE = ["dechets/rue-fond", "dechets/rue-eboueur"];
+const CAMION_PIECES = ["marionnettes/camion-caisse", "marionnettes/camion-roue", "marionnettes/camion-bras"];
+export const EBOUEUR_RECUL = -26;
+/** Le camion en pièces : l'axe du lève-conteneur, le milieu de la poubelle accrochée, les deux roues (unités de la rue). */
+export function camionPieces() {
+  const i = image("marionnettes/camion-bras")?.infos ?? {};
+  const n = (k: string, d: number) => Number(i[k] ?? d);
+  return { axe: [n("axeX", 176), n("axeY", 72)] as [number, number], accroche: [n("accrocheX", 147), n("accrocheY", 98)] as [number, number],
+    roues: [[n("roue1X", 206), n("roueY", 124)], [n("roue2X", 282), n("roueY", 124)]] as [number, number][], rayon: n("roueR", 11) };
+}
+export const rueSVG = () => {
+  if (![...RUE_PEINTE, ...CAMION_PIECES].every((n) => image(n))) return rueTrace();
+  const c = camionPieces();
+  const roue = (k: number) => `<g class="droue" data-x="${c.roues[k][0]}" data-y="${c.roues[k][1]}"><g transform="translate(${c.roues[k][0] - c.roues[0][0]} 0)">${calqueSVG("marionnettes/camion-roue", 0, 0, 1)}</g></g>`;
+  return `<svg viewBox="0 0 ${RUE.w} ${RUE.h}" aria-hidden="true" style="display:block;width:100%;height:100%;overflow:visible">`
     + calqueSVG("dechets/rue-fond", 0, 0, 1)
-    + `<g class="dtruck">${calqueSVG("dechets/rue-camion", 0, 0, 1)}</g>`
-    + `<g class="deboueur">${calqueSVG("dechets/rue-eboueur", 0, 0, 1)}</g>`
-    + `<rect class="dlift" x="${RUE.lift.x}" y="${RUE.lift.y}" width="${RUE.lift.w}" height="${RUE.lift.h}" rx="10" fill="rgba(255,193,69,.0)" stroke="none"/></svg>`
-  : rueTrace();
+    + `<g class="deboueur" transform="translate(${EBOUEUR_RECUL} 0)">${calqueSVG("dechets/rue-eboueur", 0, 0, 1)}</g>`
+    + `<g class="dtruck">${calqueSVG("marionnettes/camion-caisse", 0, 0, 1)}${roue(0)}${roue(1)}<g class="dbras">${calqueSVG("marionnettes/camion-bras", 0, 0, 1)}</g></g>`
+    + `<rect class="dlift" x="${RUE.lift.x}" y="${RUE.lift.y}" width="${RUE.lift.w}" height="${RUE.lift.h}" rx="10" fill="rgba(255,193,69,.0)" stroke="none"/></svg>`;
+};
 // Le tracé de la rue : la source de la rue peinte (atelier), et le secours.
 export const rueTrace = () => `<svg viewBox="0 0 ${RUE.w} ${RUE.h}" aria-hidden="true" style="display:block;width:100%;height:100%;overflow:visible">`
   + `<g class="dfond"><g opacity=".55"><path d="M6 112 V70 L30 50 L54 70 V112 Z" fill="#FFF2D6" ${K2}/><rect x="22" y="84" width="16" height="28" fill="#C8955F" ${K2}/><path d="M62 112 V60 H104 V112 Z" fill="#E6E2D8" ${K2}/><rect x="70" y="70" width="10" height="10" fill="#9AC7E8"/><rect x="86" y="70" width="10" height="10" fill="#9AC7E8"/></g>`

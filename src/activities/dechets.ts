@@ -13,7 +13,7 @@ import { optionText, type ActivityModule, type Ctx, type Item, type View } from 
 import { emoji } from "../lexique";
 import { sfx, type TriSettings } from "../services";
 import { glow, h, medallion, sleep } from "../ui";
-import { DART, RUE, dartSVG, dechetsStickerSVG, rueSVG } from "./dechets_art";
+import { DART, RUE, camionPieces, dartSVG, dechetsStickerSVG, rueSVG } from "./dechets_art";
 import { sortBoard, type SortBoard } from "./glisser";
 import { THING, THINGS, binArt, binsFor, triSettings, type Bin } from "./tri";
 import { TART, tartSVG } from "./tri_art";
@@ -375,10 +375,24 @@ const introShown = new WeakMap<Ctx, Set<string>>();
 const reduitAnim = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // ---------- 1. La rue : glisser la poubelle jusqu'au camion ----------
+// Lot D (retours de l'essai) : le camion est une marionnette peinte. Il arrive en roulant ; son lève-conteneur attrape la
+// poubelle, la soulève par-dessus la benne et la vide ; il la repose, l'éboueur la remet sur le trottoir, et le camion
+// repart en roulant, en klaxonnant. « Réduire les animations » : rien ne glisse ; la poubelle se montre levée et ouverte
+// au-dessus de la benne un instant, puis reposée.
 interface Rue { help: () => Promise<void>; show: () => void; hint: () => void }
+const ANGLE_LEVE = 150; // le lève-conteneur tourne de 150° : la poubelle, à l'envers, se vide dans la benne
+const COURBES = { doux: (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2), sortie: (t: number) => 1 - (1 - t) ** 3, entree: (t: number) => t * t * t };
+/** Un mouvement calculé image par image (le camion, le lève-conteneur et la poubelle bougent ensemble). */
+const tween = (ms: number, f: (u: number) => void, courbe: keyof typeof COURBES = "doux") => new Promise<void>((res) => {
+  if (reduitAnim() || typeof requestAnimationFrame !== "function") { f(1); res(); return; }
+  const t0 = performance.now();
+  const pas = (t: number) => { const u = Math.min(1, (t - t0) / ms); f(COURBES[courbe](u)); if (u < 1) requestAnimationFrame(pas); else res(); };
+  requestAnimationFrame(pas);
+});
 const animate = (el: HTMLElement, frames: Keyframe[], ms: number, easing = "ease-in-out") => new Promise<void>((res) => {
   el.style.transform = String(frames[frames.length - 1].transform ?? "");
-  if (!el.animate) { res(); return; }
+  // « Réduire les animations » : la dernière image tout de suite (la règle CSS n'arrête pas une animation du script)
+  if (!el.animate || reduitAnim()) { res(); return; }
   const a = el.animate(frames, { duration: ms, easing });
   a.onfinish = a.oncancel = () => res();
 });
@@ -392,6 +406,17 @@ function renderCamion(item: DechetsItem, view: View) {
   wrap.appendChild(bin);
   view.stage.appendChild(wrap);
   const lift = wrap.querySelector<SVGElement>(".dlift")!, truck = wrap.querySelector<SVGElement>(".dtruck")!;
+  const bras = wrap.querySelector<SVGGElement>(".dbras"), roues = Array.from(wrap.querySelectorAll<SVGGElement>(".droue"));
+  const cam = camionPieces();
+  if (bras) wrap.classList.add("dpieces");
+  // le camion roule : la caisse avance de x (unités de la rue), les roues tournent d'autant
+  const rouler = (x: number) => {
+    truck.setAttribute("transform", `translate(${x.toFixed(2)} 0)`);
+    for (const r of roues) r.setAttribute("transform", `rotate(${((x / cam.rayon) * 180 / Math.PI).toFixed(1)} ${r.dataset.x} ${r.dataset.y})`);
+  };
+  // il arrive (la poubelle peut déjà être prise : on l'attend pour la vider)
+  let arrivee = !bras || reduitAnim();
+  const arrive = arrivee ? Promise.resolve() : (rouler(210), sfx.vroom(), tween(1400, (u) => rouler(210 * (1 - u)), "sortie").then(() => { arrivee = true; }));
   let dx = 0, dy = 0, busy = false, done = false, selected = false;
   let lastUp = { t: -1e9, x: NaN, y: NaN };
   const inside = (r: DOMRect, x: number, y: number, m = 0) => x >= r.left - m && x <= r.right + m && y >= r.top - m && y <= r.bottom + m;
@@ -423,10 +448,88 @@ function renderCamion(item: DechetsItem, view: View) {
       a.onfinish = a.oncancel = () => d.remove();
     });
   }
+  // La poubelle à l'envers, ouverte au-dessus de la benne : trois déchets de ce bac en tombent (rien avec « réduire les
+  // animations »). ouverture : où sort ce qui tombe (px de l'écran) ; benne : où il tombe.
+  function verserLeve(ouverture: { x: number; y: number }, benne: { x: number; y: number }) {
+    if (!document.body.animate || reduitAnim()) return;
+    const ids = THINGS.filter((x) => b.cats.includes(x.cat) && TART[x.id]).map((x) => x.id);
+    const wr = wrap.getBoundingClientRect();
+    if (!ids.length || !wr.width) return;
+    const taille = (wr.width / RUE.w) * 22;
+    ids.sort(() => Math.random() - 0.5).slice(0, 3).forEach((id, i) => {
+      const d = h("span", { class: "dchute", "aria-hidden": "true", html: tartSVG(id) });
+      d.style.width = `${(taille / wr.width) * 100}%`; d.style.height = `${(taille / wr.height) * 100}%`;
+      d.style.left = `${((ouverture.x - taille / 2 - wr.left) / wr.width) * 100}%`;
+      d.style.top = `${((ouverture.y - taille / 2 - wr.top) / wr.height) * 100}%`;
+      wrap.appendChild(d);
+      const fx = benne.x - ouverture.x + (i - 1) * taille * 0.4, fy = benne.y - ouverture.y;
+      const a = d.animate([
+        { transform: "translate(0,0) rotate(0deg) scale(.7)", opacity: 0 },
+        { transform: `translate(${fx * 0.2}px,${fy * 0.15}px) rotate(${30 + i * 25}deg) scale(1)`, opacity: 1, offset: 0.2 },
+        { transform: `translate(${fx}px,${fy}px) rotate(${110 + i * 35}deg) scale(.9)`, opacity: 1, offset: 0.8 },
+        { transform: `translate(${fx}px,${fy + taille * 0.4}px) rotate(${130 + i * 35}deg) scale(.8)`, opacity: 0 },
+      ], { duration: 620, delay: i * 110, easing: "cubic-bezier(.4,.05,.7,.65)", fill: "both" });
+      a.onfinish = a.oncancel = () => d.remove();
+    });
+  }
+  async function lever() {
+    if (!arrivee) {
+      // posée avant que le camion soit là : elle redescend sur le trottoir, et l'attend (elle ne flotte pas en l'air)
+      const from = `translate(${dx}px,${dy}px)`;
+      dx = 0; dy = 0;
+      await animate(bin, [{ transform: from }, { transform: "translate(0px,0px)" }], 300);
+    }
+    await arrive;
+    if (!view.stage.isConnected) return;
+    const wr = wrap.getBoundingClientRect(), k = wr.width / RUE.w;
+    const br = bin.getBoundingClientRect();
+    // le milieu visible de la poubelle (son dessin n'emplit pas son cadre) va sur le crochet du lève-conteneur
+    const tx = dx + (wr.left + cam.accroche[0] * k - (br.left + br.width * 0.55)), ty = dy + (wr.top + cam.accroche[1] * k - (br.top + br.height * 0.65));
+    await animate(bin, [{ transform: `translate(${dx}px,${dy}px)` }, { transform: `translate(${tx}px,${ty}px)` }], 350);
+    if (!view.stage.isConnected) return;
+    // la poubelle tourne avec le bras, autour de son axe : même rotation, même centre, à chaque image
+    const L = { x: br.left - dx, y: br.top - dy }, P = { x: wr.left + cam.axe[0] * k, y: wr.top + cam.axe[1] * k };
+    const w = br.width, hh = br.height;
+    const poser = (deg: number) => {
+      const a = (deg * Math.PI) / 180, co = Math.cos(a), si = Math.sin(a);
+      const vx = tx + L.x - P.x, vy = ty + L.y - P.y;
+      bin.style.transformOrigin = "0 0";
+      bin.style.transform = `translate(${(P.x - L.x + co * vx - si * vy).toFixed(1)}px,${(P.y - L.y + si * vx + co * vy).toFixed(1)}px) rotate(${deg.toFixed(1)}deg)`;
+      bras!.setAttribute("transform", `rotate(${deg.toFixed(1)} ${cam.axe[0]} ${cam.axe[1]})`);
+      return { co, si, ox: P.x - L.x + co * vx - si * vy, oy: P.y - L.y + si * vx + co * vy };
+    };
+    // « Réduire les animations » : tween saute à la fin ; on voit la poubelle levée, ouverte au-dessus de la benne, un
+    // instant, sans mouvement, puis reposée
+    sfx.whoosh();
+    await tween(900, (u) => { poser(ANGLE_LEVE * u); });
+    if (!view.stage.isConnected) return;
+    bin.classList.add("open"); sfx.rumble(0.5);
+    const q = poser(ANGLE_LEVE);
+    // l'ouverture : le haut du dessin de la poubelle, au milieu (55 % de sa largeur, 34 % de sa hauteur)
+    const qx = w * 0.55, qy = hh * 0.34;
+    verserLeve({ x: L.x + q.ox + q.co * qx - q.si * qy, y: L.y + q.oy + q.si * qx + q.co * qy }, { x: wr.left + 214 * k, y: wr.top + 62 * k });
+    await sleep(reduitAnim() ? 1100 : 900);
+    if (!view.stage.isConnected) return;
+    bin.classList.remove("open");
+    await tween(700, (u) => { poser(ANGLE_LEVE * (1 - u)); });
+    bin.style.transformOrigin = "";
+    bin.style.transform = `translate(${tx}px,${ty}px)`;
+    if (!view.stage.isConnected) return;
+    // l'éboueur remet la poubelle vide sur le trottoir ; le camion repart en roulant
+    void animate(bin, [{ transform: `translate(${tx}px,${ty}px)` }, { transform: "translate(0px,0px)" }], 600);
+    wrap.classList.add("dgo"); sfx.vroom(); sfx.honk();
+    void tween(1300, (u) => { rouler(230 * u); truck.setAttribute("opacity", String(1 - Math.max(0, (u - 0.6) / 0.4))); }, "entree");
+  }
   async function empty(after?: Promise<unknown>) {
     if (done) return;
     done = busy = true;
     glow(bin, false); wrap.classList.remove("hinted"); wrap.querySelector(".dfinger")?.remove();
+    if (bras) {
+      await lever();
+      await Promise.all([sleep(1150), after]);
+      if (view.stage.isConnected) view.answer(true, null);
+      return;
+    }
     const br = bin.getBoundingClientRect(), lr = lift.getBoundingClientRect();
     const tx = dx + (lr.left + lr.width * 0.36 - (br.left + br.width / 2)), ty = dy + (lr.bottom - lr.height * 0.08 - br.bottom);
     await animate(bin, [{ transform: `translate(${dx}px,${dy}px)` }, { transform: `translate(${tx}px,${ty}px)` }], 380);

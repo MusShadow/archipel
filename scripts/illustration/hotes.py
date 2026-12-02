@@ -272,19 +272,32 @@ TENTACULES_OCTAVE = {
     "peur": ([(96, 160), (76, 170), (72, 190), (90, 200), (106, 192), (100, 184)], [(144, 160), (164, 170), (168, 190), (150, 200), (134, 192), (140, 184)]),
     "colere": ([(96, 160), (64, 170), (46, 158), (50, 142), (62, 144), (60, 156)], [(144, 160), (176, 170), (194, 158), (190, 142), (178, 144), (180, 156)]),
     "triste": ([(96, 160), (90, 198), (86, 236), (84, 256)], [(144, 160), (150, 198), (154, 236), (156, 256)]),
+    # lot D : Octave volcanologue montre le volcan (tentacule droit tendu vers le haut, à droite)
+    "montre": ([(96, 160), (84, 196), (60, 226), (40, 228), (34, 212), (46, 206)],
+               [(144, 156), (172, 144), (200, 126), (224, 108), (238, 98), (246, 102)]),
+    # … et à gauche (Octave montre les poubelles à Basile, dans le grand tri)
+    "montre_g": ([(96, 156), (68, 144), (40, 126), (16, 108), (2, 98), (-6, 102)],
+                 [(144, 160), (156, 196), (180, 226), (200, 228), (206, 212), (194, 206)]),
     "decu": ([(96, 160), (80, 198), (68, 232), (60, 250), (52, 252)], [(144, 160), (160, 198), (172, 232), (180, 250), (188, 252)]),
 }
 
-def octave(R, x, y, s=1.0, expr="content", salut=False, pose=None):
-    """Octave de face, (x, y) = milieu de la tête. Repère local ~ 240 x 260. pose : voir TENTACULES_OCTAVE."""
+def octave(R, x, y, s=1.0, expr="content", salut=False, pose=None, combi=False, casque=True, masque=False, only=None):
+    """Octave de face, (x, y) = milieu de la tête. Repère local ~ 240 x 260. pose : voir TENTACULES_OCTAVE.
+    Lot D : combi=True l'habille en volcanologue (casque argenté, col et manches argentés), casque=False le laisse
+    sans casque, masque=True ajoute le masque à gaz ; only="casque" ne peint que le casque, posé exactement là où il
+    est sur le dessin complet (la marionnette le fait tomber sur sa tête)."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
+    muet0 = getattr(R, "mute", False)
+    R.mute = muet0 or only is not None
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-120, -110))
     peau = Mat(puff=26, spec=0.25, shin=18, rim=0.35, line_w=1.8)
     tm = Mat(puff=8, spec=0.18, shin=18, rim=0.3, line_w=1.5)
     # tentacules de derrière, plus sombres
     for pts in (([(88, 160), (54, 176), (26, 170), (18, 150), (30, 142)]), ([(152, 160), (186, 176), (214, 170), (222, 150), (210, 142)])):
         _tentacule(R, pts, 13, OCT_D, tm, ventouses=False)
+        if combi:
+            _manche(R, pts, 13, sombre=True)
     # tentacules de devant : quatre qui s'enroulent vers l'extérieur
     devant = [[(96, 160), (84, 196), (60, 226), (40, 228), (34, 212), (46, 206)],
               [(112, 166), (108, 206), (100, 238), (86, 250), (74, 242), (82, 232)],
@@ -297,12 +310,16 @@ def octave(R, x, y, s=1.0, expr="content", salut=False, pose=None):
         devant.append([(144, 160), (156, 196), (180, 226), (200, 228), (206, 212), (194, 206)])
     for pts in devant:
         _tentacule(R, pts, 14, OCT, tm)
+        if combi:
+            _manche(R, pts, 14)
     # tête en bulbe, taches claires
     tete = None
     taches = m_union(*[R.mask(ellipse(tx, ty, rx, ry, rot)) for tx, ty, rx, ry, rot in
                        ((90, 40, 9, 6, -20), (152, 38, 7, 5, 20), (176, 76, 5, 7, 0), (64, 78, 5, 7, 0), (120, 26, 6, 4, 0))])
     tm_ = m_fuse(m_union(R.mask(ellipse(120, 84, 70, 74)), R.mask(ellipse(120, 136, 60, 30))), 6 * R.k)
     part(R, tm_, OCT, peau, decal=[(m_clip(taches, tm_), OCT_L, 2.0), (R.mask(ellipse(120, 150, 52, 18)), OCT_D, 8.0)])
+    if combi:
+        _col_argent(R, tm_)
     # joues, yeux derrière les lunettes, sourire
     for cx in (80, 160):
         R.paint(R.mask(ellipse(cx, 124, 10, 6)), "#F09AAA", Mat(flat=True))
@@ -319,7 +336,80 @@ def octave(R, x, y, s=1.0, expr="content", salut=False, pose=None):
     flat(R, R.line_mask([(77, 94), (56, 88)], 3.6, smooth_it=False), INK)
     flat(R, R.line_mask([(163, 94), (184, 88)], 3.6, smooth_it=False), INK)
     mouth(R, 120, 132, 24, E["bouche"], ink=OCT_DD)
+    if masque:
+        _masque_gaz(R)
+    if combi and casque:
+        R.mute = muet0 or only not in (None, "casque")
+        _casque_argent(R, tm_)
     R.pop()
+    R.mute = muet0
+
+# ============================================================================ Octave volcanologue (lot D)
+# La combinaison argentée des volcanologues (elle renvoie la chaleur, comme un miroir), à la mesure d'une pieuvre : un
+# casque argenté à visière dorée relevée (on voit ses yeux et ses sourcils), un col argenté au bas de la tête, et des
+# manches argentées sur les tentacules (le bout reste vert : c'est toujours Octave). Le masque à gaz couvre la bouche.
+ARGENT, ARGENT_D, ARGENT_DD, ARGENT_L = "#C6CDD7", "#97A1B1", "#6F7A8C", "#EEF2F6"
+OR_VISIERE, OR_VISIERE_D = "#F2B93B", "#C98A1E"
+MAT_ARGENT = Mat(puff=9, spec=0.6, shin=34, rim=0.45, line_w=1.6)
+
+def _manche(R, pts, w0, sombre=False):
+    """La manche argentée d'un tentacule : sa première moitié, un peu plus large, deux plis et un poignet."""
+    line = stroke_pts(pts, n=12)
+    n = len(line)
+    wd = np.linspace(w0, w0 * 0.32, n)
+    k = max(4, int(n * 0.56))
+    seg, ws = line[:k], wd[:k] + 2.4
+    m = R.mask(ribbon(seg, ws))
+    def travers(i, ep, larg=1.0):
+        p = seg[i]
+        d = seg[min(i + 1, k - 1)] - seg[max(i - 1, 0)]
+        d = d / (np.linalg.norm(d) + 1e-9)
+        nn = np.array([-d[1], d[0]])
+        return R.line_mask([tuple(p + nn * ws[i] * larg), tuple(p - nn * ws[i] * larg)], ep, smooth_it=False)
+    plis = m_clip(m_union(travers(k // 3, 1.7), travers((2 * k) // 3, 1.7)), m)
+    part(R, m, ARGENT_D if sombre else ARGENT, MAT_ARGENT, decal=[(plis, ARGENT_DD if sombre else ARGENT_D, 0.0)])
+    # le poignet : un bourrelet plus sombre au bout de la manche
+    poignet = R.mask(ribbon(seg[-3:], ws[-3:] + 1.4))
+    part(R, poignet, ARGENT_DD if sombre else ARGENT_D, Mat(puff=4, spec=0.5, shin=30, rim=0.3, line_w=1.3), shadow=False)
+
+def _col_argent(R, tete):
+    """Le col de la combinaison, au bas de la tête, avec l'écusson des volcanologues (un petit volcan)."""
+    bande = R.mask(catmull([(36, 150), (80, 147), (120, 146), (160, 147), (204, 150), (204, 186), (36, 186)], closed=True))
+    col = m_clip(m_grow(tete, 2.0 * R.k), bande)
+    bord = m_clip(col, R.mask([(30, 162), (210, 162), (210, 190), (30, 190)]))
+    part(R, col, ARGENT, MAT_ARGENT, decal=[(bord, ARGENT_D, 1.0)])
+    flat(R, m_clip(R.line_mask([(84, 151.5), (120, 150.5), (156, 151.5)], 1.8), col), ARGENT_L)
+    # l'écusson : un rond orange et son petit volcan
+    part(R, R.mask(circle(150, 157, 7.5)), "#FF8C42", Mat(puff=4, spec=0.3, line_w=1.2), shadow=False)
+    part(R, R.mask([(144.5, 161), (148.5, 153.6), (151.5, 153.6), (155.5, 161)]), "#7E5A3E", Mat(puff=1.5, line=False), shadow=False)
+    flat(R, R.mask(ellipse(150, 153.4, 2.2, 1.1)), "#FFE07A")
+
+def _casque_argent(R, tete):
+    """Le casque argenté : il couvre le haut de la tête, au-dessus des sourcils ; la visière dorée est relevée."""
+    haut = R.mask(catmull([(26, -30), (214, -30), (214, 62), (176, 58), (148, 55), (120, 54), (92, 55), (64, 58), (26, 62)], closed=True))
+    casque = m_clip(m_grow(tete, 3.5 * R.k), haut)
+    rebord = m_sub(casque, m_shift(casque, 0, -5.5 * R.k))
+    part(R, casque, ARGENT, MAT_ARGENT, shadow=False, decal=[(rebord, ARGENT_D, 0.6)])
+    # la visière dorée, relevée sur le devant du casque, et ses deux rivets
+    visiere = m_clip(R.mask(rrect(78, 18, 84, 22, 10)), casque)
+    part(R, visiere, OR_VISIERE, Mat(puff=6, spec=0.8, shin=50, rim=0.3, line_w=1.4), shadow=False,
+         decal=[(R.mask(rrect(84, 22, 30, 4, 2)), "#FFF1C2", 0.8)])
+    for vx in (74, 166):
+        part(R, R.mask(circle(vx, 30, 3.6)), ARGENT_D, Mat(puff=2, spec=0.5, line_w=1.0), shadow=False)
+    # un reflet : le métal brille
+    flat(R, m_clip(R.line_mask([(70, 16), (82, 6), (98, 0)], 2.6), casque), ARGENT_L)
+
+def _masque_gaz(R):
+    """Le masque à gaz : il couvre la bouche, ses deux filtres jaunes sur les côtés, les sangles vers l'arrière."""
+    for sx, ex in ((96, 58), (144, 182)):
+        flat(R, R.line_mask([(sx, 128), (ex, 120)], 3.2, smooth_it=False), "#3D4552")
+    coque = R.mask(catmull([(98, 116), (120, 112), (142, 116), (148, 134), (136, 152), (120, 156), (104, 152), (92, 134)], closed=True))
+    part(R, coque, "#5B6475", Mat(puff=7, spec=0.3, shin=24, line_w=1.5), shadow=False)
+    flat(R, R.mask(rrect(110, 132, 20, 3, 1.5)), "#3D4552")
+    flat(R, R.mask(rrect(110, 138, 20, 3, 1.5)), "#3D4552")
+    for fx in (92, 148):
+        part(R, R.mask(circle(fx, 142, 10)), "#FFC145", Mat(puff=5, spec=0.35, line_w=1.3), shadow=False,
+             decal=[(R.mask(circle(fx, 142, 5.5)), "#E0A22A", 0.5)])
 
 # ============================================================================ Kiki, le caméléon (île de l'Atelier)
 KIKI, KIKI_D, KIKI_L, ANNEAU = "#7CC36B", "#4E9A44", "#B6E3A2", "#3E7F35"

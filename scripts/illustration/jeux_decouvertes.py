@@ -4,9 +4,7 @@
   fait tomber les objets de l'imagier ; et les deux réponses (« il flotte », « il coule ») en petites vignettes ;
 - « Le grand tri » : les poubelles à roulettes (jaune, bleue, verte, blanche, marron, grise) et le composteur, chacune
   en deux calques du même cadre : le corps avec son étiquette, et le couvercle, que l'appli soulève ;
-- « Le volcan d'Octave » : le volcan coupé en deux (la terre en couches, la poche de magma, la cheminée vide, le cratère),
-  et ce que l'appli pose par-dessus : la lave dans le cratère, la coulée, le nuage de cendres, le jet de l'éruption.
-  Même repère que le volcan de l'appli (200 × 160), trois fois plus grand : les parties tombent sous les zones touchables."""
+Le volcan coupé en deux de la livraison 4 est devenu la coupe vivante du lot D (volcan_vivant.py)."""
 import math
 import numpy as np
 import cv2
@@ -221,124 +219,6 @@ def composteur_couvercle(R):
     toit = R.mask(np.array([(12, 43), (20, 30), (100, 30), (108, 43)], float))
     part(R, toit, "#A87A4C", Mat(puff=5, profile="pillow", line_w=1.5, tex=1.0), decal=[(m_clip(R.line_mask([(22, 36), (98, 36)], 1.4, smooth_it=False), toit), "#8E5F37", 0.3)])
 
-# ---------------------------------------------------------------------------- le volcan coupé en deux
-K = 3                          # le repère de l'appli (200 × 160), trois fois plus grand
-COUPE = (200 * K, 160 * K)
-LAVA, LAVA_D, LAVA_L = "#FF7F50", "#E8504A", "#FFC145"
-
-def _k(pts):
-    return np.array([(x * K, y * K) for x, y in pts], float)
-
-def _bande(y0, y1, x0=4, x1=196, amp=1.6, seed=0):
-    """Une couche de terre entre deux lignes ondulées (en unités de l'appli)."""
-    r = np.random.default_rng(seed)
-    xs = np.linspace(x0, x1, 14)
-    haut = [(x, y0 + amp * math.sin(x * 0.11 + seed) + r.normal(0, 0.4)) for x in xs]
-    bas = [(x, y1 + amp * math.sin(x * 0.09 + seed + 2)) for x in xs[::-1]]
-    return _k(haut + bas)
-
-def volcan_coupe(R):
-    # la terre, coupée : des couches de couleurs, quelques cailloux
-    bloc = R.mask(_k([(4, 104), (196, 104), (196, 152), (191, 157), (9, 157), (4, 152)]))
-    part(R, bloc, "#C49A6C", Mat(puff=6, profile="pillow", line_w=1.6, tex=1.0), shadow=False)
-    for (y0, y1, c, sd) in ((104, 109, "#7A5236", 1), (109, 121, "#C9A374", 2), (121, 134, "#B5865A", 3), (134, 146, "#A27453", 4), (146, 158, "#8E6446", 5)):
-        bd = m_clip(R.mask(_bande(y0, y1, seed=sd)), bloc)
-        part(R, bd, c, Mat(puff=2, profile="pillow", line=False, tex=1.0), shadow=False)
-    r = np.random.default_rng(8)
-    for x, y in zip(r.uniform(10, 190, 16), r.uniform(112, 154, 16)):
-        if abs(x - 100) < 52 and y > 120:
-            continue   # pas de cailloux sur la poche de magma
-        part(R, R.mask(ellipse(x * K, y * K, r.uniform(2.5, 5) * K / 2, r.uniform(1.5, 3) * K / 2)), "#8F8577", Mat(puff=3, line_w=1.0, tex=0.6), shadow=False)
-    # l'herbe, de chaque côté du volcan
-    for x0, x1 in ((4, 24), (176, 196)):
-        herbe = R.mask(_k([(x0, 104.5), (x1, 104.5), (x1, 101.5), (x0, 101.5)]))
-        part(R, herbe, "#7CC062", Mat(puff=3, profile="pillow", line_w=1.2, tex=1.0), shadow=False)
-        for x in np.linspace(x0 + 3, x1 - 3, 4):
-            flat(R, R.line_mask(_k([(x, 102), (x + 0.6, 99.4)]), 1.6, smooth_it=False), "#4E9A3E")
-    # la chaleur de la poche de magma, qui rougit la roche autour
-    glacis(R, R.mask(_k(ellipse(100, 138, 54, 22))), "#FF7F50", 0.45, flou=10)
-    # le volcan, coupé : des couches de vieilles laves, en chevrons
-    cone_pts = [(22, 104), (84, 40), (92, 36.5), (100, 35), (108, 36.5), (116, 40), (178, 104)]
-    cone = R.mask(_k(cone_pts))
-    part(R, cone, "#A77B56", Mat(puff=8, profile="pillow", line_w=1.7, tex=1.0))
-    for k, c in ((1, "#BF9468"), (2, "#9A6E4D"), (3, "#B58A5F"), (4, "#93684A")):
-        ch = m_clip(R.mask(_k([(22 + 17 * k, 104), (100, 44 + 13 * k), (178 - 17 * k, 104)])), cone)
-        part(R, ch, c, Mat(puff=3, profile="pillow", line_w=0.8, tex=1.0), shadow=False)
-    # la croûte des pentes, plus sombre, et quelques blocs pris dans les couches
-    croute = m_clip(m_sub(cone, m_grow(cone, -9 * R.S)), R.mask(_k([(0, 0), (200, 0), (200, 101), (0, 101)])))
-    part(R, croute, "#7E5A3E", Mat(puff=2, profile="pillow", line=False, tex=1.0), shadow=False)
-    for x, y, rx in ((60, 90, 2.6), (75, 76, 2.0), (132, 92, 2.4), (122, 72, 1.8), (48, 98, 1.8), (150, 98, 2.0)):
-        part(R, R.mask(_k(ellipse(x, y, rx, rx * 0.7))), "#6F6458", Mat(puff=2, line_w=0.8, tex=0.6), shadow=False)
-    glacis(R, m_clip(R.mask(_k(ellipse(100, 120, 40, 22))), cone), "#FF7F50", 0.22, flou=8)
-    # de petits arbres sur les pentes
-    for x, y, s in ((44, 82, 1.0), (36, 92, 0.85), (158, 84, 0.95)):
-        tronc = R.mask(_k([(x - 0.8, y), (x + 0.8, y), (x + 0.8, y - 3), (x - 0.8, y - 3)]))
-        part(R, tronc, "#8D6E4C", Mat(puff=1, line_w=0.9), shadow=False)
-        houppe = R.mask(_k(ellipse(x, y - 6 * s, 4.2 * s, 5 * s)))
-        part(R, houppe, "#4FA35A", Mat(puff=4, line_w=1.1, tex=0.8, spec=0.05), shadow=False)
-    # la cheminée, vide : un tuyau sombre au milieu (le magma y monte, dessiné par l'appli)
-    x0, x1 = 100 - 6.5, 100 + 6.5
-    tuyau = R.mask(_k([(x0, 42), (x1, 42), (x1, 128), (x0, 128)]))
-    def alb_tuyau(x, y, base):
-        t = np.abs((x / K - 100) / 6.5)[..., None]
-        return mix(L("#6B4630"), L("#3E2A1E"), np.clip(t, 0, 1) ** 1.5)
-    part(R, tuyau, "#5A3A26", Mat(puff=3, profile="pillow", line_w=1.3, tex=0.6), albedo=alb_tuyau, shadow=False)
-    # le cratère, vide : un creux sombre en haut
-    cratere = R.mask(_k([(84, 40), (92, 36.6), (100, 35.8), (108, 36.6), (116, 40), (108, 43.4), (100, 44.4), (92, 43.4)]))
-    part(R, cratere, "#5A3A26", Mat(puff=3, profile="pillow", line_w=1.3, tex=0.6), shadow=False)
-    # la poche de magma, qui brille
-    poche = R.mask(_k(ellipse(100, 138, 42, 14)))
-    def alb_poche(x, y, base):
-        d = np.sqrt(((x / K - 98) / 40) ** 2 + ((y / K - 136) / 12) ** 2)[..., None]
-        return mix(mix(L("#FFE07A"), L(LAVA), np.clip(d / 0.55, 0, 1)), L("#C9372F"), np.clip((d - 0.55) / 0.45, 0, 1))
-    bulles = m_union(*[R.mask(circle(x * K, y * K, rr * K)) for x, y, rr in ((82, 140, 1.6), (118, 134, 1.3), (108, 143, 1.1), (90, 133, 1.0))])
-    part(R, poche, LAVA_D, Mat(puff=8, line_w=1.6, spec=0.3, shin=24), albedo=alb_poche, decal=[(bulles, "#FFE9A8", 0.6)], shadow=False)
-
-def volcan_cratere_lave(R):
-    glacis(R, R.mask(_k(ellipse(100, 37, 15, 7))), LAVA_L, 0.45, flou=4)
-    lave = R.mask(_k([(84.6, 40), (92, 36.8), (100, 36), (108, 36.8), (115.4, 40), (108, 43.2), (100, 44.2), (92, 43.2)]))
-    def alb(x, y, base):
-        d = np.sqrt(((x / K - 100) / 15) ** 2 + ((y / K - 40) / 4) ** 2)[..., None]
-        return mix(L("#FFE07A"), L(LAVA_D), np.clip(d, 0, 1))
-    part(R, lave, LAVA, Mat(puff=4, line_w=1.2, spec=0.3), albedo=alb, shadow=False)
-
-FLOW = [(113, 41), (122, 48), (132, 58), (142, 69), (152, 80), (162, 92), (171, 103)]
-
-def volcan_coulee(R):
-    pts = [(x * K, y * K) for x, y in FLOW]
-    larg = np.linspace(6.5, 11.5, len(catmull(pts, closed=False, n=8))) * K / 2
-    croute = R.mask(ribbon(catmull(pts, closed=False, n=8), larg * 1.0))
-    part(R, croute, "#C9372F", Mat(puff=5, line_w=1.4, tex=0.6), shadow=False)
-    coeur_ = R.mask(ribbon(catmull(pts, closed=False, n=8), larg * 0.55))
-    def alb(x, y, base):
-        return mix(L("#FFE07A"), L(LAVA), np.clip((y / K - 41) / 70, 0, 1)[..., None])
-    part(R, coeur_, LAVA, Mat(puff=3, line=False, spec=0.25), albedo=alb, shadow=False)
-    # la petite mare de lave au pied du volcan
-    mare = R.mask(_k(ellipse(172, 103.5, 9, 2.6)))
-    part(R, mare, LAVA, Mat(puff=2, line_w=1.2), decal=[(R.mask(_k(ellipse(170, 103, 4, 1))), "#FFE07A", 0.5)], shadow=False)
-
-def volcan_nuage(R):
-    bouffees = [(70, 22, 9), (80, 14, 10.5), (93, 11, 10), (106, 11.5, 10), (118, 16, 9), (124, 23, 7), (64, 26, 6.5), (100, 22, 12), (86, 24, 10), (112, 25, 9)]
-    m = m_union(*[R.mask(_k(ellipse(x, y, rr, rr * 0.92))) for x, y, rr in bouffees] + [R.mask(_k([(95, 28), (105, 28), (104, 39), (96, 39)]))])
-    m = m_fuse(m, 3.0 * R.S)
-    def alb(x, y, base):
-        t = np.clip((y / K - 2) / 34, 0, 1)[..., None]
-        return mix(L("#C9CED8"), L("#7D8597"), t)
-    lumieres = m_union(*[R.mask(_k(ellipse(x - rr * 0.3, y - rr * 0.35, rr * 0.45, rr * 0.3))) for x, y, rr in bouffees[:6]])
-    part(R, m, "#9AA3B5", Mat(puff=12, line_w=1.6, tex=0.6), albedo=alb, decal=[(m_clip(lumieres, m), "#E6E9EF", 5.0)])
-
-def volcan_jet(R):
-    # une fontaine de lave : elle jaillit du cratère et s'ouvre en éventail de gerbes arrondies
-    gerbes = [(87, 23, 5), (93, 16, 6), (100, 12.5, 7), (107, 16, 6), (113, 23, 5)]
-    jet = m_union(R.mask(_k([(93, 40.5), (86, 26), (89, 18), (100, 14), (111, 18), (114, 26), (107, 40.5)])), *[R.mask(_k(ellipse(x, y, rr, rr))) for x, y, rr in gerbes])
-    jet = m_fuse(jet, 2.0 * R.S)
-    def alb(x, y, base):
-        d = np.abs((x / K - 100) / 12)[..., None]
-        return mix(L("#FFE07A"), L(LAVA), np.clip(d * 1.2, 0, 1))
-    part(R, jet, LAVA, Mat(puff=7, line_w=1.5, spec=0.25), albedo=alb, shadow=False)
-    for x, y, rr in ((82, 14, 2.8), (118, 12, 2.8), (76, 26, 2.4), (124, 24, 2.4), (100, 3, 2.6)):
-        part(R, R.mask(_k(ellipse(x, y, rr, rr))), LAVA, Mat(puff=3, line_w=1.1, spec=0.3), decal=[(R.mask(_k(ellipse(x - 0.8, y - 0.8, rr * 0.4, rr * 0.4))), "#FFE07A", 0.0)], shadow=False)
-
 ELEMENTS = {
     "activites/bassin-fond": dict(cadre=BASSIN, dessin=bassin_fond, infos={"eau": EAU_Y / BASSIN[1], "sable": SABLE_Y / BASSIN[1]}),
     "activites/bassin-devant": dict(cadre=BASSIN, dessin=bassin_devant),
@@ -348,9 +228,4 @@ ELEMENTS = {
     **{f"activites/couvercle-{t}": dict(cadre=POUBELLE, dessin=(lambda R, t=t: couvercle(R, t))) for t in TEINTES},
     "activites/composteur": dict(cadre=POUBELLE, dessin=composteur),
     "activites/composteur-couvercle": dict(cadre=POUBELLE, dessin=composteur_couvercle),
-    "activites/volcan-coupe": dict(cadre=COUPE, dessin=volcan_coupe, infos={"echelle": K}),
-    "activites/volcan-cratere-lave": dict(cadre=COUPE, dessin=volcan_cratere_lave),
-    "activites/volcan-coulee": dict(cadre=COUPE, dessin=volcan_coulee),
-    "activites/volcan-nuage": dict(cadre=COUPE, dessin=volcan_nuage),
-    "activites/volcan-jet": dict(cadre=COUPE, dessin=volcan_jet),
 }

@@ -2407,6 +2407,13 @@
   ]
  },
  {
+  "text": "Aide Basile à trier ses déchets : glisse chacun dans la bonne poubelle !",
+  "src": [
+   "tri:consigne",
+   "tri:indice"
+  ]
+ },
+ {
   "text": "Aide Bip à aller jusqu'à l'étoile. Ajoute des flèches, puis appuie sur le bouton vert pour le faire avancer.",
   "src": [
    "bip:consigne",
@@ -2441,6 +2448,12 @@
   "text": "ami commence par : a.",
   "src": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "text": "Après chaque éruption, la lave refroidie reste sur le volcan.",
+  "src": [
+   "volcan:indice"
   ]
  },
  {
@@ -2898,6 +2911,13 @@
   ]
  },
  {
+  "text": "Au Kamtchatka, en Russie, des volcans fument au milieu de la neige et des forêts. Touche le drapeau de la Russie.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Au soleil, la neige fond, et l'eau coule vers le bas.",
   "src": [
    "goutte:indice"
@@ -2913,6 +2933,12 @@
   "text": "Au-dessus de la casserole, quelque chose monte vers le plafond…",
   "src": [
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "Aujourd'hui, Octave est volcanologue ! Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "src": [
+   "volcan:intro"
   ]
  },
  {
@@ -3132,6 +3158,12 @@
   ]
  },
  {
+  "text": "Avec des chaussettes, elle se brûlerait les pieds ! Cherche des chaussures très solides.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Avec la pluie et le soleil, la vie revient.",
   "src": [
    "volcan:indice"
@@ -3157,7 +3189,7 @@
   ]
  },
  {
-  "text": "Avec un maillot de bain, elle aurait bien trop chaud ! Cherche un habit brillant.",
+  "text": "Avec un maillot de bain, il aurait bien trop chaud ! Cherche un habit brillant.",
   "src": [
    "volcan:erreur"
   ]
@@ -7677,6 +7709,12 @@
   ]
  },
  {
+  "text": "Basile n'a pas vu qu'on avait déplacé son biscuit. Il croit que c'est toujours dans le panier.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Basile n'a pas vu qu'on avait déplacé son biscuit. Il croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:indice"
@@ -7702,13 +7740,6 @@
  },
  {
   "text": "Basile pleure : sa glace est tombée. Que peux-tu faire pour l'aider ? Manger sa glace devant lui, ou partager son goûter avec lui, ou rire très fort ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile pleure : sa glace est tombée. Que peux-tu faire pour l'aider ? Manger sa glace devant lui, ou rire très fort, ou partager son goûter avec lui ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7771,28 +7802,7 @@
   ]
  },
  {
-  "text": "Basile range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Basile revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Basile range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met la balle dans la boîte. Basile revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans la boîte. Basile revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met la balle dans la boîte. Basile revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7806,21 +7816,7 @@
   ]
  },
  {
-  "text": "Basile range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met la balle dans le panier. Basile revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans le tiroir. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le panier. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Basile range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Basile revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7834,35 +7830,35 @@
   ]
  },
  {
-  "text": "Basile range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans la boîte. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Basile range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans la boîte. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Basile range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans le panier. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Basile range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le tiroir. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Basile range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le panier. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Basile range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le tiroir. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Basile range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le panier. Basile revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Basile range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans la boîte. Basile revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Basile range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le panier. Basile revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Basile range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le tiroir. Basile revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7883,14 +7879,14 @@
   ]
  },
  {
-  "text": "Basile range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le panier. Basile revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Basile range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le tiroir. Basile revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Basile range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met le biscuit dans la boîte. Basile revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Basile range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans la boîte. Basile revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7911,21 +7907,7 @@
   ]
  },
  {
-  "text": "Basile range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le doudou dans le panier. Basile revient. Où va-t-il chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Basile range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans le tiroir. Basile revient. Où va-t-il chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Basile range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met le doudou dans la boîte. Basile revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7939,7 +7921,28 @@
   ]
  },
  {
-  "text": "Basile range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met le doudou dans le panier. Basile revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Basile range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Basile revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Basile range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans le tiroir. Basile revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Basile range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met le doudou dans la boîte. Basile revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Basile range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans le panier. Basile revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -7958,10 +7961,57 @@
   ]
  },
  {
-  "text": "Basile revient du marché. Aide-le à trier ses déchets : glisse chacun dans la bonne poubelle !",
+  "text": "Basile revient du marché, avec plein de déchets à trier !",
   "src": [
-   "tri:consigne",
-   "tri:indice"
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Attention aux pièges ! Un verre à boire cassé ne va pas avec les bouteilles, et le couvercle en métal d'un bocal va dans le bac jaune.",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Les bouteilles, les pots et les bocaux en verre vont dans le bac blanc. Le verre se recycle sans fin : on en refait des bouteilles !",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Les bouteilles, les pots et les bocaux en verre vont dans le bac vert. Le verre se recycle sans fin : on en refait des bouteilles !",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Les restes de cuisine, comme les épluchures, vont dans le bac marron. Ils deviennent du compost, une terre très bonne pour les plantes !",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Les restes de cuisine, comme les épluchures, vont dans le composteur. Ils deviennent du compost, une terre très bonne pour les plantes !",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. On recycle aussi les papiers : les journaux, les cahiers, les prospectus… Ils vont dans le bac bleu.",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. On recycle aussi les papiers : les journaux, les cahiers, les prospectus… Ils vont dans le bac jaune.",
+  "src": [
+   "tri:intro"
+  ]
+ },
+ {
+  "text": "Basile revient du marché. Tu connais toutes les poubelles ! Aide Basile à faire le grand tri.",
+  "src": [
+   "tri:intro"
   ]
  },
  {
@@ -9141,6 +9191,12 @@
   ]
  },
  {
+  "text": "Bravo ! La lave a refroidi : elle est devenue de la pierre noire, et l'île a grandi dans la mer. Bien plus tard, les plantes reviennent !",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "text": "Bravo ! Le magma est monté par la cheminée jusqu'au cratère : c'est l'éruption ! Dehors, on l'appelle la lave.",
   "src": [
    "volcan:reussite"
@@ -9816,6 +9872,12 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. Avec un marteau spécial, elle casse un petit morceau de pierre : elle l'étudiera au laboratoire.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. Avec un thermomètre spécial, de loin. On ne touche jamais la lave !",
   "src": [
    "volcan:indice"
@@ -9855,6 +9917,12 @@
   "text": "C'est celle qui brille. Ce sont les éboueurs : leur métier, c'est de ramasser nos poubelles. Merci, les éboueurs !",
   "src": [
    "dechets:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !",
+  "src": [
+   "volcan:indice"
   ]
  },
  {
@@ -9906,6 +9974,18 @@
   ]
  },
  {
+  "text": "C'est celle qui brille. Des bottes spéciales : leurs semelles ne fondent pas sur le sol chaud.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. Des gants épais protègent ses mains de la chaleur.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "C'est celle qui brille. Elle arrive au robinet de la maison. On peut la boire !",
   "src": [
    "goutte:indice"
@@ -9933,6 +10013,12 @@
   "text": "C'est celle qui brille. Elle est sale, et pleine de microbes.",
   "src": [
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. Elle est si chaude qu'elle brille, comme les braises du feu !",
+  "src": [
+   "volcan:indice"
   ]
  },
  {
@@ -10242,7 +10328,7 @@
   ]
  },
  {
-  "text": "C'est celle qui brille. Le masque à gaz nettoie l'air : elle peut respirer sans tousser.",
+  "text": "C'est celle qui brille. Le masque à gaz nettoie l'air : il peut respirer sans tousser.",
   "src": [
    "volcan:indice"
   ]
@@ -10263,6 +10349,12 @@
   "text": "C'est celle qui brille. Le nuage est trop lourd : les gouttes tombent. C'est la pluie !",
   "src": [
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "C'est celle qui brille. Le plus souvent, elle avance lentement, comme du miel très épais.",
+  "src": [
+   "volcan:indice"
   ]
  },
  {
@@ -16863,6 +16955,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de l'Allemagne. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de l'Allemagne. Cherche le drapeau des États-Unis.",
   "src": [
    "volcan:erreur"
@@ -16882,6 +16980,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de l'Allemagne. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de l'Allemagne. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -16911,6 +17015,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de l'Inde. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de l'Inde. Cherche le drapeau des États-Unis.",
   "src": [
    "volcan:erreur"
@@ -16935,6 +17045,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de l'Inde. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de l'Indonésie. Cherche le drapeau de l'Italie.",
   "src": [
    "volcan:erreur"
@@ -16948,6 +17064,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de l'Indonésie. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de l'Indonésie. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -16971,6 +17093,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de l'Indonésie. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de l'Italie. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -16984,6 +17112,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de l'Italie. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de l'Italie. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17013,6 +17147,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de l'Italie. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de la Belgique. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17032,6 +17172,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de la Belgique. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de la Belgique. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17061,6 +17207,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de la Belgique. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de la Chine. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17085,6 +17237,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de la Chine. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de la Chine. Cherche le drapeau des États-Unis.",
   "src": [
    "volcan:erreur"
@@ -17104,6 +17262,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de la Chine. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de la Chine. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -17151,6 +17315,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de la France. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de la Grèce. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17164,6 +17334,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de la Grèce. Cherche le drapeau de la France.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de la Grèce. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17193,6 +17369,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de la Grèce. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau de la Suède. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17212,6 +17394,12 @@
  },
  {
   "text": "Ça, c'est le drapeau de la Suède. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau de la Suède. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17241,6 +17429,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau de la Suède. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau des États-Unis. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17265,6 +17459,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau des États-Unis. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau des États-Unis. Cherche le drapeau du Cameroun.",
   "src": [
    "volcan:erreur"
@@ -17272,6 +17472,12 @@
  },
  {
   "text": "Ça, c'est le drapeau des États-Unis. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau des États-Unis. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -17301,6 +17507,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau du Cameroun. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau du Cameroun. Cherche le drapeau des États-Unis.",
   "src": [
    "volcan:erreur"
@@ -17314,6 +17526,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Cameroun. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Cameroun. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -17338,6 +17556,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Canada. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Canada. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17391,6 +17615,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau du Chili. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau du Chili. Cherche le drapeau du Cameroun.",
   "src": [
    "volcan:erreur"
@@ -17398,6 +17628,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Chili. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Chili. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -17421,6 +17657,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau du Japon. Cherche le drapeau de la Russie.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau du Japon. Cherche le drapeau des États-Unis.",
   "src": [
    "volcan:erreur"
@@ -17439,6 +17681,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau du Japon. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau du Maroc. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17452,6 +17700,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Maroc. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Maroc. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17481,6 +17735,12 @@
   ]
  },
  {
+  "text": "Ça, c'est le drapeau du Maroc. Cherche le drapeau du Pérou.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Ça, c'est le drapeau du Royaume-Uni. Cherche le drapeau de l'Indonésie.",
   "src": [
    "volcan:erreur"
@@ -17494,6 +17754,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Royaume-Uni. Cherche le drapeau de la Grèce.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Royaume-Uni. Cherche le drapeau de la Russie.",
   "src": [
    "volcan:erreur"
   ]
@@ -17518,6 +17784,12 @@
  },
  {
   "text": "Ça, c'est le drapeau du Royaume-Uni. Cherche le drapeau du Japon.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le drapeau du Royaume-Uni. Cherche le drapeau du Pérou.",
   "src": [
    "volcan:erreur"
   ]
@@ -26827,12 +27099,6 @@
   ]
  },
  {
-  "text": "Cherche la rivière orange, sur le côté du volcan.",
-  "src": [
-   "volcan:indice"
-  ]
- },
- {
   "text": "Cherche le 1 : compte depuis le 0, en montrant chaque nénuphar.",
   "src": [
    "nenuphars:indice"
@@ -26900,6 +27166,12 @@
  },
  {
   "text": "Cherche le tuyau qui part de la poche de magma, et qui monte tout droit.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Cherche les rivières orange, sur les pentes du volcan.",
   "src": [
    "volcan:indice"
   ]
@@ -28482,6 +28754,12 @@
   ]
  },
  {
+  "text": "De la lave refroidie.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "De la neige.",
   "src": [
    "options"
@@ -28539,6 +28817,18 @@
   ]
  },
  {
+  "text": "Des bagues, c'est joli, mais ça ne protège pas de la chaleur ! Cherche quelque chose d'épais.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Des bagues.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Des barreaux, comme une passoire géante.",
   "src": [
    "goutte:indice"
@@ -28552,6 +28842,12 @@
  },
  {
   "text": "Des bonbons.",
+  "src": [
+   "options"
+  ]
+ },
+ {
+  "text": "Des bottes spéciales.",
   "src": [
    "options"
   ]
@@ -28581,6 +28877,12 @@
   ]
  },
  {
+  "text": "Des gants épais.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Des habits donnés, ça peut encore servir.",
   "src": [
    "dechets:indice"
@@ -28605,10 +28907,9 @@
   ]
  },
  {
-  "text": "Des petites pierres peuvent tomber du ciel. Que met-elle sur la tête ?",
+  "text": "Des petites pierres peuvent tomber du ciel. Que met Octave sur sa tête ?",
   "src": [
-   "volcan:consigne",
-   "volcan:indice"
+   "volcan:consigne"
   ]
  },
  {
@@ -34319,6 +34620,12 @@
  },
  {
   "text": "Du chocolat chaud.",
+  "src": [
+   "options"
+  ]
+ },
+ {
+  "text": "Du sable de la plage.",
   "src": [
    "options"
   ]
@@ -44157,6 +44464,12 @@
   ]
  },
  {
+  "text": "Elle a des piles.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Elle conduit le bus.",
   "src": [
    "options"
@@ -44182,9 +44495,21 @@
   ]
  },
  {
+  "text": "Elle est mouillée.",
+  "src": [
+   "options"
+  ]
+ },
+ {
   "text": "Elle est pleine de petits trous remplis d'air, comme une éponge.",
   "src": [
    "volcan:indice"
+  ]
+ },
+ {
+  "text": "Elle est très chaude.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -46117,6 +46442,12 @@
   ]
  },
  {
+  "text": "Ha ha ! La lave n'a pas de piles. Elle brille parce qu'elle est très, très chaude.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Hmm, regarde encore.",
   "src": [
    "hote"
@@ -46151,6 +46482,18 @@
   "text": "Il faut d'abord séparer les emballages, sur un grand tapis.",
   "src": [
    "dechets:indice"
+  ]
+ },
+ {
+  "text": "Il faut des chaussures très solides, qui ne fondent pas.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Il faut quelque chose d'épais, pour ne pas se brûler les doigts.",
+  "src": [
+   "volcan:indice"
   ]
  },
  {
@@ -51601,6 +51944,12 @@
   ]
  },
  {
+  "text": "Je t'aide un peu : regarde, le temps passe…",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Je t'aide un peu… Pousse le magma jusqu'en haut !",
   "src": [
    "volcan:indice"
@@ -52796,12 +53145,6 @@
   ]
  },
  {
-  "text": "Kiki n'a pas vu qu'on avait déplacé son doudou. Elle croit que c'est toujours dans le tiroir.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
   "text": "Kiki ouvre une boîte… et un clown en sort d'un coup : boing ! Comment se sent Kiki ?",
   "src": [
    "theatre:consigne",
@@ -52823,21 +53166,14 @@
   ]
  },
  {
-  "text": "Kiki range sa balle dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Kiki range sa balle dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Rico met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Kiki range sa balle dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans le tiroir. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range sa balle dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met la balle dans le tiroir. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Kiki range sa balle dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met la balle dans le tiroir. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52851,14 +53187,28 @@
   ]
  },
  {
-  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Mona met la balle dans la boîte. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Basile met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Mona met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Kiki range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Rico met la balle dans le panier. Kiki revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52872,21 +53222,7 @@
   ]
  },
  {
-  "text": "Kiki range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans le tiroir. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le panier. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le tiroir. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
+  "text": "Kiki range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le panier. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52900,7 +53236,7 @@
   ]
  },
  {
-  "text": "Kiki range sa petite voiture dans le panier, puis elle sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans la boîte. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
+  "text": "Kiki range sa petite voiture dans le panier, puis elle sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans le tiroir. Kiki revient. Où va-t-elle chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52921,20 +53257,6 @@
   ]
  },
  {
-  "text": "Kiki range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le panier. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le tiroir. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Kiki range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le panier. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
@@ -52942,21 +53264,14 @@
   ]
  },
  {
-  "text": "Kiki range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met le biscuit dans le tiroir. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Kiki range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met le biscuit dans le panier. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Kiki range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Mona met le biscuit dans la boîte. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met le biscuit dans la boîte. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Kiki range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le tiroir. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52970,14 +53285,35 @@
   ]
  },
  {
-  "text": "Kiki range son doudou dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans le tiroir. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
+  "text": "Kiki range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Mona met le biscuit dans la boîte. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Kiki range son doudou dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Mona met le doudou dans le panier. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
+  "text": "Kiki range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met le biscuit dans la boîte. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Kiki range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Rico met le biscuit dans le panier. Kiki revient. Où va-t-elle chercher son biscuit en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Kiki range son doudou dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Mona met le doudou dans le tiroir. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Kiki range son doudou dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans la boîte. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -52998,28 +53334,14 @@
   ]
  },
  {
+  "text": "Kiki range son doudou dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Kiki range son doudou dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met le doudou dans le tiroir. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Mona met le doudou dans le panier. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met le doudou dans la boîte. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Kiki range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Kiki revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -54669,12 +54991,6 @@
   ]
  },
  {
-  "text": "La combinaison argentée.",
-  "src": [
-   "options"
-  ]
- },
- {
   "text": "La coque du bateau.",
   "src": [
    "dessin"
@@ -55503,6 +55819,13 @@
   ]
  },
  {
+  "text": "La lave a coulé jusqu'à la mer. Elle est encore très chaude ! Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "La lave coule jusqu'à la mer. Que fabrique-t-elle ?",
   "src": [
    "volcan:consigne",
@@ -55530,6 +55853,19 @@
  },
  {
   "text": "La lave est liquide, comme une soupe très épaisse : elle descend.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "La lave est très épaisse. Le plus souvent, comment avance-t-elle ?",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "La lave refroidie, c'est de la pierre, très dure.",
   "src": [
    "volcan:indice"
   ]
@@ -55647,6 +55983,12 @@
   ]
  },
  {
+  "text": "La neige fond au soleil ! Les couches du volcan, c'est de la lave refroidie, devenue pierre.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "La neige, c'est quand il fait froid ! Ici, le volcan chauffe l'eau.",
   "src": [
    "volcan:erreur"
@@ -55681,6 +56023,13 @@
   "text": "La Norvège",
   "src": [
    "carnet"
+  ]
+ },
+ {
+  "text": "La nuit, la lave brille dans le noir. Pourquoi ?",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
   ]
  },
  {
@@ -56272,16 +56621,263 @@
   ]
  },
  {
-  "text": "La volcanologue s'approche de la lave. Quel habit la protège de la chaleur ?",
+  "text": "La volcanologue ramasse un caillou encore chaud. Que met-elle à ses mains ?",
   "src": [
    "volcan:consigne",
    "volcan:indice"
   ]
  },
  {
+  "text": "La volcanologue veut étudier la lave refroidie. Avec quoi en casse-t-elle un petit morceau ?",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Là, Basile a peur. Cherche Basile quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile a peur. Cherche Basile quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile a peur. Cherche Basile quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile a peur. Cherche Basile quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est content. Cherche Basile quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est content. Cherche Basile quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est content. Cherche Basile quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est content. Cherche Basile quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est en colère. Cherche Basile quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est en colère. Cherche Basile quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est en colère. Cherche Basile quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est en colère. Cherche Basile quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est surpris. Cherche Basile quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est surpris. Cherche Basile quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est surpris. Cherche Basile quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est surpris. Cherche Basile quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est triste. Cherche Basile quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est triste. Cherche Basile quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est triste. Cherche Basile quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Basile est triste. Cherche Basile quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
   "text": "la, ça commence comme lama.",
   "src": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "text": "Là, Octave a peur. Cherche Octave quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave a peur. Cherche Octave quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave a peur. Cherche Octave quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave a peur. Cherche Octave quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est content. Cherche Octave quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est content. Cherche Octave quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est content. Cherche Octave quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est content. Cherche Octave quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est en colère. Cherche Octave quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est en colère. Cherche Octave quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est en colère. Cherche Octave quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est en colère. Cherche Octave quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est surpris. Cherche Octave quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est surpris. Cherche Octave quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est surpris. Cherche Octave quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est surpris. Cherche Octave quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est triste. Cherche Octave quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est triste. Cherche Octave quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est triste. Cherche Octave quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Octave est triste. Cherche Octave quand il est surpris.",
+  "src": [
+   "theatre:erreur"
   ]
  },
  {
@@ -56400,6 +56996,126 @@
  },
  {
   "text": "Là, Pico est triste. Cherche Pico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico a peur. Cherche Rico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico a peur. Cherche Rico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico a peur. Cherche Rico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico a peur. Cherche Rico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est content. Cherche Rico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est content. Cherche Rico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est content. Cherche Rico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est content. Cherche Rico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est en colère. Cherche Rico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est en colère. Cherche Rico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est en colère. Cherche Rico quand il est surpris.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est en colère. Cherche Rico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est surpris. Cherche Rico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est surpris. Cherche Rico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est surpris. Cherche Rico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est surpris. Cherche Rico quand il est triste.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est triste. Cherche Rico quand il a peur.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est triste. Cherche Rico quand il est content.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est triste. Cherche Rico quand il est en colère.",
+  "src": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "text": "Là, Rico est triste. Cherche Rico quand il est surpris.",
   "src": [
    "theatre:erreur"
   ]
@@ -60144,9 +60860,16 @@
   ]
  },
  {
+  "text": "Le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Le drapeau de la Russie, c'est celui qui brille.",
   "src": [
-   "drapeau:indice"
+   "drapeau:indice",
+   "volcan:indice"
   ]
  },
  {
@@ -60436,9 +61159,16 @@
   ]
  },
  {
+  "text": "Le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Le drapeau du Pérou, c'est celui qui brille.",
   "src": [
-   "drapeau:indice"
+   "drapeau:indice",
+   "volcan:indice"
   ]
  },
  {
@@ -60934,12 +61664,6 @@
   "text": "Le magma vient de tout au fond, là où il fait si chaud que la roche fond.",
   "src": [
    "volcan:indice"
-  ]
- },
- {
-  "text": "Le maillot de bain.",
-  "src": [
-   "options"
   ]
  },
  {
@@ -63617,6 +64341,12 @@
   ]
  },
  {
+  "text": "Le sable reste sur la plage ! Les couches du volcan, c'est de la lave refroidie, devenue pierre.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Le sac en plastique finit vite à la poubelle.",
   "src": [
    "dechets:erreur"
@@ -63670,12 +64400,6 @@
   "text": "Le Sénégal",
   "src": [
    "carnet"
-  ]
- },
- {
-  "text": "Le short.",
-  "src": [
-   "options"
   ]
  },
  {
@@ -64368,7 +65092,7 @@
   ]
  },
  {
-  "text": "Le volcan souffle des gaz qui piquent le nez et la gorge. Que met-elle sur le visage ?",
+  "text": "Le volcan souffle des gaz qui piquent le nez et la gorge. Que met Octave sur son visage ?",
   "src": [
    "volcan:consigne",
    "volcan:indice"
@@ -64390,6 +65114,12 @@
   "text": "Légumes.",
   "src": [
    "dechets:option",
+   "options"
+  ]
+ },
+ {
+  "text": "Lentement, comme du miel.",
+  "src": [
    "options"
   ]
  },
@@ -65105,6 +65835,12 @@
  },
  {
   "text": "Les volcanologues surveillent les volcans, avec des habits et des appareils spéciaux. Quand un volcan se réveille, ils préviennent tout le monde. À toi d'essayer !",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Les volcanologues surveillent les volcans, avec des habits et des appareils spéciaux. Quand un volcan se réveille, ils préviennent tout le monde. À toi d'essayer ! Octave part au volcan : aide-le à s'habiller !",
   "src": [
    "volcan:intro"
   ]
@@ -67132,6 +67868,12 @@
   ]
  },
  {
+  "text": "Mona n'a pas vu qu'on avait déplacé sa balle. Elle croit que c'est toujours dans le panier.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Mona n'a pas vu qu'on avait déplacé sa balle. Elle croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:indice"
@@ -67168,12 +67910,6 @@
   ]
  },
  {
-  "text": "Mona n'a pas vu qu'on avait déplacé son biscuit. Elle croit que c'est toujours dans le tiroir.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
   "text": "Mona n'a pas vu qu'on avait déplacé son doudou. Elle croit que c'est toujours dans la boîte.",
   "src": [
    "theatre:indice"
@@ -67199,6 +67935,13 @@
   ]
  },
  {
+  "text": "Mona range sa balle dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Kiki met la balle dans le panier. Mona revient. Où va-t-elle chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Mona range sa balle dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Kiki met la balle dans le tiroir. Mona revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
@@ -67206,14 +67949,28 @@
   ]
  },
  {
-  "text": "Mona range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Mona revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Mona range sa balle dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met la balle dans la boîte. Mona revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Mona range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Rico met la balle dans la boîte. Mona revient. Où va-t-elle chercher sa balle en premier ?",
+  "text": "Mona range sa balle dans le panier, puis elle sort jouer dehors. Pendant ce temps, Kiki met la balle dans le tiroir. Mona revient. Où va-t-elle chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Mona range sa balle dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met la balle dans la boîte. Mona revient. Où va-t-elle chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Mona range sa balle dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Mona revient. Où va-t-elle chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -67234,14 +67991,21 @@
   ]
  },
  {
-  "text": "Mona range sa petite voiture dans le panier, puis elle sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans la boîte. Mona revient. Où va-t-elle chercher sa petite voiture en premier ?",
+  "text": "Mona range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le panier. Mona revient. Où va-t-elle chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Mona range sa petite voiture dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans la boîte. Mona revient. Où va-t-elle chercher sa petite voiture en premier ?",
+  "text": "Mona range sa petite voiture dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le tiroir. Mona revient. Où va-t-elle chercher sa petite voiture en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Mona range sa petite voiture dans le panier, puis elle sort jouer dehors. Pendant ce temps, Octave met la petite voiture dans le tiroir. Mona revient. Où va-t-elle chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -67276,20 +68040,6 @@
   ]
  },
  {
-  "text": "Mona range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le tiroir. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Mona range son biscuit dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Rico met le biscuit dans le panier. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans la boîte. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
@@ -67297,21 +68047,14 @@
   ]
  },
  {
-  "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans la boîte. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le tiroir. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le tiroir. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Rico met le biscuit dans la boîte. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Mona range son biscuit dans le panier, puis elle sort jouer dehors. Pendant ce temps, Octave met le biscuit dans le tiroir. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -67325,28 +68068,21 @@
   ]
  },
  {
-  "text": "Mona range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le panier. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Mona range son doudou dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Octave met le doudou dans le panier. Mona revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Mona range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le panier. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
+  "text": "Mona range son doudou dans le panier, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans le tiroir. Mona revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Mona range son biscuit dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Rico met le biscuit dans la boîte. Mona revient. Où va-t-elle chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Mona range son doudou dans la boîte, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Mona revient. Où va-t-elle chercher son doudou en premier ?",
+  "text": "Mona range son doudou dans le panier, puis elle sort jouer dehors. Pendant ce temps, Kiki met le doudou dans le tiroir. Mona revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -67360,14 +68096,7 @@
   ]
  },
  {
-  "text": "Mona range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Mona revient. Où va-t-elle chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Mona range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Kiki met le doudou dans le panier. Mona revient. Où va-t-elle chercher son doudou en premier ?",
+  "text": "Mona range son doudou dans le tiroir, puis elle sort jouer dehors. Pendant ce temps, Basile met le doudou dans la boîte. Mona revient. Où va-t-elle chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68240,6 +68969,12 @@
   ]
  },
  {
+  "text": "Non, la lave n'est pas mouillée : c'est de la roche fondue, si chaude qu'elle brille.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Non, la vapeur, c'est quand ça chauffe. Ici, il fait très froid !",
   "src": [
    "goutte:erreur"
@@ -68330,7 +69065,43 @@
   ]
  },
  {
-  "text": "Octave enfile sa combinaison argentée : aujourd'hui, il est volcanologue ! Regarde : il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "text": "Octave enfile sa combinaison argentée. Aujourd'hui, Octave est volcanologue ! Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. En route pour le volcan !",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. Il y a des volcans partout dans le monde : au Japon, en Italie, en France… Partons les voir, avec les drapeaux de leurs pays !",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. Il y a des volcans rouges, qui laissent couler leur lave, et des volcans gris, qui explosent en lançant des cendres. Et certains volcans sont endormis depuis très longtemps…",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. La lave, c'est de la roche fondue, plus chaude qu'un four ! Elle coule comme une soupe épaisse… puis elle refroidit, et devient de la pierre.",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. Les volcanologues surveillent les volcans, avec des habits et des appareils spéciaux. Quand un volcan se réveille, ils préviennent tout le monde. À toi d'essayer !",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
+  "text": "Octave enfile sa combinaison argentée. Tout au fond, sous le volcan, il fait si chaud que la roche fond : c'est le magma. Quand il monte et qu'il sort par le cratère, c'est l'éruption !",
   "src": [
    "volcan:intro"
   ]
@@ -68428,12 +69199,6 @@
   ]
  },
  {
-  "text": "Octave n'a pas vu qu'on avait déplacé sa balle. Il croit que c'est toujours dans le panier.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
   "text": "Octave n'a pas vu qu'on avait déplacé sa balle. Il croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:indice"
@@ -68508,6 +69273,12 @@
   ]
  },
  {
+  "text": "Octave part au volcan : aide-le à s'habiller !",
+  "src": [
+   "volcan:intro"
+  ]
+ },
+ {
   "text": "Octave pose un glaçon au soleil. Que devient-il : de la glace, de l'eau, ou de la vapeur ?",
   "src": [
    "goutte:consigne",
@@ -68522,35 +69293,7 @@
   ]
  },
  {
-  "text": "Octave range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans le tiroir. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met la balle dans le tiroir. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans la boîte. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans le tiroir. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met la balle dans le tiroir. Octave revient. Où va-t-il chercher sa balle en premier ?",
+  "text": "Octave range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met la balle dans le panier. Octave revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68558,20 +69301,6 @@
  },
  {
   "text": "Octave range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met la balle dans la boîte. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans le panier. Octave revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met la balle dans la boîte. Octave revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68599,35 +69328,14 @@
   ]
  },
  {
-  "text": "Octave range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le panier. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Octave range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans le tiroir. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Octave range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le tiroir. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Basile met la petite voiture dans le tiroir. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans la boîte. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans la boîte. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Octave range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans le tiroir. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68641,7 +69349,7 @@
   ]
  },
  {
-  "text": "Octave range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans la boîte. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Octave range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met la petite voiture dans le panier. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68655,7 +69363,7 @@
   ]
  },
  {
-  "text": "Octave range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met la petite voiture dans la boîte. Octave revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Octave range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68669,20 +69377,6 @@
   ]
  },
  {
-  "text": "Octave range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Rico met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Octave range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Basile met le biscuit dans la boîte. Octave revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Octave range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
@@ -68690,21 +69384,35 @@
   ]
  },
  {
-  "text": "Octave range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Octave range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Octave range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le tiroir. Octave revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Octave range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le biscuit dans la boîte. Octave revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Octave range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans la boîte. Octave revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Octave range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans la boîte. Octave revient. Où va-t-il chercher son biscuit en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Octave range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le panier. Octave revient. Où va-t-il chercher son biscuit en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Octave range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met le biscuit dans la boîte. Octave revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68718,7 +69426,21 @@
   ]
  },
  {
-  "text": "Octave range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le doudou dans le panier. Octave revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Octave range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Octave revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Octave range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans le tiroir. Octave revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Octave range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met le doudou dans le tiroir. Octave revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68746,14 +69468,14 @@
   ]
  },
  {
-  "text": "Octave range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Octave revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Octave range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met le doudou dans le tiroir. Octave revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Octave range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Octave revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Octave range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Octave revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -68767,16 +69489,15 @@
   ]
  },
  {
-  "text": "Octave range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Rico met le doudou dans la boîte. Octave revient. Où va-t-il chercher son doudou en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Octave te fait coucou !",
   "src": [
    "ile"
+  ]
+ },
+ {
+  "text": "Octave va s'approcher de la lave. Quel habit le protège de la chaleur ?",
+  "src": [
+   "volcan:consigne"
   ]
  },
  {
@@ -69892,6 +70613,12 @@
   ]
  },
  {
+  "text": "Oui ! Avec un marteau spécial, elle casse un petit morceau de pierre : elle l'étudiera au laboratoire.",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "text": "Oui ! Avec un thermomètre spécial, de loin. On ne touche jamais la lave !",
   "src": [
    "volcan:reussite"
@@ -70061,6 +70788,12 @@
  },
  {
   "text": "Oui ! Basile n'a pas vu qu'on avait déplacé son biscuit. Il croit que c'est toujours dans la boîte.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Basile n'a pas vu qu'on avait déplacé son biscuit. Il croit que c'est toujours dans le panier.",
   "src": [
    "theatre:reussite"
   ]
@@ -70330,6 +71063,12 @@
   ]
  },
  {
+  "text": "Oui ! C'est le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "text": "Oui ! C'est le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
   "src": [
    "volcan:reussite"
@@ -70349,6 +71088,12 @@
  },
  {
   "text": "Oui ! C'est le drapeau du Japon : un rond rouge sur un fond blanc.",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
   "src": [
    "volcan:reussite"
   ]
@@ -70888,6 +71633,12 @@
   ]
  },
  {
+  "text": "Oui ! Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "text": "Oui ! chat : 1 morceau.",
   "src": [
    "chants:reussite"
@@ -71374,6 +72125,18 @@
   ]
  },
  {
+  "text": "Oui ! Des bottes spéciales : leurs semelles ne fondent pas sur le sol chaud.",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Des gants épais protègent ses mains de la chaleur.",
+  "src": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "text": "Oui ! dinosaure, dauphin : ils commencent pareil.",
   "src": [
    "chants:reussite"
@@ -71413,6 +72176,12 @@
   "text": "Oui ! Elle est encore trouble : l'usine va la nettoyer.",
   "src": [
    "goutte:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Elle est si chaude qu'elle brille, comme les braises du feu !",
+  "src": [
+   "volcan:reussite"
   ]
  },
  {
@@ -71843,12 +72612,6 @@
  },
  {
   "text": "Oui ! Kiki n'a pas vu qu'on avait déplacé son doudou. Elle croit que c'est toujours dans le panier.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Kiki n'a pas vu qu'on avait déplacé son doudou. Elle croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:reussite"
   ]
@@ -73414,6 +74177,36 @@
   ]
  },
  {
+  "text": "Oui ! Là, Basile a peur.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Basile est content.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Basile est en colère.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Basile est surpris.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Basile est triste.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
   "text": "Oui ! la, ma : 2 morceaux.",
   "src": [
    "chants:reussite"
@@ -73423,6 +74216,36 @@
   "text": "Oui ! la, ma : lama !",
   "src": [
    "syllabes:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Octave a peur.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Octave est content.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Octave est en colère.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Octave est surpris.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Octave est triste.",
+  "src": [
+   "theatre:reussite"
   ]
  },
  {
@@ -73459,6 +74282,36 @@
   "text": "Oui ! la, pin : 2 morceaux.",
   "src": [
    "chants:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Rico a peur.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Rico est content.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Rico est en colère.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Rico est surpris.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Là, Rico est triste.",
+  "src": [
+   "theatre:reussite"
   ]
  },
  {
@@ -74230,7 +75083,7 @@
   ]
  },
  {
-  "text": "Oui ! Le masque à gaz nettoie l'air : elle peut respirer sans tousser.",
+  "text": "Oui ! Le masque à gaz nettoie l'air : il peut respirer sans tousser.",
   "src": [
    "volcan:reussite"
   ]
@@ -74641,6 +75494,12 @@
   "text": "Oui ! Le piano et papi.",
   "src": [
    "lis:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le plus souvent, elle avance lentement, comme du miel très épais.",
+  "src": [
+   "volcan:reussite"
   ]
  },
  {
@@ -75580,6 +76439,12 @@
   ]
  },
  {
+  "text": "Oui ! Mona n'a pas vu qu'on avait déplacé sa balle. Elle croit que c'est toujours dans le panier.",
+  "src": [
+   "theatre:reussite"
+  ]
+ },
+ {
   "text": "Oui ! Mona n'a pas vu qu'on avait déplacé sa balle. Elle croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:reussite"
@@ -75611,12 +76476,6 @@
  },
  {
   "text": "Oui ! Mona n'a pas vu qu'on avait déplacé son biscuit. Elle croit que c'est toujours dans le panier.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Mona n'a pas vu qu'on avait déplacé son biscuit. Elle croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:reussite"
   ]
@@ -75839,12 +76698,6 @@
  },
  {
   "text": "Oui ! Octave n'a pas vu qu'on avait déplacé sa balle. Il croit que c'est toujours dans la boîte.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Octave n'a pas vu qu'on avait déplacé sa balle. Il croit que c'est toujours dans le panier.",
   "src": [
    "theatre:reussite"
   ]
@@ -76769,24 +77622,6 @@
  },
  {
   "text": "Oui ! Rico n'a pas vu qu'on avait déplacé sa balle. Il croit que c'est toujours dans le tiroir.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans la boîte.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans le panier.",
-  "src": [
-   "theatre:reussite"
-  ]
- },
- {
-  "text": "Oui ! Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans le tiroir.",
   "src": [
    "theatre:reussite"
   ]
@@ -86293,6 +87128,12 @@
   ]
  },
  {
+  "text": "Pas comme une fusée ! La lave est très épaisse : le plus souvent, elle avance lentement, comme du miel.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "text": "Pas de lave depuis des milliers d'années : ils sont profondément endormis !",
   "src": [
    "volcan:erreur"
@@ -86397,6 +87238,18 @@
  },
  {
   "text": "Pense à une soupe très épaisse, qui déborde de la casserole.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Pense au miel : épais, il coule tout doucement.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Pense aux braises du feu de camp : très chaudes, elles brillent.",
   "src": [
    "volcan:indice"
   ]
@@ -86791,6 +87644,13 @@
   "text": "piano… et sapin. Écoute bien : le début n'est pas pareil.",
   "src": [
    "chants:erreur"
+  ]
+ },
+ {
+  "text": "Pico a peur du noir. Que peux-tu faire pour l'aider ? Faire « bouh » pour lui faire peur, ou fermer la porte et partir, ou lui prêter une lampe de poche ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
   ]
  },
  {
@@ -88366,6 +89226,13 @@
   "src": [
    "marche:consigne",
    "marche:indice"
+  ]
+ },
+ {
+  "text": "Près de la lave, le sol est très chaud. Que met la volcanologue à ses pieds ?",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
   ]
  },
  {
@@ -95498,6 +96365,42 @@
   ]
  },
  {
+  "text": "Quand Octave a peur, il ouvre grand les yeux, sa bouche tremble, et il replie ses tentacules.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand Octave est content, ses yeux rient, et il fait un grand sourire.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand Octave est en colère, il fronce les sourcils, et il plisse les yeux.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand Octave est surpris, il ouvre grand les yeux, sa bouche fait un O, et il ouvre grand ses tentacules !",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand Octave est triste, il pleure, sa bouche descend, et ses tentacules tombent.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on a peur, on ouvre grand les yeux, et on met les mains sur les joues.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
   "src": [
    "theatre:indice"
@@ -95522,6 +96425,12 @@
   ]
  },
  {
+  "text": "Quand on est en colère, on fronce les sourcils, et on met les poings sur les hanches.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
   "src": [
    "theatre:indice"
@@ -95529,6 +96438,12 @@
  },
  {
   "text": "Quand on est triste, on pleure, et les bras tombent. Regarde : il a un petit nuage de pluie au-dessus de la tête.",
+  "src": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Quand on est triste, on pleure, la bouche descend, et les bras tombent.",
   "src": [
    "theatre:indice"
   ]
@@ -98738,6 +99653,13 @@
   ]
  },
  {
+  "text": "Regarde ce volcan coupé : il est fait de couches, comme un gâteau. D'où viennent ces couches ?",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Regarde la ligne du point d'interrogation : quelle forme ? Puis sa colonne : quelle couleur ?",
   "src": [
    "motifs:indice"
@@ -98793,13 +99715,6 @@
  },
  {
   "text": "Rico a construit une tour. Quelqu'un la fait tomber exprès. Comment se sent Rico ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico est en colère : sa tour est tombée. Que peux-tu faire pour l'aider ? Donner un coup de pied dans les cubes, ou proposer de la reconstruire ensemble, ou se moquer de lui ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -98889,24 +99804,6 @@
   ]
  },
  {
-  "text": "Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans la boîte.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans le panier.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico n'a pas vu qu'on avait déplacé sa petite voiture. Il croit que c'est toujours dans le tiroir.",
-  "src": [
-   "theatre:indice"
-  ]
- },
- {
   "text": "Rico n'a pas vu qu'on avait déplacé son biscuit. Il croit que c'est toujours dans la boîte.",
   "src": [
    "theatre:indice"
@@ -98963,7 +99860,28 @@
   ]
  },
  {
-  "text": "Rico range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans la boîte. Rico revient. Où va-t-il chercher sa balle en premier ?",
+  "text": "Rico range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans le tiroir. Rico revient. Où va-t-il chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met la balle dans le panier. Rico revient. Où va-t-il chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range sa balle dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met la balle dans le tiroir. Rico revient. Où va-t-il chercher sa balle en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range sa balle dans le panier, puis il sort jouer dehors. Pendant ce temps, Basile met la balle dans la boîte. Rico revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -98977,13 +99895,6 @@
   ]
  },
  {
-  "text": "Rico range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met la balle dans la boîte. Rico revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Rico range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met la balle dans le panier. Rico revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
@@ -98991,42 +99902,7 @@
   ]
  },
  {
-  "text": "Rico range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met la balle dans la boîte. Rico revient. Où va-t-il chercher sa balle en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Basile met la petite voiture dans le tiroir. Rico revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range sa petite voiture dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans le panier. Rico revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range sa petite voiture dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans la boîte. Rico revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met la petite voiture dans la boîte. Rico revient. Où va-t-il chercher sa petite voiture en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range sa petite voiture dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Mona met la petite voiture dans la boîte. Rico revient. Où va-t-il chercher sa petite voiture en premier ?",
+  "text": "Rico range sa balle dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Kiki met la balle dans le panier. Rico revient. Où va-t-il chercher sa balle en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -99040,21 +99916,7 @@
   ]
  },
  {
-  "text": "Rico range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le panier. Rico revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range son biscuit dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le biscuit dans le panier. Rico revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans la boîte. Rico revient. Où va-t-il chercher son biscuit en premier ?",
+  "text": "Rico range son biscuit dans le panier, puis il sort jouer dehors. Pendant ce temps, Kiki met le biscuit dans le tiroir. Rico revient. Où va-t-il chercher son biscuit en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -99075,21 +99937,28 @@
   ]
  },
  {
-  "text": "Rico range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le biscuit dans le panier. Rico revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
-  "text": "Rico range son biscuit dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Octave met le biscuit dans la boîte. Rico revient. Où va-t-il chercher son biscuit en premier ?",
-  "src": [
-   "theatre:consigne",
-   "theatre:indice"
-  ]
- },
- {
   "text": "Rico range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Rico revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Kiki met le doudou dans le tiroir. Rico revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Mona met le doudou dans le tiroir. Rico revient. Où va-t-il chercher son doudou en premier ?",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rico range son doudou dans la boîte, puis il sort jouer dehors. Pendant ce temps, Octave met le doudou dans le panier. Rico revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -99103,14 +99972,14 @@
   ]
  },
  {
-  "text": "Rico range son doudou dans le panier, puis il sort jouer dehors. Pendant ce temps, Mona met le doudou dans la boîte. Rico revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Rico range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans la boîte. Rico revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
   ]
  },
  {
-  "text": "Rico range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans la boîte. Rico revient. Où va-t-il chercher son doudou en premier ?",
+  "text": "Rico range son doudou dans le tiroir, puis il sort jouer dehors. Pendant ce temps, Basile met le doudou dans le panier. Rico revient. Où va-t-il chercher son doudou en premier ?",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -99155,6 +100024,18 @@
   "src": [
    "theatre:consigne",
    "theatre:indice"
+  ]
+ },
+ {
+  "text": "Rien du tout.",
+  "src": [
+   "options"
+  ]
+ },
+ {
+  "text": "Rien, pieds nus.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -99493,6 +100374,12 @@
   "text": "salé commence par : sa.",
   "src": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "text": "Sans rien, elle se brûlerait les doigts ! Cherche quelque chose d'épais.",
+  "src": [
+   "volcan:erreur"
   ]
  },
  {
@@ -100158,6 +101045,12 @@
   ]
  },
  {
+  "text": "Suis les petits points, avec le soleil.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Suisse",
   "src": [
    "mots"
@@ -100461,6 +101354,12 @@
   "text": "Surtout pas ! Les lingettes ne se défont pas dans l'eau : elles bouchent les tuyaux.",
   "src": [
    "goutte:erreur"
+  ]
+ },
+ {
+  "text": "Surtout pas pieds nus : le sol est brûlant ! Cherche des chaussures très solides.",
+  "src": [
+   "volcan:erreur"
   ]
  },
  {
@@ -101076,6 +101975,41 @@
   ]
  },
  {
+  "text": "Touche Basile quand il a peur.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Basile quand il est content.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Basile quand il est en colère.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Basile quand il est surpris.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Basile quand il est triste.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
   "text": "Touche Europe, qui brille.",
   "src": [
    "drapeau:indice"
@@ -101405,9 +102339,50 @@
   ]
  },
  {
+  "text": "Touche le soleil, et fais-le glisser dans le ciel, jusqu'à l'autre côté.",
+  "src": [
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Touche Océanie, qui brille.",
   "src": [
    "drapeau:indice"
+  ]
+ },
+ {
+  "text": "Touche Octave quand il a peur.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Octave quand il est content.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Octave quand il est en colère.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Octave quand il est surpris.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Octave quand il est triste.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
   ]
  },
  {
@@ -101440,6 +102415,41 @@
  },
  {
   "text": "Touche Pico quand il est triste.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Rico quand il a peur.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Rico quand il est content.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Rico quand il est en colère.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Rico quand il est surpris.",
+  "src": [
+   "theatre:consigne",
+   "theatre:indice"
+  ]
+ },
+ {
+  "text": "Touche Rico quand il est triste.",
   "src": [
    "theatre:consigne",
    "theatre:indice"
@@ -101669,6 +102679,12 @@
  },
  {
   "text": "Très chaude.",
+  "src": [
+   "options"
+  ]
+ },
+ {
+  "text": "Très vite, comme une fusée.",
   "src": [
    "options"
   ]
@@ -103235,12 +104251,6 @@
  },
  {
   "text": "Tu as fabriqué : pé. On cherche : lot.",
-  "src": [
-   "syllabes:erreur"
-  ]
- },
- {
-  "text": "Tu as fabriqué : pé. On cherche : pas.",
   "src": [
    "syllabes:erreur"
   ]
@@ -105312,12 +106322,6 @@
   ]
  },
  {
-  "text": "Un casque.",
-  "src": [
-   "options"
-  ]
- },
- {
   "text": "un cœur",
   "src": [
    "mon-drapeau"
@@ -105369,6 +106373,12 @@
   "text": "Un jouet réparé, ça peut encore servir.",
   "src": [
    "dechets:indice"
+  ]
+ },
+ {
+  "text": "Un marteau spécial.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -105578,12 +106588,6 @@
   ]
  },
  {
-  "text": "Une casquette.",
-  "src": [
-   "options"
-  ]
- },
- {
   "text": "Une cheminée sur le toit.",
   "src": [
    "dessin"
@@ -105596,15 +106600,21 @@
   ]
  },
  {
-  "text": "Une couronne.",
-  "src": [
-   "options"
-  ]
- },
- {
   "text": "une croix",
   "src": [
    "mon-drapeau"
+  ]
+ },
+ {
+  "text": "Une cuillère, c'est pour la soupe ! La lave refroidie, c'est de la pierre très dure.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Une cuillère.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -105743,6 +106753,18 @@
   "text": "Une petite voile de l'autre côté.",
   "src": [
    "dessin"
+  ]
+ },
+ {
+  "text": "Une plume est bien trop douce ! La lave refroidie, c'est de la pierre très dure.",
+  "src": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "text": "Une plume.",
+  "src": [
+   "options"
   ]
  },
  {
@@ -106036,6 +107058,13 @@
   "src": [
    "goutte:consigne",
    "goutte:indice"
+  ]
+ },
+ {
+  "text": "Voici la montagne Pelée, un volcan de la Martinique, une île au soleil. La Martinique, c'est la France : touche le drapeau de la France.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
   ]
  },
  {
@@ -106351,6 +107380,13 @@
   ]
  },
  {
+  "text": "Voici le Misti, un grand volcan au chapeau de neige, au Pérou. Touche le drapeau du Pérou.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Voici le mont Cameroun, un volcan d'Afrique qui se réveille de temps en temps. Touche le drapeau du Cameroun.",
   "src": [
    "volcan:consigne",
@@ -106379,7 +107415,21 @@
   ]
  },
  {
+  "text": "Voici le Sakurajima, un volcan du Japon qui fume presque tous les jours. Touche le drapeau du Japon.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
   "text": "Voici le Stromboli, une petite île volcan qui lance des étincelles toutes les quelques minutes. Il est en Italie : touche le drapeau de l'Italie.",
+  "src": [
+   "volcan:consigne",
+   "volcan:indice"
+  ]
+ },
+ {
+  "text": "Voici le Vésuve, un volcan près de la ville de Naples, au bord de la mer. Il est en Italie : touche le drapeau de l'Italie.",
   "src": [
    "volcan:consigne",
    "volcan:indice"

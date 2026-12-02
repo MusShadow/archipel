@@ -103,8 +103,8 @@ def eruption(b):
         it = page.evaluate("() => window.__archipelTest.item")
         if not it or json.dumps(it, sort_keys=True) == dernier or not page.locator(".stage").count():
             continue
-        if it["kind"] == "monte" and page.locator(".vcoupe.vmonte").count():
-            x, y = page.evaluate("""() => { const s = document.querySelector('.vcoupe svg'); const p = s.createSVGPoint(); p.x = 100; p.y = 140;
+        if it["kind"] == "monte" and page.locator(".vv.vmonte").count():
+            x, y = page.evaluate("""() => { const s = document.querySelector('.vv svg'); const p = s.createSVGPoint(); p.x = 150; p.y = 140;
               const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""")
             page.evaluate(LANCER, 2600)
             for _ in range(10):
@@ -114,13 +114,13 @@ def eruption(b):
             m = page.evaluate("() => window.__mesure")
             if not vu: echecs.append("éruption : le magma n'est pas arrivé au cratère")
             break
-        if it["kind"] in ("partie", "monte") and not page.locator(".vcoupe").count():
+        if it["kind"] in ("partie", "monte") and not page.locator(".vv").count():
             continue
-        if it["kind"] != "partie" and not page.locator(".stage [data-t]").count():
+        if it["kind"] == "refroidir" or it["kind"] != "partie" and not page.locator(".stage [data-t]").count():
             continue
         dernier = json.dumps(it, sort_keys=True)
         if it["kind"] == "partie":
-            bb = page.locator(f'.vcoupe [data-t="{it["target"]}"] .hit').bounding_box()
+            bb = page.locator(f'.vv [data-t="{it["target"]}"] .hit').first.bounding_box()
             page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2)
         else:
             page.click(f'.stage [data-t="{it["target"]}"]')

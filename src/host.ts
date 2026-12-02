@@ -19,6 +19,8 @@ export interface RoundSummary { items: number; firstTry: number; helped: number;
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
   id: ActivityId; title: string; domain: DomainId; island: string; host: string;
+  /** Les images de l'hôte à côté du jeu, si ce ne sont pas les siennes (lot D : Octave en combinaison, au volcan). */
+  hoteImages?: string;
   maxLevel: number; items: number; skills: string[];
   startLevel(p: Profile): number;
   generate(level: number, ctx: Ctx): I;
@@ -157,7 +159,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const tipText = h("span", {});
   const tip = h("div", { class: "tip", style: app.data.settings.accompanied ? "" : "visibility:hidden" }, h("span", { class: "ic", html: icon("sound", "#12737B", 2) }), tipText);
   // Cadre habité (livraison 2) : l'hôte de l'île à côté du jeu, qui réagit ; Plume, toujours calme, donne les indices.
-  const hote = hoteActivite(mod.host);
+  const hote = hoteActivite(mod.hoteImages ?? mod.host);
   const plumeBtn = boutonRond({ icone: "", etiquette: "Demander un indice à Plume", taille: "grand", onclick: () => giveHint(), html: imgPerso("plume-vol") });
   plumeBtn.classList.add("indice");
   const screen = h("div", { class: "screen cadre-act", "data-ile": mod.island, style: accent(mod.island as IleId) },
@@ -170,6 +172,9 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
   const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints };
+  // Lot D : quand le personnage de l'hôte est déjà dans la scène (Octave dans le volcan, dans la présentation du tri),
+  // l'hôte du coin s'efface : un seul Octave à l'écran.
+  const unSeulHote = () => hote?.el.classList.toggle("efface", !!stage.querySelector("[data-sans-hote]"));
 
   function record(correct: boolean) {
     if (!current) return;
@@ -199,6 +204,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     const intro = mod.intro?.(item, ctx);
     if (intro) {
       stage.appendChild(intro.el);
+      unSeulHote();
       const go = h("button", { type: "button", class: "bigbtn", "aria-label": "Continuer", html: icon("arrow", "#fff", 2.6) });
       go.style.width = "var(--btn)"; go.style.justifyContent = "center"; go.style.padding = "0";
       stage.appendChild(go);
@@ -210,6 +216,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     }
     itemStart = Date.now();
     mod.render(item, view);
+    unSeulHote();
     imagerEmojis(stage);
     options = spokenOptions(stage);
     for (const o of options) if (o.card) addSpeaker(o);
@@ -271,7 +278,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       if (el) el.classList.add("right");
       const firstTry = attempts === 0 && hints === 0;
       // Petite fête (une scène différente à chaque fois) ; la grande pour la dernière réussite de l'activité.
-      const party = celebrate(screen, { name: p.name, firstTry, final: !opts.fast && index + 1 >= total, quick: opts.fast, hote: mod.host });
+      const party = celebrate(screen, { name: p.name, firstTry, final: !opts.fast && index + 1 >= total, quick: opts.fast, hote: mod.hoteImages ?? mod.host });
       summary.items++; summary.last = current;
       if (firstTry) summary.firstTry++; else summary.helped++;
       errorsInRow = 0;
@@ -430,7 +437,8 @@ export const CADRE_CSS = `
 .hote .hote-cligne{transition:none}
 .hote[data-expr=content] .hote-cligne{animation:hote-respire ${MOUVEMENTS.respiration}ms ${MOUVEMENTS.courbes.calme} infinite alternate,hote-cligne ${MOUVEMENTS.clignement}ms steps(1,end) -2.4s infinite}
 @keyframes hote-cligne{0%,96.9%{opacity:0}97%,99.4%{opacity:1}99.5%,100%{opacity:0}}
-.hote[data-hote=mona]{--hote-ratio:1.3}.hote[data-hote=kiki]{--hote-ratio:1.2}.hote[data-hote=octave],.hote[data-hote=pico]{--hote-ratio:0.87}.hote[data-hote=bip]{--hote-ratio:0.83}
+.hote[data-hote=mona]{--hote-ratio:1.3}.hote[data-hote=kiki]{--hote-ratio:1.2}.hote[data-hote=octave],.hote[data-hote=octave-volcan],.hote[data-hote=pico]{--hote-ratio:0.87}.hote[data-hote=bip]{--hote-ratio:0.83}
+.hote{transition:opacity var(--duree-moyen) var(--courbe-douce)}.hote.efface{opacity:0}
 .sheet-perso{width:max(110px,calc(var(--u) * 150));aspect-ratio:245/234}
 .sheet-perso img{width:100%;height:100%;object-fit:contain}
 .a-rond,.a-pastille,.a-carte,.a-bulle{transition:transform var(--duree-moyen) var(--courbe-rebond),box-shadow var(--duree-appui) var(--courbe-douce)}

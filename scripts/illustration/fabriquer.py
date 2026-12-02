@@ -19,7 +19,8 @@ import vivant as V
 import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
-MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines"]
+MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
+                    "volcan_vivant", "marionnettes"]
 def tous_elements(quoi=None):
     out = {}
     for m in MODULES_ELEMENTS:
@@ -43,13 +44,15 @@ def _hote(fn, sol):
 
 # Les hôtes qui accueillent l'enfant dans une activité (src/activities : « host ») : eux seuls respirent et clignent
 # des yeux à côté du jeu (src/host.ts, hoteActivite).
-HOTES_ACTIVITE = {"basile", "mona", "rico", "octave", "pico"}
+HOTES_ACTIVITE = {"basile", "mona", "rico", "octave", "pico", "octave-volcan"}
 PERSOS = {
     "basile": dict(dessin=lambda R, x, y, s, expr, salut: P.basile(R, x, y, s, wave=salut, expr=expr), s=1.1, cadre=(300, 360), sol=103, ombre=(64, 11)),
     "mona": dict(dessin=_hote(H.mona, 0), s=1.0, cadre=(320, 260), sol=None),
     "rico": dict(dessin=_hote(H.rico, 102), s=1.05, cadre=(300, 360), sol=102, ombre=(66, 11)),
     "bip": dict(dessin=_hote(H.bip, 83), s=1.0, cadre=(240, 260), sol=83, ombre=(52, 9)),
     "octave": dict(dessin=_hote(H.octave, 140), s=1.0, cadre=(300, 320), sol=140, ombre=(70, 12)),
+    # lot D : Octave en combinaison argentée, l'hôte du volcan d'Octave
+    "octave-volcan": dict(dessin=lambda R, x, y, s, expr, salut: H.octave(R, x, y, s, expr=expr, salut=salut, combi=True), s=1.0, cadre=(300, 320), sol=140, ombre=(70, 12)),
     "kiki": dict(dessin=_hote(H.kiki, 81), s=1.0, cadre=(320, 280), sol=81, ombre=(84, 9)),
     "pico": dict(dessin=_hote(H.pico, 85), s=1.15, cadre=(300, 340), sol=85, ombre=(60, 11)),
 }
@@ -201,11 +204,17 @@ def calques_vivants(ile, disp, d, A, note, lieux):
             places[k] = viv[k]
     return animes, places
 
+# Pour refaire seulement quelques images d'un module (ATELIER_SEULS=volcan/,figurines/pico : des débuts de noms) : les
+# autres gardent leur image et leur place au catalogue. Sans cette variable, tout le module est refait.
+SEULS = [x for x in os.environ.get("ATELIER_SEULS", "").split(",") if x]
+
 def elements(cat, quoi):
     """Éléments isolés : chacun dans son cadre, avec sa boîte, et ses points repères (fractions de la boîte)."""
     out = cat.setdefault("elements", {})
     liste = tous_elements(quoi)
-    rendus = {m for m in MODULES_ELEMENTS if m in quoi}  # même un module vidé : ses anciennes images partent
+    if SEULS:
+        liste = {n: e for n, e in liste.items() if any(n.startswith(x) for x in SEULS)}
+    rendus = {m for m in MODULES_ELEMENTS if m in quoi} if not SEULS else set()  # même un module vidé : ses anciennes images partent
     for nom in [n for n, e in out.items() if e.get("module") in rendus and n not in liste]:
         del out[nom]  # élément retiré de son module
     for nom, e in liste.items():
@@ -236,7 +245,8 @@ def nettoyer(cat, quoi):
     gardes = {e["fichier"] for e in cat["personnages"].values()} | {e["fichier"] for e in cat.get("elements", {}).values()}
     for d in cat["iles"].values():
         gardes |= {d["base"]["fichier"]} | {x["fichier"] for k in ("remplissages", "lieux", "animes") for x in d[k].values()}
-    parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines"]
+    parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines",
+                                         "volcan-vivant", "marionnettes"]
     for partie in parties:
         if not (SORTIE / partie).exists() or (partie == "personnages" and partie not in quoi) or (partie == "iles" and "iles" not in quoi and not ({q for q in quoi if q in I.DISPOSITIONS})):
             continue

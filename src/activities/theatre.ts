@@ -9,7 +9,7 @@ import { emojiStickerSVG } from "./chants";
 
 type Emo = "joie" | "triste" | "colere" | "peur" | "surprise" | "decu";
 type Who = "pico" | "basile" | "mona" | "rico" | "kiki" | "octave" | "plume";
-type Kind = "visage" | "cause" | "aider" | "desir" | "croyance" | "contenu" | "cachee";
+type Kind = "visage" | "nu" | "cause" | "aider" | "desir" | "croyance" | "contenu" | "cachee";
 interface Opt { id: string; html: string; label: string; fig?: boolean }
 interface TheatreItem extends Item { kind: Kind; who: Who; target: string; choices: string[]; opts: Record<string, Opt>; scene: string[]; line: string; why: string }
 
@@ -105,6 +105,33 @@ function fresh<T>(pool: readonly T[], keyOf: (t: T) => string, r: Rng): T {
 }
 const who = (w: Who) => `<span class="who">${medallion(w)}</span>`;
 
+// Lot D (retours de l'essai) : le niveau sans signes. Les figurines sans les signes des albums (ni nuage, ni fumée, ni
+// étoiles : les larmes, elles, restent) : on lit l'émotion sur le visage et dans tout le corps. Seuls les personnages de
+// face, qui ont des bras, y jouent (atelier : figurines.py, PERSOS_NUS) ; le nom change d'une question à l'autre.
+export const NUS: Who[] = ["pico", "basile", "rico", "octave"];
+export const EMOS_NUES: Emo[] = ["joie", "triste", "colere", "peur", "surprise"];
+export const figurineNue = (w: Who, e: Emo) => `figurines/${w}-${e}-nu`;
+const toucheNu = (w: Who, e: Emo) => `Touche ${NAME[w]} quand ${il(w)} ${etat(w, e)}.`;
+const bravoNu = (w: Who, e: Emo) => `Oui ! Là, ${NAME[w]} ${etat(w, e)}.`;
+const erreurNu = (w: Who, c: Emo, e: Emo) => `Là, ${NAME[w]} ${etat(w, c)}. Cherche ${NAME[w]} quand ${il(w)} ${etat(w, e)}.`;
+const nuOpt = (e: Emo, w: Who): Opt => image(figurineNue(w, e))
+  ? { id: e, html: vignette(figurineNue(w, e), "figurine-choix"), label: `${NAME[w]} ${etat(w, e)}`, fig: true } : faceOpt(e, w);
+// Les paires trop proches sans les signes (écart sous 4 % à la taille d'une carte : figurines-ecarts.json, « nues ») ne
+// sont jamais proposées ensemble.
+export const PROCHES_NUS: Partial<Record<Who, [Emo, Emo][]>> = { pico: [["peur", "surprise"], ["joie", "peur"]], rico: [["peur", "surprise"]] };
+const proches = (w: Who, a: Emo, b: Emo) => (PROCHES_NUS[w] ?? []).some(([x, y]) => (x === a && y === b) || (x === b && y === a));
+function nu(level: number, r: Rng): TheatreItem {
+  const w = fresh(NUS, (x) => `nu:${x}`, r);
+  const target = r.pick(EMOS_NUES);
+  // deux autres émotions : ni proches de la bonne, ni proches l'une de l'autre
+  const autres: Emo[] = [];
+  for (const e of r.shuffle(EMOS_NUES.filter((x) => x !== target))) if (autres.length < 2 && ![target, ...autres].some((x) => proches(w, x, e))) autres.push(e);
+  for (const e of EMOS_NUES) if (autres.length < 2 && e !== target && !autres.includes(e) && !proches(w, target, e)) autres.push(e); // au cas où
+  const choices = r.shuffle([target, ...autres]);
+  return { kind: "nu", who: w, target, choices, opts: Object.fromEntries(choices.map((c) => [c, nuOpt(c as Emo, w)])), scene: [], line: "", why: "",
+    skill: "COEUR.EMOTIONS", difficulty: 0.4, form: "image", guess: 1 / 3, level, prompt: toucheNu(w, target) };
+}
+
 // Les visages de Pico proposés aux exercices « visage » (niveau 1, puis à partir du niveau 2).
 export const VISAGES_PICO: Record<1 | 2, Emo[]> = { 1: ["joie", "triste", "colere", "peur"], 2: ["joie", "triste", "colere", "peur", "surprise"] };
 function visage(level: number, r: Rng): TheatreItem {
@@ -180,8 +207,9 @@ export const theatre: ActivityModule<TheatreItem> = {
     const r = ctx.rng;
     if (level <= 1) return visage(1, r);
     if (level === 2) return r.next() < 0.5 ? cause(2, r) : r.next() < 0.6 ? aider(2, r) : visage(2, r);
-    if (level === 3) return r.next() < 0.5 ? desir(3, r) : r.next() < 0.5 ? aider(3, r) : cause(3, r);
-    if (level === 4) return r.next() < 0.65 ? (r.next() < 0.6 ? croyance(4, r) : contenu(4, r)) : desir(4, r);
+    // lot D : les émotions sans signes, aux niveaux 3 et 4
+    if (level === 3) { const x = r.next(); return x < 0.35 ? nu(3, r) : x < 0.65 ? desir(3, r) : x < 0.83 ? aider(3, r) : cause(3, r); }
+    if (level === 4) { if (r.next() < 0.2) return nu(4, r); return r.next() < 0.65 ? (r.next() < 0.6 ? croyance(4, r) : contenu(4, r)) : desir(4, r); }
     return r.next() < 0.6 ? cachee(5, r) : r.next() < 0.5 ? croyance(5, r) : contenu(5, r);
   },
 
@@ -201,7 +229,7 @@ export const theatre: ActivityModule<TheatreItem> = {
         h("div", { class: "panel strippanel", html: box(false) }),
         h("div", { class: "panel strippanel", html: `${box(true)}<span class="emo pop">${sc[1]}</span>` }),
         h("div", { class: "panel strippanel", html: `${who(item.who)}${box(false)}<span class="emo q">?</span>` })));
-    } else if (item.kind !== "visage") {
+    } else if (item.kind !== "visage" && item.kind !== "nu") {
       const extra = item.kind === "cachee" ? `<span class="emo">😊</span><span class="emo">💭</span>` : "";
       view.stage.appendChild(h("div", { class: "panel scene", html: `${who(item.who)}<span class="emo">${sc[0]}</span>${extra}` }));
     }
@@ -224,6 +252,7 @@ export const theatre: ActivityModule<TheatreItem> = {
     if (step === 1) return item.prompt;
     if (step === 2) {
       if (item.kind === "visage") return hintFace(item.target as Emo);
+      if (item.kind === "nu") return hintCorps(item.target as Emo, item.who);
       if (item.kind === "aider") return "Pense à ce qui te ferait du bien, à toi, si ça t'arrivait.";
       if (item.kind === "desir") return `Ce n'est pas toi qui choisis : c'est ${NAME[item.who]}. Qu'est-ce qu'${il(item.who)} aime ?`;
       if (item.kind === "croyance") return `${NAME[item.who]} était dehors : ${il(item.who)} n'a pas vu ce qui s'est passé. Où croit-${il(item.who)} que c'est ?`;
@@ -242,6 +271,7 @@ export const theatre: ActivityModule<TheatreItem> = {
 
   success(item) {
     if (item.kind === "visage") return bravoVisage(item.target as Emo);
+    if (item.kind === "nu") return bravoNu(item.who, item.target as Emo);
     if (item.kind === "cause") return `Oui, ${NAME[item.who]} ${etat(item.who, item.target as Emo)}. ${item.why}`;
     return `Oui ! ${item.why}`;
   },
@@ -254,6 +284,7 @@ export const theatre: ActivityModule<TheatreItem> = {
 
   tip(item) {
     if (item.kind === "visage") return "mimez ensemble l'émotion devant un miroir, avec tout le corps : les bras, les épaules, le visage.";
+    if (item.kind === "nu") return "cette fois, ni nuage ni fumée : l'émotion se lit sur le visage et dans le corps. Jouez à la deviner : l'un mime, l'autre devine.";
     if (item.kind === "cause" || item.kind === "cachee") return "demandez-lui : « Et toi, quand est-ce que tu as ressenti ça ? »";
     if (item.kind === "aider") return "racontez une fois où quelqu'un vous a aidé quand vous étiez triste.";
     if (item.kind === "desir") return "jouez à « qu'est-ce que papa/maman préfère ? » avec de vrais goûts de la famille.";
@@ -261,6 +292,26 @@ export const theatre: ActivityModule<TheatreItem> = {
   },
 };
 
+// Le niveau sans signes : ce que disent le visage et le corps, sans parler des signes. Octave n'a ni joues ni hanches :
+// ses indices disent ce que montre sa figurine (ses yeux, sa bouche, ses tentacules).
+export const INDICES_OCTAVE: Partial<Record<Emo, string>> = {
+  joie: "Quand Octave est content, ses yeux rient, et il fait un grand sourire.",
+  triste: "Quand Octave est triste, il pleure, sa bouche descend, et ses tentacules tombent.",
+  colere: "Quand Octave est en colère, il fronce les sourcils, et il plisse les yeux.",
+  peur: "Quand Octave a peur, il ouvre grand les yeux, sa bouche tremble, et il replie ses tentacules.",
+  surprise: "Quand Octave est surpris, il ouvre grand les yeux, sa bouche fait un O, et il ouvre grand ses tentacules !",
+};
+function hintCorps(e: Emo, w?: Who) {
+  if (w === "octave" && INDICES_OCTAVE[e]) return INDICES_OCTAVE[e]!;
+  return {
+    joie: "Quand on est content, on fait un grand sourire, et on lève les bras en l'air !",
+    triste: "Quand on est triste, on pleure, la bouche descend, et les bras tombent.",
+    colere: "Quand on est en colère, on fronce les sourcils, et on met les poings sur les hanches.",
+    peur: "Quand on a peur, on ouvre grand les yeux, et on met les mains sur les joues.",
+    surprise: "Quand on est surpris, la bouche fait un O, et on ouvre grand les bras !",
+    decu: "Quand on est déçu, on regarde par terre, et les épaules tombent.",
+  }[e];
+}
 // Ce que montrent les figurines : le visage, et tout le corps.
 function hintFace(e: Emo) {
   return {
@@ -274,6 +325,7 @@ function hintFace(e: Emo) {
 }
 function retry(item: TheatreItem, c: string): string {
   if (item.kind === "visage") return erreurVisage(c as Emo, item.target as Emo);
+  if (item.kind === "nu") return erreurNu(item.who, c as Emo, item.target as Emo);
   if (item.kind === "aider") return `${cap(item.opts[c].label)} ? Ça ne l'aiderait pas. Cherche ce qui lui ferait du bien.`;
   if (item.kind === "desir") return `C'est peut-être ce que toi, tu choisirais. Mais ${NAME[item.who]}, qu'est-ce qu'${il(item.who)} aime ?`;
   if (item.kind === "croyance") return `C'est là que c'est vraiment. Mais ${NAME[item.who]} ne l'a pas vu !`;
@@ -291,6 +343,12 @@ export function voiceLines(): { fam: string; text: string }[] {
     out.push({ fam: "theatre:indice", text: hintFace(e) });
     for (const c of pool) if (c !== e) out.push({ fam: "theatre:erreur", text: erreurVisage(c, e) });
   }
+  // lot D : le niveau sans signes
+  for (const w of NUS) for (const e of EMOS_NUES) {
+    out.push({ fam: "theatre:consigne", text: toucheNu(w, e) }, { fam: "theatre:reussite", text: bravoNu(w, e) });
+    for (const c of EMOS_NUES) if (c !== e) out.push({ fam: "theatre:erreur", text: erreurNu(w, c, e) });
+  }
+  for (const e of EMOS_NUES) out.push({ fam: "theatre:indice", text: hintCorps(e) }, { fam: "theatre:indice", text: hintCorps(e, "octave") });
   return out;
 }
 export const _theatreData = { CAUSES, HELP, DESIRS, CACHEES };

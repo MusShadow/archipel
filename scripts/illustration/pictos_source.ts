@@ -34,15 +34,14 @@ for (const [id, corps] of Object.entries(VART)) out[`volcan/${id}`] = carre(`vol
 // de l'imagier n'a ni chiffres ni graduations ; Plume dit « une horloge qui montre midi »)
 for (const id of ["tipi", "domino", "midi"]) out[`mots/${id}`] = carre(`mots/${id}`, PICTO[id]);
 
-// La rue du camion poubelle, en trois calques du même cadre : le fond (avec un ciel et deux nuages, qui ne sont que
-// dans le dessin peint), le camion (il repart), l'éboueur.
+// La rue du camion poubelle, en calques du même cadre : le fond (avec un ciel et deux nuages, qui ne sont que dans le
+// dessin peint) et l'éboueur. Le camion, lui, est une marionnette en pièces depuis le lot D (marionnettes.py).
 const rue = rueTrace().replace(/<svg [^>]*>/, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${RUE.w} ${RUE.h}">`);
 const ciel = `<g class="dciel"><rect x="0" y="0" width="${RUE.w}" height="114" fill="#DDF1FA"/>`
   + `<path d="M222 30 H262 A10 10 0 0 0 260 12 A14 14 0 0 0 236 11 A11 11 0 0 0 222 30 Z" fill="#FFFFFF"/>`
   + `<path d="M58 24 H88 A8 8 0 0 0 86 10 A11 11 0 0 0 68 9 A9 9 0 0 0 58 24 Z" fill="#FFFFFF"/></g>`;
 const fond = rue.replace('<g class="dfond">', `${ciel}<g class="dfond">`);
 out["dechets/rue-fond"] = { svg: fond, vb: [0, 0, RUE.w, RUE.h], S: 5, cacher: [".dtruck", ".deboueur", ".dlift"] };
-out["dechets/rue-camion"] = { svg: rue, vb: [0, 0, RUE.w, RUE.h], S: 5, seul: ".dtruck" };
 out["dechets/rue-eboueur"] = { svg: rue, vb: [0, 0, RUE.w, RUE.h], S: 5, seul: ".deboueur" };
 
 // La carte du monde du Port : la mer, quelques vagues (seulement dans le dessin peint), les continents et leur côte.

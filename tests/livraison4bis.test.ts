@@ -86,15 +86,18 @@ describe("les dessins au trait, repeints", () => {
       }
     }
   });
-  test("la rue du camion poubelle : trois calques peints dans le cadre de la rue ; le camion bouge seul ; la zone où l'on dépose la poubelle ne change pas", () => {
-    for (const n of ["rue-fond", "rue-camion", "rue-eboueur"]) {
-      const im = ELEMENTS[`dechets/${n}`];
+  test("la rue du camion poubelle : les calques peints dans le cadre de la rue ; le camion bouge seul ; la zone où l'on dépose la poubelle ne change pas", () => {
+    // lot D : le camion est une marionnette en pièces (la caisse, une roue posée deux fois, le lève-conteneur)
+    for (const n of ["dechets/rue-fond", "dechets/rue-eboueur", "marionnettes/camion-caisse", "marionnettes/camion-roue", "marionnettes/camion-bras"]) {
+      const im = ELEMENTS[n];
       expect(im?.cadre).toEqual([dechets.RUE.w, dechets.RUE.h]);
       expect(surDisque(`illustrations/${im.fichier}`)).toBe(true);
     }
     const svg = dechets.rueSVG();
     expect(svg).toContain(`<g class="dtruck"><image href="`);
-    expect(svg).toContain("rue-camion");
+    expect(svg).toContain("camion-caisse");
+    expect(svg.match(/class="droue"/g)?.length).toBe(2);
+    expect(svg).toContain(`<g class="dbras">`);
     const lift = `<rect class="dlift" x="${dechets.RUE.lift.x}" y="${dechets.RUE.lift.y}" width="${dechets.RUE.lift.w}" height="${dechets.RUE.lift.h}"`;
     expect(svg).toContain(lift);
     expect(dechets.rueTrace()).toContain(lift); // le tracé, source de la rue peinte, garde la même zone

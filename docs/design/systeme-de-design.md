@@ -167,6 +167,19 @@ Règles du décor vivant (`src/screens/vivant.ts`) :
 - chaque animation ne touche que `transform` et `opacity` (vérifié par `tests/e2e/performances.py`) ;
 - ce qu'on peut toucher dans le décor (l'hôte, un palmier, le bateau) est un bouton nommé, posé à côté des lieux : il s'enfonce à l'appui (120 ms) et réagit en 400 ms ; ce qui est posé sur un lieu (la grenouille sur l'étang, la fumée au-dessus du petit volcan) ouvre ce lieu, comme le reste de son dessin ; un palmier dont les palmes passent sur un lieu ne se touche pas : le lieu reste entier sous le doigt (vérifié point par point par `tests/e2e/vivant.py`).
 
+### Retours de l'essai, lot D : les marionnettes peintes
+
+Plutôt que des vidéos, de petites scènes faites des dessins de l'atelier (`scripts/illustration/marionnettes.py`, `volcan_vivant.py`) que l'appli fait bouger (`src/design/marionnette.ts`) : légères, hors ligne, nettes à toutes les tailles.
+
+- Une scène est un SVG du cadre de ses pièces ; ce qui sort du cadre ne se voit pas. Chaque pièce se déplace, tourne, grandit ou apparaît autour de son pivot. Un geste dit, de tel à tel moment (ms), vers quel état va une pièce, avec sa courbe ; un balancement s'y ajoute pour la marche, et ne laisse aucun décalage à la fin.
+- Un geste prend la main sur ce qu'il fait bouger quand il commence (`poser` tout de suite) : deux réactions demandées coup sur coup ne se battent pas, et rien ne reste figé en attendant.
+- Un personnage qui change de pose ne devient jamais transparent : la pose du dessus apparaît (ou s'efface) sur l'autre, qui reste pleine, en 200 ms.
+- Avec « Réduire les animations », une scène montre tout de suite sa dernière image, sans montrer la première ; l'écran quitté, plus rien ne tourne.
+- Les trois scènes : Octave enfile sa combinaison (3,4 s, au début de chaque partie du volcan ; si la partie commence par l'habiller, il attend sans elle à côté du portemanteau), Basile revient du marché (3,2 s, au début de chaque partie du grand tri), le camion lève la poubelle et repart (environ 5 s, dans le voyage des déchets ; la poubelle tourne avec le lève-conteneur, autour du même axe, à chaque image). Avec « Réduire les animations », rien ne glisse : la poubelle se montre levée et ouverte au-dessus de la benne un instant, puis reposée.
+- Quand le personnage de l'hôte est dans la scène (Octave dans le volcan, dans le panneau des habits, dans la présentation du tri), l'hôte du coin s'efface (`data-sans-hote`) : un seul Octave à l'écran.
+- La fête attend la fin de ce que l'enfant a déclenché : l'éruption entière, Octave qui met ce qu'on a choisi.
+- Le volcan d'Octave est une coupe vivante (`src/activities/volcan_scene.ts`) : des calques du même cadre (coulées chaudes et refroidies, nouvelle terre, plantes, nuage, fontaine) et Octave dans ses poses. En continu, des bulles dans la poche de magma, de la fumée au cratère, de la vapeur sur la mer, plus lentes que l'aile de Plume. Les zones qu'on touche sont posées par-dessus toutes les images (78 px et plus, en portrait aussi), les pointillés d'un indice ne prennent jamais le doigt ; les zones, la poche de magma et le soleil se déclenchent aussi au clavier et avec VoiceOver.
+
 ### Bruitages
 
 Tous fabriqués dans le code (`sfx`, `src/services.ts`), en trois timbres doux : le bois (un petit « toc » pour un appui, un bond), le marimba (réussite, essai, fin de séance, fanfare) et les clochettes (gommette). Ils passent par une même sortie, un peu moins forte, dont un filtre doux retire les aigus durs ; les bruits des fêtes sont plus bas qu'avant. La voix de Plume ne passe pas par là.
@@ -216,7 +229,7 @@ Assemblages de la livraison 4 :
 |---|---|---|
 | Décor vivant d'une île | `decorVivant(decor, cadre)`, `src/screens/vivant.ts` | la mer et le ciel juste au-dessus du dessin de base, sous les lieux ; l'île vivante (palmes, hôte, bateau, papillons, surprises de l'île) au-dessus des lieux, sous Plume ; un chef d'orchestre lance les surprises (voir Mouvement) |
 | Calque, vignette | `calque(nom)`, `vignette(nom)`, `rapport(nom)`, `src/design/dessins.ts` | une image de l'atelier replacée à sa place dans son cadre de rendu : des calques du même cadre se superposent exactement (le fond et le devant du bassin, le corps et le couvercle d'une poubelle) ; une vignette garde le cadre entier, à la même échelle d'une image à l'autre |
-| Objets dessinés des jeux | `src/activities/marche.ts`, `partage.ts`, `flotte.ts`, `motifs.ts`, `bip.ts`, `tri.ts`, `volcan_art.ts`, `src/screens/styles4.ts` | les images de l'atelier remplacent les formes plates ; les états des jeux (case allumée, boîte survolée, bonne réponse) restent visibles par-dessus ; les zones touchables ne changent pas (les images du volcan ne prennent pas le doigt) |
+| Objets dessinés des jeux | `src/activities/marche.ts`, `partage.ts`, `flotte.ts`, `motifs.ts`, `bip.ts`, `tri.ts`, `volcan_scene.ts`, `src/screens/styles4.ts` | les images de l'atelier remplacent les formes plates ; les états des jeux (case allumée, boîte survolée, bonne réponse) restent visibles par-dessus ; les zones touchables ne changent pas (sur la coupe du volcan, elles sont posées par-dessus les images) |
 
 Appui « jouet » : les composants album s'enfoncent en 120 ms et reviennent en 300 ms avec un petit rebond.
 

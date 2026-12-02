@@ -476,6 +476,104 @@
    ],
    "echelle": 1.0
   },
+  "octave-volcan-content": {
+   "fichier": "personnages/octave-volcan-content.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-rieur": {
+   "fichier": "personnages/octave-volcan-rieur.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-surpris": {
+   "fichier": "personnages/octave-volcan-surpris.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-pensif": {
+   "fichier": "personnages/octave-volcan-pensif.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-doux": {
+   "fichier": "personnages/octave-volcan-doux.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-cligne": {
+   "fichier": "personnages/octave-volcan-cligne.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
+  "octave-volcan-salut": {
+   "fichier": "personnages/octave-volcan-salut.webp",
+   "boite": [
+    36.0,
+    42.0,
+    230.5,
+    268.0
+   ],
+   "ancre": [
+    0.4946,
+    0.9179
+   ],
+   "echelle": 1.0
+  },
   "kiki-content": {
    "fichier": "personnages/kiki-content.webp",
    "boite": [
@@ -5375,79 +5473,6 @@
    ],
    "module": "jeux_decouvertes"
   },
-  "activites/volcan-coupe": {
-   "fichier": "activites/volcan-coupe.webp",
-   "boite": [
-    10.5,
-    101.0,
-    579.5,
-    379.0
-   ],
-   "cadre": [
-    600,
-    480
-   ],
-   "module": "jeux_decouvertes",
-   "infos": {
-    "echelle": 3
-   }
-  },
-  "activites/volcan-cratere-lave": {
-   "fichier": "activites/volcan-cratere-lave.webp",
-   "boite": [
-    244.5,
-    79.0,
-    111.0,
-    64.0
-   ],
-   "cadre": [
-    600,
-    480
-   ],
-   "module": "jeux_decouvertes"
-  },
-  "activites/volcan-coulee": {
-   "fichier": "activites/volcan-coulee.webp",
-   "boite": [
-    331.5,
-    113.5,
-    213.5,
-    208.0
-   ],
-   "cadre": [
-    600,
-    480
-   ],
-   "module": "jeux_decouvertes"
-  },
-  "activites/volcan-nuage": {
-   "fichier": "activites/volcan-nuage.webp",
-   "boite": [
-    167.5,
-    1.5,
-    232.5,
-    124.0
-   ],
-   "cadre": [
-    600,
-    480
-   ],
-   "module": "jeux_decouvertes"
-  },
-  "activites/volcan-jet": {
-   "fichier": "activites/volcan-jet.webp",
-   "boite": [
-    219.0,
-    0.0,
-    162.0,
-    123.5
-   ],
-   "cadre": [
-    600,
-    480
-   ],
-   "module": "jeux_decouvertes"
-  },
   "vivant/etincelle": {
    "fichier": "vivant/etincelle.webp",
    "boite": [
@@ -7210,21 +7235,6 @@
     0.0,
     320.0,
     170.0
-   ],
-   "cadre": [
-    320,
-    170
-   ],
-   "module": "pictos",
-   "rendu": 5
-  },
-  "dechets/rue-camion": {
-   "fichier": "dechets/rue-camion.webp",
-   "boite": [
-    160.6,
-    58.4,
-    138.4,
-    76.0
    ],
    "cadre": [
     320,
@@ -9169,6 +9179,1106 @@
     270
    ],
    "module": "figurines"
+  },
+  "volcan-vivant/fond": {
+   "fichier": "volcan-vivant/fond.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "volcan-vivant/cratere-lave": {
+   "fichier": "volcan-vivant/cratere-lave.webp",
+   "boite": [
+    394.5,
+    79.0,
+    111.0,
+    64.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/coulee-d": {
+   "fichier": "volcan-vivant/coulee-d.webp",
+   "boite": [
+    470.0,
+    102.0,
+    277.0,
+    242.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/coulee-d-pierre": {
+   "fichier": "volcan-vivant/coulee-d-pierre.webp",
+   "boite": [
+    481.5,
+    113.5,
+    254.0,
+    218.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/coulee-g": {
+   "fichier": "volcan-vivant/coulee-g.webp",
+   "boite": [
+    263.5,
+    103.0,
+    168.0,
+    183.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/coulee-g-pierre": {
+   "fichier": "volcan-vivant/coulee-g-pierre.webp",
+   "boite": [
+    276.0,
+    114.5,
+    143.5,
+    159.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/terre-neuve": {
+   "fichier": "volcan-vivant/terre-neuve.webp",
+   "boite": [
+    676.5,
+    291.0,
+    160.0,
+    54.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/plantes": {
+   "fichier": "volcan-vivant/plantes.webp",
+   "boite": [
+    329.5,
+    151.0,
+    356.0,
+    150.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/nuage": {
+   "fichier": "volcan-vivant/nuage.webp",
+   "boite": [
+    317.5,
+    1.5,
+    232.5,
+    124.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/fontaine": {
+   "fichier": "volcan-vivant/fontaine.webp",
+   "boite": [
+    394.0,
+    15.0,
+    112.0,
+    108.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "base": [
+     0.5,
+     0.9954
+    ]
+   }
+  },
+  "volcan-vivant/bombe": {
+   "fichier": "volcan-vivant/bombe.webp",
+   "boite": [
+    11.0,
+    12.0,
+    35.0,
+    33.5
+   ],
+   "cadre": [
+    57,
+    57
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/fumee": {
+   "fichier": "volcan-vivant/fumee.webp",
+   "boite": [
+    3.0,
+    8.0,
+    55.0,
+    43.5
+   ],
+   "cadre": [
+    60,
+    60
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/vapeur": {
+   "fichier": "volcan-vivant/vapeur.webp",
+   "boite": [
+    3.0,
+    8.0,
+    55.0,
+    43.5
+   ],
+   "cadre": [
+    60,
+    60
+   ],
+   "module": "volcan_vivant"
+  },
+  "volcan-vivant/octave-regarde": {
+   "fichier": "volcan-vivant/octave-regarde.webp",
+   "boite": [
+    38.0,
+    149.5,
+    153.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/octave-montre": {
+   "fichier": "volcan-vivant/octave-montre.webp",
+   "boite": [
+    38.0,
+    149.5,
+    167.5,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4537,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/octave-waouh": {
+   "fichier": "volcan-vivant/octave-waouh.webp",
+   "boite": [
+    38.0,
+    149.5,
+    153.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/octave-oh": {
+   "fichier": "volcan-vivant/octave-oh.webp",
+   "boite": [
+    37.0,
+    149.5,
+    155.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4968,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/octave-pense": {
+   "fichier": "volcan-vivant/octave-pense.webp",
+   "boite": [
+    38.0,
+    149.5,
+    153.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/habille-nu": {
+   "fichier": "volcan-vivant/habille-nu.webp",
+   "boite": [
+    38.0,
+    150.5,
+    153.0,
+    179.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9022
+    ]
+   }
+  },
+  "volcan-vivant/habille-combi": {
+   "fichier": "volcan-vivant/habille-combi.webp",
+   "boite": [
+    38.0,
+    150.5,
+    153.0,
+    179.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9022
+    ]
+   }
+  },
+  "volcan-vivant/habille-casque": {
+   "fichier": "volcan-vivant/habille-casque.webp",
+   "boite": [
+    38.0,
+    149.5,
+    153.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9028
+    ]
+   }
+  },
+  "volcan-vivant/habille-masque": {
+   "fichier": "volcan-vivant/habille-masque.webp",
+   "boite": [
+    38.0,
+    149.5,
+    153.0,
+    180.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "volcan_vivant",
+   "points": {
+    "pieds": [
+     0.4967,
+     0.9028
+    ]
+   }
+  },
+  "marionnettes/habille-octave-nu": {
+   "fichier": "marionnettes/habille-octave-nu.webp",
+   "boite": [
+    51.0,
+    72.0,
+    199.0,
+    228.0
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/habille-octave-combi": {
+   "fichier": "marionnettes/habille-octave-combi.webp",
+   "boite": [
+    51.0,
+    72.0,
+    199.0,
+    228.0
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/habille-casque": {
+   "fichier": "marionnettes/habille-casque.webp",
+   "boite": [
+    87.0,
+    70.5,
+    126.0,
+    51.5
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/habille-octave-pret": {
+   "fichier": "marionnettes/habille-octave-pret.webp",
+   "boite": [
+    51.0,
+    70.5,
+    199.0,
+    229.5
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/habille-portant": {
+   "fichier": "marionnettes/habille-portant.webp",
+   "boite": [
+    302.5,
+    87.0,
+    83.0,
+    206.0
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/habille-combi": {
+   "fichier": "marionnettes/habille-combi.webp",
+   "boite": [
+    275.0,
+    108.0,
+    80.0,
+    106.5
+   ],
+   "cadre": [
+    420,
+    300
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "corpsX": 150,
+    "corpsY": 212,
+    "casqueBasY": 120.3,
+    "casqueX": 150,
+    "portantX": 336,
+    "portantHaut": 104,
+    "combiX": 314,
+    "combiY": 168
+   }
+  },
+  "marionnettes/basile-marche": {
+   "fichier": "marionnettes/basile-marche.webp",
+   "boite": [
+    45.5,
+    55.0,
+    125.5,
+    155.0
+   ],
+   "cadre": [
+    480,
+    210
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "sol": 196,
+    "basileX": 96,
+    "panierPorteY": 158.2,
+    "panierPoseX": 160,
+    "panierPoseY": 178,
+    "octaveX": 408,
+    "bacsX0": 236,
+    "bacsX1": 304,
+    "bacTaille": 64
+   }
+  },
+  "marionnettes/basile-salut": {
+   "fichier": "marionnettes/basile-salut.webp",
+   "boite": [
+    50.0,
+    55.0,
+    121.0,
+    155.0
+   ],
+   "cadre": [
+    480,
+    210
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "sol": 196,
+    "basileX": 96,
+    "panierPorteY": 158.2,
+    "panierPoseX": 160,
+    "panierPoseY": 178,
+    "octaveX": 408,
+    "bacsX0": 236,
+    "bacsX1": 304,
+    "bacTaille": 64
+   }
+  },
+  "marionnettes/basile-panier-porte": {
+   "fichier": "marionnettes/basile-panier-porte.webp",
+   "boite": [
+    58.0,
+    114.5,
+    78.0,
+    71.0
+   ],
+   "cadre": [
+    480,
+    210
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "sol": 196,
+    "basileX": 96,
+    "panierPorteY": 158.2,
+    "panierPoseX": 160,
+    "panierPoseY": 178,
+    "octaveX": 408,
+    "bacsX0": 236,
+    "bacsX1": 304,
+    "bacTaille": 64
+   }
+  },
+  "marionnettes/basile-panier-pose": {
+   "fichier": "marionnettes/basile-panier-pose.webp",
+   "boite": [
+    123.0,
+    134.5,
+    80.5,
+    73.5
+   ],
+   "cadre": [
+    480,
+    210
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "sol": 196,
+    "basileX": 96,
+    "panierPorteY": 158.2,
+    "panierPoseX": 160,
+    "panierPoseY": 178,
+    "octaveX": 408,
+    "bacsX0": 236,
+    "bacsX1": 304,
+    "bacTaille": 64
+   }
+  },
+  "marionnettes/basile-octave": {
+   "fichier": "marionnettes/basile-octave.webp",
+   "boite": [
+    339.5,
+    73.0,
+    127.5,
+    137.0
+   ],
+   "cadre": [
+    480,
+    210
+   ],
+   "module": "marionnettes",
+   "infos": {
+    "sol": 196,
+    "basileX": 96,
+    "panierPorteY": 158.2,
+    "panierPoseX": 160,
+    "panierPoseY": 178,
+    "octaveX": 408,
+    "bacsX0": 236,
+    "bacsX1": 304,
+    "bacTaille": 64
+   }
+  },
+  "marionnettes/camion-caisse": {
+   "fichier": "marionnettes/camion-caisse.webp",
+   "boite": [
+    165.2,
+    54.8,
+    149.6,
+    91.4
+   ],
+   "cadre": [
+    320,
+    170
+   ],
+   "module": "marionnettes",
+   "rendu": 5,
+   "infos": {
+    "axeX": 176,
+    "axeY": 72,
+    "accrocheX": 147,
+    "accrocheY": 98,
+    "roue1X": 206,
+    "roue2X": 282,
+    "roueY": 124,
+    "roueR": 11
+   }
+  },
+  "marionnettes/camion-roue": {
+   "fichier": "marionnettes/camion-roue.webp",
+   "boite": [
+    190.6,
+    110.0,
+    32.4,
+    32.4
+   ],
+   "cadre": [
+    320,
+    170
+   ],
+   "module": "marionnettes",
+   "rendu": 5,
+   "infos": {
+    "axeX": 176,
+    "axeY": 72,
+    "accrocheX": 147,
+    "accrocheY": 98,
+    "roue1X": 206,
+    "roue2X": 282,
+    "roueY": 124,
+    "roueR": 11
+   }
+  },
+  "marionnettes/camion-bras": {
+   "fichier": "marionnettes/camion-bras.webp",
+   "boite": [
+    141.4,
+    66.8,
+    44.8,
+    46.8
+   ],
+   "cadre": [
+    320,
+    170
+   ],
+   "module": "marionnettes",
+   "rendu": 5,
+   "infos": {
+    "axeX": 176,
+    "axeY": 72,
+    "accrocheX": 147,
+    "accrocheY": 98,
+    "roue1X": 206,
+    "roue2X": 282,
+    "roueY": 124,
+    "roueR": 11
+   }
+  },
+  "figurines/pico-joie-nu": {
+   "fichier": "figurines/pico-joie-nu.webp",
+   "boite": [
+    30.0,
+    82.5,
+    161.5,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/pico-triste-nu": {
+   "fichier": "figurines/pico-triste-nu.webp",
+   "boite": [
+    30.0,
+    82.5,
+    161.5,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/pico-colere-nu": {
+   "fichier": "figurines/pico-colere-nu.webp",
+   "boite": [
+    30.0,
+    82.5,
+    161.5,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/pico-peur-nu": {
+   "fichier": "figurines/pico-peur-nu.webp",
+   "boite": [
+    30.0,
+    82.5,
+    161.5,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/pico-surprise-nu": {
+   "fichier": "figurines/pico-surprise-nu.webp",
+   "boite": [
+    25.5,
+    82.5,
+    170.0,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-joie-nu": {
+   "fichier": "figurines/basile-joie-nu.webp",
+   "boite": [
+    15.5,
+    74.5,
+    172.0,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-triste-nu": {
+   "fichier": "figurines/basile-triste-nu.webp",
+   "boite": [
+    39.0,
+    74.5,
+    148.5,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-colere-nu": {
+   "fichier": "figurines/basile-colere-nu.webp",
+   "boite": [
+    24.5,
+    74.5,
+    163.0,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-peur-nu": {
+   "fichier": "figurines/basile-peur-nu.webp",
+   "boite": [
+    27.5,
+    74.5,
+    160.0,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-surprise-nu": {
+   "fichier": "figurines/basile-surprise-nu.webp",
+   "boite": [
+    0.0,
+    74.5,
+    189.0,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-joie-nu": {
+   "fichier": "figurines/rico-joie-nu.webp",
+   "boite": [
+    21.5,
+    66.0,
+    172.5,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-triste-nu": {
+   "fichier": "figurines/rico-triste-nu.webp",
+   "boite": [
+    40.0,
+    66.0,
+    154.0,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-colere-nu": {
+   "fichier": "figurines/rico-colere-nu.webp",
+   "boite": [
+    26.5,
+    66.0,
+    167.5,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-peur-nu": {
+   "fichier": "figurines/rico-peur-nu.webp",
+   "boite": [
+    31.0,
+    66.0,
+    163.0,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-surprise-nu": {
+   "fichier": "figurines/rico-surprise-nu.webp",
+   "boite": [
+    6.5,
+    66.0,
+    187.5,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-joie-nu": {
+   "fichier": "figurines/octave-joie-nu.webp",
+   "boite": [
+    22.5,
+    61.5,
+    176.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-triste-nu": {
+   "fichier": "figurines/octave-triste-nu.webp",
+   "boite": [
+    22.5,
+    61.5,
+    176.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-colere-nu": {
+   "fichier": "figurines/octave-colere-nu.webp",
+   "boite": [
+    22.5,
+    61.5,
+    176.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-peur-nu": {
+   "fichier": "figurines/octave-peur-nu.webp",
+   "boite": [
+    22.5,
+    61.5,
+    176.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-surprise-nu": {
+   "fichier": "figurines/octave-surprise-nu.webp",
+   "boite": [
+    21.5,
+    61.5,
+    178.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "volcan/couches": {
+   "fichier": "volcan/couches.webp",
+   "boite": [
+    4.7,
+    36.3,
+    100.7,
+    61.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/bottes": {
+   "fichier": "volcan/bottes.webp",
+   "boite": [
+    21.0,
+    21.0,
+    78.0,
+    79.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/pelee": {
+   "fichier": "volcan/pelee.webp",
+   "boite": [
+    4.0,
+    36.3,
+    104.7,
+    69.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/vesuve": {
+   "fichier": "volcan/vesuve.webp",
+   "boite": [
+    4.0,
+    40.0,
+    103.3,
+    66.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/sakurajima": {
+   "fichier": "volcan/sakurajima.webp",
+   "boite": [
+    4.0,
+    3.0,
+    104.7,
+    103.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/kamtchatka": {
+   "fichier": "volcan/kamtchatka.webp",
+   "boite": [
+    4.7,
+    3.0,
+    100.7,
+    95.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/misti": {
+   "fichier": "volcan/misti.webp",
+   "boite": [
+    4.7,
+    36.3,
+    100.7,
+    61.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
   }
  }
 }

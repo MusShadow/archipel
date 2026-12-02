@@ -74,6 +74,35 @@ def drag_to(page, src, x1, y1, shot_name=None):
         shot(page, shot_name, 80)
     page.mouse.up()
 
+# L'accroche du lève-conteneur (catalogue de l'atelier) : pendant la levée, le point de la poubelle qui y est accroché
+# (55 % de sa largeur, 65 % de sa hauteur) doit rester dessus, à chaque image.
+_CAT = json.load(open(ROOT / "scripts/illustration/catalogue.json"))["elements"]["marionnettes/camion-bras"]["infos"]
+ACCROCHE = [_CAT["accrocheX"], _CAT["accrocheY"]]
+ECART_JS = """([ax, ay]) => {
+  const bras = document.querySelector('.drue .dbras'), bin = document.querySelector('.drue .dbin');
+  if (!bras || !bin || !(bin.style.transform || '').includes('rotate(')) return null;
+  const p = bras.ownerSVGElement.createSVGPoint(); p.x = ax; p.y = ay;
+  const q = p.matrixTransform(bras.getScreenCTM());
+  const op = bin.offsetParent, r = op.getBoundingClientRect();
+  const b = new DOMMatrix(getComputedStyle(bin).transform).transformPoint(new DOMPoint(bin.offsetWidth * 0.55, bin.offsetHeight * 0.65));
+  return Math.hypot(r.left + op.clientLeft + bin.offsetLeft + b.x - q.x, r.top + op.clientTop + bin.offsetTop + b.y - q.y);
+}"""
+ecarts = []
+
+def suivre_levee(page, ms=2400):
+    """Pendant la levée, l'écart entre la poubelle et le crochet du lève-conteneur, image après image ; dit si des
+    déchets sont tombés pendant ce temps."""
+    t, chute = 0, False
+    while t < ms:
+        e = page.evaluate(ECART_JS, ACCROCHE)
+        if e is not None:
+            ecarts.append(e)
+        chute = chute or page.locator(".dchute").count() > 0
+        if chute and "camion-leve" not in shots:
+            shots.add("camion-leve"); shot(page, "camion-leve", 0)
+        page.wait_for_timeout(60); t += 60
+    return chute
+
 def play_camion(page, prefix, it, n, mode):
     if f"camion-{prefix}" not in shots:
         shots.add(f"camion-{prefix}"); shot(page, f"{prefix}-camion", 100)
@@ -102,17 +131,25 @@ def play_camion(page, prefix, it, n, mode):
         drag_to(page, ".dbin", tx, ty, shot_name=f"{prefix}-camion-glisse" if f"glisse-{prefix}" not in shots else None)
         shots.add(f"glisse-{prefix}")
         gestures.add("glisser")
-    # la poubelle se vide : des déchets de ce bac tombent dans le camion pendant qu'elle bascule
+    # lot D : le lève-conteneur soulève la poubelle par-dessus la benne ; des déchets de ce bac en tombent
+    vu = suivre_levee(page) if len(ecarts) < 20 else False
     try:
-        page.wait_for_selector(".dchute", timeout=2000)
-        chute = page.locator(".dchute").count()
+        chute = 1 if vu else (page.wait_for_selector(".dchute", timeout=4500) and page.locator(".dchute").count())
     except Exception:
         chute = 0
     if chute == 0:
         errors.append(f"{prefix} : rien ne tombe de la poubelle dans le camion")
-    page.wait_for_timeout(1400)
-    if page.locator(".drue.dgo").count() == 0 and page.locator(".drue").count():
-        errors.append(f"{prefix} : le camion n'est pas reparti")
+    elif "camion-leve" not in shots:
+        shots.add("camion-leve"); shot(page, f"{prefix}-camion-leve", 50)
+    leve = page.evaluate("() => { const b = document.querySelector('.drue .dbras'); return b ? b.getAttribute('transform') || '' : 'absent'; }")
+    if leve != "absent" and "rotate(" not in leve:
+        errors.append(f"{prefix} : le lève-conteneur n'a pas tourné ({leve})")
+    try:
+        page.wait_for_selector(".drue.dgo", timeout=4500)
+    except Exception:
+        if page.locator(".drue").count():
+            errors.append(f"{prefix} : le camion n'est pas reparti")
+    page.wait_for_timeout(700)
     if page.locator(".dchute").count():
         errors.append(f"{prefix} : des déchets restent à l'écran après le départ du camion")
     elif "camion-part" not in shots:
@@ -244,6 +281,11 @@ with sync_playwright() as pw:
     browser.close()
 
 print("types d'exercices vus :", kinds, "; gestes :", sorted(gestures), "; réponses lues :", sorted(options_read))
+print(f"levée : {len(ecarts)} images mesurées, écart poubelle-crochet max {max(ecarts, default=-1):.2f} px")
+if len(ecarts) < 8:
+    errors.append(f"la levée de la poubelle n'a pas pu être suivie ({len(ecarts)} images)")
+elif max(ecarts) > 2.5:
+    errors.append(f"la poubelle se décroche du lève-conteneur pendant la levée (jusqu'à {max(ecarts):.1f} px)")
 if len(options_read) < 3:
     errors.append(f"réponses proposées lues dans trop peu d'exercices : {sorted(options_read)}")
 if len(kinds) < 10:

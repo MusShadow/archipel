@@ -1,6 +1,7 @@
-"""Test de bout en bout (livraison 3) : île des Découvertes, « le volcan d'Octave », les six niveaux.
-Toucher les parties du volcan coupé en deux, faire monter le magma au doigt (et en touchant la poche), une erreur
-expliquée et un indice par manche, gommette ; format portrait pour un niveau.
+"""Test de bout en bout (livraison 3, refait au lot D) : île des Découvertes, « le volcan d'Octave », les six niveaux.
+Octave enfile sa combinaison au début de chaque partie ; toucher les parties de la coupe vivante, faire monter le magma
+au doigt (et en touchant la poche), faire passer les jours (le soleil glissé dans le ciel : la lave refroidit), une
+erreur expliquée et un indice par manche, gommette ; format portrait pour un niveau.
 
 Usage : python3 tests/e2e/volcan.py [dist/index.html] [dossier_captures]
 """
@@ -58,30 +59,40 @@ def item(page):
 def spoken(page):
     return page.evaluate("() => window.__spoken || []")
 
+# Points du repère de la coupe vivante (280 × 160 ; la cheminée au milieu, x = 150), en points de l'écran.
+ZONES = {"chambre": (150, 139), "cheminee": (150, 90), "cratere": (150, 43), "coulee": (196, 75), "cendres": (150, 14)}
 def part_point(page, t):
-    """Point à toucher pour une partie du volcan : le centre de sa zone de toucher."""
-    b = page.locator(f'.vcoupe [data-t="{t}"] .hit').bounding_box()
-    return b["x"] + b["width"] / 2, b["y"] + b["height"] / 2
+    """Point à toucher pour une partie du volcan : au milieu de sa zone de toucher."""
+    return svg_point(page, *ZONES[t])
 
 def svg_point(page, x, y):
-    return page.evaluate("""([x, y]) => { const s = document.querySelector('.vcoupe svg'); const p = s.createSVGPoint(); p.x = x; p.y = y;
+    return page.evaluate("""([x, y]) => { const s = document.querySelector('.vv svg'); const p = s.createSVGPoint(); p.x = x; p.y = y;
       const q = p.matrixTransform(s.getScreenCTM()); return [q.x, q.y]; }""", [x, y])
+
+def glisser_soleil(page):
+    """Faire passer les jours : le soleil glisse dans le ciel, de gauche à droite."""
+    import math
+    page.mouse.move(*svg_point(page, 24, 30)); page.mouse.down()
+    for k in range(1, 25):
+        t = k / 24
+        page.mouse.move(*svg_point(page, 24 + 232 * t, 30 - 16 * math.sin(math.pi * t))); page.wait_for_timeout(25)
+    page.mouse.up()
 
 def raise_magma(page, mode):
     if mode == "doigt":
-        x0, y0 = svg_point(page, 100, 140)
+        x0, y0 = svg_point(page, 150, 140)
         page.mouse.move(x0, y0); page.mouse.down()
         for k in range(1, 15):
-            x, y = svg_point(page, 100 + (3 if k % 2 else -3), 140 - k * 7)
+            x, y = svg_point(page, 150 + (3 if k % 2 else -3), 140 - k * 7)
             page.mouse.move(x, y); page.wait_for_timeout(20)
         page.mouse.up()
     else:
-        x0, y0 = svg_point(page, 100, 140)
+        x0, y0 = svg_point(page, 150, 140)
         for _ in range(8):
             page.mouse.click(x0, y0); page.wait_for_timeout(60)
             if page.locator(".veruption").count(): break
 
-def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=60):
+def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90):
     n, last = 0, None
     for _ in range(max_steps):
         page.wait_for_timeout(150)
@@ -89,21 +100,38 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=60):
             break
         if page.locator('[aria-label="Continuer"]').count():
             if f"intro-{prefix}" not in shots:
+                # au début de chaque partie, Octave enfile sa combinaison (la marionnette) ; si la partie commence par
+                # l'habiller (la question de la combinaison), il attend sans elle, à côté du portemanteau
+                if page.locator(".vintro-scene svg").count() != 1:
+                    errors.append(f"{prefix} : pas de marionnette d'Octave au début de la partie")
+                a_habiller = (item(page) or {}).get("tenue") == "nu"
+                page.wait_for_timeout(3400)  # la marionnette se joue
                 shots.add(f"intro-{prefix}"); shot(page, f"{prefix}-intro", 150)
+                op = lambda pc: float(page.locator(f'.vintro-scene [data-p="{pc}"]').get_attribute("opacity") or 0)
+                if a_habiller and (op("nu") < 0.95 or op("pret") > 0.05):
+                    errors.append(f"{prefix} : Octave devrait attendre sans sa combinaison (nu {op('nu')}, prêt {op('pret')})")
+                if not a_habiller and op("pret") < 0.95:
+                    errors.append(f"{prefix} : la marionnette ne finit pas sur Octave prêt ({op('pret')})")
+                if page.locator(".hote.efface").count() != 1:
+                    errors.append(f"{prefix} : l'hôte du coin reste à l'écran pendant la marionnette d'Octave")
             page.click('[aria-label="Continuer"]'); page.wait_for_timeout(250)
         it = item(page)
         if it is None or json.dumps(it, sort_keys=True) == last or page.locator(".stage").count() == 0:
             continue
-        if it["kind"] not in ("partie", "monte") and page.locator(".stage [data-t]").count() == 0:
+        if it["kind"] not in ("partie", "monte", "refroidir") and page.locator(".stage [data-t]").count() == 0:
             continue
-        if it["kind"] in ("partie", "monte") and page.locator(".vcoupe").count() == 0:
+        if it["kind"] in ("partie", "monte", "refroidir") and page.locator(".vv").count() == 0:
             continue
         last = json.dumps(it, sort_keys=True)
         k = it["kind"]
         kinds[k] = kinds.get(k, 0) + 1
         if k not in shots:
             shots.add(k); shot(page, f"{prefix}-ex{n}-{k}", 150)
-        if n == mistake_at and k != "monte":
+        # Octave est dans la scène (la coupe, le panneau des habits) : un seul Octave, l'hôte du coin s'efface
+        dedans = k in ("partie", "monte", "refroidir") or bool(it.get("tenue"))
+        if dedans != (page.locator(".hote.efface").count() == 1):
+            errors.append(f"{prefix} : {k} : l'hôte du coin {'reste' if dedans else 'disparaît'} (Octave {'dans' if dedans else 'hors de'} la scène)")
+        if n == mistake_at and k not in ("monte", "refroidir"):
             bad = [c for c in it["choices"] if c != it["target"]][0]
             s0 = len(spoken(page))
             if k == "partie":
@@ -120,17 +148,35 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=60):
         if k == "partie":
             page.mouse.click(*part_point(page, it["target"]))
         elif k == "monte":
-            if n == mistake_at:
+            if "indice-monte" not in shots:
                 page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(150)
                 page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(150)
                 page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(250)
-                shot(page, f"{prefix}-indice-monte", 50)
+                shots.add("indice-monte"); shot(page, f"{prefix}-indice-monte", 50)
             raise_magma(page, monte_mode)
             page.wait_for_timeout(500)
             if page.locator(".veruption").count() == 0:
                 errors.append(f"{prefix} : le magma n'est pas arrivé au cratère ({monte_mode})")
             elif "eruption" not in shots:
                 shots.add("eruption"); shot(page, f"{prefix}-eruption", 400)
+            page.wait_for_timeout(2600)  # la fête attend la fin de l'éruption
+        elif k == "refroidir":
+            # l'indice des pointillés, la première fois qu'on fait refroidir la lave (quelle que soit sa place dans la
+            # partie) : le soleil doit encore se glisser, pointillés par-dessus
+            if "indice-refroidir" not in shots:
+                page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(150)
+                page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(150)
+                page.click('[aria-label="Demander un indice à Plume"]'); page.wait_for_timeout(250)
+                shots.add("indice-refroidir"); shot(page, f"{prefix}-indice-refroidir", 50)
+                if page.locator('.vv .varrow').count() != 1:
+                    errors.append(f"{prefix} : pas de pointillés à l'indice 3 du soleil")
+            glisser_soleil(page)
+            page.wait_for_timeout(300)
+            pierre = float(page.locator('.vv [data-p="pierre-d"]').get_attribute("opacity") or 0)
+            if pierre < 0.95:
+                errors.append(f"{prefix} : la lave n'a pas refroidi en faisant passer les jours ({pierre})")
+            elif "refroidie" not in shots:
+                shots.add("refroidie"); shot(page, f"{prefix}-lave-refroidie", 50)
             page.wait_for_timeout(900)
         else:
             page.click(f'.stage [data-t="{it["target"]}"]')
@@ -141,8 +187,10 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=60):
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=CHROME, headless=True, args=["--autoplay-policy=no-user-gesture-required"])
     modes = set()
-    for n, level in enumerate([1, 2, 2, 2, 3, 4, 5, 6]):
+    for n, level in enumerate([1, 2, 2, 2, 3, 3, 3, 4, 5, 6]):
         if level == 2 and modes >= {"doigt", "toucher"}:
+            continue
+        if level == 3 and kinds.get("refroidir", 0) and kinds.get("lave", 0):
             continue
         portrait = level == 4
         vp = {"width": 820, "height": 1180} if portrait else {"width": 1180, "height": 820}
@@ -178,7 +226,9 @@ with sync_playwright() as pw:
 print("types d'exercices vus :", kinds, "; magma monté :", sorted(modes))
 if not modes:
     errors.append("le magma n'a jamais été monté")
-if len(kinds) < 8:
+if "indice-refroidir" not in shots:
+    errors.append("l'indice du soleil (les pointillés) n'a jamais été joué")
+if len(kinds) < 9 or "refroidir" not in kinds:
     errors.append(f"trop peu de types d'exercices vus : {sorted(kinds)}")
 if errors:
     print("ERREURS :")

@@ -17,7 +17,7 @@ const spoken = new Set(voiceLines().map((x) => x.text));
 describe("le volcan d'Octave", () => {
   test("chaque mauvaise réponse a sa phrase d'explication", () => {
     for (const it of items) {
-      if (it.kind === "monte") { expect(it.choices).toEqual([]); continue; }
+      if (it.kind === "monte" || it.kind === "refroidir") { expect(it.choices).toEqual([]); continue; } // les deux manipulations
       expect(it.choices).toContain(it.target);
       for (const c of it.choices) {
         expect(it.opts[c]).toBeDefined();
@@ -67,7 +67,7 @@ describe("le volcan d'Octave", () => {
   });
 
   test("tous les chapitres et toutes les compétences sortent", () => {
-    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["partie", "monte", "suite", "ordre", "lave", "type", "metier", "monde"]));
+    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["partie", "monte", "suite", "ordre", "eruption", "refroidir", "lave", "type", "metier", "monde"]));
     expect(new Set(items.map((x) => x.skill))).toEqual(new Set(volcan.skills));
     for (const s of volcan.skills) expect(SKILL_BY_ID[s]).toBeDefined();
     expect(new Set(items.filter((x) => x.kind === "suite").map((x) => x.key)).size).toBe(EDGES.filter((e) => e.q).length);

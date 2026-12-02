@@ -129,9 +129,10 @@ def gribouillis(R, x, y, w):
 
 
 # ---------------------------------------------------------------------------- une figurine
-def figurine(R, nom, emo, avec_signes=True, avec_saut=True):
+def figurine(R, nom, emo, avec_signes=True, avec_saut=True, larmes_seules=False):
     """Dessine la figurine ; renvoie la place des signes (x, y, rayon). Sans signes ni saut : pour mesurer ce que disent
-    le corps et le visage seuls."""
+    le corps et le visage seuls. larmes_seules (lot D, le niveau sans signes) : sans les signes des albums (nuage, fumée,
+    étoiles, gouttes, traits), mais les larmes restent : elles font partie du visage."""
     p = PERSOS[nom]
     (ax, ay), (x, y), s = p["ancre"], p["pos"], p["s"]
     saut = SAUT.get(emo, 0) if avec_saut and p["pieds"][1] and not p.get("profil") else 0
@@ -155,6 +156,8 @@ def figurine(R, nom, emo, avec_signes=True, avec_saut=True):
     haut = f(p["tete"][0], p["sommet"])[1]  # le dessus de la tête (oreilles, béret, piquants compris)
     W = CADRE[0]
     if not avec_signes:
+        if larmes_seules and emo == "triste":
+            larmes(R, yeux, 10 * s * ACCENT["oeil"] * (1.25 if len(yeux) == 1 else 1.0))
         return []
     cl = lambda v, m=16: max(m, min(W - m, v))  # les signes restent dans la carte
     profil = p.get("profil", False)  # de profil (Kiki, Mona, Plume) : le visage est à droite, les signes vont derrière ou dessus
@@ -208,6 +211,13 @@ def figurine(R, nom, emo, avec_signes=True, avec_saut=True):
 
 ELEMENTS = {f"figurines/{nom}-{emo}": dict(cadre=CADRE, dessin=(lambda R, nom=nom, emo=emo: figurine(R, nom, emo)), qualite=88)
             for nom in PERSOS for emo in EMOTIONS}
+# Lot D : le niveau sans signes (le théâtre, plus tard) : les cinq émotions de base, le corps et le visage seuls. Seuls
+# les personnages de face, qui ont des bras (ou des tentacules), y jouent : leur corps parle assez sans signes. Kiki, Mona
+# et Plume, de profil, ont un visage trop petit pour se lire sans ses signes à la taille d'une carte.
+EMOTIONS_NUES = ["joie", "triste", "colere", "peur", "surprise"]
+PERSOS_NUS = ["pico", "basile", "rico", "octave"]
+ELEMENTS.update({f"figurines/{nom}-{emo}-nu": dict(cadre=CADRE, dessin=(lambda R, nom=nom, emo=emo: figurine(R, nom, emo, avec_signes=False, avec_saut=False, larmes_seules=True)), qualite=88)
+                 for nom in PERSOS_NUS for emo in EMOTIONS_NUES})
 
 
 # ---------------------------------------------------------------------------- lisibilité
@@ -237,7 +247,7 @@ def ecarts(dossier, elements):
         rgb = col[..., :3] * a + np.array([255, 247, 234]) / 255.0 * (1 - a)
         return np.asarray(Image.fromarray((rgb * 255).astype(np.uint8)).resize(TAILLE_CARTE, Image.LANCZOS)).astype(float)
     ecart = lambda u, v: round(float((np.sqrt(((u - v) ** 2).sum(-1)) > SEUIL_RVB).mean() * 100), 2)
-    out = {"taille": list(TAILLE_CARTE), "seuilRVB": SEUIL_RVB, "octets": {}, "ecarts": {}, "sansSignes": {}, "chevauchements": []}
+    out = {"taille": list(TAILLE_CARTE), "seuilRVB": SEUIL_RVB, "octets": {}, "ecarts": {}, "sansSignes": {}, "nues": {}, "chevauchements": []}
     for nom in PERSOS:
         cartes = {e: carte(f"figurines/{nom}-{e}") for e in EMOTIONS}
         nues = {e: nue(nom, e) for e in EMOTIONS}
@@ -246,6 +256,12 @@ def ecarts(dossier, elements):
         paires = list(itertools.combinations(EMOTIONS, 2))
         out["ecarts"][nom] = {f"{a}/{b}": ecart(cartes[a], cartes[b]) for a, b in paires}
         out["sansSignes"][nom] = {f"{a}/{b}": ecart(nues[a], nues[b]) for a, b in paires}
+        # lot D : les figurines publiées du niveau sans signes, telles que l'enfant les voit
+        if nom in PERSOS_NUS:
+            cartes_nues = {e: carte(f"figurines/{nom}-{e}-nu") for e in EMOTIONS_NUES}
+            for e in EMOTIONS_NUES:
+                out["octets"][f"{nom}-{e}-nu"] = (dossier / elements[f"figurines/{nom}-{e}-nu"]["fichier"]).stat().st_size
+            out["nues"][nom] = {f"{a}/{b}": ecart(cartes_nues[a], cartes_nues[b]) for a, b in itertools.combinations(EMOTIONS_NUES, 2)}
         # aucun signe ne couvre les yeux ni la bouche (les larmes, elles, coulent des yeux)
         p = PERSOS[nom]
         (ax, ay), (x, y), s = p["ancre"], p["pos"], p["s"]

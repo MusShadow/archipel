@@ -1763,9 +1763,69 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche basile quand il a peur|.": {
+"h": "ee17e639de4fb789",
+"say": "Cherche Basile quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche basile quand il est content|.": {
+"h": "019f33b28f0d0774",
+"say": "Cherche Basile quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"cherche basile quand il est en colère|.": {
+"h": "e3089bad5a48ce9e",
+"say": "Cherche Basile quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"cherche basile quand il est surpris|.": {
+"h": "bf992eb12bba47a8",
+"say": "Cherche Basile quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"cherche basile quand il est triste|.": {
+"h": "3b88448f4176559b",
+"say": "Cherche Basile quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
 "cherche ce qui lui ferait du bien|.": {
 "h": "b08aef4200c01130",
 "say": "Cherche ce qui lui ferait du bien.",
+"per": 0.0,
+"spelling": null
+},
+"cherche octave quand il a peur|.": {
+"h": "cb074bb30a953086",
+"say": "Cherche Octave quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche octave quand il est content|.": {
+"h": "163e644660b1ee4b",
+"say": "Cherche Octave quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"cherche octave quand il est en colère|.": {
+"h": "950ecb2f2a800d31",
+"say": "Cherche Octave quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"cherche octave quand il est surpris|.": {
+"h": "33b4b5af9720822f",
+"say": "Cherche Octave quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"cherche octave quand il est triste|.": {
+"h": "e9e24efacf6572ea",
+"say": "Cherche Octave quand il est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -1796,6 +1856,36 @@
 "cherche pico quand il est triste|.": {
 "h": "01fa768d50522dfc",
 "say": "Cherche Pico quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"cherche rico quand il a peur|.": {
+"h": "37f23442478d8e6e",
+"say": "Cherche Rico quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche rico quand il est content|.": {
+"h": "3ae5678be0e88f01",
+"say": "Cherche Rico quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"cherche rico quand il est en colère|.": {
+"h": "21cba60be806f301",
+"say": "Cherche Rico quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"cherche rico quand il est surpris|.": {
+"h": "8616dd876c57bd03",
+"say": "Cherche Rico quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"cherche rico quand il est triste|.": {
+"h": "2371875b38511a59",
+"say": "Cherche Rico quand il est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -2249,6 +2339,66 @@
 "per": 0.0,
 "spelling": null
 },
+"là basile a peur|.": {
+"h": "962f3d66cabd2e52",
+"say": "Là, Basile a peur.",
+"per": 0.0,
+"spelling": null
+},
+"là basile est content|.": {
+"h": "b36d63da6bb2f686",
+"say": "Là, Basile est content.",
+"per": 0.0,
+"spelling": null
+},
+"là basile est en colère|.": {
+"h": "62332ae690f13f2f",
+"say": "Là, Basile est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"là basile est surpris|.": {
+"h": "540475b6946ca521",
+"say": "Là, Basile est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"là basile est triste|.": {
+"h": "a7e36d8e8a19477f",
+"say": "Là, Basile est triste.",
+"per": 0.0,
+"spelling": null
+},
+"là octave a peur|.": {
+"h": "37cce49f52d2277c",
+"say": "Là, Octave a peur.",
+"per": 0.0,
+"spelling": null
+},
+"là octave est content|.": {
+"h": "eec6e620f22a9f5d",
+"say": "Là, Octave est content.",
+"per": 0.0,
+"spelling": null
+},
+"là octave est en colère|.": {
+"h": "ccd201f0f034581f",
+"say": "Là, Octave est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"là octave est surpris|.": {
+"h": "f094607b1f65db90",
+"say": "Là, Octave est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"là octave est triste|.": {
+"h": "08010abcc9dcff5e",
+"say": "Là, Octave est triste.",
+"per": 0.0,
+"spelling": null
+},
 "là pico a peur|.": {
 "h": "37fcc0cf7b0a4737",
 "say": "Là, Pico a peur.",
@@ -2276,6 +2426,36 @@
 "là pico est triste|.": {
 "h": "ddec96ae9ff7f6ee",
 "say": "Là, Pico est triste.",
+"per": 0.0,
+"spelling": null
+},
+"là rico a peur|.": {
+"h": "8b05e477da49d5c9",
+"say": "Là, Rico a peur.",
+"per": 0.0,
+"spelling": null
+},
+"là rico est content|.": {
+"h": "2e864972d5eb4a26",
+"say": "Là, Rico est content.",
+"per": 0.0,
+"spelling": null
+},
+"là rico est en colère|.": {
+"h": "5859f7139099937c",
+"say": "Là, Rico est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"là rico est surpris|.": {
+"h": "8b8576dfee847d6e",
+"say": "Là, Rico est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"là rico est triste|.": {
+"h": "661481ee5fd7169d",
+"say": "Là, Rico est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -3479,6 +3659,42 @@
 "per": 0.0,
 "spelling": null
 },
+"quand octave a peur il ouvre grand les yeux sa bouche tremble et il replie ses tentacules|.": {
+"h": "6d8b666f4da17a3a",
+"say": "Quand Octave a peur, il ouvre grand les yeux, sa bouche tremble, et il replie ses tentacules.",
+"per": 0.019,
+"spelling": null
+},
+"quand octave est content ses yeux rient et il fait un grand sourire|.": {
+"h": "ccfc871d1c398e35",
+"say": "Quand Octave est content, ses yeux rient, et il fait un grand sourire.",
+"per": 0.057,
+"spelling": null
+},
+"quand octave est en colère il fronce les sourcils et il plisse les yeux|.": {
+"h": "88c2a97c65d7e5fa",
+"say": "Quand Octave est en colère, il fronce les sourcils, et il plisse les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"quand octave est surpris il ouvre grand les yeux sa bouche fait un o et il ouvre grand ses tentacules|.": {
+"h": "10be554ee3dfdc03",
+"say": "Quand Octave est surpris, il ouvre grand les yeux, sa bouche fait un O, et il ouvre grand ses tentacules !",
+"per": 0.018,
+"spelling": null
+},
+"quand octave est triste il pleure sa bouche descend et ses tentacules tombent|.": {
+"h": "cebb74d5a49f3ccb",
+"say": "Quand Octave est triste, il pleure, sa bouche descend, et ses tentacules tombe.",
+"per": 0.0,
+"spelling": null
+},
+"quand on a peur on ouvre grand les yeux et on met les mains sur les joues|.": {
+"h": "de0b089c5b918b66",
+"say": "Quand on a peur, on ouvre grand les yeux, et on met les mains sur les joues.",
+"per": 0.0,
+"spelling": null
+},
 "quand on a peur on ouvre grand les yeux on met les mains sur les joues et on tremble|.": {
 "h": "bfc8aebf68b7af51",
 "say": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
@@ -3518,6 +3734,12 @@
 "quand on est triste on pleure et les bras tombent|.": {
 "h": "7ab2c83471a50ebb",
 "say": "Quand on est triste, on pleure, et les bras tombe.",
+"per": 0.0,
+"spelling": null
+},
+"quand on est triste on pleure la bouche descend et les bras tombent|.": {
+"h": "8f3d60a36f9bab95",
+"say": "Quand on est triste, on pleure, la bouche descend, et les bras tombe.",
 "per": 0.0,
 "spelling": null
 },
@@ -3833,6 +4055,66 @@
 "per": 0.0,
 "spelling": null
 },
+"touche basile quand il a peur|.": {
+"h": "1f72d220d6dd0c31",
+"say": "Touche Basile quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"touche basile quand il est content|.": {
+"h": "0bd862cd0c937aa2",
+"say": "Touche Basile quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"touche basile quand il est en colère|.": {
+"h": "7b714db44f9ced16",
+"say": "Touche Basile quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"touche basile quand il est surpris|.": {
+"h": "4dc85ee630452db1",
+"say": "Touche Basile quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"touche basile quand il est triste|.": {
+"h": "756ca5a038cfa008",
+"say": "Touche Basile quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"touche octave quand il a peur|.": {
+"h": "bbbf5a95d4bee47e",
+"say": "Touche Octave quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"touche octave quand il est content|.": {
+"h": "c1e39a57e92884b0",
+"say": "Touche Octave quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"touche octave quand il est en colère|.": {
+"h": "98fcbcadf2013fbb",
+"say": "Touche Octave quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"touche octave quand il est surpris|.": {
+"h": "49639a23335d3198",
+"say": "Touche Octave quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"touche octave quand il est triste|.": {
+"h": "3cb17802fa6200a4",
+"say": "Touche Octave quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
 "touche pico quand il a peur|.": {
 "h": "1f77325aee216627",
 "say": "Touche Pico quand il a peur.",
@@ -3860,6 +4142,36 @@
 "touche pico quand il est triste|.": {
 "h": "35828f06badfdec9",
 "say": "Touche Pico quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"touche rico quand il a peur|.": {
+"h": "8bb94d895ac40757",
+"say": "Touche Rico quand il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"touche rico quand il est content|.": {
+"h": "22fa59d266e7cb48",
+"say": "Touche Rico quand il est content.",
+"per": 0.0,
+"spelling": null
+},
+"touche rico quand il est en colère|.": {
+"h": "02bd1fb1947dd655",
+"say": "Touche Rico quand il est en colère.",
+"per": 0.0,
+"spelling": null
+},
+"touche rico quand il est surpris|.": {
+"h": "51e5fbc5ef41712a",
+"say": "Touche Rico quand il est surpris.",
+"per": 0.0,
+"spelling": null
+},
+"touche rico quand il est triste|.": {
+"h": "e9f2921bdaa21c12",
+"say": "Touche Rico quand il est triste.",
 "per": 0.0,
 "spelling": null
 },
@@ -5855,6 +6167,12 @@
 "per": 0.0,
 "spelling": null
 },
+"de la lave refroidie|.": {
+"h": "b24a26666335b2f9",
+"say": "De la lave refroidie.",
+"per": 0.0,
+"spelling": null
+},
 "de la mer jusqu'au nuage|.": {
 "h": "25c7f984815a717b",
 "say": "de la mer jusqu'au nuage.",
@@ -5909,6 +6227,12 @@
 "per": 0.0,
 "spelling": null
 },
+"des bagues|.": {
+"h": "b991aac327af650f",
+"say": "Des bagues.",
+"per": 0.0,
+"spelling": null
+},
 "des biscuits|.": {
 "h": "28e839fe470e8ec4",
 "say": "Des biscuits.",
@@ -5918,6 +6242,12 @@
 "des bonbons|.": {
 "h": "34ceff5047a5393d",
 "say": "Des bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"des bottes spéciales|.": {
+"h": "6eec4323b6fdccfa",
+"say": "Des bottes spéciales.",
 "per": 0.0,
 "spelling": null
 },
@@ -5936,6 +6266,12 @@
 "des crayons|.": {
 "h": "60ec32afb3b9c3e6",
 "say": "Des crayons.",
+"per": 0.0,
+"spelling": null
+},
+"des gants épais|.": {
+"h": "d3717ffafbe5f15c",
+"say": "Des gants épais.",
 "per": 0.0,
 "spelling": null
 },
@@ -6035,6 +6371,12 @@
 "per": 0.0,
 "spelling": null
 },
+"du sable de la plage|.": {
+"h": "88c8df34bc1dc2f9",
+"say": "Du sable de la plage.",
+"per": 0.0,
+"spelling": null
+},
 "du|.": {
 "h": "6eab8b7a88392325",
 "say": "du !",
@@ -6047,6 +6389,12 @@
 "per": 0.0,
 "spelling": null
 },
+"elle a des piles|.": {
+"h": "b7c6cab4808c113b",
+"say": "Elle a des piles.",
+"per": 0.0,
+"spelling": null
+},
 "elle conduit le bus|.": {
 "h": "2fb18d07019be509",
 "say": "Elle conduit le bus.",
@@ -6056,6 +6404,18 @@
 "elle est dure|.": {
 "h": "c88e835ef2bec854",
 "say": "Elle est dure.",
+"per": 0.0,
+"spelling": null
+},
+"elle est mouillée|.": {
+"h": "04fec83480089c05",
+"say": "Elle est mouillée.",
+"per": 0.0,
+"spelling": null
+},
+"elle est très chaude|.": {
+"h": "34d772f065d0c302",
+"say": "Elle est très chaude.",
 "per": 0.0,
 "spelling": null
 },
@@ -7769,6 +8129,12 @@
 "per": 0.0,
 "spelling": null
 },
+"lentement comme du miel|.": {
+"h": "d667b962c36c3dbf",
+"say": "Lentement, comme du miel.",
+"per": 0.0,
+"spelling": null
+},
 "lequel|?": {
 "h": "14401cedd277271b",
 "say": "Lequel ?",
@@ -8903,6 +9269,18 @@
 "per": 0.0,
 "spelling": null
 },
+"rien du tout|.": {
+"h": "7d0edcede691d8a0",
+"say": "Rien du tout.",
+"per": 0.0,
+"spelling": null
+},
+"rien pieds nus|.": {
+"h": "174f0d9687141386",
+"say": "Rien, pieds nus.",
+"per": 0.0,
+"spelling": null
+},
 "rire très fort|.": {
 "h": "85e72247c624fe51",
 "say": "Rire très fort.",
@@ -9659,6 +10037,12 @@
 "per": 0.0,
 "spelling": null
 },
+"très vite comme une fusée|.": {
+"h": "6d62e23e9b050a5e",
+"say": "Très vite, comme une fusée.",
+"per": 0.0,
+"spelling": null
+},
 "tronc|.": {
 "h": "23d95f9b583dcc0c",
 "say": "tron.",
@@ -9767,6 +10151,12 @@
 "per": 0.0,
 "spelling": null
 },
+"un marteau spécial|.": {
+"h": "59549f03b05827ea",
+"say": "Un marteau spécial.",
+"per": 0.0,
+"spelling": null
+},
 "un masque à gaz|.": {
 "h": "3d1f71b7bd07ca60",
 "say": "Un masque à gaze.",
@@ -9791,6 +10181,12 @@
 "per": 0.0,
 "spelling": null
 },
+"une cuillère|.": {
+"h": "c5e6bfa1dab8b2a4",
+"say": "Une cuillère.",
+"per": 0.0,
+"spelling": null
+},
 "une douche rapide|.": {
 "h": "621a4d707e90bec7",
 "say": "Une douche rapide.",
@@ -9800,6 +10196,12 @@
 "une nouvelle terre|.": {
 "h": "89a365a1dc5fff4c",
 "say": "Une nouvelle terre.",
+"per": 0.0,
+"spelling": null
+},
+"une plume|.": {
+"h": "2d269a9582cfcccc",
+"say": "Une plume.",
 "per": 0.0,
 "spelling": null
 },
@@ -9977,10 +10379,16 @@
 "per": 0.0,
 "spelling": null
 },
-"aide-le à trier ses déchets glisse chacun dans la bonne poubelle|.": {
-"h": "8c037a6690eb3b8e",
-"say": "Aide-le à trier ses déchets, glisse chacun dans la bonne poubelle !",
-"per": 0.057,
+"aide basile à trier ses déchets glisse chacun dans la bonne poubelle|.": {
+"h": "e9ee99f6d514431d",
+"say": "Aide Basile à trier ses déchets, glisse chacun dans la bonne poubelle !",
+"per": 0.0,
+"spelling": null
+},
+"après chaque éruption la lave refroidie reste sur le volcan|.": {
+"h": "5d699f1ee718cd64",
+"say": "Après chaque éruption, la lave refroidie reste sur le volcan.",
+"per": 0.0,
 "spelling": null
 },
 "après il y a l'éruption|.": {
@@ -10193,6 +10601,12 @@
 "per": 0.0,
 "spelling": null
 },
+"au kamtchatka en russie des volcans fument au milieu de la neige et des forêts|.": {
+"h": "d3d5eca77badeecf",
+"say": "Au Kamtchatka, en Russie, des volcans fument au milieu de la neige et des forêts.",
+"per": 0.022,
+"spelling": null
+},
 "au soleil la neige fond et l'eau coule vers le bas|.": {
 "h": "720f4b4c96958ebd",
 "say": "Au soleil, la neige fond, et l'eau coule vers le bas.",
@@ -10208,6 +10622,12 @@
 "au-dessus de la casserole quelque chose monte vers le plafond|.": {
 "h": "7362c654884cc61d",
 "say": "Au-dessu de la casserole, quelque chose monte vers le plafond…",
+"per": 0.0,
+"spelling": null
+},
+"aujourd'hui octave est volcanologue|.": {
+"h": "44d524e1af5c9cb6",
+"say": "Aujourd'hui, Octave est volcanologue !",
 "per": 0.0,
 "spelling": null
 },
@@ -10355,6 +10775,12 @@
 "per": 0.0,
 "spelling": null
 },
+"avec des chaussettes elle se brûlerait les pieds|.": {
+"h": "238ee7a60023d97d",
+"say": "Avec des chaussettes, elle se brûlerait les pieds !",
+"per": 0.0,
+"spelling": null
+},
 "avec la pluie et le soleil la vie revient|.": {
 "h": "ef75f2043d94b3a2",
 "say": "Avec la pluie et le soleil, la vie revient.",
@@ -10373,15 +10799,27 @@
 "per": 0.0,
 "spelling": null
 },
+"avec quoi en casse-t-elle un petit morceau|?": {
+"h": "c303a26e6643b499",
+"say": "Avec quoi en casse-t-elle un petit morceau ?",
+"per": 0.0,
+"spelling": null
+},
 "avec quoi fait-on le compost|?": {
 "h": "84b356486708e0b9",
 "say": "Avec quoi fait-on le compost ?",
 "per": 0.0,
 "spelling": null
 },
-"avec un maillot de bain elle aurait bien trop chaud|.": {
-"h": "c53384ffa32397bb",
-"say": "Avec un maillot de bain, elle aurait bien trop chô !",
+"avec un maillot de bain il aurait bien trop chaud|.": {
+"h": "dea7e160a244f0b4",
+"say": "Avec un maillot de bain, il aurait bien trop chô !",
+"per": 0.0,
+"spelling": null
+},
+"avec un marteau spécial elle casse un petit morceau de pierre elle l'étudiera au laboratoire|.": {
+"h": "f14695e318e54580",
+"say": "Avec un marteau spécial, elle casse un petit morceau de pierre : elle l'étudiera au laboratoire.",
 "per": 0.0,
 "spelling": null
 },
@@ -10445,6 +10883,12 @@
 "per": 0.0,
 "spelling": null
 },
+"basile revient du marché avec plein de déchets à trier|.": {
+"h": "95ead8e9a2c2e091",
+"say": "Basile revient du marché, avec plein de déchets à trier !",
+"per": 0.0,
+"spelling": null
+},
 "basile revient du marché|.": {
 "h": "85af398c3dc33b74",
 "say": "Basile revient du marché.",
@@ -10473,6 +10917,12 @@
 "h": "a205c416dcc9b4fe",
 "say": "Beurk, surtout pas !",
 "per": 0.25,
+"spelling": null
+},
+"bien plus tard les plantes reviennent|.": {
+"h": "994a0df4c4bf57af",
+"say": "Bien plus tard, les plantes reviennent !",
+"per": 0.0,
 "spelling": null
 },
 "bien vu on ne la boit pas|.": {
@@ -10607,6 +11057,12 @@
 "per": 0.043,
 "spelling": null
 },
+"c'est le drapeau de la russie trois bandes horizontales blanc bleu et rouge|.": {
+"h": "36f2715495b738e4",
+"say": "C'est le drapeau de la Russie : trois bandes horizontales, blanc, bleu et rouge.",
+"per": 0.023,
+"spelling": null
+},
 "c'est le drapeau des états-unis des rayures rouges et blanches et des étoiles blanches sur du bleu|.": {
 "h": "1b4d47dda87dd0c4",
 "say": "C'est le drapeau des États-Unis, des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
@@ -10628,6 +11084,12 @@
 "c'est le drapeau du japon un rond rouge sur un fond blanc|.": {
 "h": "467c823c5a8e8a98",
 "say": "C'est le drapeau du Japon : un rond rouge sur un fond blanc.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le drapeau du pérou rouge blanc rouge en bandes verticales|.": {
+"h": "90ed75cc3ff3c33c",
+"say": "C'est le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
 "per": 0.0,
 "spelling": null
 },
@@ -11183,6 +11645,12 @@
 "per": 0.0,
 "spelling": null
 },
+"chaque éruption ajoute une couche de lave refroidie le volcan grandit couche après couche|.": {
+"h": "fd8c13207d061ce0",
+"say": "Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !",
+"per": 0.0,
+"spelling": null
+},
 "chaque semaine le camion passe vider nos poubelles|.": {
 "h": "b57d7ea069c1abc2",
 "say": "Chaque semaine, le camion passe vider nos poubelles.",
@@ -11219,6 +11687,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche des chaussures très solides|.": {
+"h": "a73eee07c0542d0c",
+"say": "Cherche des chaussures très solides.",
+"per": 0.0,
+"spelling": null
+},
 "cherche l'appareil qui dessine des zigzags quand la terre bouge|.": {
 "h": "4c961c6644ca507f",
 "say": "Cherche l'appareil qui dessine des zigzags quand la terre bouge.",
@@ -11249,12 +11723,6 @@
 "per": 0.0,
 "spelling": null
 },
-"cherche la rivière orange sur le côté du volcan|.": {
-"h": "5c434bec4e598869",
-"say": "Cherche la rivière orange, sur le côté du volcan.",
-"per": 0.0,
-"spelling": null
-},
 "cherche le drapeau de l'indonésie|.": {
 "h": "e40b9d7321b575a7",
 "say": "Cherche le drapeau de l'Indonésie.",
@@ -11276,6 +11744,12 @@
 "cherche le drapeau de la grèce|.": {
 "h": "e3328bf7f79961c5",
 "say": "Cherche le drapeau de la Grèce.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le drapeau de la russie|.": {
+"h": "5b2520733575a1b1",
+"say": "Cherche le drapeau de la Russie.",
 "per": 0.0,
 "spelling": null
 },
@@ -11303,6 +11777,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le drapeau du pérou|.": {
+"h": "022d2166f61501c6",
+"say": "Cherche le drapeau du Pérou.",
+"per": 0.0,
+"spelling": null
+},
 "cherche le plus haut|.": {
 "h": "160f9b414df36a98",
 "say": "Cherche le plus haut !",
@@ -11318,6 +11798,18 @@
 "cherche le tuyau qui part de la poche de magma et qui monte tout droit|.": {
 "h": "cc7048493ba62670",
 "say": "Cherche le tuyau qui part de la poche de magma, et qui monte tout droit.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les rivières orange sur les pentes du volcan|.": {
+"h": "fd6f881c4eb2f87e",
+"say": "Cherche les rivières orange, sur les pentes du volcan.",
+"per": 0.0,
+"spelling": null
+},
+"cherche quelque chose d'épais|.": {
+"h": "f4d3fe4862489d3a",
+"say": "Cherche quelque chose d'épais.",
 "per": 0.0,
 "spelling": null
 },
@@ -11396,6 +11888,12 @@
 "d'habitude les pierres coulent|.": {
 "h": "ca759453fcac0a02",
 "say": "D'habitude, les pierres coulent…",
+"per": 0.0,
+"spelling": null
+},
+"d'où viennent ces couches|?": {
+"h": "9507e33a77783c50",
+"say": "D'où viennent ces couches ?",
 "per": 0.0,
 "spelling": null
 },
@@ -11609,9 +12107,27 @@
 "per": 0.0,
 "spelling": null
 },
+"des bagues c'est joli mais ça ne protège pas de la chaleur|.": {
+"h": "e78ae61f88cd50ac",
+"say": "Des bagues, c'est joli, mais ça ne protège pas de la chaleur !",
+"per": 0.0,
+"spelling": null
+},
 "des barreaux comme une passoire géante|.": {
 "h": "eaeef1b4a0543035",
 "say": "Des barreaux, comme une passoire géante.",
+"per": 0.0,
+"spelling": null
+},
+"des bottes spéciales leurs semelles ne fondent pas sur le sol chaud|.": {
+"h": "b6c72a6ea10480f2",
+"say": "Des bottes spéciales, leurs semelles ne fondent pas sur le sol chô.",
+"per": 0.0,
+"spelling": null
+},
+"des gants épais protègent ses mains de la chaleur|.": {
+"h": "b6182e001a817ca0",
+"say": "Des gants épais protègent ses mains de la chaleur.",
 "per": 0.0,
 "spelling": null
 },
@@ -11660,6 +12176,12 @@
 "elle arrive au robinet de la maison|.": {
 "h": "fa4643b97eef9ea8",
 "say": "Elle arrive au robinet de la maison.",
+"per": 0.0,
+"spelling": null
+},
+"elle brille parce qu'elle est très très chaude|.": {
+"h": "0d3ff1f093ed1942",
+"say": "Elle brille parce qu'elle est très, très chaude.",
 "per": 0.0,
 "spelling": null
 },
@@ -11717,6 +12239,12 @@
 "per": 0.0,
 "spelling": null
 },
+"elle est encore très chaude|.": {
+"h": "3c20f50888a85e32",
+"say": "Elle est encore très chaude !",
+"per": 0.0,
+"spelling": null
+},
 "elle est encore trouble l'usine va la nettoyer|.": {
 "h": "e900eb75ee035e7f",
 "say": "Elle est encore trouble : l'usine va la nettoyer.",
@@ -11738,6 +12266,12 @@
 "elle est sale et pleine de microbes|.": {
 "h": "8d3e6c2816bd70dd",
 "say": "Elle est sale, et pleine de microbes.",
+"per": 0.0,
+"spelling": null
+},
+"elle est si chaude qu'elle brille comme les braises du feu|.": {
+"h": "ca3471646f909d00",
+"say": "Elle est si chaude qu'elle brille, comme les braises du feu !",
 "per": 0.0,
 "spelling": null
 },
@@ -11855,6 +12389,12 @@
 "per": 0.0,
 "spelling": null
 },
+"en route pour le volcan|.": {
+"h": "561040063edfe6fd",
+"say": "En route pour le volcan !",
+"per": 0.0,
+"spelling": null
+},
 "en touchant le miroir froid elle change|.": {
 "h": "69271a9e0fd1380f",
 "say": "En touchant le miroir froi, elle change !",
@@ -11954,6 +12494,12 @@
 "facteur|.": {
 "h": "0b4416e8cebc994e",
 "say": "Facteur.",
+"per": 0.0,
+"spelling": null
+},
+"fais passer le temps glisse le soleil dans le ciel et regarde la lave|.": {
+"h": "80f0de24f202f7f6",
+"say": "Fais passer le temps, glisse le soleil dans le ciel, et regarde la lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -12059,6 +12605,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il a coupé un volcan en deux comme une pomme pour voir ce qu'il y a dedans|.": {
+"h": "a9c9ea5eecaf4833",
+"say": "Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+"per": 0.0,
+"spelling": null
+},
 "il arrive dans la nappe l'eau cachée sous la terre|.": {
 "h": "4c476edda4826d3b",
 "say": "Il arrive dans la nappe, l'eau cachée sous la terre.",
@@ -12146,6 +12698,18 @@
 "il faut d'abord séparer les emballages sur un grand tapis|.": {
 "h": "9bec0cfdc498f258",
 "say": "Il faut d'abord séparer les emballages, sur un grand tapis.",
+"per": 0.0,
+"spelling": null
+},
+"il faut des chaussures très solides qui ne fondent pas|.": {
+"h": "1716fa2526ce8ac9",
+"say": "Il faut des chaussures très solides, qui ne fondent pas.",
+"per": 0.0,
+"spelling": null
+},
+"il faut quelque chose d'épais pour ne pas se brûler les doigts|.": {
+"h": "6245e65a7aececbc",
+"say": "Il faut quelque chose d'épais, pour ne pas se brûler les doigts.",
 "per": 0.0,
 "spelling": null
 },
@@ -12290,6 +12854,12 @@
 "je t'aide hop dans le camion|.": {
 "h": "4df8d2978928930c",
 "say": "Je t'aide : hop, dans le camion !",
+"per": 0.0,
+"spelling": null
+},
+"je t'aide un peu regarde le temps passe|.": {
+"h": "70fda996f986dbff",
+"say": "Je t'aide un peu : regarde, le temps passe…",
 "per": 0.0,
 "spelling": null
 },
@@ -13559,6 +14129,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la lave a coulé jusqu'à la mer|.": {
+"h": "f8f2d478a7738517",
+"say": "La lave a coulé jusqu'à la mer.",
+"per": 0.0,
+"spelling": null
+},
+"la lave a refroidi elle est devenue de la pierre noire et l'île a grandi dans la mer|.": {
+"h": "b44fd3dd55fd9d50",
+"say": "La lave a refroidi : elle est devenue de la pierre noire, et l'ile a grandi dans la mer.",
+"per": 0.0,
+"spelling": null
+},
 "la lave brûle on ne la goûte jamais|.": {
 "h": "c28262bbc6200650",
 "say": "La lave brûle : on ne la goûte jamais !",
@@ -13625,6 +14207,18 @@
 "per": 0.03,
 "spelling": null
 },
+"la lave est très épaisse le plus souvent elle avance lentement comme du miel|.": {
+"h": "dcfff4ba1998d0b2",
+"say": "La lave est très épaisse : le plus souvent, elle avance lentement, comme du miel.",
+"per": 0.0,
+"spelling": null
+},
+"la lave est très épaisse|.": {
+"h": "505288125d4640c9",
+"say": "La lave est très épaisse.",
+"per": 0.0,
+"spelling": null
+},
 "la lave est très très chaude si chaude que la roche fond|.": {
 "h": "34cef4e2e8124f4a",
 "say": "La lave est très, très chaude : si chaude que la roche fond !",
@@ -13634,6 +14228,18 @@
 "la lave fait pareil|.": {
 "h": "593f482177655c6a",
 "say": "La lave fait pareil !",
+"per": 0.0,
+"spelling": null
+},
+"la lave n'a pas de piles|.": {
+"h": "e76b5cd653aa8ab9",
+"say": "La lave n'a pas de piles.",
+"per": 0.0,
+"spelling": null
+},
+"la lave refroidie c'est de la pierre très dure|.": {
+"h": "8bce4e20ff3e6d62",
+"say": "La lave refroidie, c'est de la pierre, très dure.",
 "per": 0.0,
 "spelling": null
 },
@@ -13697,6 +14303,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la martinique c'est la france touche le drapeau de la france|.": {
+"h": "d0f6a06f12cd3150",
+"say": "La Martinique, c'est la France : touche le drapeau de la France.",
+"per": 0.0,
+"spelling": null
+},
 "la neige c'est quand il fait froid|.": {
 "h": "6c8bd4998ff387ea",
 "say": "La neige, c'est quand il fait froi !",
@@ -13706,6 +14318,12 @@
 "la neige fond au soleil elle devient de l'eau|.": {
 "h": "95ae85c8c5639437",
 "say": "La neige fond au soleil : elle devient de l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"la neige fond au soleil|.": {
+"h": "0fe922abd6ab008c",
+"say": "La neige fond au soleil !",
 "per": 0.0,
 "spelling": null
 },
@@ -13724,6 +14342,12 @@
 "la noix de coco|,": {
 "h": "26dde3feca051dc0",
 "say": "La noix de coco :",
+"per": 0.0,
+"spelling": null
+},
+"la nuit la lave brille dans le noir|.": {
+"h": "00db6acbe0613631",
+"say": "La nuit, la lave brille dans le noir.",
 "per": 0.0,
 "spelling": null
 },
@@ -14051,10 +14675,16 @@
 "per": 0.0,
 "spelling": null
 },
-"la volcanologue s'approche de la lave|.": {
-"h": "ad9e92ae8747126e",
-"say": "La volcanologue s'approche de la lave.",
+"la volcanologue ramasse un caillou encore chaud|.": {
+"h": "eba93f90065cd7cd",
+"say": "La volcanologue ramasse un caillou encore chô.",
 "per": 0.0,
+"spelling": null
+},
+"la volcanologue veut étudier la lave refroidie|.": {
+"h": "1d3d126cae0cf074",
+"say": "La volcanologue veut étudier la lave refroidie.",
+"per": 0.059,
 "spelling": null
 },
 "là-bas on la nettoie avant de la rendre à la rivière|.": {
@@ -14567,6 +15197,12 @@
 "per": 0.022,
 "spelling": null
 },
+"le drapeau de la russie trois bandes horizontales blanc bleu et rouge|.": {
+"h": "30cd79801785abdb",
+"say": "Le drapeau de la Russie : trois bandes horizontales, blanc, bleu et rouge.",
+"per": 0.0,
+"spelling": null
+},
 "le drapeau des états-unis des rayures rouges et blanches et des étoiles blanches sur du bleu|.": {
 "h": "df331ef224f22aae",
 "say": "Le drapeau des États-Unis, des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
@@ -14588,6 +15224,12 @@
 "le drapeau du japon un rond rouge sur un fond blanc|.": {
 "h": "84ac6f201002fffc",
 "say": "Le drapeau du Japon : un rond rouge sur un fond blanc.",
+"per": 0.0,
+"spelling": null
+},
+"le drapeau du pérou rouge blanc rouge en bandes verticales|.": {
+"h": "7608939cf54e5600",
+"say": "Le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
 "per": 0.0,
 "spelling": null
 },
@@ -14915,9 +15557,9 @@
 "per": 0.0,
 "spelling": null
 },
-"le masque à gaz nettoie l'air elle peut respirer sans tousser|.": {
-"h": "7fd325c4996a5939",
-"say": "Le masque à gaze nettoie l'air : elle peut respirer sans tousser.",
+"le masque à gaz nettoie l'air il peut respirer sans tousser|.": {
+"h": "fb5810b0e3bc9bde",
+"say": "Le masque à gaze nettoie l'air : il peut respirer sans tousser.",
 "per": 0.0,
 "spelling": null
 },
@@ -15128,6 +15770,18 @@
 "le plastique peut devenir un tissu très doux|.": {
 "h": "84e6200445ff5072",
 "say": "Le plastique peut devenir un tissu très doux.",
+"per": 0.0,
+"spelling": null
+},
+"le plus souvent comment avance-t-elle|?": {
+"h": "1b42f1da2c410f1b",
+"say": "Le plus souvent, comment avance-t-elle ?",
+"per": 0.0,
+"spelling": null
+},
+"le plus souvent elle avance lentement comme du miel très épais|.": {
+"h": "af53ecfa240266a6",
+"say": "Le plus souvent, elle avance lentement, comme du miel très épais.",
 "per": 0.0,
 "spelling": null
 },
@@ -15350,6 +16004,12 @@
 "le sable doré vient d'autres plages|.": {
 "h": "285b30b139f9984e",
 "say": "Le sable doré vient d'autres plages.",
+"per": 0.0,
+"spelling": null
+},
+"le sable reste sur la plage|.": {
+"h": "7be1602ea0b61c4e",
+"say": "Le sable reste sur la plage !",
 "per": 0.0,
 "spelling": null
 },
@@ -15839,6 +16499,12 @@
 "per": 0.1,
 "spelling": null
 },
+"les couches du volcan c'est de la lave refroidie devenue pierre|.": {
+"h": "473e0fe9187dbe86",
+"say": "Les couches du volcan, c'est de la lave refroidie, devenue pierre.",
+"per": 0.0,
+"spelling": null
+},
 "les deux sont en métal|.": {
 "h": "70a6ec03409d7dd4",
 "say": "Les deux sont en métal !",
@@ -16181,6 +16847,12 @@
 "per": 0.0,
 "spelling": null
 },
+"non la lave n'est pas mouillée c'est de la roche fondue si chaude qu'elle brille|.": {
+"h": "cf043472eb0bc31d",
+"say": "Non, la lave n'est pas mouillée : c'est de la roche fondue, si chaude qu'elle brille.",
+"per": 0.0,
+"spelling": null
+},
 "non la vapeur c'est quand ça chauffe|.": {
 "h": "811bae56f9c0daaa",
 "say": "Non, la vapeur, c'est quand ça chauffe.",
@@ -16217,9 +16889,9 @@
 "per": 0.0,
 "spelling": null
 },
-"octave enfile sa combinaison argentée aujourd'hui il est volcanologue|.": {
-"h": "bf2eae5d46f74aae",
-"say": "Octave enfile sa combinaison argentée : aujourd'hui, il est volcanologue !",
+"octave enfile sa combinaison argentée|.": {
+"h": "8e9d42c7bbeb4b88",
+"say": "Octave enfile sa combinaison argentée.",
 "per": 0.0,
 "spelling": null
 },
@@ -16233,6 +16905,12 @@
 "h": "f755d52b532ba8db",
 "say": "Octave met de l'eau dans le congélateur, où il fait très froi.",
 "per": 0.0,
+"spelling": null
+},
+"octave part au volcan aide-le à s'habiller|.": {
+"h": "d80b7915a5babe11",
+"say": "Octave part au volcan : aide-le à s'habiller !",
+"per": 0.08,
 "spelling": null
 },
 "octave pose un glaçon au soleil|.": {
@@ -16250,6 +16928,12 @@
 "octave répond suis-moi une pompe une usine un château d'eau et voilà la maison|.": {
 "h": "87edfc405c0bdb1d",
 "say": "Octave répond, Suis-moi : une pompe, une usine, un château d'eau… et voilà la maison !",
+"per": 0.0,
+"spelling": null
+},
+"octave va s'approcher de la lave|.": {
+"h": "66e2dc788c87e51f",
+"say": "Octave va s'approcher de la lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -16607,6 +17291,12 @@
 "per": 0.0,
 "spelling": null
 },
+"pas comme une fusée|.": {
+"h": "ad505ac0e7555d2a",
+"say": "Pas comme une fusée !",
+"per": 0.0,
+"spelling": null
+},
 "pas de lave depuis des milliers d'années ils sont profondément endormis|.": {
 "h": "96a5925fa45793dc",
 "say": "Pas de lave depuis des milliers d'années, ils sont profondément endormis !",
@@ -16653,6 +17343,18 @@
 "h": "b6adc430d9a2add4",
 "say": "Pense à une soupe très épaisse, qui déborde de la casserole.",
 "per": 0.029,
+"spelling": null
+},
+"pense au miel épais il coule tout doucement|.": {
+"h": "6cfaf32cc27bf911",
+"say": "Pense au miel : épais, il coule tout doucement.",
+"per": 0.0,
+"spelling": null
+},
+"pense aux braises du feu de camp très chaudes elles brillent|.": {
+"h": "fda7ba1dc90700ec",
+"say": "Pense aux braises du feu de camp : très chaudes, elles brillent.",
+"per": 0.0,
 "spelling": null
 },
 "petit à petit des plantes poussent la terre des volcans est très bonne pour elles|.": {
@@ -16835,9 +17537,21 @@
 "per": 0.0,
 "spelling": null
 },
+"pourquoi|?": {
+"h": "d968320f9545f64e",
+"say": "Pourquoi ?",
+"per": 0.0,
+"spelling": null
+},
 "pousse le magma jusqu'en haut|.": {
 "h": "9ba2effa321ae2d2",
 "say": "Pousse le magma jusqu'en haut !",
+"per": 0.0,
+"spelling": null
+},
+"près de la lave le sol est très chaud|.": {
+"h": "f43ed9324421837e",
+"say": "Près de la lave, le sol est très chô.",
 "per": 0.0,
 "spelling": null
 },
@@ -17075,15 +17789,27 @@
 "per": 0.0,
 "spelling": null
 },
-"que met-elle sur la tête|?": {
-"h": "1260346c7276c860",
-"say": "Que met-elle sur la tête ?",
+"que met la volcanologue à ses pieds|?": {
+"h": "2b66258f90f59c39",
+"say": "Que met la volcanologue à ses pieds ?",
 "per": 0.0,
 "spelling": null
 },
-"que met-elle sur le visage|?": {
-"h": "b91621859620ef4d",
-"say": "Que met-elle sur le visage ?",
+"que met octave sur sa tête|?": {
+"h": "148a83482fd81440",
+"say": "Que met Octave sur sa tête ?",
+"per": 0.0,
+"spelling": null
+},
+"que met octave sur son visage|?": {
+"h": "d88dd7cbed717055",
+"say": "Que met Octave sur son visage ?",
+"per": 0.0,
+"spelling": null
+},
+"que met-elle à ses mains|?": {
+"h": "4604b6fdd55d8a12",
+"say": "Que met-elle à ses mains ?",
 "per": 0.0,
 "spelling": null
 },
@@ -17111,9 +17837,9 @@
 "per": 0.0,
 "spelling": null
 },
-"quel habit la protège de la chaleur|?": {
-"h": "20a52a3b5e616365",
-"say": "Quel habit la protège de la chaleur ?",
+"quel habit le protège de la chaleur|?": {
+"h": "48e891eb2d6cc0cb",
+"say": "Quel habit le protège de la chaleur ?",
 "per": 0.0,
 "spelling": null
 },
@@ -17189,9 +17915,9 @@
 "per": 0.0,
 "spelling": null
 },
-"regarde il a coupé un volcan en deux comme une pomme pour voir ce qu'il y a dedans|.": {
-"h": "48230f422acd8b46",
-"say": "Regarde : il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+"regarde ce volcan coupé il est fait de couches comme un gâteau|.": {
+"h": "67e97ec484fd7219",
+"say": "Regarde ce volcan coupé : il est fait de couches, comme un gâteau.",
 "per": 0.0,
 "spelling": null
 },
@@ -17235,6 +17961,12 @@
 "h": "2fa118b5aa6c89d3",
 "say": "Sac en tissu.",
 "per": 0.125,
+"spelling": null
+},
+"sans rien elle se brûlerait les doigts|.": {
+"h": "cfaf20ce7d50246b",
+"say": "Sans rien, elle se brûlerait les doigts !",
+"per": 0.0,
 "spelling": null
 },
 "ses petits trous sont pleins d'air elle est très légère|.": {
@@ -17297,6 +18029,12 @@
 "per": 0.0,
 "spelling": null
 },
+"suis les petits points avec le soleil|.": {
+"h": "6a9e30b1d0eaa994",
+"say": "Suis les petits points, avec le soleil.",
+"per": 0.0,
+"spelling": null
+},
 "suivons-le|.": {
 "h": "13500776c7f2b8e5",
 "say": "Suivons-le !",
@@ -17336,6 +18074,12 @@
 "surprise|.": {
 "h": "61b2a79d5669ce41",
 "say": "Surprise !",
+"per": 0.0,
+"spelling": null
+},
+"surtout pas pieds nus le sol est brûlant|.": {
+"h": "1abf8679a6a2dac7",
+"say": "Surtout pas pieds nus, le sol est brûlant !",
 "per": 0.0,
 "spelling": null
 },
@@ -17393,6 +18137,12 @@
 "per": 0.0,
 "spelling": null
 },
+"touche le drapeau de la russie|.": {
+"h": "a76e41b8dbc48bdf",
+"say": "Touche le drapeau de la Russie.",
+"per": 0.0,
+"spelling": null
+},
 "touche le drapeau des états-unis|.": {
 "h": "345dfbb5d392297f",
 "say": "Touche le drapeau des États-Unis.",
@@ -17411,9 +18161,27 @@
 "per": 0.0,
 "spelling": null
 },
+"touche le drapeau du japon|.": {
+"h": "0d04bc6042b5e84c",
+"say": "Touche le drapeau du Japon.",
+"per": 0.0,
+"spelling": null
+},
+"touche le drapeau du pérou|.": {
+"h": "6e639ddfa6bb10d1",
+"say": "Touche le drapeau du Pérou.",
+"per": 0.0,
+"spelling": null
+},
 "touche le nuage de cendres|.": {
 "h": "689e6df3fb457a25",
 "say": "Touche le nuage de cendres.",
+"per": 0.0,
+"spelling": null
+},
+"touche le soleil et fais-le glisser dans le ciel jusqu'à l'autre côté|.": {
+"h": "742cf1b08f461c30",
+"say": "Touche le soleil, et fais-le glisser dans le ciel, jusqu'à l'autre côté.",
 "per": 0.0,
 "spelling": null
 },
@@ -17615,6 +18383,12 @@
 "per": 0.0,
 "spelling": null
 },
+"une cuillère c'est pour la soupe|.": {
+"h": "90a78287312cb0c8",
+"say": "Une cuillère, c'est pour la soupe !",
+"per": 0.0,
+"spelling": null
+},
 "une douche rapide utilise bien moins d'eau qu'un grand bain|.": {
 "h": "43dd07cbb9482caf",
 "say": "Une douche rapide utilise bien moins d'eau qu'un grand bain.",
@@ -17636,6 +18410,12 @@
 "une lingette ne se défait pas dans l'eau et elle ne se recycle pas|.": {
 "h": "8114236e0af27de7",
 "say": "Une lingette ne se défait pas dans l'eau, et elle ne se recycle pas.",
+"per": 0.0,
+"spelling": null
+},
+"une plume est bien trop douce|.": {
+"h": "7d72fdd68924d344",
+"say": "Une plume est bien trop douce !",
 "per": 0.0,
 "spelling": null
 },
@@ -17705,9 +18485,21 @@
 "per": 0.0,
 "spelling": null
 },
+"voici la montagne pelée un volcan de la martinique une île au soleil|.": {
+"h": "cdef07aac8ee400a",
+"say": "Voici la montagne Pelée, un volcan de la Martinique, une ile au soleil.",
+"per": 0.0,
+"spelling": null
+},
 "voici le camion poubelle et les éboueurs|.": {
 "h": "06501da09e2687de",
 "say": "Voici le camion poubelle, et les éboueurs !",
+"per": 0.0,
+"spelling": null
+},
+"voici le misti un grand volcan au chapeau de neige au pérou|.": {
+"h": "97deef1ae61fe4d3",
+"say": "Voici le Misti, un grand volcan au chapeau de neige, au Pérou.",
 "per": 0.0,
 "spelling": null
 },
@@ -17735,9 +18527,21 @@
 "per": 0.0,
 "spelling": null
 },
+"voici le sakurajima un volcan du japon qui fume presque tous les jours|.": {
+"h": "c887f61864b24e12",
+"say": "Voici le Sakurajima, un volcan du Japon qui fume presque tous les jours.",
+"per": 0.043,
+"spelling": null
+},
 "voici le stromboli une petite île volcan qui lance des étincelles toutes les quelques minutes|.": {
 "h": "a72c0ec5672d4ec8",
 "say": "Voici le Stromboli, une petite ile volcan qui lance des étincelles toutes les quelques minutes.",
+"per": 0.0,
+"spelling": null
+},
+"voici le vésuve un volcan près de la ville de naples au bord de la mer|.": {
+"h": "f558110c3c169f93",
+"say": "Voici le Vésuve, un volcan près de la ville de Naples, au bord de la mer.",
 "per": 0.0,
 "spelling": null
 },

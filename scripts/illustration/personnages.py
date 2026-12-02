@@ -299,6 +299,8 @@ BRAS_BASILE = {
     "colere": (((156, 150), (184, 170), (162, 192)), ((64, 150), (36, 170), (58, 192))),
     "triste": (((156, 152), (150, 182), (126, 196)), ((64, 152), (70, 182), (94, 196))),
     "decu": (((156, 152), (166, 184), (162, 212)), ((64, 152), (54, 184), (58, 212))),
+    # lot D : Basile porte son panier devant lui, à deux mains (il revient du marché)
+    "porte": (((156, 150), (176, 176), (150, 198)), ((64, 150), (44, 176), (70, 198))),
 }
 
 def basile(R, x, y, s=1.0, wave=True, full=True, arm="avec", expr="content", pose=None):

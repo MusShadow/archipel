@@ -80,7 +80,9 @@ describe("le théâtre de Pico : des personnages en entier", () => {
     // toutes ces phrases ont leur voix enregistrée : consignes, réussites, indices, et chaque erreur possible
     const index = JSON.parse(readFileSync(join(root, "public/voix", readdirSync(join(root, "public/voix")).find((x) => x.startsWith("index-"))!), "utf8"));
     const lignes = voiceLines();
-    expect(lignes.length).toBe(5 * 3 + 5 * 4);
+    // lot C : 5 consignes, 5 réussites, 5 indices, 20 erreurs ; lot D, le niveau sans signes : 4 personnages × 5 émotions
+    // (consigne, réussite, 4 erreurs chacune), et 5 indices, plus les 5 d'Octave (ni joues ni hanches)
+    expect(lignes.length).toBe(5 * 3 + 5 * 4 + 4 * 5 * (2 + 4) + 5 + 5);
     for (const x of lignes) expect({ t: x.text, voix: !!planText(x.text, index) }).toEqual({ t: x.text, voix: true });
     // les lecteurs d'écran disent qui ressent quoi : « Mona est contente »
     const NOMS: Record<string, string> = { pico: "Pico", basile: "Basile", mona: "Mona", rico: "Rico", kiki: "Kiki", octave: "Octave", plume: "Plume" };

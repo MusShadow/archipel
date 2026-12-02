@@ -2949,11 +2949,111 @@
   ]
  },
  {
+  "key": "cherche basile quand il a peur|.",
+  "text": "Cherche Basile quand il a peur.",
+  "say": "Cherche Basile quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche basile quand il est content|.",
+  "text": "Cherche Basile quand il est content.",
+  "say": "Cherche Basile quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche basile quand il est en colère|.",
+  "text": "Cherche Basile quand il est en colère.",
+  "say": "Cherche Basile quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche basile quand il est surpris|.",
+  "text": "Cherche Basile quand il est surpris.",
+  "say": "Cherche Basile quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche basile quand il est triste|.",
+  "text": "Cherche Basile quand il est triste.",
+  "say": "Cherche Basile quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
   "key": "cherche ce qui lui ferait du bien|.",
   "text": "Cherche ce qui lui ferait du bien.",
   "say": "Cherche ce qui lui ferait du bien.",
   "pack": "coeur",
   "words": 7,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche octave quand il a peur|.",
+  "text": "Cherche Octave quand il a peur.",
+  "say": "Cherche Octave quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche octave quand il est content|.",
+  "text": "Cherche Octave quand il est content.",
+  "say": "Cherche Octave quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche octave quand il est en colère|.",
+  "text": "Cherche Octave quand il est en colère.",
+  "say": "Cherche Octave quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche octave quand il est surpris|.",
+  "text": "Cherche Octave quand il est surpris.",
+  "say": "Cherche Octave quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche octave quand il est triste|.",
+  "text": "Cherche Octave quand il est triste.",
+  "say": "Cherche Octave quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
   "fams": [
    "theatre:erreur"
   ]
@@ -3002,6 +3102,56 @@
   "key": "cherche pico quand il est triste|.",
   "text": "Cherche Pico quand il est triste.",
   "say": "Cherche Pico quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche rico quand il a peur|.",
+  "text": "Cherche Rico quand il a peur.",
+  "say": "Cherche Rico quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche rico quand il est content|.",
+  "text": "Cherche Rico quand il est content.",
+  "say": "Cherche Rico quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche rico quand il est en colère|.",
+  "text": "Cherche Rico quand il est en colère.",
+  "say": "Cherche Rico quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche rico quand il est surpris|.",
+  "text": "Cherche Rico quand il est surpris.",
+  "say": "Cherche Rico quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:erreur"
+  ]
+ },
+ {
+  "key": "cherche rico quand il est triste|.",
+  "text": "Cherche Rico quand il est triste.",
+  "say": "Cherche Rico quand il est triste.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -3776,6 +3926,116 @@
   ]
  },
  {
+  "key": "là basile a peur|.",
+  "text": "Là, Basile a peur.",
+  "say": "Là, Basile a peur.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là basile est content|.",
+  "text": "Là, Basile est content.",
+  "say": "Là, Basile est content.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là basile est en colère|.",
+  "text": "Là, Basile est en colère.",
+  "say": "Là, Basile est en colère.",
+  "pack": "coeur",
+  "words": 5,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là basile est surpris|.",
+  "text": "Là, Basile est surpris.",
+  "say": "Là, Basile est surpris.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là basile est triste|.",
+  "text": "Là, Basile est triste.",
+  "say": "Là, Basile est triste.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là octave a peur|.",
+  "text": "Là, Octave a peur.",
+  "say": "Là, Octave a peur.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là octave est content|.",
+  "text": "Là, Octave est content.",
+  "say": "Là, Octave est content.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là octave est en colère|.",
+  "text": "Là, Octave est en colère.",
+  "say": "Là, Octave est en colère.",
+  "pack": "coeur",
+  "words": 5,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là octave est surpris|.",
+  "text": "Là, Octave est surpris.",
+  "say": "Là, Octave est surpris.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là octave est triste|.",
+  "text": "Là, Octave est triste.",
+  "say": "Là, Octave est triste.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
   "key": "là pico a peur|.",
   "text": "Là, Pico a peur.",
   "say": "Là, Pico a peur.",
@@ -3823,6 +4083,61 @@
   "key": "là pico est triste|.",
   "text": "Là, Pico est triste.",
   "say": "Là, Pico est triste.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là rico a peur|.",
+  "text": "Là, Rico a peur.",
+  "say": "Là, Rico a peur.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là rico est content|.",
+  "text": "Là, Rico est content.",
+  "say": "Là, Rico est content.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là rico est en colère|.",
+  "text": "Là, Rico est en colère.",
+  "say": "Là, Rico est en colère.",
+  "pack": "coeur",
+  "words": 5,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là rico est surpris|.",
+  "text": "Là, Rico est surpris.",
+  "say": "Là, Rico est surpris.",
+  "pack": "coeur",
+  "words": 4,
+  "fams": [
+   "theatre:erreur",
+   "theatre:reussite"
+  ]
+ },
+ {
+  "key": "là rico est triste|.",
+  "text": "Là, Rico est triste.",
+  "say": "Là, Rico est triste.",
   "pack": "coeur",
   "words": 4,
   "fams": [
@@ -5854,6 +6169,66 @@
   ]
  },
  {
+  "key": "quand octave a peur il ouvre grand les yeux sa bouche tremble et il replie ses tentacules|.",
+  "text": "Quand Octave a peur, il ouvre grand les yeux, sa bouche tremble, et il replie ses tentacules.",
+  "say": "Quand Octave a peur, il ouvre grand les yeux, sa bouche tremble, et il replie ses tentacules.",
+  "pack": "coeur",
+  "words": 17,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand octave est content ses yeux rient et il fait un grand sourire|.",
+  "text": "Quand Octave est content, ses yeux rient, et il fait un grand sourire.",
+  "say": "Quand Octave est content, ses yeux rient, et il fait un grand sourire.",
+  "pack": "coeur",
+  "words": 13,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand octave est en colère il fronce les sourcils et il plisse les yeux|.",
+  "text": "Quand Octave est en colère, il fronce les sourcils, et il plisse les yeux.",
+  "say": "Quand Octave est en colère, il fronce les sourcils, et il plisse les yeux.",
+  "pack": "coeur",
+  "words": 14,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand octave est surpris il ouvre grand les yeux sa bouche fait un o et il ouvre grand ses tentacules|.",
+  "text": "Quand Octave est surpris, il ouvre grand les yeux, sa bouche fait un O, et il ouvre grand ses tentacules !",
+  "say": "Quand Octave est surpris, il ouvre grand les yeux, sa bouche fait un O, et il ouvre grand ses tentacules !",
+  "pack": "coeur",
+  "words": 20,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand octave est triste il pleure sa bouche descend et ses tentacules tombent|.",
+  "text": "Quand Octave est triste, il pleure, sa bouche descend, et ses tentacules tombent.",
+  "say": "Quand Octave est triste, il pleure, sa bouche descend, et ses tentacules tombent.",
+  "pack": "coeur",
+  "words": 13,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on a peur on ouvre grand les yeux et on met les mains sur les joues|.",
+  "text": "Quand on a peur, on ouvre grand les yeux, et on met les mains sur les joues.",
+  "say": "Quand on a peur, on ouvre grand les yeux, et on met les mains sur les joues.",
+  "pack": "coeur",
+  "words": 17,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
   "key": "quand on a peur on ouvre grand les yeux on met les mains sur les joues et on tremble|.",
   "text": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
   "say": "Quand on a peur, on ouvre grand les yeux, on met les mains sur les joues, et on tremble.",
@@ -5920,6 +6295,16 @@
   "say": "Quand on est triste, on pleure, et les bras tombent.",
   "pack": "coeur",
   "words": 10,
+  "fams": [
+   "theatre:indice"
+  ]
+ },
+ {
+  "key": "quand on est triste on pleure la bouche descend et les bras tombent|.",
+  "text": "Quand on est triste, on pleure, la bouche descend, et les bras tombent.",
+  "say": "Quand on est triste, on pleure, la bouche descend, et les bras tombent.",
+  "pack": "coeur",
+  "words": 13,
   "fams": [
    "theatre:indice"
   ]
@@ -6457,6 +6842,106 @@
   ]
  },
  {
+  "key": "touche basile quand il a peur|.",
+  "text": "Touche Basile quand il a peur.",
+  "say": "Touche Basile quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche basile quand il est content|.",
+  "text": "Touche Basile quand il est content.",
+  "say": "Touche Basile quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche basile quand il est en colère|.",
+  "text": "Touche Basile quand il est en colère.",
+  "say": "Touche Basile quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche basile quand il est surpris|.",
+  "text": "Touche Basile quand il est surpris.",
+  "say": "Touche Basile quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche basile quand il est triste|.",
+  "text": "Touche Basile quand il est triste.",
+  "say": "Touche Basile quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche octave quand il a peur|.",
+  "text": "Touche Octave quand il a peur.",
+  "say": "Touche Octave quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche octave quand il est content|.",
+  "text": "Touche Octave quand il est content.",
+  "say": "Touche Octave quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche octave quand il est en colère|.",
+  "text": "Touche Octave quand il est en colère.",
+  "say": "Touche Octave quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche octave quand il est surpris|.",
+  "text": "Touche Octave quand il est surpris.",
+  "say": "Touche Octave quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche octave quand il est triste|.",
+  "text": "Touche Octave quand il est triste.",
+  "say": "Touche Octave quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
   "key": "touche pico quand il a peur|.",
   "text": "Touche Pico quand il a peur.",
   "say": "Touche Pico quand il a peur.",
@@ -6500,6 +6985,56 @@
   "key": "touche pico quand il est triste|.",
   "text": "Touche Pico quand il est triste.",
   "say": "Touche Pico quand il est triste.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche rico quand il a peur|.",
+  "text": "Touche Rico quand il a peur.",
+  "say": "Touche Rico quand il a peur.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche rico quand il est content|.",
+  "text": "Touche Rico quand il est content.",
+  "say": "Touche Rico quand il est content.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche rico quand il est en colère|.",
+  "text": "Touche Rico quand il est en colère.",
+  "say": "Touche Rico quand il est en colère.",
+  "pack": "coeur",
+  "words": 7,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche rico quand il est surpris|.",
+  "text": "Touche Rico quand il est surpris.",
+  "say": "Touche Rico quand il est surpris.",
+  "pack": "coeur",
+  "words": 6,
+  "fams": [
+   "theatre:consigne"
+  ]
+ },
+ {
+  "key": "touche rico quand il est triste|.",
+  "text": "Touche Rico quand il est triste.",
+  "say": "Touche Rico quand il est triste.",
   "pack": "coeur",
   "words": 6,
   "fams": [
@@ -10022,6 +10557,16 @@
   ]
  },
  {
+  "key": "de la lave refroidie|.",
+  "text": "De la lave refroidie.",
+  "say": "De la lave refroidie.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "de la mer jusqu'au nuage|.",
   "text": "de la mer jusqu'au nuage.",
   "say": "de la mer jusqu'au nuage.",
@@ -10118,6 +10663,16 @@
   ]
  },
  {
+  "key": "des bagues|.",
+  "text": "Des bagues.",
+  "say": "Des bagues.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "des biscuits|.",
   "text": "Des biscuits.",
   "say": "Des biscuits.",
@@ -10133,6 +10688,16 @@
   "say": "Des bonbons.",
   "pack": "commun",
   "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "des bottes spéciales|.",
+  "text": "Des bottes spéciales.",
+  "say": "Des bottes spéciales.",
+  "pack": "commun",
+  "words": 3,
   "fams": [
    "options"
   ]
@@ -10163,6 +10728,16 @@
   "say": "Des crayons.",
   "pack": "commun",
   "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "des gants épais|.",
+  "text": "Des gants épais.",
+  "say": "Des gants épais.",
+  "pack": "commun",
+  "words": 3,
   "fams": [
    "options"
   ]
@@ -10346,6 +10921,16 @@
   ]
  },
  {
+  "key": "du sable de la plage|.",
+  "text": "Du sable de la plage.",
+  "say": "Du sable de la plage.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "du|.",
   "text": "du !",
   "say": "du !",
@@ -10372,6 +10957,16 @@
   ]
  },
  {
+  "key": "elle a des piles|.",
+  "text": "Elle a des piles.",
+  "say": "Elle a des piles.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "elle conduit le bus|.",
   "text": "Elle conduit le bus.",
   "say": "Elle conduit le bus.",
@@ -10387,6 +10982,26 @@
   "say": "Elle est dure.",
   "pack": "commun",
   "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "elle est mouillée|.",
+  "text": "Elle est mouillée.",
+  "say": "Elle est mouillée.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "elle est très chaude|.",
+  "text": "Elle est très chaude.",
+  "say": "Elle est très chaude.",
+  "pack": "commun",
+  "words": 4,
   "fams": [
    "options"
   ]
@@ -13377,6 +13992,16 @@
   ]
  },
  {
+  "key": "lentement comme du miel|.",
+  "text": "Lentement, comme du miel.",
+  "say": "Lentement, comme du miel.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "lequel|?",
   "text": "Lequel ?",
   "say": "Lequel ?",
@@ -15546,6 +16171,26 @@
   ]
  },
  {
+  "key": "rien du tout|.",
+  "text": "Rien du tout.",
+  "say": "Rien du tout.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "rien pieds nus|.",
+  "text": "Rien, pieds nus.",
+  "say": "Rien, pieds nus.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "rire très fort|.",
   "text": "Rire très fort.",
   "say": "Rire très fort.",
@@ -16931,6 +17576,16 @@
   ]
  },
  {
+  "key": "très vite comme une fusée|.",
+  "text": "Très vite, comme une fusée.",
+  "say": "Très vite, comme une fusée.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "tronc|.",
   "text": "tronc.",
   "say": "tronc.",
@@ -17126,6 +17781,16 @@
   ]
  },
  {
+  "key": "un marteau spécial|.",
+  "text": "Un marteau spécial.",
+  "say": "Un marteau spécial.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "un masque à gaz|.",
   "text": "Un masque à gaz.",
   "say": "Un masque à gaz.",
@@ -17166,6 +17831,16 @@
   ]
  },
  {
+  "key": "une cuillère|.",
+  "text": "Une cuillère.",
+  "say": "Une cuillère.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "une douche rapide|.",
   "text": "Une douche rapide.",
   "say": "Une douche rapide.",
@@ -17181,6 +17856,16 @@
   "say": "Une nouvelle terre.",
   "pack": "commun",
   "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "une plume|.",
+  "text": "Une plume.",
+  "say": "Une plume.",
+  "pack": "commun",
+  "words": 2,
   "fams": [
    "options"
   ]
@@ -17522,13 +18207,23 @@
   ]
  },
  {
-  "key": "aide-le à trier ses déchets glisse chacun dans la bonne poubelle|.",
-  "text": "Aide-le à trier ses déchets : glisse chacun dans la bonne poubelle !",
-  "say": "Aide-le à trier ses déchets : glisse chacun dans la bonne poubelle !",
+  "key": "aide basile à trier ses déchets glisse chacun dans la bonne poubelle|.",
+  "text": "Aide Basile à trier ses déchets : glisse chacun dans la bonne poubelle !",
+  "say": "Aide Basile à trier ses déchets : glisse chacun dans la bonne poubelle !",
   "pack": "decouvertes",
-  "words": 11,
+  "words": 12,
   "fams": [
    "tri:consigne"
+  ]
+ },
+ {
+  "key": "après chaque éruption la lave refroidie reste sur le volcan|.",
+  "text": "Après chaque éruption, la lave refroidie reste sur le volcan.",
+  "say": "Après chaque éruption, la lave refroidie reste sur le volcan.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -17886,6 +18581,16 @@
   ]
  },
  {
+  "key": "au kamtchatka en russie des volcans fument au milieu de la neige et des forêts|.",
+  "text": "Au Kamtchatka, en Russie, des volcans fument au milieu de la neige et des forêts.",
+  "say": "Au Kamtchatka, en Russie, des volcans fument au milieu de la neige et des forêts.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "au soleil la neige fond et l'eau coule vers le bas|.",
   "text": "Au soleil, la neige fond, et l'eau coule vers le bas.",
   "say": "Au soleil, la neige fond, et l'eau coule vers le bas.",
@@ -17913,6 +18618,16 @@
   "words": 10,
   "fams": [
    "goutte:indice"
+  ]
+ },
+ {
+  "key": "aujourd'hui octave est volcanologue|.",
+  "text": "Aujourd'hui, Octave est volcanologue !",
+  "say": "Aujourd'hui, Octave est volcanologue !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:intro"
   ]
  },
  {
@@ -18159,6 +18874,16 @@
   ]
  },
  {
+  "key": "avec des chaussettes elle se brûlerait les pieds|.",
+  "text": "Avec des chaussettes, elle se brûlerait les pieds !",
+  "say": "Avec des chaussettes, elle se brûlerait les pieds !",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "avec la pluie et le soleil la vie revient|.",
   "text": "Avec la pluie et le soleil, la vie revient.",
   "say": "Avec la pluie et le soleil, la vie revient.",
@@ -18189,6 +18914,16 @@
   ]
  },
  {
+  "key": "avec quoi en casse-t-elle un petit morceau|?",
+  "text": "Avec quoi en casse-t-elle un petit morceau ?",
+  "say": "Avec quoi en casse-t-elle un petit morceau ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "avec quoi fait-on le compost|?",
   "text": "Avec quoi fait-on le compost ?",
   "say": "Avec quoi fait-on le compost ?",
@@ -18199,13 +18934,24 @@
   ]
  },
  {
-  "key": "avec un maillot de bain elle aurait bien trop chaud|.",
-  "text": "Avec un maillot de bain, elle aurait bien trop chaud !",
-  "say": "Avec un maillot de bain, elle aurait bien trop chaud !",
+  "key": "avec un maillot de bain il aurait bien trop chaud|.",
+  "text": "Avec un maillot de bain, il aurait bien trop chaud !",
+  "say": "Avec un maillot de bain, il aurait bien trop chaud !",
   "pack": "decouvertes",
   "words": 10,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "avec un marteau spécial elle casse un petit morceau de pierre elle l'étudiera au laboratoire|.",
+  "text": "Avec un marteau spécial, elle casse un petit morceau de pierre : elle l'étudiera au laboratoire.",
+  "say": "Avec un marteau spécial, elle casse un petit morceau de pierre : elle l'étudiera au laboratoire.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -18310,13 +19056,23 @@
   ]
  },
  {
+  "key": "basile revient du marché avec plein de déchets à trier|.",
+  "text": "Basile revient du marché, avec plein de déchets à trier !",
+  "say": "Basile revient du marché, avec plein de déchets à trier !",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "tri:intro"
+  ]
+ },
+ {
   "key": "basile revient du marché|.",
   "text": "Basile revient du marché.",
   "say": "Basile revient du marché.",
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:consigne"
+   "tri:intro"
   ]
  },
  {
@@ -18359,6 +19115,16 @@
   "words": 3,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "bien plus tard les plantes reviennent|.",
+  "text": "Bien plus tard, les plantes reviennent !",
+  "say": "Bien plus tard, les plantes reviennent !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:reussite"
   ]
  },
  {
@@ -18588,6 +19354,16 @@
   ]
  },
  {
+  "key": "c'est le drapeau de la russie trois bandes horizontales blanc bleu et rouge|.",
+  "text": "C'est le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "say": "C'est le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "c'est le drapeau des états-unis des rayures rouges et blanches et des étoiles blanches sur du bleu|.",
   "text": "C'est le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
   "say": "C'est le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
@@ -18623,6 +19399,16 @@
   "say": "C'est le drapeau du Japon : un rond rouge sur un fond blanc.",
   "pack": "decouvertes",
   "words": 12,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "c'est le drapeau du pérou rouge blanc rouge en bandes verticales|.",
+  "text": "C'est le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+  "say": "C'est le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+  "pack": "decouvertes",
+  "words": 11,
   "fams": [
    "volcan:reussite"
   ]
@@ -19559,6 +20345,17 @@
   ]
  },
  {
+  "key": "chaque éruption ajoute une couche de lave refroidie le volcan grandit couche après couche|.",
+  "text": "Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !",
+  "say": "Chaque éruption ajoute une couche de lave refroidie : le volcan grandit, couche après couche !",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "chaque semaine le camion passe vider nos poubelles|.",
   "text": "Chaque semaine, le camion passe vider nos poubelles.",
   "say": "Chaque semaine, le camion passe vider nos poubelles.",
@@ -19619,6 +20416,16 @@
   ]
  },
  {
+  "key": "cherche des chaussures très solides|.",
+  "text": "Cherche des chaussures très solides.",
+  "say": "Cherche des chaussures très solides.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "cherche l'appareil qui dessine des zigzags quand la terre bouge|.",
   "text": "Cherche l'appareil qui dessine des zigzags quand la terre bouge.",
   "say": "Cherche l'appareil qui dessine des zigzags quand la terre bouge.",
@@ -19669,16 +20476,6 @@
   ]
  },
  {
-  "key": "cherche la rivière orange sur le côté du volcan|.",
-  "text": "Cherche la rivière orange, sur le côté du volcan.",
-  "say": "Cherche la rivière orange, sur le côté du volcan.",
-  "pack": "decouvertes",
-  "words": 9,
-  "fams": [
-   "volcan:indice"
-  ]
- },
- {
   "key": "cherche le drapeau de l'indonésie|.",
   "text": "Cherche le drapeau de l'Indonésie.",
   "say": "Cherche le drapeau de l'Indonésie.",
@@ -19712,6 +20509,16 @@
   "key": "cherche le drapeau de la grèce|.",
   "text": "Cherche le drapeau de la Grèce.",
   "say": "Cherche le drapeau de la Grèce.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "cherche le drapeau de la russie|.",
+  "text": "Cherche le drapeau de la Russie.",
+  "say": "Cherche le drapeau de la Russie.",
   "pack": "decouvertes",
   "words": 6,
   "fams": [
@@ -19759,6 +20566,16 @@
   ]
  },
  {
+  "key": "cherche le drapeau du pérou|.",
+  "text": "Cherche le drapeau du Pérou.",
+  "say": "Cherche le drapeau du Pérou.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "cherche le plus haut|.",
   "text": "Cherche le plus haut !",
   "say": "Cherche le plus haut !",
@@ -19786,6 +20603,26 @@
   "words": 15,
   "fams": [
    "volcan:indice"
+  ]
+ },
+ {
+  "key": "cherche les rivières orange sur les pentes du volcan|.",
+  "text": "Cherche les rivières orange, sur les pentes du volcan.",
+  "say": "Cherche les rivières orange, sur les pentes du volcan.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "cherche quelque chose d'épais|.",
+  "text": "Cherche quelque chose d'épais.",
+  "say": "Cherche quelque chose d'épais.",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -19914,6 +20751,16 @@
   "key": "d'habitude les pierres coulent|.",
   "text": "D'habitude, les pierres coulent…",
   "say": "D'habitude, les pierres coulent…",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "d'où viennent ces couches|?",
+  "text": "D'où viennent ces couches ?",
+  "say": "D'où viennent ces couches ?",
   "pack": "decouvertes",
   "words": 4,
   "fams": [
@@ -20286,6 +21133,16 @@
   ]
  },
  {
+  "key": "des bagues c'est joli mais ça ne protège pas de la chaleur|.",
+  "text": "Des bagues, c'est joli, mais ça ne protège pas de la chaleur !",
+  "say": "Des bagues, c'est joli, mais ça ne protège pas de la chaleur !",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "des barreaux comme une passoire géante|.",
   "text": "Des barreaux, comme une passoire géante.",
   "say": "Des barreaux, comme une passoire géante.",
@@ -20293,6 +21150,28 @@
   "words": 6,
   "fams": [
    "goutte:indice"
+  ]
+ },
+ {
+  "key": "des bottes spéciales leurs semelles ne fondent pas sur le sol chaud|.",
+  "text": "Des bottes spéciales : leurs semelles ne fondent pas sur le sol chaud.",
+  "say": "Des bottes spéciales : leurs semelles ne fondent pas sur le sol chaud.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "des gants épais protègent ses mains de la chaleur|.",
+  "text": "Des gants épais protègent ses mains de la chaleur.",
+  "say": "Des gants épais protègent ses mains de la chaleur.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -20374,6 +21253,16 @@
   "fams": [
    "goutte:indice",
    "goutte:reussite"
+  ]
+ },
+ {
+  "key": "elle brille parce qu'elle est très très chaude|.",
+  "text": "Elle brille parce qu'elle est très, très chaude.",
+  "say": "Elle brille parce qu'elle est très, très chaude.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -20471,6 +21360,16 @@
   ]
  },
  {
+  "key": "elle est encore très chaude|.",
+  "text": "Elle est encore très chaude !",
+  "say": "Elle est encore très chaude !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "elle est encore trouble l'usine va la nettoyer|.",
   "text": "Elle est encore trouble : l'usine va la nettoyer.",
   "say": "Elle est encore trouble : l'usine va la nettoyer.",
@@ -20511,6 +21410,17 @@
    "goutte:erreur",
    "goutte:indice",
    "goutte:reussite"
+  ]
+ },
+ {
+  "key": "elle est si chaude qu'elle brille comme les braises du feu|.",
+  "text": "Elle est si chaude qu'elle brille, comme les braises du feu !",
+  "say": "Elle est si chaude qu'elle brille, comme les braises du feu !",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -20721,6 +21631,16 @@
   ]
  },
  {
+  "key": "en route pour le volcan|.",
+  "text": "En route pour le volcan !",
+  "say": "En route pour le volcan !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:intro"
+  ]
+ },
+ {
   "key": "en touchant le miroir froid elle change|.",
   "text": "En touchant le miroir froid, elle change !",
   "say": "En touchant le miroir froid, elle change !",
@@ -20888,6 +21808,16 @@
   "words": 1,
   "fams": [
    "dechets:option"
+  ]
+ },
+ {
+  "key": "fais passer le temps glisse le soleil dans le ciel et regarde la lave|.",
+  "text": "Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
+  "say": "Fais passer le temps : glisse le soleil dans le ciel, et regarde la lave.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -21061,6 +21991,16 @@
   ]
  },
  {
+  "key": "il a coupé un volcan en deux comme une pomme pour voir ce qu'il y a dedans|.",
+  "text": "Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "say": "Il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "pack": "decouvertes",
+  "words": 17,
+  "fams": [
+   "volcan:intro"
+  ]
+ },
+ {
   "key": "il arrive dans la nappe l'eau cachée sous la terre|.",
   "text": "Il arrive dans la nappe, l'eau cachée sous la terre.",
   "say": "Il arrive dans la nappe, l'eau cachée sous la terre.",
@@ -21214,6 +22154,26 @@
   "words": 10,
   "fams": [
    "dechets:indice"
+  ]
+ },
+ {
+  "key": "il faut des chaussures très solides qui ne fondent pas|.",
+  "text": "Il faut des chaussures très solides, qui ne fondent pas.",
+  "say": "Il faut des chaussures très solides, qui ne fondent pas.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "il faut quelque chose d'épais pour ne pas se brûler les doigts|.",
+  "text": "Il faut quelque chose d'épais, pour ne pas se brûler les doigts.",
+  "say": "Il faut quelque chose d'épais, pour ne pas se brûler les doigts.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -21455,6 +22415,16 @@
   "words": 6,
   "fams": [
    "dechets:indice"
+  ]
+ },
+ {
+  "key": "je t'aide un peu regarde le temps passe|.",
+  "text": "Je t'aide un peu : regarde, le temps passe…",
+  "say": "Je t'aide un peu : regarde, le temps passe…",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -23645,6 +24615,26 @@
   ]
  },
  {
+  "key": "la lave a coulé jusqu'à la mer|.",
+  "text": "La lave a coulé jusqu'à la mer.",
+  "say": "La lave a coulé jusqu'à la mer.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "la lave a refroidi elle est devenue de la pierre noire et l'île a grandi dans la mer|.",
+  "text": "La lave a refroidi : elle est devenue de la pierre noire, et l'île a grandi dans la mer.",
+  "say": "La lave a refroidi : elle est devenue de la pierre noire, et l'île a grandi dans la mer.",
+  "pack": "decouvertes",
+  "words": 18,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "la lave brûle on ne la goûte jamais|.",
   "text": "La lave brûle : on ne la goûte jamais !",
   "say": "La lave brûle : on ne la goûte jamais !",
@@ -23756,6 +24746,26 @@
   ]
  },
  {
+  "key": "la lave est très épaisse le plus souvent elle avance lentement comme du miel|.",
+  "text": "La lave est très épaisse : le plus souvent, elle avance lentement, comme du miel.",
+  "say": "La lave est très épaisse : le plus souvent, elle avance lentement, comme du miel.",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "la lave est très épaisse|.",
+  "text": "La lave est très épaisse.",
+  "say": "La lave est très épaisse.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "la lave est très très chaude si chaude que la roche fond|.",
   "text": "La lave est très, très chaude : si chaude que la roche fond !",
   "say": "La lave est très, très chaude : si chaude que la roche fond !",
@@ -23773,6 +24783,27 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "la lave n'a pas de piles|.",
+  "text": "La lave n'a pas de piles.",
+  "say": "La lave n'a pas de piles.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "la lave refroidie c'est de la pierre très dure|.",
+  "text": "La lave refroidie, c'est de la pierre, très dure.",
+  "say": "La lave refroidie, c'est de la pierre, très dure.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:erreur",
    "volcan:indice"
   ]
  },
@@ -23879,6 +24910,16 @@
   ]
  },
  {
+  "key": "la martinique c'est la france touche le drapeau de la france|.",
+  "text": "La Martinique, c'est la France : touche le drapeau de la France.",
+  "say": "La Martinique, c'est la France : touche le drapeau de la France.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "la neige c'est quand il fait froid|.",
   "text": "La neige, c'est quand il fait froid !",
   "say": "La neige, c'est quand il fait froid !",
@@ -23897,6 +24938,16 @@
   "fams": [
    "goutte:indice",
    "goutte:reussite"
+  ]
+ },
+ {
+  "key": "la neige fond au soleil|.",
+  "text": "La neige fond au soleil !",
+  "say": "La neige fond au soleil !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -23930,6 +24981,16 @@
   "words": 4,
   "fams": [
    "flotte:consigne"
+  ]
+ },
+ {
+  "key": "la nuit la lave brille dans le noir|.",
+  "text": "La nuit, la lave brille dans le noir.",
+  "say": "La nuit, la lave brille dans le noir.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -24493,11 +25554,21 @@
   ]
  },
  {
-  "key": "la volcanologue s'approche de la lave|.",
-  "text": "La volcanologue s'approche de la lave.",
-  "say": "La volcanologue s'approche de la lave.",
+  "key": "la volcanologue ramasse un caillou encore chaud|.",
+  "text": "La volcanologue ramasse un caillou encore chaud.",
+  "say": "La volcanologue ramasse un caillou encore chaud.",
   "pack": "decouvertes",
-  "words": 6,
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "la volcanologue veut étudier la lave refroidie|.",
+  "text": "La volcanologue veut étudier la lave refroidie.",
+  "say": "La volcanologue veut étudier la lave refroidie.",
+  "pack": "decouvertes",
+  "words": 7,
   "fams": [
    "volcan:consigne"
   ]
@@ -25388,6 +26459,16 @@
   ]
  },
  {
+  "key": "le drapeau de la russie trois bandes horizontales blanc bleu et rouge|.",
+  "text": "Le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "say": "Le drapeau de la Russie : trois bandes horizontales : blanc, bleu et rouge.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "le drapeau des états-unis des rayures rouges et blanches et des étoiles blanches sur du bleu|.",
   "text": "Le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
   "say": "Le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
@@ -25423,6 +26504,16 @@
   "say": "Le drapeau du Japon : un rond rouge sur un fond blanc.",
   "pack": "decouvertes",
   "words": 11,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "le drapeau du pérou rouge blanc rouge en bandes verticales|.",
+  "text": "Le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+  "say": "Le drapeau du Pérou : rouge, blanc, rouge, en bandes verticales.",
+  "pack": "decouvertes",
+  "words": 10,
   "fams": [
    "volcan:indice"
   ]
@@ -25985,9 +27076,9 @@
   ]
  },
  {
-  "key": "le masque à gaz nettoie l'air elle peut respirer sans tousser|.",
-  "text": "Le masque à gaz nettoie l'air : elle peut respirer sans tousser.",
-  "say": "Le masque à gaz nettoie l'air : elle peut respirer sans tousser.",
+  "key": "le masque à gaz nettoie l'air il peut respirer sans tousser|.",
+  "text": "Le masque à gaz nettoie l'air : il peut respirer sans tousser.",
+  "say": "Le masque à gaz nettoie l'air : il peut respirer sans tousser.",
   "pack": "decouvertes",
   "words": 11,
   "fams": [
@@ -26353,6 +27444,27 @@
   "words": 8,
   "fams": [
    "dechets:indice"
+  ]
+ },
+ {
+  "key": "le plus souvent comment avance-t-elle|?",
+  "text": "Le plus souvent, comment avance-t-elle ?",
+  "say": "Le plus souvent, comment avance-t-elle ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "le plus souvent elle avance lentement comme du miel très épais|.",
+  "text": "Le plus souvent, elle avance lentement, comme du miel très épais.",
+  "say": "Le plus souvent, elle avance lentement, comme du miel très épais.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -26729,6 +27841,16 @@
   "key": "le sable doré vient d'autres plages|.",
   "text": "Le sable doré vient d'autres plages.",
   "say": "Le sable doré vient d'autres plages.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "le sable reste sur la plage|.",
+  "text": "Le sable reste sur la plage !",
+  "say": "Le sable reste sur la plage !",
   "pack": "decouvertes",
   "words": 6,
   "fams": [
@@ -27566,6 +28688,16 @@
   ]
  },
  {
+  "key": "les couches du volcan c'est de la lave refroidie devenue pierre|.",
+  "text": "Les couches du volcan, c'est de la lave refroidie, devenue pierre.",
+  "say": "Les couches du volcan, c'est de la lave refroidie, devenue pierre.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "les deux sont en métal|.",
   "text": "Les deux sont en métal !",
   "say": "Les deux sont en métal !",
@@ -28161,6 +29293,16 @@
   ]
  },
  {
+  "key": "non la lave n'est pas mouillée c'est de la roche fondue si chaude qu'elle brille|.",
+  "text": "Non, la lave n'est pas mouillée : c'est de la roche fondue, si chaude qu'elle brille.",
+  "say": "Non, la lave n'est pas mouillée : c'est de la roche fondue, si chaude qu'elle brille.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "non la vapeur c'est quand ça chauffe|.",
   "text": "Non, la vapeur, c'est quand ça chauffe.",
   "say": "Non, la vapeur, c'est quand ça chauffe.",
@@ -28222,11 +29364,11 @@
   ]
  },
  {
-  "key": "octave enfile sa combinaison argentée aujourd'hui il est volcanologue|.",
-  "text": "Octave enfile sa combinaison argentée : aujourd'hui, il est volcanologue !",
-  "say": "Octave enfile sa combinaison argentée : aujourd'hui, il est volcanologue !",
+  "key": "octave enfile sa combinaison argentée|.",
+  "text": "Octave enfile sa combinaison argentée.",
+  "say": "Octave enfile sa combinaison argentée.",
   "pack": "decouvertes",
-  "words": 9,
+  "words": 5,
   "fams": [
    "volcan:intro"
   ]
@@ -28249,6 +29391,16 @@
   "words": 12,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "octave part au volcan aide-le à s'habiller|.",
+  "text": "Octave part au volcan : aide-le à s'habiller !",
+  "say": "Octave part au volcan : aide-le à s'habiller !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:intro"
   ]
  },
  {
@@ -28279,6 +29431,16 @@
   "words": 14,
   "fams": [
    "goutte:intro"
+  ]
+ },
+ {
+  "key": "octave va s'approcher de la lave|.",
+  "text": "Octave va s'approcher de la lave.",
+  "say": "Octave va s'approcher de la lave.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -28880,6 +30042,16 @@
   ]
  },
  {
+  "key": "pas comme une fusée|.",
+  "text": "Pas comme une fusée !",
+  "say": "Pas comme une fusée !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "pas de lave depuis des milliers d'années ils sont profondément endormis|.",
   "text": "Pas de lave depuis des milliers d'années : ils sont profondément endormis !",
   "say": "Pas de lave depuis des milliers d'années : ils sont profondément endormis !",
@@ -28953,6 +30125,26 @@
   "key": "pense à une soupe très épaisse qui déborde de la casserole|.",
   "text": "Pense à une soupe très épaisse, qui déborde de la casserole.",
   "say": "Pense à une soupe très épaisse, qui déborde de la casserole.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "pense au miel épais il coule tout doucement|.",
+  "text": "Pense au miel : épais, il coule tout doucement.",
+  "say": "Pense au miel : épais, il coule tout doucement.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "pense aux braises du feu de camp très chaudes elles brillent|.",
+  "text": "Pense aux braises du feu de camp : très chaudes, elles brillent.",
+  "say": "Pense aux braises du feu de camp : très chaudes, elles brillent.",
   "pack": "decouvertes",
   "words": 11,
   "fams": [
@@ -29265,6 +30457,16 @@
   ]
  },
  {
+  "key": "pourquoi|?",
+  "text": "Pourquoi ?",
+  "say": "Pourquoi ?",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "pousse le magma jusqu'en haut|.",
   "text": "Pousse le magma jusqu'en haut !",
   "say": "Pousse le magma jusqu'en haut !",
@@ -29272,6 +30474,16 @@
   "words": 5,
   "fams": [
    "volcan:indice"
+  ]
+ },
+ {
+  "key": "près de la lave le sol est très chaud|.",
+  "text": "Près de la lave, le sol est très chaud.",
+  "say": "Près de la lave, le sol est très chaud.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -29666,19 +30878,39 @@
   ]
  },
  {
-  "key": "que met-elle sur la tête|?",
-  "text": "Que met-elle sur la tête ?",
-  "say": "Que met-elle sur la tête ?",
+  "key": "que met la volcanologue à ses pieds|?",
+  "text": "Que met la volcanologue à ses pieds ?",
+  "say": "Que met la volcanologue à ses pieds ?",
   "pack": "decouvertes",
-  "words": 5,
+  "words": 7,
   "fams": [
    "volcan:consigne"
   ]
  },
  {
-  "key": "que met-elle sur le visage|?",
-  "text": "Que met-elle sur le visage ?",
-  "say": "Que met-elle sur le visage ?",
+  "key": "que met octave sur sa tête|?",
+  "text": "Que met Octave sur sa tête ?",
+  "say": "Que met Octave sur sa tête ?",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "que met octave sur son visage|?",
+  "text": "Que met Octave sur son visage ?",
+  "say": "Que met Octave sur son visage ?",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "que met-elle à ses mains|?",
+  "text": "Que met-elle à ses mains ?",
+  "say": "Que met-elle à ses mains ?",
   "pack": "decouvertes",
   "words": 5,
   "fams": [
@@ -29727,9 +30959,9 @@
   ]
  },
  {
-  "key": "quel habit la protège de la chaleur|?",
-  "text": "Quel habit la protège de la chaleur ?",
-  "say": "Quel habit la protège de la chaleur ?",
+  "key": "quel habit le protège de la chaleur|?",
+  "text": "Quel habit le protège de la chaleur ?",
+  "say": "Quel habit le protège de la chaleur ?",
   "pack": "decouvertes",
   "words": 7,
   "fams": [
@@ -29859,13 +31091,13 @@
   ]
  },
  {
-  "key": "regarde il a coupé un volcan en deux comme une pomme pour voir ce qu'il y a dedans|.",
-  "text": "Regarde : il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
-  "say": "Regarde : il a coupé un volcan en deux, comme une pomme, pour voir ce qu'il y a dedans.",
+  "key": "regarde ce volcan coupé il est fait de couches comme un gâteau|.",
+  "text": "Regarde ce volcan coupé : il est fait de couches, comme un gâteau.",
+  "say": "Regarde ce volcan coupé : il est fait de couches, comme un gâteau.",
   "pack": "decouvertes",
-  "words": 18,
+  "words": 12,
   "fams": [
-   "volcan:intro"
+   "volcan:consigne"
   ]
  },
  {
@@ -29936,6 +31168,16 @@
   "words": 3,
   "fams": [
    "dechets:option"
+  ]
+ },
+ {
+  "key": "sans rien elle se brûlerait les doigts|.",
+  "text": "Sans rien, elle se brûlerait les doigts !",
+  "say": "Sans rien, elle se brûlerait les doigts !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -30040,6 +31282,16 @@
   ]
  },
  {
+  "key": "suis les petits points avec le soleil|.",
+  "text": "Suis les petits points, avec le soleil.",
+  "say": "Suis les petits points, avec le soleil.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "suivons-le|.",
   "text": "Suivons-le !",
   "say": "Suivons-le !",
@@ -30108,6 +31360,16 @@
   "words": 1,
   "fams": [
    "flotte:erreur"
+  ]
+ },
+ {
+  "key": "surtout pas pieds nus le sol est brûlant|.",
+  "text": "Surtout pas pieds nus : le sol est brûlant !",
+  "say": "Surtout pas pieds nus : le sol est brûlant !",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -30202,6 +31464,16 @@
   ]
  },
  {
+  "key": "touche le drapeau de la russie|.",
+  "text": "Touche le drapeau de la Russie.",
+  "say": "Touche le drapeau de la Russie.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "touche le drapeau des états-unis|.",
   "text": "Touche le drapeau des États-Unis.",
   "say": "Touche le drapeau des États-Unis.",
@@ -30232,6 +31504,26 @@
   ]
  },
  {
+  "key": "touche le drapeau du japon|.",
+  "text": "Touche le drapeau du Japon.",
+  "say": "Touche le drapeau du Japon.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "touche le drapeau du pérou|.",
+  "text": "Touche le drapeau du Pérou.",
+  "say": "Touche le drapeau du Pérou.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "touche le nuage de cendres|.",
   "text": "Touche le nuage de cendres.",
   "say": "Touche le nuage de cendres.",
@@ -30239,6 +31531,16 @@
   "words": 5,
   "fams": [
    "volcan:consigne"
+  ]
+ },
+ {
+  "key": "touche le soleil et fais-le glisser dans le ciel jusqu'à l'autre côté|.",
+  "text": "Touche le soleil, et fais-le glisser dans le ciel, jusqu'à l'autre côté.",
+  "say": "Touche le soleil, et fais-le glisser dans le ciel, jusqu'à l'autre côté.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -30580,6 +31882,16 @@
   ]
  },
  {
+  "key": "une cuillère c'est pour la soupe|.",
+  "text": "Une cuillère, c'est pour la soupe !",
+  "say": "Une cuillère, c'est pour la soupe !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "une douche rapide utilise bien moins d'eau qu'un grand bain|.",
   "text": "Une douche rapide utilise bien moins d'eau qu'un grand bain.",
   "say": "Une douche rapide utilise bien moins d'eau qu'un grand bain.",
@@ -30618,6 +31930,16 @@
   "words": 14,
   "fams": [
    "goutte:indice"
+  ]
+ },
+ {
+  "key": "une plume est bien trop douce|.",
+  "text": "Une plume est bien trop douce !",
+  "say": "Une plume est bien trop douce !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -30733,6 +32055,16 @@
   ]
  },
  {
+  "key": "voici la montagne pelée un volcan de la martinique une île au soleil|.",
+  "text": "Voici la montagne Pelée, un volcan de la Martinique, une île au soleil.",
+  "say": "Voici la montagne Pelée, un volcan de la Martinique, une île au soleil.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "voici le camion poubelle et les éboueurs|.",
   "text": "Voici le camion poubelle, et les éboueurs !",
   "say": "Voici le camion poubelle, et les éboueurs !",
@@ -30740,6 +32072,16 @@
   "words": 7,
   "fams": [
    "dechets:intro"
+  ]
+ },
+ {
+  "key": "voici le misti un grand volcan au chapeau de neige au pérou|.",
+  "text": "Voici le Misti, un grand volcan au chapeau de neige, au Pérou.",
+  "say": "Voici le Misti, un grand volcan au chapeau de neige, au Pérou.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -30783,11 +32125,31 @@
   ]
  },
  {
+  "key": "voici le sakurajima un volcan du japon qui fume presque tous les jours|.",
+  "text": "Voici le Sakurajima, un volcan du Japon qui fume presque tous les jours.",
+  "say": "Voici le Sakurajima, un volcan du Japon qui fume presque tous les jours.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "voici le stromboli une petite île volcan qui lance des étincelles toutes les quelques minutes|.",
   "text": "Voici le Stromboli, une petite île volcan qui lance des étincelles toutes les quelques minutes.",
   "say": "Voici le Stromboli, une petite île volcan qui lance des étincelles toutes les quelques minutes.",
   "pack": "decouvertes",
   "words": 15,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "voici le vésuve un volcan près de la ville de naples au bord de la mer|.",
+  "text": "Voici le Vésuve, un volcan près de la ville de Naples, au bord de la mer.",
+  "say": "Voici le Vésuve, un volcan près de la ville de Naples, au bord de la mer.",
+  "pack": "decouvertes",
+  "words": 16,
   "fams": [
    "volcan:consigne"
   ]

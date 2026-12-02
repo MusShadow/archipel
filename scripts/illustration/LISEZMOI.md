@@ -10,7 +10,7 @@ La direction artistique (lumière, matières, couleurs, mouvement) est décrite 
 |---|---|
 | `moteur.py` | Le moteur : formes souples (splines, fusions), lumière d'en haut à gauche, volume, finition « album » (deux tons, trait coloré, texture gouache), ombres posées. |
 | `personnages.py` | Plume (cinq poses, pièces pour l'animer), Basile, la grenouille ; yeux, bouches, sourcils, les cinq expressions communes, les quatre émotions du théâtre (triste, colère, peur, déçu) et l'expression calme. |
-| `hotes.py` | Mona, Rico et Bip, Octave, Kiki, Pico. |
+| `hotes.py` | Mona, Rico et Bip, Octave, Kiki, Pico. Depuis le lot D, Octave peut aussi porter sa tenue de volcanologue (combinaison argentée, casque à visière dorée, masque à gaz). |
 | `decors.py` | Ciel, mer, île, chemin, végétation, et les lieux de l'île des Nombres (marché, étang, goûter). |
 | `creatures.py` | Animaux et effets du décor vivant (dauphin, baleine, oiseaux, fumée…). |
 | `vivant.py` | Livraison 4 : le décor vivant des îles. Les petits sujets que l'appli anime (étincelle, bouffée de fumée, papillons, et ceux des surprises : dauphin, gerbe, baleine, souffle, oiseaux, poisson, cœur, voilier, arc-en-ciel, ballon de Rico), les reflets de la mer, et le choix des places (sur la mer libre ou l'herbe libre, loin des lieux, des étiquettes et de Plume, visibles en portrait). |
@@ -29,6 +29,9 @@ La direction artistique (lumière, matières, couleurs, mouvement) est décrite 
 | `fabriquer.py` | Fabrique les personnages, les îles et les éléments isolés (une image chacun, avec ses points repères : roues, chapeau, centre d'une île…) ; écrit `catalogue.json` et `src/illustrations.ts`. |
 | `imagier.py` | Fabrique l'imagier : une image album pour chaque emoji de l'appli (dont, depuis la livraison 4 bis, le vocabulaire des histoires sur mesure, `IMAGES_HISTOIRES` dans `src/stories.ts`) ; écrit `src/imagier.ts`. |
 | `pictos.py`, `pictos_source.ts` | Livraison 4 bis : les dessins au trait de l'appli repeints dans la finition album. `pictos_source.ts` lit les dessins tels que l'appli les écrit (goutte, déchets, grand tri, volcan, tipi, domino et midi des syllabes, rue du camion, carte du monde) ; Chrome les lit sans lissage (une couleur-repère par forme, le trait d'encre à part, les formes translucides avec ce qui les cache) ; chaque forme est peinte par le moteur (volume selon sa taille, prolongée sous ce qui la recouvre, continuée au-delà du bord de l'image) ; le contour d'encre d'une forme prend sa couleur foncée, au moins 3,3:1 contre le papier des cartes ; un trait d'encre sans forme (flèche, fêlure, symbole) reste une encre foncée, au moins 4,5:1 ; un trait d'encre épais sans forme (bras, châssis) se peint comme une forme ; les formes translucides deviennent des glacis. Un dessin ne doit pas toucher le bord de son cadre (l'atelier le refuse) ; celui qui en dépasse (une fumée) a une toile plus haute (`DEBORDE` dans `pictos_source.ts`). Le contenu ne change pas, seule la matière. |
+| `figurines.py` | Retours de l'essai, lot C : les figurines du théâtre de Pico, chaque personnage en entier, l'émotion dans tout le corps (pose des bras, visage plus marqué) et les signes des albums (étoiles, nuage de pluie, fumée, gouttes, point d'exclamation). Lot D : les mêmes sans les signes (`<nom>-<émotion>-nu`, seules les larmes restent), pour les quatre personnages de face qui ont des bras (Pico, Basile, Rico, Octave). Écrit `figurines-ecarts.json`. |
+| `volcan_vivant.py` | Lot D : le volcan d'Octave en coupe vivante. Un fond opaque et des calques du même cadre (280 × 160 dans le repère de l'appli, dessinés trois fois plus grands) que l'appli pose et anime : la lave du cratère, les coulées chaudes et les mêmes refroidies, la nouvelle terre dans la mer, les plantes, le nuage de cendres, la fontaine de lave ; trois petits sujets (bombe, fumée, vapeur) ; Octave en combinaison dans ses poses, et Octave qui s'habille. La cheminée, la poche de magma et les coulées sont aux mêmes places que dans `src/activities/volcan_scene.ts`. |
+| `marionnettes.py` | Lot D : les pièces des marionnettes peintes, que l'appli fait bouger (`src/design/marionnette.ts`) au lieu de vidéos : Octave qui enfile sa combinaison, Basile qui revient du marché, le camion poubelle (caisse, roue, lève-conteneur) dans le repère de la rue. Les points utiles (axe du lève-conteneur, roues, pieds…) sont au catalogue (`infos`). |
 
 ## Lancer
 
@@ -47,10 +50,18 @@ mais quelques octets peuvent changer.
 
 ```sh
 python3 scripts/illustration/fabriquer.py              # personnages et îles (environ 1 minute)
-python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, vivant, pictos
+python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, vivant, pictos, figurines, volcan_vivant, marionnettes
 python3 scripts/illustration/imagier.py                # imagier (environ 2 minutes)
 bun run build                                          # puis construire l'appli
 ```
+
+Pour ne refaire que quelques images d'un module, `ATELIER_SEULS` donne des débuts de noms, séparés par des virgules :
+
+```sh
+ATELIER_SEULS=volcan/,figurines/pico python3 scripts/illustration/fabriquer.py pictos figurines
+```
+
+Les autres images gardent leur fichier et leur place au catalogue (utile pour `pictos`, plus de dix minutes en entier). Une image retirée d'un module ne part pas dans ce cas : relancer le module entier, ou la retirer à la main du catalogue et du disque.
 
 `imagier.py` clone au premier lancement le dépôt de Fluent Emoji (sans les images 3D) dans `~/.cache/archipel/fluentui-emoji`, à la version notée dans le script ; un autre dossier se donne en argument ou par `IMAGIER_SOURCE`.
 
@@ -60,6 +71,9 @@ bun run build                                          # puis construire l'appli
 - `public/illustrations/iles/<île>/` : le décor de base (opaque), un remplissage pour chaque emplacement libre, un lieu par activité, les calques du décor vivant (`anime-*.webp`).
 - `public/illustrations/activites/` et `public/illustrations/vivant/` : les objets des jeux et les petits sujets du décor vivant.
 - `public/illustrations/goutte/`, `dechets/`, `tri/`, `volcan/`, `mots/`, `monde/` : les dessins au trait repeints (livraison 4 bis), rendus à l'échelle 3 (la rue à 5), notée `rendu` au catalogue.
+- `public/illustrations/figurines/` : les figurines du théâtre (lot C), et sans signes (`-nu`, lot D).
+- `public/illustrations/volcan-vivant/` : la coupe vivante du volcan (lot D) ; ses boîtes sont dans le cadre de 840 × 480, trois fois le repère de l'appli (`infos.echelle`).
+- `public/illustrations/marionnettes/` : les pièces des marionnettes (lot D) ; le camion est rendu à l'échelle 5, comme la rue.
 - `public/imagier/` : une image par emoji, 320 × 320, et la licence de la base.
 - `src/illustrations.ts` et `src/imagier.ts` : les catalogues pour l'appli (fichiers générés, à ne pas modifier à la main).
 
@@ -90,6 +104,8 @@ Au-delà de six lieux, l'île passe en quartiers : un deuxième écran, avec ses
 - Polices utilisées pour les chiffres des dessins : Baloo 2 (SIL OFL, `public/polices/`).
 
 **Visages du théâtre.** `python3 scripts/illustration/fabriquer.py visages` écrit aussi `visages-ecarts.json` : pour chaque personnage, la part du médaillon (à 140 px) qui change d'une émotion à l'autre, et la taille des images mesurées. `tests/livraison3.test.ts` vérifie que ces mesures sont celles des images publiées et qu'elles atteignent 5 % pour chaque paire qu'un exercice du théâtre peut montrer.
+
+**Figurines du théâtre.** `fabriquer.py figurines` écrit `figurines-ecarts.json` : la même mesure sur les cartes des figurines (110 × 135), pour chaque paire d'émotions d'un personnage, avec et sans les signes (`ecarts`, `sansSignes`), et sur les figurines publiées du niveau sans signes (`nues`). `tests/retours-essai-c.test.ts` et `tests/retours-essai-d.test.ts` vérifient ces mesures et la taille des images publiées.
 
 ## Le décor vivant d'une île (livraison 4)
 

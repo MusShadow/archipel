@@ -4,7 +4,8 @@
 // 1. Le bac jaune et le reste. 2. Le verre. 3. Les restes de cuisine. 4. Les papiers. 5. Les pièges. 6. Le grand tri.
 // Chaque phrase dite est écrite ici ; voiceLines() les donne toutes, pour la voix naturelle.
 import { app } from "../app";
-import { calque, image } from "../design/dessins";
+import { calque, image, srcDe } from "../design/dessins";
+import { etincelles, lancer, scene, type Geste } from "../design/marionnette";
 import { optionText, type ActivityModule, type Ctx, type Item, type View } from "../host";
 import { defaultTri, type TriSettings } from "../services";
 import { h, medallion } from "../ui";
@@ -115,7 +116,7 @@ interface Lvl { chap: string; cats: Cat[]; n: number; need: Cat[]; traps: number
 const ALL: Cat[] = ["emballages", "papiers", "verre", "cuisine", "reste"];
 const LEVELS: Lvl[] = [
   { chap: EMBALLAGES, cats: ["emballages", "reste"], n: 3, need: ["emballages", "reste"], traps: 0, d: -0.4,
-    prompt: "Basile revient du marché. Aide-le à trier ses déchets : glisse chacun dans la bonne poubelle !" },
+    prompt: "Aide Basile à trier ses déchets : glisse chacun dans la bonne poubelle !" },
   { chap: VERRE, cats: ["emballages", "verre", "reste"], n: 3, need: ["verre"], traps: 0, d: -0.1,
     prompt: "Il y a aussi du verre ! Glisse chaque déchet dans la bonne poubelle." },
   { chap: CUISINE, cats: ["emballages", "verre", "cuisine", "reste"], n: 4, need: ["cuisine", "cuisine"], traps: 0, d: 0.2,
@@ -147,6 +148,65 @@ export function introText(chap: string, t: TriSettings): string {
   }
 }
 const introShown = new WeakMap<Ctx, Set<string>>();
+const debut = new WeakSet<Ctx>();
+// Lot D (retours de l'essai) : au début de chaque partie, on voit Basile revenir du marché, son panier plein
+// d'emballages (une marionnette peinte : scripts/illustration/marionnettes.py) ; Octave lui montre les poubelles.
+export const RETOUR = "Basile revient du marché, avec plein de déchets à trier !";
+export const RETOUR_COURT = "Basile revient du marché.";
+/** Ce que dit Plume au début de la partie : le chapitre s'il est nouveau, sinon le retour du marché. */
+export const introPremiere = (chap: string, t: TriSettings, nouveau: boolean) =>
+  !nouveau ? RETOUR : chap === EMBALLAGES ? introText(chap, t) : `${RETOUR_COURT} ${introText(chap, t)}`;
+const MARCHE: [number, number] = [480, 210];
+const binImages = (b: Bin): [string, string] => b.look === "composteur" ? ["activites/composteur", "activites/composteur-couvercle"]
+  : [`activites/poubelle-${b.look.teinte}-${b.look.symbol}`, `activites/couvercle-${b.look.teinte}`];
+function marionnetteBasile(bins: Bin[]): HTMLElement {
+  const infos = image("marionnettes/basile-marche")?.infos ?? {};
+  const n = (k: string, d: number) => Number(infos[k] ?? d);
+  const sol = n("sol", 196), bx = n("basileX", 96);
+  // les poubelles, entre Basile et Octave : leurs calques (corps et couvercle), à leur taille, posées au sol
+  const liste = bins.slice(0, 3);
+  // trois poubelles : un peu plus petites et plus écartées (elles ne se chevauchent pas, entre le panier et Octave)
+  const trois = liste.length >= 3;
+  const x0 = n("bacsX0", 236) - (trois ? 20 : 0), x1 = n("bacsX1", 304) + (trois ? 10 : 0);
+  const taille = n("bacTaille", 64) * (trois ? 0.75 : 1);
+  const bacs = liste.map((b, i) => {
+    const cx = liste.length === 1 ? (x0 + x1) / 2 : x0 + ((x1 - x0) * i) / (liste.length - 1);
+    return binImages(b).map((nom) => {
+      const im = image(nom);
+      if (!im) return "";
+      const [W, H] = im.cadre ?? [120, 120], k = taille / W, [ix, iy, il, ih] = im.boite;
+      return `<image href="${srcDe(im)}" x="${(cx - taille / 2 + ix * k).toFixed(1)}" y="${(sol - H * k + iy * k).toFixed(1)}" width="${(il * k).toFixed(1)}" height="${(ih * k).toFixed(1)}" preserveAspectRatio="none"/>`;
+    }).join("");
+  }).join("");
+  const pieds: [number, number] = [bx, sol];
+  const sc = scene(MARCHE, [
+    { nom: "bacs", svg: bacs },
+    { nom: "octave", image: "marionnettes/basile-octave", pivot: [n("octaveX", 408), sol] },
+    { nom: "basile", image: "marionnettes/basile-marche", pivot: pieds, etat: { x: -190 } },
+    { nom: "panier", image: "marionnettes/basile-panier-porte", pivot: pieds, etat: { x: -190 } },
+    { nom: "salut", image: "marionnettes/basile-salut", pivot: pieds, etat: { o: 0 } },
+    // le panier posé par terre, devant la queue de Basile
+    { nom: "pose", image: "marionnettes/basile-panier-pose", pivot: [n("panierPoseX", 160), sol], etat: { o: 0 } },
+  ], { cls: "tintro-svg", label: "Basile revient du marché, son panier plein d'emballages" });
+  const marche = { r: 4, y: 4, periode: 520 };
+  const gestes: Geste[] = [
+    // Basile arrive en se dandinant, son panier devant lui
+    { p: "basile", de: 0, a: 2100, vers: { x: 0 }, courbe: "sortie", vague: marche },
+    { p: "panier", de: 0, a: 2100, vers: { x: 0 }, courbe: "sortie", vague: marche },
+    // il pose son panier par terre…
+    { p: "panier", de: 2150, a: 2400, vers: { o: 0 } }, { p: "pose", de: 2150, a: 2400, vers: { o: 1 } },
+    { p: "pose", de: 2150, a: 2300, vers: { y: -8 } }, { p: "pose", de: 2300, a: 2600, vers: { y: 0 }, courbe: "chute" },
+    // … et salue ; Octave lui montre les poubelles
+    { p: "salut", de: 2150, a: 2400, vers: { o: 1 } }, { p: "basile", de: 2400, a: 2401, vers: { o: 0 } },
+    { p: "salut", de: 2450, a: 2650, vers: { y: -10 }, courbe: "sortie" }, { p: "salut", de: 2650, a: 3000, vers: { y: 0 }, courbe: "chute" },
+    { p: "octave", de: 2700, a: 2900, vers: { y: -6 }, courbe: "sortie" }, { p: "octave", de: 2900, a: 3200, vers: { y: 0 }, courbe: "chute" },
+    ...etincelles(sc, (x0 + x1) / 2, sol - taille - 8, 2800, 26, 4),
+  ];
+  const el = h("div", { class: "tintro-scene", "data-sans-hote": "" }); // Octave est dans la scène : l'hôte s'efface
+  el.appendChild(sc.el);
+  lancer(sc, gestes); // une fois la scène posée sur l'écran (tout de suite avec « Réduire les animations »)
+  return el;
+}
 
 // vus : quand chaque déchet a été montré pour la dernière fois (ctx.objets, gardé d'une séance à l'autre). On tire
 // parmi le tiers des déchets possibles que l'enfant n'a pas vus depuis le plus longtemps : chacun revient le moins
@@ -224,14 +284,23 @@ export const tri: ActivityModule<TriItem> = {
   intro(item, ctx) {
     const seen = introShown.get(ctx) ?? new Set<string>();
     introShown.set(ctx, seen);
-    if (seen.has(item.chap) || (ctx.profile.skills[item.chap]?.n ?? 0) >= 6) return null;
-    seen.add(item.chap);
-    const bins = binsFor(triSettings());
+    const nouveau = !seen.has(item.chap) && (ctx.profile.skills[item.chap]?.n ?? 0) < 6;
+    if (nouveau) seen.add(item.chap);
+    const premiere = !debut.has(ctx);
+    debut.add(ctx);
+    if (!premiere && !nouveau) return null;
+    const t = triSettings(), bins = binsFor(t);
     const show: Record<string, Cat[]> = { [EMBALLAGES]: ["emballages", "reste"], [VERRE]: ["verre"], [CUISINE]: ["cuisine"], [PAPIERS]: ["papiers"], [PIEGES]: ["emballages", "verre"], [EXPERT]: ["emballages", "verre", "cuisine", "reste"] };
+    const montrees = [...new Set((show[item.chap] ?? []).map((c) => binOf(bins, c)))];
+    // au début de la partie : Basile revient du marché (et les poubelles du chapitre, s'il est nouveau)
+    if (premiere) {
+      const el = h("div", { class: "panel wpanel wintro tintro" }, marionnetteBasile(nouveau ? montrees : [binOf(bins, "emballages"), binOf(bins, "reste")]));
+      return { text: introPremiere(item.chap, t, nouveau), el };
+    }
     const el = h("div", { class: "panel wpanel wintro" },
       h("span", { class: "wwho", html: medallion("octave") }), h("span", { class: "wwho", html: medallion("basile") }),
-      ...[...new Set((show[item.chap] ?? []).map((c) => binOf(bins, c)))].map((b) => h("span", { class: "tbinart small", html: binArt(b) })));
-    return { text: introText(item.chap, triSettings()), el };
+      ...montrees.map((b) => h("span", { class: "tbinart small", html: binArt(b) })));
+    return { text: introText(item.chap, t), el };
   },
 
   render(item, view) { renderTri(item, view); },
@@ -280,7 +349,10 @@ export function voiceLines(): { fam: string; text: string }[] {
   for (const papiers of ["jaune", "bleu"] as const) for (const cuisine of ["marron", "compost"] as const) for (const couleurs of ["nationales", "paris"] as const) {
     const s: TriSettings = { papiers, cuisine, couleurs };
     const bins = binsFor(s);
-    for (const chap of [EMBALLAGES, VERRE, CUISINE, PAPIERS, PIEGES, EXPERT]) add("intro", introText(chap, s));
+    for (const chap of [EMBALLAGES, VERRE, CUISINE, PAPIERS, PIEGES, EXPERT]) {
+      add("intro", introText(chap, s));
+      for (const nouveau of [true, false]) add("intro", introPremiere(chap, s, nouveau)); // lot D : le début de la partie
+    }
     for (const b of bins) { add("rendu", b.purpose); add("option", optionText(b.label)); }
     for (const t of THINGS) {
       add("indice", goesTo(t, binOf(bins, t.cat)));

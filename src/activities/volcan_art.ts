@@ -1,7 +1,7 @@
-// Dessins du « volcan d'Octave » : le volcan coupé en deux (touchable), les étapes de l'éruption, volcans rouges et
-// gris, endormis ou réveillés, la lave, le matériel des volcanologues, des volcans du monde, les gommettes.
-// Même style que la goutte : trait encre, couleurs douces, carré de 100 × 100 (le volcan coupé : 200 × 160).
-import { image, picto, pictoSVG, srcDe } from "../design/dessins";
+// Dessins du « volcan d'Octave » : les étapes de l'éruption, volcans rouges et gris, endormis ou réveillés, la lave, le
+// matériel des volcanologues, des volcans du monde, les gommettes. Même style que la goutte : trait encre, couleurs
+// douces, carré de 100 × 100. Le volcan coupé en deux, lui, est la coupe vivante (volcan_scene.ts).
+import { image, picto, pictoSVG } from "../design/dessins";
 const INK = "#273043";
 const K = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
 const K2 = `stroke="${INK}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"`;
@@ -60,57 +60,12 @@ function volcano(o: V = {}): string {
   return s;
 }
 
-// ---------- Le volcan coupé en deux (200 × 160), parties touchables ----------
-// Chaque partie est un groupe data-t avec une zone de toucher généreuse (class « hit »), pour de petits doigts.
-// Livraison 4 : le volcan est dessiné (atelier : scripts/illustration/jeux_decouvertes.py), dans le même repère, trois
-// fois plus grand : la terre en couches, la poche de magma, la cheminée vide et le cratère forment le fond ; la lave du
-// cratère, la coulée, le nuage de cendres et le jet de l'éruption sont posés par-dessus. Le magma qui monte dans la
-// cheminée reste tracé ici (son niveau suit le doigt).
+// ---------- Le volcan coupé en deux ----------
+// Lot D (retours de l'essai) : la coupe vivante remplace le volcan coupé de la livraison 4 (src/activities/volcan_scene.ts,
+// peinte par scripts/illustration/volcan_vivant.py). Ses cinq parties touchables :
 export const COUPE_PARTS = ["chambre", "cheminee", "cratere", "coulee", "cendres"] as const;
 export type CoupePart = (typeof COUPE_PARTS)[number];
-export const CHIMNEY = { x: 100, top: 42, bottom: 126, w: 13 };
-export const FLOW_PATH = "M113 41 C122 48 132 58 142 69 C152 80 162 92 171 103";
-const FLOW_HIT = "M127 54 C135 62 144 71 152 80 C159 88 165 95 170 101";
-/** Une image de l'atelier à sa place dans le repère du volcan coupé (sa boîte, divisée par l'échelle du dessin).
- *  Elle ne prend jamais le doigt (une image SVG se touche sur tout son rectangle, même transparent) : seules les zones
- *  « hit » répondent, comme avant. */
-export function imageCoupe(nom: string, cls = "", extra = ""): string {
-  const im = image(`activites/volcan-${nom}`);
-  if (!im) return "";
-  const k = Number(image("activites/volcan-coupe")?.infos?.echelle ?? 3);
-  const [x, y, l, ht] = im.boite.map((v) => (v / k).toFixed(2));
-  return `<image${cls ? ` class="${cls}"` : ""} href="${srcDe(im)}" x="${x}" y="${y}" width="${l}" height="${ht}" preserveAspectRatio="none" pointer-events="none"${extra}/>`;
-}
-// Le magma de la cheminée : rouge sur les bords, jaune au cœur.
-const MAGMA_DEFS = `<defs><linearGradient id="vmagma-grad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${LAVA_D}"/>`
-  + `<stop offset=".42" stop-color="${LAVA}"/><stop offset=".5" stop-color="${LAVA_L}"/><stop offset=".58" stop-color="${LAVA}"/><stop offset="1" stop-color="${LAVA_D}"/></linearGradient></defs>`;
-export function coupeSVG(o: { flow?: boolean; cloud?: boolean; level?: number; tappable?: boolean } = {}): string {
-  const flow = o.flow ?? true, cloud = o.cloud ?? true, level = o.level ?? 1;
-  const g = (id: CoupePart, inner: string, hit: string) =>
-    o.tappable === false ? inner : `<g data-t="${id}" class="vpart" role="button" aria-label="${PART_LABEL[id]}">${inner}${hit}</g>`;
-  const top = CHIMNEY.bottom - level * (CHIMNEY.bottom - CHIMNEY.top);
-  let s = MAGMA_DEFS + imageCoupe("coupe");
-  // La poche de magma (dessinée dans le fond).
-  s += g("chambre", "", `<rect class="hit" x="54" y="122" width="92" height="34" rx="14" fill="none" pointer-events="all"/>`);
-  // Le magma qui monte dans la cheminée (niveau 0 à 1).
-  const x0 = CHIMNEY.x - CHIMNEY.w / 2;
-  s += g("cheminee", `<rect class="vmagma" x="${x0 + 1.4}" y="${top.toFixed(1)}" width="${CHIMNEY.w - 2.8}" height="${(CHIMNEY.bottom - top).toFixed(1)}" fill="url(#vmagma-grad)"/>`
-    + `<rect class="vmagma-l" x="${x0 + 5.6}" y="${top.toFixed(1)}" width="1.8" height="${(CHIMNEY.bottom - top).toFixed(1)}" fill="#FFE07A" opacity=".55"/>`,
-    `<rect class="hit" x="${CHIMNEY.x - 15}" y="52" width="30" height="${CHIMNEY.bottom - 54}" fill="none" pointer-events="all"/>`);
-  // Le cratère : la lave y brille quand le magma est arrivé en haut.
-  s += g("cratere", imageCoupe("cratere-lave", "vcratere-lave", level >= 1 ? "" : ` style="opacity:0"`),
-    `<rect class="hit" x="80" y="29" width="40" height="26" rx="8" fill="none" pointer-events="all"/>`); // 78 px de haut sur l'iPad
-  // La lave qui coule sur la pente.
-  if (flow) s += g("coulee", imageCoupe("coulee"),
-    `<path class="hit" d="${FLOW_HIT}" fill="none" stroke="#000" stroke-opacity="0" stroke-width="30" stroke-linecap="round" pointer-events="stroke"/>`);
-  // Le nuage de cendres.
-  if (cloud) s += g("cendres", `<g class="vcloud">${imageCoupe("nuage")}</g>`,
-    `<rect class="hit" x="58" y="0" width="84" height="29" rx="10" fill="none" pointer-events="all"/>`);
-  return `<svg viewBox="0 0 200 160" aria-label="Un volcan coupé en deux" style="display:block;width:100%;height:100%;overflow:visible">${s}</svg>`;
-}
-export const PART_LABEL: Record<CoupePart, string> = {
-  chambre: "La poche de magma", cheminee: "La cheminée", cratere: "Le cratère", coulee: "La lave", cendres: "Le nuage de cendres",
-};
+export { PART_LABEL } from "./volcan_scene";
 
 // ---------- Dessins 100 × 100 ----------
 const basin = (inner: string) => `<path d="M10 40 H90 L84 88 Q83 92 79 92 H21 Q17 92 16 88 Z" fill="#EAF6FB" ${K}/><path d="M12.6 50 H87.4 L84 86 Q83.5 89 80 89 H20 Q16.5 89 16 86 Z" fill="${WATER}"/>${waves(56, 14, 6, 12)}${inner}`;
@@ -226,6 +181,24 @@ export const VART: Record<string, string> = {
   andes: `<path d="M2 90 H98" ${K}/><path d="M0 90 L16 52 L28 66 L44 30 L56 54 L66 40 L82 62 L92 50 L100 64 V90 Z" fill="#9C8F84" ${K}/>`
     + `<path d="M38 44 L44 30 L50 42 Q47 40 44 43 Q41 40 38 44 Z M12 62 L16 52 L20 60 Z M62 46 L66 40 L70 46 Z" fill="#fff" ${K2}/>` + puff(44, 22, 4.4) + puff(48, 13, 4) + puff(44, 5, 3),
   cameroun: volcano({ fill: "#8E7A5E", glow: true, smoke: true }) + tree(18, 90, 1.1) + tree(28, 90, 0.9) + tree(74, 90, 0.9) + tree(84, 90, 1.1),
+  // Lot D : de nouvelles questions. Les couches du volcan (une nouvelle couche de lave refroidie, toute noire, par-dessus).
+  couches: `<path d="M2 90 H98" ${K}/><path d="M10 90 L40 36 Q50 31 60 36 L90 90 Z" fill="${ROCK}" ${K}/>`
+    + `<path d="M20 90 L50 44 L80 90 Z" fill="#BF9468" ${K2}/><path d="M30 90 L50 56 L70 90 Z" fill="#9A6E4D" ${K2}/><path d="M40 90 L50 70 L60 90 Z" fill="#C49A6C" ${K2}/>`
+    + `<path d="M10 90 L40 36 Q50 31 60 36 L90 90 H83 L56 42 Q50 38.5 44 42 L17 90 Z" fill="${BASALT}" ${K2}/>`
+    + `<path d="M42 37 Q50 33.5 58 37" fill="none" stroke="#7D8597" stroke-width="2.4" stroke-linecap="round"/>`,
+  // Les bottes des volcanologues : des semelles épaisses, qui ne fondent pas.
+  bottes: [[14, 0], [44, 6]].map(([dx, dy]) => `<g transform="translate(${dx} ${dy})">`
+    + `<path d="M6 18 H26 V58 Q26 62 30 63 L40 66 Q46 68 46 74 V78 H6 Z" fill="#C3C9D3" ${K}/>`
+    + `<path d="M6 30 H26 M6 44 H26" stroke="#8F99A8" stroke-width="2.4"/><path d="M4 78 H48 V84 Q48 87 45 87 H7 Q4 87 4 84 Z" fill="#5B6475" ${K2}/>`
+    + `<path d="M10 22 V40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/></g>`).join(""),
+  // Volcans du monde (lot D).
+  pelee: volcano({ fill: "#7FB86B", trees: true, sea: true }) + `<g transform="translate(14 72)"><path d="M0 12 C0 4 1 -4 3 -10" fill="none" stroke="#8D6E4C" stroke-width="2.6" stroke-linecap="round"/><path d="M3 -10 C-4 -14 -9 -10 -10 -6 M3 -10 C10 -14 14 -10 14 -5 M3 -10 C2 -17 6 -20 10 -19" fill="none" stroke="${TREE}" stroke-width="3" stroke-linecap="round"/></g>`,
+  vesuve: `<path d="M0 78 H100 V100 H0 Z" fill="${SEA}"/>${waves(90, 4, 8, 12)}<path d="M4 80 L30 46 Q35 42 40 46 L46 40 Q52 34 58 40 L96 80 Z" fill="${ROCK}" ${K}/>`
+    + `<path d="M46 40 Q52 34 58 40 Q52 43 46 40 Z" fill="#6B4A30" ${K2}/><path d="M24 64 Q30 61 36 65 M62 62 Q70 59 76 63" fill="none" stroke="${ROCK_IN}" stroke-width="2.4" stroke-linecap="round"/>`
+    + house(56, 62, 0.6) + house(70, 64, 0.55, "#FFC145") + house(82, 66, 0.5),
+  sakurajima: volcano({ sea: true, smoke: true }) + `<path d="M8 86 H28 L25 91 H11 Z" fill="#fff" ${K2}/><path d="M17 86 V76 L24 84 Z" fill="${LAVA_L}" ${K2}/>`,
+  kamtchatka: volcano({ snow: true, smoke: true, fill: "#7C8DB5" }) + tree(12, 90, 1.1) + tree(22, 90, 0.9) + tree(80, 90, 0.9) + tree(90, 90, 1.1),
+  misti: volcano({ snow: true, fill: "#9C8F84" }) + house(2, 73.8, 0.6, "#FF7F50", "#FFFFFF") + house(17, 75.2, 0.55, "#FFC145", "#FFFFFF") + house(80, 75.2, 0.55, "#FF7F50", "#FFFFFF"),
   // Gommettes.
   sticker_volcan: volcano({ fountain: true, face: "eveil" }),
 };
