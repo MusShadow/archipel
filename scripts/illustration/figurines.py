@@ -19,7 +19,7 @@ from personnages import part, flat, INK
 CADRE = (220, 270)
 SOL = 256  # le sol, dans le cadre
 EMOTIONS = ["joie", "triste", "colere", "peur", "surprise", "decu"]
-EXPR = {"joie": "rieur", "triste": "triste", "colere": "colere", "peur": "peur", "surprise": "surpris", "decu": "decu"}
+EXPR = {"joie": "rieur", "triste": "triste", "colere": "colere", "peur": "peur", "surprise": "surpris", "decu": "decu", "neutre": "neutre"}
 # les traits qui portent l'émotion, grossis pour se lire sur un personnage entier (voir personnages.ACCENT)
 ACCENT = {"oeil": 1.16, "bouche": 1.32, "sourcil": 1.6}
 SAUT = {"joie": 12, "surprise": 8}  # petit saut (px du cadre) de ceux qui sont debout : l'ombre reste au sol, plus petite
@@ -39,9 +39,9 @@ PERSOS = {
                  tete=(222, 100), r=46, sommet=29, yeux=[(223, 97)], bouche=(250, 132), pieds=(214, 0), profil=True),
     "mona": dict(dessin=lambda R, x, y, s, e, emo: H.mona(R, x, y, s, expr=e, salut=emo in ("joie", "surprise", "peur"),
                                                          jet={"surprise": "haut", "triste": "petit", "decu": "petit", "colere": "aucun", "peur": "aucun"}.get(emo, "normal"),
-                                                         queue={"joie": 22, "surprise": 14, "colere": 8, "peur": -6, "triste": -24, "decu": -18}[emo]),
+                                                         queue={"joie": 22, "surprise": 14, "colere": 8, "peur": -6, "triste": -24, "decu": -18}.get(emo, 0)),
                  ancre=(150, 112), pos=(104, 170), s=0.7, tete=(226, 100), r=54, sommet=42, yeux=[(218, 96)], bouche=(254, 136), pieds=(0, 0), profil=True),
-    "plume": dict(dessin=lambda R, x, y, s, e, emo: P.plume(R, x, y, s, pose=emo, expr=e), ancre=(160, 150), pos=(104, 168), s=0.7,
+    "plume": dict(dessin=lambda R, x, y, s, e, emo: P.plume(R, x, y, s, pose=emo or "vol", expr=e), ancre=(160, 150), pos=(104, 168), s=0.7,
                   tete=(204, 108), r=40, sommet=70, yeux=[(213, 103)], bouche=(232, 116), pieds=(0, 0), profil=True),
 }
 
@@ -135,6 +135,7 @@ def figurine(R, nom, emo, avec_signes=True, avec_saut=True, larmes_seules=False)
     étoiles, gouttes, traits), mais les larmes restent : elles font partie du visage."""
     p = PERSOS[nom]
     (ax, ay), (x, y), s = p["ancre"], p["pos"], p["s"]
+    neutre = emo == "neutre"  # (lot F) les bras au repos : pas de pose d'émotion
     saut = SAUT.get(emo, 0) if avec_saut and p["pieds"][1] and not p.get("profil") else 0
     f = lambda px, py: (x + s * (px - ax), y - saut + s * (py - ay))  # repère local → cadre
     # l'ombre au sol (ceux qui flottent ont une ombre légère, plus bas)
@@ -146,7 +147,7 @@ def figurine(R, nom, emo, avec_signes=True, avec_saut=True, larmes_seules=False)
         D.ground_shadow(R, x + 8, SOL - 4, 60 * s, 8 * s, 0.14, dx=4, blur=6)
     P.ACCENT.update(ACCENT)
     try:
-        p["dessin"](R, x, y - saut, s, EXPR[emo], emo)
+        p["dessin"](R, x, y - saut, s, EXPR[emo], None if neutre else emo)
     finally:
         P.ACCENT.update({"oeil": 1.0, "bouche": 1.0, "sourcil": 1.0})
     tx, ty = f(*p["tete"])
@@ -218,6 +219,9 @@ EMOTIONS_NUES = ["joie", "triste", "colere", "peur", "surprise"]
 PERSOS_NUS = ["pico", "basile", "rico", "octave"]
 ELEMENTS.update({f"figurines/{nom}-{emo}-nu": dict(cadre=CADRE, dessin=(lambda R, nom=nom, emo=emo: figurine(R, nom, emo, avec_signes=False, avec_saut=False, larmes_seules=True)), qualite=88)
                  for nom in PERSOS_NUS for emo in EMOTIONS_NUES})
+# Lot F, le théâtre animé : chacun des sept, le visage neutre et les bras au repos, pendant que la scène se joue ; son
+# émotion (la figurine de l'émotion, même taille et même place) n'apparaît sur scène qu'après la réponse.
+ELEMENTS.update({f"figurines/{nom}-neutre": dict(cadre=CADRE, dessin=(lambda R, nom=nom: figurine(R, nom, "neutre")), qualite=88) for nom in PERSOS})
 
 
 # ---------------------------------------------------------------------------- lisibilité

@@ -20,12 +20,13 @@ import { VOLCAN_VIVANT_CSS } from "./activities/volcan_scene";
 import { GOUTTE_SCENE_CSS } from "./activities/goutte_scene";
 import { SCENES_CSS } from "./activities/scenes_communes";
 import { DECHETS_SCENE_CSS } from "./activities/dechets_scene";
+import { THEATRE_SCENE_CSS } from "./activities/theatre_scene";
 import { STYLES_L3 } from "./screens/styles3";
 import { STYLES_L4 } from "./screens/styles4";
 
 const style = document.createElement("style");
 // Système de design d'Archipel 2 (variables et composants album), puis les styles des écrans.
-style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS;
+style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS + THEATRE_SCENE_CSS;
 document.head.appendChild(style);
 
 app.root = document.getElementById("app")!;

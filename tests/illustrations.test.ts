@@ -35,7 +35,7 @@ test("chaque image du catalogue existe en WebP, rendue à l'échelle de sa boît
     if (im.ancre) for (const v of im.ancre) { expect(v).toBeGreaterThanOrEqual(0); expect(v).toBeLessThanOrEqual(1); }
     for (const pt of Object.values(im.points ?? {})) for (const v of pt) { expect(v).toBeGreaterThanOrEqual(0); expect(v).toBeLessThanOrEqual(1); }
   }
-});
+}, 30000); // un millier d'images à ouvrir : plus de 5 s quand les autres tests tournent en même temps
 
 test("aucune image orpheline dans public/illustrations (le service worker garderait tout)", () => {
   const catalogue = new Set(toutes().map((im) => im.fichier));

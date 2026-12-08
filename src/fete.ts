@@ -287,7 +287,8 @@ function confettis(c: Ctx, n: number) {
 
 // ---------- La fête ----------
 export interface Party { scene: Scene | "finale" | "message"; done: Promise<void>; end: () => void }
-export interface PartyOptions { name?: string | null; firstTry?: boolean; final?: boolean; quick?: boolean; hote?: string }
+// discrete : le message seul, sans rien qui passe devant le jeu (le théâtre animé montre alors l'émotion sur sa scène).
+export interface PartyOptions { name?: string | null; firstTry?: boolean; final?: boolean; quick?: boolean; hote?: string; discrete?: boolean }
 
 // La grande fête de fin d'activité : la guirlande descend, l'hôte de l'île et Plume montent en riant, sous le feu
 // d'artifice (Plume seule sur le Port, dont elle est l'hôtesse).
@@ -309,7 +310,7 @@ export function celebrate(host: HTMLElement, o: PartyOptions = {}): Party {
   const reduced = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const forced = T?.scene as Party["scene"] | undefined; // tests : imposer la prochaine scène
   if (forced) T.scene = undefined;
-  const scene: Party["scene"] = reduced ? "message" : forced ?? (o.final ? "finale" : nextScene(o.quick || instant ? ["ballons"] : []));
+  const scene: Party["scene"] = reduced ? "message" : forced ?? (o.final ? "finale" : o.discrete ? "message" : nextScene(o.quick || instant ? ["ballons"] : []));
   const layer = h("div", { class: "fete", "aria-hidden": "true", "data-scene": scene });
   host.appendChild(layer);
   // grande fête : l'hôte et Plume montent dans la scène ; ceux du cadre s'effacent pendant ce temps

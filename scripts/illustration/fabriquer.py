@@ -20,7 +20,7 @@ import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
 MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
-                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri"]
+                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene"]
 def tous_elements(quoi=None):
     out = {}
     for m in MODULES_ELEMENTS:
@@ -246,7 +246,7 @@ def nettoyer(cat, quoi):
     for d in cat["iles"].values():
         gardes |= {d["base"]["fichier"]} | {x["fichier"] for k in ("remplissages", "lieux", "animes") for x in d[k].values()}
     parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines",
-                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri"]
+                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri", "theatre"]
     for partie in parties:
         if not (SORTIE / partie).exists() or (partie == "personnages" and partie not in quoi) or (partie == "iles" and "iles" not in quoi and not ({q for q in quoi if q in I.DISPOSITIONS})):
             continue

@@ -165,6 +165,21 @@ Plume parle avec une voix naturelle enregistrée à l'avance (voix de synthèse 
   endormi ; toucher l'endroit marche aussi), et « Octave se trompe » (il montre une partie et dit un nom : a-t-il
   raison ? sinon, on lui montre la bonne). Au premier niveau, chaque question compte pour la partie du volcan dont elle
   parle : la lave (touchée, visée au thermomètre, ou avec un intrus dessus) ne revient pas dans la même partie de jeu.
+- **Le théâtre de Pico, animé** (`src/activities/theatre_scene.ts`) : chaque exercice du théâtre (sauf les visages, qui
+  sont la réponse) se joue sur une petite scène de théâtre au lieu de deux images. Le rideau s'ouvre, puis les
+  personnages jouent la situation pendant que Plume la raconte : la glace de Basile qui tombe, le gros chien qui aboie,
+  la tour de Rico qu'un pied fait tomber, le clown qui sort de la boîte, l'orage, le ballon arraché, le ballon rouge sous
+  l'oreiller, la pluie qui gâche le parc… Pour « Comment se sent… ? », le visage reste neutre pendant la scène ; après
+  la bonne réponse, l'émotion paraît sur la scène (et un petit geste : un saut de joie, un tremblement de peur…).
+  Pour l'aide, le personnage montre son émotion, puis l'aide se joue (on cherche le doudou avec lui, on lui prête une
+  lampe, on reconstruit la tour ensemble…) et il retrouve le sourire. L'émotion cachée : il sourit, puis on voit ce
+  qu'il ressent vraiment. Les goûts : il pense à ce qu'il aime, puis il va le prendre. « Où va-t-il chercher ? » : il
+  range son objet et sort, l'autre le déplace, il revient ; puis il va là où il croit que c'est. La boîte surprise : on
+  regarde dedans, puis il arrive sans avoir rien vu ; sa bulle montre ce qu'il croit. Une erreur rejoue la scène (pour
+  « Comment se sent… ? », Plume redit l'histoire), l'oreille et le premier indice aussi ; toucher la scène la rejoue.
+  Après la bonne réponse, la fête se limite au message, pour ne pas cacher la scène. Les décors (trois toiles de fond,
+  le cadre, les rideaux, le diable de la boîte, l'éclair) sont peints par l'atelier (`scripts/illustration/
+  theatre_scene.py`), comme les figurines neutres ; les accessoires viennent de l'imagier.
 
 ## Retours de test sur iPad (novembre 2026)
 

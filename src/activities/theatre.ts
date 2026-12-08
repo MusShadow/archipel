@@ -6,12 +6,14 @@ import type { ActivityModule, Item, View } from "../host";
 import { emoji } from "../lexique";
 import { glow, h, medallion, portraitHTML } from "../ui";
 import { emojiStickerSVG } from "./chants";
+import { theatrePour, type TheatreAnime } from "./theatre_scene";
 
 type Emo = "joie" | "triste" | "colere" | "peur" | "surprise" | "decu";
 type Who = "pico" | "basile" | "mona" | "rico" | "kiki" | "octave" | "plume";
 type Kind = "visage" | "nu" | "cause" | "aider" | "desir" | "croyance" | "contenu" | "cachee";
 interface Opt { id: string; html: string; label: string; fig?: boolean }
-interface TheatreItem extends Item { kind: Kind; who: Who; target: string; choices: string[]; opts: Record<string, Opt>; scene: string[]; line: string; why: string }
+// jeu : la scène animée (theatre_scene.ts), pour les situations qui en ont une.
+interface TheatreItem extends Item { kind: Kind; who: Who; target: string; choices: string[]; opts: Record<string, Opt>; scene: string[]; line: string; why: string; jeu?: string }
 
 export const EMO: Record<Emo, { e: string; etat: [string, string]; qui: string }> = {
   joie: { e: "😄", etat: ["est content", "est contente"], qui: "qui est content" },
@@ -37,26 +39,27 @@ const faceOpt = (e: Emo, w: Who): Opt => {
 };
 
 // Situations : qui, quoi (dessin), ce qui arrive, l'émotion attendue et des émotions clairement différentes.
-const CAUSES: { who: Who; e: string; s: string; emo: Emo; not: Emo[]; why: string }[] = [
-  { who: "basile", e: "🍦", s: "Basile a fait tomber sa glace par terre.", emo: "triste", not: ["joie", "surprise"], why: "Sa glace est perdue : ça rend triste." },
-  { who: "mona", e: "🎂", s: "C'est l'anniversaire de Mona. Tous ses amis chantent pour elle.", emo: "joie", not: ["triste", "peur"], why: "Une fête avec ses amis, ça rend content." },
-  { who: "pico", e: "🐕", s: "Un très gros chien aboie fort devant Pico.", emo: "peur", not: ["joie", "colere"], why: "Un gros chien qui aboie, ça peut faire peur." },
-  { who: "rico", e: "🧱", s: "Rico a construit une tour. Quelqu'un la fait tomber exprès.", emo: "colere", not: ["joie", "peur"], why: "Quand on casse exprès ce qu'on a fait, on se met en colère." },
-  { who: "kiki", e: "🎁", s: "Kiki ouvre une boîte… et un clown en sort d'un coup : boing !", emo: "surprise", not: ["triste", "colere"], why: "Quelque chose d'inattendu, ça surprend." },
-  { who: "octave", e: "🧸", s: "Octave ne trouve plus son doudou.", emo: "triste", not: ["joie", "surprise"], why: "Perdre son doudou, ça rend triste." },
-  { who: "plume", e: "⛈️", s: "Pendant la nuit, il y a un orage avec un énorme tonnerre.", emo: "peur", not: ["joie", "colere"], why: "Le tonnerre très fort, ça peut faire peur." },
-  { who: "mona", e: "🎨", s: "Mona a fait un beau dessin, et tout le monde l'applaudit.", emo: "joie", not: ["triste", "peur"], why: "On est content et fier quand on a réussi quelque chose." },
-  { who: "basile", e: "⚽", s: "Basile joue au ballon. Un copain le lui arrache des mains.", emo: "colere", not: ["joie", "surprise"], why: "Quand on nous prend nos affaires, on se met en colère." },
-  { who: "pico", e: "🎈", s: "Pico trouve un ballon rouge caché sous son oreiller.", emo: "surprise", not: ["triste", "colere"], why: "Il ne s'y attendait pas : c'est une surprise." },
-  { who: "octave", e: "🌧️", s: "Octave voulait aller au parc, mais il pleut trop fort.", emo: "decu", not: ["joie", "peur"], why: "Quand ce qu'on espérait n'arrive pas, on est déçu." },
+// jeu : la scène animée de la situation (theatre_scene.ts, lot F).
+const CAUSES: { who: Who; e: string; s: string; emo: Emo; not: Emo[]; why: string; jeu: string }[] = [
+  { who: "basile", e: "🍦", s: "Basile a fait tomber sa glace par terre.", emo: "triste", not: ["joie", "surprise"], why: "Sa glace est perdue : ça rend triste.", jeu: "glace" },
+  { who: "mona", e: "🎂", s: "C'est l'anniversaire de Mona. Tous ses amis chantent pour elle.", emo: "joie", not: ["triste", "peur"], why: "Une fête avec ses amis, ça rend content.", jeu: "anniversaire" },
+  { who: "pico", e: "🐕", s: "Un très gros chien aboie fort devant Pico.", emo: "peur", not: ["joie", "colere"], why: "Un gros chien qui aboie, ça peut faire peur.", jeu: "chien" },
+  { who: "rico", e: "🧱", s: "Rico a construit une tour. Quelqu'un la fait tomber exprès.", emo: "colere", not: ["joie", "peur"], why: "Quand on casse exprès ce qu'on a fait, on se met en colère.", jeu: "tour" },
+  { who: "kiki", e: "🎁", s: "Kiki ouvre une boîte… et un clown en sort d'un coup : boing !", emo: "surprise", not: ["triste", "colere"], why: "Quelque chose d'inattendu, ça surprend.", jeu: "diable" },
+  { who: "octave", e: "🧸", s: "Octave ne trouve plus son doudou.", emo: "triste", not: ["joie", "surprise"], why: "Perdre son doudou, ça rend triste.", jeu: "doudou" },
+  { who: "plume", e: "⛈️", s: "Pendant la nuit, il y a un orage avec un énorme tonnerre.", emo: "peur", not: ["joie", "colere"], why: "Le tonnerre très fort, ça peut faire peur.", jeu: "orage" },
+  { who: "mona", e: "🎨", s: "Mona a fait un beau dessin, et tout le monde l'applaudit.", emo: "joie", not: ["triste", "peur"], why: "On est content et fier quand on a réussi quelque chose.", jeu: "dessin" },
+  { who: "basile", e: "⚽", s: "Basile joue au ballon. Un copain le lui arrache des mains.", emo: "colere", not: ["joie", "surprise"], why: "Quand on nous prend nos affaires, on se met en colère.", jeu: "ballon" },
+  { who: "pico", e: "🎈", s: "Pico trouve un ballon rouge caché sous son oreiller.", emo: "surprise", not: ["triste", "colere"], why: "Il ne s'y attendait pas : c'est une surprise.", jeu: "oreiller" },
+  { who: "octave", e: "🌧️", s: "Octave voulait aller au parc, mais il pleut trop fort.", emo: "decu", not: ["joie", "peur"], why: "Quand ce qu'on espérait n'arrive pas, on est déçu.", jeu: "pluie" },
 ];
-const HELP: { who: Who; e: string; s: string; emo: Emo; good: [string, string]; bad: [string, string][]; why: string }[] = [
-  { who: "octave", e: "🧸", s: "Octave est triste : il a perdu son doudou.", emo: "triste", good: ["🔎", "l'aider à le chercher"], bad: [["😝", "se moquer de lui"], ["🏃", "partir jouer sans lui"]], why: "Chercher avec lui, ça le console." },
-  { who: "mona", e: "🩹", s: "Mona est tombée. Elle s'est fait mal au genou.", emo: "triste", good: ["🤗", "lui faire un câlin et appeler un adulte"], bad: [["😂", "rire"], ["🙈", "faire semblant de ne rien voir"]], why: "Un câlin et un adulte pour soigner, c'est ce qui aide." },
-  { who: "rico", e: "🧱", s: "Rico est en colère : sa tour est tombée.", emo: "colere", good: ["🤝", "proposer de la reconstruire ensemble"], bad: [["🦶", "donner un coup de pied dans les cubes"], ["😝", "se moquer de lui"]], why: "Reconstruire ensemble, ça calme la colère." },
-  { who: "pico", e: "🌙", s: "Pico a peur du noir.", emo: "peur", good: ["🔦", "lui prêter une lampe de poche"], bad: [["👻", "faire « bouh » pour lui faire peur"], ["🚪", "fermer la porte et partir"]], why: "Avec de la lumière, on a moins peur." },
-  { who: "kiki", e: "🛝", s: "Kiki est toute seule dans la cour. Elle a l'air triste.", emo: "triste", good: ["🙋", "l'inviter à jouer"], bad: [["🙈", "faire comme si on ne la voyait pas"], ["🙅", "lui dire qu'elle ne peut pas jouer"]], why: "L'inviter à jouer, c'est gentil : elle ne sera plus seule." },
-  { who: "basile", e: "🍦", s: "Basile pleure : sa glace est tombée.", emo: "triste", good: ["🍪", "partager son goûter avec lui"], bad: [["😋", "manger sa glace devant lui"], ["😂", "rire très fort"]], why: "Partager, ça console." },
+const HELP: { who: Who; e: string; s: string; emo: Emo; good: [string, string]; bad: [string, string][]; why: string; jeu: string }[] = [
+  { who: "octave", e: "🧸", s: "Octave est triste : il a perdu son doudou.", emo: "triste", good: ["🔎", "l'aider à le chercher"], bad: [["😝", "se moquer de lui"], ["🏃", "partir jouer sans lui"]], why: "Chercher avec lui, ça le console.", jeu: "aide-doudou" },
+  { who: "mona", e: "🩹", s: "Mona est tombée. Elle s'est fait mal au genou.", emo: "triste", good: ["🤗", "lui faire un câlin et appeler un adulte"], bad: [["😂", "rire"], ["🙈", "faire semblant de ne rien voir"]], why: "Un câlin et un adulte pour soigner, c'est ce qui aide.", jeu: "aide-genou" },
+  { who: "rico", e: "🧱", s: "Rico est en colère : sa tour est tombée.", emo: "colere", good: ["🤝", "proposer de la reconstruire ensemble"], bad: [["🦶", "donner un coup de pied dans les cubes"], ["😝", "se moquer de lui"]], why: "Reconstruire ensemble, ça calme la colère.", jeu: "aide-tour" },
+  { who: "pico", e: "🌙", s: "Pico a peur du noir.", emo: "peur", good: ["🔦", "lui prêter une lampe de poche"], bad: [["👻", "faire « bouh » pour lui faire peur"], ["🚪", "fermer la porte et partir"]], why: "Avec de la lumière, on a moins peur.", jeu: "aide-noir" },
+  { who: "kiki", e: "🛝", s: "Kiki est toute seule dans la cour. Elle a l'air triste.", emo: "triste", good: ["🙋", "l'inviter à jouer"], bad: [["🙈", "faire comme si on ne la voyait pas"], ["🙅", "lui dire qu'elle ne peut pas jouer"]], why: "L'inviter à jouer, c'est gentil : elle ne sera plus seule.", jeu: "aide-cour" },
+  { who: "basile", e: "🍦", s: "Basile pleure : sa glace est tombée.", emo: "triste", good: ["🍪", "partager son goûter avec lui"], bad: [["😋", "manger sa glace devant lui"], ["😂", "rire très fort"]], why: "Partager, ça console.", jeu: "aide-glace" },
 ];
 // Goûts différents : on répond selon ce que le personnage aime, pas selon ce que l'enfant aime.
 const DESIRS: { who: Who; aime: [string, string]; autre: [string, string]; nAime?: boolean; s: string }[] = [
@@ -83,12 +86,12 @@ const CONTENUS: { box: [string, string]; inside: [string, string] }[] = [
   { box: ["🥚", "des œufs"], inside: ["🧩", "des pièces de puzzle"] },
 ];
 // Émotion cachée : on sourit, mais dans son cœur…
-const CACHEES: { who: Who; e: string; s: string; emo: Emo; not: Emo[] }[] = [
-  { who: "mona", e: "🧦", s: "Mona reçoit des chaussettes en cadeau. Elle voulait un jouet. Elle sourit pour être gentille avec sa mamie. Mais dans son cœur, comment se sent-elle ?", emo: "decu", not: ["joie", "peur"] },
-  { who: "basile", e: "🌙", s: "Basile a un peu peur du noir. Devant ses copains, il fait le courageux. Mais dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"] },
-  { who: "kiki", e: "🎲", s: "Kiki a perdu au jeu. Elle dit « bravo » à son amie avec un sourire. Mais dans son cœur, comment se sent-elle ?", emo: "decu", not: ["joie", "peur"] },
-  { who: "rico", e: "💉", s: "Rico va chez le docteur pour un vaccin. Il ne pleure pas et il dit que tout va bien. Mais dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"] },
-  { who: "octave", e: "🎂", s: "Octave n'est pas invité à l'anniversaire de son copain. Il dit « pas grave ». Mais dans son cœur, comment se sent-il ?", emo: "triste", not: ["joie", "surprise"] },
+const CACHEES: { who: Who; e: string; s: string; emo: Emo; not: Emo[]; jeu: string }[] = [
+  { who: "mona", e: "🧦", s: "Mona reçoit des chaussettes en cadeau. Elle voulait un jouet. Elle sourit pour être gentille avec sa mamie. Mais dans son cœur, comment se sent-elle ?", emo: "decu", not: ["joie", "peur"], jeu: "cache-chaussettes" },
+  { who: "basile", e: "🌙", s: "Basile a un peu peur du noir. Devant ses copains, il fait le courageux. Mais dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"], jeu: "cache-noir" },
+  { who: "kiki", e: "🎲", s: "Kiki a perdu au jeu. Elle dit « bravo » à son amie avec un sourire. Mais dans son cœur, comment se sent-elle ?", emo: "decu", not: ["joie", "peur"], jeu: "cache-jeu" },
+  { who: "rico", e: "💉", s: "Rico va chez le docteur pour un vaccin. Il ne pleure pas et il dit que tout va bien. Mais dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"], jeu: "cache-vaccin" },
+  { who: "octave", e: "🎂", s: "Octave n'est pas invité à l'anniversaire de son copain. Il dit « pas grave ». Mais dans son cœur, comment se sent-il ?", emo: "triste", not: ["joie", "surprise"], jeu: "cache-anniversaire" },
 ];
 
 // Les phrases des exercices « visage » (lot C) : Pico en entier, plus seulement son visage.
@@ -141,26 +144,28 @@ function visage(level: number, r: Rng): TheatreItem {
   return { kind: "visage", who: "pico", target, choices, opts: Object.fromEntries(choices.map((c) => [c, faceOpt(c as Emo, "pico")])), scene: [], line: "", why: "",
     skill: "COEUR.EMOTIONS", difficulty: level <= 1 ? -0.8 : -0.3, form: "image", guess: 1 / 3, level, prompt: touche(target) };
 }
-function cause(level: number, r: Rng): TheatreItem {
-  const c = fresh(CAUSES, (x) => x.s, r);
+function cause(level: number, r: Rng, choisi?: (typeof CAUSES)[number]): TheatreItem {
+  const c = choisi ?? fresh(CAUSES, (x) => x.s, r);
   const choices = r.shuffle([c.emo, ...c.not] as string[]);
-  return { kind: "cause", who: c.who, target: c.emo, choices, opts: Object.fromEntries(choices.map((x) => [x, faceOpt(x as Emo, c.who)])), scene: [c.e], line: c.s, why: c.why,
+  return { kind: "cause", who: c.who, target: c.emo, choices, opts: Object.fromEntries(choices.map((x) => [x, faceOpt(x as Emo, c.who)])), scene: [c.e], line: c.s, why: c.why, jeu: c.jeu,
     skill: "COEUR.CAUSES", difficulty: 0, form: "recit", guess: 1 / 3, level, prompt: `${c.s} Comment se sent ${NAME[c.who]} ?` };
 }
-function aider(level: number, r: Rng): TheatreItem {
-  const c = fresh(HELP, (x) => x.s, r);
+function aider(level: number, r: Rng, choisi?: (typeof HELP)[number]): TheatreItem {
+  const c = choisi ?? fresh(HELP, (x) => x.s, r);
   const all: Opt[] = [{ id: "bien", html: emoji(c.good[0]), label: c.good[1] }, ...c.bad.map(([e, l], i) => ({ id: `non${i}`, html: emoji(e), label: l }))];
   const choices = r.shuffle(all.map((o) => o.id));
   const opts = Object.fromEntries(all.map((o) => [o.id, o]));
-  return { kind: "aider", who: c.who, target: "bien", choices, opts, scene: [c.e], line: c.s, why: c.why,
+  return { kind: "aider", who: c.who, target: "bien", choices, opts, scene: [c.e, c.emo], line: c.s, why: c.why, jeu: c.jeu,
     skill: "COEUR.AIDER", difficulty: -0.2, form: "recit", guess: 1 / 3, level,
     prompt: `${c.s} Que peux-tu faire pour l'aider ? ${cap(choices.map((id) => opts[id].label).join(", ou "))} ?` };
 }
-function desir(level: number, r: Rng): TheatreItem {
-  const d = fresh(DESIRS, (x) => x.s, r);
+function desir(level: number, r: Rng, choisi?: (typeof DESIRS)[number]): TheatreItem {
+  const d = choisi ?? fresh(DESIRS, (x) => x.s, r);
   const all: Opt[] = [{ id: "aime", html: emoji(d.aime[0]), label: d.aime[1] }, { id: "autre", html: emoji(d.autre[0]), label: d.autre[1] }];
   const choices = r.shuffle(all.map((o) => o.id));
-  return { kind: "desir", who: d.who, target: "aime", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), scene: d.nAime ? [`❌${d.autre[0]}`] : [`❤️${d.aime[0]}`], line: d.s,
+  return { kind: "desir", who: d.who, target: "aime", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), line: d.s, jeu: `gout-${d.who}`,
+    // la vignette d'autrefois, puis ce que la scène montre : ce qu'il aime, l'autre, et s'il n'aime pas l'autre
+    scene: [d.nAime ? `❌${d.autre[0]}` : `❤️${d.aime[0]}`, d.aime[0], d.autre[0], d.nAime ? "n" : ""],
     why: d.nAime ? `${NAME[d.who]} n'aime pas ${d.autre[1]} : ${il(d.who)} prend ${d.aime[1]}.` : `${NAME[d.who]} aime ${d.aime[1]}, même si toi, tu préfères peut-être autre chose.`,
     skill: "COEUR.DESIRS", difficulty: 0.5, form: "recit", guess: 1 / 2, level, prompt: d.s };
 }
@@ -171,7 +176,7 @@ function croyance(level: number, r: Rng): TheatreItem {
   const s = `${NAME[a]} range ${obj.sa} ${c1.dans}, puis ${il(a)} sort jouer dehors. Pendant ce temps, ${NAME[b]} met ${obj.la} ${c2.dans}. ${NAME[a]} revient. Où va-t-${il(a)} chercher ${obj.sa} en premier ?`;
   const all: Opt[] = [{ id: "avant", html: emoji(c1.e), label: c1.nom }, { id: "apres", html: emoji(c2.e), label: c2.nom }];
   const choices = r.shuffle(all.map((o) => o.id));
-  return { kind: "croyance", who: a, target: "avant", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), scene: [obj.e, c1.e, c2.e, b], line: s,
+  return { kind: "croyance", who: a, target: "avant", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), scene: [obj.e, c1.e, c2.e, b], line: s, jeu: "croyance",
     why: `${NAME[a]} n'a pas vu qu'on avait déplacé ${obj.sa}. ${cap(il(a))} croit que c'est toujours ${c1.dans}.`,
     skill: "COEUR.CROYANCE", difficulty: 1.1, form: "recit", guess: 1 / 2, level, prompt: s };
 }
@@ -183,18 +188,33 @@ function contenu(level: number, r: Rng): TheatreItem {
   const s = `Voici une boîte ${de(c.box[1].replace(/^des /, ""))}. On regarde dedans… surprise : ce sont ${c.inside[1]} ! ${NAME[w]} arrive. ${cap(il(w))} n'a pas regardé dedans. Qu'est-ce ${que(NAME[w])} croit qu'il y a dans la boîte ?`;
   const all: Opt[] = [{ id: "boite", html: emoji(c.box[0]), label: c.box[1] }, { id: "dedans", html: emoji(c.inside[0]), label: c.inside[1] }];
   const choices = r.shuffle(all.map((o) => o.id));
-  return { kind: "contenu", who: w, target: "boite", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), scene: [c.box[0], c.inside[0]], line: s,
+  return { kind: "contenu", who: w, target: "boite", choices, opts: Object.fromEntries(all.map((o) => [o.id, o])), scene: [c.box[0], c.inside[0]], line: s, jeu: "contenu",
     why: `${NAME[w]} n'a pas regardé dedans : ${il(w)} croit qu'il y a ${c.box[1]}, comme sur le dessin de la boîte.`,
     skill: "COEUR.CROYANCE", difficulty: 1.2, form: "recit", guess: 1 / 2, level, prompt: s };
 }
-function cachee(level: number, r: Rng): TheatreItem {
-  const c = fresh(CACHEES, (x) => x.s, r);
+function cachee(level: number, r: Rng, choisi?: (typeof CACHEES)[number]): TheatreItem {
+  const c = choisi ?? fresh(CACHEES, (x) => x.s, r);
   const choices = r.shuffle([c.emo, ...c.not] as string[]);
-  return { kind: "cachee", who: c.who, target: c.emo, choices, opts: Object.fromEntries(choices.map((x) => [x, faceOpt(x as Emo, c.who)])), scene: [c.e], line: c.s,
+  return { kind: "cachee", who: c.who, target: c.emo, choices, opts: Object.fromEntries(choices.map((x) => [x, faceOpt(x as Emo, c.who)])), scene: [c.e], line: c.s, jeu: c.jeu,
     why: `${cap(il(c.who))} sourit, mais dans son cœur, ${il(c.who)} ${etat(c.who, c.emo)}.`,
     skill: "COEUR.CACHEE", difficulty: 1.6, form: "recit", guess: 1 / 3, level, prompt: c.s };
 }
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+// Tests de bout en bout : un exercice imposé par le nom de sa scène (« glace », « aide-doudou », « gout-pico »,
+// « cache-jeu », « croyance », « contenu »).
+function impose(jeu: string, level: number, r: Rng): TheatreItem | null {
+  const c = CAUSES.find((x) => x.jeu === jeu);
+  if (c) return cause(level, r, c);
+  const a = HELP.find((x) => x.jeu === jeu);
+  if (a) return aider(level, r, a);
+  const d = DESIRS.find((x) => `gout-${x.who}` === jeu);
+  if (d) return desir(level, r, d);
+  const k = CACHEES.find((x) => x.jeu === jeu);
+  if (k) return cachee(level, r, k);
+  if (jeu === "croyance") return croyance(level, r);
+  if (jeu === "contenu") return contenu(level, r);
+  return null;
+}
 
 export const theatre: ActivityModule<TheatreItem> = {
   id: "theatre", title: "Le théâtre de Pico", domain: "coeur", island: "coeur", host: "pico",
@@ -205,6 +225,10 @@ export const theatre: ActivityModule<TheatreItem> = {
 
   generate(level, ctx) {
     const r = ctx.rng;
+    // Tests de bout en bout : les prochaines situations jouées, imposées (__archipelTest.theatre = ["glace", "chien"]).
+    const essai = (globalThis as { __archipelTest?: { theatre?: string[] } }).__archipelTest;
+    const voulu = essai?.theatre?.shift();
+    if (voulu) { const it = impose(voulu, Math.max(2, level), r); if (it) return it; }
     if (level <= 1) return visage(1, r);
     if (level === 2) return r.next() < 0.5 ? cause(2, r) : r.next() < 0.6 ? aider(2, r) : visage(2, r);
     // lot D : les émotions sans signes, aux niveaux 3 et 4
@@ -215,7 +239,15 @@ export const theatre: ActivityModule<TheatreItem> = {
 
   render(item, view) {
     const sc = item.scene;
-    if (item.kind === "croyance") {
+    let th: TheatreAnime | null = null;
+    let cadreJeu: HTMLElement = view.stage;
+    // Lot F : la situation jouée sur une petite scène de théâtre ; les réponses à côté (iPad en largeur) ou dessous.
+    if (item.kind !== "visage" && item.kind !== "nu") th = theatrePour({ kind: item.kind, jeu: item.jeu, who: item.who, target: item.target, scene: sc }, item.line, theatre.success?.(item) ?? "");
+    if (th) {
+      surScene.add(item);
+      cadreJeu = h("div", { class: "tjeu" }, th.el);
+      view.stage.appendChild(cadreJeu);
+    } else if (item.kind === "croyance") {
       // Bande dessinée en trois cases : on range, quelqu'un déplace, on revient.
       const [obj, c1, c2, other] = sc;
       view.stage.appendChild(h("div", { class: "strip" },
@@ -234,22 +266,30 @@ export const theatre: ActivityModule<TheatreItem> = {
       view.stage.appendChild(h("div", { class: "panel scene", html: `${who(item.who)}<span class="emo">${sc[0]}</span>${extra}` }));
     }
     const row = h("div", { class: "choices" });
+    let erreurs = 0;
     for (const c of item.choices) {
       const o = item.opts[c];
       const withLabel = item.kind === "aider" || item.kind === "desir" || item.kind === "croyance" || item.kind === "contenu";
       const b = h("button", { type: "button", class: `card pickcard${withLabel ? " labelled" : ""}${o.fig ? " figcard" : ""}`, "data-t": c, "aria-label": o.label, html: `${o.html}${withLabel ? `<span class="lab">${o.label}</span>` : ""}` });
       b.addEventListener("click", () => {
         const ok = c === item.target;
-        view.answer(ok, b, ok ? undefined : retry(item, c));
+        // la bonne réponse : la fin se joue sur la scène (l'émotion, l'aide, le choix…), et l'exercice suivant l'attend ;
+        // la première erreur : la scène se rejoue pendant que Plume redit l'histoire (ensuite, Plume donne des indices)
+        if (th && ok) { const fin = th.reveler(); view.finJouee?.(fin); }
+        if (th && !ok && ++erreurs === 1) th.jouer(false);
+        view.answer(ok, b, ok ? undefined : retry(item, c, !!th));
       });
       row.appendChild(b);
     }
-    view.stage.appendChild(row);
+    cadreJeu.appendChild(row);
   },
 
   hint(item, step, view) {
     const cards = Array.from(view.stage.querySelectorAll<HTMLElement>("[data-t]"));
-    if (step === 1) return item.prompt;
+    if (step === 1) {
+      view.stage.querySelector("[data-relire]")?.dispatchEvent(new CustomEvent("relire")); // la scène se rejoue avec l'histoire
+      return item.prompt;
+    }
     if (step === 2) {
       if (item.kind === "visage") return hintFace(item.target as Emo);
       if (item.kind === "nu") return hintCorps(item.target as Emo, item.who);
@@ -268,6 +308,9 @@ export const theatre: ActivityModule<TheatreItem> = {
     const right = cards.find((c) => c.dataset.t === item.target); if (right) glow(right);
     return item.why || "C'est celle qui brille.";
   },
+
+  // la scène animée montre la fin (l'émotion trouvée, l'aide…) : la fête ne passe pas devant
+  feteDiscrete: (item) => surScene.has(item),
 
   success(item) {
     if (item.kind === "visage") return bravoVisage(item.target as Emo);
@@ -323,15 +366,18 @@ function hintFace(e: Emo) {
     decu: "Quand on est déçu, on regarde par terre, et on soupire.",
   }[e];
 }
-function retry(item: TheatreItem, c: string): string {
+function retry(item: TheatreItem, c: string, scene = false): string {
   if (item.kind === "visage") return erreurVisage(c as Emo, item.target as Emo);
   if (item.kind === "nu") return erreurNu(item.who, c as Emo, item.target as Emo);
   if (item.kind === "aider") return `${cap(item.opts[c].label)} ? Ça ne l'aiderait pas. Cherche ce qui lui ferait du bien.`;
   if (item.kind === "desir") return `C'est peut-être ce que toi, tu choisirais. Mais ${NAME[item.who]}, qu'est-ce qu'${il(item.who)} aime ?`;
   if (item.kind === "croyance") return `C'est là que c'est vraiment. Mais ${NAME[item.who]} ne l'a pas vu !`;
   if (item.kind === "contenu") return `C'est ce qu'il y a vraiment. Mais ${NAME[item.who]} n'a pas regardé dedans !`;
-  return "Regarde bien la scène, et écoute encore l'histoire.";
+  // la scène se rejoue (lot F) : Plume redit l'histoire et la question en même temps, comme avec l'oreille
+  return scene ? item.prompt : "Regarde bien la scène, et écoute encore l'histoire.";
 }
+// Les exercices joués sur la scène animée (theatre_scene.ts) : leur fête reste discrète.
+const surScene = new WeakSet<TheatreItem>();
 // Les phrases des exercices « visage » (lot C), toutes : consigne, réussite, indices, et chaque erreur possible. Le reste
 // du théâtre est inventorié en jouant (scripts/voix/inventaire.ts).
 export function voiceLines(): { fam: string; text: string }[] {

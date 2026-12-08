@@ -14,7 +14,8 @@ import { imagerEmojis } from "./lexique";
 export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number }
 // objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
 export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
-export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number }
+// finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
+export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void }
 export interface RoundSummary { items: number; firstTry: number; helped: number; errors: number; last: Item | null; learned: string[] }
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
@@ -32,6 +33,9 @@ export interface ActivityModule<I extends Item = Item> {
   tip(item: I): string;
   // Phrase dite après une bonne réponse : elle redit ce qui a été trouvé (« Oui, c'est le drapeau du Japon ! »).
   success?(item: I): string;
+  // Lot F : après la bonne réponse, la petite fête se fait discrète (le message seul) : le jeu reste visible (le théâtre
+  // animé montre l'émotion trouvée sur sa scène).
+  feteDiscrete?(item: I): boolean;
   // Carte de l'activité sur son île : petite illustration et phrase de présentation dite par Plume.
   card: string;
   pitch: string;
@@ -182,7 +186,12 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const plumeBtn = boutonRond({ icone: "", etiquette: "Demander un indice à Plume", taille: "grand", onclick: () => giveHint(), html: imgPerso("plume-vol") });
   const oreille = boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => {
     if (ecoute) { coucou(); return; } // Plume pose déjà la question : on ne la recommence pas
-    if (scene) void speech.say(scene.texte); else if (current) sayPrompt();
+    if (scene) void speech.say(scene.texte);
+    else if (current) {
+      sayPrompt();
+      // une scène qui raconte la question (le théâtre animé, lot F) se rejoue en même temps
+      stage.querySelectorAll("[data-relire]").forEach((x) => x.dispatchEvent(new CustomEvent("relire")));
+    }
   } });
   plumeBtn.classList.add("indice");
   const screen = h("div", { class: "screen cadre-act", "data-ile": mod.island, style: accent(mod.island as IleId) },
@@ -194,7 +203,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     stage,
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
-  const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints };
+  let finScene: Promise<unknown> | null = null;
+  const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; } };
   // Lot D : quand le personnage de l'hôte est déjà dans la scène (Octave dans le volcan, dans la présentation du tri),
   // l'hôte du coin s'efface : un seul Octave à l'écran.
   const unSeulHote = () => hote?.el.classList.toggle("efface", !!stage.querySelector("[data-sans-hote]"));
@@ -249,7 +259,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     current = item;
     // Crochet pour les tests de bout en bout (inexistant en usage normal).
     (globalThis as any).__archipelTest?.onItem?.(item, mod.id);
-    attempts = 0; hints = 0; recorded = false; locked = false;
+    attempts = 0; hints = 0; recorded = false; locked = false; finScene = null;
     hote?.expr("content");
     tipText.innerHTML = `<b>Astuce parent</b> : ${mod.tip(item)}`;
     stage.replaceChildren();
@@ -387,8 +397,14 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       hote?.expr("rieur", true);
       if (el) el.classList.add("right");
       const firstTry = attempts === 0 && hints === 0;
-      // Petite fête (une scène différente à chaque fois) ; la grande pour la dernière réussite de l'activité.
-      const party = celebrate(screen, { name: p.name, firstTry, final: !opts.fast && index + 1 >= total, quick: opts.fast, hote: mod.hoteImages ?? mod.host });
+      // Petite fête (une scène différente à chaque fois) ; la grande pour la dernière réussite de l'activité. Lot F : la
+      // scène de l'exercice joue sa fin (le théâtre animé) ; on l'attend, 4 s au plus, avant l'exercice suivant, et la
+      // grande fête ne la recouvre qu'une fois jouée ; si Pico joue sur la scène, il ne monte pas aussi dans la fête.
+      const fin = finScene ? Promise.race([finScene, sleep(4000)]) : Promise.resolve();
+      const final = !opts.fast && index + 1 >= total, discrete = !!mod.feteDiscrete?.(current);
+      const sansHote = !!stage.querySelector("[data-sans-hote]");
+      const feter = () => celebrate(screen, { name: p.name, firstTry, final, quick: opts.fast, hote: sansHote ? undefined : mod.hoteImages ?? mod.host, discrete });
+      const partyP = final && discrete ? fin.then(feter) : Promise.resolve(feter());
       summary.items++; summary.last = current;
       if (firstTry) summary.firstTry++; else summary.helped++;
       errorsInRow = 0;
@@ -402,7 +418,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       const parent = voice.has(clip) && Math.random() < 0.5;
       const text = parent ? (line ?? "") : !line ? praise : firstTry && Math.random() < 0.6 ? line : `${line} ${praise}`;
       const spoken = speech.say(text).then(() => (parent ? voice.play(clip) : undefined));
-      Promise.all([spoken, party.done]).then(() => { party.end(); return sleep(250); }).then(() => { index++; next(); });
+      Promise.all([spoken, fin, partyP.then((pa) => pa.done)]).then(() => partyP).then((pa) => { pa.end(); return sleep(250); }).then(() => { index++; next(); });
     } else {
       attempts++; summary.errors++; errorsInRow++;
       sfx.soft();

@@ -198,7 +198,7 @@ Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que 
 - La partie attend la fin des scènes ; la scène de la fin ne se joue qu'après au moins un exercice ; quitter pendant la scène de la fin compte la partie comme finie (la gommette arrive) ; une scène en panne ne bloque pas la partie.
 - Pour les tests de bout en bout : `__archipelTest.scenes` joue les scènes, `__archipelTest.exercices` raccourcit une partie (`tests/e2e/scenes.py`).
 
-### Retours de l'essai, lot F : répondre après la question, lire des phrases, le volcan
+### Retours de l'essai, lot F : répondre après la question, lire des phrases, le volcan, le théâtre
 
 - **Répondre après la question** (réglage du parent, pour chaque enfant ; `src/host.ts`) : pendant la première lecture
   de la question, les réponses (ce qui répond au doigt dans l'exercice, le plus extérieur seulement : une carte, pas
@@ -216,6 +216,16 @@ Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que 
   l'endroit ; posés, ils perdent leur pastille (le drone flotte doucement au-dessus du cratère). Ce qu'Octave montre
   est entouré d'un trait doré, sans clignoter ; « oui » et « non » (le pouce de l'imagier, tourné pour « non ») sont à
   côté du volcan en paysage, dessous en portrait ; s'il se trompe, ils s'effacent et le volcan reprend toute la place.
+- **Le théâtre animé** (`src/activities/theatre_scene.ts`) : une scène de 280 × 160 unités, peinte trois fois plus
+  grande (le plancher entre 104 et 142, le cadre framboise de l'île du Cœur, frangé d'or : ce n'est pas un rouge
+  d'erreur). Le rideau s'ouvre en 700 ms ; la situation dure 4 s au plus (10 s pour « où va-t-il chercher ? », une
+  petite histoire en trois temps), le temps que Plume la raconte ; la fin, 3 s au plus, pendant qu'elle félicite. Les
+  personnages sont les figurines du théâtre (cadre de 76 unités, environ 50 pour le personnage) ; le passage du visage
+  neutre à l'émotion est un fondu de 350 ms. Un seul éclair, doux (un voile clair à 42 % qui s'efface en 0,6 s) : rien
+  ne clignote. Avec « Réduire les animations », la scène montre sa dernière image, la fin se pose d'un coup, la pluie
+  ne tombe plus. Sur l'iPad à l'horizontale, la scène est à gauche et les réponses en colonne à droite (les cartes
+  rétrécissent pour tenir à trois : 163 px de haut sur l'iPad Pro 11, jamais moins de 100) ; à la verticale, dessous. La scène est une image décrite (la
+  phrase de la situation) ; Pico sur la scène, l'hôte s'efface.
 
 ### Bruitages
 

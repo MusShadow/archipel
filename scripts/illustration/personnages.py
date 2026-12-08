@@ -279,6 +279,8 @@ EXPRESSIONS = {
     "calme": dict(oeil="ferme", bouche="petit", sourcil=(0.5, 1.0)),
     # décor vivant (livraison 4) : le même visage que « content », les yeux fermés le temps d'un clignement
     "cligne": dict(oeil="ferme", bouche="sourire", sourcil=(0.0, 0.0)),
+    # théâtre animé (lot F) : le visage qui ne dit rien encore, pendant que la scène se joue (l'émotion vient après)
+    "neutre": dict(oeil="ouvert", bouche="petit", sourcil=(0.0, 0.0)),
 }
 # Livraison 4 : pour rendre la variante « yeux fermés » d'un personnage déjà posé dans un décor (l'hôte d'une île, Basile
 # à son étal), fabriquer.py force l'expression le temps du rendu, sans toucher aux dessins des îles.

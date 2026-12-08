@@ -10554,6 +10554,227 @@
      0.9318
     ]
    }
+  },
+  "figurines/pico-neutre": {
+   "fichier": "figurines/pico-neutre.webp",
+   "boite": [
+    30.0,
+    82.5,
+    161.5,
+    187.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/basile-neutre": {
+   "fichier": "figurines/basile-neutre.webp",
+   "boite": [
+    36.5,
+    74.5,
+    151.0,
+    195.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/mona-neutre": {
+   "fichier": "figurines/mona-neutre.webp",
+   "boite": [
+    2.5,
+    86.5,
+    191.0,
+    183.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/rico-neutre": {
+   "fichier": "figurines/rico-neutre.webp",
+   "boite": [
+    38.0,
+    66.0,
+    156.0,
+    204.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/kiki-neutre": {
+   "fichier": "figurines/kiki-neutre.webp",
+   "boite": [
+    0.0,
+    103.5,
+    199.0,
+    166.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/octave-neutre": {
+   "fichier": "figurines/octave-neutre.webp",
+   "boite": [
+    22.5,
+    61.5,
+    176.0,
+    208.5
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "figurines/plume-neutre": {
+   "fichier": "figurines/plume-neutre.webp",
+   "boite": [
+    13.0,
+    78.0,
+    191.0,
+    192.0
+   ],
+   "cadre": [
+    220,
+    270
+   ],
+   "module": "figurines"
+  },
+  "theatre/fond-jour": {
+   "fichier": "theatre/fond-jour.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "theatre/fond-maison": {
+   "fichier": "theatre/fond-maison.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "theatre/fond-nuit": {
+   "fichier": "theatre/fond-nuit.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene",
+   "infos": {
+    "echelle": 3
+   }
+  },
+  "theatre/cadre": {
+   "fichier": "theatre/cadre.webp",
+   "boite": [
+    0.0,
+    0.0,
+    840.0,
+    480.0
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene"
+  },
+  "theatre/rideau-g": {
+   "fichier": "theatre/rideau-g.webp",
+   "boite": [
+    36.5,
+    34.5,
+    395.5,
+    407.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene"
+  },
+  "theatre/rideau-d": {
+   "fichier": "theatre/rideau-d.webp",
+   "boite": [
+    410.0,
+    34.5,
+    395.5,
+    407.5
+   ],
+   "cadre": [
+    840,
+    480
+   ],
+   "module": "theatre_scene"
+  },
+  "theatre/diable": {
+   "fichier": "theatre/diable.webp",
+   "boite": [
+    20.0,
+    16.7,
+    51.3,
+    106.3
+   ],
+   "cadre": [
+    90,
+    130
+   ],
+   "module": "theatre_scene",
+   "rendu": 3
+  },
+  "theatre/eclair": {
+   "fichier": "theatre/eclair.webp",
+   "boite": [
+    1.0,
+    0.0,
+    59.0,
+    110.0
+   ],
+   "cadre": [
+    60,
+    110
+   ],
+   "module": "theatre_scene",
+   "rendu": 3
   }
  }
 }
