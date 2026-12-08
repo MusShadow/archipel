@@ -23,6 +23,9 @@ export const SCREENS_CSS = `
 .pickcard{width:max(110px,calc(var(--u) * 200));height:max(100px,calc(var(--u) * 176));font-size:max(56px,calc(var(--u) * 96))}
 .pair{display:flex;gap:.08em;font-size:.82em}
 .stack{display:flex;flex-direction:column;align-items:center;line-height:.9;font-size:.86em}
+.dans{position:relative;display:inline-flex;align-items:center;justify-content:center;font-size:.9em;line-height:1}
+.dans .dedans{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 .03em #fff) drop-shadow(0 0 .03em #fff)}
+.nombre{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.02em .06em;max-width:1.3em;line-height:1}
 .numcard{width:max(76px,calc(var(--u) * 130));height:max(76px,calc(var(--u) * 130))}
 .numcard .title{font-size:max(36px,calc(var(--u) * 64))}
 .readline{flex-wrap:wrap;justify-content:center;gap:.28em;font-size:max(38px,calc(var(--u) * 76))}

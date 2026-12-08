@@ -86,41 +86,137 @@ export const SOUND_WORDS: SoundWord[] = [
 export const SOUND_BY_WORD: Record<string, SoundWord> = Object.fromEntries(SOUND_WORDS.map((s) => [s.w, s]));
 
 // Mots à lire : seuls comptent les sons prononcés (gp) ; les lettres muettes de la fin s'affichent en gris.
-export interface ReadWord { w: string; art: "le" | "la" | ""; syl: string[]; mute: number; gp: string[]; pic: string }
-const R = (w: string, art: ReadWord["art"], syl: string[], mute: number, gp: string[], pic: string): ReadWord => ({ w, art, syl, mute, gp, pic });
+// Lot F (retours de l'essai) : la liste passe de 29 à 97 mots, tous illustrés par l'imagier, répartis sur toute la
+// progression des sons ; chacun sait son article (le, la, l'), son genre, s'il peut contenir quelque chose (« le rat
+// est dans la cabane ») et s'il se compte (« deux motos » ; pas « deux riz »).
+export interface ReadWord {
+  w: string; art: "le" | "la" | "l'" | ""; syl: string[]; mute: number; gp: string[]; pic: string;
+  /** genre (pour « un » ou « une ») ; déduit de l'article quand il y en a un */
+  g?: "m" | "f";
+  /** on peut mettre quelque chose dedans (une cabane, un tiroir, une voiture…) */
+  contenant?: boolean;
+  /** ne se compte pas, ou son pluriel ne se lit pas encore (« deux riz », « deux chevaux ») */
+  sansPluriel?: boolean;
+  /** une personne (papa, maman, papi, mamie, le bébé) : jamais sur, sous ni dans quelque chose (voir lis.ts) */
+  personne?: boolean;
+}
+type Plus = Pick<ReadWord, "g" | "contenant" | "sansPluriel" | "personne">;
+const R = (w: string, art: ReadWord["art"], syl: string[], mute: number, gp: string[], pic: string, plus: Plus = {}): ReadWord =>
+  ({ w, art, syl, mute, gp, pic, g: plus.g ?? (art === "la" ? "f" : art === "le" ? "m" : undefined), ...plus });
+const C: Plus = { contenant: true }, N: Plus = { sansPluriel: true };
+// (lot F : pas de « jus » : en fin de phrase, la voix dit « et le jeu », quelle que soit l'écriture essayée ; les
+// personnes — papa, maman, papi, mamie, le bébé — ne vont ni sur, ni sous, ni dans quelque chose : voir lis.ts)
 export const READ_WORDS: ReadWord[] = [
   R("moto", "la", ["mo", "to"], 0, ["m", "o", "t", "o"], "🏍️"),
   R("lama", "le", ["la", "ma"], 0, ["l", "a", "m", "a"], "🦙"),
   R("rat", "le", ["rat"], 1, ["r", "a"], "🐀"),
-  R("lit", "le", ["lit"], 1, ["l", "i"], "🛏️"),
-  R("riz", "le", ["riz"], 1, ["r", "i"], "🍚"),
+  R("lit", "le", ["lit"], 1, ["l", "i"], "🛏️", C),
+  R("riz", "le", ["riz"], 1, ["r", "i"], "🍚", N),
   R("mur", "le", ["mur"], 0, ["m", "u", "r"], "🧱"),
-  R("papi", "", ["pa", "pi"], 0, ["p", "a", "p", "i"], "👴"),
+  R("papi", "", ["pa", "pi"], 0, ["p", "a", "p", "i"], "👴", { g: "m", sansPluriel: true, personne: true }),
   R("tomate", "la", ["to", "ma", "te"], 1, ["t", "o", "m", "a", "t"], "🍅"),
   R("tulipe", "la", ["tu", "li", "pe"], 1, ["t", "u", "l", "i", "p"], "🌷"),
   R("plume", "la", ["plu", "me"], 1, ["p", "l", "u", "m"], "🪶"),
   R("sofa", "le", ["so", "fa"], 0, ["s", "o", "f", "a"], "🛋️"),
   R("fée", "la", ["fée"], 1, ["f", "é"], "🧚"),
   R("vélo", "le", ["vé", "lo"], 0, ["v", "é", "l", "o"], "🚲"),
-  R("olive", "la", ["o", "li", "ve"], 1, ["o", "l", "i", "v"], "🫒"),
-  R("lune", "la", ["lu", "ne"], 1, ["l", "u", "n"], "🌙"),
+  R("olive", "l'", ["o", "li", "ve"], 1, ["o", "l", "i", "v"], "🫒", { g: "f" }),
+  R("lune", "la", ["lu", "ne"], 1, ["l", "u", "n"], "🌙", N),
   R("radio", "la", ["ra", "di", "o"], 0, ["r", "a", "d", "i", "o"], "📻"),
   R("dé", "le", ["dé"], 0, ["d", "é"], "🎲"),
-  R("nid", "le", ["nid"], 1, ["n", "i"], "🪹"),
+  R("nid", "le", ["nid"], 1, ["n", "i"], "🪹", C),
   R("salade", "la", ["sa", "la", "de"], 1, ["s", "a", "l", "a", "d"], "🥗"),
   R("piano", "le", ["pi", "a", "no"], 0, ["p", "i", "a", "n", "o"], "🎹"),
   R("vache", "la", ["va", "che"], 1, ["v", "a", "ch"], "🐄"),
   R("chat", "le", ["chat"], 1, ["ch", "a"], "🐱"),
-  R("judo", "le", ["ju", "do"], 0, ["j", "u", "d", "o"], "🥋"),
+  R("judo", "le", ["ju", "do"], 0, ["j", "u", "d", "o"], "🥋", N),
   R("loup", "le", ["loup"], 1, ["l", "ou"], "🐺"),
   R("mouton", "le", ["mou", "ton"], 0, ["m", "ou", "t", "on"], "🐑"),
   R("lion", "le", ["li", "on"], 0, ["l", "i", "on"], "🦁"),
   R("robot", "le", ["ro", "bot"], 1, ["r", "o", "b", "o"], "🤖"),
   R("banane", "la", ["ba", "na", "ne"], 1, ["b", "a", "n", "a", "n"], "🍌"),
-  R("cabane", "la", ["ca", "ba", "ne"], 1, ["c", "a", "b", "a", "n"], "🛖"),
+  R("cabane", "la", ["ca", "ba", "ne"], 1, ["c", "a", "b", "a", "n"], "🛖", C),
+  // Lot F
+  R("papa", "", ["pa", "pa"], 0, ["p", "a", "p", "a"], "👨", { g: "m", sansPluriel: true, personne: true }),
+  R("mamie", "", ["ma", "mie"], 1, ["m", "a", "m", "i"], "👵", { g: "f", sansPluriel: true, personne: true }),
+  R("télé", "la", ["té", "lé"], 0, ["t", "é", "l", "é"], "📺"),
+  R("pile", "la", ["pi", "le"], 1, ["p", "i", "l"], "🔋"),
+  R("vis", "la", ["vis"], 0, ["v", "i", "s"], "🔩"),
+  R("patate", "la", ["pa", "ta", "te"], 1, ["p", "a", "t", "a", "t"], "🥔"),
+  R("porte", "la", ["por", "te"], 1, ["p", "o", "r", "t"], "🚪"),
+  R("note", "la", ["no", "te"], 1, ["n", "o", "t"], "🎵"),
+  R("navire", "le", ["na", "vi", "re"], 1, ["n", "a", "v", "i", "r"], "🚢", C),
+  R("tortue", "la", ["tor", "tue"], 1, ["t", "o", "r", "t", "u"], "🐢"),
+  R("cheval", "le", ["che", "val"], 0, ["ch", "e", "v", "a", "l"], "🐴", N),
+  R("souris", "la", ["sou", "ris"], 1, ["s", "ou", "r", "i"], "🐁"),
+  R("poule", "la", ["pou", "le"], 1, ["p", "ou", "l"], "🐔"),
+  R("loupe", "la", ["lou", "pe"], 1, ["l", "ou", "p"], "🔍"),
+  R("soupe", "la", ["sou", "pe"], 1, ["s", "ou", "p"], "🍲", N),
+  R("boule", "la", ["bou", "le"], 1, ["b", "ou", "l"], "🎱"),
+  R("douche", "la", ["dou", "che"], 1, ["d", "ou", "ch"], "🚿"), // (l'image est un pommeau : « dans » se lirait mal)
+  R("loutre", "la", ["lou", "tre"], 1, ["l", "ou", "t", "r"], "🦦"),
+  R("fourmi", "la", ["four", "mi"], 0, ["f", "ou", "r", "m", "i"], "🐜"),
+  R("nounours", "le", ["nou", "nours"], 0, ["n", "ou", "n", "ou", "r", "s"], "🧸"),
+  R("bouée", "la", ["bou", "ée"], 1, ["b", "ou", "é"], "🛟"),
+  R("violon", "le", ["vi", "o", "lon"], 0, ["v", "i", "o", "l", "on"], "🎻"),
+  R("savon", "le", ["sa", "von"], 0, ["s", "a", "v", "on"], "🧼"),
+  R("bonbon", "le", ["bon", "bon"], 0, ["b", "on", "b", "on"], "🍬"),
+  R("cochon", "le", ["co", "chon"], 0, ["c", "o", "ch", "on"], "🐖"),
+  R("tournesol", "le", ["tour", "ne", "sol"], 0, ["t", "ou", "r", "n", "e", "s", "o", "l"], "🌻"),
+  R("renard", "le", ["re", "nard"], 1, ["r", "e", "n", "a", "r"], "🦊"),
+  R("bébé", "le", ["bé", "bé"], 0, ["b", "é", "b", "é"], "👶", { personne: true }),
+  R("robe", "la", ["ro", "be"], 1, ["r", "o", "b"], "👗"),
+  R("arbre", "l'", ["ar", "bre"], 1, ["a", "r", "b", "r"], "🌳", { g: "m" }),
+  R("livre", "le", ["li", "vre"], 1, ["l", "i", "v", "r"], "📖"),
+  R("bus", "le", ["bus"], 0, ["b", "u", "s"], "🚌", C),
+  R("blé", "le", ["blé"], 0, ["b", "l", "é"], "🌾", N),
+  R("café", "le", ["ca", "fé"], 0, ["c", "a", "f", "é"], "☕", N),
+  R("clé", "la", ["clé"], 0, ["c", "l", "é"], "🔑"),
+  R("colis", "le", ["co", "lis"], 1, ["c", "o", "l", "i"], "📦", C),
+  R("carte", "la", ["car", "te"], 1, ["c", "a", "r", "t"], "🗺️"),
+  R("crabe", "le", ["cra", "be"], 1, ["c", "r", "a", "b"], "🦀"),
+  R("cactus", "le", ["cac", "tus"], 0, ["c", "a", "c", "t", "u", "s"], "🌵"),
+  R("castor", "le", ["cas", "tor"], 0, ["c", "a", "s", "t", "o", "r"], "🦫"),
+  R("école", "l'", ["é", "co", "le"], 1, ["é", "c", "o", "l"], "🏫", { g: "f", contenant: true }),
+  R("brocoli", "le", ["bro", "co", "li"], 0, ["b", "r", "o", "c", "o", "l", "i"], "🥦"),
+  R("chocolat", "le", ["cho", "co", "lat"], 1, ["ch", "o", "c", "o", "l", "a"], "🍫"),
+  R("crocodile", "le", ["cro", "co", "di", "le"], 1, ["c", "r", "o", "c", "o", "d", "i", "l"], "🐊"),
+  R("cartable", "le", ["car", "ta", "ble"], 1, ["c", "a", "r", "t", "a", "b", "l"], "🎒", C),
+  R("canard", "le", ["ca", "nard"], 1, ["c", "a", "n", "a", "r"], "🦆"),
+  R("licorne", "la", ["li", "cor", "ne"], 1, ["l", "i", "c", "o", "r", "n"], "🦄"),
+  R("flocon", "le", ["flo", "con"], 0, ["f", "l", "o", "c", "on"], "❄️"),
+  R("camion", "le", ["ca", "mi", "on"], 0, ["c", "a", "m", "i", "on"], "🚚", C),
+  R("dragon", "le", ["dra", "gon"], 0, ["d", "r", "a", "g", "on"], "🐉"),
+  R("tigre", "le", ["ti", "gre"], 1, ["t", "i", "g", "r"], "🐯"),
+  R("avion", "l'", ["a", "vi", "on"], 0, ["a", "v", "i", "on"], "✈️", { g: "m" }),
+  R("panda", "le", ["pan", "da"], 0, ["p", "an", "d", "a"], "🐼"),
+  R("maman", "", ["ma", "man"], 0, ["m", "a", "m", "an"], "👩", { g: "f", sansPluriel: true, personne: true }),
+  R("plante", "la", ["plan", "te"], 1, ["p", "l", "an", "t"], "🪴"),
+  R("ancre", "l'", ["an", "cre"], 1, ["an", "c", "r"], "⚓", { g: "f" }),
+  R("mandarine", "la", ["man", "da", "ri", "ne"], 1, ["m", "an", "d", "a", "r", "i", "n"], "🍊"),
+  R("manchot", "le", ["man", "chot"], 1, ["m", "an", "ch", "o"], "🐧"),
+  R("volcan", "le", ["vol", "can"], 0, ["v", "o", "l", "c", "an"], "🌋"),
+  R("écharpe", "l'", ["é", "char", "pe"], 1, ["é", "ch", "a", "r", "p"], "🧣", { g: "f" }),
+  R("lapin", "le", ["la", "pin"], 0, ["l", "a", "p", "in"], "🐇"),
+  R("sapin", "le", ["sa", "pin"], 0, ["s", "a", "p", "in"], "🌲"),
+  R("voiture", "la", ["voi", "tu", "re"], 1, ["v", "oi", "t", "u", "r"], "🚗", C),
+  R("poire", "la", ["poi", "re"], 1, ["p", "oi", "r"], "🍐"),
+  R("étoile", "l'", ["é", "toi", "le"], 1, ["é", "t", "oi", "l"], "⭐", { g: "f" }),
+  R("miroir", "le", ["mi", "roir"], 0, ["m", "i", "r", "oi", "r"], "🪞"),
+  R("tiroir", "le", ["ti", "roir"], 0, ["t", "i", "r", "oi", "r"], "🗄️", C),
+  R("bois", "le", ["bois"], 1, ["b", "oi"], "🪵", N),
 ];
-// Mots-outils : appris globalement, affichés soulignés en pointillés.
-export const SIGHT_WORDS = ["le", "la", "et", "est", "sur"];
+/** Le mot avec son article, comme on l'écrit et le lit : « la moto », « l'avion », « papa ». */
+export const avecArticle = (r: ReadWord) => (r.art === "l'" ? `l'${r.w}` : r.art ? `${r.art} ${r.w}` : r.w);
+/** Le pluriel lu (« deux motos ») : un s muet de plus, sauf si le mot finit déjà par s, x ou z (« deux souris »). */
+export function pluriel(r: ReadWord): ReadWord {
+  if (/[sxz]$/.test(r.w)) return r;
+  const syl = [...r.syl];
+  syl[syl.length - 1] += "s";
+  return { ...r, w: `${r.w}s`, syl, mute: r.mute + 1 };
+}
+// Mots-outils : appris globalement, affichés soulignés en pointillés (lot F : sous, dans, deux, trois, l').
+export const SIGHT_WORDS = ["le", "la", "l'", "et", "est", "sur", "sous", "dans", "deux", "trois"];
 
 // Un emoji de l'appli s'affiche avec son image de l'imagier (finition album, livraison 3) ; l'emoji lui-même seulement
 // s'il n'a pas d'image. Même place, même taille (1 em) : la mise en page des activités ne bouge pas.

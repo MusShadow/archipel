@@ -102,15 +102,26 @@ describe("le volcan coupé dessiné (la coupe vivante, depuis le lot D)", () => 
   withDom("les cinq parties sont touchables, chacune avec sa zone ; les zones sont posées par-dessus toutes les images", () => {
     let vu = 0;
     for (let g = 1; g <= 40 && vu < 3; g++) {
-      const { stage } = rendu("volcan", 1, g);
+      const { stage, item } = rendu("volcan", 1, g);
       const svg = stage.querySelector(".vv svg");
-      if (!svg || !svg.querySelector("[data-t]")) { stage.remove(); continue; }
+      // (lot F : au premier niveau aussi l'intrus, les outils d'Octave, « Octave se trompe » ; le volcan endormi du
+      // drapeau n'a ni lave ni nuage à toucher)
+      if (!svg || !svg.querySelector("[data-t]") || item.kind === "outil") { stage.remove(); continue; }
       vu++;
       for (const t of ["chambre", "cheminee", "cratere", "coulee", "cendres"]) expect(svg.querySelector(`[data-t="${t}"]`)).not.toBeNull();
-      expect(svg.querySelectorAll(".hit").length).toBe(6); // la coulée a deux tracés, un sur chaque pente
-      // une image SVG se touche sur tout son rectangle : le calque des zones est le dernier, au-dessus de tout
-      expect(svg.lastElementChild!.getAttribute("data-p")).toBe("zones");
-      expect(svg.lastElementChild!.querySelectorAll("image").length).toBe(0);
+      // la coulée a deux tracés, un sur chaque pente ; l'intrus a sa zone à lui
+      expect(svg.querySelectorAll(".hit").length).toBe(item.kind === "intrus" ? 7 : 6);
+      // une image SVG se touche sur tout son rectangle : le calque des zones est le dernier, au-dessus de tout (sauf
+      // l'intrus, posé par-dessus : son image est dans sa propre zone, plus grande qu'elle)
+      const dernier = svg.lastElementChild!;
+      if (item.kind === "intrus") {
+        expect(dernier.getAttribute("data-p")).toBe("intrus");
+        expect(dernier.querySelector('[data-t="intrus"] image')).not.toBeNull();
+        expect(dernier.previousElementSibling!.getAttribute("data-p")).toBe("zones");
+      } else {
+        expect(dernier.getAttribute("data-p")).toBe("zones");
+        expect(dernier.querySelectorAll("image").length).toBe(0);
+      }
       stage.remove();
     }
     expect(vu).toBe(3);

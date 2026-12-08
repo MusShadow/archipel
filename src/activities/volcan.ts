@@ -20,12 +20,14 @@ import { sfx } from "../services";
 import { image } from "../design/dessins";
 import { etincelles, lancer, mouvementReduit, scene, type Geste } from "../design/marionnette";
 import { glow, h, sleep } from "../ui";
+import { urlImage } from "../images";
+import { imageImagier } from "../imagier";
 import { COUPE_PARTS, PART_LABEL, VART, vartSVG, volcanStickerSVG, type CoupePart } from "./volcan_art";
 import { VV_CHEMINEE, VV_POCHE, VV_SOLEIL, activable, coupeVivante, octaveHabille, type CoupeVivante, type Tenue } from "./volcan_scene";
 
 const PARTIES = "DECOUV.VOLCAN.PARTIES", ERUPTION = "DECOUV.VOLCAN.ERUPTION", LAVE = "DECOUV.VOLCAN.LAVE",
   TYPES = "DECOUV.VOLCAN.TYPES", METIER = "DECOUV.VOLCAN.METIER", MONDE = "DECOUV.VOLCAN.MONDE";
-type Kind = "partie" | "suite" | "ordre" | "eruption" | "lave" | "type" | "metier" | "monde";
+type Kind = "partie" | "intrus" | "outil" | "erreur" | "suite" | "ordre" | "eruption" | "lave" | "type" | "metier" | "monde";
 interface Opt { art: string; label: string; flag?: boolean }
 export interface VolcanItem extends Item {
   kind: Kind; key: string; chap: string; target: string; choices: string[]; opts: Record<string, Opt>;
@@ -35,6 +37,8 @@ export interface VolcanItem extends Item {
   habit?: Habit;
   /** Ce qu'il porte quand la question arrive (posé par intro(), d'après la partie). */
   porte?: Tenue;
+  /** Lot F : l'intrus caché dans le volcan, l'outil d'Octave à glisser, ou ce qu'Octave montre (vrai) et dit (dit). */
+  intrus?: string; outil?: string; vrai?: CoupePart; dit?: CoupePart;
 }
 
 // Image : un dessin maison (VART) ou un emoji du système.
@@ -62,6 +66,88 @@ export const PARTS: Record<CoupePart, { cest: string; clue: string; why: string;
 const PART_RETRY = (k: CoupePart) => `${PARTS[k].cest} Cherche encore !`;
 const PART_HINT3 = "Regarde bien : c'est par ici.";
 const PART_HINT4 = (k: CoupePart) => `Regarde, ça brille ici. ${PARTS[k].why}`;
+
+// ---------- 1 bis. Lot F (retours de l'essai : « les premières questions se répètent ») ----------
+// Trois autres façons de jouer avec le volcan coupé en deux, au premier niveau :
+// - l'intrus : quelque chose n'a rien à faire dans le volcan (un poisson dans la poche de magma…) : on le touche ;
+// - les outils d'Octave : on glisse son drone, son thermomètre ou son drapeau au bon endroit (ou on touche l'endroit) ;
+// - Octave se trompe : il montre une partie et dit un nom ; a-t-il raison ? S'il se trompe, on lui montre la bonne.
+// Une partie du volcan ne revient pas deux fois dans une même partie de jeu (identity : « part:… », voir freshItem).
+const NOM: Record<CoupePart, string> = { chambre: "la poche de magma", cheminee: "la cheminée", cratere: "le cratère", coulee: "la lave", cendres: "le nuage de cendres" };
+const LIEU: Record<CoupePart, string> = {
+  chambre: "tout en bas, dans la poche de magma", cheminee: "au milieu, dans la cheminée", cratere: "tout en haut, dans le cratère",
+  coulee: "sur la lave qui coule", cendres: "dans le ciel, dans le nuage de cendres",
+};
+export interface Intrus { id: string; e: string; ou: CoupePart; x: number; y: number; t: number; nom: string; why: string }
+export const INTRUS: Intrus[] = [
+  { id: "poisson", e: "🐟", ou: "chambre", x: 174, y: 138, t: 24, nom: "le poisson", why: "Un poisson dans la poche de magma ? Il aurait bien trop chaud ! Les poissons vivent dans l'eau." },
+  { id: "grenouille", e: "🐸", ou: "chambre", x: 126, y: 138, t: 23, nom: "la grenouille", why: "Une grenouille dans la poche de magma ? Elle aurait bien trop chaud ! Les grenouilles aiment l'eau fraîche." },
+  { id: "bonhomme", e: "⛄", ou: "coulee", x: 207, y: 80, t: 26, nom: "le bonhomme de neige", why: "Un bonhomme de neige sur la lave ? Il fondrait tout de suite ! La lave est bien plus chaude qu'un four." },
+  { id: "manchot", e: "🐧", ou: "coulee", x: 112, y: 69, t: 24, nom: "le manchot", why: "Un manchot sur la lave ? Lui, il aime la glace et la neige, pas le feu !" },
+  { id: "glace", e: "🍦", ou: "cratere", x: 150, y: 34, t: 22, nom: "la glace", why: "Une glace dans le cratère ? Elle fondrait tout de suite ! Le cratère est plein de lave." },
+  { id: "chocolat", e: "🍫", ou: "cratere", x: 150, y: 35, t: 22, nom: "le chocolat", why: "Du chocolat dans le cratère ? Il fondrait en un instant ! Le cratère est plein de lave." },
+  { id: "nounours", e: "🧸", ou: "cheminee", x: 150, y: 94, t: 24, nom: "le nounours", why: "Un nounours dans la cheminée ? Il brûlerait ! Dans la cheminée, il n'y a que le magma qui monte." },
+  { id: "glacon", e: "🧊", ou: "cheminee", x: 150, y: 82, t: 20, nom: "le glaçon", why: "Un glaçon dans la cheminée ? Il fondrait tout de suite ! La cheminée est pleine de magma brûlant." },
+  { id: "canard", e: "🦆", ou: "cendres", x: 174, y: 14, t: 22, nom: "le canard", why: "Un canard dans le nuage de cendres ? Il ne pourrait pas respirer ! Les oiseaux s'en vont loin du volcan." },
+  { id: "ballon", e: "🎈", ou: "cendres", x: 126, y: 14, t: 22, nom: "le ballon", why: "Un ballon dans le nuage de cendres ? Il éclaterait ! Le volcan lance des cendres et des pierres brûlantes." },
+];
+export const INTRUS_Q = {
+  prompt: "Oh ! Quelque chose n'a rien à faire dans ce volcan. Trouve-le, et touche-le !",
+  clue: "Cherche quelque chose qu'on ne trouve jamais dans un volcan : il y ferait bien trop chaud !",
+};
+export const intrusRetry = (k: CoupePart) => `${cap(NOM[k])}, c'est bien une partie du volcan. Cherche ce qui n'a rien à faire là !`;
+export const intrusHint3 = (x: Intrus) => `Regarde bien ${LIEU[x.ou]}.`;
+export const intrusHint4 = (x: Intrus) => `Regarde, ça brille ici. ${x.why}`;
+
+/** Les outils d'Octave : on glisse l'outil sur la bonne partie (ou on touche la partie). etat : le volcan éveillé
+ *  (après l'éruption) ou endormi (le drapeau, tout en haut d'un volcan qui dort). */
+/** Où va un outil : « jusqu'au cratère », « jusqu'à la lave »… */
+const JUSQUA: Record<CoupePart, string> = { chambre: "jusqu'à la poche de magma", cheminee: "jusqu'à la cheminée", cratere: "jusqu'au cratère", coulee: "jusqu'à la lave", cendres: "jusqu'au nuage de cendres" };
+/** x, y : où l'outil se pose ; ou : où il va, dit par l'indice 3 ; vise : pour le thermomètre, qui revient dans la main
+ *  d'Octave (x, y) et vise la lave de loin (un trait de visée jusqu'au point vise). */
+export interface Outil { id: string; art: string; nom: string; etat: "apres" | "calme"; cible: CoupePart; x: number; y: number; ou: string; vise?: [number, number]; prompt: string; clue: string; why: string }
+export const OUTILS: Outil[] = [
+  { id: "drone-cratere", art: "drone", nom: "le drone", etat: "apres", cible: "cratere", x: 150, y: 24, ou: "tout en haut, au-dessus du cratère",
+    prompt: "Octave veut voir le fond du cratère, sans s'approcher. Fais voler son drone au-dessus du cratère !",
+    clue: "Le cratère, c'est le grand trou tout en haut du volcan.",
+    why: "Le drone vole au-dessus du cratère et le filme : Octave regarde de loin, à l'abri." },
+  { id: "drone-nuage", art: "drone", nom: "le drone", etat: "apres", cible: "cendres", x: 186, y: 16, ou: "dans le ciel, près du nuage de cendres",
+    prompt: "Octave veut savoir ce qu'il y a dans le nuage de cendres. Fais voler son drone jusqu'au nuage !",
+    clue: "Le nuage de cendres est dans le ciel, au-dessus du volcan.",
+    why: "Le drone vole jusqu'au nuage de cendres et le mesure : Octave reste loin, à l'abri." },
+  { id: "thermo-lave", art: "🌡️", nom: "le thermomètre", etat: "apres", cible: "coulee", x: 62, y: 94, vise: [206, 80], ou: "sur la lave, les rivières orange",
+    prompt: "Octave mesure la chaleur de la lave, de loin. Montre-lui où viser : glisse son thermomètre sur la lave !",
+    clue: "La lave, ce sont les rivières orange qui coulent sur le volcan.",
+    why: "Plus de mille degrés ! La lave est bien plus chaude qu'un four. Octave la mesure de loin : on ne touche jamais la lave." },
+  { id: "drapeau-cratere", art: "fanion", nom: "le drapeau", etat: "calme", cible: "cratere", x: 158, y: 30, ou: "tout en haut, au bord du cratère",
+    prompt: "Le volcan dort. Plante le drapeau d'Octave tout en haut, au bord du cratère !",
+    clue: "Tout en haut du volcan, il y a un grand trou : le cratère.",
+    why: "Le drapeau flotte tout en haut du volcan, au bord du cratère. Bravo, volcanologue !" },
+];
+export const outilRetry = (o: Outil, k: CoupePart) => `${PARTS[k].cest} ${o.clue}`;
+/** La partie du volcan dont parle une question du premier niveau (toucher, intrus, outil, Octave se trompe). */
+export function partieDe(it: { kind: string; target: string; intrus?: string; outil?: string; dit?: CoupePart }): CoupePart | null {
+  if (it.kind === "partie") return it.target as CoupePart;
+  if (it.kind === "erreur") return it.dit ?? null;
+  if (it.kind === "intrus") return INTRUS.find((x) => x.id === it.intrus)?.ou ?? null;
+  if (it.kind === "outil") return OUTILS.find((x) => x.id === it.outil)?.cible ?? null;
+  return null;
+}
+export const OUTIL_HINT3 = (o: Outil) => `Regarde : c'est ${o.ou}.`;
+export const OUTIL_ENCORE = (o: Outil) => `Glisse ${o.nom} ${JUSQUA[o.cible]}. ${o.clue}`;
+export const OUTIL_HINT4 = (o: Outil) => `Regarde, ça brille ici. Glisse ${o.nom} jusque-là !`;
+
+/** Octave se trompe (ou pas) : il montre une partie (vrai) et dit un nom (dit). */
+export const erreurPrompt = (dit: CoupePart) => `Octave montre une partie du volcan, et dit : « Ça, c'est ${NOM[dit]} ! » Est-ce qu'il a raison ?`;
+export const ERREUR_OUI = "Oui, il a raison.", ERREUR_NON = "Non, il se trompe.";
+export const erreurClue = (vrai: CoupePart) => `Regarde bien ce qu'il montre. ${PARTS[vrai].cest}`;
+export const erreurBon = (vrai: CoupePart) => `Oui ! Octave a raison. ${PARTS[vrai].why}`;
+export const erreurSi = (vrai: CoupePart) => `Si ! Il a raison. ${PARTS[vrai].cest}`;
+export const erreurFaux = (vrai: CoupePart) => `Non, regarde bien. ${PARTS[vrai].cest} Octave s'est trompé !`;
+export const erreurMontre = (vrai: CoupePart, dit: CoupePart) => `Oui, il se trompe ! ${PARTS[vrai].cest} Montre-lui ${NOM[dit]} !`;
+export const erreurFin = (dit: CoupePart) => `Bravo ! ${PARTS[dit].why}`;
+export const erreurEtape2 = (dit: CoupePart) => `Montre à Octave ${NOM[dit]} !`;
+export const erreurHint4 = (vrai: CoupePart, dit: CoupePart) => vrai === dit ? `C'est celle qui brille. ${PARTS[vrai].cest}` : `C'est celle qui brille : Octave s'est trompé. ${PARTS[vrai].cest}`;
 
 // ---------- 2. L'éruption ----------
 export const MONTE = {
@@ -335,6 +421,34 @@ function makePartie(r: Rng): VolcanItem {
     why: PARTS[target].why, win: `Oui ! ${PARTS[target].why}`, retry: Object.fromEntries(COUPE_PARTS.filter((k) => k !== target).map((k) => [k, PART_RETRY(k)])) };
 }
 
+function makeIntrus(r: Rng): VolcanItem {
+  const x = r.pick(INTRUS);
+  const parts = r.shuffle([...COUPE_PARTS]);
+  return { ...base("intrus", `intrus:${x.id}`, PARTIES, -0.4, "image", 1 / 6), target: "intrus", choices: ["intrus", ...parts], intrus: x.id,
+    opts: Object.fromEntries([["intrus", { art: x.e, label: cap(x.nom) }], ...parts.map((k) => [k, { art: "", label: PART_LABEL[k] }])]),
+    scene: ["coupe"], prompt: INTRUS_Q.prompt, clue: INTRUS_Q.clue, why: x.why, win: `Oui ! ${x.why}`,
+    retry: Object.fromEntries(parts.map((k) => [k, intrusRetry(k)])) };
+}
+function makeOutil(r: Rng): VolcanItem {
+  const o = r.pick(OUTILS);
+  const parts = COUPE_PARTS.filter((k) => o.etat === "apres" || (k !== "coulee" && k !== "cendres"));
+  return { ...base("outil", `outil:${o.id}`, PARTIES, -0.2, "manipulation", 1 / parts.length), target: o.cible, choices: [...parts], outil: o.id,
+    opts: Object.fromEntries(parts.map((k) => [k, { art: "", label: PART_LABEL[k] }])), scene: ["coupe"],
+    prompt: o.prompt, clue: o.clue, why: o.why, win: `Bravo ! ${o.why}`,
+    retry: Object.fromEntries(parts.filter((k) => k !== o.cible).map((k) => [k, outilRetry(o, k)])) };
+}
+function makeErreur(r: Rng): VolcanItem {
+  const vrai = r.pick([...COUPE_PARTS]);
+  const juste = r.next() < 0.4;
+  const dit = juste ? vrai : r.pick(COUPE_PARTS.filter((k) => k !== vrai));
+  // la réponse : « oui » s'il a raison ; sinon « non », puis on touche la partie qu'il a nommée (dit)
+  const target = juste ? "oui" : "non";
+  return { ...base("erreur", `erreur:${vrai}:${dit}`, PARTIES, juste ? -0.1 : 0.3, "image", 1 / 2), target, choices: ["oui", "non"], vrai, dit,
+    opts: { oui: { art: "👍", label: ERREUR_OUI }, non: { art: "👍", label: ERREUR_NON } }, scene: ["coupe"],
+    prompt: erreurPrompt(dit), clue: erreurClue(vrai), why: PARTS[juste ? vrai : dit].why, win: juste ? erreurBon(vrai) : erreurFin(dit),
+    retry: juste ? { non: erreurSi(vrai) } : { oui: erreurFaux(vrai), ...Object.fromEntries(COUPE_PARTS.filter((k) => k !== dit).map((k) => [k, PART_RETRY(k)])) } };
+}
+
 function makeSuite(r: Rng, edge: Edge, easy: boolean): VolcanItem {
   const no = new Set<StepId>([edge.from, ...succ(edge.from), ...alike(edge.to)]);
   if (easy) for (const s of succ(edge.to)) no.add(s);
@@ -404,7 +518,8 @@ function makeMonde(r: Rng): VolcanItem {
 
 function byLevel(lv: number, r: Rng): VolcanItem {
   const x = r.next();
-  if (lv <= 1) return makePartie(r);
+  // lot F : au premier niveau, quatre façons de jouer avec la coupe (toucher, l'intrus, les outils, Octave se trompe)
+  if (lv <= 1) return x < 0.34 ? makePartie(r) : x < 0.58 ? makeIntrus(r) : x < 0.8 ? makeOutil(r) : makeErreur(r);
   // lot D bis : le magma qui monte et la lave qui refroidit sont les scènes du début et de la fin de chaque partie
   if (lv === 2) return x < 0.45 ? makeSuite(r, r.pick(EDGES.filter((e) => e.q)), true) : x < 0.8 ? makeOrdre(r) : fromQ("eruption", ERUPTION, COUCHES_Q, r);
   if (lv === 3) return fromQ("lave", LAVE, r.pick(LAVE_Q), r);
@@ -427,6 +542,155 @@ function renderCoupe(item: VolcanItem, view: View) {
     });
   });
   view.stage.appendChild(cv.el);
+  (view.stage as any)._vv = cv;
+}
+
+// ---------- Lot F : l'intrus, les outils d'Octave, Octave se trompe ----------
+const r1 = (n: number) => Math.round(n * 10) / 10;
+// Les parties touchées réagissent (comme dans « Touche… ») ; Octave réfléchit, puis la bonne explication.
+function toucherPartie(cv: CoupeVivante, g: Element, item: VolcanItem, view: View, cible: string) {
+  const t = g.getAttribute("data-t")!;
+  if (t !== "intrus") cv.reagir(t);
+  const ok = t === cible;
+  if (ok) cv.pose("waouh", true); else cv.pose("pense", false, 1500);
+  view.answer(ok, g, ok ? undefined : item.retry[t] ?? "Regarde bien, et écoute encore.");
+}
+
+function renderIntrus(item: VolcanItem, view: View) {
+  const x = INTRUS.find((i) => i.id === item.intrus)!;
+  const cv = coupeVivante({ etat: "apres", parties: true, label: "Un volcan coupé en deux : quelque chose n'a rien à faire là" });
+  const im = imageImagier(x.e);
+  const hit = Math.max(26, x.t + 8);
+  cv.sc.ajouter({ nom: "intrus", pivot: [x.x, x.y], etat: { o: 1 }, svg: `<g data-t="intrus" class="vpart vintrus" role="button" aria-label="${cap(x.nom)}">`
+    + (im ? `<image class="vintrus-im" href="${urlImage(im.fichier)}" x="${r1(x.x - x.t / 2)}" y="${r1(x.y - x.t / 2)}" width="${x.t}" height="${x.t}"/>` : "")
+    + `<rect class="hit" x="${r1(x.x - hit / 2)}" y="${r1(x.y - hit / 2)}" width="${hit}" height="${hit}" rx="8" fill="none" pointer-events="all"/></g>` });
+  activable(cv.svg.querySelector('[data-t="intrus"]')!);
+  cv.svg.querySelectorAll<SVGGElement>("[data-t]").forEach((g) => g.addEventListener("click", () => {
+    if (g.getAttribute("data-t") === "intrus" && item.target === "intrus" && !cv.el.classList.contains("fini")) {
+      // l'intrus s'en va (il s'envole, tout petit) ; des étincelles
+      cv.el.classList.add("fini");
+      void cv.sc.jouer([{ p: "intrus", de: 200, a: 600, vers: { y: -24, s: 0.4, o: 0 }, courbe: "entree" }, ...etincelles(cv.sc, x.x, x.y, 100, 10)]);
+    }
+    toucherPartie(cv, g, item, view, "intrus");
+  }));
+  view.stage.appendChild(cv.el);
+  (view.stage as any)._vv = cv;
+}
+
+// Le dessin d'un outil d'Octave : le drone (dessin du volcan), le thermomètre (imagier), le petit drapeau.
+const FANION = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 92 V10" stroke="#7A5632" stroke-width="7" stroke-linecap="round"/>`
+  + `<path d="M33 12 L86 28 L33 46 Z" fill="#2FB8C2" stroke="#273043" stroke-width="4" stroke-linejoin="round"/>`
+  + `<path d="M46 38 L56 24 L66 34 Z" fill="#FF7F50"/><ellipse cx="30" cy="93" rx="12" ry="4" fill="rgba(39,48,67,.22)"/></svg>`;
+const outilHTML = (o: Outil) => (o.art === "fanion" ? FANION : VART[o.art] ? vartSVG(o.art) : emoji(o.art));
+// Où l'outil attend, à côté d'Octave (sur son plateau, à gauche du volcan).
+export const OUTIL_DEPART = { x: 70, y: 112 };
+
+function renderOutil(item: VolcanItem, view: View) {
+  const o = OUTILS.find((x) => x.id === item.outil)!;
+  const cv = coupeVivante({ etat: o.etat, parties: true, label: o.etat === "calme" ? "Un volcan endormi, coupé en deux" : "Un volcan coupé en deux" });
+  // le volcan endormi : pas de lave ni de nuage à toucher
+  for (const k of COUPE_PARTS) if (!item.choices.includes(k)) cv.svg.querySelector(`[data-t="${k}"]`)?.remove();
+  const outil = h("button", { type: "button", class: `voutil voutil-${o.art === "🌡️" ? "thermo" : o.art}`, "aria-label": `${cap(o.nom)} d'Octave : glisse-le ${JUSQUA[o.cible]}, ou touche l'endroit`, html: outilHTML(o) });
+  const placer = (x: number, y: number) => { outil.style.left = `${(x / 280) * 100}%`; outil.style.top = `${(y / 160) * 100}%`; };
+  placer(OUTIL_DEPART.x, OUTIL_DEPART.y);
+  cv.el.appendChild(outil);
+  let fini = false, glisse = false, bouge = false, x0 = 0, y0 = 0, encore = 0;
+  const retour = () => { outil.classList.add("revient"); placer(OUTIL_DEPART.x, OUTIL_DEPART.y); setTimeout(() => outil.classList.remove("revient"), 450); };
+  const poser = (g: Element) => {
+    if (fini) return;
+    const t = g.getAttribute("data-t")!;
+    if (t === o.cible) {
+      fini = true;
+      outil.classList.add("revient", "pose");
+      placer(o.x, o.y);
+      cv.svg.querySelectorAll(".vpart").forEach((z) => z.setAttribute("tabindex", "-1"));
+      if (o.vise) {
+        // le thermomètre revient dans la main d'Octave ; un trait de visée montre la lave, de loin
+        const [vx, vy] = o.vise;
+        cv.sc.ajouter({ nom: "visee", pivot: [vx, vy], etat: { o: 0 }, svg: `<g class="vvisee" aria-hidden="true"><line x1="${o.x + 6}" y1="${o.y - 4}" x2="${vx}" y2="${vy}" stroke="#FFC145" stroke-width="1.6" stroke-dasharray="3 3" stroke-linecap="round"/>`
+          + `<circle cx="${vx}" cy="${vy}" r="5.5" fill="rgba(255,193,69,.22)" stroke="#FFC145" stroke-width="1.6"/></g>` });
+        void cv.sc.jouer([{ p: "visee", de: 200, a: 500, vers: { o: 1 } }, ...etincelles(cv.sc, vx, vy, 450, 10)]);
+      } else void cv.sc.jouer(etincelles(cv.sc, o.x, o.y, 300, 12));
+    } else retour();
+    toucherPartie(cv, g, item, view, o.cible);
+  };
+  // toucher une partie : l'outil y va (au clavier aussi : les parties sont des boutons)
+  cv.svg.querySelectorAll<SVGGElement>("[data-t]").forEach((g) => g.addEventListener("click", () => poser(g)));
+  // glisser l'outil du doigt
+  const sous = (e: PointerEvent) => {
+    for (const el of document.elementsFromPoint(e.clientX, e.clientY)) {
+      const z = el.closest?.("[data-t]");
+      if (z && cv.svg.contains(z)) return z;
+    }
+    return null;
+  };
+  outil.addEventListener("pointerdown", (e) => {
+    if (fini) return;
+    glisse = true; bouge = false; x0 = e.clientX; y0 = e.clientY;
+    outil.classList.add("tenu");
+    try { outil.setPointerCapture(e.pointerId); } catch { /* */ }
+  });
+  outil.addEventListener("pointermove", (e) => {
+    if (!glisse) return;
+    if (Math.hypot(e.clientX - x0, e.clientY - y0) > 6) bouge = true;
+    const r = cv.el.getBoundingClientRect();
+    if (!r.width) return;
+    placer(((e.clientX - r.left) / r.width) * 280, ((e.clientY - r.top) / r.height) * 160);
+  });
+  const lacher = (e: PointerEvent) => {
+    if (!glisse) return;
+    glisse = false;
+    outil.classList.remove("tenu");
+    if (!bouge) { retour(); return; }
+    const z = sous(e);
+    if (z) poser(z);
+    else { retour(); if (encore++ < 2) void view.say(OUTIL_ENCORE(o)); }
+  };
+  outil.addEventListener("pointerup", lacher);
+  outil.addEventListener("pointercancel", () => { glisse = false; outil.classList.remove("tenu"); retour(); });
+  view.stage.appendChild(cv.el);
+  (view.stage as any)._vv = cv;
+}
+
+function renderErreur(item: VolcanItem, view: View) {
+  const vrai = item.vrai!, dit = item.dit!, juste = vrai === dit;
+  const cv = coupeVivante({ etat: "apres", parties: true, label: "Un volcan coupé en deux : Octave montre une partie" });
+  cv.el.classList.add("vv-court", "vv-attend");
+  const zones = Array.from(cv.svg.querySelectorAll<SVGGElement>("[data-t]"));
+  // à l'étape 1, les parties du volcan ne sont pas des réponses (ni au doigt, ni pour VoiceOver)
+  zones.forEach((z) => { z.setAttribute("tabindex", "-1"); z.setAttribute("aria-disabled", "true"); });
+  // ce qu'Octave montre : la partie entourée (sans clignoter), et lui qui la montre
+  cv.svg.querySelector(`[data-t="${vrai}"]`)?.classList.add("montree");
+  cv.pose("montre");
+  const st = view.stage as HTMLElement & { _phase?: number };
+  st._phase = 1;
+  const row = h("div", { class: "choices verreur" });
+  for (const c of item.choices) {
+    const b = h("button", { type: "button", class: `card pickcard labelled wcard${c === "non" ? " pouce-bas" : ""}`, "data-t": c, "aria-label": item.opts[c].label,
+      html: `<span class="wart">${emoji("👍")}</span><span class="lab">${item.opts[c].label.replace(/\.$/, "")}</span>` });
+    // une mauvaise réponse : Octave réfléchit, puis montre de nouveau la partie
+    const pense = () => { cv.pose("pense"); setTimeout(() => { if (st._phase === 1 && cv.el.isConnected) cv.pose("montre"); }, 1500); };
+    b.addEventListener("click", () => {
+      if (st._phase !== 1) return;
+      if (c === "oui") { if (juste) cv.pose("waouh", true); else pense(); view.answer(juste, b, juste ? undefined : item.retry.oui); return; }
+      if (juste) { pense(); view.answer(false, b, item.retry.non); return; }
+      // il se trompe : on lui montre la bonne partie (l'oreille et le premier indice redisent cette consigne-là)
+      st._phase = 2;
+      item.prompt = erreurEtape2(dit);
+      const focus = row.contains(document.activeElement);
+      row.remove();
+      cv.el.classList.remove("vv-court", "vv-attend");
+      cv.svg.querySelector(".montree")?.classList.remove("montree");
+      zones.forEach((z) => { z.setAttribute("tabindex", "0"); z.removeAttribute("aria-disabled"); });
+      if (focus) zones[0]?.focus({ preventScroll: true }); // le clavier et VoiceOver ne perdent pas leur place
+      cv.pose("pense");
+      void view.say(erreurMontre(vrai, dit));
+    });
+    row.appendChild(b);
+  }
+  zones.forEach((g) => g.addEventListener("click", () => { if (st._phase === 2) toucherPartie(cv, g, item, view, dit); }));
+  // « oui » et « non » à côté du volcan (en dessous, en portrait) ; ensuite, le volcan reprend toute la place
+  view.stage.appendChild(h("div", { class: "verreur-wrap" }, cv.el, row));
   (view.stage as any)._vv = cv;
 }
 
@@ -674,6 +938,9 @@ export const volcan: ActivityModule<VolcanItem> = {
   card: `<span style="display:block;width:1.1em;height:1.1em">${vartSVG("sticker_volcan")}</span>`,
   pitch: "Le volcan d'Octave, pour devenir volcanologue et découvrir ce qui se cache dans un volcan.",
   startLevel: () => 1,
+  // Lot F : « Touche la lave » et « Dehors, le magma s'appelle la lave : où est-elle ? », c'est la même question ; et
+  // « Octave dit : la lave ! », presque : une partie du volcan ne revient pas deux fois dans une même partie de jeu.
+  identity: (it) => { const k = partieDe(it); return k ? `part:${k}` : it.key; },
 
   generate(level, ctx) {
     const r = ctx.rng;
@@ -752,6 +1019,9 @@ export const volcan: ActivityModule<VolcanItem> = {
 
   render(item, view) {
     if (item.kind === "partie") { renderCoupe(item, view); return; }
+    if (item.kind === "intrus") { renderIntrus(item, view); return; }
+    if (item.kind === "outil") { renderOutil(item, view); return; }
+    if (item.kind === "erreur") { renderErreur(item, view); return; }
     // les questions : en grand (volc-q), dans le même cadre que les autres activités
     const st = h("div", { class: "volc-q" });
     view.stage.appendChild(st);
@@ -812,8 +1082,41 @@ export const volcan: ActivityModule<VolcanItem> = {
   },
 
   hint(item, step, view) {
-    if (step === 1) return item.prompt;
+    if (step === 1) return item.prompt; // (« Octave se trompe », étape 2 : item.prompt est déjà erreurEtape2)
     const vv = (view.stage as any)._vv as CoupeVivante | undefined;
+    const zone = (t: string) => view.stage.querySelector(`.vv [data-t="${t}"]`);
+    if (item.kind === "intrus") {
+      const x = INTRUS.find((i) => i.id === item.intrus)!;
+      if (step === 2) return item.clue;
+      if (step === 3) { zone(x.ou)?.classList.add("hint"); vv?.pose("montre", false, 1800); return intrusHint3(x); }
+      zone("intrus")?.classList.add("glowing");
+      return intrusHint4(x);
+    }
+    if (item.kind === "outil") {
+      const o = OUTILS.find((x) => x.id === item.outil)!;
+      if (step === 2) return item.clue;
+      zone(o.cible)?.classList.add(step === 3 ? "hint" : "glowing");
+      vv?.pose("montre", false, 1800);
+      return step === 3 ? OUTIL_HINT3(o) : OUTIL_HINT4(o);
+    }
+    if (item.kind === "erreur") {
+      const vrai = item.vrai!, dit = item.dit!;
+      if ((view.stage as HTMLElement & { _phase?: number })._phase === 2) {
+        if (step === 2) return PARTS[dit].clue;
+        zone(dit)?.classList.add(step === 3 ? "hint" : "glowing");
+        return step === 3 ? PART_HINT3 : PART_HINT4(dit);
+      }
+      if (step === 2) return item.clue;
+      const bon = vrai === dit ? "oui" : "non";
+      const cartes = Array.from(view.stage.querySelectorAll<HTMLElement>(".verreur [data-t]"));
+      if (step === 3) {
+        const autre = cartes.find((c) => c.dataset.t !== bon);
+        if (autre) { autre.style.opacity = "0.25"; autre.style.pointerEvents = "none"; }
+        return "Ce n'est pas celle-là. Regarde ce qui reste.";
+      }
+      const right = cartes.find((c) => c.dataset.t === bon); if (right) glow(right);
+      return erreurHint4(vrai, dit);
+    }
     if (step === 2) return item.clue;
     if (item.kind === "partie") {
       const g = view.stage.querySelector(`[data-t="${item.target}"]`);
@@ -846,6 +1149,9 @@ export const volcan: ActivityModule<VolcanItem> = {
   tip(item) {
     switch (item.kind) {
       case "partie": return "dessinez ensemble un volcan coupé en deux, et nommez chaque partie : poche de magma, cheminée, cratère, lave, cendres.";
+      case "intrus": return "demandez-lui ce qui fondrait dans un volcan, et pourquoi : un glaçon, une glace, un bonhomme de neige… La lave est bien plus chaude qu'un four.";
+      case "outil": return "les volcanologues mesurent tout de loin : drones, thermomètres spéciaux, caméras. Cherchez ensemble une photo de drone au-dessus d'un cratère.";
+      case "erreur": return "jouez à vous tromper exprès sur un dessin de volcan : montrez le cratère en disant « la cheminée » ; votre enfant vous corrige.";
       case "suite": case "ordre": return "secouez doucement une bouteille d'eau gazeuse fermée, puis ouvrez-la au-dessus de l'évier : le gaz pousse le liquide vers le haut, comme le magma.";
       case "eruption": return "empilez des couches de pâte à modeler de couleurs différentes, puis coupez la pile en deux : on voit les couches, comme dans un volcan.";
       case "lave": return "faites fondre un carré de chocolat, puis laissez-le refroidir : liquide quand il est chaud, dur en refroidissant, comme la lave.";
@@ -869,6 +1175,22 @@ export function voiceLines(): { fam: string; text: string }[] {
     add("indice", p.clue); add("reussite", `Oui ! ${p.why}`); add("indice", PART_HINT4(k)); add("erreur", PART_RETRY(k));
   }
   add("indice", PART_HINT3);
+  // lot F : l'intrus, les outils d'Octave, Octave se trompe
+  add("consigne", INTRUS_Q.prompt); add("indice", INTRUS_Q.clue);
+  for (const x of INTRUS) { add("reussite", `Oui ! ${x.why}`); add("indice", intrusHint3(x)); add("indice", intrusHint4(x)); }
+  for (const k of COUPE_PARTS) add("erreur", intrusRetry(k));
+  for (const o of OUTILS) {
+    add("consigne", o.prompt); add("indice", o.clue); add("reussite", `Bravo ! ${o.why}`);
+    add("indice", OUTIL_HINT3(o)); add("indice", OUTIL_HINT4(o)); add("indice", OUTIL_ENCORE(o));
+    for (const k of COUPE_PARTS) if (k !== o.cible) add("erreur", outilRetry(o, k));
+  }
+  add("option", ERREUR_OUI); add("option", ERREUR_NON);
+  for (const vrai of COUPE_PARTS) {
+    add("consigne", erreurPrompt(vrai)); add("indice", erreurClue(vrai));
+    add("reussite", erreurBon(vrai)); add("erreur", erreurSi(vrai)); add("erreur", erreurFaux(vrai)); add("reussite", erreurFin(vrai));
+    add("consigne", erreurEtape2(vrai));
+    for (const dit of COUPE_PARTS) { add("indice", erreurHint4(vrai, dit)); if (dit !== vrai) add("indice", erreurMontre(vrai, dit)); }
+  }
   add("consigne", MONTE.prompt); add("indice", MONTE.clue); add("indice", MONTE.hint3); add("indice", MONTE.hint4); add("reussite", `Bravo ! ${MONTE.why}`);
   add("consigne", REFROIDIR.prompt); add("indice", REFROIDIR.clue); add("indice", REFROIDIR.hint3); add("indice", REFROIDIR.hint4); add("reussite", `Bravo ! ${REFROIDIR.why}`);
   for (const e of EDGES) {

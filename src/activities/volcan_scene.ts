@@ -290,6 +290,33 @@ export const VOLCAN_VIVANT_CSS = `
 .vv .vfinger.vf-soleil{animation:vf-soleil 2.2s ease-in-out 3 both}
 @keyframes vf-soleil{0%{left:8%;opacity:0}15%{opacity:1}80%{left:82%;opacity:1}100%{left:86%;opacity:0}}
 .vv-habille{width:max(150px,calc(var(--u) * 250));aspect-ratio:1/1;flex:0 0 auto}
+/* Lot F : l'intrus, les outils d'Octave (à glisser), Octave se trompe (la partie qu'il montre, entourée sans clignoter ;
+   la coupe un peu plus basse, pour laisser la place à « oui » et « non ») */
+.vv .vpart.montree rect.hit{fill:rgba(255,193,69,.16);stroke:#FFC145;stroke-width:2.2}
+.vv .vpart.montree path.hit{stroke:#FFC145;stroke-opacity:.34}
+.vv .vintrus-im{filter:drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #fff) drop-shadow(0 1.2px 1.2px rgba(39,48,67,.35))}
+.vv.vv-attend .vpart .hit{pointer-events:none}
+.vv.vv-attend .vpart{cursor:default}
+.verreur-wrap{display:flex;align-items:center;justify-content:center;gap:max(12px,calc(var(--u) * 24));width:100%;min-width:0}
+.verreur-wrap .vv.vv-court{flex:1 1 0;min-width:0;width:auto;max-width:calc((100vh - var(--btn) * 2 - 170px) * 280 / 160)}
+.verreur{flex-direction:column;flex:0 0 auto;width:auto;margin:0}
+@media (orientation:portrait){.verreur-wrap{flex-direction:column}.verreur{flex-direction:row;width:100%}
+  .verreur-wrap .vv.vv-court{flex:0 0 auto;max-width:none;width:min(96vw,calc((100vh - var(--btn) * 2 - 210px - max(84px,calc(var(--u) * 118))) * 280 / 160))}}
+.verreur .pickcard.labelled{flex-direction:row;min-height:0;height:max(84px,calc(var(--u) * 118));width:max(220px,calc(var(--u) * 340));gap:max(8px,calc(var(--u) * 14));padding:0 max(44px,calc(var(--u) * 60)) 0 max(12px,calc(var(--u) * 20))}
+.verreur .wart{width:max(52px,calc(var(--u) * 80));height:max(52px,calc(var(--u) * 80));font-size:max(52px,calc(var(--u) * 80));display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.verreur .lab{font-size:max(18px,calc(var(--u) * 28));text-align:left}
+.verreur .pouce-bas .wart{transform:rotate(180deg)}
+.vv .voutil{position:absolute;z-index:3;transform:translate(-50%,-50%);width:max(78px,9.5%);aspect-ratio:1/1;padding:0;border-radius:50%;
+  background:radial-gradient(circle at 40% 32%,#FFFFFF 0%,#FFF7EA 70%,#F6EAD5 100%);border:2px solid var(--bord,#E4D9C5);box-shadow:var(--ombre-posee,0 3px 8px rgba(39,48,67,.18));
+  display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none;-webkit-tap-highlight-color:transparent}
+.vv .voutil>svg,.vv .voutil>.emo{width:74%;height:74%;font-size:1px}
+.vv .voutil>.emo img{width:100%;height:100%;margin:0}
+.vv .voutil.tenu{cursor:grabbing;transform:translate(-50%,-50%) scale(1.08);box-shadow:0 10px 22px rgba(39,48,67,.28)}
+.vv .voutil.revient{transition:left var(--duree-long,400ms) var(--courbe-douce,ease),top var(--duree-long,400ms) var(--courbe-douce,ease),background-color .3s}
+.vv .voutil.pose{background:transparent;border-color:transparent;box-shadow:none;cursor:default}
+.vv .voutil-drone.pose{animation:vdrone 2.6s ease-in-out .5s infinite alternate}
+@keyframes vdrone{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,-58%)}}
+.vv .voutil:focus-visible{outline:3px solid #12737B;outline-offset:3px}
 /* la présentation : Octave qui s'habille, en grand, et le dessin du chapitre */
 .vintro{gap:max(10px,calc(var(--u) * 26))}
 .vintro-scene{width:min(78vw,max(300px,calc(var(--u) * 560)));aspect-ratio:420/300;flex:0 0 auto}

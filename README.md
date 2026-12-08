@@ -137,6 +137,35 @@ Plume parle avec une voix naturelle enregistrée à l'avance (voix de synthèse 
   Un mauvais choix n'est jamais juste aussi (pas de bouteilles neuves pour le plastique, qui peut aussi redevenir une
   bouteille ; pas de papier pour un produit en papier).
 
+## Retours de l'essai (décembre 2026), lot F
+
+- **Plume se repose, avec sa voix** : quand l'enfant touche son prénom alors que le temps de jeu est fini, la phrase
+  passait par la voix de l'appareil (le prénom retiré était celui du dernier enfant actif, et la voix naturelle n'était
+  pas encore chargée à l'ouverture). Tous les prénoms des profils sont retirés de ce que dit la voix, et la première
+  phrase attend la voix naturelle 2,5 s au plus.
+- **Lis et trouve** : 97 mots au lieu de 29 (tous dessinés par l'imagier), et des phrases de quatre sortes : « la moto
+  est sur le lit », « … est sous le lit », « le rat est dans la cabane » (avec un contenant : la cabane, le tiroir, le
+  camion…), « deux motos », « trois motos » (le s du pluriel en gris), en plus de « … et … ». « l' » se colle au mot
+  (« l'avion »), l'article ne se sépare jamais de son nom en fin de ligne. Les mots qu'il n'a pas lus depuis le plus
+  longtemps passent d'abord, d'une séance à l'autre (`objets()`, gardé dans le profil) : un mot qu'il vient de lire ne
+  revient pas dans la même séance. Les personnes (papa, maman, papi, mamie, le bébé) ne vont ni sur, ni sous, ni dans
+  quelque chose. Chaque phrase possible a sa voix naturelle (les morceaux « la moto » | « est sous le lit » se
+  recollent).
+- **« Pot de yaourt »** se disait « pot de your » : la voix lit « pot deu ya-ourte » (`voix/prononciation.json`).
+- **Répondre après la question** (espace parent, Réglages, « Écoute de … », pour chaque enfant) : pendant que Plume
+  pose la question, les réponses restent visibles mais pâles, et ne réagissent pas (ni au doigt, ni au clavier) ;
+  l'oreille reste éclairée, et fait un petit signe si l'enfant touche trop tôt (l'oreille et Plume attendent aussi la
+  fin de la question). Les réponses s'éveillent en douceur dès que Plume a fini. Ensuite, la réécoute (l'oreille) ne
+  les rendort pas ; et si la voix ne part pas, elles s'éveillent quand même.
+- **Le volcan, au premier niveau** : une partie du volcan ne revient plus deux fois dans une partie de jeu (« touche la
+  lave » et « où est la lave ? » comptent pour une seule). Trois nouvelles façons de jouer avec le volcan coupé en deux :
+  l'intrus (un poisson dans la poche de magma, un bonhomme de neige sur la lave… : dix intrus), les outils d'Octave à
+  glisser au bon endroit (son drone au-dessus du cratère ou jusqu'au nuage, son thermomètre qui vise la lave de loin :
+  il revient dans la main d'Octave et un trait de visée montre la lave ; son drapeau au bord du cratère d'un volcan
+  endormi ; toucher l'endroit marche aussi), et « Octave se trompe » (il montre une partie et dit un nom : a-t-il
+  raison ? sinon, on lui montre la bonne). Au premier niveau, chaque question compte pour la partie du volcan dont elle
+  parle : la lave (touchée, visée au thermomètre, ou avec un intrus dessus) ne revient pas dans la même partie de jeu.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant

@@ -28,7 +28,7 @@ const { makeRng } = await import("../../src/core");
 const { FLAGS, CONTINENTS, cap } = await import("../../src/flags");
 const { DRAWINGS } = await import("../../src/drawings");
 const { LAYOUTS, SYMBOLS } = await import("../../src/screens/myflag");
-const { SOUND_WORDS, READ_WORDS } = await import("../../src/lexique");
+const { SOUND_WORDS, READ_WORDS, avecArticle } = await import("../../src/lexique");
 const { SENTINEL_NAME } = await import("../../src/voix");
 const { spokenOptions } = await import("../../src/host");
 
@@ -149,10 +149,11 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
   const { voiceLines } = await import("../../src/activities/atelierdrapeaux");
   if (!ONLY || ONLY.includes("atelierdrapeaux")) for (const x of voiceLines()) add(x.text, x.fam);
 }
-// Le partage du goûter, le marché, flotte ou coule (retours de l'essai, lot B), les visages du théâtre (lot C) : la
+// Le partage du goûter, le marché, flotte ou coule (retours de l'essai, lot B), les visages du théâtre (lot C), « Lis et
+// trouve » (lot F : près de 100 mots, phrases avec sur, sous, dans, deux, trois) : la
 // liste complète de leurs phrases, pour chaque gourmandise, chaque fruit, chaque objet et chaque émotion (le hasard des
 // séances simulées n'en voit qu'une partie).
-for (const id of ["partage", "marche", "flotte", "theatre"]) {
+for (const id of ["partage", "marche", "flotte", "theatre", "lis"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }
@@ -164,17 +165,6 @@ where = "drapeau:intro";
 for (const f of FLAGS as any[]) add(`Voici le drapeau ${f.of}. ${cap(f.desc)}.`);
 where = "drapeau:erreur";
 for (const c of CONTINENTS) add(`Ça, c'est l'${c.label}. Cherche encore !`);
-where = "lis:indice";
-const art = (r: any) => (r.art ? `${r.art} ${r.w}` : r.w);
-READ_WORDS.forEach((a: any, i: number) => {
-  const b: any = READ_WORDS[(i + 1) % READ_WORDS.length], c: any = READ_WORDS[(i + 7) % READ_WORDS.length];
-  for (const [x, y] of [[a, b], [b, a], [a, c]]) {
-    add(`Ça se lit : ${art(x)} est sur ${art(y)}.`, "lis:indice"); add(`Ça se lit : ${art(x)} et ${art(y)}.`, "lis:indice");
-    const s1 = `${art(x)} est sur ${art(y)}`, s2 = `${art(x)} et ${art(y)}`;
-    add(`Oui ! ${s1.charAt(0).toUpperCase()}${s1.slice(1)}.`, "lis:reussite"); add(`Oui ! ${s2.charAt(0).toUpperCase()}${s2.slice(1)}.`, "lis:reussite");
-  }
-});
-
 // ---------- Hôte des activités ----------
 where = "hote";
 for (const x of [...PRAISE, ...PRAISE_AFTER_EFFORT, ...RETRY]) add(x);
@@ -284,7 +274,8 @@ where = "mots";
 for (let n = 0; n <= 100; n++) add(String(n));
 for (const s of Object.values(SAY_SYL)) add(s);
 for (const w of SOUND_WORDS) { add(w.w); for (const s of w.say) add(s); }
-for (const w of READ_WORDS) { add(w.w); if (w.art) add(`${w.art} ${w.w}`); for (const s of w.syl) add(s); }
+// « Lis et trouve » ne dit que la première syllabe d'un mot (indice 2), et le mot avec son article (« l'avion »).
+for (const w of READ_WORDS) { add(w.w); if (w.art) add(avecArticle(w)); add(w.syl[0]); }
 for (const w of WORDS) add(w.w);
 for (const f of FLAGS) { add(f.name); add(f.the); }
 for (const c of CONTINENTS) add(c.label);

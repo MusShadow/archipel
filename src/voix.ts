@@ -45,8 +45,11 @@ export const textKey = (text: string) => keyOf(finalize(tokenize(text)));
 
 // Le prénom de l'enfant n'est jamais enregistré : la voix naturelle dit la phrase sans lui
 // (« Bonjour Léa ! » → « Bonjour ! », « l'île de Léa » → « ton île »). Il reste affiché à l'écran.
-export function elideName(text: string, name: string | null | undefined): string {
-  const n = (name ?? "").trim();
+// Lot F : avec plusieurs enfants, chaque prénom est retiré (sur l'écran d'accueil, celui qui touche son nom n'est pas
+// forcément celui qui a joué en dernier).
+export function elideName(text: string, name: string | readonly string[] | null | undefined): string {
+  if (Array.isArray(name)) return [...name].sort((a, b) => b.length - a.length).reduce((t, n) => elideName(t, n), text);
+  const n = ((name as string | null | undefined) ?? "").trim();
   if (!n) return text;
   const q = n.normalize("NFC").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const B = "(?<![\\p{L}\\p{N}])", E = "(?![\\p{L}\\p{N}])";
@@ -73,8 +76,9 @@ const FALLBACK: Record<Punct, [Punct, number][]> = {
 };
 export const GAP_MS: Record<Punct, number> = { "": 40, ",": 170, ".": 360, "?": 400 };
 // Débuts de morceau qui se recollent à un seul mot : fins de liste (« rat, lapin | ou main ») et petites phrases
-// à lire (« papi | est sur la lune »), qui se disent naturellement en deux temps.
-const OPENERS = [["ou"], ["et"], ["est", "sur"]];
+// à lire (« papi | est sur la lune », « papi | est sous le lit », « papi | est dans la cabane »), qui se disent
+// naturellement en deux temps.
+const OPENERS = [["ou"], ["et"], ["est", "sur"], ["est", "sous"], ["est", "dans"]];
 const opens = (toks: Tok[], i: number) => OPENERS.some((o) => o.every((w, k) => toks[i + k]?.w === w));
 
 export function plan(toks: Tok[], lookup: Lookup, maxWords = 48): Seg[] | null {
@@ -145,7 +149,7 @@ export interface VoixIndex {
 }
 
 // Plan de lecture d'un texte (null : la voix naturelle ne peut pas le dire en entier).
-export function planText(text: string, index: VoixIndex, name?: string | null): Seg[] | null {
+export function planText(text: string, index: VoixIndex, name?: string | readonly string[] | null): Seg[] | null {
   const toks = finalize(tokenize(elideName(text, name)));
   if (!toks.length) return null;
   return plan(toks, (words, p) => {

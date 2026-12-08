@@ -51,6 +51,9 @@ GRAINE = """
 """
 
 errors, kinds, shots, eveils, fins = [], {}, set(), set(), set()
+# lot F : les questions jouées sur la coupe du volcan (Octave y est : l'hôte du coin s'efface)
+COUPE = ("partie", "intrus", "outil", "erreur")
+erreurs_vues, outils_glisses = set(), [0]
 
 def shot(page, name, wait=250):
     page.wait_for_timeout(wait)
@@ -176,9 +179,9 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90, aid
         it = item(page)
         if it is None or json.dumps(it, sort_keys=True) == last or page.locator(".stage").count() == 0:
             continue
-        if it["kind"] != "partie" and page.locator(".stage [data-t]").count() == 0:
+        if it["kind"] not in COUPE and page.locator(".stage [data-t]").count() == 0:
             continue
-        if it["kind"] == "partie" and page.locator(".vv").count() == 0:
+        if it["kind"] in COUPE and page.locator(".vv").count() == 0:
             continue
         last = json.dumps(it, sort_keys=True)
         k = it["kind"]
@@ -186,13 +189,14 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90, aid
         if k not in shots:
             shots.add(k); shot(page, f"{prefix}-ex{n}-{k}", 150)
         # Octave est dans la scène (la coupe, le panneau des habits) : un seul Octave, l'hôte du coin s'efface
-        dedans = k == "partie" or bool(it.get("habit"))
+        dedans = k in COUPE or bool(it.get("habit"))
         if dedans != (page.locator(".hote.efface").count() == 1):
             errors.append(f"{prefix} : {k} : l'hôte du coin {'reste' if dedans else 'disparaît'} (Octave {'dans' if dedans else 'hors de'} la scène)")
-        if n == mistake_at:
-            bad = [c for c in it["choices"] if c != it["target"]][0]
+        if n == mistake_at or (k in ("intrus", "outil", "erreur") and k not in erreurs_vues):
+            erreurs_vues.add(k)
+            bad = [c for c in it["choices"] if c != it["target"] and c != "intrus"][0]
             s0 = len(spoken(page))
-            if k == "partie":
+            if k in ("partie", "intrus", "outil"):
                 page.mouse.click(*part_point(page, bad))
                 page.wait_for_timeout(80)
                 if page.locator('.vv [data-p^="reac-"]').count() == 0:
@@ -208,6 +212,66 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90, aid
             shot(page, f"{prefix}-indice-{k}", 100)
         if k == "partie":
             page.mouse.click(*part_point(page, it["target"]))
+        elif k == "intrus":
+            # l'intrus, dessiné dans le volcan, assez grand pour un doigt
+            r = page.locator('.vv [data-t="intrus"] rect.hit').bounding_box()
+            if r["width"] < 78 or r["height"] < 78:
+                errors.append(f"{prefix} : l'intrus est trop petit pour un doigt ({r['width']:.0f} × {r['height']:.0f})")
+            page.mouse.click(r["x"] + r["width"] / 2, r["y"] + r["height"] / 2)
+            page.wait_for_timeout(120)
+            if "intrus-trouve" not in shots:
+                shots.add("intrus-trouve"); shot(page, f"{prefix}-intrus-trouve", 0)
+        elif k == "outil":
+            # glisser l'outil d'Octave jusqu'à la bonne partie (une fois sur deux), ou toucher la partie
+            o = page.locator(".vv .voutil").bounding_box()
+            if o["width"] < 78:
+                errors.append(f"{prefix} : l'outil d'Octave est trop petit pour un doigt ({o['width']:.0f})")
+            x0, y0 = o["x"] + o["width"] / 2, o["y"] + o["height"] / 2
+            def glisser(tx, ty):
+                page.mouse.move(x0, y0); page.mouse.down()
+                for st in range(1, 13):
+                    page.mouse.move(x0 + (tx - x0) * st / 12, y0 + (ty - y0) * st / 12); page.wait_for_timeout(16)
+                page.mouse.up()
+            if outils_glisses[0] == 0:
+                # lâché à côté du volcan (dans le ciel, tout à gauche) : l'outil revient, Plume redit où le glisser
+                s1 = len(spoken(page))
+                v = page.locator(".vv").bounding_box()
+                glisser(v["x"] + v["width"] * 0.06, v["y"] + v["height"] * 0.1)
+                page.wait_for_timeout(500)
+                b2 = page.locator(".vv .voutil").bounding_box()
+                if abs(b2["x"] - o["x"]) > 4 or abs(b2["y"] - o["y"]) > 4:
+                    errors.append(f"{prefix} : l'outil lâché hors du volcan ne revient pas à sa place")
+                if not any(t.startswith("Glisse ") for t in spoken(page)[s1:]):
+                    errors.append(f"{prefix} : rien n'est dit quand l'outil est lâché hors du volcan")
+            if outils_glisses[0] % 3 == 0:
+                glisser(*part_point(page, it["target"]))
+            elif outils_glisses[0] % 3 == 1:
+                page.mouse.click(*part_point(page, it["target"]))
+            else:
+                # au clavier : la partie du volcan est un bouton (Entrée)
+                page.focus(f'.vv [data-t="{it["target"]}"]'); page.keyboard.press("Enter")
+            outils_glisses[0] += 1
+            page.wait_for_timeout(120)
+            if page.locator(".vv .voutil.pose").count() != 1:
+                errors.append(f"{prefix} : l'outil d'Octave ne reste pas sur la bonne partie ({it['outil']})")
+            if "outil-pose" not in shots:
+                shots.add("outil-pose"); shot(page, f"{prefix}-outil-pose", 0)
+        elif k == "erreur":
+            page.click(f'.stage [data-t="{it["target"]}"]')
+            if it["target"] == "non":
+                # il se trompe : on lui montre la partie qu'il a nommée
+                page.wait_for_timeout(300)
+                if page.locator(".verreur").count():
+                    errors.append(f"{prefix} : « oui » et « non » restent après « non »")
+                # l'oreille redit la consigne de cette étape, pas la question « oui ou non »
+                s1 = len(spoken(page))
+                page.click('[aria-label="Réécouter la consigne"]'); page.wait_for_timeout(200)
+                redit = spoken(page)[s1:]
+                if not redit or not redit[0].startswith("Montre à Octave"):
+                    errors.append(f"{prefix} : l'oreille, à l'étape 2 de « Octave se trompe », redit : {redit[:1]}")
+                if "erreur-etape2" not in shots:
+                    shots.add("erreur-etape2"); shot(page, f"{prefix}-erreur-etape2", 0)
+                page.mouse.click(*part_point(page, it["dit"]))
         else:
             page.click(f'.stage [data-t="{it["target"]}"]')
             if it.get("habit"):
@@ -259,6 +323,9 @@ if len(fins) < 6:
     errors.append(f"des parties ne finissent pas par le soleil ({len(fins)} sur 6)")
 if len(kinds) < 7:
     errors.append(f"trop peu de types d'exercices vus : {sorted(kinds)}")
+for k in ("intrus", "outil", "erreur"):
+    if k not in kinds:
+        errors.append(f"pas de question « {k} » au premier niveau")
 if errors:
     print("ERREURS :")
     for e in errors: print(" -", e)

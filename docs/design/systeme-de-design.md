@@ -198,6 +198,25 @@ Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que 
 - La partie attend la fin des scènes ; la scène de la fin ne se joue qu'après au moins un exercice ; quitter pendant la scène de la fin compte la partie comme finie (la gommette arrive) ; une scène en panne ne bloque pas la partie.
 - Pour les tests de bout en bout : `__archipelTest.scenes` joue les scènes, `__archipelTest.exercices` raccourcit une partie (`tests/e2e/scenes.py`).
 
+### Retours de l'essai, lot F : répondre après la question, lire des phrases, le volcan
+
+- **Répondre après la question** (réglage du parent, pour chaque enfant ; `src/host.ts`) : pendant la première lecture
+  de la question, les réponses (ce qui répond au doigt dans l'exercice, le plus extérieur seulement : une carte, pas
+  son image) passent à 50 % d'opacité, un peu désaturées ; rien ne clignote, aucun rouge. Elles reviennent en 300 ms
+  (une animation à part : ce qui flotte ou se balance continue sans à-coup), tout de suite avec « Réduire les
+  animations ». Un appui trop tôt n'arrive pas aux réponses ; l'oreille s'éclaire d'un halo doré (700 ms, une fois par
+  seconde au plus). Un doigt posé pendant la question et levé après ne répond pas.
+- **Lis et trouve** : quatre façons de montrer une phrase avec les images de l'imagier, toujours trois images de la
+  même façon : l'une sur l'autre (« sur », « sous » : l'image du haut un peu plus petite), l'une dans l'autre
+  (« dans » : la petite au milieu du contenant, cernée de blanc), deux ou trois fois la même (« deux », « trois »,
+  en triangle pour trois), côte à côte (« et »). L'article et son nom sont dans la même case de la ligne.
+- **Le volcan, au premier niveau** : l'intrus est une image de l'imagier posée dans la coupe, cernée de blanc
+  (20 à 26 unités, sa zone de toucher 26 et plus : 80 px sur l'iPad) ; trouvé, il s'envole avec des étincelles. Les
+  outils d'Octave attendent à côté de lui, dans une pastille papier de 78 px au moins ; on les glisse, ou on touche
+  l'endroit ; posés, ils perdent leur pastille (le drone flotte doucement au-dessus du cratère). Ce qu'Octave montre
+  est entouré d'un trait doré, sans clignoter ; « oui » et « non » (le pouce de l'imagier, tourné pour « non ») sont à
+  côté du volcan en paysage, dessous en portrait ; s'il se trompe, ils s'effacent et le volcan reprend toute la place.
+
 ### Bruitages
 
 Tous fabriqués dans le code (`sfx`, `src/services.ts`), en trois timbres doux : le bois (un petit « toc » pour un appui, un bond), le marimba (réussite, essai, fin de séance, fanfare) et les clochettes (gommette). Ils passent par une même sortie, un peu moins forte, dont un filtre doux retire les aigus durs ; les bruits des fêtes sont plus bas qu'avant. La voix de Plume ne passe pas par là.

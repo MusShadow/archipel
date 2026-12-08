@@ -23,6 +23,9 @@ import { drawPicker, mirrorScreen } from "./draw";
 import { storyShelf } from "./histoires";
 import { myFlagSVG, myFlagScreen } from "./myflag";
 import { carnetScreen } from "./carnet";
+
+/** Ce que dit Plume quand un enfant touche son nom alors que le temps de jeu est fini. */
+export const PLUME_SE_REPOSE = "Plume se repose. On repart en voyage plus tard !";
 // Le jour (local) d'une date, « AAAA-M-J » : la présentation des lieux d'une île, une fois par jour.
 const jourDe = (ms: number) => { const d = new Date(ms); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
 
@@ -66,7 +69,9 @@ export function startScreen() {
     sfx.unlock(true); sfx.tap();
     if (!resting) { begin(p); return; }
     const until = new Date(p.restUntil!).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
-    speech.say(`Plume se repose, ${p.name}. On repart en voyage plus tard !`);
+    // Lot F : sans le prénom (l'enfant qui touche son nom n'est pas forcément le dernier qui a joué) : toujours la voix
+    // de Plume, jamais celle de l'appareil.
+    speech.say(PLUME_SE_REPOSE);
     const s = sheet(screen,
       h("div", { class: "sheet-perso", html: imgHTML("plume-pense") }),
       h("p", { class: "title", style: "font-size:max(24px,calc(var(--u) * 34));margin:0" }, "Plume se repose. On repart plus tard !"),

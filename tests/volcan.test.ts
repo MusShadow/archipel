@@ -67,7 +67,8 @@ describe("le volcan d'Octave", () => {
 
   test("tous les chapitres et toutes les compétences sortent", () => {
     // lot D bis : le magma qui monte et la lave qui refroidit sont les scènes du début et de la fin de chaque partie
-    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["partie", "suite", "ordre", "eruption", "lave", "type", "metier", "monde"]));
+    // lot F : au premier niveau, aussi l'intrus, les outils d'Octave et « Octave se trompe »
+    expect(new Set(items.map((x) => x.kind))).toEqual(new Set(["partie", "intrus", "outil", "erreur", "suite", "ordre", "eruption", "lave", "type", "metier", "monde"]));
     expect(new Set(items.map((x) => x.skill))).toEqual(new Set(volcan.skills));
     for (const s of volcan.skills) expect(SKILL_BY_ID[s]).toBeDefined();
     expect(new Set(items.filter((x) => x.kind === "suite").map((x) => x.key)).size).toBe(EDGES.filter((e) => e.q).length);

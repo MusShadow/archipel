@@ -29,6 +29,8 @@ export interface Profile {
   vus?: Record<string, Record<string, number>>;
   // Îles dont Plume a présenté les lieux aujourd'hui (île → jour « AAAA-M-J ») : la présentation, une fois par jour.
   ilesPresentees?: Record<string, string>;
+  // Lot F (réglage du parent, pour chaque enfant) : répondre seulement quand Plume a fini de poser la question.
+  attendreConsigne?: boolean;
 }
 export interface Story {
   id: string; t: number; titre: string; phrases: string[]; question: { texte: string; choix: string[]; bonne: number }; k: number;
@@ -81,6 +83,7 @@ export function normalize(d: any): AppData {
     vus: memoireValide(p.vus),
     ilesPresentees: p.ilesPresentees && typeof p.ilesPresentees === "object" && !Array.isArray(p.ilesPresentees)
       ? Object.fromEntries(Object.entries(p.ilesPresentees).filter(([, v]) => typeof v === "string")) as Record<string, string> : {},
+    ...(p.attendreConsigne === true ? { attendreConsigne: true } : {}),
   })) : [];
   attribuerCompagnons(profiles);
   return { version: 1, pin: typeof d.pin === "string" ? d.pin : null, settings: { ...base.settings, ...(d.settings ?? {}), tri: { ...defaultTri(), ...(d.settings?.tri ?? {}) } }, profiles, activeId: d.activeId ?? null };
@@ -112,7 +115,8 @@ class Speech {
   rate = NORMAL_RATE;
   mode: VoixMode = "naturelle";
   // Prénom de l'enfant actif : la voix naturelle dit les phrases sans lui (il n'est jamais enregistré).
-  childName: () => string | null = () => null;
+  // Les prénoms des enfants (tous les profils) : la voix naturelle les retire des phrases (voir elideName).
+  childName: () => string | readonly string[] | null = () => null;
   // Phrases dites par la voix de l'appareil faute de clip (pour vérifier la couverture du pack).
   readonly misses: string[] = [];
   private token = 0;
@@ -147,6 +151,16 @@ class Speech {
   private enCours = 0;
   private depuis = 0;
   get parle() { return this.enCours > 0 && Date.now() - this.depuis < 20000; }
+  private amorcee = false;
+  /** iOS ne laisse parler la voix de l'appareil qu'après un premier « speak » pendant un geste. Lot F : la première
+   *  phrase peut attendre la voix naturelle (2,5 s au plus) ; si elle ne vient pas, la voix de l'appareil parle hors du
+   *  geste. Une phrase muette au premier toucher, en voix naturelle seulement, la laisse parler quand même. */
+  amorcer() {
+    if (this.amorcee || this.mode !== "naturelle" || typeof speechSynthesis === "undefined") return;
+    this.amorcee = true;
+    try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } catch { /* pas de voix de l'appareil */ }
+  }
+
   say(text: string, rate?: number): Promise<void> {
     if (!text) return Promise.resolve();
     this.enCours++;
@@ -156,6 +170,14 @@ class Speech {
   private dire(text: string, rate?: number): Promise<void> {
     const my = ++this.token;
     this.halt();
+    // Lot F : l'appli vient de s'ouvrir et la voix naturelle se charge encore (le paquet commun, depuis la copie du
+    // service worker) : on l'attend un court instant plutôt que de prendre la voix de l'appareil pour la première phrase.
+    if (this.mode === "naturelle" && natural.state === "chargement") {
+      return natural.pret(ATTENTE_VOIX).then(() => (my === this.token ? this.direMaintenant(text, rate, my) : undefined));
+    }
+    return this.direMaintenant(text, rate, my);
+  }
+  private direMaintenant(text: string, rate: number | undefined, my: number): Promise<void> {
     if (this.mode === "naturelle" && natural.state === "prête") {
       const segs = natural.plan(text, this.childName());
       if (segs && segs.length) {
@@ -207,6 +229,8 @@ class Speech {
 // ---------- Voix naturelle : pack de clips (MP3) servi avec l'appli et gardé pour le hors-ligne ----------
 declare const __VOIX__: string | undefined;
 export type VoixState = "absente" | "chargement" | "prête" | "erreur";
+// Le plus long qu'une phrase attend la voix naturelle quand l'appli vient de s'ouvrir.
+export const ATTENTE_VOIX = 2500;
 const withTimeout = <T,>(p: Promise<T>, ms: number, fallback: T) => Promise.race([p, new Promise<T>((r) => setTimeout(() => r(fallback), ms))]);
 // Chaque clip commence par une étiquette ID3 (ajoutée par l'encodeur) : retirée avant le décodage, que certains
 // décodeurs supportent mal ; le MP3 commence juste après.
@@ -311,7 +335,16 @@ class NaturalVoice {
     }
     return p;
   }
-  plan(text: string, name: string | null): Seg[] | null {
+  /** Attend que la voix soit prête (ou en panne), au plus ms millisecondes. */
+  pret(ms: number): Promise<void> {
+    if (this.state !== "chargement") return Promise.resolve();
+    return new Promise<void>((r) => {
+      const t0 = Date.now();
+      const voir = () => { if (this.state !== "chargement" || Date.now() - t0 >= ms) r(); else setTimeout(voir, 60); };
+      voir();
+    });
+  }
+  plan(text: string, name: string | readonly string[] | null): Seg[] | null {
     return this.index ? planText(text, this.index, name) : null;
   }
   private async buffer(ctx: AudioContext, key: string, factor: number): Promise<AudioBuffer | null> {

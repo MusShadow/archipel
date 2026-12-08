@@ -180,13 +180,17 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   // Cadre habité (livraison 2) : l'hôte de l'île à côté du jeu, qui réagit ; Plume, toujours calme, donne les indices.
   const hote = hoteActivite(mod.hoteImages ?? mod.host);
   const plumeBtn = boutonRond({ icone: "", etiquette: "Demander un indice à Plume", taille: "grand", onclick: () => giveHint(), html: imgPerso("plume-vol") });
+  const oreille = boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => {
+    if (ecoute) { coucou(); return; } // Plume pose déjà la question : on ne la recommence pas
+    if (scene) void speech.say(scene.texte); else if (current) sayPrompt();
+  } });
   plumeBtn.classList.add("indice");
   const screen = h("div", { class: "screen cadre-act", "data-ile": mod.island, style: accent(mod.island as IleId) },
     decorActivite(mod.island),
     h("div", { class: "top" },
       boutonRond({ icone: "map", etiquette: "Retour à la carte", onclick: () => askExit() }),
       dotsHost,
-      boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => { if (scene) void speech.say(scene.texte); else if (current) sayPrompt(); } })),
+      oreille),
     stage,
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
@@ -268,7 +272,64 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     imagerEmojis(stage);
     options = spokenOptions(stage);
     for (const o of options) if (o.card) addSpeaker(o);
+    if (p.attendreConsigne) endormir(item.prompt); else reveiller();
     sayPrompt();
+  }
+
+  // Lot F (retours de l'essai) : « répondre après la question », réglage du parent pour chaque enfant. Pendant que Plume
+  // pose la question, la première fois, les réponses restent visibles mais pâles et ne réagissent pas ; elles s'éveillent
+  // en douceur dès qu'elle a fini. La réécoute (l'oreille) ne les rendort pas : l'enfant a déjà entendu la question une
+  // fois. Un indice les éveille aussi. Si la voix ne part pas, ou ne dit jamais qu'elle a fini, elles s'éveillent quand
+  // même (un délai à la mesure de la phrase).
+  let ecoute = false, signal = 0;
+  let finEcoute: ReturnType<typeof setTimeout> | undefined;
+  const reduit = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Un appui trop tôt (sur une réponse, l'oreille ou Plume) : l'oreille, déjà éclairée, fait un petit signe (une fois
+  // par seconde au plus ; rien qui clignote).
+  function coucou() {
+    if (Date.now() - signal < 1200) return;
+    signal = Date.now();
+    if (!reduit()) oreille.animate?.([{ transform: "scale(1)" }, { transform: "scale(1.1)" }, { transform: "scale(1)" }], { duration: 320, easing: "ease-out" });
+  }
+  function endormir(texte: string) {
+    ecoute = true;
+    clearTimeout(finEcoute);
+    stage.classList.add("ecoute");
+    stage.setAttribute("aria-busy", "true");
+    oreille.classList.add("oreille-ecoute");
+    finEcoute = setTimeout(reveiller, Math.min(16000, 4000 + texte.length * 90));
+  }
+  function reveiller() {
+    clearTimeout(finEcoute);
+    if (!ecoute) return;
+    ecoute = false;
+    stage.classList.remove("ecoute");
+    stage.removeAttribute("aria-busy");
+    oreille.classList.remove("oreille-ecoute");
+    // le retour à la pleine couleur, en douceur (une animation à part : celles des réponses, qui flottent ou se
+    // balancent, continuent sans à-coup) ; tout de suite avec « Réduire les animations »
+    if (reduit()) return;
+    stage.querySelectorAll<HTMLElement>(REPONSES).forEach((el) => el.animate?.([{ opacity: 0.5, filter: "saturate(.6)" }, { opacity: 1, filter: "saturate(1)" }], { duration: MOUVEMENTS.moyen, easing: "ease-out" }));
+  }
+  // Les appuis pendant la question n'arrivent pas jusqu'aux réponses (ni au clavier : Entrée, Espace) ; l'oreille,
+  // éclairée tant que Plume pose la question, fait un petit signe.
+  // Un doigt posé pendant la question et levé après : son « clic » ne répond pas non plus.
+  let tenu = false;
+  const pasEncore = (e: Event) => {
+    const t = e.type, pose = t === "pointerdown" || t === "touchstart" || t === "mousedown";
+    if (!ecoute) {
+      if (pose) tenu = false;
+      else if (t === "click" && tenu) { tenu = false; e.stopPropagation(); if (e.cancelable) e.preventDefault(); }
+      return;
+    }
+    if (t === "keydown" && (e as KeyboardEvent).key !== "Enter" && (e as KeyboardEvent).key !== " ") return;
+    e.stopPropagation();
+    if (e.cancelable) e.preventDefault();
+    if (pose) tenu = true;
+    if (t === "pointerdown" || t === "keydown") coucou();
+  };
+  for (const t of ["pointerdown", "pointerup", "mousedown", "mouseup", "touchstart", "touchend", "click", "keydown", "dragstart"]) {
+    stage.addEventListener(t, pasEncore, { capture: true, passive: false });
   }
 
   // Les réponses proposées, dites l'une après l'autre (on s'arrête dès que l'enfant touche l'écran ou répond).
@@ -282,6 +343,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     const list = optionsInPrompt(options, current.prompt) ? [] : options;
     speech.say(current.prompt).then(async () => {
       if (run !== reading) return;
+      reveiller(); // la question a été dite jusqu'au bout : les réponses s'éveillent
       readingOptions = true;
       for (const o of list) {
         if (run !== reading || !alive || locked || !o.el.isConnected) break;
@@ -363,7 +425,9 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       return;
     }
     if (!current || locked) return;
+    if (ecoute && target === undefined) { coucou(); return; } // Plume pose encore la question
     stopReading();
+    reveiller();
     hints = Math.min(4, target ?? hints + 1);
     const text = mod.hint(current, hints, view);
     hote?.expr("pensif", false, 2600);
@@ -409,7 +473,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   }
 
   queueMicrotask(() => { void jouerScene(mod.ouverture).then(() => { if (alive) void next(); }); });
-  return { el: screen, cleanup: () => { alive = false; hote?.fin(); } };
+  return { el: screen, cleanup: () => { alive = false; hote?.fin(); clearTimeout(finEcoute); } };
 }
 
 // ---------- Cadre habité : hôte, décor léger ----------
@@ -468,6 +532,9 @@ export const PEAU_ACTIVITE_CSS = `
 :where(.cadre-act) .sheet{background:var(--papier);border:3px solid var(--bord);box-shadow:var(--ombre-haute);border-radius:var(--rayon-grand)}
 `;
 
+// Ce qui répond aux appuis de l'enfant dans un exercice (le plus extérieur seulement : une carte, pas son image).
+const CIBLES = "button,[role=button],.card,.tile,.pad,[data-t],[data-c],[data-n]";
+const REPONSES = `:is(${CIBLES}):not(:is(${CIBLES}) *):not([aria-disabled="true"])`;
 export const CADRE_CSS = `
 .fondu{position:absolute;inset:0;z-index:100;pointer-events:none}
 .garde-appui{position:fixed;inset:0;z-index:2147483000;background:transparent;touch-action:none;-webkit-tap-highlight-color:transparent}
@@ -501,6 +568,10 @@ export const CADRE_CSS = `
 .sheet-perso img{width:100%;height:100%;object-fit:contain}
 .a-rond,.a-pastille,.a-carte,.a-bulle{transition:transform var(--duree-moyen) var(--courbe-rebond),box-shadow var(--duree-appui) var(--courbe-douce)}
 .a-rond:active,.a-pastille:active,.a-carte:active,.a-bulle:active{transition-duration:var(--duree-appui);transition-timing-function:var(--courbe-douce)}
+/* Lot F : « répondre après la question » (réglage du parent). Pendant que Plume pose la question, les réponses sont
+   pâles (rien ne clignote) ; elles s'éveillent en douceur (host.ts, reveiller) ; l'oreille reste éclairée pendant ce temps. */
+.stage.ecoute ${REPONSES}{opacity:.5;filter:saturate(.6)}
+.a-rond.oreille-ecoute{box-shadow:0 0 0 max(5px,calc(var(--u) * 8)) rgba(255,193,69,.5),var(--ombre-posee)}
 `;
 
 export function stickerFor(mod: ActivityModule<any>, s: RoundSummary, ctx: Ctx) { return mod.sticker(s, ctx); }

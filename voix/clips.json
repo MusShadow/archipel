@@ -250,16 +250,6 @@
   ]
  },
  {
-  "key": "deux miroirs|.",
-  "text": "Deux miroirs !",
-  "say": "Deux miroirs !",
-  "pack": "atelier",
-  "words": 2,
-  "fams": [
-   "dessin"
-  ]
- },
- {
   "key": "deux pattes toutes fines|.",
   "text": "Deux pattes toutes fines.",
   "say": "Deux pattes toutes fines.",
@@ -8179,6 +8169,7 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots",
    "syllabes:consigne",
    "syllabes:erreur",
@@ -8235,6 +8226,52 @@
    "mots",
    "syllabes:consigne",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "an|.",
+  "text": "an",
+  "say": "an",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "ancre|.",
+  "text": "ancre",
+  "say": "ancre",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "ar|.",
+  "text": "ar",
+  "say": "ar",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "arbre|.",
+  "text": "arbre",
+  "say": "arbre",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -8315,6 +8352,18 @@
   "words": 3,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "avion|.",
+  "text": "avion",
+  "say": "avion",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -8430,6 +8479,7 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "lis:indice",
    "mots"
   ]
  },
@@ -8454,6 +8504,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -8582,6 +8634,30 @@
   ]
  },
  {
+  "key": "blé|.",
+  "text": "blé",
+  "say": "blé",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "bois|.",
+  "text": "bois",
+  "say": "bois",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "bon|.",
   "text": "bon",
   "say": "bon",
@@ -8590,6 +8666,7 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "lis:indice",
    "mots"
   ]
  },
@@ -8602,6 +8679,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -8624,6 +8703,41 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "bou|.",
+  "text": "bou",
+  "say": "bou",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "bouée|.",
+  "text": "bouée",
+  "say": "bouée",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "boule|.",
+  "text": "boule",
+  "say": "boule",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -8671,12 +8785,47 @@
   ]
  },
  {
+  "key": "bro|.",
+  "text": "bro",
+  "say": "bro",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "brocoli|.",
+  "text": "brocoli",
+  "say": "brocoli",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "bulgarie|.",
   "text": "Bulgarie",
   "say": "Bulgarie",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "bus|.",
+  "text": "bus",
+  "say": "bus",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -9079,6 +9228,29 @@
   ]
  },
  {
+  "key": "cac|.",
+  "text": "« cac ».",
+  "say": "cac.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "cactus|.",
+  "text": "cactus.",
+  "say": "cactus.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "cadeau|.",
   "text": "cadeau",
   "say": "cadeau",
@@ -9093,13 +9265,15 @@
  },
  {
   "key": "café|.",
-  "text": "café",
-  "say": "café",
+  "text": "café.",
+  "say": "café.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -9116,13 +9290,15 @@
  },
  {
   "key": "camion|.",
-  "text": "camion",
-  "say": "camion",
+  "text": "camion.",
+  "say": "camion.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -9141,15 +9317,75 @@
  },
  {
   "key": "canard|.",
-  "text": "canard",
-  "say": "canard",
+  "text": "canard.",
+  "say": "canard.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
+  ]
+ },
+ {
+  "key": "car|.",
+  "text": "« car ».",
+  "say": "car.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "cartable|.",
+  "text": "cartable.",
+  "say": "cartable.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "carte|.",
+  "text": "carte.",
+  "say": "carte.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "cas|.",
+  "text": "« cas ».",
+  "say": "cas.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "castor|.",
+  "text": "castor.",
+  "say": "castor.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -10213,11 +10449,12 @@
  },
  {
   "key": "che|.",
-  "text": "che",
-  "say": "che",
+  "text": "« che ».",
+  "say": "che.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -10232,6 +10469,18 @@
    "drapeau:erreur",
    "formes:erreur",
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "cheval|.",
+  "text": "cheval.",
+  "say": "cheval.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -10269,14 +10518,27 @@
   ]
  },
  {
+  "key": "cho|.",
+  "text": "« cho ».",
+  "say": "cho.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "chocolat|.",
-  "text": "chocolat",
-  "say": "chocolat",
+  "text": "chocolat.",
+  "say": "chocolat.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -10318,25 +10580,28 @@
  },
  {
   "key": "clé|.",
-  "text": "clé",
-  "say": "clé",
+  "text": "« clé ».",
+  "say": "clé.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:erreur",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
  },
  {
   "key": "co|.",
-  "text": "co",
-  "say": "co",
+  "text": "« co ».",
+  "say": "co.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots",
    "syllabes:consigne",
    "syllabes:erreur",
@@ -10345,13 +10610,15 @@
  },
  {
   "key": "cochon|.",
-  "text": "cochon",
-  "say": "cochon",
+  "text": "cochon.",
+  "say": "cochon.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -10368,6 +10635,18 @@
    "chants:indice",
    "mots",
    "options"
+  ]
+ },
+ {
+  "key": "colis|.",
+  "text": "colis.",
+  "say": "colis.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -10422,6 +10701,40 @@
   ]
  },
  {
+  "key": "cra|.",
+  "text": "« cra ».",
+  "say": "cra.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "crabe|.",
+  "text": "crabe.",
+  "say": "crabe.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "cro|.",
+  "text": "« cro ».",
+  "say": "cro.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "croc|.",
   "text": "croc",
   "say": "croc",
@@ -10433,13 +10746,15 @@
  },
  {
   "key": "crocodile|.",
-  "text": "crocodile",
-  "say": "crocodile",
+  "text": "crocodile.",
+  "say": "crocodile.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -10803,6 +11118,18 @@
   ]
  },
  {
+  "key": "deux miroirs|.",
+  "text": "Deux miroirs !",
+  "say": "Deux miroirs !",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "dessin",
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "di|.",
   "text": "di",
   "say": "di",
@@ -10911,6 +11238,52 @@
   ]
  },
  {
+  "key": "dou|.",
+  "text": "« dou ».",
+  "say": "dou.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "douche|.",
+  "text": "douche.",
+  "say": "douche.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "dra|.",
+  "text": "« dra ».",
+  "say": "dra.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "dragon|.",
+  "text": "dragon.",
+  "say": "dragon.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "du chocolat chaud|.",
   "text": "Du chocolat chaud.",
   "say": "Du chocolat chaud.",
@@ -10945,6 +11318,20 @@
   ]
  },
  {
+  "key": "é|.",
+  "text": "é !",
+  "say": "é !",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots",
+   "syllabes:consigne",
+   "syllabes:erreur",
+   "syllabes:indice"
+  ]
+ },
+ {
   "key": "eau|.",
   "text": "eau",
   "say": "eau",
@@ -10953,6 +11340,30 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "écharpe|.",
+  "text": "écharpe.",
+  "say": "écharpe.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "école|.",
+  "text": "école.",
+  "say": "école.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -11237,6 +11648,18 @@
   ]
  },
  {
+  "key": "étoile|.",
+  "text": "étoile.",
+  "say": "étoile.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "europe|.",
   "text": "Europe",
   "say": "Europe",
@@ -11407,6 +11830,29 @@
   ]
  },
  {
+  "key": "flo|.",
+  "text": "« flo ».",
+  "say": "flo.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "flocon|.",
+  "text": "flocon.",
+  "say": "flocon.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "flotte|",
   "text": "flotte",
   "say": "flotte",
@@ -11418,11 +11864,12 @@
  },
  {
   "key": "four|.",
-  "text": "four",
-  "say": "four",
+  "text": "« four ».",
+  "say": "four.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -11435,6 +11882,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -12011,12 +12460,23 @@
   ]
  },
  {
-  "key": "l'arbre|.",
-  "text": "L'arbre.",
-  "say": "L'arbre.",
+  "key": "l'ancre|.",
+  "text": "l'ancre",
+  "say": "l'ancre",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "l'arbre|.",
+  "text": "l'arbre",
+  "say": "l'arbre",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots",
    "options"
   ]
  },
@@ -12072,6 +12532,16 @@
   ]
  },
  {
+  "key": "l'avion|.",
+  "text": "l'avion",
+  "say": "l'avion",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "l'eau claire|.",
   "text": "L'eau claire.",
   "say": "L'eau claire.",
@@ -12102,6 +12572,26 @@
   ]
  },
  {
+  "key": "l'écharpe|.",
+  "text": "l'écharpe",
+  "say": "l'écharpe",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "l'école|.",
+  "text": "l'école",
+  "say": "l'école",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "l'enfant|.",
   "text": "L'enfant.",
   "say": "L'enfant.",
@@ -12119,6 +12609,16 @@
   "words": 1,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "l'étoile|.",
+  "text": "l'étoile",
+  "say": "l'étoile",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -12306,6 +12806,16 @@
   ]
  },
  {
+  "key": "l'olive|.",
+  "text": "l'olive",
+  "say": "l'olive",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "l'orange|,",
   "text": "L'orange :",
   "say": "L'orange :",
@@ -12370,6 +12880,26 @@
   ]
  },
  {
+  "key": "la bouée|.",
+  "text": "la bouée",
+  "say": "la bouée",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la boule|.",
+  "text": "la boule",
+  "say": "la boule",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la brique|,",
   "text": "La brique :",
   "say": "La brique :",
@@ -12413,6 +12943,16 @@
   ]
  },
  {
+  "key": "la carte|.",
+  "text": "la carte",
+  "say": "la carte",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la chaise|.",
   "text": "La chaise.",
   "say": "La chaise.",
@@ -12435,11 +12975,12 @@
  },
  {
   "key": "la clé|.",
-  "text": "La clé.",
-  "say": "La clé.",
+  "text": "la clé",
+  "say": "la clé",
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots",
    "options"
   ]
  },
@@ -12476,6 +13017,16 @@
   ]
  },
  {
+  "key": "la douche|.",
+  "text": "la douche",
+  "say": "la douche",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la fée|.",
   "text": "la fée",
   "say": "la fée",
@@ -12504,6 +13055,16 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "la fourmi|.",
+  "text": "la fourmi",
+  "say": "la fourmi",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -12573,6 +13134,16 @@
   ]
  },
  {
+  "key": "la licorne|.",
+  "text": "la licorne",
+  "say": "la licorne",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la lingette|.",
   "text": "La lingette.",
   "say": "La lingette.",
@@ -12594,9 +13165,39 @@
   ]
  },
  {
+  "key": "la loupe|.",
+  "text": "la loupe",
+  "say": "la loupe",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la loutre|.",
+  "text": "la loutre",
+  "say": "la loutre",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la lune|.",
   "text": "la lune",
   "say": "la lune",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la mandarine|.",
+  "text": "la mandarine",
+  "say": "la mandarine",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -12655,9 +13256,29 @@
   ]
  },
  {
+  "key": "la note|.",
+  "text": "la note",
+  "say": "la note",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la olive|.",
   "text": "la olive",
   "say": "la olive",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la patate|.",
+  "text": "la patate",
+  "say": "la patate",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -12675,6 +13296,16 @@
   ]
  },
  {
+  "key": "la pile|.",
+  "text": "la pile",
+  "say": "la pile",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la pizza|.",
   "text": "La pizza.",
   "say": "La pizza.",
@@ -12682,6 +13313,16 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "la plante|.",
+  "text": "la plante",
+  "say": "la plante",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -12698,6 +13339,16 @@
   "key": "la plume|.",
   "text": "la plume",
   "say": "la plume",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la poire|.",
+  "text": "la poire",
+  "say": "la poire",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -12736,6 +13387,16 @@
   ]
  },
  {
+  "key": "la porte|.",
+  "text": "la porte",
+  "say": "la porte",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la poubelle|.",
   "text": "La poubelle.",
   "say": "La poubelle.",
@@ -12743,6 +13404,16 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "la poule|.",
+  "text": "la poule",
+  "say": "la poule",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -12764,6 +13435,16 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "la robe|.",
+  "text": "la robe",
+  "say": "la robe",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -12806,6 +13487,26 @@
   "words": 2,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "la soupe|.",
+  "text": "la soupe",
+  "say": "la soupe",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la souris|.",
+  "text": "la souris",
+  "say": "la souris",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -12853,6 +13554,16 @@
   ]
  },
  {
+  "key": "la télé|.",
+  "text": "la télé",
+  "say": "la télé",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "la télévision|.",
   "text": "La télévision.",
   "say": "La télévision.",
@@ -12866,6 +13577,16 @@
   "key": "la tomate|.",
   "text": "la tomate",
   "say": "la tomate",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la tortue|.",
+  "text": "la tortue",
+  "say": "la tortue",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -12904,12 +13625,23 @@
   ]
  },
  {
-  "key": "la voiture|.",
-  "text": "La voiture.",
-  "say": "La voiture.",
+  "key": "la vis|.",
+  "text": "la vis",
+  "say": "la vis",
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "la voiture|.",
+  "text": "la voiture",
+  "say": "la voiture",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots",
    "options"
   ]
  },
@@ -12975,6 +13707,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -13052,6 +13786,86 @@
   ]
  },
  {
+  "key": "le bébé|.",
+  "text": "le bébé",
+  "say": "le bébé",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le blé|.",
+  "text": "le blé",
+  "say": "le blé",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le bois|.",
+  "text": "le bois",
+  "say": "le bois",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le bonbon|.",
+  "text": "le bonbon",
+  "say": "le bonbon",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le brocoli|.",
+  "text": "le brocoli",
+  "say": "le brocoli",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le bus|.",
+  "text": "le bus",
+  "say": "le bus",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le cactus|.",
+  "text": "le cactus",
+  "say": "le cactus",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le café|.",
+  "text": "le café",
+  "say": "le café",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le caillou|.",
   "text": "Le caillou.",
   "say": "Le caillou.",
@@ -13073,6 +13887,16 @@
   ]
  },
  {
+  "key": "le camion|.",
+  "text": "le camion",
+  "say": "le camion",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le canada|.",
   "text": "le Canada",
   "say": "le Canada",
@@ -13080,6 +13904,36 @@
   "words": 2,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "le canard|.",
+  "text": "le canard",
+  "say": "le canard",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le cartable|.",
+  "text": "le cartable",
+  "say": "le cartable",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le castor|.",
+  "text": "le castor",
+  "say": "le castor",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -13125,6 +13979,16 @@
   ]
  },
  {
+  "key": "le cheval|.",
+  "text": "le cheval",
+  "say": "le cheval",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le chili|.",
   "text": "le Chili",
   "say": "le Chili",
@@ -13137,12 +14001,23 @@
  },
  {
   "key": "le chocolat|.",
-  "text": "Le chocolat.",
-  "say": "Le chocolat.",
+  "text": "le chocolat",
+  "say": "le chocolat",
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots",
    "options"
+  ]
+ },
+ {
+  "key": "le cochon|.",
+  "text": "le cochon",
+  "say": "le cochon",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -13166,6 +14041,16 @@
   ]
  },
  {
+  "key": "le colis|.",
+  "text": "le colis",
+  "say": "le colis",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le coton-tige|.",
   "text": "Le coton-tige.",
   "say": "Le coton-tige.",
@@ -13176,6 +14061,16 @@
   ]
  },
  {
+  "key": "le crabe|.",
+  "text": "le crabe",
+  "say": "le crabe",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le crayon|.",
   "text": "Le crayon.",
   "say": "Le crayon.",
@@ -13183,6 +14078,16 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "le crocodile|.",
+  "text": "le crocodile",
+  "say": "le crocodile",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -13200,6 +14105,16 @@
   "key": "le dé|.",
   "text": "le dé",
   "say": "le dé",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le dragon|.",
+  "text": "le dragon",
+  "say": "le dragon",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -13254,6 +14169,16 @@
   "words": 3,
   "fams": [
    "carte"
+  ]
+ },
+ {
+  "key": "le flocon|.",
+  "text": "le flocon",
+  "say": "le flocon",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -13350,6 +14275,16 @@
   ]
  },
  {
+  "key": "le jus|.",
+  "text": "le jus",
+  "say": "le jus",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le lama|.",
   "text": "le lama",
   "say": "le lama",
@@ -13371,6 +14306,16 @@
   ]
  },
  {
+  "key": "le lapin|.",
+  "text": "le lapin",
+  "say": "le lapin",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le lion|.",
   "text": "le lion",
   "say": "le lion",
@@ -13384,6 +14329,16 @@
   "key": "le lit|.",
   "text": "le lit",
   "say": "le lit",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le livre|.",
+  "text": "le livre",
+  "say": "le livre",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -13453,6 +14408,16 @@
   ]
  },
  {
+  "key": "le manchot|.",
+  "text": "le manchot",
+  "say": "le manchot",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le marché de basile|,",
   "text": "Le marché de Basile,",
   "say": "Le marché de Basile,",
@@ -13504,6 +14469,16 @@
   ]
  },
  {
+  "key": "le miroir|.",
+  "text": "le miroir",
+  "say": "le miroir",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le mouton|.",
   "text": "le mouton",
   "say": "le mouton",
@@ -13517,6 +14492,16 @@
   "key": "le mur|.",
   "text": "le mur",
   "say": "le mur",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le navire|.",
+  "text": "le navire",
+  "say": "le navire",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -13556,11 +14541,12 @@
  },
  {
   "key": "le nounours|.",
-  "text": "Le nounours.",
-  "say": "Le nounours.",
+  "text": "le nounours",
+  "say": "le nounours",
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots",
    "options"
   ]
  },
@@ -13592,6 +14578,16 @@
   "words": 2,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "le panda|.",
+  "text": "le panda",
+  "say": "le panda",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -13717,6 +14713,16 @@
   ]
  },
  {
+  "key": "le renard|.",
+  "text": "le renard",
+  "say": "le renard",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
   "key": "le réservoir|.",
   "text": "Le réservoir.",
   "say": "Le réservoir.",
@@ -13764,6 +14770,26 @@
   "words": 2,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "le sapin|.",
+  "text": "le sapin",
+  "say": "le sapin",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le savon|.",
+  "text": "le savon",
+  "say": "le savon",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -13880,12 +14906,23 @@
   ]
  },
  {
-  "key": "le tiroir|.",
-  "text": "Le tiroir.",
-  "say": "Le tiroir.",
+  "key": "le tigre|.",
+  "text": "le tigre",
+  "say": "le tigre",
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "le tiroir|.",
+  "text": "le tiroir",
+  "say": "le tiroir",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots",
    "options"
   ]
  },
@@ -13897,6 +14934,16 @@
   "words": 2,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "le tournesol|.",
+  "text": "le tournesol",
+  "say": "le tournesol",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -13918,6 +14965,16 @@
   "words": 3,
   "fams": [
    "carnet",
+   "mots"
+  ]
+ },
+ {
+  "key": "le violon|.",
+  "text": "le violon",
+  "say": "le violon",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "mots"
   ]
  },
@@ -13949,6 +15006,16 @@
   "words": 3,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "le volcan|.",
+  "text": "le volcan",
+  "say": "le volcan",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "mots"
   ]
  },
  {
@@ -14254,6 +15321,18 @@
   ]
  },
  {
+  "key": "licorne|.",
+  "text": "licorne.",
+  "say": "licorne.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "lion|.",
   "text": "lion.",
   "say": "lion.",
@@ -14306,6 +15385,18 @@
   ]
  },
  {
+  "key": "livre|.",
+  "text": "livre.",
+  "say": "livre.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "lo|.",
   "text": "lo",
   "say": "lo",
@@ -14344,6 +15435,17 @@
   ]
  },
  {
+  "key": "lou|.",
+  "text": "« lou ».",
+  "say": "lou.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "loup|.",
   "text": "« loup ».",
   "say": "loup.",
@@ -14357,6 +15459,30 @@
    "lis:reussite",
    "mots",
    "options"
+  ]
+ },
+ {
+  "key": "loupe|.",
+  "text": "loupe.",
+  "say": "loupe.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "loutre|.",
+  "text": "loutre.",
+  "say": "loutre.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -14436,6 +15562,7 @@
    "chants:erreur",
    "chants:indice",
    "drapeau:indice",
+   "lis:indice",
    "mots",
    "syllabes:consigne",
    "syllabes:erreur",
@@ -14490,6 +15617,65 @@
    "mots",
    "syllabes:consigne",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "maman|.",
+  "text": "maman.",
+  "say": "maman.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "mamie|.",
+  "text": "mamie.",
+  "say": "mamie.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "man|.",
+  "text": "« man ».",
+  "say": "man.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "manchot|.",
+  "text": "manchot.",
+  "say": "manchot.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "mandarine|.",
+  "text": "mandarine.",
+  "say": "mandarine.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -14623,6 +15809,17 @@
   ]
  },
  {
+  "key": "mi|.",
+  "text": "« mi ».",
+  "say": "mi.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "midi|.",
   "text": "midi !",
   "say": "midi !",
@@ -14660,6 +15857,18 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "miroir|.",
+  "text": "miroir.",
+  "say": "miroir.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -14797,6 +16006,7 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots",
    "syllabes:consigne",
    "syllabes:erreur",
@@ -14823,6 +16033,18 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "navire|.",
+  "text": "navire.",
+  "say": "navire.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -14892,11 +16114,12 @@
  },
  {
   "key": "no|.",
-  "text": "no",
-  "say": "no",
+  "text": "« no ».",
+  "say": "no.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -14911,6 +16134,16 @@
    "options",
    "volcan:indice",
    "volcan:reussite"
+  ]
+ },
+ {
+  "key": "non il se trompe|.",
+  "text": "Non, il se trompe.",
+  "say": "Non, il se trompe.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -14937,6 +16170,42 @@
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "note|.",
+  "text": "note.",
+  "say": "note.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "nou|.",
+  "text": "« nou ».",
+  "say": "nou.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "nounours|.",
+  "text": "nounours.",
+  "say": "nounours.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "dechets:option",
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -15247,6 +16516,16 @@
   ]
  },
  {
+  "key": "oui il a raison|.",
+  "text": "Oui, il a raison.",
+  "say": "Oui, il a raison.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "oui|,",
   "text": "oui :",
   "say": "oui :",
@@ -15323,13 +16602,14 @@
  },
  {
   "key": "pan|.",
-  "text": "pan.",
+  "text": "« pan ».",
   "say": "pan.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "lis:indice",
    "mots"
   ]
  },
@@ -15354,8 +16634,22 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
+  ]
+ },
+ {
+  "key": "papa|.",
+  "text": "papa.",
+  "say": "papa.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -15430,6 +16724,18 @@
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "patate|.",
+  "text": "patate.",
+  "say": "patate.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -15544,6 +16850,18 @@
   ]
  },
  {
+  "key": "pile|.",
+  "text": "pile.",
+  "say": "pile.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "pin|.",
   "text": "pin.",
   "say": "pin.",
@@ -15552,6 +16870,29 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "plan|.",
+  "text": "« plan ».",
+  "say": "plan.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "plante|.",
+  "text": "plante.",
+  "say": "plante.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -15611,6 +16952,29 @@
   ]
  },
  {
+  "key": "poi|.",
+  "text": "« poi ».",
+  "say": "poi.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "poire|.",
+  "text": "poire.",
+  "say": "poire.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "pois|.",
   "text": "pois",
   "say": "pois",
@@ -15656,6 +17020,29 @@
   ]
  },
  {
+  "key": "por|.",
+  "text": "« por ».",
+  "say": "por.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "porte|.",
+  "text": "porte.",
+  "say": "porte.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "pot|.",
   "text": "pot !",
   "say": "pot !",
@@ -15673,11 +17060,12 @@
  },
  {
   "key": "pou|.",
-  "text": "pou",
-  "say": "pou",
+  "text": "« pou ».",
+  "say": "pou.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -15689,6 +17077,8 @@
   "words": 1,
   "fams": [
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -16127,6 +17517,17 @@
   ]
  },
  {
+  "key": "re|.",
+  "text": "« re ».",
+  "say": "re.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "ré|.",
   "text": "ré !",
   "say": "ré !",
@@ -16149,6 +17550,18 @@
   "fams": [
    "atelierdrapeaux:indice",
    "formes:indice"
+  ]
+ },
+ {
+  "key": "renard|.",
+  "text": "renard.",
+  "say": "renard.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -16237,6 +17650,18 @@
   "words": 1,
   "fams": [
    "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "robe|.",
+  "text": "robe.",
+  "say": "robe.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
    "mots"
   ]
  },
@@ -16411,8 +17836,22 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
+  ]
+ },
+ {
+  "key": "savon|.",
+  "text": "savon.",
+  "say": "savon.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -16487,7 +17926,8 @@
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
-   "syllabes:reussite"
+   "syllabes:reussite",
+   "volcan:erreur"
   ]
  },
  {
@@ -16573,6 +18013,17 @@
   ]
  },
  {
+  "key": "sou|.",
+  "text": "« sou ».",
+  "say": "sou.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "souffle|.",
   "text": "Souffle…",
   "say": "Souffle…",
@@ -16580,6 +18031,18 @@
   "words": 1,
   "fams": [
    "coin-calme"
+  ]
+ },
+ {
+  "key": "soupe|.",
+  "text": "soupe.",
+  "say": "soupe.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -16591,17 +18054,20 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
  },
  {
   "key": "sous|.",
-  "text": "sous",
-  "say": "sous",
+  "text": "sous.",
+  "say": "sous.",
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -16704,6 +18170,29 @@
   ]
  },
  {
+  "key": "té|.",
+  "text": "« té ».",
+  "say": "té.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "télé|.",
+  "text": "télé.",
+  "say": "télé.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
   "key": "télévision|.",
   "text": "télévision.",
   "say": "télévision.",
@@ -16769,11 +18258,24 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "lis:indice",
    "mots",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "tigre|.",
+  "text": "tigre.",
+  "say": "tigre.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -16787,6 +18289,18 @@
    "syllabes:consigne",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "tiroir|.",
+  "text": "tiroir.",
+  "say": "tiroir.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -17440,6 +18954,17 @@
   ]
  },
  {
+  "key": "tor|.",
+  "text": "« tor ».",
+  "say": "tor.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "tort|.",
   "text": "tort",
   "say": "tort",
@@ -17458,6 +18983,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -17527,6 +19054,29 @@
   "fams": [
    "carte:gommette",
    "dessin"
+  ]
+ },
+ {
+  "key": "tour|.",
+  "text": "« tour ».",
+  "say": "tour.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
+  "key": "tournesol|.",
+  "text": "tournesol.",
+  "say": "tournesol.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -17977,6 +19527,17 @@
   ]
  },
  {
+  "key": "vi|.",
+  "text": "« vi ».",
+  "say": "vi.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "mots"
+  ]
+ },
+ {
   "key": "vie|.",
   "text": "vie !",
   "say": "vie !",
@@ -17997,6 +19558,41 @@
   "pack": "commun",
   "words": 2,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "violon|.",
+  "text": "violon.",
+  "say": "violon.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "vis|.",
+  "text": "« vis ».",
+  "say": "vis.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
+  ]
+ },
+ {
+  "key": "voi|.",
+  "text": "« voi ».",
+  "say": "voi.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -18029,6 +19625,8 @@
   "fams": [
    "chants:consigne",
    "chants:indice",
+   "lis:indice",
+   "lis:reussite",
    "mots",
    "options"
   ]
@@ -18040,6 +19638,17 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "mots"
+  ]
+ },
+ {
+  "key": "vol|.",
+  "text": "« vol ».",
+  "say": "vol.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
    "mots"
   ]
  },
@@ -18061,6 +19670,18 @@
   "words": 2,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "volcan|.",
+  "text": "volcan.",
+  "say": "volcan.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite",
+   "mots"
   ]
  },
  {
@@ -19320,6 +20941,16 @@
   ]
  },
  {
+  "key": "bravo volcanologue|.",
+  "text": "Bravo, volcanologue !",
+  "say": "Bravo, volcanologue !",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "brique de lait|.",
   "text": "Brique de lait.",
   "say": "Brique de lait.",
@@ -19337,6 +20968,16 @@
   "words": 3,
   "fams": [
    "dechets:option"
+  ]
+ },
+ {
+  "key": "c'est celle qui brille octave s'est trompé|.",
+  "text": "C'est celle qui brille : Octave s'est trompé.",
+  "say": "C'est celle qui brille : Octave s'est trompé.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -19564,7 +21205,8 @@
   "pack": "decouvertes",
   "words": 12,
   "fams": [
-   "volcan:erreur"
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -19584,7 +21226,8 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "volcan:erreur"
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -19664,7 +21307,8 @@
   "pack": "decouvertes",
   "words": 12,
   "fams": [
-   "volcan:erreur"
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -19754,7 +21398,8 @@
   "pack": "decouvertes",
   "words": 10,
   "fams": [
-   "volcan:erreur"
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -19964,7 +21609,8 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "volcan:erreur"
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -20467,6 +22113,16 @@
   ]
  },
  {
+  "key": "cherche ce qui n'a rien à faire là|.",
+  "text": "Cherche ce qui n'a rien à faire là !",
+  "say": "Cherche ce qui n'a rien à faire là !",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "cherche ce qui se lave et sert encore|.",
   "text": "Cherche ce qui se lave et sert encore.",
   "say": "Cherche ce qui se lave et sert encore.",
@@ -20737,6 +22393,16 @@
   ]
  },
  {
+  "key": "cherche quelque chose qu'on ne trouve jamais dans un volcan il y ferait bien trop chaud|.",
+  "text": "Cherche quelque chose qu'on ne trouve jamais dans un volcan : il y ferait bien trop chaud !",
+  "say": "Cherche quelque chose qu'on ne trouve jamais dans un volcan : il y ferait bien trop chaud !",
+  "pack": "decouvertes",
+  "words": 16,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "cherche tout en bas sous la terre c'est rouge et très chaud|.",
   "text": "Cherche tout en bas, sous la terre : c'est rouge, et très chaud.",
   "say": "Cherche tout en bas, sous la terre : c'est rouge, et très chaud.",
@@ -20906,6 +22572,17 @@
   "words": 13,
   "fams": [
    "volcan:indice"
+  ]
+ },
+ {
+  "key": "dans la cheminée il n'y a que le magma qui monte|.",
+  "text": "Dans la cheminée, il n'y a que le magma qui monte.",
+  "say": "Dans la cheminée, il n'y a que le magma qui monte.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -21336,6 +23013,17 @@
   ]
  },
  {
+  "key": "du chocolat dans le cratère|?",
+  "text": "Du chocolat dans le cratère ?",
+  "say": "Du chocolat dans le cratère ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "eau du robinet|.",
   "text": "Eau du robinet.",
   "say": "Eau du robinet.",
@@ -21374,6 +23062,17 @@
   "fams": [
    "goutte:indice",
    "goutte:reussite"
+  ]
+ },
+ {
+  "key": "elle aurait bien trop chaud|.",
+  "text": "Elle aurait bien trop chaud !",
+  "say": "Elle aurait bien trop chaud !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -21563,6 +23262,17 @@
   "words": 2,
   "fams": [
    "flotte:option"
+  ]
+ },
+ {
+  "key": "elle fondrait tout de suite|.",
+  "text": "Elle fondrait tout de suite !",
+  "say": "Elle fondrait tout de suite !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -21812,6 +23522,16 @@
   ]
  },
  {
+  "key": "est-ce qu'il a raison|?",
+  "text": "» Est-ce qu'il a raison ?",
+  "say": "Est-ce qu'il a raison ?",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "est-ce qu'il flotte|,",
   "text": "est-ce qu'il flotte,",
   "say": "est-ce qu'il flotte,",
@@ -21952,6 +23672,26 @@
   ]
  },
  {
+  "key": "fais voler son drone au-dessus du cratère|.",
+  "text": "Fais voler son drone au-dessus du cratère !",
+  "say": "Fais voler son drone au-dessus du cratère !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "fais voler son drone jusqu'au nuage|.",
+  "text": "Fais voler son drone jusqu'au nuage !",
+  "say": "Fais voler son drone jusqu'au nuage !",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "fais-le monter glisse ton doigt de la poche de magma jusqu'au cratère|.",
   "text": "Fais-le monter : glisse ton doigt de la poche de magma jusqu'au cratère.",
   "say": "Fais-le monter : glisse ton doigt de la poche de magma jusqu'au cratère.",
@@ -22052,6 +23792,76 @@
   ]
  },
  {
+  "key": "glisse le drapeau jusqu'au cratère|.",
+  "text": "Glisse le drapeau jusqu'au cratère.",
+  "say": "Glisse le drapeau jusqu'au cratère.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le drapeau jusque-là|.",
+  "text": "Glisse le drapeau jusque-là !",
+  "say": "Glisse le drapeau jusque-là !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le drone jusqu'au cratère|.",
+  "text": "Glisse le drone jusqu'au cratère.",
+  "say": "Glisse le drone jusqu'au cratère.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le drone jusqu'au nuage de cendres|.",
+  "text": "Glisse le drone jusqu'au nuage de cendres.",
+  "say": "Glisse le drone jusqu'au nuage de cendres.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le drone jusque-là|.",
+  "text": "Glisse le drone jusque-là !",
+  "say": "Glisse le drone jusque-là !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le thermomètre jusqu'à la lave|.",
+  "text": "Glisse le thermomètre jusqu'à la lave.",
+  "say": "Glisse le thermomètre jusqu'à la lave.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "glisse le thermomètre jusque-là|.",
+  "text": "Glisse le thermomètre jusque-là !",
+  "say": "Glisse le thermomètre jusque-là !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "gourde de compote|.",
   "text": "Gourde de compote.",
   "say": "Gourde de compote.",
@@ -22142,6 +23952,16 @@
   ]
  },
  {
+  "key": "il a raison|.",
+  "text": "Il a raison.",
+  "say": "Il a raison.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "il arrive dans la nappe l'eau cachée sous la terre|.",
   "text": "Il arrive dans la nappe, l'eau cachée sous la terre.",
   "say": "Il arrive dans la nappe, l'eau cachée sous la terre.",
@@ -22150,6 +23970,28 @@
   "fams": [
    "goutte:indice",
    "goutte:reussite"
+  ]
+ },
+ {
+  "key": "il aurait bien trop chaud|.",
+  "text": "Il aurait bien trop chaud !",
+  "say": "Il aurait bien trop chaud !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "il brûlerait|.",
+  "text": "Il brûlerait !",
+  "say": "Il brûlerait !",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -22181,6 +24023,17 @@
   "words": 4,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "il éclaterait|.",
+  "text": "Il éclaterait !",
+  "say": "Il éclaterait !",
+  "pack": "decouvertes",
+  "words": 2,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -22398,6 +24251,28 @@
   ]
  },
  {
+  "key": "il fondrait en un instant|.",
+  "text": "Il fondrait en un instant !",
+  "say": "Il fondrait en un instant !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "il fondrait tout de suite|.",
+  "text": "Il fondrait tout de suite !",
+  "say": "Il fondrait tout de suite !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "il glisse il glisse|.",
   "text": "Il glisse, il glisse…",
   "say": "Il glisse, il glisse…",
@@ -22445,6 +24320,17 @@
   "words": 9,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "il ne pourrait pas respirer|.",
+  "text": "Il ne pourrait pas respirer !",
+  "say": "Il ne pourrait pas respirer !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -24540,6 +26426,27 @@
   ]
  },
  {
+  "key": "la cheminée c'est bien une partie du volcan|.",
+  "text": "La cheminée, c'est bien une partie du volcan.",
+  "say": "La cheminée, c'est bien une partie du volcan.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "la cheminée est pleine de magma brûlant|.",
+  "text": "La cheminée est pleine de magma brûlant.",
+  "say": "La cheminée est pleine de magma brûlant.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "la citrouille est creuse pleine d'air elle flotte|.",
   "text": "La citrouille est creuse, pleine d'air : elle flotte !",
   "say": "La citrouille est creuse, pleine d'air : elle flotte !",
@@ -24982,6 +26889,16 @@
   ]
  },
  {
+  "key": "la lave c'est bien une partie du volcan|.",
+  "text": "La lave, c'est bien une partie du volcan.",
+  "say": "La lave, c'est bien une partie du volcan.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "la lave c'est de la roche fondue bien plus chaude qu'un four|.",
   "text": "La lave, c'est de la roche fondue, bien plus chaude qu'un four.",
   "say": "La lave, c'est de la roche fondue, bien plus chaude qu'un four.",
@@ -24999,6 +26916,17 @@
   "words": 11,
   "fams": [
    "volcan:intro"
+  ]
+ },
+ {
+  "key": "la lave ce sont les rivières orange qui coulent sur le volcan|.",
+  "text": "La lave, ce sont les rivières orange qui coulent sur le volcan.",
+  "say": "La lave, ce sont les rivières orange qui coulent sur le volcan.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -25040,6 +26968,17 @@
   "words": 7,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "la lave est bien plus chaude qu'un four|.",
+  "text": "La lave est bien plus chaude qu'un four.",
+  "say": "La lave est bien plus chaude qu'un four.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -25597,6 +27536,16 @@
   "words": 2,
   "fams": [
    "flotte:consigne"
+  ]
+ },
+ {
+  "key": "la poche de magma c'est bien une partie du volcan|.",
+  "text": "La poche de magma, c'est bien une partie du volcan.",
+  "say": "La poche de magma, c'est bien une partie du volcan.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:erreur"
   ]
  },
  {
@@ -26745,6 +28694,27 @@
   ]
  },
  {
+  "key": "le cratère c'est bien une partie du volcan|.",
+  "text": "Le cratère, c'est bien une partie du volcan.",
+  "say": "Le cratère, c'est bien une partie du volcan.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "le cratère c'est le grand trou tout en haut du volcan|.",
+  "text": "Le cratère, c'est le grand trou tout en haut du volcan.",
+  "say": "Le cratère, c'est le grand trou tout en haut du volcan.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:erreur",
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "le cratère est grand et bien trop dangereux|.",
   "text": "Le cratère est grand, et bien trop dangereux !",
   "say": "Le cratère est grand, et bien trop dangereux !",
@@ -26752,6 +28722,17 @@
   "words": 8,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "le cratère est plein de lave|.",
+  "text": "Le cratère est plein de lave.",
+  "say": "Le cratère est plein de lave.",
+  "pack": "decouvertes",
+  "words": 6,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -26906,6 +28887,26 @@
   ]
  },
  {
+  "key": "le drapeau flotte tout en haut du volcan au bord du cratère|.",
+  "text": "Le drapeau flotte tout en haut du volcan, au bord du cratère.",
+  "say": "Le drapeau flotte tout en haut du volcan, au bord du cratère.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "le drone vole au-dessus du cratère et le filme octave regarde de loin à l'abri|.",
+  "text": "Le drone vole au-dessus du cratère et le filme : Octave regarde de loin, à l'abri.",
+  "say": "Le drone vole au-dessus du cratère et le filme : Octave regarde de loin, à l'abri.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "le drone vole au-dessus du cratère et prend des photos la volcanologue reste à l'abri|.",
   "text": "Le drone vole au-dessus du cratère et prend des photos : la volcanologue reste à l'abri.",
   "say": "Le drone vole au-dessus du cratère et prend des photos : la volcanologue reste à l'abri.",
@@ -26913,6 +28914,16 @@
   "words": 15,
   "fams": [
    "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "le drone vole jusqu'au nuage de cendres et le mesure octave reste loin à l'abri|.",
+  "text": "Le drone vole jusqu'au nuage de cendres et le mesure : Octave reste loin, à l'abri.",
+  "say": "Le drone vole jusqu'au nuage de cendres et le mesure : Octave reste loin, à l'abri.",
+  "pack": "decouvertes",
+  "words": 15,
+  "fams": [
    "volcan:reussite"
   ]
  },
@@ -27647,6 +29658,27 @@
   "words": 4,
   "fams": [
    "tri:rendu"
+  ]
+ },
+ {
+  "key": "le nuage de cendres c'est bien une partie du volcan|.",
+  "text": "Le nuage de cendres, c'est bien une partie du volcan.",
+  "say": "Le nuage de cendres, c'est bien une partie du volcan.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "le nuage de cendres est dans le ciel au-dessus du volcan|.",
+  "text": "Le nuage de cendres est dans le ciel, au-dessus du volcan.",
+  "say": "Le nuage de cendres est dans le ciel, au-dessus du volcan.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:erreur",
+   "volcan:indice"
   ]
  },
  {
@@ -28832,6 +30864,16 @@
   ]
  },
  {
+  "key": "le volcan dort|.",
+  "text": "Le volcan dort.",
+  "say": "Le volcan dort.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "le volcan gronde de plus en plus fort|.",
   "text": "Le volcan gronde de plus en plus fort.",
   "say": "Le volcan gronde de plus en plus fort.",
@@ -28847,6 +30889,17 @@
   "say": "Le volcan lance des cendres : elles font un grand nuage gris dans le ciel.",
   "pack": "decouvertes",
   "words": 14,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "le volcan lance des cendres et des pierres brûlantes|.",
+  "text": "Le volcan lance des cendres et des pierres brûlantes.",
+  "say": "Le volcan lance des cendres et des pierres brûlantes.",
+  "pack": "decouvertes",
+  "words": 9,
   "fams": [
    "volcan:indice",
    "volcan:reussite"
@@ -29366,6 +31419,17 @@
   ]
  },
  {
+  "key": "les grenouilles aiment l'eau fraîche|.",
+  "text": "Les grenouilles aiment l'eau fraîche.",
+  "say": "Les grenouilles aiment l'eau fraîche.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "les grilles attrapent les gros déchets|.",
   "text": "Les grilles attrapent les gros déchets.",
   "say": "Les grilles attrapent les gros déchets.",
@@ -29429,6 +31493,17 @@
   ]
  },
  {
+  "key": "les oiseaux s'en vont loin du volcan|.",
+  "text": "Les oiseaux s'en vont loin du volcan.",
+  "say": "Les oiseaux s'en vont loin du volcan.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "les papiers vont au centre de tri ils deviendront du papier neuf|.",
   "text": "Les papiers vont au centre de tri : ils deviendront du papier neuf.",
   "say": "Les papiers vont au centre de tri : ils deviendront du papier neuf.",
@@ -29468,6 +31543,17 @@
   "fams": [
    "dechets:indice",
    "dechets:reussite"
+  ]
+ },
+ {
+  "key": "les poissons vivent dans l'eau|.",
+  "text": "Les poissons vivent dans l'eau.",
+  "say": "Les poissons vivent dans l'eau.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -29677,6 +31763,17 @@
   ]
  },
  {
+  "key": "lui il aime la glace et la neige pas le feu|.",
+  "text": "Lui, il aime la glace et la neige, pas le feu !",
+  "say": "Lui, il aime la glace et la neige, pas le feu !",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "magasin|.",
   "text": "Magasin.",
   "say": "Magasin.",
@@ -29803,6 +31900,116 @@
   ]
  },
  {
+  "key": "montre à octave la cheminée|.",
+  "text": "Montre à Octave la cheminée !",
+  "say": "Montre à Octave la cheminée !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "montre à octave la lave|.",
+  "text": "Montre à Octave la lave !",
+  "say": "Montre à Octave la lave !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "montre à octave la poche de magma|.",
+  "text": "Montre à Octave la poche de magma !",
+  "say": "Montre à Octave la poche de magma !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "montre à octave le cratère|.",
+  "text": "Montre à Octave le cratère !",
+  "say": "Montre à Octave le cratère !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "montre à octave le nuage de cendres|.",
+  "text": "Montre à Octave le nuage de cendres !",
+  "say": "Montre à Octave le nuage de cendres !",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "montre-lui la cheminée|.",
+  "text": "Montre-lui la cheminée !",
+  "say": "Montre-lui la cheminée !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "montre-lui la lave|.",
+  "text": "Montre-lui la lave !",
+  "say": "Montre-lui la lave !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "montre-lui la poche de magma|.",
+  "text": "Montre-lui la poche de magma !",
+  "say": "Montre-lui la poche de magma !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "montre-lui le cratère|.",
+  "text": "Montre-lui le cratère !",
+  "say": "Montre-lui le cratère !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "montre-lui le nuage de cendres|.",
+  "text": "Montre-lui le nuage de cendres !",
+  "say": "Montre-lui le nuage de cendres !",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "montre-lui où viser glisse son thermomètre sur la lave|.",
+  "text": "Montre-lui où viser : glisse son thermomètre sur la lave !",
+  "say": "Montre-lui où viser : glisse son thermomètre sur la lave !",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "mouchoir sale|.",
   "text": "Mouchoir sale.",
   "say": "Mouchoir sale.",
@@ -29883,6 +32090,16 @@
   ]
  },
  {
+  "key": "non regarde bien|.",
+  "text": "Non, regarde bien.",
+  "say": "Non, regarde bien.",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
   "key": "non une lingette ne se recycle pas elle va dans la poubelle|.",
   "text": "Non, une lingette ne se recycle pas : elle va dans la poubelle.",
   "say": "Non, une lingette ne se recycle pas : elle va dans la poubelle.",
@@ -29904,13 +32121,13 @@
   ]
  },
  {
-  "key": "nounours|.",
-  "text": "Nounours.",
-  "say": "Nounours.",
+  "key": "octave a raison|.",
+  "text": "Octave a raison.",
+  "say": "Octave a raison.",
   "pack": "decouvertes",
-  "words": 1,
+  "words": 3,
   "fams": [
-   "dechets:option"
+   "volcan:reussite"
   ]
  },
  {
@@ -29924,6 +32141,16 @@
   ]
  },
  {
+  "key": "octave la mesure de loin on ne touche jamais la lave|.",
+  "text": "Octave la mesure de loin : on ne touche jamais la lave.",
+  "say": "Octave la mesure de loin : on ne touche jamais la lave.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "octave lui montre les emballages vont dans le bac jaune pour être recyclés|.",
   "text": "Octave lui montre : les emballages vont dans le bac jaune, pour être recyclés.",
   "say": "Octave lui montre : les emballages vont dans le bac jaune, pour être recyclés.",
@@ -29934,6 +32161,16 @@
   ]
  },
  {
+  "key": "octave mesure la chaleur de la lave de loin|.",
+  "text": "Octave mesure la chaleur de la lave, de loin.",
+  "say": "Octave mesure la chaleur de la lave, de loin.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "octave met de l'eau dans le congélateur où il fait très froid|.",
   "text": "Octave met de l'eau dans le congélateur, où il fait très froid.",
   "say": "Octave met de l'eau dans le congélateur, où il fait très froid.",
@@ -29941,6 +32178,56 @@
   "words": 12,
   "fams": [
    "goutte:consigne"
+  ]
+ },
+ {
+  "key": "octave montre une partie du volcan et dit ça c'est la cheminée|.",
+  "text": "Octave montre une partie du volcan, et dit : « Ça, c'est la cheminée !",
+  "say": "Octave montre une partie du volcan, et dit : Ça, c'est la cheminée !",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "octave montre une partie du volcan et dit ça c'est la lave|.",
+  "text": "Octave montre une partie du volcan, et dit : « Ça, c'est la lave !",
+  "say": "Octave montre une partie du volcan, et dit : Ça, c'est la lave !",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "octave montre une partie du volcan et dit ça c'est la poche de magma|.",
+  "text": "Octave montre une partie du volcan, et dit : « Ça, c'est la poche de magma !",
+  "say": "Octave montre une partie du volcan, et dit : Ça, c'est la poche de magma !",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "octave montre une partie du volcan et dit ça c'est le cratère|.",
+  "text": "Octave montre une partie du volcan, et dit : « Ça, c'est le cratère !",
+  "say": "Octave montre une partie du volcan, et dit : Ça, c'est le cratère !",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "octave montre une partie du volcan et dit ça c'est le nuage de cendres|.",
+  "text": "Octave montre une partie du volcan, et dit : « Ça, c'est le nuage de cendres !",
+  "say": "Octave montre une partie du volcan, et dit : Ça, c'est le nuage de cendres !",
+  "pack": "decouvertes",
+  "words": 14,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -29994,6 +32281,36 @@
   ]
  },
  {
+  "key": "octave s'est trompé|.",
+  "text": "Octave s'est trompé !",
+  "say": "Octave s'est trompé !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:erreur"
+  ]
+ },
+ {
+  "key": "octave veut savoir ce qu'il y a dans le nuage de cendres|.",
+  "text": "Octave veut savoir ce qu'il y a dans le nuage de cendres.",
+  "say": "Octave veut savoir ce qu'il y a dans le nuage de cendres.",
+  "pack": "decouvertes",
+  "words": 12,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
+  "key": "octave veut voir le fond du cratère sans s'approcher|.",
+  "text": "Octave veut voir le fond du cratère, sans s'approcher.",
+  "say": "Octave veut voir le fond du cratère, sans s'approcher.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "oh non pas froide du tout|.",
   "text": "Oh non, pas froide du tout !",
   "say": "Oh non, pas froide du tout !",
@@ -30011,6 +32328,16 @@
   "words": 8,
   "fams": [
    "goutte:erreur"
+  ]
+ },
+ {
+  "key": "oh|.",
+  "text": "Oh !",
+  "say": "Oh !",
+  "pack": "decouvertes",
+  "words": 1,
+  "fams": [
+   "volcan:consigne"
   ]
  },
  {
@@ -30592,6 +32919,16 @@
   ]
  },
  {
+  "key": "oui il se trompe|.",
+  "text": "Oui, il se trompe !",
+  "say": "Oui, il se trompe !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "oui on peut la boire|.",
   "text": "Oui, on peut la boire !",
   "say": "Oui, on peut la boire !",
@@ -30854,6 +33191,16 @@
   ]
  },
  {
+  "key": "plante le drapeau d'octave tout en haut au bord du cratère|.",
+  "text": "Plante le drapeau d'Octave tout en haut, au bord du cratère !",
+  "say": "Plante le drapeau d'Octave tout en haut, au bord du cratère !",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "plastique|.",
   "text": "Plastique.",
   "say": "Plastique.",
@@ -31014,6 +33361,16 @@
   "words": 17,
   "fams": [
    "goutte:scene"
+  ]
+ },
+ {
+  "key": "plus de mille degrés|.",
+  "text": "Plus de mille degrés !",
+  "say": "Plus de mille degrés !",
+  "pack": "decouvertes",
+  "words": 4,
+  "fams": [
+   "volcan:reussite"
   ]
  },
  {
@@ -31690,6 +34047,16 @@
   ]
  },
  {
+  "key": "quelque chose n'a rien à faire dans ce volcan|.",
+  "text": "Quelque chose n'a rien à faire dans ce volcan.",
+  "say": "Quelque chose n'a rien à faire dans ce volcan.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "qui a besoin d'eau pour vivre|?",
   "text": "Qui a besoin d'eau pour vivre ?",
   "say": "Qui a besoin d'eau pour vivre ?",
@@ -31730,9 +34097,29 @@
   ]
  },
  {
+  "key": "regarde bien au milieu dans la cheminée|.",
+  "text": "Regarde bien au milieu, dans la cheminée.",
+  "say": "Regarde bien au milieu, dans la cheminée.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "regarde bien c'est par ici|.",
   "text": "Regarde bien : c'est par ici.",
   "say": "Regarde bien : c'est par ici.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde bien ce qu'il montre|.",
+  "text": "Regarde bien ce qu'il montre.",
+  "say": "Regarde bien ce qu'il montre.",
   "pack": "decouvertes",
   "words": 5,
   "fams": [
@@ -31747,6 +34134,16 @@
   "words": 4,
   "fams": [
    "volcan:consigne"
+  ]
+ },
+ {
+  "key": "regarde bien dans le ciel dans le nuage de cendres|.",
+  "text": "Regarde bien dans le ciel, dans le nuage de cendres.",
+  "say": "Regarde bien dans le ciel, dans le nuage de cendres.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -31767,6 +34164,76 @@
   "words": 4,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien sur la lave qui coule|.",
+  "text": "Regarde bien sur la lave qui coule.",
+  "say": "Regarde bien sur la lave qui coule.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde bien tout en bas dans la poche de magma|.",
+  "text": "Regarde bien tout en bas, dans la poche de magma.",
+  "say": "Regarde bien tout en bas, dans la poche de magma.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde bien tout en haut dans le cratère|.",
+  "text": "Regarde bien tout en haut, dans le cratère.",
+  "say": "Regarde bien tout en haut, dans le cratère.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde c'est dans le ciel près du nuage de cendres|.",
+  "text": "Regarde : c'est dans le ciel, près du nuage de cendres.",
+  "say": "Regarde : c'est dans le ciel, près du nuage de cendres.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde c'est sur la lave les rivières orange|.",
+  "text": "Regarde : c'est sur la lave, les rivières orange.",
+  "say": "Regarde : c'est sur la lave, les rivières orange.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde c'est tout en haut au bord du cratère|.",
+  "text": "Regarde : c'est tout en haut, au bord du cratère.",
+  "say": "Regarde : c'est tout en haut, au bord du cratère.",
+  "pack": "decouvertes",
+  "words": 9,
+  "fams": [
+   "volcan:indice"
+  ]
+ },
+ {
+  "key": "regarde c'est tout en haut au-dessus du cratère|.",
+  "text": "Regarde : c'est tout en haut, au-dessus du cratère.",
+  "say": "Regarde : c'est tout en haut, au-dessus du cratère.",
+  "pack": "decouvertes",
+  "words": 8,
+  "fams": [
+   "volcan:indice"
   ]
  },
  {
@@ -32367,6 +34834,17 @@
   ]
  },
  {
+  "key": "tout en haut du volcan il y a un grand trou le cratère|.",
+  "text": "Tout en haut du volcan, il y a un grand trou : le cratère.",
+  "say": "Tout en haut du volcan, il y a un grand trou : le cratère.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "volcan:erreur",
+   "volcan:indice"
+  ]
+ },
+ {
   "key": "tout est bien trié basile est ravi|.",
   "text": "Tout est bien trié : Basile est ravi !",
   "say": "Tout est bien trié : Basile est ravi !",
@@ -32417,6 +34895,16 @@
   ]
  },
  {
+  "key": "trouve-le et touche-le|.",
+  "text": "Trouve-le, et touche-le !",
+  "say": "Trouve-le, et touche-le !",
+  "pack": "decouvertes",
+  "words": 3,
+  "fams": [
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "tu connais toutes les poubelles|.",
   "text": "Tu connais toutes les poubelles !",
   "say": "Tu connais toutes les poubelles !",
@@ -32457,6 +34945,17 @@
   ]
  },
  {
+  "key": "un ballon dans le nuage de cendres|?",
+  "text": "Un ballon dans le nuage de cendres ?",
+  "say": "Un ballon dans le nuage de cendres ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "un bateau est fait pour flotter il pousse l'eau sous lui|.",
   "text": "Un bateau est fait pour flotter : il pousse l'eau sous lui.",
   "say": "Un bateau est fait pour flotter : il pousse l'eau sous lui.",
@@ -32466,6 +34965,28 @@
    "flotte:erreur",
    "flotte:indice",
    "flotte:reussite"
+  ]
+ },
+ {
+  "key": "un bonhomme de neige sur la lave|?",
+  "text": "Un bonhomme de neige sur la lave ?",
+  "say": "Un bonhomme de neige sur la lave ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
+  "key": "un canard dans le nuage de cendres|?",
+  "text": "Un canard dans le nuage de cendres ?",
+  "say": "Un canard dans le nuage de cendres ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -32522,6 +35043,17 @@
   ]
  },
  {
+  "key": "un glaçon dans la cheminée|?",
+  "text": "Un glaçon dans la cheminée ?",
+  "say": "Un glaçon dans la cheminée ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "un grand bain il faut le remplir tout entier ça fait beaucoup d'eau|.",
   "text": "Un grand bain, il faut le remplir tout entier : ça fait beaucoup d'eau !",
   "say": "Un grand bain, il faut le remplir tout entier : ça fait beaucoup d'eau !",
@@ -32552,6 +35084,17 @@
   ]
  },
  {
+  "key": "un manchot sur la lave|?",
+  "text": "Un manchot sur la lave ?",
+  "say": "Un manchot sur la lave ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "un masque de carnaval c'est pour faire la fête il ne nettoie pas l'air|.",
   "text": "Un masque de carnaval, c'est pour faire la fête : il ne nettoie pas l'air !",
   "say": "Un masque de carnaval, c'est pour faire la fête : il ne nettoie pas l'air !",
@@ -32559,6 +35102,17 @@
   "words": 14,
   "fams": [
    "volcan:erreur"
+  ]
+ },
+ {
+  "key": "un nounours dans la cheminée|?",
+  "text": "Un nounours dans la cheminée ?",
+  "say": "Un nounours dans la cheminée ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -32571,6 +35125,17 @@
    "flotte:erreur",
    "flotte:indice",
    "flotte:reussite"
+  ]
+ },
+ {
+  "key": "un poisson dans la poche de magma|?",
+  "text": "Un poisson dans la poche de magma ?",
+  "say": "Un poisson dans la poche de magma ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -32706,6 +35271,17 @@
   ]
  },
  {
+  "key": "une glace dans le cratère|?",
+  "text": "Une glace dans le cratère ?",
+  "say": "Une glace dans le cratère ?",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
+  ]
+ },
+ {
   "key": "une grande tour avec un gros réservoir tout en haut|.",
   "text": "Une grande tour, avec un gros réservoir tout en haut.",
   "say": "Une grande tour, avec un gros réservoir tout en haut.",
@@ -32713,6 +35289,17 @@
   "words": 10,
   "fams": [
    "goutte:indice"
+  ]
+ },
+ {
+  "key": "une grenouille dans la poche de magma|?",
+  "text": "Une grenouille dans la poche de magma ?",
+  "say": "Une grenouille dans la poche de magma ?",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "volcan:indice",
+   "volcan:reussite"
   ]
  },
  {
@@ -38342,6 +40929,26 @@
   ]
  },
  {
+  "key": "dans|,",
+  "text": "dans,",
+  "say": "dans,",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice"
+  ]
+ },
+ {
+  "key": "dans|.",
+  "text": "dans.",
+  "say": "dans.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice"
+  ]
+ },
+ {
   "key": "dauphin|",
   "text": "dauphin",
   "say": "dauphin",
@@ -38373,6 +40980,940 @@
   "words": 1,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "deux ancres|.",
+  "text": "deux ancres.",
+  "say": "deux ancres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux arbres|.",
+  "text": "deux arbres.",
+  "say": "deux arbres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux avions|.",
+  "text": "deux avions.",
+  "say": "deux avions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux bananes|.",
+  "text": "deux bananes.",
+  "say": "deux bananes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux bébés|.",
+  "text": "deux bébés.",
+  "say": "deux bébés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux bonbons|.",
+  "text": "deux bonbons.",
+  "say": "deux bonbons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux bouées|.",
+  "text": "deux bouées.",
+  "say": "deux bouées.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux boules|.",
+  "text": "deux boules.",
+  "say": "deux boules.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux brocolis|.",
+  "text": "deux brocolis.",
+  "say": "deux brocolis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux bus|.",
+  "text": "deux bus.",
+  "say": "deux bus.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux cabanes|.",
+  "text": "deux cabanes.",
+  "say": "deux cabanes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux cactus|.",
+  "text": "deux cactus.",
+  "say": "deux cactus.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux camions|.",
+  "text": "deux camions.",
+  "say": "deux camions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux canards|.",
+  "text": "deux canards.",
+  "say": "deux canards.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux cartables|.",
+  "text": "deux cartables.",
+  "say": "deux cartables.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux cartes|.",
+  "text": "deux cartes.",
+  "say": "deux cartes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux castors|.",
+  "text": "deux castors.",
+  "say": "deux castors.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux chats|.",
+  "text": "deux chats.",
+  "say": "deux chats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux chocolats|.",
+  "text": "deux chocolats.",
+  "say": "deux chocolats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux clés|.",
+  "text": "deux clés.",
+  "say": "deux clés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux cochons|.",
+  "text": "deux cochons.",
+  "say": "deux cochons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux colis|.",
+  "text": "deux colis.",
+  "say": "deux colis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux crabes|.",
+  "text": "deux crabes.",
+  "say": "deux crabes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux crocodiles|.",
+  "text": "deux crocodiles.",
+  "say": "deux crocodiles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux dés|.",
+  "text": "deux dés.",
+  "say": "deux dés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux douches|.",
+  "text": "deux douches.",
+  "say": "deux douches.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux dragons|.",
+  "text": "deux dragons.",
+  "say": "deux dragons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux écharpes|.",
+  "text": "deux écharpes.",
+  "say": "deux écharpes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux écoles|.",
+  "text": "deux écoles.",
+  "say": "deux écoles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux étoiles|.",
+  "text": "deux étoiles.",
+  "say": "deux étoiles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux fées|.",
+  "text": "deux fées.",
+  "say": "deux fées.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux flocons|.",
+  "text": "deux flocons.",
+  "say": "deux flocons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux fourmis|.",
+  "text": "deux fourmis.",
+  "say": "deux fourmis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux lamas|.",
+  "text": "deux lamas.",
+  "say": "deux lamas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux lapins|.",
+  "text": "deux lapins.",
+  "say": "deux lapins.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux licornes|.",
+  "text": "deux licornes.",
+  "say": "deux licornes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux lions|.",
+  "text": "deux lions.",
+  "say": "deux lions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux lits|.",
+  "text": "deux lits.",
+  "say": "deux lits.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux livres|.",
+  "text": "deux livres.",
+  "say": "deux livres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux loupes|.",
+  "text": "deux loupes.",
+  "say": "deux loupes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux loups|.",
+  "text": "deux loups.",
+  "say": "deux loups.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux loutres|.",
+  "text": "deux loutres.",
+  "say": "deux loutres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux manchots|.",
+  "text": "deux manchots.",
+  "say": "deux manchots.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux mandarines|.",
+  "text": "deux mandarines.",
+  "say": "deux mandarines.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux motos|.",
+  "text": "deux motos.",
+  "say": "deux motos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux moutons|.",
+  "text": "deux moutons.",
+  "say": "deux moutons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux murs|.",
+  "text": "deux murs.",
+  "say": "deux murs.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux navires|.",
+  "text": "deux navires.",
+  "say": "deux navires.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux nids|.",
+  "text": "deux nids.",
+  "say": "deux nids.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux notes|.",
+  "text": "deux notes.",
+  "say": "deux notes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux nounours|.",
+  "text": "deux nounours.",
+  "say": "deux nounours.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux olives|.",
+  "text": "deux olives.",
+  "say": "deux olives.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux pandas|.",
+  "text": "deux pandas.",
+  "say": "deux pandas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux patates|.",
+  "text": "deux patates.",
+  "say": "deux patates.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux pianos|.",
+  "text": "deux pianos.",
+  "say": "deux pianos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux piles|.",
+  "text": "deux piles.",
+  "say": "deux piles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux plantes|.",
+  "text": "deux plantes.",
+  "say": "deux plantes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux plumes|.",
+  "text": "deux plumes.",
+  "say": "deux plumes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux poires|.",
+  "text": "deux poires.",
+  "say": "deux poires.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux portes|.",
+  "text": "deux portes.",
+  "say": "deux portes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux poules|.",
+  "text": "deux poules.",
+  "say": "deux poules.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux radios|.",
+  "text": "deux radios.",
+  "say": "deux radios.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux rats|.",
+  "text": "deux rats.",
+  "say": "deux rats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux renards|.",
+  "text": "deux renards.",
+  "say": "deux renards.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux robes|.",
+  "text": "deux robes.",
+  "say": "deux robes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux robots|.",
+  "text": "deux robots.",
+  "say": "deux robots.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux salades|.",
+  "text": "deux salades.",
+  "say": "deux salades.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux sapins|.",
+  "text": "deux sapins.",
+  "say": "deux sapins.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux savons|.",
+  "text": "deux savons.",
+  "say": "deux savons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux sofas|.",
+  "text": "deux sofas.",
+  "say": "deux sofas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux souris|.",
+  "text": "deux souris.",
+  "say": "deux souris.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux télés|.",
+  "text": "deux télés.",
+  "say": "deux télés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tigres|.",
+  "text": "deux tigres.",
+  "say": "deux tigres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tiroirs|.",
+  "text": "deux tiroirs.",
+  "say": "deux tiroirs.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tomates|.",
+  "text": "deux tomates.",
+  "say": "deux tomates.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tortues|.",
+  "text": "deux tortues.",
+  "say": "deux tortues.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tournesols|.",
+  "text": "deux tournesols.",
+  "say": "deux tournesols.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux tulipes|.",
+  "text": "deux tulipes.",
+  "say": "deux tulipes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux vaches|.",
+  "text": "deux vaches.",
+  "say": "deux vaches.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux vélos|.",
+  "text": "deux vélos.",
+  "say": "deux vélos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux violons|.",
+  "text": "deux violons.",
+  "say": "deux violons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux vis|.",
+  "text": "deux vis.",
+  "say": "deux vis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux voitures|.",
+  "text": "deux voitures.",
+  "say": "deux voitures.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux volcans|.",
+  "text": "deux volcans.",
+  "say": "deux volcans.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "deux|.",
+  "text": "deux.",
+  "say": "deux.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice"
   ]
  },
  {
@@ -38458,18 +41999,6 @@
   "pack": "mots",
   "words": 1,
   "fams": [
-   "syllabes:indice"
-  ]
- },
- {
-  "key": "é|.",
-  "text": "é !",
-  "say": "é !",
-  "pack": "mots",
-  "words": 1,
-  "fams": [
-   "syllabes:consigne",
-   "syllabes:erreur",
    "syllabes:indice"
   ]
  },
@@ -38562,9 +42091,1307 @@
   ]
  },
  {
+  "key": "est dans l'école|.",
+  "text": "est dans l'école.",
+  "say": "est dans l'école.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans la cabane|.",
+  "text": "est dans la cabane.",
+  "say": "est dans la cabane.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans la douche|.",
+  "text": "est dans la douche.",
+  "say": "est dans la douche.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans la voiture|.",
+  "text": "est dans la voiture.",
+  "say": "est dans la voiture.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le bus|.",
+  "text": "est dans le bus.",
+  "say": "est dans le bus.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le camion|.",
+  "text": "est dans le camion.",
+  "say": "est dans le camion.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le cartable|.",
+  "text": "est dans le cartable.",
+  "say": "est dans le cartable.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le colis|.",
+  "text": "est dans le colis.",
+  "say": "est dans le colis.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le lit|.",
+  "text": "est dans le lit.",
+  "say": "est dans le lit.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le navire|.",
+  "text": "est dans le navire.",
+  "say": "est dans le navire.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le nid|.",
+  "text": "est dans le nid.",
+  "say": "est dans le nid.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est dans le tiroir|.",
+  "text": "est dans le tiroir.",
+  "say": "est dans le tiroir.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'ancre|.",
+  "text": "est sous l'ancre.",
+  "say": "est sous l'ancre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'arbre|.",
+  "text": "est sous l'arbre.",
+  "say": "est sous l'arbre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'avion|.",
+  "text": "est sous l'avion.",
+  "say": "est sous l'avion.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'écharpe|.",
+  "text": "est sous l'écharpe.",
+  "say": "est sous l'écharpe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'école|.",
+  "text": "est sous l'école.",
+  "say": "est sous l'école.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'étoile|.",
+  "text": "est sous l'étoile.",
+  "say": "est sous l'étoile.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous l'olive|.",
+  "text": "est sous l'olive.",
+  "say": "est sous l'olive.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la banane|.",
+  "text": "est sous la banane.",
+  "say": "est sous la banane.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la bouée|.",
+  "text": "est sous la bouée.",
+  "say": "est sous la bouée.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la boule|.",
+  "text": "est sous la boule.",
+  "say": "est sous la boule.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la cabane|.",
+  "text": "est sous la cabane.",
+  "say": "est sous la cabane.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la carte|.",
+  "text": "est sous la carte.",
+  "say": "est sous la carte.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la clé|.",
+  "text": "est sous la clé.",
+  "say": "est sous la clé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la douche|.",
+  "text": "est sous la douche.",
+  "say": "est sous la douche.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la fée|.",
+  "text": "est sous la fée.",
+  "say": "est sous la fée.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la fourmi|.",
+  "text": "est sous la fourmi.",
+  "say": "est sous la fourmi.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la licorne|.",
+  "text": "est sous la licorne.",
+  "say": "est sous la licorne.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la loupe|.",
+  "text": "est sous la loupe.",
+  "say": "est sous la loupe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la loutre|.",
+  "text": "est sous la loutre.",
+  "say": "est sous la loutre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la lune|.",
+  "text": "est sous la lune.",
+  "say": "est sous la lune.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la mandarine|.",
+  "text": "est sous la mandarine.",
+  "say": "est sous la mandarine.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la moto|.",
+  "text": "est sous la moto.",
+  "say": "est sous la moto.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la note|.",
+  "text": "est sous la note.",
+  "say": "est sous la note.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la patate|.",
+  "text": "est sous la patate.",
+  "say": "est sous la patate.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la pile|.",
+  "text": "est sous la pile.",
+  "say": "est sous la pile.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la plante|.",
+  "text": "est sous la plante.",
+  "say": "est sous la plante.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la plume|.",
+  "text": "est sous la plume.",
+  "say": "est sous la plume.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la poire|.",
+  "text": "est sous la poire.",
+  "say": "est sous la poire.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la porte|.",
+  "text": "est sous la porte.",
+  "say": "est sous la porte.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la poule|.",
+  "text": "est sous la poule.",
+  "say": "est sous la poule.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la radio|.",
+  "text": "est sous la radio.",
+  "say": "est sous la radio.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la robe|.",
+  "text": "est sous la robe.",
+  "say": "est sous la robe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la salade|.",
+  "text": "est sous la salade.",
+  "say": "est sous la salade.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la soupe|.",
+  "text": "est sous la soupe.",
+  "say": "est sous la soupe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la souris|.",
+  "text": "est sous la souris.",
+  "say": "est sous la souris.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la télé|.",
+  "text": "est sous la télé.",
+  "say": "est sous la télé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la tomate|.",
+  "text": "est sous la tomate.",
+  "say": "est sous la tomate.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la tortue|.",
+  "text": "est sous la tortue.",
+  "say": "est sous la tortue.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la tulipe|.",
+  "text": "est sous la tulipe.",
+  "say": "est sous la tulipe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la vache|.",
+  "text": "est sous la vache.",
+  "say": "est sous la vache.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la vis|.",
+  "text": "est sous la vis.",
+  "say": "est sous la vis.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous la voiture|.",
+  "text": "est sous la voiture.",
+  "say": "est sous la voiture.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le bébé|.",
+  "text": "est sous le bébé.",
+  "say": "est sous le bébé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le blé|.",
+  "text": "est sous le blé.",
+  "say": "est sous le blé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le bois|.",
+  "text": "est sous le bois.",
+  "say": "est sous le bois.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le bonbon|.",
+  "text": "est sous le bonbon.",
+  "say": "est sous le bonbon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le brocoli|.",
+  "text": "est sous le brocoli.",
+  "say": "est sous le brocoli.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le bus|.",
+  "text": "est sous le bus.",
+  "say": "est sous le bus.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le cactus|.",
+  "text": "est sous le cactus.",
+  "say": "est sous le cactus.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le café|.",
+  "text": "est sous le café.",
+  "say": "est sous le café.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le camion|.",
+  "text": "est sous le camion.",
+  "say": "est sous le camion.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le canard|.",
+  "text": "est sous le canard.",
+  "say": "est sous le canard.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le cartable|.",
+  "text": "est sous le cartable.",
+  "say": "est sous le cartable.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le castor|.",
+  "text": "est sous le castor.",
+  "say": "est sous le castor.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le chat|.",
+  "text": "est sous le chat.",
+  "say": "est sous le chat.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le cheval|.",
+  "text": "est sous le cheval.",
+  "say": "est sous le cheval.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le chocolat|.",
+  "text": "est sous le chocolat.",
+  "say": "est sous le chocolat.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le cochon|.",
+  "text": "est sous le cochon.",
+  "say": "est sous le cochon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le colis|.",
+  "text": "est sous le colis.",
+  "say": "est sous le colis.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le crabe|.",
+  "text": "est sous le crabe.",
+  "say": "est sous le crabe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le crocodile|.",
+  "text": "est sous le crocodile.",
+  "say": "est sous le crocodile.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le dé|.",
+  "text": "est sous le dé.",
+  "say": "est sous le dé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le dragon|.",
+  "text": "est sous le dragon.",
+  "say": "est sous le dragon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le flocon|.",
+  "text": "est sous le flocon.",
+  "say": "est sous le flocon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le judo|.",
+  "text": "est sous le judo.",
+  "say": "est sous le judo.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le lama|.",
+  "text": "est sous le lama.",
+  "say": "est sous le lama.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le lapin|.",
+  "text": "est sous le lapin.",
+  "say": "est sous le lapin.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le lion|.",
+  "text": "est sous le lion.",
+  "say": "est sous le lion.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le lit|.",
+  "text": "est sous le lit.",
+  "say": "est sous le lit.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le livre|.",
+  "text": "est sous le livre.",
+  "say": "est sous le livre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le loup|.",
+  "text": "est sous le loup.",
+  "say": "est sous le loup.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le manchot|.",
+  "text": "est sous le manchot.",
+  "say": "est sous le manchot.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le miroir|.",
+  "text": "est sous le miroir.",
+  "say": "est sous le miroir.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le mouton|.",
+  "text": "est sous le mouton.",
+  "say": "est sous le mouton.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le mur|.",
+  "text": "est sous le mur.",
+  "say": "est sous le mur.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le navire|.",
+  "text": "est sous le navire.",
+  "say": "est sous le navire.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le nid|.",
+  "text": "est sous le nid.",
+  "say": "est sous le nid.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le nounours|.",
+  "text": "est sous le nounours.",
+  "say": "est sous le nounours.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le panda|.",
+  "text": "est sous le panda.",
+  "say": "est sous le panda.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le piano|.",
+  "text": "est sous le piano.",
+  "say": "est sous le piano.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le rat|.",
+  "text": "est sous le rat.",
+  "say": "est sous le rat.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le renard|.",
+  "text": "est sous le renard.",
+  "say": "est sous le renard.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le riz|.",
+  "text": "est sous le riz.",
+  "say": "est sous le riz.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le robot|.",
+  "text": "est sous le robot.",
+  "say": "est sous le robot.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le sapin|.",
+  "text": "est sous le sapin.",
+  "say": "est sous le sapin.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le savon|.",
+  "text": "est sous le savon.",
+  "say": "est sous le savon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le sofa|.",
+  "text": "est sous le sofa.",
+  "say": "est sous le sofa.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le tigre|.",
+  "text": "est sous le tigre.",
+  "say": "est sous le tigre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le tiroir|.",
+  "text": "est sous le tiroir.",
+  "say": "est sous le tiroir.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le tournesol|.",
+  "text": "est sous le tournesol.",
+  "say": "est sous le tournesol.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le vélo|.",
+  "text": "est sous le vélo.",
+  "say": "est sous le vélo.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le violon|.",
+  "text": "est sous le violon.",
+  "say": "est sous le violon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous le volcan|.",
+  "text": "est sous le volcan.",
+  "say": "est sous le volcan.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous maman|.",
+  "text": "est sous maman.",
+  "say": "est sous maman.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous mamie|.",
+  "text": "est sous mamie.",
+  "say": "est sous mamie.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous papa|.",
+  "text": "est sous papa.",
+  "say": "est sous papa.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sous papi|.",
+  "text": "est sous papi.",
+  "say": "est sous papi.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'ancre|.",
+  "text": "est sur l'ancre.",
+  "say": "est sur l'ancre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'arbre|.",
+  "text": "est sur l'arbre.",
+  "say": "est sur l'arbre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'avion|.",
+  "text": "est sur l'avion.",
+  "say": "est sur l'avion.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'écharpe|.",
+  "text": "est sur l'écharpe.",
+  "say": "est sur l'écharpe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'école|.",
+  "text": "est sur l'école.",
+  "say": "est sur l'école.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'étoile|.",
+  "text": "est sur l'étoile.",
+  "say": "est sur l'étoile.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur l'olive|.",
+  "text": "est sur l'olive.",
+  "say": "est sur l'olive.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la banane|.",
   "text": "est sur la banane.",
   "say": "est sur la banane.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la bouée|.",
+  "text": "est sur la bouée.",
+  "say": "est sur la bouée.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la boule|.",
+  "text": "est sur la boule.",
+  "say": "est sur la boule.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38584,9 +43411,86 @@
   ]
  },
  {
+  "key": "est sur la carte|.",
+  "text": "est sur la carte.",
+  "say": "est sur la carte.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la clé|.",
+  "text": "est sur la clé.",
+  "say": "est sur la clé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la douche|.",
+  "text": "est sur la douche.",
+  "say": "est sur la douche.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la fée|.",
   "text": "est sur la fée.",
   "say": "est sur la fée.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la fourmi|.",
+  "text": "est sur la fourmi.",
+  "say": "est sur la fourmi.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la licorne|.",
+  "text": "est sur la licorne.",
+  "say": "est sur la licorne.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la loupe|.",
+  "text": "est sur la loupe.",
+  "say": "est sur la loupe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la loutre|.",
+  "text": "est sur la loutre.",
+  "say": "est sur la loutre.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38606,9 +43510,31 @@
   ]
  },
  {
+  "key": "est sur la mandarine|.",
+  "text": "est sur la mandarine.",
+  "say": "est sur la mandarine.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la moto|.",
   "text": "est sur la moto.",
   "say": "est sur la moto.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la note|.",
+  "text": "est sur la note.",
+  "say": "est sur la note.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38628,9 +43554,75 @@
   ]
  },
  {
+  "key": "est sur la patate|.",
+  "text": "est sur la patate.",
+  "say": "est sur la patate.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la pile|.",
+  "text": "est sur la pile.",
+  "say": "est sur la pile.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la plante|.",
+  "text": "est sur la plante.",
+  "say": "est sur la plante.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la plume|.",
   "text": "est sur la plume.",
   "say": "est sur la plume.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la poire|.",
+  "text": "est sur la poire.",
+  "say": "est sur la poire.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la porte|.",
+  "text": "est sur la porte.",
+  "say": "est sur la porte.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la poule|.",
+  "text": "est sur la poule.",
+  "say": "est sur la poule.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38650,6 +43642,17 @@
   ]
  },
  {
+  "key": "est sur la robe|.",
+  "text": "est sur la robe.",
+  "say": "est sur la robe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la salade|.",
   "text": "est sur la salade.",
   "say": "est sur la salade.",
@@ -38661,9 +43664,53 @@
   ]
  },
  {
+  "key": "est sur la soupe|.",
+  "text": "est sur la soupe.",
+  "say": "est sur la soupe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la souris|.",
+  "text": "est sur la souris.",
+  "say": "est sur la souris.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la télé|.",
+  "text": "est sur la télé.",
+  "say": "est sur la télé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur la tomate|.",
   "text": "est sur la tomate.",
   "say": "est sur la tomate.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la tortue|.",
+  "text": "est sur la tortue.",
+  "say": "est sur la tortue.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38694,6 +43741,160 @@
   ]
  },
  {
+  "key": "est sur la vis|.",
+  "text": "est sur la vis.",
+  "say": "est sur la vis.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur la voiture|.",
+  "text": "est sur la voiture.",
+  "say": "est sur la voiture.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le bébé|.",
+  "text": "est sur le bébé.",
+  "say": "est sur le bébé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le blé|.",
+  "text": "est sur le blé.",
+  "say": "est sur le blé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le bois|.",
+  "text": "est sur le bois.",
+  "say": "est sur le bois.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le bonbon|.",
+  "text": "est sur le bonbon.",
+  "say": "est sur le bonbon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le brocoli|.",
+  "text": "est sur le brocoli.",
+  "say": "est sur le brocoli.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le bus|.",
+  "text": "est sur le bus.",
+  "say": "est sur le bus.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le cactus|.",
+  "text": "est sur le cactus.",
+  "say": "est sur le cactus.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le café|.",
+  "text": "est sur le café.",
+  "say": "est sur le café.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le camion|.",
+  "text": "est sur le camion.",
+  "say": "est sur le camion.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le canard|.",
+  "text": "est sur le canard.",
+  "say": "est sur le canard.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le cartable|.",
+  "text": "est sur le cartable.",
+  "say": "est sur le cartable.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le castor|.",
+  "text": "est sur le castor.",
+  "say": "est sur le castor.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le chat|.",
   "text": "est sur le chat.",
   "say": "est sur le chat.",
@@ -38705,9 +43906,97 @@
   ]
  },
  {
+  "key": "est sur le cheval|.",
+  "text": "est sur le cheval.",
+  "say": "est sur le cheval.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le chocolat|.",
+  "text": "est sur le chocolat.",
+  "say": "est sur le chocolat.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le cochon|.",
+  "text": "est sur le cochon.",
+  "say": "est sur le cochon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le colis|.",
+  "text": "est sur le colis.",
+  "say": "est sur le colis.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le crabe|.",
+  "text": "est sur le crabe.",
+  "say": "est sur le crabe.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le crocodile|.",
+  "text": "est sur le crocodile.",
+  "say": "est sur le crocodile.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le dé|.",
   "text": "est sur le dé.",
   "say": "est sur le dé.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le dragon|.",
+  "text": "est sur le dragon.",
+  "say": "est sur le dragon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le flocon|.",
+  "text": "est sur le flocon.",
+  "say": "est sur le flocon.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38738,6 +44027,17 @@
   ]
  },
  {
+  "key": "est sur le lapin|.",
+  "text": "est sur le lapin.",
+  "say": "est sur le lapin.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le lion|.",
   "text": "est sur le lion.",
   "say": "est sur le lion.",
@@ -38760,9 +44060,42 @@
   ]
  },
  {
+  "key": "est sur le livre|.",
+  "text": "est sur le livre.",
+  "say": "est sur le livre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le loup|.",
   "text": "est sur le loup.",
   "say": "est sur le loup.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le manchot|.",
+  "text": "est sur le manchot.",
+  "say": "est sur le manchot.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le miroir|.",
+  "text": "est sur le miroir.",
+  "say": "est sur le miroir.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38793,9 +44126,42 @@
   ]
  },
  {
+  "key": "est sur le navire|.",
+  "text": "est sur le navire.",
+  "say": "est sur le navire.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le nid|.",
   "text": "est sur le nid.",
   "say": "est sur le nid.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le nounours|.",
+  "text": "est sur le nounours.",
+  "say": "est sur le nounours.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le panda|.",
+  "text": "est sur le panda.",
+  "say": "est sur le panda.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38826,6 +44192,17 @@
   ]
  },
  {
+  "key": "est sur le renard|.",
+  "text": "est sur le renard.",
+  "say": "est sur le renard.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le riz|.",
   "text": "est sur le riz.",
   "say": "est sur le riz.",
@@ -38848,9 +44225,64 @@
   ]
  },
  {
+  "key": "est sur le sapin|.",
+  "text": "est sur le sapin.",
+  "say": "est sur le sapin.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le savon|.",
+  "text": "est sur le savon.",
+  "say": "est sur le savon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "est sur le sofa|.",
   "text": "est sur le sofa.",
   "say": "est sur le sofa.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le tigre|.",
+  "text": "est sur le tigre.",
+  "say": "est sur le tigre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le tiroir|.",
+  "text": "est sur le tiroir.",
+  "say": "est sur le tiroir.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le tournesol|.",
+  "text": "est sur le tournesol.",
+  "say": "est sur le tournesol.",
   "pack": "mots",
   "words": 4,
   "fams": [
@@ -38864,6 +44296,61 @@
   "say": "est sur le vélo.",
   "pack": "mots",
   "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le violon|.",
+  "text": "est sur le violon.",
+  "say": "est sur le violon.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur le volcan|.",
+  "text": "est sur le volcan.",
+  "say": "est sur le volcan.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur maman|.",
+  "text": "est sur maman.",
+  "say": "est sur maman.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur mamie|.",
+  "text": "est sur mamie.",
+  "say": "est sur mamie.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "est sur papa|.",
+  "text": "est sur papa.",
+  "say": "est sur papa.",
+  "pack": "mots",
+  "words": 3,
   "fams": [
    "lis:indice",
    "lis:reussite"
@@ -39211,9 +44698,108 @@
   ]
  },
  {
+  "key": "et l'ancre|.",
+  "text": "et l'ancre.",
+  "say": "et l'ancre.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'arbre|.",
+  "text": "et l'arbre.",
+  "say": "et l'arbre.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'avion|.",
+  "text": "et l'avion.",
+  "say": "et l'avion.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'écharpe|.",
+  "text": "et l'écharpe.",
+  "say": "et l'écharpe.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'école|.",
+  "text": "et l'école.",
+  "say": "et l'école.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'étoile|.",
+  "text": "et l'étoile.",
+  "say": "et l'étoile.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et l'olive|.",
+  "text": "et l'olive.",
+  "say": "et l'olive.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la banane|.",
   "text": "et la banane.",
   "say": "et la banane.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la bouée|.",
+  "text": "et la bouée.",
+  "say": "et la bouée.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la boule|.",
+  "text": "et la boule.",
+  "say": "et la boule.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39233,9 +44819,86 @@
   ]
  },
  {
+  "key": "et la carte|.",
+  "text": "et la carte.",
+  "say": "et la carte.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la clé|.",
+  "text": "et la clé.",
+  "say": "et la clé.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la douche|.",
+  "text": "et la douche.",
+  "say": "et la douche.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la fée|.",
   "text": "et la fée.",
   "say": "et la fée.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la fourmi|.",
+  "text": "et la fourmi.",
+  "say": "et la fourmi.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la licorne|.",
+  "text": "et la licorne.",
+  "say": "et la licorne.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la loupe|.",
+  "text": "et la loupe.",
+  "say": "et la loupe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la loutre|.",
+  "text": "et la loutre.",
+  "say": "et la loutre.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39255,9 +44918,31 @@
   ]
  },
  {
+  "key": "et la mandarine|.",
+  "text": "et la mandarine.",
+  "say": "et la mandarine.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la moto|.",
   "text": "et la moto.",
   "say": "et la moto.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la note|.",
+  "text": "et la note.",
+  "say": "et la note.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39277,9 +44962,75 @@
   ]
  },
  {
+  "key": "et la patate|.",
+  "text": "et la patate.",
+  "say": "et la patate.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la pile|.",
+  "text": "et la pile.",
+  "say": "et la pile.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la plante|.",
+  "text": "et la plante.",
+  "say": "et la plante.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la plume|.",
   "text": "et la plume.",
   "say": "et la plume.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la poire|.",
+  "text": "et la poire.",
+  "say": "et la poire.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la porte|.",
+  "text": "et la porte.",
+  "say": "et la porte.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la poule|.",
+  "text": "et la poule.",
+  "say": "et la poule.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39299,6 +45050,17 @@
   ]
  },
  {
+  "key": "et la robe|.",
+  "text": "et la robe.",
+  "say": "et la robe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la salade|.",
   "text": "et la salade.",
   "say": "et la salade.",
@@ -39310,9 +45072,53 @@
   ]
  },
  {
+  "key": "et la soupe|.",
+  "text": "et la soupe.",
+  "say": "et la soupe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la souris|.",
+  "text": "et la souris.",
+  "say": "et la souris.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la télé|.",
+  "text": "et la télé.",
+  "say": "et la télé.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et la tomate|.",
   "text": "et la tomate.",
   "say": "et la tomate.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la tortue|.",
+  "text": "et la tortue.",
+  "say": "et la tortue.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39343,6 +45149,28 @@
   ]
  },
  {
+  "key": "et la vis|.",
+  "text": "et la vis.",
+  "say": "et la vis.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et la voiture|.",
+  "text": "et la voiture.",
+  "say": "et la voiture.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et lama|.",
   "text": "et lama.",
   "say": "et lama.",
@@ -39363,6 +45191,138 @@
   ]
  },
  {
+  "key": "et le bébé|.",
+  "text": "et le bébé.",
+  "say": "et le bébé.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le blé|.",
+  "text": "et le blé.",
+  "say": "et le blé.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le bois|.",
+  "text": "et le bois.",
+  "say": "et le bois.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le bonbon|.",
+  "text": "et le bonbon.",
+  "say": "et le bonbon.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le brocoli|.",
+  "text": "et le brocoli.",
+  "say": "et le brocoli.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le bus|.",
+  "text": "et le bus.",
+  "say": "et le bus.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le cactus|.",
+  "text": "et le cactus.",
+  "say": "et le cactus.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le café|.",
+  "text": "et le café.",
+  "say": "et le café.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le camion|.",
+  "text": "et le camion.",
+  "say": "et le camion.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le canard|.",
+  "text": "et le canard.",
+  "say": "et le canard.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le cartable|.",
+  "text": "et le cartable.",
+  "say": "et le cartable.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le castor|.",
+  "text": "et le castor.",
+  "say": "et le castor.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le chat|.",
   "text": "et le chat.",
   "say": "et le chat.",
@@ -39374,9 +45334,97 @@
   ]
  },
  {
+  "key": "et le cheval|.",
+  "text": "et le cheval.",
+  "say": "et le cheval.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le chocolat|.",
+  "text": "et le chocolat.",
+  "say": "et le chocolat.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le cochon|.",
+  "text": "et le cochon.",
+  "say": "et le cochon.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le colis|.",
+  "text": "et le colis.",
+  "say": "et le colis.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le crabe|.",
+  "text": "et le crabe.",
+  "say": "et le crabe.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le crocodile|.",
+  "text": "et le crocodile.",
+  "say": "et le crocodile.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le dé|.",
   "text": "et le dé.",
   "say": "et le dé.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le dragon|.",
+  "text": "et le dragon.",
+  "say": "et le dragon.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le flocon|.",
+  "text": "et le flocon.",
+  "say": "et le flocon.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39407,6 +45455,17 @@
   ]
  },
  {
+  "key": "et le lapin|.",
+  "text": "et le lapin.",
+  "say": "et le lapin.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le lion|.",
   "text": "et le lion.",
   "say": "et le lion.",
@@ -39429,9 +45488,42 @@
   ]
  },
  {
+  "key": "et le livre|.",
+  "text": "et le livre.",
+  "say": "et le livre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le loup|.",
   "text": "et le loup.",
   "say": "et le loup.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le manchot|.",
+  "text": "et le manchot.",
+  "say": "et le manchot.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le miroir|.",
+  "text": "et le miroir.",
+  "say": "et le miroir.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39462,9 +45554,42 @@
   ]
  },
  {
+  "key": "et le navire|.",
+  "text": "et le navire.",
+  "say": "et le navire.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le nid|.",
   "text": "et le nid.",
   "say": "et le nid.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le nounours|.",
+  "text": "et le nounours.",
+  "say": "et le nounours.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le panda|.",
+  "text": "et le panda.",
+  "say": "et le panda.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39495,6 +45620,17 @@
   ]
  },
  {
+  "key": "et le renard|.",
+  "text": "et le renard.",
+  "say": "et le renard.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le riz|.",
   "text": "et le riz.",
   "say": "et le riz.",
@@ -39517,6 +45653,28 @@
   ]
  },
  {
+  "key": "et le sapin|.",
+  "text": "et le sapin.",
+  "say": "et le sapin.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le savon|.",
+  "text": "et le savon.",
+  "say": "et le savon.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le sofa|.",
   "text": "et le sofa.",
   "say": "et le sofa.",
@@ -39528,9 +45686,64 @@
   ]
  },
  {
+  "key": "et le tigre|.",
+  "text": "et le tigre.",
+  "say": "et le tigre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le tiroir|.",
+  "text": "et le tiroir.",
+  "say": "et le tiroir.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le tournesol|.",
+  "text": "et le tournesol.",
+  "say": "et le tournesol.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "et le vélo|.",
   "text": "et le vélo.",
   "say": "et le vélo.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le violon|.",
+  "text": "et le violon.",
+  "say": "et le violon.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et le volcan|.",
+  "text": "et le volcan.",
+  "say": "et le volcan.",
   "pack": "mots",
   "words": 3,
   "fams": [
@@ -39576,6 +45789,28 @@
   "words": 2,
   "fams": [
    "chants:erreur"
+  ]
+ },
+ {
+  "key": "et maman|.",
+  "text": "et maman.",
+  "say": "et maman.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "et mamie|.",
+  "text": "et mamie.",
+  "say": "et mamie.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
   ]
  },
  {
@@ -39646,6 +45881,17 @@
   "words": 2,
   "fams": [
    "chants:erreur"
+  ]
+ },
+ {
+  "key": "et papa|.",
+  "text": "et papa.",
+  "say": "et papa.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
   ]
  },
  {
@@ -40928,6 +47174,28 @@
   ]
  },
  {
+  "key": "l'ancre|",
+  "text": "l'ancre",
+  "say": "l'ancre",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "l'arbre|",
+  "text": "l'arbre",
+  "say": "l'arbre",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "l'atelier des syllabes pour fabriquer des syllabes et des mots|.",
   "text": "L'atelier des syllabes, pour fabriquer des syllabes et des mots.",
   "say": "L'atelier des syllabes, pour fabriquer des syllabes et des mots.",
@@ -40935,6 +47203,61 @@
   "words": 10,
   "fams": [
    "syllabes:pitch"
+  ]
+ },
+ {
+  "key": "l'avion|",
+  "text": "l'avion",
+  "say": "l'avion",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "l'écharpe|",
+  "text": "l'écharpe",
+  "say": "l'écharpe",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "l'école|",
+  "text": "l'école",
+  "say": "l'école",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "l'étoile|",
+  "text": "l'étoile",
+  "say": "l'étoile",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "l'olive|",
+  "text": "l'olive",
+  "say": "l'olive",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
   ]
  },
  {
@@ -40949,9 +47272,64 @@
   ]
  },
  {
+  "key": "la bouée|",
+  "text": "la bouée",
+  "say": "la bouée",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la boule|",
+  "text": "la boule",
+  "say": "la boule",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la cabane|",
   "text": "la cabane",
   "say": "la cabane",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la carte|",
+  "text": "la carte",
+  "say": "la carte",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la clé|",
+  "text": "la clé",
+  "say": "la clé",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la douche|",
+  "text": "la douche",
+  "say": "la douche",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -40981,9 +47359,64 @@
   ]
  },
  {
+  "key": "la fourmi|",
+  "text": "la fourmi",
+  "say": "la fourmi",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la licorne|",
+  "text": "la licorne",
+  "say": "la licorne",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la loupe|",
+  "text": "la loupe",
+  "say": "la loupe",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la loutre|",
+  "text": "la loutre",
+  "say": "la loutre",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la lune|",
   "text": "la lune",
   "say": "la lune",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la mandarine|",
+  "text": "la mandarine",
+  "say": "la mandarine",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41003,9 +47436,53 @@
   ]
  },
  {
+  "key": "la note|",
+  "text": "la note",
+  "say": "la note",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la olive|",
   "text": "la olive",
   "say": "la olive",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la patate|",
+  "text": "la patate",
+  "say": "la patate",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la pile|",
+  "text": "la pile",
+  "say": "la pile",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la plante|",
+  "text": "la plante",
+  "say": "la plante",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41025,9 +47502,53 @@
   ]
  },
  {
+  "key": "la poire|",
+  "text": "la poire",
+  "say": "la poire",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la porte|",
+  "text": "la porte",
+  "say": "la porte",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la poule|",
+  "text": "la poule",
+  "say": "la poule",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la radio|",
   "text": "la radio",
   "say": "la radio",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la robe|",
+  "text": "la robe",
+  "say": "la robe",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41047,6 +47568,28 @@
   ]
  },
  {
+  "key": "la soupe|",
+  "text": "la soupe",
+  "say": "la soupe",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la souris|",
+  "text": "la souris",
+  "say": "la souris",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la suite|,",
   "text": "La suite,",
   "say": "La suite,",
@@ -41057,9 +47600,31 @@
   ]
  },
  {
+  "key": "la télé|",
+  "text": "la télé",
+  "say": "la télé",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "la tomate|",
   "text": "la tomate",
   "say": "la tomate",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la tortue|",
+  "text": "la tortue",
+  "say": "la tortue",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41082,6 +47647,28 @@
   "key": "la vache|",
   "text": "la vache",
   "say": "la vache",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la vis|",
+  "text": "la vis",
+  "say": "la vis",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "la voiture|",
+  "text": "la voiture",
+  "say": "la voiture",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41177,9 +47764,207 @@
   ]
  },
  {
+  "key": "le bébé|",
+  "text": "le bébé",
+  "say": "le bébé",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le blé|",
+  "text": "le blé",
+  "say": "le blé",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le bois|",
+  "text": "le bois",
+  "say": "le bois",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le bonbon|",
+  "text": "le bonbon",
+  "say": "le bonbon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le brocoli|",
+  "text": "le brocoli",
+  "say": "le brocoli",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le bus|",
+  "text": "le bus",
+  "say": "le bus",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le cactus|",
+  "text": "le cactus",
+  "say": "le cactus",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le café|",
+  "text": "le café",
+  "say": "le café",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le camion|",
+  "text": "le camion",
+  "say": "le camion",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le canard|",
+  "text": "le canard",
+  "say": "le canard",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le cartable|",
+  "text": "le cartable",
+  "say": "le cartable",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le castor|",
+  "text": "le castor",
+  "say": "le castor",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le chat|",
   "text": "le chat",
   "say": "le chat",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le cheval|",
+  "text": "le cheval",
+  "say": "le cheval",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le chocolat|",
+  "text": "le chocolat",
+  "say": "le chocolat",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le cochon|",
+  "text": "le cochon",
+  "say": "le cochon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le colis|",
+  "text": "le colis",
+  "say": "le colis",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le crabe|",
+  "text": "le crabe",
+  "say": "le crabe",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le crocodile|",
+  "text": "le crocodile",
+  "say": "le crocodile",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41209,6 +47994,28 @@
   ]
  },
  {
+  "key": "le dragon|",
+  "text": "le dragon",
+  "say": "le dragon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le flocon|",
+  "text": "le flocon",
+  "say": "le flocon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le judo|",
   "text": "le judo",
   "say": "le judo",
@@ -41223,6 +48030,17 @@
   "key": "le lama|",
   "text": "le lama",
   "say": "le lama",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le lapin|",
+  "text": "le lapin",
+  "say": "le lapin",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41253,9 +48071,42 @@
   ]
  },
  {
+  "key": "le livre|",
+  "text": "le livre",
+  "say": "le livre",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le loup|",
   "text": "le loup",
   "say": "le loup",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le manchot|",
+  "text": "le manchot",
+  "say": "le manchot",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le miroir|",
+  "text": "le miroir",
+  "say": "le miroir",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41286,9 +48137,42 @@
   ]
  },
  {
+  "key": "le navire|",
+  "text": "le navire",
+  "say": "le navire",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le nid|",
   "text": "le nid",
   "say": "le nid",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le nounours|",
+  "text": "le nounours",
+  "say": "le nounours",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le panda|",
+  "text": "le panda",
+  "say": "le panda",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41329,6 +48213,17 @@
   ]
  },
  {
+  "key": "le renard|",
+  "text": "le renard",
+  "say": "le renard",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le riz|",
   "text": "le riz",
   "say": "le riz",
@@ -41351,6 +48246,28 @@
   ]
  },
  {
+  "key": "le sapin|",
+  "text": "le sapin",
+  "say": "le sapin",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le savon|",
+  "text": "le savon",
+  "say": "le savon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le sofa|",
   "text": "le sofa",
   "say": "le sofa",
@@ -41362,9 +48279,64 @@
   ]
  },
  {
+  "key": "le tigre|",
+  "text": "le tigre",
+  "say": "le tigre",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le tiroir|",
+  "text": "le tiroir",
+  "say": "le tiroir",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le tournesol|",
+  "text": "le tournesol",
+  "say": "le tournesol",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "le vélo|",
   "text": "le vélo",
   "say": "le vélo",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le violon|",
+  "text": "le violon",
+  "say": "le violon",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "le volcan|",
+  "text": "le volcan",
+  "say": "le volcan",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -41687,6 +48659,28 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "maman|",
+  "text": "maman",
+  "say": "maman",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "mamie|",
+  "text": "mamie",
+  "say": "mamie",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
   ]
  },
  {
@@ -43004,6 +49998,17 @@
   ]
  },
  {
+  "key": "papa|",
+  "text": "papa",
+  "say": "papa",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
   "key": "papi commence par|,",
   "text": "papi commence par :",
   "say": "papi commence par :",
@@ -43360,6 +50365,16 @@
   "say": "puis touche l'image qui montre les deux.",
   "pack": "mots",
   "words": 7,
+  "fams": [
+   "lis:consigne"
+  ]
+ },
+ {
+  "key": "puis touche la bonne image|.",
+  "text": "puis touche la bonne image.",
+  "say": "puis touche la bonne image.",
+  "pack": "mots",
+  "words": 5,
   "fams": [
    "lis:consigne"
   ]
@@ -45756,7 +52771,8 @@
   "fams": [
    "chants:erreur",
    "chants:indice",
-   "chants:reussite"
+   "chants:reussite",
+   "lis:indice"
   ]
  },
  {
@@ -46091,6 +53107,951 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "trois ancres|.",
+  "text": "trois ancres.",
+  "say": "trois ancres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois arbres|.",
+  "text": "trois arbres.",
+  "say": "trois arbres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois avions|.",
+  "text": "trois avions.",
+  "say": "trois avions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois bananes|.",
+  "text": "trois bananes.",
+  "say": "trois bananes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois bébés|.",
+  "text": "trois bébés.",
+  "say": "trois bébés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois bonbons|.",
+  "text": "trois bonbons.",
+  "say": "trois bonbons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois bouées|.",
+  "text": "trois bouées.",
+  "say": "trois bouées.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois boules|.",
+  "text": "trois boules.",
+  "say": "trois boules.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois brocolis|.",
+  "text": "trois brocolis.",
+  "say": "trois brocolis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois bus|.",
+  "text": "trois bus.",
+  "say": "trois bus.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois cabanes|.",
+  "text": "trois cabanes.",
+  "say": "trois cabanes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois cactus|.",
+  "text": "trois cactus.",
+  "say": "trois cactus.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois camions|.",
+  "text": "trois camions.",
+  "say": "trois camions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois canards|.",
+  "text": "trois canards.",
+  "say": "trois canards.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois cartables|.",
+  "text": "trois cartables.",
+  "say": "trois cartables.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois cartes|.",
+  "text": "trois cartes.",
+  "say": "trois cartes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois castors|.",
+  "text": "trois castors.",
+  "say": "trois castors.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois chats|.",
+  "text": "trois chats.",
+  "say": "trois chats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois chocolats|.",
+  "text": "trois chocolats.",
+  "say": "trois chocolats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois clés|.",
+  "text": "trois clés.",
+  "say": "trois clés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois cochons|.",
+  "text": "trois cochons.",
+  "say": "trois cochons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois colis|.",
+  "text": "trois colis.",
+  "say": "trois colis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois crabes|.",
+  "text": "trois crabes.",
+  "say": "trois crabes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois crocodiles|.",
+  "text": "trois crocodiles.",
+  "say": "trois crocodiles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois dés|.",
+  "text": "trois dés.",
+  "say": "trois dés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois douches|.",
+  "text": "trois douches.",
+  "say": "trois douches.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois dragons|.",
+  "text": "trois dragons.",
+  "say": "trois dragons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois écharpes|.",
+  "text": "trois écharpes.",
+  "say": "trois écharpes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois écoles|.",
+  "text": "trois écoles.",
+  "say": "trois écoles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois étoiles|.",
+  "text": "trois étoiles.",
+  "say": "trois étoiles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois fées|.",
+  "text": "trois fées.",
+  "say": "trois fées.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois flocons|.",
+  "text": "trois flocons.",
+  "say": "trois flocons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois fourmis|.",
+  "text": "trois fourmis.",
+  "say": "trois fourmis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois lamas|.",
+  "text": "trois lamas.",
+  "say": "trois lamas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois lapins|.",
+  "text": "trois lapins.",
+  "say": "trois lapins.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois licornes|.",
+  "text": "trois licornes.",
+  "say": "trois licornes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois lions|.",
+  "text": "trois lions.",
+  "say": "trois lions.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois lits|.",
+  "text": "trois lits.",
+  "say": "trois lits.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois livres|.",
+  "text": "trois livres.",
+  "say": "trois livres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois loupes|.",
+  "text": "trois loupes.",
+  "say": "trois loupes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois loups|.",
+  "text": "trois loups.",
+  "say": "trois loups.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois loutres|.",
+  "text": "trois loutres.",
+  "say": "trois loutres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois manchots|.",
+  "text": "trois manchots.",
+  "say": "trois manchots.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois mandarines|.",
+  "text": "trois mandarines.",
+  "say": "trois mandarines.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois miroirs|.",
+  "text": "trois miroirs.",
+  "say": "trois miroirs.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois motos|.",
+  "text": "trois motos.",
+  "say": "trois motos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois moutons|.",
+  "text": "trois moutons.",
+  "say": "trois moutons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois murs|.",
+  "text": "trois murs.",
+  "say": "trois murs.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois navires|.",
+  "text": "trois navires.",
+  "say": "trois navires.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois nids|.",
+  "text": "trois nids.",
+  "say": "trois nids.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois notes|.",
+  "text": "trois notes.",
+  "say": "trois notes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois nounours|.",
+  "text": "trois nounours.",
+  "say": "trois nounours.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois olives|.",
+  "text": "trois olives.",
+  "say": "trois olives.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois pandas|.",
+  "text": "trois pandas.",
+  "say": "trois pandas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois patates|.",
+  "text": "trois patates.",
+  "say": "trois patates.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois pianos|.",
+  "text": "trois pianos.",
+  "say": "trois pianos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois piles|.",
+  "text": "trois piles.",
+  "say": "trois piles.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois plantes|.",
+  "text": "trois plantes.",
+  "say": "trois plantes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois plumes|.",
+  "text": "trois plumes.",
+  "say": "trois plumes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois poires|.",
+  "text": "trois poires.",
+  "say": "trois poires.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois portes|.",
+  "text": "trois portes.",
+  "say": "trois portes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois poules|.",
+  "text": "trois poules.",
+  "say": "trois poules.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois radios|.",
+  "text": "trois radios.",
+  "say": "trois radios.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois rats|.",
+  "text": "trois rats.",
+  "say": "trois rats.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois renards|.",
+  "text": "trois renards.",
+  "say": "trois renards.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois robes|.",
+  "text": "trois robes.",
+  "say": "trois robes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois robots|.",
+  "text": "trois robots.",
+  "say": "trois robots.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois salades|.",
+  "text": "trois salades.",
+  "say": "trois salades.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois sapins|.",
+  "text": "trois sapins.",
+  "say": "trois sapins.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois savons|.",
+  "text": "trois savons.",
+  "say": "trois savons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois sofas|.",
+  "text": "trois sofas.",
+  "say": "trois sofas.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois souris|.",
+  "text": "trois souris.",
+  "say": "trois souris.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois télés|.",
+  "text": "trois télés.",
+  "say": "trois télés.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tigres|.",
+  "text": "trois tigres.",
+  "say": "trois tigres.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tiroirs|.",
+  "text": "trois tiroirs.",
+  "say": "trois tiroirs.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tomates|.",
+  "text": "trois tomates.",
+  "say": "trois tomates.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tortues|.",
+  "text": "trois tortues.",
+  "say": "trois tortues.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tournesols|.",
+  "text": "trois tournesols.",
+  "say": "trois tournesols.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois tulipes|.",
+  "text": "trois tulipes.",
+  "say": "trois tulipes.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois vaches|.",
+  "text": "trois vaches.",
+  "say": "trois vaches.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois vélos|.",
+  "text": "trois vélos.",
+  "say": "trois vélos.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois violons|.",
+  "text": "trois violons.",
+  "say": "trois violons.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois vis|.",
+  "text": "trois vis.",
+  "say": "trois vis.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois voitures|.",
+  "text": "trois voitures.",
+  "say": "trois voitures.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois volcans|.",
+  "text": "trois volcans.",
+  "say": "trois volcans.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "lis:indice",
+   "lis:reussite"
+  ]
+ },
+ {
+  "key": "trois|.",
+  "text": "trois.",
+  "say": "trois.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "lis:indice"
   ]
  },
  {

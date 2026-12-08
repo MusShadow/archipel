@@ -133,8 +133,9 @@ describe.skipIf(!indexFile)("pack de voix : couverture", () => {
     const texts = new Set<string>();
     const p = createProfile({ name: "Léa", ageMonths: 54, color: "#FFC145", readingK: 15, countTo: 30, flags: 2 });
     const ctx: Ctx = { profile: p, rng: makeRng(5), known: knownSet(15), now: Date.now() };
-    // Cartes avec une étiquette écrite (le volcan coupé en deux se touche sur le dessin : pas de carte, rien à lire).
-    const labelled = (id: string, kind: string) => (id !== "theatre" || ["aider", "desir", "croyance", "contenu"].includes(kind)) && !(id === "volcan" && kind === "partie");
+    // Cartes avec une étiquette écrite (le volcan coupé en deux se touche sur le dessin : pas de carte, rien à lire ; lot F :
+    // l'intrus et les outils d'Octave non plus ; « Octave se trompe » a ses deux cartes, oui et non).
+    const labelled = (id: string, kind: string) => (id !== "theatre" || ["aider", "desir", "croyance", "contenu"].includes(kind)) && !(id === "volcan" && ["partie", "intrus", "outil"].includes(kind));
     for (const mod of ACTIVITIES) for (let level = 1; level <= mod.maxLevel; level++) for (let n = 0; n < 80; n++) {
       const it: any = mod.generate(level, ctx);
       if (it.opts && labelled(mod.id, it.kind)) for (const o of Object.values(it.opts) as any[]) if (typeof o?.label === "string" && !o.flag) texts.add(optionText(o.label));

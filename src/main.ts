@@ -43,7 +43,7 @@ if (speech.mode === "naturelle") void natural.init();
 // relance à chaque contact et au retour dans l'appli.
 audioPlayback();
 window.addEventListener("pointerdown", () => sfx.unlock(false), { passive: true, capture: true });
-for (const ev of ["pointerup", "touchend", "click", "keydown"]) window.addEventListener(ev, () => sfx.unlock(true), { passive: true, capture: true });
+for (const ev of ["pointerup", "touchend", "click", "keydown"]) window.addEventListener(ev, () => { sfx.unlock(true); speech.amorcer(); }, { passive: true, capture: true });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sfx.unlock(false); });
 // Appli en arrière-plan : le temps de séance s'arrête.
 document.addEventListener("visibilitychange", () => (document.hidden ? app.pause("cache") : app.resume("cache")));

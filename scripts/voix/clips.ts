@@ -18,8 +18,10 @@ const ISLAND: Record<string, string> = Object.fromEntries(ACTIVITIES.map((a) => 
 Object.assign(ISLAND, { dessin: "atelier", histoires: "mots", "mon-drapeau": "port" });
 const packOf = (src: string) => ISLAND[src.split(":")[0]] ?? "commun";
 
-// Fins de liste et petites phrases à lire (« la moto | est sur le lit ») : on coupe avant « ou », « et », « est sur ».
-const fragments = (clause: string) => clause.split(/\s+(?=(?:ou|et|est sur)\s)/u);
+// Fins de liste et petites phrases à lire (« la moto | est sur le lit ») : on coupe avant « ou », « et », « est sur » ;
+// dans « Lis et trouve » (lot F), aussi avant « est sous » et « est dans ».
+const COUPE = /\s+(?=(?:ou|et|est sur)\s)/u, COUPE_LIS = /\s+(?=(?:ou|et|est sur|est sous|est dans)\s)/u;
+const fragments = (clause: string, f = "") => clause.split(f.startsWith("lis:") ? COUPE_LIS : COUPE);
 
 interface Clip { key: string; text: string; packs: Set<string>; fams: Set<string> }
 const clips = new Map<string, Clip>();
@@ -42,7 +44,7 @@ for (const u of units) {
   fam.set(u.src[0], x);
   for (const s of u.sents) {
     x.S.set(s, s.length);
-    for (const c of clauses(s)) for (const g of fragments(c)) x.F.set(g, g.length);
+    for (const c of clauses(s)) for (const g of fragments(c, u.src[0])) x.F.set(g, g.length);
   }
 }
 // Phrases entières que la voix dit mal, même refaites deux fois (« Pays-Basses ») : on enregistre leurs morceaux.
@@ -60,7 +62,7 @@ for (const u of units) {
     if (mode.get(f) === "S" && !FAUTIVES.has(keyFinal(s)) && !syllabeSeule(s, f)) { addClip(s, true, f); continue; }
     const cl = clauses(s);
     cl.forEach((c, ci) => {
-      const fr = fragments(c);
+      const fr = fragments(c, f);
       fr.forEach((g, gi) => addClip(g, ci === cl.length - 1 && gi === fr.length - 1, f));
     });
   }

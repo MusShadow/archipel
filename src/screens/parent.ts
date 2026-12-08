@@ -13,6 +13,9 @@ import { pinPad, sheet } from "./common";
 import { gallery } from "./draw";
 import { storiesTab } from "./histoires";
 
+/** « de Lou », « d'Élio », « d'Hugo » : le titre des cartes de réglages de chaque enfant. */
+export const deNom = (nom: string) => (/^[aeiouyàâäéèêëîïôöùûüœæh]/i.test(nom.trim()) ? `d'${nom.trim()}` : `de ${nom.trim()}`);
+
 export function registerParentScreens() {
   nav.parent = parentSpace;
   nav.setup = setupFlow;
@@ -381,9 +384,13 @@ function parentSpace(tab?: string) {
         known.textContent = p.knownK ? `Sons connus : ${GRAPHEME_ORDER.slice(0, p.knownK).join(", ")}.` : "Aucun son sélectionné : l'appli propose d'abord les voyelles.";
       };
       draw();
-      cards.push(h("div", { class: "p-card" }, h("h2", {}, `Lecture de ${p.name}`),
+      cards.push(h("div", { class: "p-card" }, h("h2", {}, `Lecture ${deNom(p.name)}`),
         h("p", { class: "muted", style: "margin-bottom:10px" }, "Les syllabes et les mots proposés n'utilisent que les sons déjà connus. Touchez le dernier son appris (dans l'ordre de la méthode)."),
         chips, known));
+      // Lot F (retours de l'essai) : un enfant qui répond avant la fin de la question.
+      cards.push(h("div", { class: "p-card" }, h("h2", {}, `Écoute ${deNom(p.name)}`),
+        field("Toucher une réponse", opts([{ label: "À tout moment", value: false }, { label: "Après la question", value: true }], p.attendreConsigne === true, (v) => { p.attendreConsigne = v; save(); })),
+        h("p", { class: "muted", style: "margin-top:10px" }, "« Après la question » : pendant que Plume pose la question, les réponses restent visibles mais pâles, et ne réagissent pas ; elles s'éveillent dès que Plume a fini. Utile si votre enfant répond avant d'avoir tout entendu. Ensuite, il peut réécouter la question (l'oreille) et répondre sans attendre la fin.")));
     }
     const pinCard = h("div", { class: "p-card" }, h("h2", {}, "Code parent"),
       h("p", { class: "muted", style: "margin-bottom:10px" }, "C'est une barrière pour les petites mains, pas un coffre-fort : il est enregistré sur cet appareil."),

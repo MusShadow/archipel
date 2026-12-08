@@ -149,12 +149,6 @@
 "per": 0.0,
 "spelling": null
 },
-"deux miroirs|.": {
-"h": "22a0de78d7eca88d",
-"say": "Deux miroirs !",
-"per": 0.0,
-"spelling": null
-},
 "deux pattes toutes fines|.": {
 "h": "0932387797b47f26",
 "say": "Deux pattes toutes fines.",
@@ -4877,6 +4871,30 @@
 "per": 0.0,
 "spelling": null
 },
+"an|.": {
+"h": "267d7cad7018c42c",
+"say": "an",
+"per": 0.0,
+"spelling": null
+},
+"ancre|.": {
+"h": "84bf88a04bfd5898",
+"say": "ancre",
+"per": 0.0,
+"spelling": null
+},
+"ar|.": {
+"h": "c2e009ba4e54243f",
+"say": "ar",
+"per": 0.0,
+"spelling": null
+},
+"arbre|.": {
+"h": "3d54fdb3089ccbfa",
+"say": "arbre",
+"per": 0.0,
+"spelling": null
+},
 "asie|.": {
 "h": "ef3cc83d7f099247",
 "say": "Asie",
@@ -4922,6 +4940,12 @@
 "avec une loupe|.": {
 "h": "095dbab63b87ffae",
 "say": "Avec une loupe.",
+"per": 0.0,
+"spelling": null
+},
+"avion|.": {
+"h": "b88b78780c325808",
+"say": "avion",
 "per": 0.0,
 "spelling": null
 },
@@ -5069,6 +5093,18 @@
 "per": 0.0,
 "spelling": null
 },
+"blé|.": {
+"h": "c5282d8e81502825",
+"say": "blé",
+"per": 0.0,
+"spelling": null
+},
+"bois|.": {
+"h": "7f03a427792ca9b6",
+"say": "bois",
+"per": 0.0,
+"spelling": null
+},
 "bon|.": {
 "h": "3aed3e8f50609a75",
 "say": "bon",
@@ -5092,6 +5128,24 @@
 "say": "beau",
 "per": 0.0,
 "spelling": "beau"
+},
+"bou|.": {
+"h": "84d7dc3802ea4606",
+"say": "bou",
+"per": 0.0,
+"spelling": null
+},
+"bouée|.": {
+"h": "4e5993a1d0e57364",
+"say": "bouée",
+"per": 0.0,
+"spelling": null
+},
+"boule|.": {
+"h": "9d86a04c5e9d7cb6",
+"say": "boule",
+"per": 0.0,
+"spelling": null
 },
 "bravo pour ce beau voyage|.": {
 "h": "753cf80f61a2bbe9",
@@ -5117,9 +5171,27 @@
 "per": 0.0,
 "spelling": null
 },
+"bro|.": {
+"h": "5d6d3511baee2f9e",
+"say": "bro",
+"per": 0.0,
+"spelling": null
+},
+"brocoli|.": {
+"h": "5190c5fdd66df7d8",
+"say": "brocoli",
+"per": 0.0,
+"spelling": null
+},
 "bulgarie|.": {
 "h": "8180b1203cc3028d",
 "say": "Bulgarie",
+"per": 0.0,
+"spelling": null
+},
+"bus|.": {
+"h": "01ca23a5e1a4e4d4",
+"say": "bus",
 "per": 0.0,
 "spelling": null
 },
@@ -5351,6 +5423,18 @@
 "per": 0.0,
 "spelling": null
 },
+"cac|.": {
+"h": "c42de98adc30d7a0",
+"say": "cac.",
+"per": 0.0,
+"spelling": null
+},
+"cactus|.": {
+"h": "f2af2d064c7a17a7",
+"say": "cactus.",
+"per": 0.0,
+"spelling": null
+},
 "cadeau|.": {
 "h": "19fbdf1c44c29433",
 "say": "cadeau",
@@ -5358,8 +5442,8 @@
 "spelling": null
 },
 "café|.": {
-"h": "f5a0b79e91036fea",
-"say": "café",
+"h": "013c4375b8c1e6ba",
+"say": "café.",
 "per": 0.0,
 "spelling": null
 },
@@ -5370,8 +5454,8 @@
 "spelling": null
 },
 "camion|.": {
-"h": "d954c050ca5e2a37",
-"say": "camion",
+"h": "be62a86bb58bc0ef",
+"say": "camion.",
 "per": 0.0,
 "spelling": null
 },
@@ -5382,8 +5466,38 @@
 "spelling": null
 },
 "canard|.": {
-"h": "ae5703c588deccc2",
-"say": "canard",
+"h": "ef2283f84467bfec",
+"say": "canard.",
+"per": 0.0,
+"spelling": null
+},
+"car|.": {
+"h": "63a4e6ea46a89840",
+"say": "car.",
+"per": 0.0,
+"spelling": null
+},
+"cartable|.": {
+"h": "ce9e63896e98f203",
+"say": "cartable.",
+"per": 0.0,
+"spelling": null
+},
+"carte|.": {
+"h": "b0e26f6a20a204ce",
+"say": "carte.",
+"per": 0.0,
+"spelling": null
+},
+"cas|.": {
+"h": "75ed764fa09e5c3d",
+"say": "cas.",
+"per": 0.0,
+"spelling": null
+},
+"castor|.": {
+"h": "4e60d2475e97b5f8",
+"say": "castor.",
 "per": 0.0,
 "spelling": null
 },
@@ -5988,14 +6102,20 @@
 "spelling": null
 },
 "che|.": {
-"h": "d5572878a6c0f916",
-"say": "che",
+"h": "b76e9c882168e8fa",
+"say": "che.",
 "per": 0.167,
 "spelling": "che"
 },
 "cherche encore|.": {
 "h": "64f7d89026e4f096",
 "say": "Cherche encore !",
+"per": 0.0,
+"spelling": null
+},
+"cheval|.": {
+"h": "1f5a1bd79e02aab8",
+"say": "cheval.",
 "per": 0.0,
 "spelling": null
 },
@@ -6017,9 +6137,15 @@
 "per": 0.0,
 "spelling": null
 },
+"cho|.": {
+"h": "bf215c57d984c846",
+"say": "cho.",
+"per": 0.0,
+"spelling": null
+},
 "chocolat|.": {
-"h": "2202cda9656bed36",
-"say": "chocolat",
+"h": "7837660cbffbc509",
+"say": "chocolat.",
 "per": 0.0,
 "spelling": null
 },
@@ -6042,26 +6168,32 @@
 "spelling": null
 },
 "clé|.": {
-"h": "4a7b75fecb4c23c1",
-"say": "clé",
+"h": "2e355bf855a011c0",
+"say": "clé.",
 "per": 0.0,
 "spelling": null
 },
 "co|.": {
-"h": "39dc911fbfe90b3d",
-"say": "co",
+"h": "1ee25a2d7da9235b",
+"say": "co.",
 "per": 0.0,
 "spelling": "co"
 },
 "cochon|.": {
-"h": "de4966a82dee35f3",
-"say": "cochon",
+"h": "26b5b8b38cb90909",
+"say": "cochon.",
 "per": 0.0,
 "spelling": null
 },
 "cœur|.": {
 "h": "87d6f55f1e8a0c62",
 "say": "cœur",
+"per": 0.0,
+"spelling": null
+},
+"colis|.": {
+"h": "73d7120ae7d13a38",
+"say": "colis.",
 "per": 0.0,
 "spelling": null
 },
@@ -6095,6 +6227,24 @@
 "per": 0.0,
 "spelling": null
 },
+"cra|.": {
+"h": "7497cff2598b8751",
+"say": "cra.",
+"per": 0.0,
+"spelling": null
+},
+"crabe|.": {
+"h": "3ae8852053bbc4c9",
+"say": "crabe.",
+"per": 0.0,
+"spelling": null
+},
+"cro|.": {
+"h": "f550186e93a07da9",
+"say": "cro.",
+"per": 0.143,
+"spelling": null
+},
 "croc|.": {
 "h": "98b7b50c864941d1",
 "say": "croc",
@@ -6102,8 +6252,8 @@
 "spelling": null
 },
 "crocodile|.": {
-"h": "9d27d897b90c88d4",
-"say": "crocodile",
+"h": "e48c526a69510eed",
+"say": "crocodile.",
 "per": 0.0,
 "spelling": null
 },
@@ -6311,6 +6461,12 @@
 "per": 0.0,
 "spelling": null
 },
+"deux miroirs|.": {
+"h": "22a0de78d7eca88d",
+"say": "Deux miroirs !",
+"per": 0.0,
+"spelling": null
+},
 "di|.": {
 "h": "d005069836343c1c",
 "say": "di",
@@ -6365,6 +6521,30 @@
 "per": 0.286,
 "spelling": null
 },
+"dou|.": {
+"h": "c77adaa5d7a8028c",
+"say": "dou.",
+"per": 0.0,
+"spelling": null
+},
+"douche|.": {
+"h": "4e6f003e276d8a4a",
+"say": "douche.",
+"per": 0.0,
+"spelling": null
+},
+"dra|.": {
+"h": "99616ca3ecbf1023",
+"say": "dra.",
+"per": 0.0,
+"spelling": null
+},
+"dragon|.": {
+"h": "d6678188569942f5",
+"say": "dragon.",
+"per": 0.0,
+"spelling": null
+},
 "du chocolat chaud|.": {
 "h": "c66bc4a2d31cdbad",
 "say": "Du chocolat chô.",
@@ -6383,9 +6563,27 @@
 "per": 0.0,
 "spelling": "du"
 },
+"é|.": {
+"h": "b1034299855a3e69",
+"say": "é !",
+"per": 0.0,
+"spelling": "é"
+},
 "eau|.": {
 "h": "020499b3a0dbf672",
 "say": "eau",
+"per": 0.0,
+"spelling": null
+},
+"écharpe|.": {
+"h": "5ed4fb3ebe9cff6b",
+"say": "écharpe.",
+"per": 0.0,
+"spelling": null
+},
+"école|.": {
+"h": "254c5810a0cebf27",
+"say": "école.",
 "per": 0.0,
 "spelling": null
 },
@@ -6557,6 +6755,12 @@
 "per": 0.0,
 "spelling": null
 },
+"étoile|.": {
+"h": "7864ad8aae99fd79",
+"say": "étoile.",
+"per": 0.0,
+"spelling": null
+},
 "europe|.": {
 "h": "3d4ddfaa3a1d1cf5",
 "say": "Europe",
@@ -6641,6 +6845,18 @@
 "per": 0.0,
 "spelling": null
 },
+"flo|.": {
+"h": "f4b44b98f3181714",
+"say": "flo.",
+"per": 0.0,
+"spelling": null
+},
+"flocon|.": {
+"h": "b34591b5393241e2",
+"say": "flocon.",
+"per": 0.0,
+"spelling": null
+},
 "flotte|": {
 "h": "5b101e50ce47ea34",
 "say": "flotte",
@@ -6648,8 +6864,8 @@
 "spelling": null
 },
 "four|.": {
-"h": "46ad2e4cc67d55f9",
-"say": "four",
+"h": "0eb389de92a6130f",
+"say": "four.",
 "per": 0.0,
 "spelling": null
 },
@@ -6758,7 +6974,7 @@
 "hmm regarde encore|.": {
 "h": "75ae2d8d37eaecf7",
 "say": "Hmm, regarde encore.",
-"per": 0.154,
+"per": 0.0,
 "spelling": null
 },
 "hongrie|.": {
@@ -6983,9 +7199,15 @@
 "per": 0.0,
 "spelling": null
 },
+"l'ancre|.": {
+"h": "a38d4ccdf5055db0",
+"say": "l'ancre",
+"per": 0.0,
+"spelling": null
+},
 "l'arbre|.": {
-"h": "bb3692aa39e1e905",
-"say": "L'arbre.",
+"h": "5f3b384608797417",
+"say": "l'arbre",
 "per": 0.0,
 "spelling": null
 },
@@ -7019,6 +7241,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'avion|.": {
+"h": "e617d4ea43db72ee",
+"say": "l'avion",
+"per": 0.0,
+"spelling": null
+},
 "l'eau claire|.": {
 "h": "8faf169647ed5cfe",
 "say": "L'eau claire.",
@@ -7037,6 +7265,18 @@
 "per": 0.0,
 "spelling": null
 },
+"l'écharpe|.": {
+"h": "a8e1e2dbc8f7d21d",
+"say": "l'écharpe",
+"per": 0.0,
+"spelling": null
+},
+"l'école|.": {
+"h": "8675d5c7a9f7c0a0",
+"say": "l'école",
+"per": 0.0,
+"spelling": null
+},
 "l'enfant|.": {
 "h": "3962cecabd274dd0",
 "say": "L'enfant.",
@@ -7047,6 +7287,12 @@
 "h": "068ebdfdcd4a6e98",
 "say": "L'éruption.",
 "per": 0.083,
+"spelling": null
+},
+"l'étoile|.": {
+"h": "c0301e1629506a73",
+"say": "l'étoile",
+"per": 0.0,
 "spelling": null
 },
 "l'île de l'atelier dort encore|.": {
@@ -7157,6 +7403,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'olive|.": {
+"h": "ef7e18f24624ee3c",
+"say": "l'olive",
+"per": 0.0,
+"spelling": null
+},
 "l'orange|,": {
 "h": "ff63b84262b79443",
 "say": "L'orange :",
@@ -7193,6 +7445,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouée|.": {
+"h": "8100888cb1f04d9e",
+"say": "la bouée",
+"per": 0.0,
+"spelling": null
+},
+"la boule|.": {
+"h": "11712b6767dfc346",
+"say": "la boule",
+"per": 0.0,
+"spelling": null
+},
 "la brique|,": {
 "h": "256a79f9e3a387e7",
 "say": "La brique :",
@@ -7217,6 +7481,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la carte|.": {
+"h": "54e71a6a90ab59f5",
+"say": "la carte",
+"per": 0.0,
+"spelling": null
+},
 "la chaise|.": {
 "h": "b88f6476da2d9c52",
 "say": "La chaise.",
@@ -7230,8 +7500,8 @@
 "spelling": null
 },
 "la clé|.": {
-"h": "aaa467a7f802a5de",
-"say": "La clé.",
+"h": "8b04da95f82a70ad",
+"say": "la clé",
 "per": 0.0,
 "spelling": null
 },
@@ -7253,6 +7523,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la douche|.": {
+"h": "dd70327570f02bab",
+"say": "la douche",
+"per": 0.0,
+"spelling": null
+},
 "la fée|.": {
 "h": "13b6810b95147656",
 "say": "la fée",
@@ -7268,6 +7544,12 @@
 "la fleur|.": {
 "h": "1bfd8dfa8b72f421",
 "say": "La fleur.",
+"per": 0.0,
+"spelling": null
+},
+"la fourmi|.": {
+"h": "eccd0bc64a300774",
+"say": "la fourmi",
 "per": 0.0,
 "spelling": null
 },
@@ -7307,6 +7589,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la licorne|.": {
+"h": "686892123d7cf491",
+"say": "la licorne",
+"per": 0.0,
+"spelling": null
+},
 "la lingette|.": {
 "h": "30d00be78b88799a",
 "say": "La lingette.",
@@ -7319,9 +7607,27 @@
 "per": 0.0,
 "spelling": null
 },
+"la loupe|.": {
+"h": "d4f622b74600bd4b",
+"say": "la loupe",
+"per": 0.0,
+"spelling": null
+},
+"la loutre|.": {
+"h": "c4700b77a7284f4a",
+"say": "la loutre",
+"per": 0.0,
+"spelling": null
+},
 "la lune|.": {
 "h": "b8fbcd63d47802bb",
 "say": "la lune",
+"per": 0.0,
+"spelling": null
+},
+"la mandarine|.": {
+"h": "d7513ccc324a20d2",
+"say": "la mandarine",
 "per": 0.0,
 "spelling": null
 },
@@ -7355,9 +7661,21 @@
 "per": 0.0,
 "spelling": null
 },
+"la note|.": {
+"h": "6df1951c11d0dd14",
+"say": "la note",
+"per": 0.0,
+"spelling": null
+},
 "la olive|.": {
 "h": "5e87e0539dacd707",
 "say": "la olive",
+"per": 0.0,
+"spelling": null
+},
+"la patate|.": {
+"h": "066e6c544c8c8ce8",
+"say": "la patate",
 "per": 0.0,
 "spelling": null
 },
@@ -7367,9 +7685,21 @@
 "per": 0.0,
 "spelling": null
 },
+"la pile|.": {
+"h": "7653fb73708de478",
+"say": "la pile",
+"per": 0.0,
+"spelling": null
+},
 "la pizza|.": {
 "h": "e322b3619f119123",
 "say": "La pizza.",
+"per": 0.0,
+"spelling": null
+},
+"la plante|.": {
+"h": "49d704fe70f15e93",
+"say": "la plante",
 "per": 0.0,
 "spelling": null
 },
@@ -7382,6 +7712,12 @@
 "la plume|.": {
 "h": "bc88bb8b55846ee0",
 "say": "la plume",
+"per": 0.0,
+"spelling": null
+},
+"la poire|.": {
+"h": "3c11e9af10a2ad32",
+"say": "la poire",
 "per": 0.0,
 "spelling": null
 },
@@ -7403,9 +7739,21 @@
 "per": 0.0,
 "spelling": null
 },
+"la porte|.": {
+"h": "37d1e5c4b7df9d31",
+"say": "la porte",
+"per": 0.0,
+"spelling": null
+},
 "la poubelle|.": {
 "h": "bbc5a010465526e6",
 "say": "La poubelle.",
+"per": 0.0,
+"spelling": null
+},
+"la poule|.": {
+"h": "054433fc387a9a26",
+"say": "la poule",
 "per": 0.0,
 "spelling": null
 },
@@ -7418,6 +7766,12 @@
 "la rivière|.": {
 "h": "b58936a0d12d5054",
 "say": "La rivière.",
+"per": 0.0,
+"spelling": null
+},
+"la robe|.": {
+"h": "b916d2c7cbcdac6e",
+"say": "la robe",
 "per": 0.0,
 "spelling": null
 },
@@ -7445,6 +7799,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la soupe|.": {
+"h": "82d2962516e27e92",
+"say": "la soupe",
+"per": 0.0,
+"spelling": null
+},
+"la souris|.": {
+"h": "58894642df079e90",
+"say": "la souri",
+"per": 0.0,
+"spelling": null
+},
 "la station d'épuration|.": {
 "h": "a8bb7f5eca78f987",
 "say": "La station d'épuration.",
@@ -7469,6 +7835,12 @@
 "per": 0.091,
 "spelling": null
 },
+"la télé|.": {
+"h": "d9a26d17103d2010",
+"say": "la télé",
+"per": 0.0,
+"spelling": null
+},
 "la télévision|.": {
 "h": "395b756b11916ad5",
 "say": "La télévision.",
@@ -7478,6 +7850,12 @@
 "la tomate|.": {
 "h": "4fe4645bdb4a0364",
 "say": "la tomate",
+"per": 0.0,
+"spelling": null
+},
+"la tortue|.": {
+"h": "ffd039f00c5623ab",
+"say": "la tortue",
 "per": 0.0,
 "spelling": null
 },
@@ -7499,9 +7877,15 @@
 "per": 0.0,
 "spelling": null
 },
+"la vis|.": {
+"h": "2fa009ae411a8004",
+"say": "la visse",
+"per": 0.111,
+"spelling": null
+},
 "la voiture|.": {
-"h": "1b17080d4a1507f6",
-"say": "La voiture.",
+"h": "75762a96d8fca9d1",
+"say": "la voiture",
 "per": 0.0,
 "spelling": null
 },
@@ -7577,6 +7961,54 @@
 "per": 0.0,
 "spelling": null
 },
+"le bébé|.": {
+"h": "4f149bcc305d01ad",
+"say": "le bébé",
+"per": 0.0,
+"spelling": null
+},
+"le blé|.": {
+"h": "ed9b23c4d4b61e94",
+"say": "le blé",
+"per": 0.0,
+"spelling": null
+},
+"le bois|.": {
+"h": "60040eb333f0ac43",
+"say": "le bois",
+"per": 0.0,
+"spelling": null
+},
+"le bonbon|.": {
+"h": "88240573700a55b5",
+"say": "le bonbon",
+"per": 0.0,
+"spelling": null
+},
+"le brocoli|.": {
+"h": "213ec77f0e0c6740",
+"say": "le brocoli",
+"per": 0.0,
+"spelling": null
+},
+"le bus|.": {
+"h": "15ac1fad68f2850f",
+"say": "le bus",
+"per": 0.0,
+"spelling": null
+},
+"le cactus|.": {
+"h": "286485a7b48b0263",
+"say": "le cactus",
+"per": 0.0,
+"spelling": null
+},
+"le café|.": {
+"h": "4c52b5815bbe685c",
+"say": "le café",
+"per": 0.0,
+"spelling": null
+},
 "le caillou|.": {
 "h": "e9ec2fdfaa6cb162",
 "say": "Le caillou.",
@@ -7589,9 +8021,33 @@
 "per": 0.0,
 "spelling": null
 },
+"le camion|.": {
+"h": "ac087a72fb405eb3",
+"say": "le camion",
+"per": 0.0,
+"spelling": null
+},
 "le canada|.": {
 "h": "be5cc5bb3bc27022",
 "say": "le Canada",
+"per": 0.0,
+"spelling": null
+},
+"le canard|.": {
+"h": "aa393f5c95ba96fe",
+"say": "le canard",
+"per": 0.0,
+"spelling": null
+},
+"le cartable|.": {
+"h": "c6b4a5c822b2824c",
+"say": "le cartable",
+"per": 0.0,
+"spelling": null
+},
+"le castor|.": {
+"h": "d951a55fe576b077",
+"say": "le castor",
 "per": 0.0,
 "spelling": null
 },
@@ -7619,6 +8075,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le cheval|.": {
+"h": "5c290834e5b10a16",
+"say": "le cheval",
+"per": 0.0,
+"spelling": null
+},
 "le chili|.": {
 "h": "37a1f42578ea84c3",
 "say": "le Chili",
@@ -7626,8 +8088,14 @@
 "spelling": null
 },
 "le chocolat|.": {
-"h": "65c226e4865782ce",
-"say": "Le chocolat.",
+"h": "43c44bf5a36fe71c",
+"say": "le chocolat",
+"per": 0.0,
+"spelling": null
+},
+"le cochon|.": {
+"h": "838a8e5e01aa50cb",
+"say": "le cochon",
 "per": 0.0,
 "spelling": null
 },
@@ -7643,15 +8111,33 @@
 "per": 0.0,
 "spelling": null
 },
+"le colis|.": {
+"h": "57bbb5a78d65b4b4",
+"say": "le colis",
+"per": 0.0,
+"spelling": null
+},
 "le coton-tige|.": {
 "h": "435fc60f9b31dace",
 "say": "Le coton-tige.",
 "per": 0.0,
 "spelling": null
 },
+"le crabe|.": {
+"h": "cc495c2169baea16",
+"say": "le crabe",
+"per": 0.0,
+"spelling": null
+},
 "le crayon|.": {
 "h": "646c952a99518c19",
 "say": "Le crayon.",
+"per": 0.0,
+"spelling": null
+},
+"le crocodile|.": {
+"h": "e2133c7413fd0981",
+"say": "le crocodile",
 "per": 0.0,
 "spelling": null
 },
@@ -7664,6 +8150,12 @@
 "le dé|.": {
 "h": "ef5b9015cedbb58a",
 "say": "le dé",
+"per": 0.0,
+"spelling": null
+},
+"le dragon|.": {
+"h": "c3e46df135d7544f",
+"say": "le dragon",
 "per": 0.0,
 "spelling": null
 },
@@ -7694,6 +8186,12 @@
 "le drapeau mystère|.": {
 "h": "85e846711ada3e02",
 "say": "le drapeau mystère.",
+"per": 0.0,
+"spelling": null
+},
+"le flocon|.": {
+"h": "22ce29cf006e48bd",
+"say": "le flocon",
 "per": 0.0,
 "spelling": null
 },
@@ -7751,6 +8249,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le jus|.": {
+"h": "a4ffe9c241e93526",
+"say": "le jû",
+"per": 0.125,
+"spelling": null
+},
 "le lama|.": {
 "h": "6f6fb97c94b3ccfe",
 "say": "le lama",
@@ -7763,6 +8267,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le lapin|.": {
+"h": "e1c82b819ac09eed",
+"say": "le lapin",
+"per": 0.0,
+"spelling": null
+},
 "le lion|.": {
 "h": "8299779c99354584",
 "say": "le lion",
@@ -7772,6 +8282,12 @@
 "le lit|.": {
 "h": "77a7311eaf0fc1c2",
 "say": "le li",
+"per": 0.0,
+"spelling": null
+},
+"le livre|.": {
+"h": "330b8a26a914726a",
+"say": "le livre",
 "per": 0.0,
 "spelling": null
 },
@@ -7811,6 +8327,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le manchot|.": {
+"h": "ffde8b635bc5e35b",
+"say": "le manchot",
+"per": 0.0,
+"spelling": null
+},
 "le marché de basile|,": {
 "h": "cf1880c9f9929f87",
 "say": "Le marché de Basile,",
@@ -7841,6 +8363,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le miroir|.": {
+"h": "7a0ae75ff74d029a",
+"say": "le miroir",
+"per": 0.0,
+"spelling": null
+},
 "le mouton|.": {
 "h": "47584433ece6c20b",
 "say": "le mouton",
@@ -7850,6 +8378,12 @@
 "le mur|.": {
 "h": "537a1db3679748cc",
 "say": "le mur",
+"per": 0.0,
+"spelling": null
+},
+"le navire|.": {
+"h": "5579520efe2c18f4",
+"say": "le navire",
 "per": 0.0,
 "spelling": null
 },
@@ -7872,8 +8406,8 @@
 "spelling": null
 },
 "le nounours|.": {
-"h": "84158bce1939ab9d",
-"say": "Le nounourse.",
+"h": "44f796c8167e2128",
+"say": "le nounourse",
 "per": 0.083,
 "spelling": null
 },
@@ -7892,6 +8426,12 @@
 "le panama|.": {
 "h": "fd41a54ac74dd2b5",
 "say": "le Panama",
+"per": 0.0,
+"spelling": null
+},
+"le panda|.": {
+"h": "2081e6e89635147e",
+"say": "le panda",
 "per": 0.0,
 "spelling": null
 },
@@ -7967,6 +8507,12 @@
 "per": 0.125,
 "spelling": null
 },
+"le renard|.": {
+"h": "5d1c63f174cedacf",
+"say": "le renard",
+"per": 0.0,
+"spelling": null
+},
 "le réservoir|.": {
 "h": "cde396b08bec8391",
 "say": "Le réservoir.",
@@ -7994,6 +8540,18 @@
 "le royaume-uni|.": {
 "h": "06d51eebf4aedf13",
 "say": "le Royaume-Uni",
+"per": 0.0,
+"spelling": null
+},
+"le sapin|.": {
+"h": "96d48b99ed3c57df",
+"say": "le sapin",
+"per": 0.0,
+"spelling": null
+},
+"le savon|.": {
+"h": "9ea239829a5ecb4f",
+"say": "le savon",
 "per": 0.0,
 "spelling": null
 },
@@ -8063,9 +8621,15 @@
 "per": 0.0,
 "spelling": null
 },
+"le tigre|.": {
+"h": "37dbb6a98d534df9",
+"say": "le tigre",
+"per": 0.0,
+"spelling": null
+},
 "le tiroir|.": {
-"h": "7ac2c24f49508b4f",
-"say": "Le tiroir.",
+"h": "32d11dbea0494838",
+"say": "le tiroir",
 "per": 0.0,
 "spelling": null
 },
@@ -8073,6 +8637,12 @@
 "h": "e16fc8b088327d85",
 "say": "le Togo",
 "per": 0.1,
+"spelling": null
+},
+"le tournesol|.": {
+"h": "3c141269764129bf",
+"say": "le tournesol",
+"per": 0.071,
 "spelling": null
 },
 "le vélo|.": {
@@ -8084,6 +8654,12 @@
 "le viêt nam|.": {
 "h": "a816ad0ff678519c",
 "say": "le Viêt Nam",
+"per": 0.0,
+"spelling": null
+},
+"le violon|.": {
+"h": "8ee02be01fb2525e",
+"say": "le violon",
 "per": 0.0,
 "spelling": null
 },
@@ -8102,6 +8678,12 @@
 "le volcan gronde|.": {
 "h": "52051faf5c419be4",
 "say": "Le volcan gronde.",
+"per": 0.0,
+"spelling": null
+},
+"le volcan|.": {
+"h": "fa44c3ad3efb985f",
+"say": "le volcan",
 "per": 0.0,
 "spelling": null
 },
@@ -8279,6 +8861,12 @@
 "per": 0.167,
 "spelling": "li"
 },
+"licorne|.": {
+"h": "eca2fe9e06e3f6b2",
+"say": "licorne.",
+"per": 0.0,
+"spelling": null
+},
 "lion|.": {
 "h": "1b7639d2c99ddac4",
 "say": "lion.",
@@ -8303,6 +8891,12 @@
 "per": 0.0,
 "spelling": null
 },
+"livre|.": {
+"h": "84d9078e067689c1",
+"say": "livre.",
+"per": 0.0,
+"spelling": null
+},
 "lo|.": {
 "h": "89a69905e01fae01",
 "say": "lo",
@@ -8321,9 +8915,27 @@
 "per": 0.0,
 "spelling": null
 },
+"lou|.": {
+"h": "d138a649a53fcf85",
+"say": "lou.",
+"per": 0.0,
+"spelling": null
+},
 "loup|.": {
 "h": "d138a649a53fcf85",
 "say": "lou.",
+"per": 0.0,
+"spelling": null
+},
+"loupe|.": {
+"h": "62b978131e77b1b1",
+"say": "loupe.",
+"per": 0.0,
+"spelling": null
+},
+"loutre|.": {
+"h": "96be63f546446ada",
+"say": "loutre.",
 "per": 0.0,
 "spelling": null
 },
@@ -8390,6 +9002,36 @@
 "mali|.": {
 "h": "e4cfc685fec57ede",
 "say": "Mali !",
+"per": 0.0,
+"spelling": null
+},
+"maman|.": {
+"h": "66198410d516d873",
+"say": "maman.",
+"per": 0.0,
+"spelling": null
+},
+"mamie|.": {
+"h": "28ba04450f629f70",
+"say": "mamie.",
+"per": 0.0,
+"spelling": null
+},
+"man|.": {
+"h": "675c539c9b82a98c",
+"say": "man.",
+"per": 0.143,
+"spelling": null
+},
+"manchot|.": {
+"h": "8caf2f6e9ecdb52a",
+"say": "manchot.",
+"per": 0.0,
+"spelling": null
+},
+"mandarine|.": {
+"h": "438bba6672751993",
+"say": "mandarine.",
 "per": 0.0,
 "spelling": null
 },
@@ -8465,6 +9107,12 @@
 "per": 0.0,
 "spelling": null
 },
+"mi|.": {
+"h": "6a5c1da8342484eb",
+"say": "mi.",
+"per": 0.0,
+"spelling": "mi"
+},
 "midi|.": {
 "h": "d34ec08e4615e747",
 "say": "midi !",
@@ -8482,6 +9130,12 @@
 "say": "mion.",
 "per": 0.0,
 "spelling": "mion"
+},
+"miroir|.": {
+"h": "0a3530ad75a8c464",
+"say": "miroir.",
+"per": 0.0,
+"spelling": null
 },
 "mo|.": {
 "h": "ba30012a88f73d3a",
@@ -8561,6 +9215,12 @@
 "per": 0.0,
 "spelling": null
 },
+"navire|.": {
+"h": "9bb49c98cdf21384",
+"say": "navire.",
+"per": 0.0,
+"spelling": null
+},
 "ne|.": {
 "h": "c033682d308324ef",
 "say": "ne",
@@ -8592,14 +9252,20 @@
 "spelling": null
 },
 "no|.": {
-"h": "6d630f5538eb606a",
-"say": "no",
+"h": "7779ca6fdc393af8",
+"say": "no.",
 "per": 0.0,
 "spelling": "no"
 },
 "noir|.": {
 "h": "c8baa41fe9f81561",
 "say": "Noir !",
+"per": 0.0,
+"spelling": null
+},
+"non il se trompe|.": {
+"h": "0c6b74993efe540c",
+"say": "Non, il se trompe.",
 "per": 0.0,
 "spelling": null
 },
@@ -8613,6 +9279,24 @@
 "h": "3255ae793ed24a2a",
 "say": "nos !",
 "per": 0.0,
+"spelling": null
+},
+"note|.": {
+"h": "51af1b13ba35eb39",
+"say": "note.",
+"per": 0.0,
+"spelling": null
+},
+"nou|.": {
+"h": "9420367ae44f3f8e",
+"say": "nou.",
+"per": 0.0,
+"spelling": null
+},
+"nounours|.": {
+"h": "e80ae5011f1460f6",
+"say": "nounourse.",
+"per": 0.1,
 "spelling": null
 },
 "nu|.": {
@@ -8789,6 +9473,12 @@
 "per": 0.0,
 "spelling": null
 },
+"oui il a raison|.": {
+"h": "2e0333194b5710ad",
+"say": "Oui, il a raison.",
+"per": 0.0,
+"spelling": null
+},
 "oui|,": {
 "h": "bf204389891b4bad",
 "say": "oui :",
@@ -8837,6 +9527,12 @@
 "per": 0.0,
 "spelling": null
 },
+"papa|.": {
+"h": "fc6b7bbaf86fd455",
+"say": "papa.",
+"per": 0.0,
+"spelling": null
+},
 "papi|.": {
 "h": "33a5a89205056ea6",
 "say": "papi !",
@@ -8870,6 +9566,12 @@
 "pas|.": {
 "h": "49e8e87d0c10a2df",
 "say": "pas !",
+"per": 0.0,
+"spelling": null
+},
+"patate|.": {
+"h": "b94b217eaca3ca62",
+"say": "patate.",
 "per": 0.0,
 "spelling": null
 },
@@ -8927,9 +9629,27 @@
 "per": 0.0,
 "spelling": null
 },
+"pile|.": {
+"h": "621645386af550b5",
+"say": "pile.",
+"per": 0.0,
+"spelling": null
+},
 "pin|.": {
 "h": "bab71e3040289ead",
 "say": "pin.",
+"per": 0.0,
+"spelling": null
+},
+"plan|.": {
+"h": "a226ebb70f010af3",
+"say": "plan.",
+"per": 0.0,
+"spelling": null
+},
+"plante|.": {
+"h": "fc9dce56f0cff134",
+"say": "plante.",
 "per": 0.0,
 "spelling": null
 },
@@ -8963,6 +9683,18 @@
 "per": 0.036,
 "spelling": null
 },
+"poi|.": {
+"h": "ff3462ee72492641",
+"say": "poi.",
+"per": 0.0,
+"spelling": null
+},
+"poire|.": {
+"h": "5b5ee14d37b80643",
+"say": "poire.",
+"per": 0.0,
+"spelling": null
+},
 "pois|.": {
 "h": "3f09ebbd237c76a2",
 "say": "pois",
@@ -8987,6 +9719,18 @@
 "per": 0.0,
 "spelling": null
 },
+"por|.": {
+"h": "3f3d9f827f56bc89",
+"say": "por.",
+"per": 0.0,
+"spelling": null
+},
+"porte|.": {
+"h": "225d204bbba09f67",
+"say": "porte.",
+"per": 0.0,
+"spelling": null
+},
 "pot|.": {
 "h": "83d556166e80fe8a",
 "say": "pot !",
@@ -8994,8 +9738,8 @@
 "spelling": null
 },
 "pou|.": {
-"h": "4ac65a3cb5fcc0ca",
-"say": "pou",
+"h": "03af11bff6b447c7",
+"say": "pou.",
 "per": 0.0,
 "spelling": null
 },
@@ -9245,6 +9989,12 @@
 "per": 0.0,
 "spelling": "ra"
 },
+"re|.": {
+"h": "80e4fae9db184905",
+"say": "re.",
+"per": 0.0,
+"spelling": null
+},
 "ré|.": {
 "h": "9becc0ade7cdde60",
 "say": "ré !",
@@ -9255,6 +10005,12 @@
 "h": "2a94bba265f44bd6",
 "say": "Regarde les deux qui restent.",
 "per": 0.062,
+"spelling": null
+},
+"renard|.": {
+"h": "931df8874efab01a",
+"say": "renard.",
+"per": 0.0,
 "spelling": null
 },
 "réveillé|.": {
@@ -9304,6 +10060,12 @@
 "say": "ro.",
 "per": 0.0,
 "spelling": "ro"
+},
+"robe|.": {
+"h": "c9c3bff1e512d4c1",
+"say": "robe.",
+"per": 0.0,
+"spelling": null
 },
 "robot|.": {
 "h": "9cbd2b01635e7cbe",
@@ -9389,6 +10151,12 @@
 "per": 0.0,
 "spelling": null
 },
+"savon|.": {
+"h": "85aeafc529dab9cb",
+"say": "savon.",
+"per": 0.0,
+"spelling": null
+},
 "se moquer de lui|.": {
 "h": "59dacdd95abb921b",
 "say": "Se moquer de lui.",
@@ -9467,9 +10235,21 @@
 "per": 0.0,
 "spelling": null
 },
+"sou|.": {
+"h": "03d664368044219b",
+"say": "sou.",
+"per": 0.0,
+"spelling": null
+},
 "souffle|.": {
 "h": "6a225ccc87730b0f",
 "say": "Souffle…",
+"per": 0.0,
+"spelling": null
+},
+"soupe|.": {
+"h": "6674fa026cc3f9cd",
+"say": "soupe.",
 "per": 0.0,
 "spelling": null
 },
@@ -9480,8 +10260,8 @@
 "spelling": null
 },
 "sous|.": {
-"h": "ff883a8ef95fe84e",
-"say": "sous",
+"h": "3135ab67d3c7299f",
+"say": "sous.",
 "per": 0.0,
 "spelling": null
 },
@@ -9539,6 +10319,18 @@
 "per": 0.167,
 "spelling": "te"
 },
+"té|.": {
+"h": "4f7a1cda8fb350a3",
+"say": "thé.",
+"per": 0.167,
+"spelling": "thé"
+},
+"télé|.": {
+"h": "a44b5a77115ba356",
+"say": "télé.",
+"per": 0.0,
+"spelling": null
+},
 "télévision|.": {
 "h": "d0f3d541649a6285",
 "say": "télévision.",
@@ -9575,10 +10367,22 @@
 "per": 0.167,
 "spelling": "ti"
 },
+"tigre|.": {
+"h": "7467a4a334e8b5e0",
+"say": "tigre.",
+"per": 0.0,
+"spelling": null
+},
 "tipi|.": {
 "h": "bfeef62af1783a7e",
 "say": "tipi !",
 "per": 0.125,
+"spelling": null
+},
+"tiroir|.": {
+"h": "f73984f15a2e3c00",
+"say": "tiroir.",
+"per": 0.0,
 "spelling": null
 },
 "to|.": {
@@ -9965,6 +10769,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tor|.": {
+"h": "b098d56299ee3ef3",
+"say": "tor.",
+"per": 0.0,
+"spelling": null
+},
 "tort|.": {
 "h": "348e79756c9e4ffb",
 "say": "tort",
@@ -10011,6 +10821,18 @@
 "h": "3d1af7aa2e876edb",
 "say": "Touche-la pour la ranger dans ton carnet.",
 "per": 0.0,
+"spelling": null
+},
+"tour|.": {
+"h": "4bfc1ad66ff0e87d",
+"say": "tour.",
+"per": 0.0,
+"spelling": null
+},
+"tournesol|.": {
+"h": "88d4c3e4ed23b180",
+"say": "tournesol.",
+"per": 0.083,
 "spelling": null
 },
 "trac|.": {
@@ -10253,6 +11075,12 @@
 "per": 0.0,
 "spelling": null
 },
+"vi|.": {
+"h": "7631dd93ca8bf7ae",
+"say": "vi.",
+"per": 0.0,
+"spelling": "vi"
+},
 "vie|.": {
 "h": "5184be72ab450084",
 "say": "vie !",
@@ -10262,6 +11090,24 @@
 "viêt nam|.": {
 "h": "bd5e037185cc1f56",
 "say": "Viêt Nam",
+"per": 0.0,
+"spelling": null
+},
+"violon|.": {
+"h": "34610ee3acde36b4",
+"say": "violon.",
+"per": 0.0,
+"spelling": null
+},
+"vis|.": {
+"h": "faa7e7f5d3058cac",
+"say": "vis.",
+"per": 0.0,
+"spelling": null
+},
+"voi|.": {
+"h": "a4b9544680d3cbbf",
+"say": "voi.",
 "per": 0.0,
 "spelling": null
 },
@@ -10289,6 +11135,12 @@
 "per": 0.0,
 "spelling": null
 },
+"vol|.": {
+"h": "e0eb43415dcf32f6",
+"say": "vol.",
+"per": 0.0,
+"spelling": null
+},
 "volcan gris|.": {
 "h": "0a0eb711ffcdc423",
 "say": "Volcan gris.",
@@ -10298,6 +11150,12 @@
 "volcan rouge|.": {
 "h": "70698351e5a1cefa",
 "say": "Volcan rouge.",
+"per": 0.0,
+"spelling": null
+},
+"volcan|.": {
+"h": "c443140491012432",
+"say": "volcan.",
 "per": 0.0,
 "spelling": null
 },
@@ -11039,6 +11897,12 @@
 "per": 0.0,
 "spelling": null
 },
+"bravo volcanologue|.": {
+"h": "c7864439b7c3777c",
+"say": "Bravo, volcanologue !",
+"per": 0.0,
+"spelling": null
+},
 "brique de lait|.": {
 "h": "904df09bccb2a0fa",
 "say": "Brique de lait.",
@@ -11048,6 +11912,12 @@
 "briques de lait|.": {
 "h": "d64d8d83e224373e",
 "say": "Briques de lait.",
+"per": 0.0,
+"spelling": null
+},
+"c'est celle qui brille octave s'est trompé|.": {
+"h": "75d8fe005c5e96fa",
+"say": "C'est celle qui brille : Octave s'est trompé.",
 "per": 0.0,
 "spelling": null
 },
@@ -11538,9 +12408,9 @@
 "spelling": null
 },
 "ce pot de yaourt est en verre il va avec les bouteilles et les bocaux|.": {
-"h": "02ce0ba67a40b9fd",
-"say": "Ce pot de yaourt est en verre : il va avec les bouteilles et les bocaux.",
-"per": 0.05,
+"h": "69deac36a3ab1324",
+"say": "Ce pot deu ya-ourte est en verre : il va avec les bouteilles et les bocaux.",
+"per": 0.0,
 "spelling": null
 },
 "ce pull tout doux est fait avec des déchets recyclés|.": {
@@ -11717,6 +12587,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche ce qui n'a rien à faire là|.": {
+"h": "2026823d4fbdf485",
+"say": "Cherche ce qui n'a rien à faire là !",
+"per": 0.0,
+"spelling": null
+},
 "cherche ce qui se lave et sert encore|.": {
 "h": "50c6786b13f657ef",
 "say": "Cherche ce qui se lave et sert encore.",
@@ -11879,6 +12755,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche quelque chose qu'on ne trouve jamais dans un volcan il y ferait bien trop chaud|.": {
+"h": "19ba83990ed32935",
+"say": "Cherche quelque chose qu'on ne trouve jamais dans un volcan : il y ferait bien trop chô !",
+"per": 0.0,
+"spelling": null
+},
 "cherche tout en bas sous la terre c'est rouge et très chaud|.": {
 "h": "f16e403f132da0fb",
 "say": "Cherche tout en bas, sous la terre : c'est rouge, et très chô.",
@@ -11978,6 +12860,12 @@
 "dans l'eau la lave refroidit tout de suite et devient de la pierre|.": {
 "h": "8a6759a81265e3f8",
 "say": "Dans l'eau, la lave refroidit tout de suite, et devient de la pierre.",
+"per": 0.0,
+"spelling": null
+},
+"dans la cheminée il n'y a que le magma qui monte|.": {
+"h": "00f185f501c03b6a",
+"say": "Dans la cheminée, il n'y a que le magma qui monte.",
 "per": 0.0,
 "spelling": null
 },
@@ -12227,6 +13115,12 @@
 "per": 0.0,
 "spelling": null
 },
+"du chocolat dans le cratère|?": {
+"h": "493f3bb22bbb9a9d",
+"say": "Du chocolat dans le cratère ?",
+"per": 0.0,
+"spelling": null
+},
 "eau du robinet|.": {
 "h": "7c4e35456ed2d1fa",
 "say": "Eau du robinet.",
@@ -12248,6 +13142,12 @@
 "elle arrive au robinet de la maison|.": {
 "h": "fa4643b97eef9ea8",
 "say": "Elle arrive au robinet de la maison.",
+"per": 0.0,
+"spelling": null
+},
+"elle aurait bien trop chaud|.": {
+"h": "03dcec2402f51d5b",
+"say": "Elle aurait bien trop chô !",
 "per": 0.0,
 "spelling": null
 },
@@ -12356,6 +13256,12 @@
 "elle flotte|.": {
 "h": "116616ddbb8ce5b3",
 "say": "Elle flotte.",
+"per": 0.0,
+"spelling": null
+},
+"elle fondrait tout de suite|.": {
+"h": "acb531f1f5f4af25",
+"say": "Elle fondrait tout de suite !",
 "per": 0.0,
 "spelling": null
 },
@@ -12497,6 +13403,12 @@
 "per": 0.0,
 "spelling": null
 },
+"est-ce qu'il a raison|?": {
+"h": "988ea2cad4f89254",
+"say": "Est-ce qu'il a raison ?",
+"per": 0.0,
+"spelling": null
+},
 "est-ce qu'il flotte|,": {
 "h": "deb74bd0fd89ed34",
 "say": "est-ce qu'il flotte,",
@@ -12581,6 +13493,18 @@
 "per": 0.0,
 "spelling": null
 },
+"fais voler son drone au-dessus du cratère|.": {
+"h": "a7507f3d11aba6d2",
+"say": "Fais voler son drone au-dessu du cratère !",
+"per": 0.04,
+"spelling": null
+},
+"fais voler son drone jusqu'au nuage|.": {
+"h": "bdcd028ef9c2ee8f",
+"say": "Fais voler son drone jusqu'au nuage !",
+"per": 0.0,
+"spelling": null
+},
 "fais-le monter glisse ton doigt de la poche de magma jusqu'au cratère|.": {
 "h": "d26d1c2316b75af9",
 "say": "Fais-le monter, glisse ton doigt de la poche de magma jusqu'au cratère.",
@@ -12641,6 +13565,48 @@
 "per": 0.0,
 "spelling": null
 },
+"glisse le drapeau jusqu'au cratère|.": {
+"h": "a7a81d5f6018de7f",
+"say": "Glisse le drapeau jusqu'au cratère.",
+"per": 0.0,
+"spelling": null
+},
+"glisse le drapeau jusque-là|.": {
+"h": "2c66c35243aeb200",
+"say": "Glisse le drapeau jusque-là !",
+"per": 0.0,
+"spelling": null
+},
+"glisse le drone jusqu'au cratère|.": {
+"h": "91b0b7deb1a3dc1c",
+"say": "Glisse le drone jusqu'au cratère.",
+"per": 0.0,
+"spelling": null
+},
+"glisse le drone jusqu'au nuage de cendres|.": {
+"h": "0a4d584799c17a8d",
+"say": "Glisse le drone jusqu'au nuage de cendres.",
+"per": 0.0,
+"spelling": null
+},
+"glisse le drone jusque-là|.": {
+"h": "07964b754ee94db6",
+"say": "Glisse le drone jusque-là !",
+"per": 0.0,
+"spelling": null
+},
+"glisse le thermomètre jusqu'à la lave|.": {
+"h": "658264b55bcc8881",
+"say": "Glisse le thermomètre jusqu'à la lave.",
+"per": 0.0,
+"spelling": null
+},
+"glisse le thermomètre jusque-là|.": {
+"h": "d17a986c57136176",
+"say": "Glisse le thermomètre jusque-là !",
+"per": 0.0,
+"spelling": null
+},
 "gourde de compote|.": {
 "h": "72d411060ac3bcec",
 "say": "Gourde de compote.",
@@ -12695,9 +13661,27 @@
 "per": 0.0,
 "spelling": null
 },
+"il a raison|.": {
+"h": "8f2f54b96f7a171d",
+"say": "Il a raison.",
+"per": 0.0,
+"spelling": null
+},
 "il arrive dans la nappe l'eau cachée sous la terre|.": {
 "h": "4c476edda4826d3b",
 "say": "Il arrive dans la nappe, l'eau cachée sous la terre.",
+"per": 0.0,
+"spelling": null
+},
+"il aurait bien trop chaud|.": {
+"h": "fda3b40649298297",
+"say": "Il aurait bien trop chô !",
+"per": 0.0,
+"spelling": null
+},
+"il brûlerait|.": {
+"h": "7073e3ff31a0e2ab",
+"say": "Il brûlerait !",
 "per": 0.0,
 "spelling": null
 },
@@ -12716,6 +13700,12 @@
 "il devient très lourd|.": {
 "h": "206538220c94cfa1",
 "say": "Il devient très lourd.",
+"per": 0.0,
+"spelling": null
+},
+"il éclaterait|.": {
+"h": "41f387ca3ab1f470",
+"say": "Il éclaterait !",
 "per": 0.0,
 "spelling": null
 },
@@ -12845,6 +13835,18 @@
 "per": 0.0,
 "spelling": null
 },
+"il fondrait en un instant|.": {
+"h": "16f4fd82ce72adb2",
+"say": "Il fondrait en un instant !",
+"per": 0.0,
+"spelling": null
+},
+"il fondrait tout de suite|.": {
+"h": "c23d9a74be4096b4",
+"say": "Il fondrait tout de suite !",
+"per": 0.0,
+"spelling": null
+},
 "il glisse il glisse|.": {
 "h": "bef4dddfd136de36",
 "say": "Il glisse, il glisse…",
@@ -12872,6 +13874,12 @@
 "il manque une étape dans le voyage de ploc|.": {
 "h": "4571abb766b95732",
 "say": "Il manque une étape dans le voyage de Ploc.",
+"per": 0.0,
+"spelling": null
+},
+"il ne pourrait pas respirer|.": {
+"h": "fe96c422378e78c2",
+"say": "Il ne pourrait pas respirer !",
 "per": 0.0,
 "spelling": null
 },
@@ -13272,15 +14280,15 @@
 "spelling": null
 },
 "je te montre où va le pot de yaourt en verre|.": {
-"h": "31fd8251dc891088",
-"say": "Je te montre où va le pot de yaourt en verre.",
-"per": 0.115,
+"h": "01da0331f83bc2d5",
+"say": "Je te montre où va le pot deu ya-ourte en verre.",
+"per": 0.077,
 "spelling": null
 },
 "je te montre où va le pot de yaourt|.": {
-"h": "bc9db4b9436beafc",
-"say": "Je te montre où va le pot de yaourt.",
-"per": 0.136,
+"h": "1ed70c65b7d57212",
+"say": "Je te montre où va le pot deu ya-ourte.",
+"per": 0.0,
 "spelling": null
 },
 "je te montre où va le prospectus|.": {
@@ -14093,6 +15101,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la cheminée c'est bien une partie du volcan|.": {
+"h": "5416e19d9ff3d571",
+"say": "La cheminée, c'est bien une partie du volcan.",
+"per": 0.0,
+"spelling": null
+},
+"la cheminée est pleine de magma brûlant|.": {
+"h": "9059d3d8b1a0bd12",
+"say": "La cheminée est pleine de magma brûlant.",
+"per": 0.0,
+"spelling": null
+},
 "la citrouille est creuse pleine d'air elle flotte|.": {
 "h": "a8a1ece3a33ef16f",
 "say": "La citrouille est creuse, pleine d'air : elle flotte !",
@@ -14345,6 +15365,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la lave c'est bien une partie du volcan|.": {
+"h": "fb7319da5f7a9edb",
+"say": "La lave, c'est bien une partie du volcan.",
+"per": 0.0,
+"spelling": null
+},
 "la lave c'est de la roche fondue bien plus chaude qu'un four|.": {
 "h": "6264e3fe948738d2",
 "say": "La lave, c'est de la roche fondue, bien plus chaude qu'un four.",
@@ -14354,6 +15380,12 @@
 "la lave c'est de la roche fondue plus chaude qu'un four|.": {
 "h": "270f0c402c63d0a5",
 "say": "La lave, c'est de la roche fondue, plus chaude qu'un four !",
+"per": 0.0,
+"spelling": null
+},
+"la lave ce sont les rivières orange qui coulent sur le volcan|.": {
+"h": "372f14eec00ba439",
+"say": "La lave, ce sont les rivières orange qui coulent sur le volcan.",
 "per": 0.0,
 "spelling": null
 },
@@ -14378,6 +15410,12 @@
 "la lave elle fait fondre la roche|.": {
 "h": "cdfde7f05a89caa1",
 "say": "La lave, elle, fait fondre la roche !",
+"per": 0.0,
+"spelling": null
+},
+"la lave est bien plus chaude qu'un four|.": {
+"h": "3d6d6f1f57252d09",
+"say": "La lave est bien plus chaude qu'un four.",
 "per": 0.0,
 "spelling": null
 },
@@ -14702,6 +15740,12 @@
 "la plume|,": {
 "h": "802f2823cfa6e57f",
 "say": "La plume :",
+"per": 0.0,
+"spelling": null
+},
+"la poche de magma c'est bien une partie du volcan|.": {
+"h": "e7c7ceedcad1ebee",
+"say": "La poche de magma, c'est bien une partie du volcan.",
 "per": 0.0,
 "spelling": null
 },
@@ -15365,9 +16409,27 @@
 "per": 0.0,
 "spelling": null
 },
+"le cratère c'est bien une partie du volcan|.": {
+"h": "f4dbd93121e2fc73",
+"say": "Le cratère, c'est bien une partie du volcan.",
+"per": 0.0,
+"spelling": null
+},
+"le cratère c'est le grand trou tout en haut du volcan|.": {
+"h": "361f365b784efece",
+"say": "Le cratère, c'est le grand trou tout en haut du volcan.",
+"per": 0.0,
+"spelling": null
+},
 "le cratère est grand et bien trop dangereux|.": {
 "h": "e114755a04ae4027",
 "say": "Le cratère est grand, et bien trop dangereux !",
+"per": 0.0,
+"spelling": null
+},
+"le cratère est plein de lave|.": {
+"h": "16534a751093f89c",
+"say": "Le cratère est plein de lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -15461,9 +16523,27 @@
 "per": 0.0,
 "spelling": null
 },
+"le drapeau flotte tout en haut du volcan au bord du cratère|.": {
+"h": "d5a432715b41a526",
+"say": "Le drapeau flotte tout en haut du volcan, au bord du cratère.",
+"per": 0.029,
+"spelling": null
+},
+"le drone vole au-dessus du cratère et le filme octave regarde de loin à l'abri|.": {
+"h": "4e80586e2028a603",
+"say": "Le drone vole au-dessu du cratère et le filme : Octave regarde de loin, à l'abri.",
+"per": 0.02,
+"spelling": null
+},
 "le drone vole au-dessus du cratère et prend des photos la volcanologue reste à l'abri|.": {
 "h": "713127007d81abad",
 "say": "Le drone vole au-dessu du cratère et prend des photos, la volcanologue reste à l'abri.",
+"per": 0.0,
+"spelling": null
+},
+"le drone vole jusqu'au nuage de cendres et le mesure octave reste loin à l'abri|.": {
+"h": "eec6d4839521f39c",
+"say": "Le drone vole jusqu'au nuage de cendres et le mesure : Octave reste loin, à l'abri.",
 "per": 0.0,
 "spelling": null
 },
@@ -15893,6 +16973,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le nuage de cendres c'est bien une partie du volcan|.": {
+"h": "a08d3f5d5242071c",
+"say": "Le nuage de cendres, c'est bien une partie du volcan.",
+"per": 0.0,
+"spelling": null
+},
+"le nuage de cendres est dans le ciel au-dessus du volcan|.": {
+"h": "346032521a39a8a0",
+"say": "Le nuage de cendres est dans le ciel, au-dessu du volcan.",
+"per": 0.059,
+"spelling": null
+},
 "le nuage de cendres est très lourd|.": {
 "h": "340b6ab97b0079a8",
 "say": "Le nuage de cendres est très lourd.",
@@ -16140,63 +17232,63 @@
 "spelling": null
 },
 "le pot de yaourt en verre va dans le bac blanc|.": {
-"h": "730543e4bd959586",
-"say": "Le pot de yaourt en verre va dans le bac blanc.",
+"h": "500d2b5fbfab8700",
+"say": "Le pot deu ya-ourte en verre va dans le bac blanc.",
 "per": 0.074,
 "spelling": null
 },
 "le pot de yaourt en verre va dans le bac vert|.": {
-"h": "80c4fdd77556ed9a",
-"say": "Le pot de yaourt en verre va dans le bac vert.",
-"per": 0.148,
+"h": "b39b8a3f4072b1b2",
+"say": "Le pot deu ya-ourte en verre va dans le bac vert.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt en verre|.": {
-"h": "4865987653a3cf08",
-"say": "Le pot de yaourt en verre.",
-"per": 0.2,
+"h": "835c401e3896b1f1",
+"say": "Le pot deu ya-ourte en verre.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt est en plastique l'aimant ne l'attrape pas|.": {
-"h": "75a7eaa384eca790",
-"say": "Le pot de yaourt est en plastique : l'aimant ne l'attrape pas.",
-"per": 0.057,
+"h": "9f6d5d5325032053",
+"say": "Le pot deu ya-ourte est en plastique : l'aimant ne l'attrape pas.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt est en plastique|.": {
-"h": "fed914d4cf45ce29",
-"say": "Le pot de yaourt est en plastique.",
-"per": 0.143,
+"h": "b331591362cf47df",
+"say": "Le pot deu ya-ourte est en plastique.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt est un emballage en plastique il se recycle|.": {
-"h": "199594a8e0fca4df",
-"say": "Le pot de yaourt est un emballage en plastique : il se recycle !",
-"per": 0.051,
+"h": "ff7eec5eab9c5e7f",
+"say": "Le pot deu ya-ourte est un emballage en plastique : il se recycle !",
+"per": 0.026,
 "spelling": null
 },
 "le pot de yaourt va à la poubelle on ne peut plus s'en servir|.": {
-"h": "db61c342a2b60a51",
-"say": "Le pot de yaourt va à la poubelle : on ne peut plus s'en servir.",
-"per": 0.054,
+"h": "9e525381b0f957ef",
+"say": "Le pot deu ya-ourte va à la poubelle : on ne peut plus s'en servir.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt va dans la caisse du plastique|.": {
-"h": "5b329bd1c7552de8",
-"say": "Le pot de yaourt va dans la caisse du plastique.",
-"per": 0.069,
+"h": "0308fe9d53789bba",
+"say": "Le pot deu ya-ourte va dans la caisse du plastique.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt va dans le bac jaune|.": {
-"h": "c670634da9e47bf9",
-"say": "Le pot de yaourt va dans le bac jaune.",
-"per": 0.13,
+"h": "d93f02c350f04964",
+"say": "Le pot deu ya-ourte va dans le bac jaune.",
+"per": 0.0,
 "spelling": null
 },
 "le pot de yaourt|.": {
-"h": "7a325d66e1243cb6",
-"say": "Le pot de yaourt.",
-"per": 0.182,
+"h": "97833b87a78518e0",
+"say": "Le pot deu ya-ourte.",
+"per": 0.0,
 "spelling": null
 },
 "le printemps arrive|.": {
@@ -16583,6 +17675,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le volcan dort|.": {
+"h": "531de6f4f392b160",
+"say": "Le volcan dort.",
+"per": 0.0,
+"spelling": null
+},
 "le volcan gronde de plus en plus fort|.": {
 "h": "fc8353caa1478c6b",
 "say": "Le volcan gronde de plus en plus fort.",
@@ -16592,6 +17690,12 @@
 "le volcan lance des cendres elles font un grand nuage gris dans le ciel|.": {
 "h": "699bd9b0c47af2c2",
 "say": "Le volcan lance des cendres, elles font un grand nuage gris dans le ciel.",
+"per": 0.0,
+"spelling": null
+},
+"le volcan lance des cendres et des pierres brûlantes|.": {
+"h": "ae28a23071839329",
+"say": "Le volcan lance des cendres et des pierres brûlantes.",
 "per": 0.0,
 "spelling": null
 },
@@ -16895,6 +17999,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les grenouilles aiment l'eau fraîche|.": {
+"h": "1c1ada67429737e7",
+"say": "Les grenouilles aiment l'eau fraîche.",
+"per": 0.059,
+"spelling": null
+},
 "les grilles attrapent les gros déchets|.": {
 "h": "dda5933c110f45a4",
 "say": "Les grilles attrape les gros déchets.",
@@ -16931,6 +18041,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les oiseaux s'en vont loin du volcan|.": {
+"h": "82e34d8bffcc220a",
+"say": "Les oiseaux s'en vont loin du volcan.",
+"per": 0.0,
+"spelling": null
+},
 "les papiers vont au centre de tri ils deviendront du papier neuf|.": {
 "h": "38aa6c871d1d8e95",
 "say": "Les papiers vont au centre de tri : ils deviendront du papier neuf.",
@@ -16952,6 +18068,12 @@
 "les piles usées vont dans la boîte à piles du magasin dans la nature elles sont dangereuses|.": {
 "h": "660354d3bc8d1b3b",
 "say": "Les piles usées vont dans la boîte à piles du magasin : dans la nature, elles sont dangereuses.",
+"per": 0.0,
+"spelling": null
+},
+"les poissons vivent dans l'eau|.": {
+"h": "0a1e88c52d214948",
+"say": "Les poissons vivent dans l'eau.",
 "per": 0.0,
 "spelling": null
 },
@@ -17075,6 +18197,12 @@
 "per": 0.0,
 "spelling": null
 },
+"lui il aime la glace et la neige pas le feu|.": {
+"h": "ffa9c1ee8baf9644",
+"say": "Lui, il aime la glace et la neige, pas le feu !",
+"per": 0.0,
+"spelling": null
+},
 "magasin|.": {
 "h": "17f74080cfe77b3f",
 "say": "Magasin.",
@@ -17147,6 +18275,72 @@
 "per": 0.0,
 "spelling": null
 },
+"montre à octave la cheminée|.": {
+"h": "823ae865ee17938b",
+"say": "Montre à Octave la cheminée !",
+"per": 0.0,
+"spelling": null
+},
+"montre à octave la lave|.": {
+"h": "20889a7a0ee13aae",
+"say": "Montre à Octave la lave !",
+"per": 0.0,
+"spelling": null
+},
+"montre à octave la poche de magma|.": {
+"h": "10a7f6a3367eb1db",
+"say": "Montre à Octave la poche de magma !",
+"per": 0.0,
+"spelling": null
+},
+"montre à octave le cratère|.": {
+"h": "54f221186f77467d",
+"say": "Montre à Octave le cratère !",
+"per": 0.0,
+"spelling": null
+},
+"montre à octave le nuage de cendres|.": {
+"h": "3b42cf5f218586b2",
+"say": "Montre à Octave le nuage de cendres !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui la cheminée|.": {
+"h": "75e0a66b05b69705",
+"say": "Montre-lui la cheminée !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui la lave|.": {
+"h": "d22bc2b5bdfbe1f8",
+"say": "Montre-lui la lave !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui la poche de magma|.": {
+"h": "764f8c8ed2018018",
+"say": "Montre-lui la poche de magma !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui le cratère|.": {
+"h": "87dba4e0386b8bc6",
+"say": "Montre-lui le cratère !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui le nuage de cendres|.": {
+"h": "841b4a4dcd526aeb",
+"say": "Montre-lui le nuage de cendres !",
+"per": 0.0,
+"spelling": null
+},
+"montre-lui où viser glisse son thermomètre sur la lave|.": {
+"h": "89da9cd25304a7b3",
+"say": "Montre-lui où viser, glisse son thermomètre sur la lave !",
+"per": 0.057,
+"spelling": null
+},
 "mouchoir sale|.": {
 "h": "bfd70b55c6bf143a",
 "say": "Mouchoir sale.",
@@ -17195,6 +18389,12 @@
 "per": 0.0,
 "spelling": null
 },
+"non regarde bien|.": {
+"h": "ec2ee9892888b868",
+"say": "Non, regarde bien.",
+"per": 0.0,
+"spelling": null
+},
 "non une lingette ne se recycle pas elle va dans la poubelle|.": {
 "h": "54fab770d46dd30f",
 "say": "Non, une lingette ne se recycle pas, elle va dans la poubelle.",
@@ -17207,15 +18407,21 @@
 "per": 0.0,
 "spelling": null
 },
-"nounours|.": {
-"h": "269d9bdb8aec76b8",
-"say": "Nounourse.",
-"per": 0.1,
+"octave a raison|.": {
+"h": "0e67f346b52ce44a",
+"say": "Octave a raison.",
+"per": 0.0,
 "spelling": null
 },
 "octave enfile sa combinaison argentée|.": {
 "h": "8e9d42c7bbeb4b88",
 "say": "Octave enfile sa combinaison argentée.",
+"per": 0.0,
+"spelling": null
+},
+"octave la mesure de loin on ne touche jamais la lave|.": {
+"h": "e847010da036fbd3",
+"say": "Octave la mesure de loin : on ne touche jamais la lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -17225,9 +18431,45 @@
 "per": 0.043,
 "spelling": null
 },
+"octave mesure la chaleur de la lave de loin|.": {
+"h": "7477769243c87a76",
+"say": "Octave mesure la chaleur de la lave, de loin.",
+"per": 0.0,
+"spelling": null
+},
 "octave met de l'eau dans le congélateur où il fait très froid|.": {
 "h": "f755d52b532ba8db",
 "say": "Octave met de l'eau dans le congélateur, où il fait très froi.",
+"per": 0.0,
+"spelling": null
+},
+"octave montre une partie du volcan et dit ça c'est la cheminée|.": {
+"h": "c9d96a4d65779a34",
+"say": "Octave montre une partie du volcan, et dit, Ça, c'est la cheminée !",
+"per": 0.0,
+"spelling": null
+},
+"octave montre une partie du volcan et dit ça c'est la lave|.": {
+"h": "28566a135d451f66",
+"say": "Octave montre une partie du volcan, et dit, Ça, c'est la lave !",
+"per": 0.0,
+"spelling": null
+},
+"octave montre une partie du volcan et dit ça c'est la poche de magma|.": {
+"h": "b400b120e8d1526d",
+"say": "Octave montre une partie du volcan, et dit, Ça, c'est la poche de magma !",
+"per": 0.0,
+"spelling": null
+},
+"octave montre une partie du volcan et dit ça c'est le cratère|.": {
+"h": "8a6fcadfa64899af",
+"say": "Octave montre une partie du volcan, et dit, Ça, c'est le cratère !",
+"per": 0.0,
+"spelling": null
+},
+"octave montre une partie du volcan et dit ça c'est le nuage de cendres|.": {
+"h": "415f5817c8bd70cd",
+"say": "Octave montre une partie du volcan, et dit, Ça, c'est le nuage de cendres !",
 "per": 0.0,
 "spelling": null
 },
@@ -17261,6 +18503,24 @@
 "per": 0.0,
 "spelling": null
 },
+"octave s'est trompé|.": {
+"h": "f8b960bfbc706654",
+"say": "Octave s'est trompé !",
+"per": 0.0,
+"spelling": null
+},
+"octave veut savoir ce qu'il y a dans le nuage de cendres|.": {
+"h": "4e86810e7e2820a8",
+"say": "Octave veut savoir ce qu'il y a dans le nuage de cendres.",
+"per": 0.0,
+"spelling": null
+},
+"octave veut voir le fond du cratère sans s'approcher|.": {
+"h": "f7c765a00e124f24",
+"say": "Octave veut voir le fond du cratère, sans s'approcher.",
+"per": 0.0,
+"spelling": null
+},
 "oh non pas froide du tout|.": {
 "h": "4151cd47fc6b4df9",
 "say": "Oh non, pas froide du tout !",
@@ -17270,6 +18530,12 @@
 "oh toute cette eau qui coule pour rien|.": {
 "h": "cc0713ff3b22c481",
 "say": "Oh, toute cette eau qui coule pour rien !",
+"per": 0.0,
+"spelling": null
+},
+"oh|.": {
+"h": "a75a2df5e4614e48",
+"say": "Oh !",
 "per": 0.0,
 "spelling": null
 },
@@ -17615,6 +18881,12 @@
 "per": 0.0,
 "spelling": null
 },
+"oui il se trompe|.": {
+"h": "bc0a9835d3cdc51e",
+"say": "Oui, il se trompe !",
+"per": 0.0,
+"spelling": null
+},
 "oui on peut la boire|.": {
 "h": "f491441dd6dbbbf2",
 "say": "Oui, on peut la boire !",
@@ -17771,6 +19043,12 @@
 "per": 0.0,
 "spelling": null
 },
+"plante le drapeau d'octave tout en haut au bord du cratère|.": {
+"h": "9b95d7322717aa40",
+"say": "Plante le drapeau d'Octave tout en haut, au bord du cratère !",
+"per": 0.0,
+"spelling": null
+},
 "plastique|.": {
 "h": "de375b79154e62e6",
 "say": "Plastique.",
@@ -17867,6 +19145,12 @@
 "per": 0.019,
 "spelling": null
 },
+"plus de mille degrés|.": {
+"h": "b9652ac7c4f7e1ac",
+"say": "Plus de mille degrés !",
+"per": 0.0,
+"spelling": null
+},
 "plus l'eau tombe de haut plus elle pousse fort|.": {
 "h": "a9d2dcedb3e0af48",
 "say": "Plus l'eau tombe de haut, plus elle pousse fort.",
@@ -17892,9 +19176,9 @@
 "spelling": null
 },
 "pot de yaourt|.": {
-"h": "0f9c8d21ca73fd5f",
-"say": "Pot de yaourt.",
-"per": 0.333,
+"h": "642f74bdb5b83621",
+"say": "Pot deu ya-ourte.",
+"per": 0.0,
 "spelling": null
 },
 "pour boire de l'eau à la maison qu'est-ce qui fait le moins de déchets|?": {
@@ -18269,6 +19553,12 @@
 "per": 0.053,
 "spelling": null
 },
+"quelque chose n'a rien à faire dans ce volcan|.": {
+"h": "904d065e2499a365",
+"say": "Quelque chose n'a rien à faire dans ce volcan.",
+"per": 0.0,
+"spelling": null
+},
 "qui a besoin d'eau pour vivre|?": {
 "h": "cc123a69f1fcc1eb",
 "say": "Qui a besoin d'eau pour vivre ?",
@@ -18293,15 +19583,33 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde bien au milieu dans la cheminée|.": {
+"h": "ec60abaaed4f2a75",
+"say": "Regarde bien au milieu, dans la cheminée.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien c'est par ici|.": {
 "h": "378b2e8dcd7bd659",
 "say": "Regarde bien : c'est par ici.",
 "per": 0.0,
 "spelling": null
 },
+"regarde bien ce qu'il montre|.": {
+"h": "d2a874855442896f",
+"say": "Regarde bien ce qu'il montre.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien ce volcan|.": {
 "h": "611bb3fac3dfb9a8",
 "say": "Regarde bien ce volcan.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien dans le ciel dans le nuage de cendres|.": {
+"h": "2827565fd62987aa",
+"say": "Regarde bien dans le ciel, dans le nuage de cendres.",
 "per": 0.0,
 "spelling": null
 },
@@ -18315,6 +19623,48 @@
 "h": "deacf2cb233f5656",
 "say": "Regarde bien : il fume !",
 "per": 0.0,
+"spelling": null
+},
+"regarde bien sur la lave qui coule|.": {
+"h": "5251421fa9334b37",
+"say": "Regarde bien sur la lave qui coule.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien tout en bas dans la poche de magma|.": {
+"h": "16c5a45548bda480",
+"say": "Regarde bien tout en bas, dans la poche de magma.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien tout en haut dans le cratère|.": {
+"h": "875bae5633a684bc",
+"say": "Regarde bien tout en haut, dans le cratère.",
+"per": 0.0,
+"spelling": null
+},
+"regarde c'est dans le ciel près du nuage de cendres|.": {
+"h": "19e7246195333b83",
+"say": "Regarde : c'est dans le ciel, près du nuage de cendres.",
+"per": 0.0,
+"spelling": null
+},
+"regarde c'est sur la lave les rivières orange|.": {
+"h": "639612f083dcee5c",
+"say": "Regarde : c'est sur la lave, les rivières orange.",
+"per": 0.0,
+"spelling": null
+},
+"regarde c'est tout en haut au bord du cratère|.": {
+"h": "9185e49d2afb9828",
+"say": "Regarde : c'est tout en haut, au bord du cratère.",
+"per": 0.0,
+"spelling": null
+},
+"regarde c'est tout en haut au-dessus du cratère|.": {
+"h": "f3e9084105d336b4",
+"say": "Regarde : c'est tout en haut, au-dessu du cratère.",
+"per": 0.037,
 "spelling": null
 },
 "regarde ça brille ici|.": {
@@ -18671,6 +20021,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tout en haut du volcan il y a un grand trou le cratère|.": {
+"h": "a9aa74f124a87ad1",
+"say": "Tout en haut du volcan, il y a un grand trou : le cratère.",
+"per": 0.0,
+"spelling": null
+},
 "tout est bien trié basile est ravi|.": {
 "h": "f2fd2bc77a3ba2c0",
 "say": "Tout est bien trié : Basile est ravi !",
@@ -18701,6 +20057,12 @@
 "per": 0.0,
 "spelling": null
 },
+"trouve-le et touche-le|.": {
+"h": "62a1488cf3be4cc4",
+"say": "Trouve-le, et touche-le !",
+"per": 0.0,
+"spelling": null
+},
 "tu connais toutes les poubelles|.": {
 "h": "8b22f3a114163b8b",
 "say": "Tu connais toutes les poubelles !",
@@ -18725,9 +20087,27 @@
 "per": 0.0,
 "spelling": null
 },
+"un ballon dans le nuage de cendres|?": {
+"h": "190e0f865165ac20",
+"say": "Un ballon dans le nuage de cendres ?",
+"per": 0.0,
+"spelling": null
+},
 "un bateau est fait pour flotter il pousse l'eau sous lui|.": {
 "h": "6e5e0236c5644eff",
 "say": "Un bateau est fait pour flotter, il pousse l'eau sous lui.",
+"per": 0.0,
+"spelling": null
+},
+"un bonhomme de neige sur la lave|?": {
+"h": "3e809d21638b09c9",
+"say": "Un bonhomme de neige sur la lave ?",
+"per": 0.0,
+"spelling": null
+},
+"un canard dans le nuage de cendres|?": {
+"h": "bf6af8837bff8cd8",
+"say": "Un canard dans le nuage de cendres ?",
 "per": 0.0,
 "spelling": null
 },
@@ -18761,6 +20141,12 @@
 "per": 0.024,
 "spelling": null
 },
+"un glaçon dans la cheminée|?": {
+"h": "dbb87ce3c506b62b",
+"say": "Un glaçon dans la cheminée ?",
+"per": 0.062,
+"spelling": null
+},
 "un grand bain il faut le remplir tout entier ça fait beaucoup d'eau|.": {
 "h": "cdb5931c26756ac8",
 "say": "Un grand bain, il faut le remplir tout entier, ça fait beaucoup d'eau !",
@@ -18779,15 +20165,33 @@
 "per": 0.0,
 "spelling": null
 },
+"un manchot sur la lave|?": {
+"h": "e5dc6c6cb44e1f6e",
+"say": "Un manchot sur la lave ?",
+"per": 0.0,
+"spelling": null
+},
 "un masque de carnaval c'est pour faire la fête il ne nettoie pas l'air|.": {
 "h": "7ea15c96ae06d42b",
 "say": "Un masque de carnaval, c'est pour faire la fête : il ne nettoie pas l'air !",
 "per": 0.0,
 "spelling": null
 },
+"un nounours dans la cheminée|?": {
+"h": "b6c32f62576dd087",
+"say": "Un nounourse dans la cheminée ?",
+"per": 0.059,
+"spelling": null
+},
 "un œuf frais coule au fond de l'eau|.": {
 "h": "f287c54c6dbddb5d",
 "say": "Un œuf frais coule au fond de l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"un poisson dans la poche de magma|?": {
+"h": "4459e8e858a4347a",
+"say": "Un poisson dans la poche de magma ?",
 "per": 0.0,
 "spelling": null
 },
@@ -18869,9 +20273,21 @@
 "per": 0.034,
 "spelling": null
 },
+"une glace dans le cratère|?": {
+"h": "a1ccdd164356169a",
+"say": "Une glace dans le cratère ?",
+"per": 0.0,
+"spelling": null
+},
 "une grande tour avec un gros réservoir tout en haut|.": {
 "h": "daeae5bf72c12b25",
 "say": "Une grande tour, avec un gros réservoir tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"une grenouille dans la poche de magma|?": {
+"h": "bd42d75ef7148fae",
+"say": "Une grenouille dans la poche de magma ?",
 "per": 0.0,
 "spelling": null
 },
@@ -22181,6 +23597,18 @@
 "per": 0.167,
 "spelling": "da"
 },
+"dans|,": {
+"h": "a5a1f9547ae33cee",
+"say": "dans,",
+"per": 0.333,
+"spelling": null
+},
+"dans|.": {
+"h": "677dd9360b631859",
+"say": "dans.",
+"per": 0.0,
+"spelling": null
+},
 "dauphin|": {
 "h": "83aecf05e275a536",
 "say": "dauphin",
@@ -22198,6 +23626,516 @@
 "say": "dé,",
 "per": 0.0,
 "spelling": "dé"
+},
+"deux ancres|.": {
+"h": "9cbe96cd32ca8991",
+"say": "deux ancres.",
+"per": 0.0,
+"spelling": null
+},
+"deux arbres|.": {
+"h": "eeafa9d7add708d3",
+"say": "deux arbres.",
+"per": 0.0,
+"spelling": null
+},
+"deux avions|.": {
+"h": "b8c1c4ff095a1c37",
+"say": "deux avions.",
+"per": 0.0,
+"spelling": null
+},
+"deux bananes|.": {
+"h": "27cc67d9c1dd8d0a",
+"say": "deux bananes.",
+"per": 0.0,
+"spelling": null
+},
+"deux bébés|.": {
+"h": "df793ccc7031112a",
+"say": "deux bébés.",
+"per": 0.0,
+"spelling": null
+},
+"deux bonbons|.": {
+"h": "ebc82939192c16ef",
+"say": "deux bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"deux bouées|.": {
+"h": "73910f492751c01a",
+"say": "deux bouées.",
+"per": 0.111,
+"spelling": null
+},
+"deux boules|.": {
+"h": "a4ed6fbf4a79f816",
+"say": "deux boules.",
+"per": 0.0,
+"spelling": null
+},
+"deux brocolis|.": {
+"h": "fe2c129b22bd1d89",
+"say": "deux brocolis.",
+"per": 0.0,
+"spelling": null
+},
+"deux bus|.": {
+"h": "a362947e5da95389",
+"say": "deux bus.",
+"per": 0.0,
+"spelling": null
+},
+"deux cabanes|.": {
+"h": "f41280ef837834e7",
+"say": "deux cabanes.",
+"per": 0.0,
+"spelling": null
+},
+"deux cactus|.": {
+"h": "4dc20863a35f4318",
+"say": "deux cactus.",
+"per": 0.0,
+"spelling": null
+},
+"deux camions|.": {
+"h": "7111bbd99b4c4ff3",
+"say": "deux camions.",
+"per": 0.0,
+"spelling": null
+},
+"deux canards|.": {
+"h": "fe9de70b5f3a531a",
+"say": "deux canards.",
+"per": 0.0,
+"spelling": null
+},
+"deux cartables|.": {
+"h": "eba79a1897fcbd48",
+"say": "deux cartables.",
+"per": 0.0,
+"spelling": null
+},
+"deux cartes|.": {
+"h": "0051f5e6e574bd7d",
+"say": "deux cartes.",
+"per": 0.0,
+"spelling": null
+},
+"deux castors|.": {
+"h": "fa93cffff53a56ed",
+"say": "deux castors.",
+"per": 0.0,
+"spelling": null
+},
+"deux chats|.": {
+"h": "aa49c7256120bb7d",
+"say": "deux chats.",
+"per": 0.0,
+"spelling": null
+},
+"deux chocolats|.": {
+"h": "eb35145fe96f61a2",
+"say": "deux chocolats.",
+"per": 0.0,
+"spelling": null
+},
+"deux clés|.": {
+"h": "997de5fef64a43bd",
+"say": "deux clés.",
+"per": 0.0,
+"spelling": null
+},
+"deux cochons|.": {
+"h": "507c6ca3da710478",
+"say": "deux cochons.",
+"per": 0.0,
+"spelling": null
+},
+"deux colis|.": {
+"h": "0c5ba99baf4b019a",
+"say": "deux colis.",
+"per": 0.0,
+"spelling": null
+},
+"deux crabes|.": {
+"h": "ceb224295fb2fcb9",
+"say": "deux crabes.",
+"per": 0.0,
+"spelling": null
+},
+"deux crocodiles|.": {
+"h": "b0e972b83d3e43a3",
+"say": "deux crocodiles.",
+"per": 0.0,
+"spelling": null
+},
+"deux dés|.": {
+"h": "0a013980c0071b77",
+"say": "deux dés.",
+"per": 0.0,
+"spelling": null
+},
+"deux douches|.": {
+"h": "88c48774d4097fe8",
+"say": "deux douches.",
+"per": 0.0,
+"spelling": null
+},
+"deux dragons|.": {
+"h": "6e3146b9e583f704",
+"say": "deux dragons.",
+"per": 0.0,
+"spelling": null
+},
+"deux écharpes|.": {
+"h": "6194a88d0af43d6e",
+"say": "deux écharpes.",
+"per": 0.0,
+"spelling": null
+},
+"deux écoles|.": {
+"h": "ef1c129050036fe7",
+"say": "deux écoles.",
+"per": 0.0,
+"spelling": null
+},
+"deux étoiles|.": {
+"h": "9e14f70c8b7b2ca1",
+"say": "deux étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"deux fées|.": {
+"h": "aead21145fbe1799",
+"say": "deux fées.",
+"per": 0.0,
+"spelling": null
+},
+"deux flocons|.": {
+"h": "59ad45a0b54e3335",
+"say": "deux flocons.",
+"per": 0.0,
+"spelling": null
+},
+"deux fourmis|.": {
+"h": "cd32060df7a8f22c",
+"say": "deux fourmis.",
+"per": 0.0,
+"spelling": null
+},
+"deux lamas|.": {
+"h": "0393b1bb929adccf",
+"say": "deux lamas.",
+"per": 0.1,
+"spelling": null
+},
+"deux lapins|.": {
+"h": "2458f61c957724c7",
+"say": "deux lapins.",
+"per": 0.0,
+"spelling": null
+},
+"deux licornes|.": {
+"h": "f76213f1fcb6828a",
+"say": "deux licornes.",
+"per": 0.0,
+"spelling": null
+},
+"deux lions|.": {
+"h": "4f58ee8da73e589c",
+"say": "deux lions.",
+"per": 0.0,
+"spelling": null
+},
+"deux lits|.": {
+"h": "58f2b1815214722f",
+"say": "deux lits.",
+"per": 0.0,
+"spelling": null
+},
+"deux livres|.": {
+"h": "a3759d85b0671de8",
+"say": "deux livres.",
+"per": 0.0,
+"spelling": null
+},
+"deux loupes|.": {
+"h": "eddb52c3a60613e2",
+"say": "deux loupes.",
+"per": 0.0,
+"spelling": null
+},
+"deux loups|.": {
+"h": "0adb99ed86449f21",
+"say": "deux loups.",
+"per": 0.0,
+"spelling": null
+},
+"deux loutres|.": {
+"h": "cee97b49803bedbe",
+"say": "deux loutres.",
+"per": 0.0,
+"spelling": null
+},
+"deux manchots|.": {
+"h": "63228a572296e4b8",
+"say": "deux manchots.",
+"per": 0.1,
+"spelling": null
+},
+"deux mandarines|.": {
+"h": "c26454d5795074f4",
+"say": "deux mandarines.",
+"per": 0.0,
+"spelling": null
+},
+"deux motos|.": {
+"h": "6d7cc325723f0d64",
+"say": "deux motos.",
+"per": 0.0,
+"spelling": null
+},
+"deux moutons|.": {
+"h": "c029b8e9fe14fd8a",
+"say": "deux moutons.",
+"per": 0.0,
+"spelling": null
+},
+"deux murs|.": {
+"h": "d1f399431239eb41",
+"say": "deux murs.",
+"per": 0.0,
+"spelling": null
+},
+"deux navires|.": {
+"h": "8854276044b49e76",
+"say": "deux navires.",
+"per": 0.0,
+"spelling": null
+},
+"deux nids|.": {
+"h": "73f183be70acd6a1",
+"say": "deux nids.",
+"per": 0.0,
+"spelling": null
+},
+"deux notes|.": {
+"h": "6a52d805d42170c5",
+"say": "deux notes.",
+"per": 0.0,
+"spelling": null
+},
+"deux nounours|.": {
+"h": "918db00f05f7c590",
+"say": "deux nounourse.",
+"per": 0.083,
+"spelling": null
+},
+"deux olives|.": {
+"h": "dc8a5b92409d48ca",
+"say": "deux olives.",
+"per": 0.0,
+"spelling": null
+},
+"deux pandas|.": {
+"h": "0b302373eb25a850",
+"say": "deux pandas.",
+"per": 0.0,
+"spelling": null
+},
+"deux patates|.": {
+"h": "0b4aa0b62b3e0c48",
+"say": "deux patates.",
+"per": 0.0,
+"spelling": null
+},
+"deux pianos|.": {
+"h": "b83eae32263b1ce5",
+"say": "deux pianos.",
+"per": 0.0,
+"spelling": null
+},
+"deux piles|.": {
+"h": "8abcb584a6834752",
+"say": "deux piles.",
+"per": 0.0,
+"spelling": null
+},
+"deux plantes|.": {
+"h": "6f1b12d42fd09a3d",
+"say": "deux plantes.",
+"per": 0.0,
+"spelling": null
+},
+"deux plumes|.": {
+"h": "3a159fff14f56c12",
+"say": "deux plumes.",
+"per": 0.0,
+"spelling": null
+},
+"deux poires|.": {
+"h": "78d10b3b71950bc2",
+"say": "deux poires.",
+"per": 0.0,
+"spelling": null
+},
+"deux portes|.": {
+"h": "0f2286258f7a3367",
+"say": "deux portes.",
+"per": 0.0,
+"spelling": null
+},
+"deux poules|.": {
+"h": "5508837490169e24",
+"say": "deux poules.",
+"per": 0.0,
+"spelling": null
+},
+"deux radios|.": {
+"h": "57a059014d438ba0",
+"say": "deux radios.",
+"per": 0.0,
+"spelling": null
+},
+"deux rats|.": {
+"h": "3ef76ae8da64b922",
+"say": "deux rats.",
+"per": 0.0,
+"spelling": null
+},
+"deux renards|.": {
+"h": "06ee4aa2d4b54afc",
+"say": "deux renards.",
+"per": 0.0,
+"spelling": null
+},
+"deux robes|.": {
+"h": "0160c6e4b1f565a4",
+"say": "deux robes.",
+"per": 0.0,
+"spelling": null
+},
+"deux robots|.": {
+"h": "32fe50145adee319",
+"say": "deux robots.",
+"per": 0.0,
+"spelling": null
+},
+"deux salades|.": {
+"h": "5925d9a4ada50320",
+"say": "deux salades.",
+"per": 0.0,
+"spelling": null
+},
+"deux sapins|.": {
+"h": "23a8a7593c1931dc",
+"say": "deux sapins.",
+"per": 0.0,
+"spelling": null
+},
+"deux savons|.": {
+"h": "9bec5bc734d6d1f1",
+"say": "deux savons.",
+"per": 0.0,
+"spelling": null
+},
+"deux sofas|.": {
+"h": "b6dccc498b4c373d",
+"say": "deux sofas.",
+"per": 0.0,
+"spelling": null
+},
+"deux souris|.": {
+"h": "1a89303c2101e584",
+"say": "deux souri.",
+"per": 0.0,
+"spelling": null
+},
+"deux télés|.": {
+"h": "6831c0152230c8a1",
+"say": "deux télés.",
+"per": 0.0,
+"spelling": null
+},
+"deux tigres|.": {
+"h": "fb293f079af5b16a",
+"say": "deux tigres.",
+"per": 0.0,
+"spelling": null
+},
+"deux tiroirs|.": {
+"h": "c75bc712dc61a34a",
+"say": "deux tiroirs.",
+"per": 0.0,
+"spelling": null
+},
+"deux tomates|.": {
+"h": "32e3d704a52a626a",
+"say": "deux tomates.",
+"per": 0.0,
+"spelling": null
+},
+"deux tortues|.": {
+"h": "b4d99a1fb66a31bd",
+"say": "deux tortues.",
+"per": 0.0,
+"spelling": null
+},
+"deux tournesols|.": {
+"h": "d189d2c9b454d358",
+"say": "deux tournesols.",
+"per": 0.071,
+"spelling": null
+},
+"deux tulipes|.": {
+"h": "add6e6aefcae3690",
+"say": "deux tulipes.",
+"per": 0.0,
+"spelling": null
+},
+"deux vaches|.": {
+"h": "c948d57ceb167a51",
+"say": "deux vaches.",
+"per": 0.0,
+"spelling": null
+},
+"deux vélos|.": {
+"h": "e7e0b1229513c7a2",
+"say": "deux vélos.",
+"per": 0.0,
+"spelling": null
+},
+"deux violons|.": {
+"h": "a96872bda255a8c4",
+"say": "deux violons.",
+"per": 0.0,
+"spelling": null
+},
+"deux vis|.": {
+"h": "a36adad78fb17ec5",
+"say": "deux vis.",
+"per": 0.0,
+"spelling": null
+},
+"deux voitures|.": {
+"h": "3d58efcc2ec288d9",
+"say": "deux voitures.",
+"per": 0.0,
+"spelling": null
+},
+"deux volcans|.": {
+"h": "891cc9a6a03e5f90",
+"say": "deux volcans.",
+"per": 0.0,
+"spelling": null
+},
+"deux|.": {
+"h": "47d5acd59505cbc6",
+"say": "deux.",
+"per": 0.0,
+"spelling": null
 },
 "dil|,": {
 "h": "d36dfe0914f7d71d",
@@ -22240,12 +24178,6 @@
 "say": "du,",
 "per": 0.0,
 "spelling": "du"
-},
-"é|.": {
-"h": "b1034299855a3e69",
-"say": "é !",
-"per": 0.0,
-"spelling": "é"
 },
 "eau|,": {
 "h": "99164e1c17e3ff0e",
@@ -22295,9 +24227,717 @@
 "per": 0.0,
 "spelling": null
 },
+"est dans l'école|.": {
+"h": "02f4fda35487b08e",
+"say": "est dans l'école.",
+"per": 0.0,
+"spelling": null
+},
+"est dans la cabane|.": {
+"h": "7a7d8b3df9343297",
+"say": "est dans la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"est dans la douche|.": {
+"h": "fba9c2cddb63c6c9",
+"say": "est dans la douche.",
+"per": 0.0,
+"spelling": null
+},
+"est dans la voiture|.": {
+"h": "03f27d2b2b9ad0da",
+"say": "est dans la voiture.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le bus|.": {
+"h": "23b51a320f2a8e16",
+"say": "est dans le bus.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le camion|.": {
+"h": "77fe9c33f2f01290",
+"say": "est dans le camion.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le cartable|.": {
+"h": "d2c0c546fbed1140",
+"say": "est dans le cartable.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le colis|.": {
+"h": "da7cc79871bf41ea",
+"say": "est dans le colis.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le lit|.": {
+"h": "8343c2070a92e599",
+"say": "est dans le li.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le navire|.": {
+"h": "d8e21831852007ac",
+"say": "est dans le navire.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le nid|.": {
+"h": "243d7f8f250c79e3",
+"say": "est dans le nid.",
+"per": 0.0,
+"spelling": null
+},
+"est dans le tiroir|.": {
+"h": "c2ca4f0ae8dddfc7",
+"say": "est dans le tiroir.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'ancre|.": {
+"h": "ed85fbe8c5e7a225",
+"say": "est sous l'ancre.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'arbre|.": {
+"h": "00958ec85afaa370",
+"say": "est sous l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'avion|.": {
+"h": "1a7c65518bb18bc9",
+"say": "est sous l'avion.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'écharpe|.": {
+"h": "9d0484bdb12d8687",
+"say": "est sous l'écharpe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'école|.": {
+"h": "4b094540c8d42b1e",
+"say": "est sous l'école.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'étoile|.": {
+"h": "9d69b807fc923d4d",
+"say": "est sous l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"est sous l'olive|.": {
+"h": "7ea7c96b11ba426f",
+"say": "est sous l'olive.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la banane|.": {
+"h": "c7dd3396fd3f7567",
+"say": "est sous la banane.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la bouée|.": {
+"h": "731c4ca75ff5886b",
+"say": "est sous la bouée.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la boule|.": {
+"h": "40f0a0567281fcbe",
+"say": "est sous la boule.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la cabane|.": {
+"h": "f82ec1c18bc9d3a3",
+"say": "est sous la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la carte|.": {
+"h": "1c694a8f82955170",
+"say": "est sous la carte.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la clé|.": {
+"h": "8e1f8b0fa813c050",
+"say": "est sous la clé.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la douche|.": {
+"h": "4a3085c1e4668290",
+"say": "est sous la douche.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la fée|.": {
+"h": "4f54baa03eb3d4cb",
+"say": "est sous la fée.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la fourmi|.": {
+"h": "31654ce0d87b606c",
+"say": "est sous la fourmi.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la licorne|.": {
+"h": "fb211ca0cc0f8608",
+"say": "est sous la licorne.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la loupe|.": {
+"h": "e264147413575c80",
+"say": "est sous la loupe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la loutre|.": {
+"h": "8f943a5c2da64f90",
+"say": "est sous la loutre.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la lune|.": {
+"h": "b03baa96333b94fc",
+"say": "est sous la lune.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la mandarine|.": {
+"h": "7e49183894b2225b",
+"say": "est sous la mandarine.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la moto|.": {
+"h": "636f93f344f8443f",
+"say": "est sous la moto.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la note|.": {
+"h": "a57c5e9d722357db",
+"say": "est sous la note.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la patate|.": {
+"h": "3161d368d248b05a",
+"say": "est sous la patate.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la pile|.": {
+"h": "5493cbf2d7e6b34b",
+"say": "est sous la pile.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la plante|.": {
+"h": "2bbf72c6303aac3e",
+"say": "est sous la plante.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la plume|.": {
+"h": "d4df391bf98dabbe",
+"say": "est sous la plume.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la poire|.": {
+"h": "0211c7157b6134ef",
+"say": "est sous la poire.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la porte|.": {
+"h": "76b8aa79b776d3d6",
+"say": "est sous la porte.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la poule|.": {
+"h": "e68ec910ea628781",
+"say": "est sous la poule.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la radio|.": {
+"h": "e143846058e18dd8",
+"say": "est sous la radio.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la robe|.": {
+"h": "a38a0773777d33bd",
+"say": "est sous la robe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la salade|.": {
+"h": "c8f6312dab42ff3c",
+"say": "est sous la salade.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la soupe|.": {
+"h": "e641ea0d63ddff0f",
+"say": "est sous la soupe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la souris|.": {
+"h": "42cece5a193c9614",
+"say": "est sous la souri.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la télé|.": {
+"h": "0ce441a66b31333e",
+"say": "est sous la télé.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la tomate|.": {
+"h": "72fc5acbcd31fb08",
+"say": "est sous la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la tortue|.": {
+"h": "54fc9459efb1a28a",
+"say": "est sous la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la tulipe|.": {
+"h": "0c922867a91a1f32",
+"say": "est sous la tulipe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la vache|.": {
+"h": "49392b0ce53dff8d",
+"say": "est sous la vache.",
+"per": 0.0,
+"spelling": null
+},
+"est sous la vis|.": {
+"h": "a7fc096d53841ab2",
+"say": "est sous la visse.",
+"per": 0.125,
+"spelling": null
+},
+"est sous la voiture|.": {
+"h": "81f01809909b26bc",
+"say": "est sous la voiture.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le bébé|.": {
+"h": "a4cde11d70d1e904",
+"say": "est sous le bébé.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le blé|.": {
+"h": "fdf465de4f836b5f",
+"say": "est sous le blé.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le bois|.": {
+"h": "550071eaf14974c5",
+"say": "est sous le bois.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le bonbon|.": {
+"h": "114426f384720e61",
+"say": "est sous le bonbon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le brocoli|.": {
+"h": "500f38687288ce70",
+"say": "est sous le brocoli.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le bus|.": {
+"h": "335cfb2b63d1fbbe",
+"say": "est sous le bus.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le cactus|.": {
+"h": "0a4366ae2a18f05b",
+"say": "est sous le cactus.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le café|.": {
+"h": "05b7dc7668fae637",
+"say": "est sous le café.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le camion|.": {
+"h": "0cb729313b216bef",
+"say": "est sous le camion.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le canard|.": {
+"h": "083553d001db2d5f",
+"say": "est sous le canard.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le cartable|.": {
+"h": "2d0899b44ce4d3a3",
+"say": "est sous le cartable.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le castor|.": {
+"h": "09b1d977b1f3ae52",
+"say": "est sous le castor.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le chat|.": {
+"h": "6de4c168be92ba00",
+"say": "est sous le cha.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le cheval|.": {
+"h": "bf4edf111154332c",
+"say": "est sous le cheval.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le chocolat|.": {
+"h": "8f400069f71d0ec9",
+"say": "est sous le chocolat.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le cochon|.": {
+"h": "bcd6bbd02147e2cd",
+"say": "est sous le cochon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le colis|.": {
+"h": "d7fb444758807fd8",
+"say": "est sous le colis.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le crabe|.": {
+"h": "cf3b151748a54388",
+"say": "est sous le crabe.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le crocodile|.": {
+"h": "72f89198166eb6d3",
+"say": "est sous le crocodile.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le dé|.": {
+"h": "2abba0b9ab5f2fc9",
+"say": "est sous le dé.",
+"per": 0.143,
+"spelling": null
+},
+"est sous le dragon|.": {
+"h": "3fdff35a7a570846",
+"say": "est sous le dragon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le flocon|.": {
+"h": "56a09650365a69d0",
+"say": "est sous le flocon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le judo|.": {
+"h": "56d655158c9d6834",
+"say": "est sous le judo.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le lama|.": {
+"h": "2a959909f9700c86",
+"say": "est sous le lama.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le lapin|.": {
+"h": "b470e97e518bf0e9",
+"say": "est sous le lapin.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le lion|.": {
+"h": "fc11afa1c079934e",
+"say": "est sous le lion.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le lit|.": {
+"h": "46ea2d077e695e65",
+"say": "est sous le li.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le livre|.": {
+"h": "d451f2b5d09509d2",
+"say": "est sous le livre.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le loup|.": {
+"h": "feefeeecf15f7f7c",
+"say": "est sous le lou.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le manchot|.": {
+"h": "1d54eafd058704e0",
+"say": "est sous le manchot.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le miroir|.": {
+"h": "3ced863ae6b03948",
+"say": "est sous le miroir.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le mouton|.": {
+"h": "0b1f65171647141c",
+"say": "est sous le mouton.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le mur|.": {
+"h": "e25d983b8c98a988",
+"say": "est sous le mur.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le navire|.": {
+"h": "9b3885ccc0ca58c7",
+"say": "est sous le navire.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le nid|.": {
+"h": "9db7a676b5461a85",
+"say": "est sous le nid.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le nounours|.": {
+"h": "95f7b58917a723c2",
+"say": "est sous le nounourse.",
+"per": 0.091,
+"spelling": null
+},
+"est sous le panda|.": {
+"h": "5d48285965a91495",
+"say": "est sous le panda.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le piano|.": {
+"h": "084bfc440f899e56",
+"say": "est sous le piano.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le rat|.": {
+"h": "a1ca20190f2026e2",
+"say": "est sous le ra.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le renard|.": {
+"h": "28e5ed8565a99033",
+"say": "est sous le renard.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le riz|.": {
+"h": "898034fba3afde01",
+"say": "est sous le ri.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le robot|.": {
+"h": "a895298abea35acf",
+"say": "est sous le robot.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le sapin|.": {
+"h": "5b25fedd7d99d184",
+"say": "est sous le sapin.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le savon|.": {
+"h": "e6ad19e22163ce1f",
+"say": "est sous le savon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le sofa|.": {
+"h": "be4557c2d2ecb7c2",
+"say": "est sous le sofa.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le tigre|.": {
+"h": "4fac51b4d00a1e44",
+"say": "est sous le tigre.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le tiroir|.": {
+"h": "c3ad521b683de25b",
+"say": "est sous le tiroir.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le tournesol|.": {
+"h": "85e9ffc5b0355a78",
+"say": "est sous le tournesol.",
+"per": 0.077,
+"spelling": null
+},
+"est sous le vélo|.": {
+"h": "b00f48513d71a52d",
+"say": "est sous le vélo.",
+"per": 0.111,
+"spelling": null
+},
+"est sous le violon|.": {
+"h": "3073ca426eec1e64",
+"say": "est sous le violon.",
+"per": 0.0,
+"spelling": null
+},
+"est sous le volcan|.": {
+"h": "7a857ec57132e5a5",
+"say": "est sous le volcan.",
+"per": 0.0,
+"spelling": null
+},
+"est sous maman|.": {
+"h": "6f7f66f73bb7febe",
+"say": "est sous maman.",
+"per": 0.0,
+"spelling": null
+},
+"est sous mamie|.": {
+"h": "afe90371385ed56d",
+"say": "est sous mamie.",
+"per": 0.143,
+"spelling": null
+},
+"est sous papa|.": {
+"h": "0503785eb27bc72e",
+"say": "est sous papa.",
+"per": 0.143,
+"spelling": null
+},
+"est sous papi|.": {
+"h": "6f70c0c2d0491414",
+"say": "est sous papi.",
+"per": 0.286,
+"spelling": null
+},
+"est sur l'ancre|.": {
+"h": "b23c10a6afd9d88e",
+"say": "est sur l'ancre.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'arbre|.": {
+"h": "a9c9fab4f247423c",
+"say": "est sur l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'avion|.": {
+"h": "3b87a143868b49f4",
+"say": "est sur l'avion.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'écharpe|.": {
+"h": "64557e71b20e04e0",
+"say": "est sur l'écharpe.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'école|.": {
+"h": "c7e36399f0b813c7",
+"say": "est sur l'école.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'étoile|.": {
+"h": "c2e7fe484bd2f81b",
+"say": "est sur l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"est sur l'olive|.": {
+"h": "3cab416d7ce91224",
+"say": "est sur l'olive.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la banane|.": {
 "h": "b72d33cf01573a9f",
 "say": "est sur la banane.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la bouée|.": {
+"h": "7f9aa7e663441bdc",
+"say": "est sur la bouée.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la boule|.": {
+"h": "5eb2f56926a6e3fa",
+"say": "est sur la boule.",
 "per": 0.0,
 "spelling": null
 },
@@ -22307,9 +24947,51 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur la carte|.": {
+"h": "91a82d04068dae36",
+"say": "est sur la carte.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la clé|.": {
+"h": "3f1d61c0ac74ca76",
+"say": "est sur la clé.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la douche|.": {
+"h": "21a180c7e24493ce",
+"say": "est sur la douche.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la fée|.": {
 "h": "8b3b071f472e8e9f",
 "say": "est sur la fée.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la fourmi|.": {
+"h": "f3f6f9c114bcbc77",
+"say": "est sur la fourmi.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la licorne|.": {
+"h": "8f6e31fcd76f247a",
+"say": "est sur la licorne.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la loupe|.": {
+"h": "207d7e96cbea4590",
+"say": "est sur la loupe.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la loutre|.": {
+"h": "2cb4398193a570ad",
+"say": "est sur la loutre.",
 "per": 0.0,
 "spelling": null
 },
@@ -22319,9 +25001,21 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur la mandarine|.": {
+"h": "6bffabaf5bdbc44b",
+"say": "est sur la mandarine.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la moto|.": {
 "h": "046e4a3f8deb81e5",
 "say": "est sur la moto.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la note|.": {
+"h": "74ec78e03d9e3b5e",
+"say": "est sur la note.",
 "per": 0.0,
 "spelling": null
 },
@@ -22331,9 +25025,45 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur la patate|.": {
+"h": "4c9a96286ca35de1",
+"say": "est sur la patate.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la pile|.": {
+"h": "abfc377b5a46a056",
+"say": "est sur la pile.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la plante|.": {
+"h": "1d2b1cc0cc2ffa97",
+"say": "est sur la plante.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la plume|.": {
 "h": "ba7bfbed97d820b3",
 "say": "est sur la plume.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la poire|.": {
+"h": "b2567954ab94490c",
+"say": "est sur la poire.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la porte|.": {
+"h": "f3614a5c804d7a32",
+"say": "est sur la porte.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la poule|.": {
+"h": "ba605d573d37ac32",
+"say": "est sur la poule.",
 "per": 0.0,
 "spelling": null
 },
@@ -22343,15 +25073,45 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur la robe|.": {
+"h": "4ef7a5851ef6e898",
+"say": "est sur la robe.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la salade|.": {
 "h": "bf1260e470f948e8",
 "say": "est sur la salade.",
 "per": 0.0,
 "spelling": null
 },
+"est sur la soupe|.": {
+"h": "031d612c5bb34700",
+"say": "est sur la soupe.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la souris|.": {
+"h": "0b0d9cfde8e00603",
+"say": "est sur la souri.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la télé|.": {
+"h": "0e8e85996038640e",
+"say": "est sur la télé.",
+"per": 0.0,
+"spelling": null
+},
 "est sur la tomate|.": {
 "h": "e99ebfad2b91a072",
 "say": "est sur la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"est sur la tortue|.": {
+"h": "0832897dc7ad6554",
+"say": "est sur la tortue.",
 "per": 0.0,
 "spelling": null
 },
@@ -22367,15 +25127,147 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur la vis|.": {
+"h": "276077dea6d9f104",
+"say": "est sur la visse.",
+"per": 0.111,
+"spelling": null
+},
+"est sur la voiture|.": {
+"h": "2dbf3bd2d7e3842e",
+"say": "est sur la voiture.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le bébé|.": {
+"h": "d09f4530d57cc950",
+"say": "est sur le bébé.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le blé|.": {
+"h": "999b2ad4907a4a11",
+"say": "est sur le blé.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le bois|.": {
+"h": "604d8e01744a8290",
+"say": "est sur le bois.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le bonbon|.": {
+"h": "e3d425ecb3392b7e",
+"say": "est sur le bonbon.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le brocoli|.": {
+"h": "3f7da4c3463a2e29",
+"say": "est sur le brocoli.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le bus|.": {
+"h": "da35a5ae9fbf9eab",
+"say": "est sur le bus.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le cactus|.": {
+"h": "c6104b1e41467fdf",
+"say": "est sur le cactus.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le café|.": {
+"h": "4c85dd3ffa244aeb",
+"say": "est sur le café.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le camion|.": {
+"h": "bd89bba49a62dece",
+"say": "est sur le camion.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le canard|.": {
+"h": "03882a8c74dd3417",
+"say": "est sur le canard.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le cartable|.": {
+"h": "aa3ef9e042cfb9e0",
+"say": "est sur le cartable.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le castor|.": {
+"h": "b7050c149fe5e510",
+"say": "est sur le castor.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le chat|.": {
 "h": "47ec20e5a051d742",
 "say": "est sur le cha.",
 "per": 0.0,
 "spelling": null
 },
+"est sur le cheval|.": {
+"h": "42d303707244b50f",
+"say": "est sur le cheval.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le chocolat|.": {
+"h": "7c558de10fc3e91e",
+"say": "est sur le chocolat.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le cochon|.": {
+"h": "93d449364f87e9f9",
+"say": "est sur le cochon.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le colis|.": {
+"h": "3d6ebf1935612b0a",
+"say": "est sur le colis.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le crabe|.": {
+"h": "d4e0088cfc9a1656",
+"say": "est sur le crabe.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le crocodile|.": {
+"h": "a9097a943db0440e",
+"say": "est sur le crocodile.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le dé|.": {
 "h": "f70cb128df967dca",
 "say": "est sur le dé.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le dragon|.": {
+"h": "c24f838269a05b41",
+"say": "est sur le dragon.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le flocon|.": {
+"h": "167829ba378fafdd",
+"say": "est sur le flocon.",
 "per": 0.0,
 "spelling": null
 },
@@ -22391,6 +25283,12 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur le lapin|.": {
+"h": "c8e90930855e1987",
+"say": "est sur le lapin.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le lion|.": {
 "h": "58f91044c8705035",
 "say": "est sur le lion.",
@@ -22403,9 +25301,27 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur le livre|.": {
+"h": "554eb80bc8e4ff6a",
+"say": "est sur le livre.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le loup|.": {
 "h": "402c0a5ecf7cd906",
 "say": "est sur le lou.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le manchot|.": {
+"h": "413ea46418e28261",
+"say": "est sur le manchot.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le miroir|.": {
+"h": "9b0886a47fc3224a",
+"say": "est sur le miroir.",
 "per": 0.0,
 "spelling": null
 },
@@ -22421,9 +25337,27 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur le navire|.": {
+"h": "7258da731d33468d",
+"say": "est sur le navire.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le nid|.": {
 "h": "411b5502d19c31be",
 "say": "est sur le nid.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le nounours|.": {
+"h": "28a601f9f9c74c42",
+"say": "est sur le nounourse.",
+"per": 0.083,
+"spelling": null
+},
+"est sur le panda|.": {
+"h": "62ff8a87b67cec5e",
+"say": "est sur le panda.",
 "per": 0.0,
 "spelling": null
 },
@@ -22439,6 +25373,12 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur le renard|.": {
+"h": "3e2a2d1f085b3c6f",
+"say": "est sur le renard.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le riz|.": {
 "h": "ce5ae5a72aec35cd",
 "say": "est sur le ri.",
@@ -22451,15 +25391,75 @@
 "per": 0.0,
 "spelling": null
 },
+"est sur le sapin|.": {
+"h": "df9e4e0df782fa10",
+"say": "est sur le sapin.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le savon|.": {
+"h": "29ddf4ac2820f623",
+"say": "est sur le savon.",
+"per": 0.0,
+"spelling": null
+},
 "est sur le sofa|.": {
 "h": "05d00d1af311c868",
 "say": "est sur le sofa.",
 "per": 0.0,
 "spelling": null
 },
+"est sur le tigre|.": {
+"h": "0f73f7ee269d241d",
+"say": "est sur le tigre.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le tiroir|.": {
+"h": "18d7ee11ad11eb9b",
+"say": "est sur le tiroir.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le tournesol|.": {
+"h": "27f58d698961fc93",
+"say": "est sur le tournesol.",
+"per": 0.071,
+"spelling": null
+},
 "est sur le vélo|.": {
 "h": "b93df377f2c19336",
 "say": "est sur le vélo.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le violon|.": {
+"h": "717b5b7e9c310f6e",
+"say": "est sur le violon.",
+"per": 0.0,
+"spelling": null
+},
+"est sur le volcan|.": {
+"h": "1446bd5ceccf80c0",
+"say": "est sur le volcan.",
+"per": 0.0,
+"spelling": null
+},
+"est sur maman|.": {
+"h": "6702f14e93098f29",
+"say": "est sur maman.",
+"per": 0.0,
+"spelling": null
+},
+"est sur mamie|.": {
+"h": "345b5edc2e4efecf",
+"say": "est sur mamie.",
+"per": 0.0,
+"spelling": null
+},
+"est sur papa|.": {
+"h": "95ab492f69fb3064",
+"say": "est sur papa.",
 "per": 0.0,
 "spelling": null
 },
@@ -22667,9 +25667,63 @@
 "per": 0.111,
 "spelling": null
 },
+"et l'ancre|.": {
+"h": "0a86e3a7aad03d2d",
+"say": "et l'ancre.",
+"per": 0.111,
+"spelling": null
+},
+"et l'arbre|.": {
+"h": "d293a3d031452fef",
+"say": "et l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"et l'avion|.": {
+"h": "5dc3074af983eeb0",
+"say": "et l'avion.",
+"per": 0.0,
+"spelling": null
+},
+"et l'écharpe|.": {
+"h": "aead787fd98ad593",
+"say": "et l'écharpe.",
+"per": 0.0,
+"spelling": null
+},
+"et l'école|.": {
+"h": "bf362aba8b1b0a03",
+"say": "et l'école.",
+"per": 0.0,
+"spelling": null
+},
+"et l'étoile|.": {
+"h": "270712142517bbbf",
+"say": "et l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"et l'olive|.": {
+"h": "b1caaf9f60d7c3d6",
+"say": "et l'olive.",
+"per": 0.0,
+"spelling": null
+},
 "et la banane|.": {
 "h": "d12629f546404bc7",
 "say": "et la banane.",
+"per": 0.0,
+"spelling": null
+},
+"et la bouée|.": {
+"h": "07f8fb6c6fddf4f9",
+"say": "et la bouée.",
+"per": 0.0,
+"spelling": null
+},
+"et la boule|.": {
+"h": "39bd726a77166076",
+"say": "et la boule.",
 "per": 0.0,
 "spelling": null
 },
@@ -22679,15 +25733,63 @@
 "per": 0.0,
 "spelling": null
 },
+"et la carte|.": {
+"h": "326fa0281c1e7df6",
+"say": "et la carte.",
+"per": 0.0,
+"spelling": null
+},
+"et la clé|.": {
+"h": "af68756651b1ac40",
+"say": "et la clé.",
+"per": 0.0,
+"spelling": null
+},
+"et la douche|.": {
+"h": "f499d05a303381cc",
+"say": "et la douche.",
+"per": 0.0,
+"spelling": null
+},
 "et la fée|.": {
 "h": "fd428b95d62629bb",
 "say": "et la fée.",
 "per": 0.2,
 "spelling": null
 },
+"et la fourmi|.": {
+"h": "393c5cbcca0df006",
+"say": "et la fourmi.",
+"per": 0.0,
+"spelling": null
+},
+"et la licorne|.": {
+"h": "6e961b134fc2b8c1",
+"say": "et la licorne.",
+"per": 0.0,
+"spelling": null
+},
+"et la loupe|.": {
+"h": "dc9532cf0830062a",
+"say": "et la loupe.",
+"per": 0.0,
+"spelling": null
+},
+"et la loutre|.": {
+"h": "51ff2ead023f1fa8",
+"say": "et la loutre.",
+"per": 0.0,
+"spelling": null
+},
 "et la lune|.": {
 "h": "3d7361b51f6d4cbd",
 "say": "et la lune.",
+"per": 0.0,
+"spelling": null
+},
+"et la mandarine|.": {
+"h": "e4e824880b4d07c9",
+"say": "et la mandarine.",
 "per": 0.0,
 "spelling": null
 },
@@ -22697,9 +25799,33 @@
 "per": 0.0,
 "spelling": null
 },
+"et la note|.": {
+"h": "8e6c1f3033e83e34",
+"say": "et la note.",
+"per": 0.0,
+"spelling": null
+},
 "et la olive|.": {
 "h": "3d8a896dc3a843b0",
 "say": "et la olive.",
+"per": 0.0,
+"spelling": null
+},
+"et la patate|.": {
+"h": "df21a0f26a02d8ee",
+"say": "et la patate.",
+"per": 0.0,
+"spelling": null
+},
+"et la pile|.": {
+"h": "9858f9a9715e4f61",
+"say": "et la pile.",
+"per": 0.0,
+"spelling": null
+},
+"et la plante|.": {
+"h": "e2b1eb69de9607a4",
+"say": "et la plante.",
 "per": 0.0,
 "spelling": null
 },
@@ -22709,9 +25835,33 @@
 "per": 0.0,
 "spelling": null
 },
+"et la poire|.": {
+"h": "a61ea00524c5c832",
+"say": "et la poire.",
+"per": 0.0,
+"spelling": null
+},
+"et la porte|.": {
+"h": "3d47ba60aeab4526",
+"say": "et la porte.",
+"per": 0.0,
+"spelling": null
+},
+"et la poule|.": {
+"h": "2b28f806ceaf4009",
+"say": "et la poule.",
+"per": 0.0,
+"spelling": null
+},
 "et la radio|.": {
 "h": "3689ad05ffc0730e",
 "say": "et la radio.",
+"per": 0.0,
+"spelling": null
+},
+"et la robe|.": {
+"h": "ce9f8d93adb2ff95",
+"say": "et la robe.",
 "per": 0.0,
 "spelling": null
 },
@@ -22721,9 +25871,33 @@
 "per": 0.0,
 "spelling": null
 },
+"et la soupe|.": {
+"h": "9dfaba31907fa554",
+"say": "et la soupe.",
+"per": 0.0,
+"spelling": null
+},
+"et la souris|.": {
+"h": "a673fa8c67353b7a",
+"say": "et la souri.",
+"per": 0.0,
+"spelling": null
+},
+"et la télé|.": {
+"h": "6da3c5c8c2e09c1a",
+"say": "et la télé.",
+"per": 0.0,
+"spelling": null
+},
 "et la tomate|.": {
 "h": "36c80962c128f613",
 "say": "et la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"et la tortue|.": {
+"h": "fa8a8243ba93b444",
+"say": "et la tortue.",
 "per": 0.0,
 "spelling": null
 },
@@ -22739,6 +25913,18 @@
 "per": 0.0,
 "spelling": null
 },
+"et la vis|.": {
+"h": "010a7da90e13d710",
+"say": "et la visse.",
+"per": 0.167,
+"spelling": null
+},
+"et la voiture|.": {
+"h": "6864c13e54b0eb77",
+"say": "et la voiture.",
+"per": 0.0,
+"spelling": null
+},
 "et lama|.": {
 "h": "0504c4134cf6d2ab",
 "say": "et lama.",
@@ -22751,15 +25937,135 @@
 "per": 0.0,
 "spelling": null
 },
+"et le bébé|.": {
+"h": "2afcfdc51297c746",
+"say": "et le bébé.",
+"per": 0.0,
+"spelling": null
+},
+"et le blé|.": {
+"h": "cf8b611c73ca4a6a",
+"say": "et le blé.",
+"per": 0.0,
+"spelling": null
+},
+"et le bois|.": {
+"h": "20b29d24dfc01eaf",
+"say": "et le bois.",
+"per": 0.0,
+"spelling": null
+},
+"et le bonbon|.": {
+"h": "1619d91ec7d80c10",
+"say": "et le bonbon.",
+"per": 0.0,
+"spelling": null
+},
+"et le brocoli|.": {
+"h": "7a0561d973eb21f4",
+"say": "et le brocoli.",
+"per": 0.0,
+"spelling": null
+},
+"et le bus|.": {
+"h": "8e613206246b78eb",
+"say": "et le bus.",
+"per": 0.0,
+"spelling": null
+},
+"et le cactus|.": {
+"h": "6a6838f7f1391995",
+"say": "et le cactus.",
+"per": 0.0,
+"spelling": null
+},
+"et le café|.": {
+"h": "e98aff9f52dc384d",
+"say": "et le café.",
+"per": 0.0,
+"spelling": null
+},
+"et le camion|.": {
+"h": "1a9f95361cd29a69",
+"say": "et le camion.",
+"per": 0.0,
+"spelling": null
+},
+"et le canard|.": {
+"h": "5d0a4674b8c3ab79",
+"say": "et le canard.",
+"per": 0.0,
+"spelling": null
+},
+"et le cartable|.": {
+"h": "adc69e5b2b359d05",
+"say": "et le cartable.",
+"per": 0.0,
+"spelling": null
+},
+"et le castor|.": {
+"h": "aac5a64a0f910f9f",
+"say": "et le castor.",
+"per": 0.0,
+"spelling": null
+},
 "et le chat|.": {
 "h": "6bc4c9e0402dcb50",
 "say": "et le cha.",
 "per": 0.0,
 "spelling": null
 },
+"et le cheval|.": {
+"h": "0520635e0422284e",
+"say": "et le cheval.",
+"per": 0.0,
+"spelling": null
+},
+"et le chocolat|.": {
+"h": "869b790d7659755e",
+"say": "et le chocolat.",
+"per": 0.0,
+"spelling": null
+},
+"et le cochon|.": {
+"h": "7589facb34eaf208",
+"say": "et le cochon.",
+"per": 0.0,
+"spelling": null
+},
+"et le colis|.": {
+"h": "9bd323f101adee7c",
+"say": "et le colis.",
+"per": 0.0,
+"spelling": null
+},
+"et le crabe|.": {
+"h": "5752aad2a9e4315b",
+"say": "et le crabe.",
+"per": 0.0,
+"spelling": null
+},
+"et le crocodile|.": {
+"h": "654bea7f6215e1c9",
+"say": "et le crocodile.",
+"per": 0.0,
+"spelling": null
+},
 "et le dé|.": {
 "h": "1b1ec3b1247a3409",
 "say": "et le dé.",
+"per": 0.0,
+"spelling": null
+},
+"et le dragon|.": {
+"h": "cf2020890c70501f",
+"say": "et le dragon.",
+"per": 0.0,
+"spelling": null
+},
+"et le flocon|.": {
+"h": "f28227a97fa3e71d",
+"say": "et le flocon.",
 "per": 0.0,
 "spelling": null
 },
@@ -22775,6 +26081,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et le lapin|.": {
+"h": "9e139661389580ed",
+"say": "et le lapin.",
+"per": 0.0,
+"spelling": null
+},
 "et le lion|.": {
 "h": "4f57fd3951306906",
 "say": "et le lion.",
@@ -22787,9 +26099,27 @@
 "per": 0.0,
 "spelling": null
 },
+"et le livre|.": {
+"h": "213190cc55b95923",
+"say": "et le livre.",
+"per": 0.0,
+"spelling": null
+},
 "et le loup|.": {
 "h": "e9f1472ef6d3ad00",
 "say": "et le lou.",
+"per": 0.0,
+"spelling": null
+},
+"et le manchot|.": {
+"h": "abfc0c5565b50ab4",
+"say": "et le manchot.",
+"per": 0.0,
+"spelling": null
+},
+"et le miroir|.": {
+"h": "c527b544806b2b50",
+"say": "et le miroir.",
 "per": 0.0,
 "spelling": null
 },
@@ -22805,9 +26135,27 @@
 "per": 0.0,
 "spelling": null
 },
+"et le navire|.": {
+"h": "8572b23d93112ba2",
+"say": "et le navire.",
+"per": 0.0,
+"spelling": null
+},
 "et le nid|.": {
 "h": "2e275e830ba10948",
 "say": "et le nid.",
+"per": 0.0,
+"spelling": null
+},
+"et le nounours|.": {
+"h": "f0ae228839a2bba7",
+"say": "et le nounourse.",
+"per": 0.111,
+"spelling": null
+},
+"et le panda|.": {
+"h": "ddcb26d629721d70",
+"say": "et le panda.",
 "per": 0.0,
 "spelling": null
 },
@@ -22823,6 +26171,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et le renard|.": {
+"h": "099857f6a444860e",
+"say": "et le renard.",
+"per": 0.0,
+"spelling": null
+},
 "et le riz|.": {
 "h": "184580e394496a5b",
 "say": "et le ri.",
@@ -22835,15 +26189,57 @@
 "per": 0.0,
 "spelling": null
 },
+"et le sapin|.": {
+"h": "6123d348f7f39c2e",
+"say": "et le sapin.",
+"per": 0.0,
+"spelling": null
+},
+"et le savon|.": {
+"h": "143ff7405cc786ca",
+"say": "et le savon.",
+"per": 0.0,
+"spelling": null
+},
 "et le sofa|.": {
 "h": "5d976288b9cf2b2b",
 "say": "et le sofa.",
 "per": 0.0,
 "spelling": null
 },
+"et le tigre|.": {
+"h": "419a8196bc7c7c58",
+"say": "et le tigre.",
+"per": 0.0,
+"spelling": null
+},
+"et le tiroir|.": {
+"h": "8035db3785f38f9f",
+"say": "et le tiroir.",
+"per": 0.0,
+"spelling": null
+},
+"et le tournesol|.": {
+"h": "570e4f55e9fdae6e",
+"say": "et le tournesol.",
+"per": 0.091,
+"spelling": null
+},
 "et le vélo|.": {
 "h": "b529b43d2b97bcf3",
 "say": "et le vélo.",
+"per": 0.0,
+"spelling": null
+},
+"et le violon|.": {
+"h": "cfd2bc342f1ed60d",
+"say": "et le violon.",
+"per": 0.0,
+"spelling": null
+},
+"et le volcan|.": {
+"h": "47f9faa32b34355d",
+"say": "et le volcan.",
 "per": 0.0,
 "spelling": null
 },
@@ -22868,6 +26264,18 @@
 "et maison|.": {
 "h": "7aa4b5eb531236c5",
 "say": "et maison.",
+"per": 0.0,
+"spelling": null
+},
+"et maman|.": {
+"h": "8a533f2a4201b70a",
+"say": "et maman.",
+"per": 0.0,
+"spelling": null
+},
+"et mamie|.": {
+"h": "52a6abf99f91e89f",
+"say": "et mamie.",
 "per": 0.0,
 "spelling": null
 },
@@ -22910,6 +26318,12 @@
 "et panda|.": {
 "h": "cc70444fbecadc2e",
 "say": "et panda.",
+"per": 0.0,
+"spelling": null
+},
+"et papa|.": {
+"h": "13cc9957041d19a7",
+"say": "et papa.",
 "per": 0.0,
 "spelling": null
 },
@@ -23645,9 +27059,51 @@
 "per": 0.0,
 "spelling": null
 },
+"l'ancre|": {
+"h": "a38d4ccdf5055db0",
+"say": "l'ancre",
+"per": 0.0,
+"spelling": null
+},
+"l'arbre|": {
+"h": "5f3b384608797417",
+"say": "l'arbre",
+"per": 0.0,
+"spelling": null
+},
 "l'atelier des syllabes pour fabriquer des syllabes et des mots|.": {
 "h": "627e4ad448a37f80",
 "say": "L'atelier des syllabes, pour fabriquer des syllabes et des mots.",
+"per": 0.0,
+"spelling": null
+},
+"l'avion|": {
+"h": "e617d4ea43db72ee",
+"say": "l'avion",
+"per": 0.0,
+"spelling": null
+},
+"l'écharpe|": {
+"h": "a8e1e2dbc8f7d21d",
+"say": "l'écharpe",
+"per": 0.0,
+"spelling": null
+},
+"l'école|": {
+"h": "8675d5c7a9f7c0a0",
+"say": "l'école",
+"per": 0.0,
+"spelling": null
+},
+"l'étoile|": {
+"h": "c0301e1629506a73",
+"say": "l'étoile",
+"per": 0.0,
+"spelling": null
+},
+"l'olive|": {
+"h": "ef7e18f24624ee3c",
+"say": "l'olive",
 "per": 0.0,
 "spelling": null
 },
@@ -23657,9 +27113,39 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouée|": {
+"h": "8100888cb1f04d9e",
+"say": "la bouée",
+"per": 0.0,
+"spelling": null
+},
+"la boule|": {
+"h": "11712b6767dfc346",
+"say": "la boule",
+"per": 0.0,
+"spelling": null
+},
 "la cabane|": {
 "h": "8ae85d001d3f7044",
 "say": "la cabane",
+"per": 0.0,
+"spelling": null
+},
+"la carte|": {
+"h": "54e71a6a90ab59f5",
+"say": "la carte",
+"per": 0.0,
+"spelling": null
+},
+"la clé|": {
+"h": "8b04da95f82a70ad",
+"say": "la clé",
+"per": 0.0,
+"spelling": null
+},
+"la douche|": {
+"h": "dd70327570f02bab",
+"say": "la douche",
 "per": 0.0,
 "spelling": null
 },
@@ -23675,9 +27161,39 @@
 "per": 0.0,
 "spelling": null
 },
+"la fourmi|": {
+"h": "eccd0bc64a300774",
+"say": "la fourmi",
+"per": 0.0,
+"spelling": null
+},
+"la licorne|": {
+"h": "686892123d7cf491",
+"say": "la licorne",
+"per": 0.0,
+"spelling": null
+},
+"la loupe|": {
+"h": "d4f622b74600bd4b",
+"say": "la loupe",
+"per": 0.0,
+"spelling": null
+},
+"la loutre|": {
+"h": "c4700b77a7284f4a",
+"say": "la loutre",
+"per": 0.0,
+"spelling": null
+},
 "la lune|": {
 "h": "b8fbcd63d47802bb",
 "say": "la lune",
+"per": 0.0,
+"spelling": null
+},
+"la mandarine|": {
+"h": "d7513ccc324a20d2",
+"say": "la mandarine",
 "per": 0.0,
 "spelling": null
 },
@@ -23687,9 +27203,33 @@
 "per": 0.0,
 "spelling": null
 },
+"la note|": {
+"h": "6df1951c11d0dd14",
+"say": "la note",
+"per": 0.0,
+"spelling": null
+},
 "la olive|": {
 "h": "5e87e0539dacd707",
 "say": "la olive",
+"per": 0.0,
+"spelling": null
+},
+"la patate|": {
+"h": "066e6c544c8c8ce8",
+"say": "la patate",
+"per": 0.0,
+"spelling": null
+},
+"la pile|": {
+"h": "7653fb73708de478",
+"say": "la pile",
+"per": 0.0,
+"spelling": null
+},
+"la plante|": {
+"h": "49d704fe70f15e93",
+"say": "la plante",
 "per": 0.0,
 "spelling": null
 },
@@ -23699,9 +27239,33 @@
 "per": 0.0,
 "spelling": null
 },
+"la poire|": {
+"h": "3c11e9af10a2ad32",
+"say": "la poire",
+"per": 0.0,
+"spelling": null
+},
+"la porte|": {
+"h": "37d1e5c4b7df9d31",
+"say": "la porte",
+"per": 0.0,
+"spelling": null
+},
+"la poule|": {
+"h": "054433fc387a9a26",
+"say": "la poule",
+"per": 0.0,
+"spelling": null
+},
 "la radio|": {
 "h": "19c686c847c24e6c",
 "say": "la radio",
+"per": 0.0,
+"spelling": null
+},
+"la robe|": {
+"h": "b916d2c7cbcdac6e",
+"say": "la robe",
 "per": 0.0,
 "spelling": null
 },
@@ -23711,15 +27275,39 @@
 "per": 0.0,
 "spelling": null
 },
+"la soupe|": {
+"h": "82d2962516e27e92",
+"say": "la soupe",
+"per": 0.0,
+"spelling": null
+},
+"la souris|": {
+"h": "58894642df079e90",
+"say": "la souri",
+"per": 0.0,
+"spelling": null
+},
 "la suite|,": {
 "h": "7b715d8fe7409fc1",
 "say": "La suite,",
 "per": 0.0,
 "spelling": null
 },
+"la télé|": {
+"h": "d9a26d17103d2010",
+"say": "la télé",
+"per": 0.0,
+"spelling": null
+},
 "la tomate|": {
 "h": "4fe4645bdb4a0364",
 "say": "la tomate",
+"per": 0.0,
+"spelling": null
+},
+"la tortue|": {
+"h": "ffd039f00c5623ab",
+"say": "la tortue",
 "per": 0.0,
 "spelling": null
 },
@@ -23732,6 +27320,18 @@
 "la vache|": {
 "h": "67613cad4ce7b304",
 "say": "la vache",
+"per": 0.0,
+"spelling": null
+},
+"la vis|": {
+"h": "2fa009ae411a8004",
+"say": "la visse",
+"per": 0.111,
+"spelling": null
+},
+"la voiture|": {
+"h": "75762a96d8fca9d1",
+"say": "la voiture",
 "per": 0.0,
 "spelling": null
 },
@@ -23777,9 +27377,117 @@
 "per": 0.0,
 "spelling": null
 },
+"le bébé|": {
+"h": "4f149bcc305d01ad",
+"say": "le bébé",
+"per": 0.0,
+"spelling": null
+},
+"le blé|": {
+"h": "ed9b23c4d4b61e94",
+"say": "le blé",
+"per": 0.0,
+"spelling": null
+},
+"le bois|": {
+"h": "60040eb333f0ac43",
+"say": "le bois",
+"per": 0.0,
+"spelling": null
+},
+"le bonbon|": {
+"h": "88240573700a55b5",
+"say": "le bonbon",
+"per": 0.0,
+"spelling": null
+},
+"le brocoli|": {
+"h": "213ec77f0e0c6740",
+"say": "le brocoli",
+"per": 0.0,
+"spelling": null
+},
+"le bus|": {
+"h": "15ac1fad68f2850f",
+"say": "le bus",
+"per": 0.0,
+"spelling": null
+},
+"le cactus|": {
+"h": "286485a7b48b0263",
+"say": "le cactus",
+"per": 0.0,
+"spelling": null
+},
+"le café|": {
+"h": "4c52b5815bbe685c",
+"say": "le café",
+"per": 0.0,
+"spelling": null
+},
+"le camion|": {
+"h": "ac087a72fb405eb3",
+"say": "le camion",
+"per": 0.0,
+"spelling": null
+},
+"le canard|": {
+"h": "aa393f5c95ba96fe",
+"say": "le canard",
+"per": 0.0,
+"spelling": null
+},
+"le cartable|": {
+"h": "c6b4a5c822b2824c",
+"say": "le cartable",
+"per": 0.0,
+"spelling": null
+},
+"le castor|": {
+"h": "d951a55fe576b077",
+"say": "le castor",
+"per": 0.0,
+"spelling": null
+},
 "le chat|": {
 "h": "2a79f1e94e72dd4f",
 "say": "le cha",
+"per": 0.0,
+"spelling": null
+},
+"le cheval|": {
+"h": "5c290834e5b10a16",
+"say": "le cheval",
+"per": 0.0,
+"spelling": null
+},
+"le chocolat|": {
+"h": "43c44bf5a36fe71c",
+"say": "le chocolat",
+"per": 0.0,
+"spelling": null
+},
+"le cochon|": {
+"h": "838a8e5e01aa50cb",
+"say": "le cochon",
+"per": 0.0,
+"spelling": null
+},
+"le colis|": {
+"h": "57bbb5a78d65b4b4",
+"say": "le colis",
+"per": 0.0,
+"spelling": null
+},
+"le crabe|": {
+"h": "cc495c2169baea16",
+"say": "le crabe",
+"per": 0.0,
+"spelling": null
+},
+"le crocodile|": {
+"h": "e2133c7413fd0981",
+"say": "le crocodile",
 "per": 0.0,
 "spelling": null
 },
@@ -23795,6 +27503,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le dragon|": {
+"h": "c3e46df135d7544f",
+"say": "le dragon",
+"per": 0.0,
+"spelling": null
+},
+"le flocon|": {
+"h": "22ce29cf006e48bd",
+"say": "le flocon",
+"per": 0.0,
+"spelling": null
+},
 "le judo|": {
 "h": "6f61a3f1f470e49c",
 "say": "le judo",
@@ -23804,6 +27524,12 @@
 "le lama|": {
 "h": "6f6fb97c94b3ccfe",
 "say": "le lama",
+"per": 0.0,
+"spelling": null
+},
+"le lapin|": {
+"h": "e1c82b819ac09eed",
+"say": "le lapin",
 "per": 0.0,
 "spelling": null
 },
@@ -23819,9 +27545,27 @@
 "per": 0.0,
 "spelling": null
 },
+"le livre|": {
+"h": "330b8a26a914726a",
+"say": "le livre",
+"per": 0.0,
+"spelling": null
+},
 "le loup|": {
 "h": "13bd697f39b59465",
 "say": "le lou",
+"per": 0.0,
+"spelling": null
+},
+"le manchot|": {
+"h": "ffde8b635bc5e35b",
+"say": "le manchot",
+"per": 0.0,
+"spelling": null
+},
+"le miroir|": {
+"h": "7a0ae75ff74d029a",
+"say": "le miroir",
 "per": 0.0,
 "spelling": null
 },
@@ -23837,9 +27581,27 @@
 "per": 0.0,
 "spelling": null
 },
+"le navire|": {
+"h": "5579520efe2c18f4",
+"say": "le navire",
+"per": 0.0,
+"spelling": null
+},
 "le nid|": {
 "h": "ab5a28968c8ec39b",
 "say": "le nid",
+"per": 0.0,
+"spelling": null
+},
+"le nounours|": {
+"h": "44f796c8167e2128",
+"say": "le nounourse",
+"per": 0.083,
+"spelling": null
+},
+"le panda|": {
+"h": "2081e6e89635147e",
+"say": "le panda",
 "per": 0.0,
 "spelling": null
 },
@@ -23861,6 +27623,12 @@
 "per": 0.125,
 "spelling": null
 },
+"le renard|": {
+"h": "5d1c63f174cedacf",
+"say": "le renard",
+"per": 0.0,
+"spelling": null
+},
 "le riz|": {
 "h": "df09423628667bce",
 "say": "le ri",
@@ -23873,15 +27641,57 @@
 "per": 0.0,
 "spelling": null
 },
+"le sapin|": {
+"h": "96d48b99ed3c57df",
+"say": "le sapin",
+"per": 0.0,
+"spelling": null
+},
+"le savon|": {
+"h": "9ea239829a5ecb4f",
+"say": "le savon",
+"per": 0.0,
+"spelling": null
+},
 "le sofa|": {
 "h": "fb7e5005429e82c2",
 "say": "le sofa",
 "per": 0.0,
 "spelling": null
 },
+"le tigre|": {
+"h": "37dbb6a98d534df9",
+"say": "le tigre",
+"per": 0.0,
+"spelling": null
+},
+"le tiroir|": {
+"h": "32d11dbea0494838",
+"say": "le tiroir",
+"per": 0.0,
+"spelling": null
+},
+"le tournesol|": {
+"h": "3c141269764129bf",
+"say": "le tournesol",
+"per": 0.071,
+"spelling": null
+},
 "le vélo|": {
 "h": "3d32dabd965d3a9a",
 "say": "le vélo",
+"per": 0.0,
+"spelling": null
+},
+"le violon|": {
+"h": "8ee02be01fb2525e",
+"say": "le violon",
+"per": 0.0,
+"spelling": null
+},
+"le volcan|": {
+"h": "fa44c3ad3efb985f",
+"say": "le volcan",
 "per": 0.0,
 "spelling": null
 },
@@ -24056,6 +27866,18 @@
 "mali commence par|,": {
 "h": "2b452da314ed6b40",
 "say": "Mali commence par :",
+"per": 0.0,
+"spelling": null
+},
+"maman|": {
+"h": "719d5420bea772d2",
+"say": "maman",
+"per": 0.0,
+"spelling": null
+},
+"mamie|": {
+"h": "e94a07292656d52b",
+"say": "mamie",
 "per": 0.0,
 "spelling": null
 },
@@ -24767,6 +28589,12 @@
 "per": 0.0,
 "spelling": null
 },
+"papa|": {
+"h": "d7a6ca6d2277a6cc",
+"say": "papa",
+"per": 0.0,
+"spelling": null
+},
 "papi commence par|,": {
 "h": "906714c081c7939e",
 "say": "papi commence par :",
@@ -24950,6 +28778,12 @@
 "puis touche l'image qui montre les deux|.": {
 "h": "b6c77079b4cb557b",
 "say": "puis touche l'image qui montre les deux.",
+"per": 0.0,
+"spelling": null
+},
+"puis touche la bonne image|.": {
+"h": "fac8f5eeaca25150",
+"say": "puis touche la bonne image.",
 "per": 0.0,
 "spelling": null
 },
@@ -26432,6 +30266,522 @@
 "train|,": {
 "h": "8cda0f00d979a3fd",
 "say": "train,",
+"per": 0.0,
+"spelling": null
+},
+"trois ancres|.": {
+"h": "7d673122bf513cb7",
+"say": "trois ancres.",
+"per": 0.0,
+"spelling": null
+},
+"trois arbres|.": {
+"h": "6185cc94ed06694d",
+"say": "trois arbres.",
+"per": 0.0,
+"spelling": null
+},
+"trois avions|.": {
+"h": "29bb0b05f10af8f4",
+"say": "trois avions.",
+"per": 0.0,
+"spelling": null
+},
+"trois bananes|.": {
+"h": "224d33f1eddef67c",
+"say": "trois bananes.",
+"per": 0.0,
+"spelling": null
+},
+"trois bébés|.": {
+"h": "e368f914221f862e",
+"say": "trois bébés.",
+"per": 0.0,
+"spelling": null
+},
+"trois bonbons|.": {
+"h": "7dcdf0bd935f206b",
+"say": "trois bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"trois bouées|.": {
+"h": "714d82e6c7013598",
+"say": "trois bouées.",
+"per": 0.0,
+"spelling": null
+},
+"trois boules|.": {
+"h": "1ec2dde9b4669e27",
+"say": "trois boules.",
+"per": 0.0,
+"spelling": null
+},
+"trois brocolis|.": {
+"h": "f8c681b3d1c46086",
+"say": "trois brocolis.",
+"per": 0.0,
+"spelling": null
+},
+"trois bus|.": {
+"h": "999768cc5ef3dc43",
+"say": "trois bus.",
+"per": 0.0,
+"spelling": null
+},
+"trois cabanes|.": {
+"h": "00f2754aef7c44ac",
+"say": "trois cabanes.",
+"per": 0.0,
+"spelling": null
+},
+"trois cactus|.": {
+"h": "b15f474f5c3c5273",
+"say": "trois cactus.",
+"per": 0.0,
+"spelling": null
+},
+"trois camions|.": {
+"h": "f368606275c3dccf",
+"say": "trois camions.",
+"per": 0.0,
+"spelling": null
+},
+"trois canards|.": {
+"h": "3b069747068c3476",
+"say": "trois canards.",
+"per": 0.0,
+"spelling": null
+},
+"trois cartables|.": {
+"h": "f0716530cfee13fb",
+"say": "trois cartables.",
+"per": 0.0,
+"spelling": null
+},
+"trois cartes|.": {
+"h": "79f3f9a469bdb2b7",
+"say": "trois cartes.",
+"per": 0.0,
+"spelling": null
+},
+"trois castors|.": {
+"h": "a4e8455d5322e237",
+"say": "trois castors.",
+"per": 0.0,
+"spelling": null
+},
+"trois chats|.": {
+"h": "67d50eec5d51272f",
+"say": "trois chats.",
+"per": 0.0,
+"spelling": null
+},
+"trois chocolats|.": {
+"h": "bc8273e1838c7354",
+"say": "trois chocolats.",
+"per": 0.0,
+"spelling": null
+},
+"trois clés|.": {
+"h": "c06f80994b9d6826",
+"say": "trois clés.",
+"per": 0.0,
+"spelling": null
+},
+"trois cochons|.": {
+"h": "e06df605f45ebe7c",
+"say": "trois cochons.",
+"per": 0.0,
+"spelling": null
+},
+"trois colis|.": {
+"h": "e139135bf94b35bb",
+"say": "trois colis.",
+"per": 0.0,
+"spelling": null
+},
+"trois crabes|.": {
+"h": "e5cd7061e76276ff",
+"say": "trois crabes.",
+"per": 0.0,
+"spelling": null
+},
+"trois crocodiles|.": {
+"h": "55dabcf3a65d2098",
+"say": "trois crocodiles.",
+"per": 0.0,
+"spelling": null
+},
+"trois dés|.": {
+"h": "11d0089a4c440874",
+"say": "trois dés.",
+"per": 0.0,
+"spelling": null
+},
+"trois douches|.": {
+"h": "efc2b7679c754220",
+"say": "trois douches.",
+"per": 0.0,
+"spelling": null
+},
+"trois dragons|.": {
+"h": "7b39535134637895",
+"say": "trois dragons.",
+"per": 0.0,
+"spelling": null
+},
+"trois écharpes|.": {
+"h": "c0871e7be6c0ba97",
+"say": "trois écharpes.",
+"per": 0.0,
+"spelling": null
+},
+"trois écoles|.": {
+"h": "35e9d5e8f44c942a",
+"say": "trois écoles.",
+"per": 0.0,
+"spelling": null
+},
+"trois étoiles|.": {
+"h": "17a949d6aae93137",
+"say": "trois étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"trois fées|.": {
+"h": "2ad399e319476661",
+"say": "trois fées.",
+"per": 0.0,
+"spelling": null
+},
+"trois flocons|.": {
+"h": "7f183827c22fca52",
+"say": "trois flocons.",
+"per": 0.0,
+"spelling": null
+},
+"trois fourmis|.": {
+"h": "66b493e1b1772fa7",
+"say": "trois fourmis.",
+"per": 0.0,
+"spelling": null
+},
+"trois lamas|.": {
+"h": "e861467fa31a74a0",
+"say": "trois lamas.",
+"per": 0.083,
+"spelling": null
+},
+"trois lapins|.": {
+"h": "5f4698dad3140f0f",
+"say": "trois lapins.",
+"per": 0.0,
+"spelling": null
+},
+"trois licornes|.": {
+"h": "82ed4bc858f86fd2",
+"say": "trois licornes.",
+"per": 0.0,
+"spelling": null
+},
+"trois lions|.": {
+"h": "fdb3bc1999a2700b",
+"say": "trois lions.",
+"per": 0.0,
+"spelling": null
+},
+"trois lits|.": {
+"h": "150e73d124001360",
+"say": "trois lits.",
+"per": 0.0,
+"spelling": null
+},
+"trois livres|.": {
+"h": "0ec35c92d1e6eb45",
+"say": "trois livres.",
+"per": 0.0,
+"spelling": null
+},
+"trois loupes|.": {
+"h": "6d302de411f51b3b",
+"say": "trois loupes.",
+"per": 0.0,
+"spelling": null
+},
+"trois loups|.": {
+"h": "505ee75c5b005729",
+"say": "trois loups.",
+"per": 0.0,
+"spelling": null
+},
+"trois loutres|.": {
+"h": "fcad303e834e91d3",
+"say": "trois loutres.",
+"per": 0.0,
+"spelling": null
+},
+"trois manchots|.": {
+"h": "622a2f8002e93237",
+"say": "trois manchots.",
+"per": 0.083,
+"spelling": null
+},
+"trois mandarines|.": {
+"h": "fb19b9162e066457",
+"say": "trois mandarines.",
+"per": 0.0,
+"spelling": null
+},
+"trois miroirs|.": {
+"h": "be8433604b77ae3f",
+"say": "trois miroirs.",
+"per": 0.0,
+"spelling": null
+},
+"trois motos|.": {
+"h": "23120c40b0295367",
+"say": "trois motos.",
+"per": 0.0,
+"spelling": null
+},
+"trois moutons|.": {
+"h": "eba9da6fdf7a144f",
+"say": "trois moutons.",
+"per": 0.0,
+"spelling": null
+},
+"trois murs|.": {
+"h": "5fb9269e804e4fa2",
+"say": "trois murs.",
+"per": 0.0,
+"spelling": null
+},
+"trois navires|.": {
+"h": "de89764fef6aa527",
+"say": "trois navires.",
+"per": 0.0,
+"spelling": null
+},
+"trois nids|.": {
+"h": "37ca7731c4aa4d84",
+"say": "trois nids.",
+"per": 0.0,
+"spelling": null
+},
+"trois notes|.": {
+"h": "36cd7c70a7a13508",
+"say": "trois notes.",
+"per": 0.0,
+"spelling": null
+},
+"trois nounours|.": {
+"h": "678360b77bd59c48",
+"say": "trois nounourse.",
+"per": 0.071,
+"spelling": null
+},
+"trois olives|.": {
+"h": "61d5253038a5cd98",
+"say": "trois olives.",
+"per": 0.0,
+"spelling": null
+},
+"trois pandas|.": {
+"h": "5851b6439092b171",
+"say": "trois pandas.",
+"per": 0.0,
+"spelling": null
+},
+"trois patates|.": {
+"h": "3e81c3883736ec62",
+"say": "trois patates.",
+"per": 0.0,
+"spelling": null
+},
+"trois pianos|.": {
+"h": "b0535f7a772918fd",
+"say": "trois pianos.",
+"per": 0.0,
+"spelling": null
+},
+"trois piles|.": {
+"h": "56250c8079e9e782",
+"say": "trois piles.",
+"per": 0.0,
+"spelling": null
+},
+"trois plantes|.": {
+"h": "5854f853e9c744ee",
+"say": "trois plantes.",
+"per": 0.0,
+"spelling": null
+},
+"trois plumes|.": {
+"h": "be82022fefc57236",
+"say": "trois plumes.",
+"per": 0.0,
+"spelling": null
+},
+"trois poires|.": {
+"h": "831bf05e9c4cfd73",
+"say": "trois poires.",
+"per": 0.0,
+"spelling": null
+},
+"trois portes|.": {
+"h": "3275eb75a6018e8a",
+"say": "trois portes.",
+"per": 0.0,
+"spelling": null
+},
+"trois poules|.": {
+"h": "e0400d0016cac5a8",
+"say": "trois poules.",
+"per": 0.0,
+"spelling": null
+},
+"trois radios|.": {
+"h": "49c5564fd233dc3a",
+"say": "trois radios.",
+"per": 0.0,
+"spelling": null
+},
+"trois rats|.": {
+"h": "32ea93a0883b0a76",
+"say": "trois rats.",
+"per": 0.0,
+"spelling": null
+},
+"trois renards|.": {
+"h": "83042b0bd943ea0a",
+"say": "trois renards.",
+"per": 0.0,
+"spelling": null
+},
+"trois robes|.": {
+"h": "5f323bd5b93ae8f8",
+"say": "trois robes.",
+"per": 0.0,
+"spelling": null
+},
+"trois robots|.": {
+"h": "d4ce64e66fb8b5b3",
+"say": "trois robots.",
+"per": 0.0,
+"spelling": null
+},
+"trois salades|.": {
+"h": "ee80d362195b008a",
+"say": "trois salades.",
+"per": 0.0,
+"spelling": null
+},
+"trois sapins|.": {
+"h": "d1eba6b0979ae4fd",
+"say": "trois sapins.",
+"per": 0.0,
+"spelling": null
+},
+"trois savons|.": {
+"h": "1f31d005e6194a86",
+"say": "trois savons.",
+"per": 0.0,
+"spelling": null
+},
+"trois sofas|.": {
+"h": "17de9d135a438326",
+"say": "trois sofas.",
+"per": 0.0,
+"spelling": null
+},
+"trois souris|.": {
+"h": "c3ecdbaf9c887c9c",
+"say": "trois souri.",
+"per": 0.0,
+"spelling": null
+},
+"trois télés|.": {
+"h": "c5d878d860f4ce4a",
+"say": "trois télés.",
+"per": 0.0,
+"spelling": null
+},
+"trois tigres|.": {
+"h": "73ba7ffc1f0fa900",
+"say": "trois tigres.",
+"per": 0.0,
+"spelling": null
+},
+"trois tiroirs|.": {
+"h": "5cacbe121be8d3e9",
+"say": "trois tiroirs.",
+"per": 0.0,
+"spelling": null
+},
+"trois tomates|.": {
+"h": "8f3e1e8e2900ee37",
+"say": "trois tomates.",
+"per": 0.0,
+"spelling": null
+},
+"trois tortues|.": {
+"h": "f1e2afc328f79f87",
+"say": "trois tortues.",
+"per": 0.0,
+"spelling": null
+},
+"trois tournesols|.": {
+"h": "c543f45628d6dbca",
+"say": "trois tournesols.",
+"per": 0.125,
+"spelling": null
+},
+"trois tulipes|.": {
+"h": "0801a68990d6e9e0",
+"say": "trois tulipes.",
+"per": 0.0,
+"spelling": null
+},
+"trois vaches|.": {
+"h": "0757521ddcc6cdfc",
+"say": "trois vaches.",
+"per": 0.0,
+"spelling": null
+},
+"trois vélos|.": {
+"h": "8440d46980f30ed3",
+"say": "trois vélos.",
+"per": 0.0,
+"spelling": null
+},
+"trois violons|.": {
+"h": "a0ce54170171a1e0",
+"say": "trois violons.",
+"per": 0.0,
+"spelling": null
+},
+"trois vis|.": {
+"h": "37845fd741a41d0e",
+"say": "trois vis.",
+"per": 0.0,
+"spelling": null
+},
+"trois voitures|.": {
+"h": "a3f074cbe3d31351",
+"say": "trois voitures.",
+"per": 0.0,
+"spelling": null
+},
+"trois volcans|.": {
+"h": "79229906fdbeedd6",
+"say": "trois volcans.",
+"per": 0.0,
+"spelling": null
+},
+"trois|.": {
+"h": "4581392238f24764",
+"say": "trois.",
 "per": 0.0,
 "spelling": null
 },
