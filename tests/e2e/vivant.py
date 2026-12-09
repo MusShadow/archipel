@@ -10,14 +10,14 @@
 - « Réduire les animations » : rien ne bouge (aucune animation en cours sur le décor), aucune surprise ne joue, la fumée
   du petit volcan reste visible, posée ; la grenouille ouvre toujours l'étang.
 Usage : python3 tests/e2e/vivant.py"""
-import json, sys, time
+import os, json, sys, time
 from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "dist" / "index.html"
-CHROME = "/usr/bin/google-chrome"
+CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 now = int(time.time() * 1000)
 DATA = {"version": 1, "pin": "1234", "activeId": "p1",
         "settings": {"sessionMinutes": 90, "accompanied": False, "voiceURI": None, "rate": 0.9, "sessionsPerWeek": 3, "voix": "appareil"},

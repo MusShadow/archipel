@@ -10,14 +10,14 @@ indépendante a trouvé, vérifié pour de bon.
 - Livraison 4 bis : la goutte, les déchets (et leur rue), le grand tri, le volcan, la carte du monde et les mots du jeu
   des syllabes montrent leurs images peintes, toutes chargées, sans plus aucun dessin au trait.
 Usage : python3 tests/e2e/jeux.py"""
-import io, json, sys, time
+import os, io, json, sys, time
 from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "dist" / "index.html"
-CHROME = "/usr/bin/google-chrome"
+CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 SHOTS = ROOT / "tests" / "e2e" / "shots7"
 SHOTS.mkdir(parents=True, exist_ok=True)
 now = int(time.time() * 1000)

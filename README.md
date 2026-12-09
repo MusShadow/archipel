@@ -3,12 +3,15 @@
 > **Branche v2 : la refonte d'Archipel, publiée sur https://musshadow.github.io/archipel/v2/ sous le nom « Archipel 2 ».**
 > La première version reste sur https://musshadow.github.io/archipel/ (branche `v1`, étiquette `v1.0`) ; la branche `main` publie les deux.
 > Les deux applis partagent le stockage du navigateur : la v2 a ses propres clés (`archipel2.donnees`, `archipel2.voix`, `archipel2.cleapi`,
-> `archipel2.dessins.‹profil›`) et ses propres caches (`archipel2-‹version›`, `archipel2-voix`), réunis dans `src/identite.ts`.
+> `archipel2.dessins.‹profil›`, `archipel2.copie`) et ses propres caches (`archipel2-‹version›`, `archipel2-voix`, `archipel2-images`,
+> `archipel2-polices`), réunis dans `src/identite.ts` et `src/sw.js`.
 > Elle n'écrit jamais dans ceux de la v1 et ne lit `archipel.v1` que pour reprendre ses progrès (espace parent › Données).
-> Sur l'iPad, chaque icône a son propre stockage : on passe par la sauvegarde (Copier dans la v1, puis « J'ai une sauvegarde »
+> Sur l'iPad, chaque icône a son propre stockage (comportement de Safari pour une appli ajoutée à l'écran d'accueil,
+> qu'aucun test ne vérifie ici) : on passe par la sauvegarde (Copier dans la v1, puis « J'ai une sauvegarde »
 > au premier lancement de la v2, ou Restaurer dans son espace parent). Quand la v1 est sur le même appareil (Safari,
 > ordinateur), la v2 lit ses progrès (`archipel.v1`, sans jamais l'écrire) et propose de les reprendre.
 > **Depuis la livraison 5, Archipel 2 est l'appli de tous les jours** ; la v1 reste en ligne, telle quelle, pour mémoire.
+> **Pour reprendre le projet (avec Claude ou un autre assistant) : lire d'abord [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md).**
 
 ## Refonte v2 : où en est-on ?
 
@@ -21,7 +24,9 @@ adaptatif, la pédagogie, la voix et le hors-ligne. Tout est décrit dans `docs/
 - [`guide-personnages.md`](docs/design/guide-personnages.md) : Plume et les hôtes, leurs signes, leurs expressions et leurs portraits ;
 - [`feuille-de-route-refonte.md`](docs/design/feuille-de-route-refonte.md) : les six livraisons et leur avancement.
 
-La refonte est terminée : livraisons **0 à 5** faites, avec les retours des essais sur l'iPad (lots A à F, plus bas).
+La refonte est terminée : livraisons **0 à 5** faites, avec les retours des essais sur l'iPad (lots A à F : le lot F a
+sa section plus bas ; les lots A à E sont décrits dans leurs messages de commit, dans `docs/design/systeme-de-design.md`
+pour les marionnettes et les scènes, et résumés dans `PROJECT_CONTEXT.md`).
 La livraison 5 (validation finale) est décrite dans la section du même nom ; avant elle, les livraisons **0** (cohabitation avec la v1), **1** (fondations : polices embarquées, système de design,
 atelier d'illustration, personnages, île des Nombres, imagier) et **2** (pilote : accueil sur la plage avec le
 compagnon de voyage de l'enfant, carte redessinée, écran de l'île des Nombres, cadre d'activité habité pour toutes les
@@ -304,11 +309,14 @@ python3 tests/e2e/vivant.py       # décor vivant des îles : surprises, toucher
 python3 tests/e2e/performances.py # décor vivant, vol de Plume, éruption : images par seconde, tâches longues, transform et opacity
 python3 tests/e2e/jeux.py         # jeux dessinés : pommes, perles, indice du tableau, boîte vide ; dessins repeints de la 4 bis chargés, sans tracé
 python3 tests/e2e/theatre.py      # le théâtre animé : chaque situation, le rideau, la fin, la fête discrète, portrait, animations réduites
+python3 tests/e2e/scenes.py       # scènes du début et de la fin d'une partie (goutte, déchets) : étapes, aide de Plume, clavier, portrait
+python3 tests/e2e/ecoute.py       # « Répondre après la question » : réponses pâles pendant la question, réveil, oreille, clavier
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
 python3 tests/e2e/accessibilite.py # axe-core sur 86 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
+bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
 
 ### Refaire le pack de voix (après avoir ajouté ou changé des phrases)
@@ -377,10 +385,13 @@ Ajouter une activité : créer un module qui implémente `ActivityModule` (gén�
 
 ## Publication
 
-Chaque envoi sur `main` lance `.github/workflows/pages.yml` : tests, construction, puis publication sur GitHub Pages
-(`https://musshadow.github.io/archipel/`). À faire une fois dans le dépôt : Settings › Pages › Source : GitHub Actions.
-GitHub Pages est gratuit pour un dépôt public ; pour un dépôt privé, il faut un forfait payant. Le site publié est toujours
-public, mais il ne contient que le code : les données de l'enfant restent sur l'iPad.
+Chaque envoi sur `v1` ou `v2` lance `.github/workflows/verifier.yml` (« Vérifier ») : tests, types, construction, et
+contrôle que `dist/` committé est à jour. Quand il réussit, le workflow « Publier Archipel » de la branche `main`
+(`.github/workflows/publier.yml`) construit les deux branches, les assemble (`scripts/assembler.sh` : la v1 à la racine,
+la v2 dans `v2/`) et publie le tout sur GitHub Pages : https://musshadow.github.io/archipel/ et …/archipel/v2/.
+`tests/cohabitation.py` (sur `main`) vérifie que les deux applis assemblées vivent côte à côte, en ligne comme hors ligne.
+GitHub Pages est gratuit pour un dépôt public. Le site publié est public, mais il ne contient que le code : les données
+de l'enfant restent sur l'iPad.
 
 L'appli est installable (manifeste, icône) et fonctionne hors ligne grâce à un service worker (`src/sw.js`),
 vérifié par `python3 tests/e2e/offline.py`.

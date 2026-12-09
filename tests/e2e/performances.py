@@ -10,13 +10,13 @@ mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie
 Chrome sans écran dessine sans carte graphique : les chiffres sont plus bas que sur l'iPad. Échec si moins de 50 images
 par seconde, si une image sur vingt met plus de 34 ms (deux images à 60 Hz), ou si une tâche dure plus de 200 ms.
 Usage : python3 tests/e2e/performances.py [fichier.json]"""
-import json, sys, time
+import os, json, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "dist" / "index.html"
-CHROME = "/usr/bin/google-chrome"
+CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 now = int(time.time() * 1000)
 DATA = {"version": 1, "pin": "1234", "activeId": "p1",
         "settings": {"sessionMinutes": 90, "accompanied": False, "voiceURI": None, "rate": 0.9, "sessionsPerWeek": 3, "voix": "appareil"},

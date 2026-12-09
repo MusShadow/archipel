@@ -1,6 +1,12 @@
 # La voix naturelle de Plume : état et entretien
 
 Ce document permet de reprendre le projet dans une nouvelle conversation, sans rien perdre du contexte.
+
+> Écrit pour la v1 (novembre 2026). La procédure « Ajouter ou changer des phrases » et les pièges de la voix restent
+> valables pour Archipel 2. Mais dans la v2, les clés et caches s'appellent `archipel2.…` et `archipel2-…`
+> (`src/identite.ts`), la publication passe par la branche `v2` puis `main`, et l'état du projet est dans
+> `PROJECT_CONTEXT.md`, à la racine.
+
 Le README décrit l'appli, les îles, l'organisation du code et les tests ; ici, seulement la voix de Plume.
 
 ## Où en est Archipel (novembre 2026)

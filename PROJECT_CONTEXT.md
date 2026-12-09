@@ -1,0 +1,691 @@
+# PROJECT_CONTEXT — Archipel 2
+
+Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude ou un autre assistant).
+**État au 9 décembre 2026** : branche `v2` au commit `1d78678` (livraison 5), plus le commit qui ajoute ce fichier.
+
+Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
+pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
+À lire en entier avant de modifier quoi que ce soit. À mettre à jour à chaque livraison (sections 2, 7, 8, 9).
+
+Étiquettes :
+
+- sans étiquette : **vérifié** dans le code ou par un test, à la date ci-dessus ;
+- **[décision]** : choisi par le propriétaire du projet (le parent). Ne pas remettre en cause sans son accord ;
+- **[hypothèse]** : supposé, jamais vérifié. Ne jamais le présenter comme un fait ; le vérifier avant d'agir dessus ;
+- **[proposition]** : suggéré, pas encore décidé ;
+- **[constaté]** : dit ou observé par le propriétaire, hors du code (rien dans le dépôt ne permet de le vérifier) ;
+- **[non vérifié sur iPad]** : vérifié dans Chrome seulement. Tous les tests tournent dans Chrome, aucun sur un iPad.
+
+---
+
+## 0. Règles qui ne se discutent pas
+
+Telles que le propriétaire les a écrites dans les échanges de travail [décision] (la feuille de route reprend la première) :
+
+1. « Aucune donnée de l'enfant envoyée ; aucune dépendance ajoutée à l'exécution ; l'appli doit rester utilisable hors ligne. »
+2. « Le prénom de l'enfant ne va jamais dans le pack de voix public : il est seulement affiché. »
+3. « Ne pas casser le studio voix (enregistrements du parent) ni les histoires sur mesure. »
+4. « Commits en français. Lancer bun run build, puis committer dist/ avec le code. Envoyer avec git -c push.negotiate=true push origin <branche>. »
+
+Règles qui en découlent, appliquées depuis le début [décision] :
+
+- **Le dépôt est public.** Le vrai prénom de l'enfant n'apparaît jamais sur GitHub : ni dans le code, ni dans les tests,
+  les captures, les commits ou les documents. Les tests utilisent des prénoms inventés : « Lou », « Élio », « Nina »,
+  « Léa », « Sam », « Essai ». Rien de personnel non plus : pas de photo, pas de vraie sauvegarde, pas de clé API.
+- La v2 n'écrit jamais dans le stockage de la v1 (clés `archipel.…`, caches `archipel-…`). Elle lit `archipel.v1`
+  seulement pour reprendre les progrès de la v1. Ses propres noms sont tous dans `src/identite.ts` et `src/sw.js`.
+- La v1 reste en ligne à son adresse, figée (branche `v1`, étiquette `v1.0`) : les icônes de l'iPad et les service
+  workers dépendent de cette adresse.
+- Design de tout ce que voit l'enfant : jamais de rouge pour une erreur ; contraste d'au moins 4,5:1 ; cibles de
+  l'enfant d'au moins 78 px dans les deux sens, en paysage comme en portrait ; animations de 200 à 400 ms ; rien ne
+  clignote ; le réglage « Réduire les animations » de l'iPad est respecté ; un seul hôte à l'écran (`data-sans-hote`).
+- Les décisions appartiennent au propriétaire : avant un travail coûteux et ambigu, on lui pose la question.
+
+---
+
+## Carte des documents
+
+| Document | Contenu | Quand le lire |
+| --- | --- | --- |
+| `PROJECT_CONTEXT.md` (ce fichier) | règles, état, décisions, méthode, pièges, reprise | toujours, en premier |
+| `README.md` | le comportement détaillé des écrans et des activités, par étape : « Livraison 1 » à « Livraison 3 », « Livraison 2 bis » et les deux « Retours de test » racontent la **v1** ; « Refonte v2 », « Validation finale (livraison 5) » et « Retours de l'essai, lot F » la v2. Puis commandes de développement, pipelines voix et illustrations, organisation du code, publication, iPad, licences | avant de toucher à un écran ou à une activité : lire ce qui le concerne |
+| Messages des commits des lots A à E (`git log -1 --format=%B ‹commit›`, commits en 2.4) | ce que ces lots ont changé (voix, grand tri, flotte, marché, goûter, déchets, théâtre, volcan, goutte) : **le README ne le décrit pas**, sa section d'une activité peut donc être dépassée | avant de toucher à l'une de ces activités |
+| En-têtes des parcours `tests/e2e/*.py`, tests `tests/*.test.ts` | le comportement attendu, écrit en clair en tête de chaque fichier (les tests des lots : `retours-essai*.test.ts`, `lis-f`, `theatre-anime`, `scenes-vivantes`…) | pour savoir ce qui est garanti |
+| `docs/design/feuille-de-route-refonte.md` | les livraisons 0 à 5 de la refonte, les décisions prises, les risques et leurs parades | avant une nouvelle livraison |
+| `docs/design/systeme-de-design.md` | jetons, composants, îles extensibles, images, accessibilité, marionnettes et scènes des lots D à E | avant de toucher à l'interface |
+| `docs/design/identite-visuelle.md` | la direction artistique « album illustré » (lumière, matière, couleurs, mouvement, décor vivant) | avant de dessiner quoi que ce soit |
+| `docs/design/guide-personnages.md` | Plume et les hôtes : signes, expressions, portraits | avant de toucher à un personnage |
+| `docs/design/audit-visuel.md` | état des lieux de la v1, captures avant et après, revue d'accessibilité de la livraison 5 | pour comparer un écran |
+| `docs/reprise-voix.md` | la voix naturelle : procédure pour ajouter ou changer des phrases, pièges | avant de changer une phrase de Plume |
+| `scripts/illustration/LISEZMOI.md` | l'atelier d'illustration : modules, prérequis, versions qui donnent les mêmes images | avant de créer ou changer une image |
+| `voix/prononciation.json` | les écritures que lit la voix à la place du texte (« pot deu ya-ourte ») | quand un mot est mal prononcé |
+| `.github/workflows/verifier.yml` (v2), `publier.yml` (main) | la vérification et la publication | avant de toucher à la CI |
+
+Il n'existe pas de document séparé pour les tests : les noms des fichiers de `tests/` disent ce qu'ils vérifient, et
+le README (section « Développement ») donne une ligne pour chaque parcours de bout en bout.
+
+Attention aux noms : « Livraison 1 » à « Livraison 3 » désignent dans le README les livraisons de la v1, et dans la
+feuille de route comme dans ce fichier les livraisons de la refonte (v2).
+
+Documents hors du dépôt, dans le compte claude.ai du propriétaire (privés : une session Claude sur ce compte peut les
+lire ; un autre assistant ne le peut pas, il faut les exporter) :
+
+- « Archipel sur l'iPad — mode d'emploi » (installation, reprise des progrès de la v1, Accès guidé, sauvegarde,
+  liste d'essai avec l'enfant) : https://claude.ai/artifact/SH4i56acbb6aTzi4ZGD7KY
+- Plan de refonte, avec la section « Tes décisions » et les réponses du propriétaire : https://claude.ai/artifact/252A4r7Gdzv7b8MhCFVPdx
+- Comptes rendus visuels : validation finale https://claude.ai/artifact/DNgfdBX1V4rGDPuFMePeBo ;
+  lot F2 https://claude.ai/artifact/FUqR7sq8oZK4MeFsdM1zDn ; lot F1 https://claude.ai/artifact/UBiT2Aoo8ErabTvfiXaqGG ;
+  lots D bis et E https://claude.ai/artifact/Az6ZTgtqEBNwCt5DHNLDhU ; lot D https://claude.ai/artifact/FTtDUp54PsaTbMWAwy5Fye ;
+  lot C https://claude.ai/artifact/ByY8Qii4fGkpzV8QVwk7wW ; lot B https://claude.ai/artifact/7YESHc1bZkaEkEpiBRYiSp ;
+  avant et après https://claude.ai/artifact/EwmAepM14CzkYhFLMb5yNo (pas de compte rendu séparé pour le lot A).
+- Pistes visuelles (refusées, voir décision D10) : https://claude.ai/artifact/3V5f7cQLrUGfeCP24aDLVz
+- Plus anciens : audit, direction artistique et plan https://claude.ai/artifact/N5Ba46szoFUFb6ppnZeCTc ;
+  proposition pédagogique, fonctionnelle et technique de la v1 https://claude.ai/artifact/NYcYvVKrqKCwHuHA1SwRyq ;
+  maquettes de la v1 https://claude.ai/artifact/8zm7sZEGYDCJ8c2UHen2nE ; page de la v1 https://claude.ai/artifact/FStnB71BiHethWgm5QDVaP
+
+---
+
+## 1. Présentation et vision
+
+**Archipel 2** est une application éducative adaptative, en français, pour un enfant de 4-5 ans qui apprend à lire.
+C'est une appli web installée sur l'écran d'accueil d'un iPad (iPad Pro 11), qui marche entièrement hors ligne.
+L'enfant explore un archipel de sept îles avec **Plume**, un colibri voyageur ; chaque île a son hôte et ses activités :
+nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volcan, déchets), dessin, émotions.
+
+- **Pour qui** : l'enfant joue ; le parent règle tout dans un espace protégé par un code à 4 chiffres.
+- **Principes** [décision] : pas de publicité, pas d'achat, pas de compte, pas d'inconnus, pas d'accès libre à Internet ;
+  les progrès restent sur l'appareil ; des séances courtes (12 minutes par défaut) qui finissent par un défi à faire
+  hors écran ; une difficulté qui s'ajuste à chaque réponse.
+- **Modèle économique** : projet familial, gratuit, rien à vendre. Seul coût possible : la clé API Claude du parent, pour
+  les histoires sur mesure (facultatives). L'hébergement (GitHub Pages, dépôt public) est gratuit.
+- **Ambition** [constaté] : une qualité de niveau professionnel, et un outil qui accompagne l'enfant pendant plusieurs
+  années.
+- **Où en est-on** : la refonte (v2) est terminée et validée dans Chrome ; depuis la livraison 5, Archipel 2 est l'appli
+  de tous les jours. La v1 reste en ligne, figée. Prochaine étape : l'essai complet avec l'enfant sur l'iPad (section 8.1),
+  puis des versions nouvelles à partir de ses retours.
+
+---
+
+## 2. État actuel
+
+### 2.1 Versions publiées
+
+| Appli | Adresse | Branche, commit |
+| --- | --- | --- |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2`, `1d78678` (9 déc. 2026) |
+| Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
+| Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
+
+La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre le système de design en taille réelle.
+
+### 2.2 Ce que l'appli contient
+
+Îles, hôtes et activités (`src/iles.ts`, `src/activities/index.ts`) ; entre parenthèses, le nombre de niveaux :
+
+| Île | Hôte | Lieux |
+| --- | --- | --- |
+| Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4) |
+| Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), Mes histoires (histoires sur mesure) |
+| Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
+| Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
+| Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
+| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3), le miroir de Kiki |
+| Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), le coin calme |
+
+Écrans de l'enfant : bienvenue (premier lancement, pour le parent), accueil sur la plage avec le compagnon de voyage
+de l'enfant, le grand départ (première aventure qui règle les niveaux de départ), la carte (le soleil mesure la
+séance ; au plus deux missions proposées, sur deux îles différentes), l'écran de chaque île, le cadre d'activité habité par
+l'hôte, les fêtes de réussite, le carnet (gommettes, dessins, passeport), la fin de séance (coucher de soleil et défi
+hors écran), le coin calme, le repos d'une heure après une séance complète.
+
+Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
+
+Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,6 Mo) ;
+1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
+
+Qualité au 9 décembre 2026 (tout repassé ce jour-là) : 313 tests unitaires (35 fichiers) ; 21 parcours de bout en bout
+dans Chrome ; l'accessibilité (86 écrans au crible d'axe-core : le test échoue dès un défaut grave ou critique ; le
+rapport complet de la livraison 5 n'en comptait aucun, de toute gravité) ; les performances (60 images par seconde
+partout, dans Chrome sans carte graphique) ; couverture de la voix 100 % (16 360 phrases sur 16 360, inventaire tiré
+avec la graine 42) ; CI « Vérifier » et « Publier Archipel » au vert pour `1d78678`.
+
+### 2.3 Envisagé, pas fait
+
+- L'essai complet avec l'enfant sur l'iPad (section 8.1).
+- Un récapitulatif en images à la fin de la séance (noté dans `audit-visuel.md`, jamais priorisé).
+- Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
+- La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
+
+Aucune nouvelle fonctionnalité n'est décidée après la livraison 5.
+
+### 2.4 Historique des livraisons
+
+| Date | Livraison | En une ligne | Commits (v2 sauf mention) |
+| --- | --- | --- | --- |
+| jusqu'au 17 nov. 2026 | v1 | moteur adaptatif, sept îles, voix naturelle, espace parent, studio voix, histoires | étiquette `v1.0` = `8694fea` |
+| 18 nov. | v1, correctif | le service worker de la v1 laisse passer `/v2/` ; sa CI devient « Vérifier » | `35873fe` (branche `v1`) |
+| 18 nov. | Livraison 0 : cohabitation | Archipel 2 a son nom, son icône, son stockage ; `main` publie les deux | `7a42b06` ; `054a4fb` (`main`) |
+| 18 nov. | Livraison 1 : fondations | polices embarquées, système de design, atelier d'illustration, personnages, île des Nombres, imagier, vitrine, cinq documents de conception | `3b553eb` à `b307b54` |
+| 19 nov. | Livraison 2 : pilote | accueil sur la plage, carte, île des Nombres, cadre d'activité habité, nénuphars, fêtes | `212983e`, `ca23dd5`, `db7e2b5` |
+| 19-20 nov. | Livraison 3 : généralisation | les sept îles dessinées, l'imagier à la place des emoji, visages, carnet, fin de séance, coin calme, espace parent | `e5a5f97` à `f45bc8c` |
+| 20-24 nov. | Livraison 4 : animations | vol de Plume, jeux dessinés, décor vivant avec garde-fous | `52af971` à `b20a1a5` |
+| 24-25 nov. | Livraison 4 bis | derniers dessins peints, derniers mots de l'imagier | `af697e5`, `87a291d` |
+| 26 nov. | Lot A (retours de l'essai) | voix (consonnes finales, syllabes seules), points de progression, exercices vus gardés d'une séance à l'autre, poubelle, arrivée sur l'île | `63a1a54`, `7fb7938`, `7ac21db` |
+| 1er déc. | Lot B | grand tri de 26 à 60 déchets, flotte ou coule de 21 à 37 objets, marché et goûter variés, vrais métiers, la décharge | `acac1ee` |
+| 1er déc. | Lot C | théâtre de Pico : figurines en pied, sept personnages, six émotions | `c93d3b6` |
+| 2 déc. | Lot D | volcan en coupe vivante que l'enfant manipule, marionnettes peintes, théâtre sans signes | `ad8afc8` |
+| 2 déc. | Lots D bis et E | une scène au début et à la fin de chaque partie (volcan, goutte, déchets) | `e1756eb` |
+| 8 déc. | Lot F, 1re partie | Lis et trouve de 29 à 97 mots, volcan enrichi, « Répondre après la question », voix | `2813ff0` |
+| 8 déc. | Lot F, 2e partie | le théâtre de Pico animé | `f58acca` |
+| 9 déc. | Livraison 5 : validation finale | données, hors-ligne et mises à jour, espace parent et confidentialité, accessibilité, performances, captures finales | `1d78678` |
+| 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | commit suivant |
+
+Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
+corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
+
+---
+
+## 3. Architecture et environnement
+
+### 3.1 Technique
+
+- **TypeScript**, sans framework, **sans aucune dépendance d'exécution** [décision]. Dépendances de développement
+  seulement : `@happy-dom/global-registrator` (DOM simulé des tests) et `axe-core` (tests d'accessibilité).
+- **Bun 1.4.4** construit (`scripts/build.ts`) et lance les tests unitaires ; **TypeScript 7.0.2** vérifie les types.
+- **Construction** : `src/main.ts` → un seul fichier `dist/index.html` (IIFE minifié, environ 1 Mo), plus `dist/sw.js`,
+  le manifeste, les icônes, et les dossiers copiés de `public/` : `voix/` (pack de voix), `illustrations/`, `imagier/`,
+  `polices/`. Les noms des fichiers de voix et les adresses des images et polices portent une empreinte de leur contenu.
+- **`dist/` est committé** avec le code [décision] ; la CI vérifie qu'il est identique à ce que produit la construction.
+- **Service worker** (`src/sw.js`) : la page de l'appli est servie « réseau d'abord » (copie gardée si le réseau échoue) ;
+  voix, images et polices « copie gardée d'abord », dans trois caches fixes (`archipel2-voix`, `archipel2-images`,
+  `archipel2-polices`). À l'installation, il met en cache l'appli, les polices latines, la voix et les images (si la voix ou
+  les images échouent, elles se gardent au fil de l'usage ; les autres polices, au premier usage) ; à l'activation, il
+  efface les caches `archipel2-` d'une autre version et les fichiers que la nouvelle version n'utilise plus. La version
+  du cache (`archipel2-‹empreinte›`) vient de l'empreinte de `index.html`.
+- **Réseau** : la seule sortie est la demande d'une histoire sur mesure, vers `https://api.anthropic.com/v1/messages`
+  (modèle `claude-sonnet-5-5`, `max_tokens` 1200), avec la clé du parent dans l'en-tête, sans prénom ni âge.
+  `tests/e2e/parent.py` vérifie qu'aucune autre adresse n'est appelée.
+
+### 3.2 Organisation du code
+
+Le tableau complet est dans le README (« Organisation du code »). Repères :
+
+| Où | Quoi |
+| --- | --- |
+| `src/main.ts`, `src/app.ts`, `src/nav.ts` | démarrage, état de l'appli, navigation, séance, garde des doubles appuis |
+| `src/core.ts` | moteur pédagogique pur (sans DOM, testé) : compétences, modèle de l'enfant, escalier, missions |
+| `src/host.ts` | l'hôte commun des activités : consignes, indices, preuves, escalier, scènes de début et de fin, fêtes |
+| `src/activities/*.ts` | une activité par fichier, toutes sur le contrat `ActivityModule` ; `*_art.ts` et `*_scene.ts` pour les dessins et les scènes |
+| `src/screens/*.ts` | écrans de l'enfant et espace parent (`parent.ts`) ; styles dans `styles.ts` à `styles4.ts` |
+| `src/services.ts` | stockage, modèle de données, voix (pack naturel et voix de l'appareil), sons |
+| `src/voix.ts` | partie texte de la voix (sans DOM) : mots, prénoms retirés, plan de lecture en clips |
+| `src/identite.ts` | toutes les clés de stockage et noms de caches de la v2 |
+| `src/design/` | jetons (`jetons.ts`), composants, dessins, marionnettes |
+| `src/iles.ts`, `src/fete.ts`, `src/stories.ts`, `src/vitrine.ts` | îles extensibles, fêtes, histoires sur mesure, vitrine |
+| `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
+| `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
+| `scripts/illustration/` | atelier d'illustration (Python) |
+| `tests/*.test.ts`, `tests/e2e/*.py` | tests unitaires (Bun) et parcours de bout en bout (Playwright + Chrome) |
+
+Pour ajouter une activité : README, fin de la section « Organisation du code ».
+Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
+(`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, scènes et
+fêtes activées, réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
+Ils font partie du contrat : ne pas les retirer.
+
+### 3.3 Branches, CI et publication
+
+- `v1` : figée. `v2` : tout le travail se fait ici. `main` : publication seulement (workflow, `scripts/assembler.sh`,
+  `tests/cohabitation.py`) [décision].
+- Chaque envoi sur `v1` ou `v2` lance « Vérifier » (`.github/workflows/verifier.yml`) : `bun install --frozen-lockfile`,
+  `bun test`, `npx -p typescript@7.0.2 tsc --noEmit -p .`, `bun run build`, puis `git diff --exit-code -- dist`.
+- Quand « Vérifier » réussit, « Publier Archipel » (sur `main`) reconstruit les deux branches, vérifie leur `dist/`,
+  assemble le site (v1 à la racine, v2 dans `v2/`) et le publie sur GitHub Pages. GitHub garde l'ancienne version tant
+  que la nouvelle n'a pas réussi.
+
+### 3.4 Données sur l'appareil
+
+Clés (`src/identite.ts`) : `archipel2.donnees` (tout le modèle), `archipel2.voix` (enregistrements du studio voix),
+`archipel2.cleapi` (clé API du parent), `archipel2.dessins.‹profil›` (dessins), `archipel2.copie` (date de la dernière
+sauvegarde copiée). `archipel.v1` : lecture seule.
+
+Modèle (`src/services.ts`) : `AppData { version: 1, pin, settings, profiles, activeId }`. Réglages : durée de séance
+(12 min), mode accompagné (astuces pour l'adulte), voix (`naturelle` ou `appareil`), débit (0,9), séances par semaine (3),
+couleurs des poubelles du grand tri. Profil : prénom, âge en mois, couleur, sons connus (`knownK`), compétences,
+escaliers, statistiques des drapeaux, journal des réponses, gommettes, séances, objectifs, fin du repos, grand départ
+fait, compagnon (`avatar`), histoires, drapeau de son île, exercices et objets déjà vus (`vus`), îles présentées le jour
+même, « Répondre après la question » (`attendreConsigne`).
+`normalize()` répare une sauvegarde abîmée (garde ce qui a la bonne forme) ; `tests/validation-finale.test.ts` le vérifie.
+
+Sauvegarde (espace parent › Données) : le texte JSON de `archipel2.donnees`, à copier (dans Notes, par exemple) et à
+recoller pour restaurer. Elle contient le code parent ; jamais la clé API, les dessins ni le studio voix. Au premier
+lancement, « J'ai une sauvegarde » restaure directement. Avant de remplacer, l'appli compare les dates de dernière
+séance et met en garde si l'appareil est plus récent. « Tout effacer » efface toutes les clés `archipel2.`, jamais la v1.
+
+### 3.5 Environnement de développement
+
+Versions utilisées : Bun 1.4.4 (comme la CI), TypeScript 7.0.2, Python 3 avec Playwright 1.63 et Chrome for Testing 153 ;
+pour la voix, sherpa-onnx 1.13.8 et ffmpeg ; pour les illustrations, numpy 2.5.3, OpenCV 5.0.0 et Pillow 12.3.0 (avec
+ces versions, les mêmes images octet pour octet : `scripts/illustration/LISEZMOI.md`).
+
+Installer, dans un environnement neuf :
+
+- Bun 1.4.4, puis `bun install --frozen-lockfile` ; TypeScript par `npx -p typescript@7.0.2` (ou installé globalement).
+- Parcours de bout en bout : `pip install playwright` et un Chrome récent. Les parcours ouvrent `/usr/bin/google-chrome`,
+  ou le Chrome que donne la variable `CHROME`.
+- Voix : `pip install "sherpa-onnx==1.13.8" numpy soundfile espeakng-loader phonemizer-fork`, ffmpeg, et les deux modèles
+  nommés en tête de `scripts/voix/generer.py` (versions publiées de sherpa-onnx sur GitHub). Modèles et cache des clips
+  sont cherchés dans `/home/claude/voix/` (variables `VOIX_MODELES` et `VOIX_CACHE` pour un autre endroit) ;
+  `finales.py` reprend les mêmes réglages.
+- Illustrations : `pip install "numpy==2.5.3" "opencv-python-headless==5.0.0.*" "pillow==12.3.0" playwright`, et Chrome.
+
+Dans l'environnement cloud de Claude (constaté pendant le projet) : le site publié n'est pas joignable (le proxy le
+refuse), on vérifie donc la publication par les journaux de la CI ; `gh` en GraphQL est bloqué, mais `gh api` (REST),
+`gh run list` et `gh run view` marchent ; Hugging Face est bloqué (d'où les modèles pris sur GitHub).
+
+---
+
+## 4. Historique des décisions
+
+Statut : **figée** = ne pas remettre en cause sans l'accord du propriétaire ; **active** = en vigueur, discutable s'il
+y a une bonne raison ; **proposée** = pas encore tranchée.
+
+| N° | Décision | Alternatives écartées | Pourquoi | Conséquences | Statut |
+| --- | --- | --- | --- | --- | --- |
+| D1 | Appli web installable, un seul fichier, hors ligne, sur iPad | non documentées ici (voir la proposition de la v1) | [hypothèse sur le pourquoi : ni magasin d'applis ni compte, distribution gratuite] | service worker, tout est embarqué | figée |
+| D2 | Aucune dépendance d'exécution, pas de framework | bibliothèques d'interface | règle 1 du propriétaire | tout est écrit à la main (`src/ui.ts`) | figée |
+| D3 | Données seulement sur l'appareil ; sauvegarde par texte à copier | compte, synchronisation en ligne | aucune donnée de l'enfant envoyée | sauvegarde manuelle ; sur l'iPad, chaque icône a son stockage [hypothèse, section 8.2] | figée |
+| D4 | Voix naturelle enregistrée à l'avance (Supertonic 3, style F1, vitesse 0,9), voix de l'appareil en secours | Kokoro v1.0, Piper (« siwis », « upmc ») : moins nets en français ; voix de l'iPad seule | le propriétaire a choisi cette voix parmi trois essais [constaté] ; hors ligne | pack de 52,6 Mo ; chaque phrase nouvelle demande de refaire le pack | figée |
+| D5 | Le prénom n'est jamais dit par la voix naturelle, seulement affiché ; pour l'entendre, le parent l'enregistre dans le studio voix | enregistrer le prénom dans le pack | règle 2 : le pack est public | `elideName()` retire tous les prénoms des profils de ce que dit la voix | figée |
+| D6 | Histoires sur mesure par l'API Claude, avec la clé du parent, sans prénom ni âge | — | choix du propriétaire [constaté] ; seule exception réseau | clé gardée sur l'appareil ; les histoires sont lues par la voix de l'appareil | figée |
+| D7 | Refaire l'appli à côté de la v1 (même site, stockage séparé) | remplacer la v1 sur place | le propriétaire veut garder les deux applis utilisables [constaté] ; ne perdre ni progrès ni icône, pouvoir revenir | préfixes `archipel2`, branche `main` de publication, test de cohabitation | figée |
+| D8 | Point de départ : étiquette `v1.0` sur `8694fea` | — | revenir en arrière à tout moment | `v1.0` posée sur GitHub | figée |
+| D9 | `main` publie ; `dist/` committé et vérifié par la CI | publier depuis `v2` | GitHub Pages ne publie que depuis la branche principale, d'où part aussi le workflow lancé par un autre | toujours construire avant de committer | figée |
+| D10 | Finition « album illustré », par un atelier d'illustration au rendu déterministe | les premières pistes visuelles, géométriques, refusées par le propriétaire ; emoji du système (v1) | le propriétaire veut une qualité proche de Khan Academy Kids et de Montessori Preschool, avec des illustrations stables et cohérentes [constaté ; plan de refonte, et références dans `identite-visuelle.md`] | toutes les images sortent de `scripts/illustration/` | figée |
+| D11 | Imagier sur une base libre, Fluent Emoji (licence MIT), restylée par l'atelier | — | des images stables, faites avec les meilleurs moyens disponibles [constaté ; plan de refonte] | licence jointe dans `public/imagier/` | figée |
+| D12 | Fêtes : les scènes gardées et redessinées, l'hôte qui réagit, un message d'une seule couleur, une grande scène finale | le message multicolore de la v1 | choix du propriétaire dans le plan de refonte [constaté] | `src/fete.ts` | figée |
+| D13 | iPad de référence : iPad Pro 11 (1194 × 834 en paysage ; 1210 × 834 pour les modèles M4, vérifié aussi) | — | l'appareil de l'enfant | dessins faits pour ce format ; portrait aussi vérifié | figée |
+| D14 | Îles extensibles : un décor de base, six emplacements, un lieu par activité, des quartiers au-delà | — | pouvoir ajouter des activités | voir `systeme-de-design.md` | active |
+| D15 | Décor vivant avec garde-fous ; le guide est l'élément le plus calme de l'écran | — | le propriétaire veut un monde vivant (vagues, fumée, oiseaux…) et trouvait distrayant le battement d'ailes rapide de Plume [constaté] | rien ne bouge pendant que Plume parle ; « Réduire les animations » fige tout | active |
+| D16 | Séances courtes (12 min), soleil qui avance, défi hors écran, une heure de repos après une séance complète (code parent pour relancer) | — | [hypothèse sur le pourquoi : limiter le temps d'écran] | `app.ts`, `child.ts` | active |
+| D17 | Animations par marionnettes peintes jouées dans l'appli (lot D), pas de fichiers vidéo | vidéos | [hypothèse sur le pourquoi : même finition, hors ligne, léger, réagit au doigt] | `src/design/marionnette.ts` | active |
+| D18 | « Répondre après la question » : réglage par enfant, désactivé par défaut (lot F) | toujours actif | demande du propriétaire après un essai [constaté] | réponses pâles et sans effet pendant la question | active |
+| D19 | Exceptions voulues aux règles de design : zoom à deux doigts bloqué (`user-scalable=no` ; le Zoom de l'iPad marche) ; un mot court d'une histoire garde sa largeur (moins de 78 px de large, 85 px de haut) | — | un enfant qui zoome par accident ne sait pas revenir ; espacement régulier pour un lecteur débutant | documentées dans le README (« Validation finale ») | active |
+| D20 | v1 après la livraison 5 : reste en ligne, figée ; sur l'iPad, reprendre les progrès dans Archipel 2, garder une copie de la sauvegarde, ressaisir la clé des histoires, réenregistrer le studio voix, puis retirer l'icône de la v1 après quelques semaines | — | — | rien à coder | **proposée** |
+
+---
+
+## 5. Règles métier
+
+Moteur pédagogique (`src/core.ts`, testé par `tests/core.test.ts`) :
+
+- Chaque compétence a un niveau estimé `theta` (borné de -4 à 5), mis à jour à chaque réponse comme un classement Elo :
+  pas `k = max(0,25 ; 0,9 / (1 + 0,12 n))` ; une réussite compte moins quand elle a demandé de l'aide (`HINT_WEIGHT` =
+  1 ; 0,7 ; 0,5 ; 0,3 ; 0,15 selon le nombre d'indices), une erreur compte toujours en entier.
+- Maîtrise : nouveau, découverte, en cours (probabilité ≥ 0,5), acquise (≥ 0,85 et au moins 5 réponses), consolidée
+  (acquise, sous au moins deux formes d'exercice, avec une réussite différée).
+- Révisions espacées : 1, 3, 7, 14, 30 jours (`INTERVALS`).
+- Escalier de chaque activité : deux réussites sans aide → niveau au-dessus ; deux erreurs du premier coup → niveau en
+  dessous.
+- Missions (`suggestMissions`) : révisions dues, compétences à la frontière (probabilité entre 0,3 et 0,85), équilibre
+  des domaines, objectifs du parent, un peu de hasard ; la carte en propose au plus deux, sur deux îles différentes.
+
+Séance :
+
+- 12 minutes par défaut (réglable) ; le soleil glisse sur son arc ; à la fin, coucher de soleil et défi hors écran.
+- Après une séance complète, l'enfant se repose une heure ; le code parent permet d'en relancer une.
+- Pas deux fois le même exercice dans une séance, et les exercices et objets déjà vus reviennent le moins souvent
+  possible d'une séance à l'autre (gardés dans le profil).
+- Un double appui est ignoré (garde de 400 ms, y compris pour un appui traité en retard).
+
+Voix et lecture :
+
+- Plume lit la consigne puis, quand c'est utile, les réponses proposées (pas quand lire est l'exercice, ni quand nommer
+  donnerait la réponse). L'oreille redit la consigne. Un geste de l'enfant arrête la lecture.
+- Avec « Répondre après la question », les réponses ne réagissent qu'une fois la question finie.
+- La voix naturelle ne dit jamais un prénom ; s'il manque un clip, la phrase passe par la voix de l'appareil.
+
+Espace parent :
+
+- Code à 4 chiffres ; plusieurs enfants possibles, chacun son profil.
+- Grand tri : le parent choisit les couleurs de poubelles de sa commune (papiers jaune ou bleu, déchets de cuisine
+  marron ou compost, couleurs nationales ou de Paris).
+- Histoires sur mesure : thème libre (« sans prénom »), héros choisi, longueur ; le texte demandé tient compte des sons
+  connus de l'enfant.
+
+Le détail de chaque activité (niveaux, questions, aides) est dans la section du README qui la concerne.
+
+---
+
+## 6. Design et UX
+
+Les règles du design sont en section 0 ; le reste est dans `docs/design/` (carte des documents). Repères :
+
+- Jetons dans `src/design/jetons.ts` : couleurs des îles (clair, vif, foncé, ombre), neutres (crème `#FFF7EA`, encre
+  `#273043`), retours sans rouge, unité `--u` (paysage `min(100vw/1180, 100vh/820)`, portrait
+  `min(100vw/860, 100vh/1180)`), polices (Baloo 2 pour les titres, Andika pour lire, Inter pour l'adulte),
+  durées (appui 120, court 200, moyen 300, long 400 ms), cibles (`--cible-min` ≈ 85 px en paysage, 82 en portrait).
+- Paysage et portrait sont tous deux pris en charge et testés.
+- Un écran nouveau ou modifié passe `tests/e2e/accessibilite.py` (axe-core WCAG 2.1 A et AA, cibles mesurées au doigt :
+  le point touché à 39 px du centre tombe encore sur la cible ; aucune cible recouverte).
+- Toute image nouvelle sort de l'atelier d'illustration, dans la finition album ; les accessoires viennent de l'imagier.
+- Le propriétaire juge sur captures : chaque livraison montre les écrans changés, avant et après, en paysage et en portrait.
+
+---
+
+## 7. État du code, modifications récentes, dette technique
+
+Modifications récentes : livraison 5 (`1d78678`, détail dans le README, « Validation finale »), puis ce dossier de
+reprise : `PROJECT_CONTEXT.md`, `scripts/e2e.sh` (lance les parcours l'un après l'autre et résume), section
+« Publication » du README remise à jour, parcours `ecoute` et `scenes` ajoutés à sa liste, note en tête de
+`docs/reprise-voix.md`, ligne `theatre_scene.py` ajoutée à `scripts/illustration/LISEZMOI.md`, variable `CHROME`
+respectée par tous les parcours.
+
+Dette connue (rien de bloquant) :
+
+- Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
+  partout avant de changer un style.
+- `docs/reprise-voix.md` a été écrit pour la v1 (noms de clés et de branche d'alors) ; une note en tête le dit.
+- Un seul fichier HTML d'environ 1 Mo : rien ne se charge à la demande.
+- L'inventaire de la voix joue les activités dans un DOM simulé : au-delà d'environ 80 exercices par niveau
+  (`ITEMS`), la mémoire ne suffit plus.
+- Les parcours `seance`, `vivant` et `appuis` dépendent du temps : ils peuvent échouer sous forte charge (section 8.5).
+- Les captures des parcours (`tests/e2e/shots*/`) sont ignorées par git ; les captures gardées sont dans
+  `docs/design/captures/`.
+
+---
+
+## 8. Problèmes en cours
+
+### 8.1 L'essai avec l'enfant sur l'iPad n'a pas encore eu lieu
+
+- Constaté : la livraison 5 est validée dans Chrome. Des essais sur l'iPad ont donné les lots A à F [constaté] ; l'essai
+  complet de la livraison 5 (paysage et portrait), avec l'enfant, en suivant la liste du mode d'emploi, n'a pas eu lieu
+  à la date de ce document.
+- Attendu : le propriétaire fait l'essai et rapporte ce qui coince.
+- Prochaine action : lui demander ce qu'a donné l'essai ; trier ses retours en lots (section 10).
+
+### 8.2 Comportements jamais vérifiés sur un vrai iPad [non vérifié sur iPad]
+
+- Les zones de toucher élargies par un `::after` invisible (pastilles de couleur, symboles) dans Safari.
+- Les 60 images par seconde et l'ouverture du rideau du théâtre (mesurées dans Chrome sans carte graphique).
+- Les temps de démarrage (accueil 0,2 s, carte 1,3 s, mesurés dans Chrome sur l'ordinateur de test).
+- L'effet de `navigator.storage.persist()` dans Safari.
+- [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
+  Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
+  (`v2` et `main`) le présentent comme acquis.
+- Prochaine action : observer pendant l'essai ; si un problème apparaît, le reproduire dans Chrome par un test avant de
+  corriger.
+
+### 8.3 Mise à jour pendant une séance : la voix pourrait passer à celle de l'iPad [hypothèse]
+
+- Constaté dans le code : le nouveau service worker prend la main tout de suite (`skipWaiting`, `clients.claim`) et
+  efface les fichiers de voix et d'images que la nouvelle version n'utilise plus.
+- Hypothèse (relecture de la livraison 5) : si une version change le pack de voix pendant qu'une séance est ouverte, la
+  page encore ouverte peut demander un paquet effacé, qui n'est plus servi : Plume parlerait avec la voix de l'iPad
+  jusqu'au prochain lancement. Sans effet quand le pack ne change pas (mêmes noms de fichiers).
+- Jamais reproduit. Piste [proposition] : garder les anciens fichiers jusqu'au prochain démarrage. À vérifier d'abord
+  avec `tests/e2e/miseajour.py`.
+
+### 8.4 Démarrage peut-être lent sur un Wi-Fi faible [hypothèse]
+
+- Constaté dans le code : la page est demandée au réseau sans délai maximum ; la copie gardée ne sert que si le réseau
+  échoue.
+- Hypothèse : réseau présent mais très lent → l'ouverture attend le réseau.
+- Piste [proposition] : un délai (quelques secondes) puis la copie gardée.
+
+### 8.5 Parcours de test instables sous charge
+
+- Constaté : pendant la livraison 5, `appuis` a échoué dans une série de trois Chrome en parallèle (un double appui en
+  portrait), et `seance` et `vivant` se sont montrés fragiles de la même façon ; cause supposée : un appui simulé qui
+  arrive en retard sous la charge [hypothèse]. Série du 9 décembre, l'un après l'autre : les 21 parcours passés,
+  ceux-là compris.
+- Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
+  de conclure à un bug.
+
+### 8.6 Limites connues, acceptées jusqu'ici
+
+- La sauvegarde contient le code parent en clair ; la clé API est gardée en clair sur l'appareil.
+- Les histoires sur mesure sont lues par la voix de l'appareil (leur texte n'existe pas à l'avance).
+
+---
+
+## 9. Feuille de route
+
+Rien n'est décidé au-delà de la livraison 5. Ordre proposé [proposition] :
+
+1. **Essai avec l'enfant** (8.1) et observation des points de 8.2. Dépend du propriétaire.
+2. **Corrections issues de l'essai**, par lots. Dépend de 1.
+3. **Décision sur la v1** (D20), et une étiquette pour la v2 (par exemple `v2.0` sur `1d78678`, pour pouvoir y
+   revenir ; seule `v1.0` existe). Dépend du propriétaire ; rien à coder.
+4. **Robustesse des mises à jour et du démarrage** (8.3, 8.4), seulement si observé ou si le propriétaire le veut.
+5. Récapitulatif en images de fin de séance, tambour des chants repeint (2.3), si le propriétaire les priorise.
+6. Dette technique (section 7), au passage, quand on touche la zone concernée.
+
+---
+
+## 10. Méthode de travail et collaboration
+
+### 10.1 Avec le propriétaire
+
+- [constaté] Il écrit en français, souvent depuis son téléphone : réponses courtes, tutoiement, sans jargon ; un
+  résultat qu'il peut juger (captures, ce qu'il doit tester sur l'iPad), pas un récit des étapes.
+- [constaté] Ses retours viennent des essais avec l'enfant sur l'iPad. Avant un travail long : reformuler, proposer un plan par lots avec les
+  questions qui lui reviennent (ses réponses deviennent des décisions), puis attendre sa réponse.
+- Ne jamais présenter une hypothèse comme un fait ; dire ce qui n'a pas pu être vérifié (en particulier sur l'iPad).
+
+### 10.2 Déroulé d'un lot
+
+1. Lire ce fichier, puis ce que le README et les commits des lots disent de ce qu'on change (carte des documents),
+   le code, et l'en-tête de ses tests.
+2. Pour un bug : le reproduire par un test qui échoue (unitaire ou parcours Playwright) avant de corriger.
+3. Coder sur `v2`, en gardant le contrat des activités et les repères des tests ; ajouter ou adapter les tests.
+4. Si une phrase de Plume change ou apparaît : refaire le pack de voix et vérifier la couverture à 100 % (10.4).
+5. Si une image change ou apparaît : la fabriquer avec l'atelier (10.5).
+6. Lancer toutes les vérifications (10.3), captures avant et après des écrans changés, paysage et portrait.
+7. Relecture indépendante : un relecteur qui n'a pas vu le travail (un agent neuf, ou à défaut une autre session) relit
+   le changement et les tests, cherche ce qui casse, vérifie les affirmations des documents ; corriger ses constats.
+8. Mettre à jour le README (une section par lot ou par retour d'essai), les documents de `docs/design/` concernés, et ce
+   fichier (sections 2, 7, 8, 9).
+9. `bun run build`, committer `dist/` avec le code (message en français, ce qui change et pourquoi), envoyer avec
+   `git -c push.negotiate=true push origin v2`.
+10. Vérifier la CI : `gh run list -R MusShadow/archipel -L 4` (« Vérifier » puis « Publier Archipel » réussis), et que le
+    journal de publication cite le nouveau commit (`gh run view <id> --log | grep <commit>`).
+11. Rendre compte au propriétaire : ce qui a changé, captures, ce qu'il faut tester sur l'iPad, ce qui n'a pas pu être
+    vérifié.
+
+### 10.3 Vérifier (à lancer avant chaque commit)
+
+Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude :
+
+| Commande | Ce qu'elle vérifie | Durée |
+| --- | --- | --- |
+| `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
+| `bun test` | 313 tests unitaires (moteur, contenus, voix, activités, données) | environ 1 min 30 |
+| `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
+| `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
+| `bash scripts/e2e.sh` | les 21 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 42 min (dont `vivant` 11 min et `jeux` 5 min) |
+| `bash scripts/e2e.sh accessibilite` | 86 écrans, axe-core, cibles au doigt | environ 6 min |
+| `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
+| `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
+| Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
+
+Les journaux des parcours vont dans `/tmp/archipel-e2e/` (variable `LOGS`).
+
+### 10.4 Changer ce que dit Plume
+
+Procédure complète : README, « Refaire le pack de voix », et `docs/reprise-voix.md`. L'essentiel :
+
+```sh
+bun scripts/voix/inventaire.ts       # tout ce que dit Plume → voix/inventaire.json
+bun scripts/voix/clips.ts            # clips à enregistrer → voix/clips.json
+python3 scripts/voix/generer.py      # ne fabrique que les clips nouveaux (reprend le pack publié) → public/voix/
+bun run build
+SEED=42 ITEMS=40 OUT=/tmp/inv42.json bun scripts/voix/inventaire.ts
+bun scripts/voix/couverture.ts /tmp/inv42.json   # doit donner 100 %
+python3 scripts/voix/finales.py      # consonnes finales prononcées par erreur
+```
+
+Puis committer `dist/`, `public/voix/` et `voix/` avec le code (`docs/reprise-voix.md`, étape 7).
+
+`tests/voix.test.ts` échoue si une consigne, un indice, une réussite ou une réponse lue n'a pas sa voix. Un mot mal
+prononcé se corrige dans `voix/prononciation.json`. Chaque clip est contrôlé par une reconnaissance vocale ; les clips
+douteux sont listés dans `voix/rapport.json` : les réécouter.
+
+### 10.5 Changer une image
+
+`python3 scripts/illustration/fabriquer.py` (personnages, îles, éléments) et `python3 scripts/illustration/imagier.py`
+(imagier). Prérequis, modules et règles de dessin : `scripts/illustration/LISEZMOI.md`. Les catalogues générés
+(`src/illustrations.ts`, `src/imagier.ts`) ne se modifient pas à la main.
+
+### 10.6 Pièges connus
+
+- Oublier `bun run build` avant de committer : la CI échoue (`dist/` pas à jour), rien n'est publié.
+- Lancer les parcours sans avoir construit : ils testent l'ancien `dist/`.
+- La voix naturelle ne marche pas en `file://` : les parcours de la voix passent par un serveur local.
+- Changer une phrase sans refaire la voix : test en échec, et sur l'iPad la phrase passe par la voix de l'appareil.
+- Écrire une clé `archipel.…` ou un cache `archipel-…` : c'est le stockage de la v1.
+- Mettre un vrai prénom, une vraie sauvegarde ou une clé dans un test ou une capture : le dépôt est public.
+- Lancer les performances en même temps qu'autre chose : les mesures ne valent plus rien.
+- Sur l'iPad, Safari traite le son des pages comme un son d'ambiance : voir le README, « Sur l'iPad », avant de toucher
+  à l'audio (`navigator.audioSession`, relance du son au toucher, lecteur de secours).
+
+### 10.7 Préparer une nouvelle version
+
+- Nommer [proposition] : les retours d'un essai continuent les lettres (lot G, H…) ; un chantier plus large devient
+  « livraison 6 » ; une étiquette `v2.x` sur chaque version publiée, si le propriétaire le veut (section 9).
+- Faire évoluer les données [proposition] : un champ nouveau est facultatif, avec sa valeur par défaut dans
+  `normalize()` (`src/services.ts`) ; ne jamais renommer ni retirer un champ sans reprendre les anciennes données ; ne
+  changer `version: 1` qu'avec une migration ; vérifier qu'une ancienne sauvegarde se restaure toujours
+  (`tests/validation-finale.test.ts`, `tests/e2e/donnees.py`), et les progrès de la v1 aussi (`readV1()`).
+- Captures avant et après (le `dist/` committé d'un ancien commit suffit, inutile de le reconstruire) :
+
+  ```sh
+  git worktree add /tmp/avant 1d78678
+  python3 tests/e2e/captures5.py /tmp/avant/dist/index.html /tmp/captures-avant   # seize écrans, paysage et portrait
+  python3 tests/e2e/captures5.py dist/index.html /tmp/captures-apres
+  git worktree remove /tmp/avant
+  ```
+
+- Un seul fichier de tests : `bun test tests/volcan.test.ts`. Trouver les tests d'une activité :
+  `grep -ln volcan tests/*.ts tests/e2e/*.py` (les fichiers sont nommés par activité ou par lot).
+- Ajouter une activité : README, fin de la section « Organisation du code ».
+
+---
+
+## 11. Ce qui manque ou reste incertain
+
+- Le résultat de l'essai avec l'enfant (8.1) : inconnu à ce jour.
+- Tout le comportement sur un vrai iPad listé en 8.2.
+- Les hypothèses 8.3 et 8.4 : jamais reproduites.
+- La décision sur la v1 (D20) : proposée, pas confirmée.
+- Les alternatives étudiées pour la v1 (D1) : dans la proposition de la v1 (document externe), pas dans le dépôt.
+- La raison exacte du choix des marionnettes plutôt que des vidéos (D17) : non écrite.
+- Aucun objectif pédagogique daté ni nouvelle activité n'est fixé après la livraison 5.
+
+---
+
+## 12. Reprendre le projet
+
+### 12.1 Quel assistant
+
+1. **Un assistant qui a accès au dépôt et à un terminal** (Claude avec le dépôt GitHub attaché, ou un autre agent de
+   code) : la bonne façon. Il lui faut le droit d'écrire sur `MusShadow/archipel` pour envoyer, et l'environnement de
+   la section 3.5 pour tester. Rien d'autre à fournir que le message ci-dessous (et les captures du bug).
+2. **Un assistant sans accès au dépôt** (simple conversation) : lui donner `PROJECT_CONTEXT.md`, le `README.md`, et les
+   fichiers concernés (pour un bug d'activité : `src/activities/‹activité›.ts`, son test, `src/host.ts`). Il peut
+   expliquer et proposer des modifications, mais ne peut ni lancer les tests, ni refaire la voix, ni construire : il
+   faut ensuite un assistant du cas 1 pour appliquer, vérifier et publier.
+3. Les documents privés (mode d'emploi, plan, comptes rendus) ne sont lisibles que par une session Claude du compte du
+   propriétaire ; pour un autre assistant, les exporter (PDF ou Markdown) si besoin.
+
+### 12.2 Message pour corriger un bug
+
+```text
+Tu reprends Archipel 2, l'appli éducative de mon enfant : dépôt GitHub MusShadow/archipel, branche v2.
+Lis d'abord PROJECT_CONTEXT.md (à la racine) en entier, puis ce qu'il indique pour ce sujet.
+Les règles de sa section 0 ne se discutent pas.
+
+Bug constaté sur l'iPad :
+- Où : [île, activité, niveau si connu, ou écran]
+- Ce que j'ai fait : [étapes]
+- Ce qui s'est passé : [ce qu'on a vu ou entendu]
+- Ce que j'attendais : [comportement attendu]
+- Fréquence : [toujours / parfois / une fois] ; orientation : [paysage / portrait]
+[capture d'écran ou vidéo jointe si possible]
+
+Reproduis d'abord le bug par un test qui échoue, puis corrige. Ne présente pas une hypothèse comme un fait.
+Suis la méthode de PROJECT_CONTEXT.md (section 10) : vérifications, voix si une phrase change, documentation,
+construction, commit en français, envoi sur v2, CI. Dis-moi ensuite ce que je dois tester sur l'iPad.
+```
+
+### 12.3 Message pour une nouvelle version
+
+```text
+Tu reprends Archipel 2, l'appli éducative de mon enfant : dépôt GitHub MusShadow/archipel, branche v2.
+Lis d'abord PROJECT_CONTEXT.md (à la racine) en entier, puis les documents qu'il indique.
+Les règles de sa section 0 ne se discutent pas, ni les décisions marquées « figée ».
+
+Je veux préparer une nouvelle version. Ce que je souhaite, par ordre d'importance :
+1. [retour de l'essai ou fonctionnalité]
+2. [...]
+Ce qui ne doit pas changer : [...]
+
+Avant de coder, propose-moi un plan par lots : ce qui change, fichiers touchés, voix et images à refaire, tests,
+risques, et les questions qui me reviennent. Attends ma réponse. Ensuite, lot par lot, suis la méthode de
+PROJECT_CONTEXT.md (section 10), y compris la relecture indépendante, et mets ce fichier à jour à la fin.
+```
+
+### 12.4 Message pour une question, sans rien changer
+
+```text
+Tu reprends Archipel 2 (dépôt GitHub MusShadow/archipel, branche v2). Lis PROJECT_CONTEXT.md en entier.
+Ne modifie rien. Ma question : [...]
+Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
+```
+
+---
+
+## Glossaire
+
+| Terme | Sens |
+| --- | --- |
+| Île, hôte | une des sept îles et le personnage qui y accueille (Plume, Basile, Mona, Rico, Octave, Kiki, Pico) |
+| Lieu, emplacement, quartier | sur une île : le dessin d'une activité, l'une des six places du décor, un groupe de six lieux au-delà |
+| Activité, niveau | un jeu (`ActivityModule`) et son palier dans l'escalier de difficulté |
+| Compétence, domaine, maîtrise | ce qu'on apprend (73), ses sept familles, son état (nouveau → consolidée) |
+| Mission | île entourée sur la carte, proposée par le moteur |
+| Séance, soleil, repos | une session de jeu, sa durée qui s'affiche, l'heure de pause après une séance complète |
+| Indice, oreille, points | l'aide graduée, le bouton qui redit la consigne, les ronds de progression d'une partie |
+| Gommette, fête, grande fête | récompense d'une partie, scène après une bonne réponse, scène de la dernière réussite |
+| Scène de partie | la petite scène que l'enfant fait vivre au début et à la fin d'une partie (volcan, goutte, déchets) |
+| Marionnettes, figurines | personnages peints animés par l'appli ; personnages en pied du théâtre de Pico |
+| Défi hors écran | ce que l'enfant fait après la séance, sans écran |
+| Carnet | gommettes, dessins et passeport de l'enfant |
+| Grand départ | première aventure, qui règle les niveaux de départ |
+| Compagnon de voyage | l'animal qui accompagne l'enfant (chapeau à sa couleur) |
+| Mode accompagné | astuces pour l'adulte affichées pendant les activités |
+| Pack de voix, clip | les phrases de Plume enregistrées à l'avance, et une phrase ou un morceau de phrase |
+| Inventaire, couverture | tout ce que dit Plume, et la part dite en entier par la voix naturelle |
+| Studio voix | les phrases que le parent enregistre lui-même (bonjour, bravo, effort, au revoir) |
+| Histoires sur mesure | histoires écrites par l'API Claude avec la clé du parent |
+| Atelier d'illustration, imagier, vitrine | la fabrique des images, les images des mots, la page cachée du système de design |
+| Livraison, lot | une étape de la refonte (0 à 5), un paquet de retours d'essai (A à F) |
+| Relecture indépendante | relecture d'un changement par un agent neuf, qui n'a pas vu le travail |
+| Cohabitation | v1 et v2 sur le même site, chacune avec son stockage |
+| Accès guidé | réglage de l'iPad qui verrouille l'appareil sur l'appli |
+
+---
+
+## FIRST ACTIONS FOR THE NEXT SESSION
+
+1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
+   des documents), le code, et l'en-tête de ses tests.
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le commit du dossier de reprise au-dessus de `1d78678`, ou plus
+   récent), `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
+3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
+4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2).
+5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les
+   questions, et attendre la réponse.
+6. Avant de finir : vérifications (10.3), voix si besoin, documentation et ce fichier à jour, construction, commit en
+   français, envoi sur `v2`, CI et publication vérifiées, compte rendu avec ce qu'il faut tester sur l'iPad.
