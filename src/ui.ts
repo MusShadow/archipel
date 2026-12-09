@@ -203,5 +203,6 @@ button{font:inherit;color:inherit}
 .pin-dots{display:flex;gap:14px;justify-content:center}
 .pin-dots span{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink)}
 .pin-dots span.f{background:var(--ink)}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;padding:0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 `;

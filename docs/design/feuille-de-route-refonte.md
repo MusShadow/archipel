@@ -27,7 +27,7 @@ Six livraisons. Chacune est testée, puis essayée sur l'iPad avant la suivante.
 
 | Question | Décision |
 |---|---|
-| Point de départ de la v1 | `8694fea` (tag `v1.0`, à poser depuis un poste qui a les droits : `git tag -a v1.0 8694fea -m "Archipel v1.0" && git push origin v1.0`) |
+| Point de départ de la v1 | `8694fea` (tag `v1.0`, posé sur le dépôt) |
 | Branche de publication | `main` |
 | Correctif du service worker de la v1 | fait en livraison 0 |
 | Finition | album illustré |
@@ -183,14 +183,25 @@ Les mesures de performance sont faites dans Chrome sans écran (sans carte graph
 | Tests : chaque dessin a son image peinte, plus aucun tracé dans ces jeux, la rue et la carte gardent leurs zones à toucher, mots des syllabes et images des histoires dans l'imagier ; dans le navigateur, toutes les images peintes chargées et jamais étirées | `tests/livraison4bis.test.ts`, `tests/e2e/jeux.py` |
 | Relecture indépendante : 0 constat bloquant, 6 importants, une douzaine de mineurs, tous corrigés. Le contour d'un objet blanc ou clair était trop pâle (flèches du recyclage, fêlure du verre, châteaux d'eau) : il garde maintenant au moins 3,3:1 contre le papier, et un trait sans forme (flèche, fêlure, symbole) reste une encre foncée (au moins 4,5:1). Un trait épais (bras, châssis, siège) garde sa largeur. Les fumées ne sont plus coupées, le camion n'a plus de bande sombre, les bords des fonds n'ont plus de liseré. L'image peinte se pose dans un SVG de 100 comme le tracé, donc jamais étirée (les châteaux d'eau, le tipi, le domino). La côte des continents répond au doigt comme avant. Midi est repeint. La poubelle de la rue bascule sans sortir de l'écran (93 % visible au lieu de 30 %). Le doigt d'indice respecte « Réduire les animations ». La lueur d'indice de la carte ne pulse plus que trois fois. L'émoji de secours d'une ancienne histoire est échappé. Un émoji d'histoire avec une teinte de peau ou des espaces garde son image. L'arbre ajouté derrière l'éboueur est retiré | `scripts/illustration/pictos.py`, `src/design/dessins.ts`, `src/activities/dechets.ts`, `drapeau.ts`, `syllabes.ts`, `chants.ts`, `src/stories.ts` |
 
-## Livraison 5 : validation finale
+## Livraison 5 : validation finale (faite, sauf l'essai avec l'enfant)
 
-- Essai complet sur l'iPad (paysage et portrait), avec l'enfant.
-- Captures après pour tous les écrans de l'audit.
-- Revue d'accessibilité (contrastes, cibles, VoiceOver, « Réduire les animations »).
-- Performances, hors-ligne, mises à jour.
-- Relecture indépendante.
-- Décision sur la suite de la v1.
+| Fait | Où |
+|---|---|
+| Captures après pour chaque écran de l'audit, en paysage et en portrait | `tests/e2e/captures5.py`, `docs/design/audit-visuel.md` (section « Validation finale ») |
+| Revue d'accessibilité : 86 écrans au crible d'axe-core (WCAG 2.1 A et AA), contrastes, cibles de 78 px mesurées au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations » ; les défauts trouvés sont corrigés | `tests/e2e/accessibilite.py`, `src/screens/styles.ts`, `parent.ts`, `myflag.ts`, `draw.ts`, activités |
+| Performances : 60 images par seconde sur chaque île et dans les scènes les plus chargées, théâtre compris (le rideau attend que la scène soit peinte) ; temps de démarrage | `tests/e2e/performances.py`, `src/activities/theatre_scene.ts` |
+| Hors-ligne et mises à jour sur un vrai serveur local : mise en cache, ouverture sans réseau, nouvelle version sans retélécharger voix ni images (compté par le serveur), données intactes | `tests/e2e/miseajour.py` |
+| Données : reprise d'une sauvegarde dès le premier lancement, dates comparées avant de remplacer, sauvegarde abîmée sans plantage, réglages appliqués tout de suite, « Tout effacer » complet, stockage persistant demandé | `src/screens/parent.ts`, `src/services.ts`, `tests/e2e/donnees.py`, `tests/validation-finale.test.ts` |
+| Espace parent et confidentialité : code, suivi, profils, réglages, histoire sur mesure sans prénom ni âge, aucune autre adresse | `tests/e2e/parent.py` |
+| Relecture indépendante : aucun bloquant ; ses constats (dont deux importants : le coloriage en portrait, les pastilles du Suivi) sont corrigés, deux tests qui ne prouvaient pas ce qu'ils disaient sont durcis | ce document, le README |
+| Mode d'emploi iPad à jour : installer Archipel 2, reprendre les progrès de la v1, liste d'essai avec l'enfant | document « Archipel sur l'iPad — mode d'emploi » |
+
+Reste : l'essai complet sur l'iPad (paysage et portrait), avec l'enfant, en suivant la liste du mode d'emploi.
+
+Décision sur la v1 (proposée) : elle reste en ligne à son adresse, figée (étiquette `v1.0`), sans nouveauté ni
+déplacement d'adresse (les icônes et les service workers en dépendent). Sur l'iPad : reprendre les progrès dans
+Archipel 2, vérifier le Suivi, garder une copie de la sauvegarde dans Notes, ressaisir la clé des histoires et
+réenregistrer le studio voix, puis, après quelques semaines, retirer l'icône de la v1 de l'écran d'accueil.
 
 ## Organisation
 

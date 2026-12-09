@@ -153,7 +153,7 @@ function shareBoard(item: ShareItem, view: View) {
   const add = (k: number, d: number) => { if (k < 0) pile += d; else counts[k] += d; };
   const plates = () => counts.slice(0, n);
   const basket = () => counts[n];
-  const pileEl = h("div", { class: "panel cookies box", "data-k": "-1" });
+  const pileEl = h("div", { class: "panel cookies box", "data-k": "-1", role: "group" });
   const plateEls: HTMLElement[] = [];
   const zoneEl = (k: number) => (k < 0 ? pileEl : plateEls[k]);
   const holder = (k: number) => (k < 0 ? pileEl : plateEls[k].querySelector<HTMLElement>(".dish")!);

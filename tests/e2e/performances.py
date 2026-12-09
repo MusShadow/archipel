@@ -1,6 +1,7 @@
 """Performances du décor vivant (livraison 4), mesurées sur chaque île, en paysage (iPad 11 pouces), et pendant les deux
-mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave, et
-(lot E) la pluie de la goutte et le tapis du centre de tri.
+mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave,
+(lot E) la pluie de la goutte et le tapis du centre de tri, (lot F) les deux scènes les plus chargées du théâtre, et
+(livraison 5) le temps de démarrage : de l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
 - Chaque animation du décor ne touche que transform et opacity : le navigateur les confie au compositeur, sans
   recalculer la page à chaque image (vérifié animation par animation).
 - Images par seconde et intervalle entre deux images (95e centile, le plus long), pendant 6 s, décor vivant puis animations
@@ -161,6 +162,64 @@ def scene_lot_e(b, act, nom):
     ctx.close()
     return m
 
+# Les images de la scène du théâtre, depuis l'appui sur l'activité : leur durée et la position du rideau gauche.
+RIDEAU = """(ms) => new Promise((ok) => { const t = []; const t0 = performance.now();
+  const x = () => { const g = document.querySelector('.tscene [data-p="rideau-g"]'); const m = g && /translate\\(([-\\d.]+)/.exec(g.getAttribute('transform') || ''); return m ? Number(m[1]) : null; };
+  const pas = (s) => { t.push([s - t0, x()]); if (s - t0 < ms) requestAnimationFrame(pas); else ok(t); };
+  requestAnimationFrame(pas); })"""
+
+def theatre(b, jeu, nom):
+    """Lot F : le théâtre animé. On impose la situation (l'orage : éclairs, pluie et trois personnages ; la croyance :
+    la scène la plus longue, cinq gestes en chaîne). La scène qui apparaît fait une ou deux images longues (le décor et
+    les figurines à décoder : 150 à 400 ms dans Chrome sans carte graphique) ; le rideau attend qu'elles soient passées
+    (deux images courtes de suite) pour s'ouvrir. On vérifie qu'il ne bouge pendant aucune image longue, puis on juge ce
+    que l'œil voit bouger : le rideau qui s'ouvre et la scène jouée."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"theatre": {"level": 2, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate(f"() => {{ Object.assign(window.__archipelTest, {{ theatre: ['{jeu}'], exercices: 2 }}); }}")
+    page.click('[data-isl="coeur"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    m = None
+    try:
+        page.evaluate("(ms) => { window.__rideau = (" + RIDEAU + ")(ms); }", 1600)
+        page.click('[data-act="theatre"]')
+        page.wait_for_selector(f'.stage .tscene[data-jeu="{jeu}"] svg', timeout=12000)
+        page.wait_for_timeout(1700)
+        tr = page.evaluate("() => window.__rideau")
+        xs = [x for _, x in tr if x is not None]
+        ferme = xs[0] if xs else None
+        longues = [(tr[i - 1], tr[i]) for i in range(1, len(tr)) if tr[i][0] - tr[i - 1][0] > 40 and tr[i][1] is not None]
+        pendant = [(round(a[0]), round(b_[0])) for a, b_ in longues if a[1] is not None and abs(b_[1] - a[1]) > 0.5]
+        if pendant: echecs.append(f"{nom} : le rideau bouge pendant une image longue {pendant}")
+        if ferme is not None and not any(x < ferme - 1 for x in xs): echecs.append(f"{nom} : le rideau ne s'est pas ouvert en 1,6 s")
+        premiere = round(max((b_[0] - a[0] for a, b_ in longues), default=0))
+        page.evaluate(LANCER, 4500)
+        page.wait_for_timeout(4800)
+        m = page.evaluate("() => window.__mesure")
+        m["premiere_image_ms"] = premiere
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
+def demarrage(b):
+    """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
+    carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
+    accueil, carte = [], []
+    for _ in range(3):
+        ctx = b.new_context(viewport={"width": 1194, "height": 834}, device_scale_factor=2)
+        ctx.add_init_script(INIT)
+        page = ctx.new_page()
+        t0 = time.time()
+        page.goto(PAGE.as_uri()); page.wait_for_selector(".kid")
+        accueil.append((time.time() - t0) * 1000)
+        t1 = time.time()
+        page.click(".kid"); page.wait_for_selector("[data-isl]"); page.wait_for_selector(".garde-appui", state="detached")
+        carte.append((time.time() - t1) * 1000)
+        ctx.close()
+    return round(sum(accueil) / 3), round(sum(carte) / 3)
+
 echecs, lignes = [], []
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path=CHROME, headless=True)
@@ -208,6 +267,17 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"scene": act, **m})
+    for jeu, nom in (("orage", "théâtre : l'orage"), ("croyance", "théâtre : la croyance")):
+        m = theatre(b, jeu, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}"
+                  f" · image longue à l'apparition {m['premiere_image_ms']} ms, rideau encore fermé")
+            juger(nom, m)
+            lignes.append({"theatre": jeu, **m})
+    a, c = demarrage(b)
+    print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
+    if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")
+    lignes.append({"demarrage": {"accueil_ms": a, "carte_ms": c, "index_ko": round(PAGE.stat().st_size / 1024)}})
     b.close()
 if len(sys.argv) > 1:
     Path(sys.argv[1]).write_text(json.dumps(lignes, ensure_ascii=False, indent=1) + "\n")

@@ -19,7 +19,7 @@ class App {
   get profile(): Profile | null {
     return this.data.profiles.find((p) => p.id === this.data.activeId) ?? this.data.profiles[0] ?? null;
   }
-  save() { saveData(this.data); }
+  save() { return saveData(this.data); }
 
   show(el: HTMLElement, cleanup?: () => void) {
     if (this.cleanup) { try { this.cleanup(); } catch { /* écran déjà détruit */ } }

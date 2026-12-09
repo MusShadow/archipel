@@ -36,7 +36,7 @@ export function storiesTab(p: Profile, rerender: () => void): HTMLElement[] {
     draw();
     return row;
   };
-  const customIn = h("input", { type: "text", placeholder: "ou un autre thème : les trains, un jardin…", style: "width:min(420px,100%);font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid #D8CDB8;margin-top:8px" }) as HTMLInputElement;
+  const customIn = h("input", { type: "text", placeholder: "ou un autre thème, sans prénom : les trains, un jardin…", style: "width:min(420px,100%);font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid #D8CDB8;margin-top:8px" }) as HTMLInputElement;
   customIn.addEventListener("input", () => { custom = customIn.value.trim(); });
   const heroRow = h("div", { class: "p-row", style: "gap:8px" });
   const drawHeroes = () => heroRow.replaceChildren(...HEROES.map((x) => h("button", { type: "button", class: `herochip${hero === x.id ? " on" : ""}`, "aria-label": x.nom, title: x.qui, onclick: () => { hero = x.id; drawHeroes(); } },

@@ -143,13 +143,13 @@ export const chants: ActivityModule<ChantItem> = {
 
 function renderDrum(item: ChantItem, view: View) {
   let count = 0;
-  const beats = h("div", { class: "beats", "aria-live": "polite", "data-count": "0" });
+  const beats = h("div", { class: "beats", role: "status", "data-count": "0" });
   const draw = () => {
     beats.dataset.count = String(count);
     const ghost = Number(beats.dataset.ghost ?? 0);
     const n = Math.max(count, ghost, 1);
-    beats.replaceChildren(...Array.from({ length: Math.min(6, n) }, (_, i) => h("span", { class: `beat${i < count ? " on" : i < ghost ? " ghost" : " off"}` })));
-    beats.setAttribute("aria-label", `${count} coup${count > 1 ? "s" : ""}`);
+    beats.replaceChildren(...Array.from({ length: Math.min(6, n) }, (_, i) => h("span", { class: `beat${i < count ? " on" : i < ghost ? " ghost" : " off"}`, "aria-hidden": "true" })),
+      h("em", { class: "vh" }, `${count} coup${count > 1 ? "s" : ""}`));
   };
   const drum = h("button", { type: "button", class: "drum", "aria-label": "Tambour", html: DRUM });
   drum.addEventListener("click", () => {

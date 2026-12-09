@@ -182,8 +182,8 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
     (frame as any)._fill = fill; (frame as any)._draw = draw;
     draw();
     const row = h("div", { class: "row flagrow" });
-    if (item.kind === "modele") row.appendChild(h("div", { class: "flagmodel", "aria-label": "Le modèle", html: stripedSVG(item.dir, item.bands) }));
-    else row.appendChild(h("div", { class: "flagmodel hidden", "aria-label": "Le modèle est caché", html: stripedSVG(item.dir, item.bands) }));
+    if (item.kind === "modele") row.appendChild(h("div", { class: "flagmodel", role: "img", "aria-label": "Le modèle", html: stripedSVG(item.dir, item.bands) }));
+    else row.appendChild(h("div", { class: "flagmodel hidden", role: "img", "aria-label": "Le modèle est caché", html: stripedSVG(item.dir, item.bands) }));
     row.appendChild(frame);
     view.stage.appendChild(row);
     view.stage.appendChild(palette);

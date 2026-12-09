@@ -105,6 +105,7 @@ La refonte change la peau, pas les organes : le moteur adaptatif, la pédagogie,
 | 3, généralisation | <ul><li>les sept îles dessinées, chacune avec son écran : on visite l'île, la fenêtre d'activités disparaît ;</li><li>l'imagier à la place des emoji dans toutes les activités ;</li><li>visages dessinés des personnages : médaillons de toutes les activités, émotions du théâtre de Pico ;</li><li>gommette dans sa lumière ; carnet qu'on feuillette ;</li><li>fin de séance peinte ; coin calme avec Pico entier qui respire ;</li><li>écrans à part (dessin, miroir, drapeau de mon île, histoires) dans le cadre des activités ;</li><li>espace parent harmonisé.</li></ul> | ci-dessous |
 | 4, animations et décor vivant | <ul><li>Plume vole vers l'île choisie sur la carte ;</li><li>les jeux aux visuels simples dessinés : marché, goûter, flotte ou coule, motifs de Rico, chemin de Bip, grand tri, volcan (même pédagogie) ;</li><li>le décor des îles vit : mer, nuages, fumée, palmes, bateau, papillons, hôtes qui respirent et clignent des yeux ;</li><li>des surprises rares, une à la fois ;</li><li>le décor répond au toucher ;</li><li>réactions des hôtes et bruitages adoucis.</li></ul> | ci-dessous |
 | 4 bis, les derniers jeux dessinés | <ul><li>les dessins au trait de la goutte, des déchets, du grand tri et du volcan repeints dans la finition album ;</li><li>la rue du camion poubelle peinte, avec les poubelles dessinées ;</li><li>la carte du monde peinte ;</li><li>les mots du jeu des syllabes et les images des histoires sur mesure dans l'imagier.</li></ul> | ci-dessous |
+| 5, validation finale | <ul><li>chaque écran de l'audit repris dans Archipel 2, en paysage et en portrait (planches ci-dessous) ;</li><li>audit d'accessibilité de 86 écrans (axe-core, règles WCAG 2.1 A et AA) : aucun défaut grave restant ;</li><li>zone de toucher d'au moins 78 px pour chaque cible de l'enfant, mesurée au doigt, en paysage et en portrait, et aucune cible recouverte ;</li><li>« Réduire les animations » : rien ne tourne sans fin ;</li><li>60 images par seconde sur chaque île et dans les scènes les plus chargées.</li></ul> | ci-dessous |
 
 ![L'île des Nombres dans la vitrine de la livraison 1](captures/apres-1-ile-des-nombres-vitrine.webp)
 
@@ -145,4 +146,58 @@ La refonte change la peau, pas les organes : le moteur adaptatif, la pédagogie,
 ![Les mêmes jeux, peints](captures/apres-9-jeux-4bis.webp)
 
 *Livraison 4 bis : les derniers dessins au trait (en haut), puis peints (en bas), même niveau, même exercice : la goutte, le camion poubelle dans sa rue, le voyage des déchets, le grand tri, le volcan, la carte du monde, les mots du jeu des syllabes.*
+
+## Validation finale (livraison 5)
+
+Archipel 2 devient l'appli de tous les jours ; la v1 reste en ligne, telle quelle, pour mémoire. Chaque ligne de
+l'audit « Écran par écran », reprise :
+
+| Écran | Ce qui manquait dans la v1 | Dans Archipel 2 |
+|---|---|---|
+| Accueil | un grand vide crème ; l'enfant est une lettre | la plage peinte ; l'enfant sous les traits de son compagnon de voyage |
+| Carte | sept ovales semblables, mer plate, rien ne bouge | sept îles dessinées, toutes différentes ; la mer, les nuages et la fumée vivent ; Plume vole vers l'île choisie |
+| Choix d'une activité | une fenêtre sur la carte grisée, des emoji | un écran par île : chaque lieu dessiné ouvre son activité ; Plume conseille |
+| Cadre d'activité | fond uni, petite zone de jeu, hôte absent | le décor léger de l'île, l'hôte en entier qui réagit, la matière album |
+| Lecture | images en emoji ; tambour d'un autre style | l'imagier peint à la place des emoji ; le tambour des chants garde son dessin simple |
+| Théâtre de Pico | émotions en emoji | les visages des personnages ; chaque situation jouée sur une petite scène animée |
+| Fêtes de réussite | voile sombre, lettres arc-en-ciel, 2 à 4,5 s | un message d'une couleur, des objets dessinés, l'hôte qui réagit ; la grande scène finale |
+| Nombres | un rectangle bleu, des assiettes blanches | l'étang des nénuphars, le marché et le goûter peints |
+| Énigmes | très sobre, Rico absent | les formes, le chemin de Bip et les motifs dessinés, Rico présent |
+| Découvertes | un style cerné d'encre, des emoji | la goutte, le volcan, le grand tri, les déchets et le bassin repeints dans la finition album |
+| Gommette | un rond plat | une gommette dans sa lumière, rangée dans le carnet |
+| Carnet | une liste de rubriques | un carnet qu'on feuillette : gommettes, dessins, passeport |
+| Fin de séance | pas de récapitulatif en images | le coucher de soleil peint et le défi dans une bulle ; le récapitulatif en images reste à faire |
+| Coin calme | Pico réduit à sa tête | Pico entier qui respire |
+| Espace parent | dense et générique | harmonisé ; titres des domaines dans les couleurs foncées des îles (contraste vérifié) |
+
+![Chaque écran de l'audit dans Archipel 2, iPad en paysage](captures/apres-10-final-paysage.webp)
+
+*Livraison 5 : les seize écrans de l'audit, iPad 11 pouces en paysage (1194 × 834), profil « Lou »
+(`tests/e2e/captures5.py`).*
+
+![Les mêmes écrans, iPad en portrait](captures/apres-11-final-portrait.webp)
+
+*Livraison 5 : les mêmes écrans en portrait (834 × 1194).*
+
+### Accessibilité
+
+`tests/e2e/accessibilite.py` passe 86 écrans au crible d'axe-core (un outil de test seulement, jamais chargé par
+l'appli), 43 en paysage et les mêmes en portrait, avec « Réduire les animations » en portrait : premier lancement,
+accueil, carte, les sept îles, les 17 activités, le dessin et son coloriage, le miroir, mon drapeau, une histoire, le
+carnet, le coin calme, la fin de séance, le code parent et les six onglets de l'espace parent. L'enfant d'essai a
+déjà progressé : le Suivi montre ses pastilles à chaque état.
+
+| Constat du premier passage | Correction |
+|---|---|
+| Six éléments décrits par une étiquette sans rôle (boîte du goûter, coups du tambour, modèle du drapeau, modèle du dessin, programme de Bip, points du code parent) | un rôle à chacun (groupe, image, zone d'état) ; le nombre de coups et de chiffres saisis lu par VoiceOver |
+| Titres des domaines du Suivi en couleurs vives (1,6 à 4 pour 1) | la couleur foncée de l'île, au moins 4,5 pour 1 |
+| Pastilles « En cours » et « Acquise » du Suivi (4,1 et 4,4 pour 1) | des tons plus foncés : 5,2 et 5,4 pour 1 |
+| Pastilles de couleur du dessin, du miroir et des drapeaux de 57 à 71 px ; formes et symboles du drapeau de mon île de 54 px de haut | une zone de toucher d'au moins `--cible-min` (85 px en paysage, 82 en portrait) autour de chaque pastille, sans en changer le dessin ; la pastille choisie grossit, pas sa zone |
+| Croix et bordure du cadre du drapeau de mon île : 58 et 44 px ; le contour du drapeau ne réagissait pas au doigt | une zone de toucher élargie (84 px en paysage, 107 en portrait) ; le contour laisse passer le toucher |
+| Coloriage en portrait : la planche recouvrait le haut de l'écran, la phrase de Plume recouvrait « J'ai fini » (un tiers du bouton touchable) | la planche laisse la place au modèle, à la palette et aux boutons (au moins 93 % de chaque bouton touchable) |
+| Mots d'une histoire de 70 px de haut | 85 px de haut ; un mot court garde sa largeur, pour que l'espace entre les mots reste régulier (exception voulue) |
+| « Code oublié ? » de 33 px de haut | 44 px, la taille des cibles de l'adulte |
+
+Une exception, voulue : le zoom à deux doigts reste bloqué (`user-scalable=no`), car un enfant de 4 ans qui zoome
+par accident ne sait pas revenir ; le Zoom de l'iPad (Réglages › Accessibilité › Zoom) marche toujours.
 

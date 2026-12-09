@@ -559,11 +559,23 @@ export function theatreAnime(sp: Spectacle, label: string, nom = "", labelFin = 
     const ici = ++tour;
     if (mouvementReduit()) { poserTout(n, [...ouvert, ...sp.gestes]); jeuEnCours = 0; return; }
     jeuEnCours = ici;
-    // une fois la scène posée sur l'écran (comme lancer() : la première image n'est pas montrée trop tôt)
-    setTimeout(() => {
-      if (ici !== tour) return;
+    // Livraison 5 : le rideau part quand l'écran a fini de peindre la scène (le décor et les figurines à décoder font
+    // une ou deux images longues, 150 à 400 ms selon la machine) : on attend deux images courtes de suite, et il
+    // s'ouvre sans à-coup. Sans image à peindre (onglet caché), il part au bout de 900 ms.
+    let parti = false, derniere = 0, calmes = 0;
+    const partir = () => {
+      if (parti || ici !== tour) return;
+      parti = true;
       void n.jouer(gestes).then(() => { if (ici === tour) jeuEnCours = 0; });
-    }, 60);
+    };
+    const guetter = (t: number) => {
+      if (parti || ici !== tour) return;
+      calmes = derniere && t - derniere < 34 ? calmes + 1 : 0;
+      derniere = t;
+      if (calmes >= 2) partir(); else requestAnimationFrame(guetter);
+    };
+    if (typeof requestAnimationFrame === "function") requestAnimationFrame(guetter);
+    setTimeout(partir, 900);
   };
   const reveler = (): Promise<void> => {
     if (revele) return Promise.resolve();

@@ -67,17 +67,28 @@ const memoireValide = (v: any): Record<string, Record<string, number>> => {
   }
   return out;
 };
+// Livraison 5 : une sauvegarde collée peut être abîmée tout en restant du JSON valide (un profil null, un âge en
+// lettres, un débit « vite ») ; on garde ce qui a la bonne forme et on remet la valeur par défaut au reste.
+const nombre = (v: unknown, defaut: number): number => {
+  const n = typeof v === "number" ? v : typeof v === "string" && v.trim() !== "" ? Number(v) : NaN;
+  return Number.isFinite(n) ? n : defaut;
+};
+const objet = (v: unknown): Record<string, any> => (v && typeof v === "object" && !Array.isArray(v) ? v as Record<string, any> : {});
+// une liste d'objets : ce qui n'est pas un objet (null, un nombre, un texte) est écarté
+const objets = <T>(v: unknown): T[] => (Array.isArray(v) ? v.filter((x) => x && typeof x === "object" && !Array.isArray(x)) as T[] : []);
 export function normalize(d: any): AppData {
   const base = defaultData();
   if (!d || typeof d !== "object") return base;
-  const profiles: Profile[] = Array.isArray(d.profiles) ? d.profiles.map((p: any) => ({
-    id: String(p.id), name: String(p.name ?? "Enfant"), ageMonths: Number(p.ageMonths ?? 54), color: String(p.color ?? "#FFC145"),
-    createdAt: Number(p.createdAt ?? Date.now()), knownK: Number(p.knownK ?? 11), skills: p.skills ?? {}, stairs: p.stairs ?? {},
-    flags: p.flags ?? {}, log: Array.isArray(p.log) ? p.log : [], stickers: Array.isArray(p.stickers) ? p.stickers : [],
-    sessions: Array.isArray(p.sessions) ? p.sessions : [], goals: Array.isArray(p.goals) ? p.goals : [],
+  const profiles: Profile[] = Array.isArray(d.profiles) ? d.profiles.filter((p: any) => p && typeof p === "object" && !Array.isArray(p)).map((p: any, k: number) => ({
+    id: typeof p.id === "string" && p.id ? p.id : p.id != null && p.id !== "" ? String(p.id) : `p${k + 1}`,
+    name: typeof p.name === "string" && p.name.trim() ? p.name : p.name != null && String(p.name).trim() ? String(p.name) : "Enfant",
+    ageMonths: nombre(p.ageMonths, 54), color: typeof p.color === "string" && p.color ? p.color : "#FFC145",
+    createdAt: nombre(p.createdAt, Date.now()), knownK: nombre(p.knownK, 11), skills: objet(p.skills), stairs: objet(p.stairs),
+    flags: objet(p.flags), log: objets(p.log), stickers: objets(p.stickers),
+    sessions: objets(p.sessions), goals: Array.isArray(p.goals) ? p.goals.filter((g: unknown) => typeof g === "string") : [],
     restUntil: typeof p.restUntil === "number" ? p.restUntil : undefined,
     departDone: p.departDone === true || (Array.isArray(p.log) && p.log.length > 30),
-    stories: Array.isArray(p.stories) ? p.stories : [],
+    stories: objets(p.stories),
     myFlag: p.myFlag && typeof p.myFlag === "object" ? p.myFlag : undefined,
     avatar: estCompagnon(p.avatar) ? p.avatar : undefined,
     vus: memoireValide(p.vus),
@@ -86,7 +97,23 @@ export function normalize(d: any): AppData {
     ...(p.attendreConsigne === true ? { attendreConsigne: true } : {}),
   })) : [];
   attribuerCompagnons(profiles);
-  return { version: 1, pin: typeof d.pin === "string" ? d.pin : null, settings: { ...base.settings, ...(d.settings ?? {}), tri: { ...defaultTri(), ...(d.settings?.tri ?? {}) } }, profiles, activeId: d.activeId ?? null };
+  const st = objet(d.settings), b = base.settings;
+  const settings: Settings = { ...b, ...st,
+    sessionMinutes: nombre(st.sessionMinutes, b.sessionMinutes), accompanied: typeof st.accompanied === "boolean" ? st.accompanied : b.accompanied,
+    voiceURI: typeof st.voiceURI === "string" ? st.voiceURI : null, rate: Math.min(1.5, Math.max(0.5, nombre(st.rate, b.rate))),
+    sessionsPerWeek: nombre(st.sessionsPerWeek, b.sessionsPerWeek), voix: st.voix === "appareil" || st.voix === "naturelle" ? st.voix : b.voix,
+    tri: { ...defaultTri(), ...objet(st.tri) } };
+  return { version: 1, pin: typeof d.pin === "string" ? d.pin : null, settings, profiles, activeId: typeof d.activeId === "string" ? d.activeId : null };
+}
+/** Le dernier moment où un enfant a joué (début de sa dernière séance, ou dernier exercice), pour comparer deux jeux de
+ *  données avant d'en remplacer un. */
+export function derniereActivite(d: AppData): number | null {
+  let t = 0;
+  for (const p of d.profiles) {
+    for (const s of p.sessions as { start?: unknown; end?: unknown }[]) t = Math.max(t, nombre(s?.end, 0), nombre(s?.start, 0));
+    for (const e of p.log as { t?: unknown }[]) t = Math.max(t, nombre(e?.t, 0));
+  }
+  return t > 0 ? t : null;
 }
 let saveFailed = false;
 export function saveData(d: AppData): boolean {
@@ -687,3 +714,12 @@ class Sfx {
   fanfare() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => this.marimba(f, i * 0.12, i === 3 ? 0.9 : 0.4, 0.09)); }
 }
 export const sfx = new Sfx();
+
+/** Les réglages de la voix, appliqués au démarrage, puis chaque fois que les données sont remplacées (restauration,
+ *  reprise de la première version, « Tout effacer ») : sans attendre que l'appli soit relancée. */
+export function appliquerReglages(s: Settings) {
+  speech.rate = s.rate;
+  speech.init(s.voiceURI);
+  speech.mode = s.voix;
+  if (s.voix === "naturelle") void natural.init();
+}

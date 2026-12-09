@@ -31,15 +31,18 @@ export function myFlagSVG(f: MyFlag | { layout: string; colors: (string | null)[
   switch (f.layout) {
     case "h3": body = [0, 1, 2].map((i) => part(i, `<rect x="0" y="${i * 20}" width="90" height="20.3"/>`)).join(""); break;
     case "h2": body = [0, 1].map((i) => part(i, `<rect x="0" y="${i * 30}" width="90" height="30.3"/>`)).join(""); break;
-    case "croix": body = part(0, `<rect x="0" y="0" width="90" height="60"/>`) + part(1, `<path d="M24 0 H36 V24 H90 V36 H36 V60 H24 V36 H0 V24 H24 Z"/>`); break;
+    // Livraison 5 : quand on colorie, les parties fines (la croix, la bordure du cadre) se touchent un peu au-delà de
+    // leur dessin (un trait invisible, une bordure de toucher élargie vers l'intérieur) : au moins 78 px sur l'iPad.
+    case "croix": body = part(0, `<rect x="0" y="0" width="90" height="60"/>`) + part(1, `<path d="M24 0 H36 V24 H90 V36 H36 V60 H24 V36 H0 V24 H24 Z"${interactive ? ' stroke="transparent" stroke-width="5" stroke-linejoin="round"' : ""}/>`); break;
     case "diag": body = part(0, `<path d="M0 0 H90 L0 60 Z"/>`) + part(1, `<path d="M90 0 V60 H0 Z"/>`); break;
-    case "cadre": body = part(0, `<rect x="0" y="0" width="90" height="60"/>`) + part(1, `<rect x="9" y="9" width="72" height="42"/>`); break;
+    case "cadre": body = part(0, `<rect x="0" y="0" width="90" height="60"/>`) + part(1, `<rect x="9" y="9" width="72" height="42"/>`)
+      + (interactive ? `<path data-p="0" d="M-2 -2 H92 V62 H-2 Z M15 15 V45 H75 V15 Z" fill="transparent" fill-rule="evenodd"/>` : ""); break;
     default: body = [0, 1, 2].map((i) => part(i, `<rect x="${i * 30}" y="0" width="30.3" height="60"/>`)).join("");
   }
   const sym = SYMBOLS.find((s) => s.id === f.symbol);
   const symColor = f.symbolColor ? COL[f.symbolColor as Col] ?? f.symbolColor : "#FFFFFF";
   const symSVG = sym && sym.d ? `<path data-p="s" d="${sym.d}" fill="${symColor}" stroke="${f.symbol === "soleil" ? symColor : "#273043"}" stroke-width="${f.symbol === "soleil" ? 3 : 1.2}" stroke-linecap="round" stroke-linejoin="round"${interactive ? ' role="button"' : ""}/>` : "";
-  return `<svg viewBox="-2 -2 94 64" aria-hidden="true" style="display:block;width:100%;height:100%"><defs><pattern id="mfhatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F4EEE3"/><line x1="0" y1="0" x2="0" y2="6" stroke="#E0D5C2" stroke-width="2"/></pattern></defs>${body}${symSVG}<rect x="0" y="0" width="90" height="60" fill="none" stroke="#273043" stroke-width="1.6" rx="1.5"/></svg>`;
+  return `<svg viewBox="-2 -2 94 64" aria-hidden="true" style="display:block;width:100%;height:100%"><defs><pattern id="mfhatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F4EEE3"/><line x1="0" y1="0" x2="0" y2="6" stroke="#E0D5C2" stroke-width="2"/></pattern></defs>${body}${symSVG}<rect x="0" y="0" width="90" height="60" fill="none" stroke="#273043" stroke-width="1.6" rx="1.5" pointer-events="none"/></svg>`;
 }
 
 export function myFlagScreen(back: () => void) {

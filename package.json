@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "devDependencies": {
-    "@happy-dom/global-registrator": "^21.0.4"
+    "@happy-dom/global-registrator": "^21.0.4",
+    "axe-core": "4.10.2"
   }
 }

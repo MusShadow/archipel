@@ -170,7 +170,7 @@ textarea.data{width:100%;min-height:140px;font:12px ui-monospace,Menlo,monospace
 .setup ul{margin:0;padding-left:20px;line-height:1.6;font-size:15px}
 .pin-wrap{display:flex;flex-direction:column;gap:14px;align-items:center}
 .pin-wrap.shake{animation:wobble .45s ease}
-.linkbtn{border:none;background:none;color:var(--turq-d);font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer;padding:8px;font-family:Inter,system-ui,sans-serif}
+.linkbtn{border:none;background:none;color:var(--turq-d);font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer;padding:8px 12px;min-height:44px;font-family:Inter,system-ui,sans-serif}
 .adult-answer{font-size:22px;padding:10px 12px;width:150px;text-align:center;border-radius:10px;border:1px solid #D8CDB8;-webkit-user-select:text;user-select:text}
 
 .screen>.scroll{flex:1;overflow:auto;padding:max(8px,calc(var(--u) * 12)) max(14px,calc(var(--u) * 40)) 28px}
@@ -322,9 +322,15 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .flagmodel.hidden svg{opacity:0}
 .flagpaint{width:min(70vw,calc(var(--u) * 430));aspect-ratio:94/64}
 .flagpaint rect[data-b]{cursor:pointer}
-.palette{display:flex;flex-wrap:wrap;gap:max(8px,calc(var(--u) * 14));justify-content:center;max-width:min(92vw,560px)}
-.swatch{width:max(40px,calc(var(--u) * 56));height:max(40px,calc(var(--u) * 56));border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #CFC3AE;cursor:pointer;padding:0;transition:transform .12s}
-.swatch.big{width:max(50px,calc(var(--u) * 70));height:max(50px,calc(var(--u) * 70))}
+.palette{display:flex;flex-wrap:wrap;gap:max(12px,calc(var(--u) * 20));justify-content:center;max-width:min(92vw,560px)}
+.swatch{position:relative;width:max(48px,calc(var(--u) * 66));height:max(48px,calc(var(--u) * 66));border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #CFC3AE;cursor:pointer;padding:0;transition:transform .12s}
+/* livraison 5 : la pastille de couleur garde sa taille, sa zone de toucher atteint --cible-min (l'écart entre deux
+   pastilles, --palette gap, laisse la place à ces deux marges sans qu'elles se recouvrent) */
+.swatch::after{content:"";position:absolute;inset:min(0px,calc((100% - var(--cible-min)) / 2));border-radius:50%}
+.swatch.on::after{inset:min(0px,calc((100% - var(--cible-min) / 1.1) / 2))} /* la pastille choisie grossit, pas sa zone de toucher */
+.swatch.big{width:var(--cible-min);height:var(--cible-min)}
+.swatches .swatch{width:max(44px,calc(var(--u) * 56));height:max(44px,calc(var(--u) * 56))}
+.swatches .swatch::after{display:none}
 .swatch.on{box-shadow:0 0 0 4px var(--ink);transform:scale(1.1)}
 .flagcard{width:max(150px,calc(var(--u) * 250));height:auto;aspect-ratio:94/64;padding:max(6px,calc(var(--u) * 10))}
 /* Dessin pas à pas, miroir */
@@ -334,7 +340,7 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .board .cv,.board .ov{position:absolute;inset:0;width:100%;height:100%;display:block}
 .board .cv{touch-action:none}
 .board .ov{pointer-events:none}
-.drawtools{display:flex;flex-direction:column;gap:12px;align-items:center;max-width:min(300px,30vw)}
+.drawtools{display:flex;flex-direction:column;gap:12px;align-items:center;max-width:min(350px,30vw)}
 .drawsay{font-family:'Baloo 2',ui-rounded,system-ui,sans-serif;font-weight:700;font-size:max(17px,calc(var(--u) * 26));margin:0;text-align:center;min-height:1.3em;max-width:92vw}
 .guide path{fill:none;stroke:#8C6BE0;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.1 3.4}
 .guide .target{fill:#F3EEFF;stroke:#8C6BE0;stroke-width:1.1;stroke-dasharray:1 1.4}
@@ -354,7 +360,8 @@ button.tok{cursor:pointer;border-color:var(--line)}
   .drawwrap{flex-direction:column}
   .board{width:min(92vw,calc(100vh - var(--btn) * 2 - 330px))}
   .drawtools{flex-direction:row;flex-wrap:wrap;max-width:92vw;justify-content:center}
-  .myflag{width:86vw}
+  .drawtools .palette{max-width:calc(var(--u) * 440)}
+  .drawstage.coloriage .board{width:min(92vw,calc(100vh - var(--btn) * 2 - 480px))}
 }
 /* Carnet : dessins et drapeau de mon île */
 .dgrid{display:flex;flex-wrap:wrap;gap:max(8px,calc(var(--u) * 14))}
@@ -363,17 +370,21 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .myflagmini{width:max(110px,calc(var(--u) * 160));aspect-ratio:94/64;border:none;background:none;padding:0;cursor:pointer}
 /* Drapeau de mon île */
 .myflagstage{flex-direction:row;flex-wrap:wrap;gap:max(14px,calc(var(--u) * 30))}
-.myflag{width:min(44vw,calc(var(--u) * 470));aspect-ratio:94/64;cursor:pointer}
-.myflagtools{display:flex;flex-direction:column;gap:8px;align-items:center;max-width:min(560px,92vw)}
+.myflag{width:min(42vw,calc(var(--u) * 450));aspect-ratio:94/64;cursor:pointer}
+@media (orientation:portrait){.myflag{width:min(70vw,calc(var(--u) * 600))}}
+.myflagtools{display:flex;flex-direction:column;gap:8px;align-items:center;max-width:min(600px,92vw)}
+.myflagtools .palette{max-width:none}
 .steplabel{margin:4px 0 0;font-family:'Baloo 2',ui-rounded,system-ui,sans-serif;font-weight:700;font-size:max(15px,calc(var(--u) * 20));color:var(--grey);text-align:center}
-.pickrow{gap:max(6px,calc(var(--u) * 10))}
-.pickrow .mini{width:max(56px,calc(var(--u) * 78));aspect-ratio:94/64;border:3px solid var(--line);border-radius:10px;background:#fff;padding:3px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.pickrow .mini.sym{aspect-ratio:1;width:max(46px,calc(var(--u) * 62))}
+.pickrow{gap:max(8px,calc(var(--u) * 15))}
+.pickrow .mini{position:relative;width:max(58px,calc(var(--u) * 80));aspect-ratio:94/64;border:3px solid var(--line);border-radius:10px;background:#fff;padding:3px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pickrow .mini.sym{aspect-ratio:1;width:max(52px,calc(var(--u) * 70))}
+/* livraison 5 : la forme et le symbole gardent leur dessin, leur zone de toucher atteint --cible-min */
+.pickrow .mini::after{content:"";position:absolute;left:min(0px,calc((100% - var(--cible-min)) / 2));right:min(0px,calc((100% - var(--cible-min)) / 2));top:min(0px,calc((100% - var(--cible-min)) / 2));bottom:min(0px,calc((100% - var(--cible-min)) / 2))}
 .pickrow .mini.on{border-color:var(--turq-d);box-shadow:0 0 0 3px rgba(18,115,123,.22)}
 /* Histoires */
 .storypic{font-size:max(84px,calc(var(--u) * 150));line-height:1}
-.storyline{display:flex;flex-wrap:wrap;justify-content:center;gap:.22em;max-width:min(92vw,calc(var(--u) * 1040));margin:0;font-size:max(30px,calc(var(--u) * 58))}
-.wordbtn{font:inherit;font-family:'Baloo 2',ui-rounded,system-ui,sans-serif;font-weight:700;background:none;border:none;border-radius:10px;padding:0 .06em;cursor:pointer;color:var(--ink);line-height:1.2}
+.storyline{display:flex;flex-wrap:wrap;justify-content:center;gap:.1em;max-width:min(92vw,calc(var(--u) * 1040));margin:0;font-size:max(30px,calc(var(--u) * 58))}
+.wordbtn{font:inherit;font-family:'Baloo 2',ui-rounded,system-ui,sans-serif;font-weight:700;background:none;border:none;border-radius:10px;padding:0 .12em;cursor:pointer;color:var(--ink);line-height:1.2;min-height:var(--cible-min)} /* livraison 5 : un mot court garde sa largeur, pour que l'espace entre les mots reste régulier (lecteur débutant) */
 .wordbtn:active{background:#FFE0D3}
 .storyline.reading .wordbtn{color:var(--turq-d)}
 .storyq{font-size:max(24px,calc(var(--u) * 38));text-align:center;margin:0;max-width:90vw}

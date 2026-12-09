@@ -5,7 +5,9 @@ import { DEFIS, GRAPHEME_ORDER, READING_LEVELS } from "../content";
 import { DAY, DOMAINS, MASTERY_LABEL, SKILLS, masteryOf, type DomainId, type Mastery } from "../core";
 import { FLAG_BY_CODE, FLAGS } from "../flags";
 import { nav } from "../nav";
-import { defaultData, frenchVoiceLabel, natural, normalize, readV1, saveData, sfx, speech, storageFailed, voice, VOICE_SLOTS, type AppData, type Profile, type TriSettings, type VoixMode } from "../services";
+import { appliquerReglages, defaultData, derniereActivite, frenchVoiceLabel, natural, normalize, readV1, saveData, sfx, speech, storageFailed, voice, VOICE_SLOTS, type AppData, type Profile, type TriSettings, type VoixMode } from "../services";
+import { CLES } from "../identite";
+import { apiKey } from "../stories";
 import { h, plumeSVG } from "../ui";
 import { COMPAGNONS, NOM_COMPAGNON, compagnonLibre } from "../compagnons";
 import { compagnonHTML } from "../design/dessins";
@@ -25,11 +27,37 @@ const COLORS = ["#FFC145", "#FF7F50", "#E85D9A", "#8C6BE0", "#3D8BEA", "#1FA9B5"
 const MASTERY_STYLE: Record<Mastery, string> = {
   "nouveau": "background:#EEE8DD;color:#5B6475",
   "decouverte": "background:#FFF0C9;color:#7A5600",
-  "en-cours": "background:#DCE9FB;color:#2F6FC0",
-  "acquise": "background:#D5F0E1;color:#1E7A50",
+  "en-cours": "background:#DCE9FB;color:#245FA8",   // livraison 5 : 5,2 pour 1 (4,1 avant)
+  "acquise": "background:#D5F0E1;color:#176B45",    // 5,4 pour 1 (4,4 avant)
   "consolidee": "background:#1E7A50;color:#fff",
 };
 const ageLabel = (m: number) => `${Math.floor(m / 12)} ans${m % 12 ? ` ${m % 12} mois` : ""}`;
+// « Lou », « Lou et Élio », « Lou, Élio et Nina »
+const noms = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} et ${xs[xs.length - 1]}`);
+const jour = (t: number) => {
+  const d = new Date(t);
+  return d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
+};
+// Une sauvegarde collée : du JSON, puis normalisé ; jamais d'exception qui laisserait le bouton sans réponse.
+function lireSauvegarde(texte: string): AppData | "invalide" | "vide" {
+  try {
+    const d = normalize(JSON.parse(texte));
+    return d.profiles.length ? d : "vide";
+  } catch { return "invalide"; }
+}
+// Livraison 5 : « Tout effacer » efface vraiment tout ce que la v2 garde sur l'appareil (progrès, dessins, voix du
+// parent, clé API), jamais ce qui appartient à la première version.
+function toutEffacer() {
+  apiKey.set("");
+  for (const slot of VOICE_SLOTS) voice.remove(slot.id);
+  try {
+    const cles: string[] = [];
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("archipel2.")) cles.push(k); }
+    for (const k of cles) localStorage.removeItem(k);
+  } catch { /* rien */ }
+  app.data = defaultData(); saveData(app.data);
+  appliquerReglages(app.data.settings);
+}
 const fmtDate = (t: number) => new Date(t).toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
 const round = (x: number) => Math.round(x);
 
@@ -106,16 +134,58 @@ function setupFlow() {
       h("p", { style: "margin:0;font-size:15px;line-height:1.5" }, "Deux minutes de réglages pour l'adulte, avant le premier voyage :"),
       h("ul", {}, h("li", {}, "un code parent à 4 chiffres, qui protège les réglages ;"), h("li", {}, "le profil de votre enfant, avec quelques repères pour bien démarrer.")),
       h("div", { class: "note" }, "Pas de publicité, pas d'achat, pas de compte, pas d'inconnus. Les progrès restent sur cet appareil : rien n'est envoyé."),
-      h("div", { class: "p-row" }, h("button", { type: "button", class: "pbtn", onclick: () => pinStep() }, "Commencer")));
+      h("div", { class: "p-row" }, h("button", { type: "button", class: "pbtn", onclick: () => pinStep() }, "Commencer"),
+        h("button", { type: "button", class: "pbtn ghost", "data-reprendre": "1", onclick: () => reprendre() }, "J'ai une sauvegarde")));
   }
-  function pinStep() {
+  // Livraison 5 : passer de la première version (ou d'un autre iPad) à Archipel 2 dès le premier lancement, sans créer
+  // un profil pour rien. Sur l'iPad, chaque icône a son stockage : on colle la sauvegarde copiée dans l'autre icône.
+  function reprendre(erreur = "") {
+    const input = h("textarea", { class: "data", placeholder: "Collez ici une sauvegarde…", "aria-label": "Sauvegarde à importer" }) as HTMLTextAreaElement;
+    const msg = h("p", { class: "muted", style: "min-height:1em;margin:0" }, erreur);
+    const PLEIN = "L'appareil n'a pas pu enregistrer ces progrès (mémoire pleine ?). Rien n'a été changé.";
+    const prendre = (d: AppData) => {
+      const fin = (avecCode: boolean) => box.replaceChildren(
+        h("h1", {}, "Tout est prêt !"),
+        h("p", { style: "margin:0;font-size:15px;line-height:1.5" }, `Les progrès de ${noms(d.profiles.map((x) => x.name))} sont repris, avec leurs réglages.`),
+        h("ul", {},
+          h("li", {}, avecCode ? "Le code parent est celui de la sauvegarde. Pour revenir ici, maintenez le petit cadenas de l'accueil, puis tapez-le." : "Pour revenir ici, maintenez le petit cadenas de l'accueil, puis tapez votre code."),
+          h("li", {}, "Restent dans l'autre icône : les dessins de la galerie, les enregistrements du studio voix et la clé des histoires sur mesure.")),
+        h("div", { class: "p-row" }, h("button", { type: "button", class: "pbtn", onclick: () => nav.start() }, "C'est parti !")));
+      const garder = () => {
+        app.data = d;
+        if (!app.save()) { app.data = defaultData(); msg.textContent = PLEIN; return false; }
+        appliquerReglages(d.settings);
+        return true;
+      };
+      // une sauvegarde sans code parent : on le choisit d'abord, rien n'est gardé avant
+      if (d.pin) { if (garder()) fin(true); }
+      else pinStep(() => { const pin = app.data.pin; d.pin = pin; if (garder()) fin(false); else { app.data.pin = pin; reprendre(PLEIN); } });
+    };
+    const v1 = readV1();
+    box.replaceChildren(
+      h("h1", {}, "Reprendre une sauvegarde"),
+      // sur Safari ou un ordinateur, la première version partage le stockage : sa reprise vient en premier
+      ...(v1 ? [h("div", { class: "note" }, `La première version est aussi utilisée sur cet appareil, avec ${noms(v1.profiles.map((x) => x.name))}${derniereActivite(v1) ? ` (dernière séance le ${jour(derniereActivite(v1)!)})` : ""}. `,
+        h("button", { type: "button", class: "pbtn", style: "margin-top:8px", onclick: () => prendre(v1) }, "Reprendre ces progrès"))] : []),
+      h("p", { style: "margin:0;font-size:15px;line-height:1.5" }, `${v1 ? "Sinon, dans" : "Dans"} l'autre icône Archipel : espace parent › Données › Copier la sauvegarde. Revenez ici, puis collez-la dans le cadre.`),
+      input, msg,
+      h("div", { class: "p-row" },
+        h("button", { type: "button", class: "pbtn", onclick: () => {
+          const d = lireSauvegarde(input.value);
+          if (d === "invalide") { msg.textContent = "Ce texte n'est pas une sauvegarde Archipel valide."; return; }
+          if (d === "vide") { msg.textContent = "Aucun profil trouvé dans cette sauvegarde."; return; }
+          prendre(d);
+        } }, "Restaurer cette sauvegarde"),
+        h("button", { type: "button", class: "pbtn ghost", onclick: () => welcome() }, "Retour")));
+  }
+  function pinStep(ensuite: () => void = profileStep) {
     let first = "";
     const pad = pinPad({
       title: "Choisissez un code parent",
       subtitle: "4 chiffres, faciles à retenir pour vous.",
       check: (pin) => {
         if (!first) { first = pin; pad.setSubtitle("Saisissez-le une seconde fois pour confirmer."); pad.reset(); return true; }
-        if (pin === first) { app.data.pin = pin; app.save(); profileStep(); return true; }
+        if (pin === first) { app.data.pin = pin; app.save(); ensuite(); return true; }
         first = ""; pad.setSubtitle("Les deux codes ne correspondent pas. Recommencez."); return false;
       },
       onCancel: () => welcome(),
@@ -221,7 +291,7 @@ function parentSpace(tab?: string) {
         return h("div", { class: "skillrow" }, h("span", { class: "p-row", style: "gap:6px;flex-wrap:nowrap" }, star, h("span", {}, s.label)), h("span", { class: "p-row", style: "gap:8px;flex-wrap:nowrap" }, n ? h("span", { class: "muted" }, `${n} essai${n > 1 ? "s" : ""}`) : null, h("span", { class: "chip", style: MASTERY_STYLE[m] }, MASTERY_LABEL[m])));
       });
       const levels = acts.map((a) => `${a.title} : niveau ${p.stairs[a.id]?.level ?? 1} sur ${a.maxLevel}`).join(" · ");
-      return h("div", { class: "p-card" }, h("h2", { style: `color:${def.color}` }, def.label), ...rows, h("p", { class: "muted", style: "margin-top:8px" }, levels));
+      return h("div", { class: "p-card" }, h("h2", { style: `color:var(--ile-${def.island}-fonce)` }, def.label), ...rows, h("p", { class: "muted", style: "margin-top:8px" }, levels));
     });
 
     const flagsSeen = Object.entries(p.flags).filter(([c, s]) => s.seen > 0 && FLAG_BY_CODE[c]);
@@ -298,10 +368,11 @@ function parentSpace(tab?: string) {
   function deleteProfile(p: Profile) {
     const s = sheet(screen, h("div", { class: "parent", style: "display:flex;flex-direction:column;gap:14px;max-width:440px" },
       h("h1", {}, `Supprimer le profil de ${p.name} ?`),
-      h("p", { class: "muted" }, "Ses progrès, ses gommettes et son historique seront effacés de cet appareil. Pensez à exporter les données avant, si besoin."),
+      h("p", { class: "muted" }, "Ses progrès, ses gommettes, ses dessins et son historique seront effacés de cet appareil. Pensez à copier la sauvegarde avant, si besoin."),
       h("div", { class: "p-row", style: "justify-content:center" },
         h("button", { type: "button", class: "pbtn danger", onclick: () => {
           app.data.profiles = app.data.profiles.filter((x) => x.id !== p.id);
+          gallery.clear(p.id);
           if (app.data.activeId === p.id) app.data.activeId = app.data.profiles[0]?.id ?? null;
           app.save(); s.close();
           if (!app.data.profiles.length) { nav.setup(); return; }
@@ -454,14 +525,21 @@ function parentSpace(tab?: string) {
   function donnees(): HTMLElement[] {
     const out = h("textarea", { class: "data", readonly: true, "aria-label": "Sauvegarde au format texte" }) as HTMLTextAreaElement;
     const copied = h("span", { class: "muted" });
+    let copieLe = 0;
+    try { copieLe = Number(localStorage.getItem(CLES.copie)) || 0; } catch { /* rien */ }
+    const derniere = h("p", { class: "muted", "data-derniere-copie": "1", style: "margin-bottom:10px" },
+      copieLe ? `Dernière copie : le ${jour(copieLe)}.` : "Aucune copie pour l'instant : une par semaine suffit.");
     const exportCard = h("div", { class: "p-card" }, h("h2", {}, "Sauvegarder"),
       h("p", { class: "muted", style: "margin-bottom:10px" }, "La sauvegarde est un texte : copiez-le dans une note ou un e-mail à vous-même, puis collez-le ici pour restaurer."),
+      derniere,
       h("div", { class: "p-row" },
         h("button", { type: "button", class: "pbtn", onclick: async () => {
           out.value = JSON.stringify(app.data);
           out.style.display = "";
           out.select();
           try { await navigator.clipboard.writeText(out.value); copied.textContent = "Copié."; } catch { copied.textContent = "Sélectionnez le texte puis copiez-le."; }
+          try { localStorage.setItem(CLES.copie, String(Date.now())); } catch { /* rien */ }
+          derniere.textContent = `Dernière copie : aujourd'hui.`;
         } }, "Copier la sauvegarde"), copied),
       out);
     out.style.display = "none";
@@ -470,35 +548,45 @@ function parentSpace(tab?: string) {
     file.addEventListener("change", async () => { const f = file.files?.[0]; if (f) input.value = await f.text(); });
     const msg = h("p", { class: "muted", style: "min-height:1em" });
     const replaceWith = (d: AppData, what: string) => {
+      // Livraison 5 : les dates des deux côtés, pour ne pas écraser des progrès plus récents par une copie ancienne.
+      const tNouv = derniereActivite(d), tIci = derniereActivite(app.data);
+      const plusAncienne = tIci !== null && (tNouv === null || tNouv < tIci - 60_000);
       const s = sheet(screen, h("div", { class: "parent", style: "display:flex;flex-direction:column;gap:14px;max-width:440px" },
         h("h1", {}, "Remplacer les données actuelles ?"),
         h("p", { class: "muted" }, `${what} contient ${d.profiles.length} profil${d.profiles.length > 1 ? "s" : ""} : ${d.profiles.map((p) => p.name).join(", ")}.`),
+        h("p", { class: "muted", "data-dates": "1" }, `Dernière séance : ${tNouv ? `le ${jour(tNouv)}` : "aucune"} dans ${what === "La sauvegarde" ? "la sauvegarde" : "la première version"}, ${tIci ? `le ${jour(tIci)}` : "aucune"} sur cet appareil.`),
+        plusAncienne ? h("p", { class: "note", "data-plus-ancienne": "1", style: "margin:0" }, `Attention : ce qui est sur cet appareil est plus récent. En remplaçant, les séances depuis le ${jour(tNouv ?? tIci!)} seront perdues. Copiez d'abord la sauvegarde actuelle (carte « Sauvegarder »).`) : null,
         h("div", { class: "p-row", style: "justify-content:center" },
-          h("button", { type: "button", class: "pbtn", onclick: () => { const oldPin = app.data.pin; app.data = d; if (!d.pin) d.pin = oldPin; app.save(); s.close(); pid = d.activeId; render(); } }, "Remplacer"),
+          h("button", { type: "button", class: "pbtn", onclick: () => {
+            const avant = app.data, oldPin = app.data.pin;
+            app.data = d; if (!d.pin) d.pin = oldPin;
+            if (!app.save()) { app.data = avant; s.close(); msg.textContent = "L'appareil n'a pas pu enregistrer ces données (mémoire pleine ?). Rien n'a été changé."; return; }
+            appliquerReglages(d.settings);
+            s.close(); pid = d.activeId; render();
+          } }, "Remplacer"),
           h("button", { type: "button", class: "pbtn ghost", onclick: () => s.close() }, "Annuler"))));
     };
     const importCard = h("div", { class: "p-card" }, h("h2", {}, "Restaurer"),
       h("p", { class: "muted", style: "margin-bottom:10px" }, "Pour reprendre les progrès de la première version : dans Archipel, espace parent › Données › Copier la sauvegarde, puis collez-la ici."),
       input, h("div", { style: "height:8px" }), file, h("div", { style: "height:10px" }),
       h("div", { class: "p-row" }, h("button", { type: "button", class: "pbtn ghost", onclick: () => {
-        let parsed: unknown;
-        try { parsed = JSON.parse(input.value); } catch { msg.textContent = "Ce texte n'est pas une sauvegarde Archipel valide."; return; }
-        const d = normalize(parsed);
-        if (!d.profiles.length) { msg.textContent = "Aucun profil trouvé dans cette sauvegarde."; return; }
+        const d = lireSauvegarde(input.value);
+        if (d === "invalide") { msg.textContent = "Ce texte n'est pas une sauvegarde Archipel valide."; return; }
+        if (d === "vide") { msg.textContent = "Aucun profil trouvé dans cette sauvegarde."; return; }
         replaceWith(d, "La sauvegarde");
       } }, "Restaurer cette sauvegarde")), msg);
     // Sur Safari, un ordinateur ou Android, la v1 et la v2 partagent le stockage : on propose de reprendre la v1 directement.
     const v1 = readV1();
     const v1Card = v1 ? h("div", { class: "p-card" }, h("h2", {}, "Reprendre la première version"),
-      h("p", { class: "muted", style: "margin-bottom:10px" }, `Archipel (première version) est aussi utilisé sur cet appareil, avec ${v1.profiles.length} profil${v1.profiles.length > 1 ? "s" : ""} : ${v1.profiles.map((p) => p.name).join(", ")}. Ses progrès peuvent être repris ici ; la première version n'est pas modifiée.`),
+      h("p", { class: "muted", style: "margin-bottom:10px" }, `Archipel (première version) est aussi utilisé sur cet appareil, avec ${v1.profiles.length} profil${v1.profiles.length > 1 ? "s" : ""} : ${v1.profiles.map((p) => p.name).join(", ")}${derniereActivite(v1) ? ` (dernière séance le ${jour(derniereActivite(v1)!)})` : ""}. Ses progrès peuvent être repris ici ; la première version n'est pas modifiée.`),
       h("button", { type: "button", class: "pbtn", onclick: () => replaceWith(v1, "La première version") }, "Reprendre ces progrès")) : null;
     const resetCard = h("div", { class: "p-card" }, h("h2", {}, "Tout effacer"),
-      h("p", { class: "muted", style: "margin-bottom:10px" }, "Supprime les profils, les progrès, les réglages et le code parent de cet appareil."),
+      h("p", { class: "muted", style: "margin-bottom:10px" }, "Supprime de cet appareil les profils, les progrès, les dessins, les enregistrements du studio voix, la clé des histoires, les réglages et le code parent. La première version, si elle est là, n'est pas touchée."),
       h("button", { type: "button", class: "pbtn danger", onclick: () => {
         const s = sheet(screen, h("div", { class: "parent", style: "display:flex;flex-direction:column;gap:14px;max-width:420px" },
           h("h1", {}, "Tout effacer ?"), h("p", { class: "muted" }, "Cette action est définitive."),
           h("div", { class: "p-row", style: "justify-content:center" },
-            h("button", { type: "button", class: "pbtn danger", onclick: () => { app.data = defaultData(); saveData(app.data); s.close(); nav.setup(); } }, "Oui, tout effacer"),
+            h("button", { type: "button", class: "pbtn danger", onclick: () => { toutEffacer(); s.close(); nav.setup(); } }, "Oui, tout effacer"),
             h("button", { type: "button", class: "pbtn ghost", onclick: () => s.close() }, "Annuler"))));
       } }, "Tout effacer"));
     const privacy = h("div", { class: "note" },

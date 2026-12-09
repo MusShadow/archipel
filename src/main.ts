@@ -4,7 +4,7 @@ import { nav } from "./nav";
 import { registerChildScreens } from "./screens/child";
 import { registerParentScreens } from "./screens/parent";
 import { SCREENS_CSS } from "./screens/styles";
-import { audioPlayback, natural, sfx, speech } from "./services";
+import { appliquerReglages, audioPlayback, natural, sfx, speech } from "./services";
 import { CSS } from "./ui";
 import { FETE_CSS } from "./fete";
 import { CSS_COMPOSANTS } from "./design/composants";
@@ -30,12 +30,11 @@ style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + 
 document.head.appendChild(style);
 
 app.root = document.getElementById("app")!;
-speech.rate = app.data.settings.rate;
-speech.init(app.data.settings.voiceURI);
 // Voix naturelle de Plume : pack de phrases enregistrées (la voix de l'appareil reste en secours).
-speech.mode = app.data.settings.voix;
+appliquerReglages(app.data.settings);
 speech.childName = () => app.profile?.name ?? null;
-if (speech.mode === "naturelle") void natural.init();
+// Livraison 5 : demander que les progrès de l'enfant ne soient jamais effacés par le navigateur pour faire de la place.
+try { void navigator.storage?.persist?.().catch(() => undefined); } catch { /* rien */ }
 // Pour les tests de bout en bout et le diagnostic : état de la voix, phrases dites par la voix de l'appareil.
 (globalThis as any).__archipelVoix = { natural, speech };
 

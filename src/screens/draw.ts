@@ -406,7 +406,7 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
     record();
     sfx.success(); celebrate(screen, { name: p.name });
     dotsHost.replaceChildren(dots(d.steps.length, d.steps.length));
-    const mini = h("div", { class: "drawmini", "aria-label": "Le modèle", html: drawingSVG(d) });
+    const mini = h("div", { class: "drawmini", role: "img", "aria-label": "Le modèle", html: drawingSVG(d) });
     const palette = h("div", { class: "palette" });
     for (const c of FILLS) {
       const b = h("button", { type: "button", class: "swatch", style: `background:${c}`, "data-c": c, "aria-label": "Couleur" });
@@ -416,6 +416,8 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
     const doneBtn = h("button", { type: "button", class: "bigbtn", "data-done": "1" }, h("span", { style: "width:30px;height:30px;display:flex", html: icon("check", "#fff", 3) }), "J'ai fini");
     doneBtn.addEventListener("click", () => { sfx.tap(); leave(true); });
     tools.replaceChildren(mini, palette, h("div", { class: "row" }, undoBtn, doneBtn));
+    // Livraison 5 : en portrait, la planche laisse la place au modèle, à la palette et aux boutons du coloriage
+    screen.querySelector(".drawstage")?.classList.add("coloriage");
     board.onFill = () => sfx.tap();
     await say(`Tadaa ! Tu as dessiné ${d.un} ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.`);
   }

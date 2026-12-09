@@ -8,6 +8,7 @@ export const CLES = {
   voix: "archipel2.voix",
   cleApi: "archipel2.cleapi",
   dessins: (pid: string) => `archipel2.dessins.${pid}`,
+  copie: "archipel2.copie",                          // date de la dernière sauvegarde copiée (espace parent › Données)
 } as const;
 export const CACHE_VOIX = "archipel2-voix";          // même nom dans src/sw.js
 export const PREFIXE_CACHES = "archipel2-";          // le service worker de la v2 ne nettoie que ceux-là

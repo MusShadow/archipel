@@ -38,10 +38,10 @@ export function longPress(el: HTMLElement, ms: number, onDone: () => void) {
 // Pavé numérique à 4 chiffres. check() renvoie true si le code est accepté.
 export function pinPad(opts: { title: string; subtitle?: string; check: (pin: string) => boolean; onCancel?: () => void }) {
   let pin = "";
-  const dotsEl = h("div", { class: "pin-dots", "aria-live": "polite" });
+  const dotsEl = h("div", { class: "pin-dots", role: "status" });
   const sub = h("p", { class: "muted", style: "margin:0;text-align:center" }, opts.subtitle ?? "");
   const wrap = h("div", { class: "pin-wrap parent" });
-  const draw = () => { dotsEl.replaceChildren(...[0, 1, 2, 3].map((i) => h("span", { class: i < pin.length ? "f" : "" }))); dotsEl.setAttribute("aria-label", `${pin.length} chiffres saisis sur 4`); };
+  const draw = () => { dotsEl.replaceChildren(...[0, 1, 2, 3].map((i) => h("span", { class: i < pin.length ? "f" : "", "aria-hidden": "true" })), h("em", { class: "vh" }, `${pin.length} chiffre${pin.length > 1 ? "s" : ""} saisi${pin.length > 1 ? "s" : ""} sur 4`)); };
   const press = (d: string) => {
     if (pin.length >= 4) return;
     sfx.tap();

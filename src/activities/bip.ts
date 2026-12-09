@@ -145,7 +145,7 @@ export const bip: ActivityModule<BipItem> = {
       return at === item.goal ? "ok" : "short";
     };
 
-    const slots = h("div", { class: "bipprog", "aria-label": "Programme de Bip" });
+    const slots = h("div", { class: "bipprog", role: "group", "aria-label": "Programme de Bip" });
     view.stage.appendChild(grid);
     view.stage.appendChild(slots);
 

@@ -5,7 +5,10 @@
 > Les deux applis partagent le stockage du navigateur : la v2 a ses propres clés (`archipel2.donnees`, `archipel2.voix`, `archipel2.cleapi`,
 > `archipel2.dessins.‹profil›`) et ses propres caches (`archipel2-‹version›`, `archipel2-voix`), réunis dans `src/identite.ts`.
 > Elle n'écrit jamais dans ceux de la v1 et ne lit `archipel.v1` que pour reprendre ses progrès (espace parent › Données).
-> Sur l'iPad, chaque icône a son propre stockage : on passe par la sauvegarde (Copier dans la v1, Restaurer dans la v2).
+> Sur l'iPad, chaque icône a son propre stockage : on passe par la sauvegarde (Copier dans la v1, puis « J'ai une sauvegarde »
+> au premier lancement de la v2, ou Restaurer dans son espace parent). Quand la v1 est sur le même appareil (Safari,
+> ordinateur), la v2 lit ses progrès (`archipel.v1`, sans jamais l'écrire) et propose de les reprendre.
+> **Depuis la livraison 5, Archipel 2 est l'appli de tous les jours** ; la v1 reste en ligne, telle quelle, pour mémoire.
 
 ## Refonte v2 : où en est-on ?
 
@@ -18,13 +21,15 @@ adaptatif, la pédagogie, la voix et le hors-ligne. Tout est décrit dans `docs/
 - [`guide-personnages.md`](docs/design/guide-personnages.md) : Plume et les hôtes, leurs signes, leurs expressions et leurs portraits ;
 - [`feuille-de-route-refonte.md`](docs/design/feuille-de-route-refonte.md) : les six livraisons et leur avancement.
 
-Livraisons faites : **0** (cohabitation avec la v1), **1** (fondations : polices embarquées, système de design,
+La refonte est terminée : livraisons **0 à 5** faites, avec les retours des essais sur l'iPad (lots A à F, plus bas).
+La livraison 5 (validation finale) est décrite dans la section du même nom ; avant elle, les livraisons **0** (cohabitation avec la v1), **1** (fondations : polices embarquées, système de design,
 atelier d'illustration, personnages, île des Nombres, imagier) et **2** (pilote : accueil sur la plage avec le
 compagnon de voyage de l'enfant, carte redessinée, écran de l'île des Nombres, cadre d'activité habité pour toutes les
 activités, nénuphars redessinés, fêtes et gommette de la grenouille dans la matière album, fondu entre les écrans) et
 **3** (généralisation : les sept îles dessinées avec leur écran, l'imagier à la place des emoji, les visages dessinés
 des personnages et les émotions du théâtre de Pico, le carnet qu'on feuillette, la fin de séance et le coin calme
-peints, les écrans à part dans le cadre des activités, l'espace parent harmonisé).
+peints, les écrans à part dans le cadre des activités, l'espace parent harmonisé), **4** (animations et décor vivant)
+et **4 bis** (les derniers jeux dessinés).
 La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre les fondations en taille réelle.
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
@@ -137,6 +142,65 @@ Plume parle avec une voix naturelle enregistrée à l'avance (voix de synthèse 
   Un mauvais choix n'est jamais juste aussi (pas de bouteilles neuves pour le plastique, qui peut aussi redevenir une
   bouteille ; pas de papier pour un produit en papier).
 
+## Validation finale (livraison 5)
+
+Archipel 2 devient l'appli de tous les jours. Tout a été repassé : les données, le hors-ligne et les mises à jour,
+l'espace parent et la confidentialité, l'accessibilité, les performances, et chaque écran de l'audit (captures finales
+dans [`audit-visuel.md`](docs/design/audit-visuel.md), section « Validation finale »). Une relecture indépendante a
+suivi ; ses constats sont tous traités (liste ci-dessous, avec les corrections).
+
+- **Reprendre ses progrès dès le premier lancement** : l'écran « Bienvenue dans Archipel » propose « J'ai une
+  sauvegarde ». On y colle la sauvegarde copiée dans l'ancienne icône (ou un autre iPad) : profils, progrès, réglages et
+  code parent reviennent, sans créer de profil pour rien, et l'écran « Tout est prêt » rappelle où trouver l'espace
+  parent et ce qui reste dans l'autre icône (dessins, studio voix, clé des histoires). Une sauvegarde sans code parent
+  fait d'abord choisir le code ; rien n'est gardé avant (« Annuler » ramène à la bienvenue, sans rien garder). Si la v1
+  est sur le même appareil (Safari, ordinateur), sa reprise est proposée en premier, d'un appui.
+- **Ne jamais perdre de progrès** : avant de remplacer les données (une sauvegarde, la v1), la confirmation donne la date
+  de la dernière séance des deux côtés, et met en garde si ce qui est sur l'appareil est plus récent. Une sauvegarde
+  abîmée mais lisible (un profil vide, un âge en lettres, un débit inconnu) ne fait plus planter le bouton : on garde ce
+  qui a la bonne forme. Les réglages de la voix restaurés s'appliquent aussitôt, sans relancer l'appli. Si l'appareil
+  refuse d'enregistrer (mémoire pleine), rien n'est changé et un message le dit. L'appli demande au navigateur de ne
+  jamais effacer ses données pour faire de la place (`navigator.storage.persist`). La carte « Sauvegarder » dit la date
+  de la dernière copie.
+- **« Tout effacer » efface tout** ce que la v2 garde sur l'appareil : profils, progrès, dessins, enregistrements du
+  studio voix, clé des histoires, réglages, code. Jamais la v1. Supprimer un enfant supprime aussi ses dessins.
+- **Accessibilité** (`tests/e2e/accessibilite.py`) : 86 écrans passés au crible d'axe-core (règles WCAG 2.1 A et AA ;
+  43 en paysage, les mêmes en portrait, avec « Réduire les animations »), avec un enfant qui a déjà progressé (les
+  pastilles du Suivi à chaque état), sans défaut grave. Corrigé en route : six éléments décrits sans rôle (boîte du
+  goûter, coups du tambour, modèle du drapeau, modèle du dessin, programme de Bip, points du code parent ; les
+  nombres sont lus par VoiceOver), les titres des domaines du Suivi en couleurs trop claires (de 1,6 à 4 pour 1 :
+  désormais le foncé de chaque île), les pastilles « En cours » et « Acquise » du Suivi (4,1 et 4,4 pour 1, désormais
+  5,2 et 5,4), et des cibles trop petites ou recouvertes pour un doigt d'enfant : pastilles de couleur du dessin, du
+  miroir et des drapeaux, formes et symboles du drapeau de mon île, croix et bordure du cadre de ce drapeau (la
+  bordure du drapeau ne volait plus les touchers), boutons du coloriage en portrait (la planche, trop grande,
+  recouvrait le haut de l'écran et la phrase de Plume recouvrait « J'ai fini »). Chaque cible de l'enfant a
+  maintenant une zone de toucher d'au moins 78 px dans les deux sens (mesurée au doigt : le point touché à 39 px du
+  centre tombe encore sur elle), en paysage et en portrait, et aucune n'est recouverte (huit points sur neuf de sa
+  surface tombent sur elle) ; une pastille garde son dessin et gagne une marge invisible, la pastille choisie grossit
+  sans élargir sa zone. Exceptions voulues : un mot court d'une histoire garde sa largeur (l'espace entre les mots
+  reste régulier pour un lecteur débutant ; chaque mot fait 85 px de haut) ; le zoom à deux doigts reste bloqué (un
+  enfant de 4 ans qui zoome par accident ne sait pas revenir), le Zoom de l'iPad marche toujours.
+- **Performances** (`tests/e2e/performances.py`) : 60 images par seconde sur chaque île, pendant le vol de Plume,
+  l'éruption, la pluie de la goutte, le tapis du tri, et maintenant les deux scènes les plus chargées du théâtre
+  (l'orage, la croyance). Une scène qui apparaît fait une ou deux images longues (le décor et les figurines à décoder,
+  150 à 400 ms dans Chrome sans carte graphique) : le rideau attend désormais qu'elles soient passées (deux images
+  courtes de suite) pour s'ouvrir, et le test vérifie qu'il ne bouge pendant aucune image longue. Dans Chrome, sur
+  l'ordinateur de test : accueil affiché en 0,2 s, carte prête 1,3 s après l'appui sur le prénom (Plume s'y pose).
+- **Données** (`tests/e2e/donnees.py`) : la sauvegarde contient profils, progrès, réglages et histoires, jamais la clé
+  API ni les dessins (un dessin est posé sur l'appareil pour le vérifier) ; restaurée sur un appareil neuf, tout revient
+  à l'identique, la voix suit les réglages restaurés et l'enfant rejoue aussitôt ; un texte abîmé ou vide est refusé
+  sans rien changer ; une sauvegarde plus ancienne met en garde ; « Tout effacer » demande confirmation et ne laisse rien.
+- **Hors ligne et mises à jour** (`tests/e2e/miseajour.py`) : servie par un vrai serveur local, qui compte lui-même
+  chaque fichier servi (la page ne voit pas les requêtes du service worker), l'appli se met en cache, s'ouvre sans
+  réseau (images, voix, activité) ; une nouvelle version remplace l'ancienne sans qu'un seul fichier de voix ou
+  d'image soit servi de nouveau, et sans toucher aux données de l'enfant.
+- **Espace parent et confidentialité** (`tests/e2e/parent.py`) : un mauvais code n'ouvre rien ; le Suivi passe d'un
+  enfant à l'autre ; un enfant ajouté est sur l'accueil ; réglages, voix (appliquée tout de suite) et astuces se
+  gardent ; une histoire sur mesure part vers l'API Claude sans prénom ni âge, la clé seulement dans l'en-tête ;
+  pendant tout le parcours, aucune autre adresse n'est appelée. Le champ libre du thème rappelle « sans prénom ».
+- **Captures finales** (`tests/e2e/captures5.py`) : les seize écrans de l'audit, en paysage et en portrait.
+- `axe-core` est une dépendance de développement (tests seulement) : rien n'est ajouté à l'appli.
+
 ## Retours de l'essai (décembre 2026), lot F
 
 - **Plume se repose, avec sa voix** : quand l'enfant touche son prénom alors que le temps de jeu est fini, la phrase
@@ -239,6 +303,12 @@ python3 tests/e2e/appuis.py       # double appui sur une île ou un lieu, vol de
 python3 tests/e2e/vivant.py       # décor vivant des îles : surprises, touchers, lieux entiers sous le doigt, arrière-plan, « Réduire les animations »
 python3 tests/e2e/performances.py # décor vivant, vol de Plume, éruption : images par seconde, tâches longues, transform et opacity
 python3 tests/e2e/jeux.py         # jeux dessinés : pommes, perles, indice du tableau, boîte vide ; dessins repeints de la 4 bis chargés, sans tracé
+python3 tests/e2e/theatre.py      # le théâtre animé : chaque situation, le rideau, la fin, la fête discrète, portrait, animations réduites
+python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
+python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
+python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
+python3 tests/e2e/accessibilite.py # axe-core sur 86 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 ```
 
 ### Refaire le pack de voix (après avoir ajouté ou changé des phrases)
@@ -317,7 +387,7 @@ vérifié par `python3 tests/e2e/offline.py`.
 
 ## Sur l'iPad
 
-Le mode d'emploi complet (installation sur l'écran d'accueil, Accès guidé, sauvegarde) est dans le document « Archipel sur l'iPad — mode d'emploi ».
+Le mode d'emploi complet (installation d'Archipel 2 sur l'écran d'accueil, reprise des progrès de la première version, Accès guidé, sauvegarde, premier essai avec l'enfant) est dans le document « Archipel sur l'iPad — mode d'emploi ».
 
 - Plume parle avec la voix naturelle dès que le pack est téléchargé (la première fois, quelques minutes en Wi-Fi,
   appli ouverte) ; avant, et pour les histoires sur mesure, c'est la voix française de base de l'iPad (Safari ne donne
