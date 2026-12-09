@@ -589,9 +589,13 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 
 ### 12.1 Quel assistant
 
-1. **Un assistant qui a accès au dépôt et à un terminal** (Claude avec le dépôt GitHub attaché, ou un autre agent de
-   code) : la bonne façon. Il lui faut le droit d'écrire sur `MusShadow/archipel` pour envoyer, et l'environnement de
-   la section 3.5 pour tester. Rien d'autre à fournir que le message ci-dessous (et les captures du bug).
+1. **Un assistant qui a accès au dépôt et à un terminal** : la bonne façon. Avec Claude, il suffit d'ouvrir une
+   nouvelle conversation et d'y coller le message ci-dessous : il nomme le dépôt, et Claude l'ajoute lui-même à la
+   conversation (une carte peut demander de confirmer). Le droit d'écrire vient de la connexion GitHub du compte
+   claude.ai du propriétaire ; si elle manque, Claude le dit, et il faut reconnecter GitHub dans les réglages de
+   claude.ai (Connecteurs). Un autre agent de code doit avoir le droit d'écrire sur `MusShadow/archipel`. Dans les deux
+   cas, il faut l'environnement de la section 3.5 pour tester. Rien d'autre à fournir que le message (et les captures
+   du bug).
 2. **Un assistant sans accès au dépôt** (simple conversation) : lui donner `PROJECT_CONTEXT.md`, le `README.md`, et les
    fichiers concernés (pour un bug d'activité : `src/activities/‹activité›.ts`, son test, `src/host.ts`). Il peut
    expliquer et proposer des modifications, mais ne peut ni lancer les tests, ni refaire la voix, ni construire : il
