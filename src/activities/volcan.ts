@@ -421,8 +421,8 @@ function makePartie(r: Rng): VolcanItem {
     why: PARTS[target].why, win: `Oui ! ${PARTS[target].why}`, retry: Object.fromEntries(COUPE_PARTS.filter((k) => k !== target).map((k) => [k, PART_RETRY(k)])) };
 }
 
-function makeIntrus(r: Rng): VolcanItem {
-  const x = r.pick(INTRUS);
+function makeIntrus(r: Rng): VolcanItem { return intrusItem(r.pick(INTRUS), r); }
+function intrusItem(x: Intrus, r: Rng): VolcanItem {
   const parts = r.shuffle([...COUPE_PARTS]);
   return { ...base("intrus", `intrus:${x.id}`, PARTIES, -0.4, "image", 1 / 6), target: "intrus", choices: ["intrus", ...parts], intrus: x.id,
     opts: Object.fromEntries([["intrus", { art: x.e, label: cap(x.nom) }], ...parts.map((k) => [k, { art: "", label: PART_LABEL[k] }])]),
@@ -556,23 +556,88 @@ function toucherPartie(cv: CoupeVivante, g: Element, item: VolcanItem, view: Vie
   view.answer(ok, g, ok ? undefined : item.retry[t] ?? "Regarde bien, et écoute encore.");
 }
 
+// Lot G (retours de l'essai sur l'iPad : « on ne peut pas cliquer sur la glace ») : la glace et le chocolat sont posés au
+// bord du cratère, entre le nuage de cendres et le cratère. Leur zone de toucher ne dépassait le dessin que de 4 unités
+// (12 points) : un doigt d'enfant un peu à côté tombait sur le nuage ou le cratère. Et l'intrus ne répondait qu'au « clic »
+// que le navigateur fabrique après l'appui (Safari peut ne pas le faire). Maintenant :
+// - sa zone de toucher couvre le dessin et la marge d'un doigt tout autour (MARGE_DOIGT), par-dessus les parties du volcan ;
+// - elle est faite comme celles des parties (un bouton qui ne contient que sa zone) ; le dessin est à part, dessous ;
+// - la question répond au doigt lui-même (repondreAuDoigt), comme le magma et le soleil.
+/** La marge d'un doigt d'enfant autour du dessin de l'intrus, en unités du repère 280 × 160 (8 unités : environ 24 points
+ *  en paysage, 23 en portrait, 4 à 5 mm sur l'iPad Pro 11). */
+export const MARGE_DOIGT = 8;
+/** La zone de toucher de l'intrus (repère de la coupe) : son dessin, et la marge d'un doigt tout autour. */
+export function zoneIntrus(x: Intrus): { x: number; y: number; l: number; h: number } {
+  const c = x.t + 2 * MARGE_DOIGT;
+  return { x: x.x - c / 2, y: x.y - c / 2, l: c, h: c };
+}
+// La partie du volcan sous le doigt (la plus haute), ou rien.
+function partieSous(svg: SVGSVGElement, e: PointerEvent): Element | null {
+  for (const el of document.elementsFromPoint?.(e.clientX, e.clientY) ?? []) {
+    const z = el.closest?.("[data-t]");
+    if (z && svg.contains(z)) return z;
+  }
+  const z = (e.target as Element | null)?.closest?.("[data-t]"); // navigateur (ou DOM simulé) sans elementsFromPoint
+  return z && svg.contains(z) ? z : null;
+}
+/** Lot G : une question de la coupe qui répond au doigt lui-même : l'appui, puis le doigt levé au même endroit
+ *  (pointerdown, pointerup), comme le magma et le soleil, sans attendre le « clic » que le navigateur fabrique ensuite.
+ *  Ce clic-là, s'il vient, ne compte pas une deuxième fois : il arrive moins de 700 ms après le doigt levé, à l'heure
+ *  des événements (un appareil occupé peut les traiter en retard) comme à l'heure où ils sont traités (si l'heure d'un
+ *  événement n'était pas comparable) ; le clic reste pour le clavier (« activable »).
+ *  Chaque doigt compte à part : un autre doigt posé ailleurs (la main qui tient l'iPad) n'empêche pas de répondre ; un
+ *  doigt resté posé plus de 2,5 s (une main qui repose sur l'écran) ou qui a glissé loin ne répond pas.
+ *  « Répondre après la question » : l'hôte arrête les appuis pendant la question ; un doigt posé pendant la question et
+ *  levé après ne répond donc pas (son appui n'est jamais arrivé ici). */
+export function repondreAuDoigt(svg: SVGSVGElement, cible: (e: PointerEvent) => Element | null, toucher: (g: Element) => void) {
+  const appuis = new Map<number, { x: number; y: number; t: number }>();
+  const heure = (e: Event) => e.timeStamp || performance.now();
+  let leve = -1e9, leveTraite = -1e9;
+  svg.addEventListener("pointerdown", (e) => {
+    if (e.button <= 0) appuis.set(e.pointerId, { x: e.clientX, y: e.clientY, t: heure(e) });
+  });
+  svg.addEventListener("pointerup", (e) => {
+    leve = heure(e); leveTraite = performance.now();
+    const a = appuis.get(e.pointerId);
+    appuis.delete(e.pointerId);
+    if (!a || leve - a.t > 2500 || Math.hypot(e.clientX - a.x, e.clientY - a.y) > 40) return;
+    const g = cible(e);
+    if (g) toucher(g);
+  });
+  svg.addEventListener("pointercancel", (e) => { appuis.delete(e.pointerId); });
+  svg.querySelectorAll("[data-t]").forEach((g) => g.addEventListener("click", (e) => {
+    if (heure(e) - leve > 700 && performance.now() - leveTraite > 700) toucher(g);
+  }));
+}
+
 function renderIntrus(item: VolcanItem, view: View) {
   const x = INTRUS.find((i) => i.id === item.intrus)!;
   const cv = coupeVivante({ etat: "apres", parties: true, label: "Un volcan coupé en deux : quelque chose n'a rien à faire là" });
   const im = imageImagier(x.e);
-  const hit = Math.max(26, x.t + 8);
-  cv.sc.ajouter({ nom: "intrus", pivot: [x.x, x.y], etat: { o: 1 }, svg: `<g data-t="intrus" class="vpart vintrus" role="button" aria-label="${cap(x.nom)}">`
+  const z = zoneIntrus(x);
+  // le dessin (il s'envole quand on l'a trouvé) ; par-dessus tout, sa zone de toucher
+  cv.sc.ajouter({ nom: "intrus", pivot: [x.x, x.y], etat: { o: 1 }, svg: `<g class="vintrus" aria-hidden="true">`
     + (im ? `<image class="vintrus-im" href="${urlImage(im.fichier)}" x="${r1(x.x - x.t / 2)}" y="${r1(x.y - x.t / 2)}" width="${x.t}" height="${x.t}"/>` : "")
-    + `<rect class="hit" x="${r1(x.x - hit / 2)}" y="${r1(x.y - hit / 2)}" width="${hit}" height="${hit}" rx="8" fill="none" pointer-events="all"/></g>` });
-  activable(cv.svg.querySelector('[data-t="intrus"]')!);
-  cv.svg.querySelectorAll<SVGGElement>("[data-t]").forEach((g) => g.addEventListener("click", () => {
-    if (g.getAttribute("data-t") === "intrus" && item.target === "intrus" && !cv.el.classList.contains("fini")) {
-      // l'intrus s'en va (il s'envole, tout petit) ; des étincelles
+    + `</g>` });
+  cv.sc.ajouter({ nom: "intrus-zone", pivot: [x.x, x.y], etat: { o: 1 }, svg: `<g data-t="intrus" class="vpart vintrus-zone" role="button" aria-label="${cap(x.nom)}">`
+    + `<rect class="hit" x="${r1(z.x)}" y="${r1(z.y)}" width="${z.l}" height="${z.h}" rx="12" fill="none" pointer-events="all"/></g>` });
+  const zone = cv.svg.querySelector<SVGGElement>('[data-t="intrus"]')!;
+  activable(zone);
+  const toucher = (g: Element) => {
+    if (g === zone && item.target === "intrus" && !cv.el.classList.contains("fini")) {
+      // l'intrus s'en va (il s'envole, tout petit), et sa zone avec lui ; des étincelles
       cv.el.classList.add("fini");
-      void cv.sc.jouer([{ p: "intrus", de: 200, a: 600, vers: { y: -24, s: 0.4, o: 0 }, courbe: "entree" }, ...etincelles(cv.sc, x.x, x.y, 100, 10)]);
+      const part = { de: 200, a: 600, vers: { y: -24, s: 0.4, o: 0 }, courbe: "entree" as const };
+      void cv.sc.jouer([{ p: "intrus", ...part }, { p: "intrus-zone", ...part }, ...etincelles(cv.sc, x.x, x.y, 100, 10)]);
     }
     toucherPartie(cv, g, item, view, "intrus");
-  }));
+  };
+  // au doigt : l'intrus d'abord, à un doigt près autour de son dessin ; sinon, la partie du volcan sous le doigt
+  repondreAuDoigt(cv.svg, (e) => {
+    const p = versScene(cv.svg, e);
+    if (p && p.x >= z.x && p.x <= z.x + z.l && p.y >= z.y && p.y <= z.y + z.h) return zone;
+    return partieSous(cv.svg, e);
+  }, toucher);
   view.stage.appendChild(cv.el);
   (view.stage as any)._vv = cv;
 }
@@ -944,6 +1009,11 @@ export const volcan: ActivityModule<VolcanItem> = {
 
   generate(level, ctx) {
     const r = ctx.rng;
+    // Tests de bout en bout : les prochains intrus, imposés au premier niveau (__archipelTest.intrus = ["glace"]).
+    const essai = (globalThis as { __archipelTest?: { intrus?: string[] } }).__archipelTest;
+    const voulu = level <= 1 ? essai?.intrus?.shift() : undefined;
+    const impose = voulu ? INTRUS.find((x) => x.id === voulu) : undefined;
+    if (impose) return { ...intrusItem(impose, r), level };
     let it: VolcanItem | null = null;
     for (let t = 0; t < 6; t++) {
       // Un exercice sur trois revient sur un chapitre déjà vu.

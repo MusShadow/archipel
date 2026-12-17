@@ -24,9 +24,9 @@ adaptatif, la pédagogie, la voix et le hors-ligne. Tout est décrit dans `docs/
 - [`guide-personnages.md`](docs/design/guide-personnages.md) : Plume et les hôtes, leurs signes, leurs expressions et leurs portraits ;
 - [`feuille-de-route-refonte.md`](docs/design/feuille-de-route-refonte.md) : les six livraisons et leur avancement.
 
-La refonte est terminée : livraisons **0 à 5** faites, avec les retours des essais sur l'iPad (lots A à F : le lot F a
-sa section plus bas ; les lots A à E sont décrits dans leurs messages de commit, dans `docs/design/systeme-de-design.md`
-pour les marionnettes et les scènes, et résumés dans `PROJECT_CONTEXT.md`).
+La refonte est terminée : livraisons **0 à 5** faites, avec les retours des essais sur l'iPad (lots A à G : les lots F
+et G ont leur section plus bas ; les lots A à E sont décrits dans leurs messages de commit, dans
+`docs/design/systeme-de-design.md` pour les marionnettes et les scènes, et résumés dans `PROJECT_CONTEXT.md`).
 La livraison 5 (validation finale) est décrite dans la section du même nom ; avant elle, les livraisons **0** (cohabitation avec la v1), **1** (fondations : polices embarquées, système de design,
 atelier d'illustration, personnages, île des Nombres, imagier) et **2** (pilote : accueil sur la plage avec le
 compagnon de voyage de l'enfant, carte redessinée, écran de l'île des Nombres, cadre d'activité habité pour toutes les
@@ -250,6 +250,47 @@ suivi ; ses constats sont tous traités (liste ci-dessous, avec les corrections)
   le cadre, les rideaux, le diable de la boîte, l'éclair) sont peints par l'atelier (`scripts/illustration/
   theatre_scene.py`), comme les figurines neutres ; les accessoires viennent de l'imagier.
 
+## Retours de l'essai (décembre 2026), lot G
+
+Deux retours de l'essai sur l'iPad, dans le volcan d'Octave.
+
+- **« On ne peut pas cliquer sur la glace »** : la glace (et le chocolat) est posée au bord du cratère, entre le nuage
+  de cendres et le cratère, deux parties du volcan, donc deux mauvaises réponses. Dans Chrome, un appui au milieu de la
+  glace marchait ; deux faiblesses expliquent ce qui a pu se passer sur l'iPad (non vérifié sur un iPad) : sa zone de
+  toucher ne dépassait le dessin que de 12 points (un doigt d'enfant un peu à côté tombait sur le nuage ou le cratère,
+  et Plume parlait du nuage ou du cratère) ; et l'intrus ne répondait qu'au « clic » que le navigateur fabrique après
+  l'appui (s'il ne vient pas, rien ne se passe). Maintenant, pour les dix intrus : leur zone de toucher couvre le
+  dessin et la marge d'un doigt tout autour (8 unités de la scène, 23 à 24 points, 4 à 5 mm sur l'iPad Pro 11 ; 36 à
+  42 unités en tout : 109 à 128 points en paysage, 102 à 119 en portrait, mesurés dans Chrome à la taille de l'iPad
+  Pro 11), par-dessus les parties du volcan ; elle est faite comme celles des parties (un bouton qui ne contient que
+  sa zone ; le dessin est à part, dessous, et ne prend pas le doigt) ; et la question répond au doigt lui-même
+  (l'appui puis le doigt levé au même endroit), comme le magma et le soleil, sans attendre le clic. Chaque doigt
+  compte à part : un autre doigt posé ailleurs (la main qui tient l'iPad) n'empêche pas de répondre ; un doigt resté
+  posé plus de 2,5 s, ou qui a glissé loin, ne répond pas. Le clic reste pour le clavier ; celui qui suit un doigt ne
+  compte pas deux fois, même traité en retard. « Répondre après la question » : un doigt posé pendant la question et
+  levé après ne répond toujours pas. Le dessin ne change pas ; la zone, invisible, ne se voit que quand l'appli la
+  montre : l'aide de Plume (« Regarde, ça brille ici »), le cadre du focus au clavier, le vert de la bonne réponse.
+  **Exception à la règle des 78 points, proposée** (décision D21 de `PROJECT_CONTEXT.md`) : dans la question de
+  l'intrus, sa zone passe avant les parties qu'elle recouvre, qui sont de mauvaises réponses. Ce qui reste à toucher
+  (le plus grand carré, en portrait, mesuré dans Chrome par la relecture indépendante) : le cratère, 16 points sous
+  la glace et 13 sous le chocolat (27 et 24 avant ce lot) ; la cheminée, 44 sous le nounours (55 avant) et 69 sous le
+  glaçon (81 avant) ; le nuage, 65 sous la glace (72 avant) ; le cratère, 72 sous le canard et le ballon (82 avant).
+  Toucher là, c'est toucher l'intrus. Au clavier, chaque partie reste un bouton (Entrée sur « Le cratère » donne son
+  explication).
+  Parcours `tests/e2e/intrus.py` (un vrai doigt simulé, iPad Pro 11, paysage et portrait).
+- **« le » parfois prononcé « l »** : après un verbe, la reconnaissance vocale entendait « Túchela » pour « Touche-le. »
+  (le contrôle de la génération, qui écoute un clip si court après « Je dis », ne l'avait pas vu), et « Glisse le verle
+  le haut du ciel » pour « glisse-le vers le haut du ciel » (la goutte). La voix lit
+  désormais « -leu » (`voix/prononciation.json`, comme « pot deu ya-ourte ») : « Touche-le », « Trouve-le, et
+  touche-le » (l'intrus), « Fais-le monter » (le magma, au début de chaque partie), « fais-le glisser » (le soleil),
+  et ailleurs « glisse-le », « touche-le pour faire pleuvoir », « Suivons-le » (la goutte), « Regarde-le bien »
+  (l'atelier). Huit clips refaits, tous entendus juste, seuls ; les paquets « découvertes » et « atelier » changent.
+  Les 207 phrases du volcan qui disent « le » ont été réécoutées par la reconnaissance vocale : seule « Touche-le. »
+  était entendue de travers (elle pardonne parfois : ce n'est pas une écoute humaine).
+- Pour les tests de bout en bout : `__archipelTest.intrus = ["glace"]` impose les prochains intrus du premier niveau,
+  dans l'ordre ; deux intrus de la même partie du volcan dans une même séance : le second est sauté (une séance ne
+  repose pas la même partie du volcan).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -299,6 +340,7 @@ python3 tests/e2e/offline.py      # démarrage sans Internet
 python3 tests/e2e/voix.py         # voix naturelle : clips, prénom retiré, repli, réglage parent, débit, hors ligne
 python3 tests/e2e/livraison3.py   # le voyage de la goutte, ses six niveaux (captures dans tests/e2e/shots3)
 python3 tests/e2e/volcan.py       # le volcan d'Octave, ses six niveaux, le magma monté au doigt (captures dans tests/e2e/shots5)
+python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à côté du dessin, sans clic, au clavier, après la question
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)

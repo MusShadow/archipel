@@ -112,12 +112,17 @@ describe("le volcan coupé dessiné (la coupe vivante, depuis le lot D)", () => 
       // la coulée a deux tracés, un sur chaque pente ; l'intrus a sa zone à lui
       expect(svg.querySelectorAll(".hit").length).toBe(item.kind === "intrus" ? 7 : 6);
       // une image SVG se touche sur tout son rectangle : le calque des zones est le dernier, au-dessus de tout (sauf
-      // l'intrus, posé par-dessus : son image est dans sa propre zone, plus grande qu'elle)
+      // l'intrus, posé par-dessus : son dessin, puis sa zone, plus grande que lui ; lot G : sa zone, comme celles des
+      // parties, ne contient pas d'image)
       const dernier = svg.lastElementChild!;
       if (item.kind === "intrus") {
-        expect(dernier.getAttribute("data-p")).toBe("intrus");
-        expect(dernier.querySelector('[data-t="intrus"] image')).not.toBeNull();
-        expect(dernier.previousElementSibling!.getAttribute("data-p")).toBe("zones");
+        expect(dernier.getAttribute("data-p")).toBe("intrus-zone");
+        expect(dernier.querySelector('[data-t="intrus"]')).not.toBeNull();
+        expect(dernier.querySelectorAll("image").length).toBe(0);
+        const dessin = dernier.previousElementSibling!;
+        expect(dessin.getAttribute("data-p")).toBe("intrus");
+        expect(dessin.querySelector("image")).not.toBeNull();
+        expect(dessin.previousElementSibling!.getAttribute("data-p")).toBe("zones");
       } else {
         expect(dernier.getAttribute("data-p")).toBe("zones");
         expect(dernier.querySelectorAll("image").length).toBe(0);

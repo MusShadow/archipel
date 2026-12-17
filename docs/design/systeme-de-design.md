@@ -211,7 +211,9 @@ Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que 
   (« dans » : la petite au milieu du contenant, cernée de blanc), deux ou trois fois la même (« deux », « trois »,
   en triangle pour trois), côte à côte (« et »). L'article et son nom sont dans la même case de la ligne.
 - **Le volcan, au premier niveau** : l'intrus est une image de l'imagier posée dans la coupe, cernée de blanc
-  (20 à 26 unités, sa zone de toucher 26 et plus : 80 px sur l'iPad) ; trouvé, il s'envole avec des étincelles. Les
+  (20 à 26 unités ; lot G : sa zone de toucher couvre le dessin et la marge d'un doigt, 8 unités tout autour, soit 36
+  à 42 unités, 102 px et plus sur l'iPad, par-dessus les parties du volcan ; elle ne contient pas l'image, posée
+  dessous) ; trouvé, il s'envole avec des étincelles, sa zone avec lui. Les
   outils d'Octave attendent à côté de lui, dans une pastille papier de 78 px au moins ; on les glisse, ou on touche
   l'endroit ; posés, ils perdent leur pastille (le drone flotte doucement au-dessus du cratère). Ce qu'Octave montre
   est entouré d'un trait doré, sans clignoter ; « oui » et « non » (le pouce de l'imagier, tourné pour « non ») sont à

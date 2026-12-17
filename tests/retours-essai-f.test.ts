@@ -85,7 +85,7 @@ describe("le volcan : au premier niveau, quatre façons de jouer", () => {
   test("l'intrus est bien là où Plume dit de regarder, assez grand pour un doigt", () => {
     for (const x of INTRUS) {
       expect({ id: x.id, dans: DANS[x.ou](x.x, x.y) }).toEqual({ id: x.id, dans: true });
-      expect(x.t).toBeGreaterThanOrEqual(20); // la zone à toucher fait au moins 26 unités (~ 80 points sur l'iPad)
+      expect(x.t).toBeGreaterThanOrEqual(20); // la zone à toucher : le dessin et la marge d'un doigt (lot G), 36 unités et plus
     }
     // chaque partie a ses intrus ; dix intrus en tout
     expect(new Set(INTRUS.map((x) => x.ou))).toEqual(new Set(COUPE_PARTS));

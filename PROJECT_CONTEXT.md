@@ -1,7 +1,8 @@
 # PROJECT_CONTEXT — Archipel 2
 
 Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude ou un autre assistant).
-**État au 9 décembre 2026** : branche `v2` au commit `1d78678` (livraison 5), plus le commit qui ajoute ce fichier.
+**État au 17 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), puis
+le lot G (retours de l'essai sur l'iPad : la glace du volcan au doigt, « le » dit en entier par la voix), commit suivant.
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -48,7 +49,7 @@ Règles qui en découlent, appliquées depuis le début [décision] :
 | Document | Contenu | Quand le lire |
 | --- | --- | --- |
 | `PROJECT_CONTEXT.md` (ce fichier) | règles, état, décisions, méthode, pièges, reprise | toujours, en premier |
-| `README.md` | le comportement détaillé des écrans et des activités, par étape : « Livraison 1 » à « Livraison 3 », « Livraison 2 bis » et les deux « Retours de test » racontent la **v1** ; « Refonte v2 », « Validation finale (livraison 5) » et « Retours de l'essai, lot F » la v2. Puis commandes de développement, pipelines voix et illustrations, organisation du code, publication, iPad, licences | avant de toucher à un écran ou à une activité : lire ce qui le concerne |
+| `README.md` | le comportement détaillé des écrans et des activités, par étape : « Livraison 1 » à « Livraison 3 », « Livraison 2 bis » et les deux « Retours de test » racontent la **v1** ; « Refonte v2 », « Validation finale (livraison 5) » et « Retours de l'essai », lots F et G, la v2. Puis commandes de développement, pipelines voix et illustrations, organisation du code, publication, iPad, licences | avant de toucher à un écran ou à une activité : lire ce qui le concerne |
 | Messages des commits des lots A à E (`git log -1 --format=%B ‹commit›`, commits en 2.4) | ce que ces lots ont changé (voix, grand tri, flotte, marché, goûter, déchets, théâtre, volcan, goutte) : **le README ne le décrit pas**, sa section d'une activité peut donc être dépassée | avant de toucher à l'une de ces activités |
 | En-têtes des parcours `tests/e2e/*.py`, tests `tests/*.test.ts` | le comportement attendu, écrit en clair en tête de chaque fichier (les tests des lots : `retours-essai*.test.ts`, `lis-f`, `theatre-anime`, `scenes-vivantes`…) | pour savoir ce qui est garanti |
 | `docs/design/feuille-de-route-refonte.md` | les livraisons 0 à 5 de la refonte, les décisions prises, les risques et leurs parades | avant une nouvelle livraison |
@@ -112,7 +113,7 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2`, `1d78678` (9 déc. 2026) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2`, lot G (17 déc. 2026 ; le commit après `4abec45`) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -140,14 +141,16 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,6 Mo) ;
+Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,7 Mo) ;
 1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
 
-Qualité au 9 décembre 2026 (tout repassé ce jour-là) : 313 tests unitaires (35 fichiers) ; 21 parcours de bout en bout
-dans Chrome ; l'accessibilité (86 écrans au crible d'axe-core : le test échoue dès un défaut grave ou critique ; le
-rapport complet de la livraison 5 n'en comptait aucun, de toute gravité) ; les performances (60 images par seconde
-partout, dans Chrome sans carte graphique) ; couverture de la voix 100 % (16 360 phrases sur 16 360, inventaire tiré
-avec la graine 42) ; CI « Vérifier » et « Publier Archipel » au vert pour `1d78678`.
+Qualité au 17 décembre 2026 (lot G, tout repassé ce jour-là) : 323 tests unitaires (36 fichiers) ; 22 parcours de bout
+en bout dans Chrome (la série complète, l'un après l'autre, sur la première version du lot G ; après la relecture
+indépendante, `intrus` et `volcan` repassés sur la version finale) ; l'accessibilité (86 écrans au crible d'axe-core,
+aucune erreur ; le test échoue dès un défaut grave ou critique ; sa graine ne tombe pas sur une question de l'intrus,
+que la relecture a passée à axe-core à part : aucun défaut) ; les performances (60 images par seconde partout, dans
+Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 16 361, inventaire tiré avec la graine
+42). La CI de `4abec45` était au vert ; celle du lot G se vérifie après l'envoi (10.2, étape 10).
 
 ### 2.3 Envisagé, pas fait
 
@@ -178,7 +181,8 @@ Aucune nouvelle fonctionnalité n'est décidée après la livraison 5.
 | 8 déc. | Lot F, 1re partie | Lis et trouve de 29 à 97 mots, volcan enrichi, « Répondre après la question », voix | `2813ff0` |
 | 8 déc. | Lot F, 2e partie | le théâtre de Pico animé | `f58acca` |
 | 9 déc. | Livraison 5 : validation finale | données, hors-ligne et mises à jour, espace parent et confidentialité, accessibilité, performances, captures finales | `1d78678` |
-| 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | commit suivant |
+| 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | `a8cdf6d`, `4abec45` |
+| 17 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -229,8 +233,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
-(`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, scènes et
-fêtes activées, réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
+(`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
+du volcan imposés, scènes et fêtes activées, réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
 ### 3.3 Branches, CI et publication
@@ -312,6 +316,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D18 | « Répondre après la question » : réglage par enfant, désactivé par défaut (lot F) | toujours actif | demande du propriétaire après un essai [constaté] | réponses pâles et sans effet pendant la question | active |
 | D19 | Exceptions voulues aux règles de design : zoom à deux doigts bloqué (`user-scalable=no` ; le Zoom de l'iPad marche) ; un mot court d'une histoire garde sa largeur (moins de 78 px de large, 85 px de haut) | — | un enfant qui zoome par accident ne sait pas revenir ; espacement régulier pour un lecteur débutant | documentées dans le README (« Validation finale ») | active |
 | D20 | v1 après la livraison 5 : reste en ligne, figée ; sur l'iPad, reprendre les progrès dans Archipel 2, garder une copie de la sauvegarde, ressaisir la clé des histoires, réenregistrer le studio voix, puis retirer l'icône de la v1 après quelques semaines | — | — | rien à coder | **proposée** |
+| D21 | Lot G : dans la question de l'intrus du volcan, la zone de l'intrus (son dessin et la marge d'un doigt) passe avant les parties qu'elle recouvre ; ce qui reste à toucher du cratère sous la glace et le chocolat fait 13 à 16 points (24 à 27 avant), exception à la règle des 78 points | une marge plus petite du côté des parties ; une glace et un chocolat plus grands ou ailleurs | ces parties sont de mauvaises réponses ; la glace, au bord du cratère, doit répondre à un doigt d'enfant un peu à côté | README, « Retours de l'essai, lot G » ; au clavier, chaque partie reste un bouton | **proposée** |
 
 ---
 
@@ -381,6 +386,19 @@ reprise : `PROJECT_CONTEXT.md`, `scripts/e2e.sh` (lance les parcours l'un après
 `docs/reprise-voix.md`, ligne `theatre_scene.py` ajoutée à `scripts/illustration/LISEZMOI.md`, variable `CHROME`
 respectée par tous les parcours.
 
+Puis le lot G (17 décembre, deux retours de l'essai sur l'iPad ; détail dans le README, « Retours de l'essai, lot G ») :
+- `src/activities/volcan.ts` : l'intrus du volcan (la glace, le chocolat au bord du cratère, et les huit autres) a une
+  zone de toucher qui couvre son dessin et la marge d'un doigt (`MARGE_DOIGT`, `zoneIntrus`), séparée du dessin et
+  posée par-dessus les parties ; la question répond au doigt lui-même (`repondreAuDoigt` : `pointerdown` puis
+  `pointerup`, priorité à la zone de l'intrus ; le clic reste pour le clavier et VoiceOver, ignoré 700 ms après un
+  doigt levé). Crochet de test `__archipelTest.intrus` (impose les prochains intrus du premier niveau).
+- `voix/prononciation.json` : « -le » après un mot est lu « -leu » ; huit clips refaits (paquets « découvertes » et
+  « atelier »).
+- Tests : `tests/retours-essai-g.test.ts`, nouveau parcours `tests/e2e/intrus.py` (événements tactiles réels par
+  CDP, avec un rayon de doigt ; il peut aussi avaler le clic qui suit un appui, comme Safari peut le faire).
+- Les modèles et le cache de la voix (section 3.5) ont été repris de GitHub dans `/home/claude/voix/` : la génération
+  ne refait que les clips changés (21 s pour huit clips).
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -399,9 +417,9 @@ Dette connue (rien de bloquant) :
 
 ### 8.1 L'essai avec l'enfant sur l'iPad n'a pas encore eu lieu
 
-- Constaté : la livraison 5 est validée dans Chrome. Des essais sur l'iPad ont donné les lots A à F [constaté] ; l'essai
-  complet de la livraison 5 (paysage et portrait), avec l'enfant, en suivant la liste du mode d'emploi, n'a pas eu lieu
-  à la date de ce document.
+- Constaté : la livraison 5 est validée dans Chrome. Des essais sur l'iPad ont donné les lots A à G [constaté] (le lot
+  G, le 17 décembre : la glace du volcan, « le » avalé par la voix) ; on ne sait pas si l'essai complet de la livraison
+  5 (paysage et portrait, avec l'enfant, en suivant la liste du mode d'emploi) a eu lieu.
 - Attendu : le propriétaire fait l'essai et rapporte ce qui coince.
 - Prochaine action : lui demander ce qu'a donné l'essai ; trier ses retours en lots (section 10).
 
@@ -411,6 +429,14 @@ Dette connue (rien de bloquant) :
 - Les 60 images par seconde et l'ouverture du rideau du théâtre (mesurées dans Chrome sans carte graphique).
 - Les temps de démarrage (accueil 0,2 s, carte 1,3 s, mesurés dans Chrome sur l'ordinateur de test).
 - L'effet de `navigator.storage.persist()` dans Safari.
+- Lot G : la glace du volcan au doigt. Dans Chrome, un appui au centre de la glace marchait déjà ; on n'a pas su ce
+  qui se passait exactement sur l'iPad (rien du tout, ou Plume qui parle du nuage ou du cratère ?). [hypothèse] Deux
+  causes possibles, toutes deux traitées : un doigt un peu à côté du dessin (la zone ne dépassait le dessin que de 12
+  points) ; un « clic » que Safari n'aurait pas fabriqué après l'appui (rien dans le code ne montre pourquoi il ne le
+  ferait pas). À vérifier avec l'enfant : la glace et le chocolat répondent au doigt, en paysage et en portrait. Les
+  autres questions de la coupe (« Touche le cratère », l'étape 2 de « Octave se trompe », toucher l'endroit pour un
+  outil) répondent toujours au clic seul : si la cause était un clic absent, elles auraient le même défaut ; les
+  essais des lots D à F n'en ont rien dit [constaté].
 - [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
   Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
   (`v2` et `main`) le présentent comme acquis.
@@ -439,7 +465,8 @@ Dette connue (rien de bloquant) :
 - Constaté : pendant la livraison 5, `appuis` a échoué dans une série de trois Chrome en parallèle (un double appui en
   portrait), et `seance` et `vivant` se sont montrés fragiles de la même façon ; cause supposée : un appui simulé qui
   arrive en retard sous la charge [hypothèse]. Série du 9 décembre, l'un après l'autre : les 21 parcours passés,
-  ceux-là compris.
+  ceux-là compris. Série du 17 décembre (lot G) : les 22 passés du premier coup, alors qu'une relecture faisait tourner
+  d'autres Chrome à côté.
 - Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
   de conclure à un bug.
 
@@ -454,8 +481,9 @@ Dette connue (rien de bloquant) :
 
 Rien n'est décidé au-delà de la livraison 5. Ordre proposé [proposition] :
 
-1. **Essai avec l'enfant** (8.1) et observation des points de 8.2. Dépend du propriétaire.
-2. **Corrections issues de l'essai**, par lots. Dépend de 1.
+1. **Essai avec l'enfant** (8.1) et observation des points de 8.2, dont le lot G (la glace du volcan, « Touche-le »).
+   Dépend du propriétaire.
+2. **Corrections issues de l'essai**, par lots (le lot G est fait ; les suivants : H, I…). Dépend de 1.
 3. **Décision sur la v1** (D20), et une étiquette pour la v2 (par exemple `v2.0` sur `1d78678`, pour pouvoir y
    revenir ; seule `v1.0` existe). Dépend du propriétaire ; rien à coder.
 4. **Robustesse des mises à jour et du démarrage** (8.3, 8.4), seulement si observé ou si le propriétaire le veut.
@@ -496,15 +524,15 @@ Rien n'est décidé au-delà de la livraison 5. Ordre proposé [proposition] :
 
 ### 10.3 Vérifier (à lancer avant chaque commit)
 
-Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude :
+Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 17 décembre pour `intrus`) :
 
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 313 tests unitaires (moteur, contenus, voix, activités, données) | environ 1 min 30 |
+| `bun test` | 323 tests unitaires (moteur, contenus, voix, activités, données) | environ 1 min 30 |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 21 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 42 min (dont `vivant` 11 min et `jeux` 5 min) |
+| `bash scripts/e2e.sh` | les 22 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
 | `bash scripts/e2e.sh accessibilite` | 86 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
@@ -552,7 +580,7 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 
 ### 10.7 Préparer une nouvelle version
 
-- Nommer [proposition] : les retours d'un essai continuent les lettres (lot G, H…) ; un chantier plus large devient
+- Nommer [proposition] : les retours d'un essai continuent les lettres (lot H, I… ; le lot G est fait) ; un chantier plus large devient
   « livraison 6 » ; une étiquette `v2.x` sur chaque version publiée, si le propriétaire le veut (section 9).
 - Faire évoluer les données [proposition] : un champ nouveau est facultatif, avec sa valeur par défaut dans
   `normalize()` (`src/services.ts`) ; ne jamais renommer ni retirer un champ sans reprendre les anciennes données ; ne
@@ -685,8 +713,8 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le commit du dossier de reprise au-dessus de `1d78678`, ou plus
-   récent), `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le commit du lot G au-dessus de `4abec45`, ou plus récent),
+   `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2).
 5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les

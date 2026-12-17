@@ -194,7 +194,15 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90, aid
             errors.append(f"{prefix} : {k} : l'hôte du coin {'reste' if dedans else 'disparaît'} (Octave {'dans' if dedans else 'hors de'} la scène)")
         if n == mistake_at or (k in ("intrus", "outil", "erreur") and k not in erreurs_vues):
             erreurs_vues.add(k)
-            bad = [c for c in it["choices"] if c != it["target"] and c != "intrus"][0]
+            bads = [c for c in it["choices"] if c != it["target"] and c != "intrus"]
+            if k == "intrus":
+                # lot G : la zone de l'intrus (son dessin et la marge d'un doigt) passe avant les parties qu'elle recouvre
+                z = page.locator('.vv [data-t="intrus"] rect.hit').bounding_box()
+                def dehors(c):
+                    px, py = part_point(page, c)
+                    return not (z["x"] <= px <= z["x"] + z["width"] and z["y"] <= py <= z["y"] + z["height"])
+                bads = [c for c in bads if dehors(c)] or bads
+            bad = bads[0]
             s0 = len(spoken(page))
             if k in ("partie", "intrus", "outil"):
                 page.mouse.click(*part_point(page, bad))

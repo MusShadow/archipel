@@ -295,6 +295,7 @@ export const VOLCAN_VIVANT_CSS = `
 .vv .vpart.montree rect.hit{fill:rgba(255,193,69,.16);stroke:#FFC145;stroke-width:2.2}
 .vv .vpart.montree path.hit{stroke:#FFC145;stroke-opacity:.34}
 .vv .vintrus-im{filter:drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #fff) drop-shadow(0 1.2px 1.2px rgba(39,48,67,.35))}
+.vv .vintrus{pointer-events:none} /* lot G : le dessin de l'intrus ne prend pas le doigt ; sa zone, par-dessus, le prend */
 .vv.vv-attend .vpart .hit{pointer-events:none}
 .vv.vv-attend .vpart{cursor:default}
 .verreur-wrap{display:flex;align-items:center;justify-content:center;gap:max(12px,calc(var(--u) * 24));width:100%;min-width:0}
