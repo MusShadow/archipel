@@ -270,7 +270,8 @@ Deux retours de l'essai sur l'iPad, dans le volcan d'Octave.
   compte pas deux fois, même traité en retard. « Répondre après la question » : un doigt posé pendant la question et
   levé après ne répond toujours pas. Le dessin ne change pas ; la zone, invisible, ne se voit que quand l'appli la
   montre : l'aide de Plume (« Regarde, ça brille ici »), le cadre du focus au clavier, le vert de la bonne réponse.
-  **Exception à la règle des 78 points, proposée** (décision D21 de `PROJECT_CONTEXT.md`) : dans la question de
+  **Exception voulue à la règle des 78 points** (décision D21 de `PROJECT_CONTEXT.md`, prise par le propriétaire le
+  18 décembre 2026) : dans la question de
   l'intrus, sa zone passe avant les parties qu'elle recouvre, qui sont de mauvaises réponses. Ce qui reste à toucher
   (le plus grand carré, en portrait, mesuré dans Chrome par la relecture indépendante) : le cratère, 16 points sous
   la glace et 13 sous le chocolat (27 et 24 avant ce lot) ; la cheminée, 44 sous le nounours (55 avant) et 69 sous le
