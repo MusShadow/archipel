@@ -1,8 +1,9 @@
 # PROJECT_CONTEXT — Archipel 2
 
 Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude ou un autre assistant).
-**État au 17 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), puis
-le lot G (retours de l'essai sur l'iPad : la glace du volcan au doigt, « le » dit en entier par la voix), commit suivant.
+**État au 19 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
+lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entier par la voix), puis la livraison 6 en
+cours (nouveaux contenus) : lot 1, 1re partie (le tracé au doigt et sa page d'essai), commit suivant.
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -49,7 +50,7 @@ Règles qui en découlent, appliquées depuis le début [décision] :
 | Document | Contenu | Quand le lire |
 | --- | --- | --- |
 | `PROJECT_CONTEXT.md` (ce fichier) | règles, état, décisions, méthode, pièges, reprise | toujours, en premier |
-| `README.md` | le comportement détaillé des écrans et des activités, par étape : « Livraison 1 » à « Livraison 3 », « Livraison 2 bis » et les deux « Retours de test » racontent la **v1** ; « Refonte v2 », « Validation finale (livraison 5) » et « Retours de l'essai », lots F et G, la v2. Puis commandes de développement, pipelines voix et illustrations, organisation du code, publication, iPad, licences | avant de toucher à un écran ou à une activité : lire ce qui le concerne |
+| `README.md` | le comportement détaillé des écrans et des activités, par étape : « Livraison 1 » à « Livraison 3 », « Livraison 2 bis » et les deux « Retours de test » racontent la **v1** ; « Refonte v2 », « Validation finale (livraison 5) », « Retours de l'essai », lots F et G, et « Livraison 6 », la v2. Puis commandes de développement, pipelines voix et illustrations, organisation du code, publication, iPad, licences | avant de toucher à un écran ou à une activité : lire ce qui le concerne |
 | Messages des commits des lots A à E (`git log -1 --format=%B ‹commit›`, commits en 2.4) | ce que ces lots ont changé (voix, grand tri, flotte, marché, goûter, déchets, théâtre, volcan, goutte) : **le README ne le décrit pas**, sa section d'une activité peut donc être dépassée | avant de toucher à l'une de ces activités |
 | En-têtes des parcours `tests/e2e/*.py`, tests `tests/*.test.ts` | le comportement attendu, écrit en clair en tête de chaque fichier (les tests des lots : `retours-essai*.test.ts`, `lis-f`, `theatre-anime`, `scenes-vivantes`…) | pour savoir ce qui est garanti |
 | `docs/design/feuille-de-route-refonte.md` | les livraisons 0 à 5 de la refonte, les décisions prises, les risques et leurs parades | avant une nouvelle livraison |
@@ -74,6 +75,8 @@ lire ; un autre assistant ne le peut pas, il faut les exporter) :
 - « Archipel sur l'iPad — mode d'emploi » (installation, reprise des progrès de la v1, Accès guidé, sauvegarde,
   liste d'essai avec l'enfant) : https://claude.ai/artifact/SH4i56acbb6aTzi4ZGD7KY
 - Plan de refonte, avec la section « Tes décisions » et les réponses du propriétaire : https://claude.ai/artifact/252A4r7Gdzv7b8MhCFVPdx
+- Plan de la livraison 6, avec ses réponses et la section « Décisions du 19 décembre » : https://claude.ai/artifact/SoXmJAE733uJ3spGKD9dkC ;
+  écoute des sons des lettres en vraie voix (essai du lot 2, validé) : https://claude.ai/artifact/EW3gAV8qZxRsUEKqg62nBR
 - Comptes rendus visuels : validation finale https://claude.ai/artifact/DNgfdBX1V4rGDPuFMePeBo ;
   lot F2 https://claude.ai/artifact/FUqR7sq8oZK4MeFsdM1zDn ; lot F1 https://claude.ai/artifact/UBiT2Aoo8ErabTvfiXaqGG ;
   lots D bis et E https://claude.ai/artifact/Az6ZTgtqEBNwCt5DHNLDhU ; lot D https://claude.ai/artifact/FTtDUp54PsaTbMWAwy5Fye ;
@@ -113,11 +116,13 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2`, lot G (17 déc. 2026 ; le commit après `4abec45`) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1, 1re partie (19 déc. 2026, commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
 La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre le système de design en taille réelle.
+La page cachée https://musshadow.github.io/archipel/v2/#essai-trace sert à l'essai du tracé avec l'enfant (lot 1 de la
+livraison 6) : rien n'y est enregistré ni envoyé.
 
 ### 2.2 Ce que l'appli contient
 
@@ -144,6 +149,10 @@ Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studi
 Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,7 Mo) ;
 1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
 
+Au 19 décembre (livraison 6, lot 1, 1re partie) : 378 tests unitaires (38 fichiers), types vérifiés ; parcours repassés :
+`essai_trace` (nouveau, 21 vérifications, axe-core compris), `livraison2` (le dessin passe par la brique « doigt »),
+`smoke` et `intrus` ; la voix ne change pas (aucune phrase nouvelle). Le reste ne change pas depuis le lot G.
+
 Qualité au 17 décembre 2026 (lot G, tout repassé ce jour-là) : 323 tests unitaires (36 fichiers) ; 22 parcours de bout
 en bout dans Chrome (la série complète, l'un après l'autre, sur la première version du lot G ; après la relecture
 indépendante, `intrus` et `volcan` repassés sur la version finale) ; l'accessibilité (86 écrans au crible d'axe-core,
@@ -159,7 +168,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
-Aucune nouvelle fonctionnalité n'est décidée après la livraison 5.
+La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, sections 7 et 9.
 
 ### 2.4 Historique des livraisons
 
@@ -182,7 +191,8 @@ Aucune nouvelle fonctionnalité n'est décidée après la livraison 5.
 | 8 déc. | Lot F, 2e partie | le théâtre de Pico animé | `f58acca` |
 | 9 déc. | Livraison 5 : validation finale | données, hors-ligne et mises à jour, espace parent et confidentialité, accessibilité, performances, captures finales | `1d78678` |
 | 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | `a8cdf6d`, `4abec45` |
-| 17 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix | commit suivant |
+| 17-18 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix ; décision D21 | `2f207e4`, `25087eb` |
+| 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -226,6 +236,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/identite.ts` | toutes les clés de stockage et noms de caches de la v2 |
 | `src/design/` | jetons (`jetons.ts`), composants, dessins, marionnettes |
 | `src/iles.ts`, `src/fete.ts`, `src/stories.ts`, `src/vitrine.ts` | îles extensibles, fêtes, histoires sur mesure, vitrine |
+| `src/traces.ts`, `src/doigt.ts` | modèles des capitales et des chiffres et correction d'un tracé (sans DOM, testé) ; brique « doigt » (un seul doigt suivi) |
+| `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
 | `scripts/illustration/` | atelier d'illustration (Python) |
@@ -317,6 +329,20 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D19 | Exceptions voulues aux règles de design : zoom à deux doigts bloqué (`user-scalable=no` ; le Zoom de l'iPad marche) ; un mot court d'une histoire garde sa largeur (moins de 78 px de large, 85 px de haut) | — | un enfant qui zoome par accident ne sait pas revenir ; espacement régulier pour un lecteur débutant | documentées dans le README (« Validation finale ») | active |
 | D20 | v1 après la livraison 5 : reste en ligne, figée ; sur l'iPad, reprendre les progrès dans Archipel 2, garder une copie de la sauvegarde, ressaisir la clé des histoires, réenregistrer le studio voix, puis retirer l'icône de la v1 après quelques semaines | — | — | rien à coder | **proposée** |
 | D21 | Lot G : dans la question de l'intrus du volcan, la zone de l'intrus (son dessin et la marge d'un doigt) passe avant les parties qu'elle recouvre ; ce qui reste à toucher du cratère sous la glace et le chocolat fait 13 à 16 points (24 à 27 avant), exception à la règle des 78 points | une marge plus petite du côté des parties ; une glace et un chocolat plus grands ou ailleurs | ces parties sont de mauvaises réponses ; la glace, au bord du cratère, doit répondre à un doigt d'enfant un peu à côté | README, « Retours de l'essai, lot G » ; au clavier, chaque partie reste un bouton | active (exception voulue, décidée par le propriétaire le 18 déc. 2026) |
+| D22 | Livraison 6 : une île du Ciel (nouvel hôte, carte redessinée, huit îles) pour l'espace et le temps ; les métiers sur l'île des Découvertes ; les autres activités nouvelles sur des places libres | tout sur des places libres ; l'espace au Port ; un deuxième quartier des Découvertes | choix du propriétaire, plan de la livraison 6 (19 déc. 2026) | la carte et l'hôte au lot 3 | active |
+| D23 | Sons des lettres en vraie voix : la comédienne du corpus SIWIS (licence CC BY 4.0), sons découpés dans de vrais mots puis tenus ; les 26 sons validés à l'écoute ; p, t, d, b, c, g avec un petit e | sons fabriqués par synthèse (refusés à l'écoute : « pas du tout au niveau des attentes ») ; la voix du parent ; une voix payante | le propriétaire a validé l'essai à l'écoute [constaté] | crédit dans le README (Licences) au lot 2 | active |
+| D24 | Sons connus : l'appli propose d'avancer d'un son, le parent confirme ; il décidera après l'essai si elle avance seule | avance automatique dès le début | choix du propriétaire | lot 2 | active |
+| D25 | Alphabet : les 26 sons actuels ; eu, è, au, gn plus tard, à la fin de l'ordre | les ajouter tout de suite | choix du propriétaire | — | active |
+| D26 | Écriture : les capitales, puis la cursive, toutes deux au lot 1 (« J'écris avec Kiki » : capitales aux niveaux 1 à 4, cursive aux niveaux 5 et 6) ; le sens des traits est montré pour les capitales et les chiffres (un trait à l'envers passe, Kiki remontre le geste), compté pour la cursive | compter le sens partout ; la cursive au lot 7 | choix du propriétaire ; la cursive avancée au lot 1 le 19 déc. (« Lot 1 ») | `src/traces.ts` mesure le sens de chaque trait | active |
+| D27 | Chiffres : le 1 avec son petit trait de départ, le 7 sans barre ; le zéro au niveau 5 | le 7 barré | choix du propriétaire | modèles de `src/traces.ts` | active |
+| D28 | Horloge : heures pile, demi-heures, puis quarts d'heure à un niveau plus haut ; but : lire l'heure numérique hh:mm | s'arrêter aux heures pile | choix du propriétaire | lot 4 | active |
+| D29 | Planètes : Pluton est une planète naine, dite au niveau 5 | la taire | choix du propriétaire | lot 3 | active |
+| D30 | Corps : « dedans » au palier 3, sans maladies, organes intimes ni nombre d'os, avec plus de détail sur la digestion (estomac, foie, intestins, rectum) | — | choix du propriétaire | lot 3 ; faits vérifiés dans des sources sûres | active |
+| D31 | Métiers : autant de femmes que d'hommes ; les numéros d'urgence 15, 17, 18 et 112 au niveau 6 | — | choix du propriétaire | lot 7 | active |
+| D32 | Un enfant plus jeune (3-4 ans) : « Premiers pas », séance de 8 minutes, ses propres enregistrements du studio voix en plus des communs | — | choix du propriétaire | lot 2 | active |
+| D33 | Orchestre : 30 instruments ou plus, par niveaux, si chacun existe en enregistrement libre (à vérifier au lot 5) | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants [constaté] | lot 5 | active |
+| D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
+| D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
 
 ---
 
@@ -399,6 +425,28 @@ Puis le lot G (17 décembre, deux retours de l'essai sur l'iPad ; détail dans l
 - Les modèles et le cache de la voix (section 3.5) ont été repris de GitHub dans `/home/claude/voix/` : la génération
   ne refait que les clips changés (21 s pour huit clips).
 
+Puis la livraison 6, lot 1, 1re partie (19 décembre ; détail dans le README, « Livraison 6 ») :
+- `src/traces.ts` (nouveau, sans DOM) : modèles des capitales (accentuées comprises), du trait d'union et des
+  chiffres ; correction d'un tracé (`noter`, `reussi`, `raison`, `sensSur`, `precisionTrait`, et ses réglages :
+  `RAYONS`, `TOUCHER`, `POINT`, `TROU`, `NEED_FERME`, `SUIVI_MIN`, `HORS_MAX`, `SURPLUS_MAX`, `PRECISION_MIN`) ; `prenomEnCapitales` (pour
+  le niveau 4 de « J'écris avec Kiki ») ; `reconnaitre` (un chiffre écrit sans modèle, niveau 4 des chiffres de
+  Basile ; pas encore au point, 8.7).
+- `src/doigt.ts` (nouveau) : la brique « doigt ». `src/screens/draw.ts` : le tableau du dessin pas à pas et du miroir
+  l'utilise. Différences voulues : la capture perdue finit le trait (la garde des doubles appuis pouvait avaler le
+  `pointerup`), le bouton droit de la souris ne dessine plus, un nouveau premier doigt finit un trait au doigt resté
+  ouvert (`livraison2` repassé).
+- `src/main.ts` : le retour arrière depuis la page d'essai demande confirmation si des essais ne sont pas copiés.
+- `src/screens/planche.ts` (planche de tracé) et `src/screens/essai_trace.ts` (page `#essai-trace`, branchée dans
+  `src/main.ts` comme la vitrine) : nouveaux.
+- La relecture indépendante (deux passages) a trouvé, entre autres, qu'une paume posée après le doigt lui volait le
+  trait, qu'une paume qui frémit gardait la main, que taper le long des traits les validait, qu'un C passait pour un O
+  et qu'un 1 sans son petit trait passait : corrigé et testé (règles de la planche et de la correction, README).
+  Restent connus : un Q tracé sur le O passe (sa queue est un trait à part, peu hors du modèle) ; `reconnaitre` (8.7).
+- Tests : `tests/traces.test.ts`, `tests/planche.test.ts`, parcours `tests/e2e/essai_trace.py` (ajouté à
+  `scripts/e2e.sh`). Aucune phrase nouvelle : la voix ne change pas (la page d'essai ne parle pas).
+- Pas encore d'activité ni de compétence nouvelle : elles viennent dans la suite du lot, après l'essai (8.7), avec la
+  cursive (D26).
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -475,11 +523,42 @@ Dette connue (rien de bloquant) :
 - La sauvegarde contient le code parent en clair ; la clé API est gardée en clair sur l'appareil.
 - Les histoires sur mesure sont lues par la voix de l'appareil (leur texte n'existe pas à l'avance).
 
+### 8.7 Tolérances du tracé à régler sur de vrais tracés [hypothèse]
+
+- Constaté : les seuils de la correction (tolérance 9 unités sur 100, couverture à 0,8 × la tolérance, trait fait à
+  75 % couvert et 85 % pour un trait fermé, chaque morceau entre deux coins à 75 %, morceau oublié au plus 15 %, suivi
+  sur 40 %, toucher sous 4 unités, point du tréma à 0,7 × la tolérance, la moitié de l'encre à moins de 1,35 × la
+  tolérance, pas plus de 20 unités d'encre hors du modèle par trait, gribouillis au-delà de 2,5 fois ce qu'un trait
+  d'encre couvre, trait « loin » sous 35 %) et le choix du doigt quand une paume est posée ont été réglés sur des tracés simulés
+  (tests), jamais sur le doigt d'un enfant. Le texte copié les rappelle (`reglages`).
+- Constaté par la relecture : `reconnaitre` lit un 1 en simple barre comme un 7, un 0 étroit comme un 8, un 1 avec un
+  socle comme un 2. À reprendre avec le niveau 4 des chiffres de Basile (écrire sans modèle), avec ces variantes en
+  tests.
+- Constaté : sur le corps pâle, les repères (trait fait, petits points, point vert) contrastent à 3:1 au moins ; à
+  observer pendant l'essai.
+- [hypothèse] Safari donne la taille du contact (`width`, `height` des événements du doigt) ; si non, seule la
+  position compte pour écarter une paume. Le texte copié de la page d'essai le dira (`i.w`, `i.h`).
+- Prochaine action : l'essai `#essai-trace` avec l'enfant (six lettres, quatre chiffres, paysage et portrait), le texte
+  « Copier les tracés » collé dans la conversation, puis régler les seuils avant d'écrire les activités du lot 1.
+
 ---
 
 ## 9. Feuille de route
 
-Rien n'est décidé au-delà de la livraison 5. Ordre proposé [proposition] :
+**Livraison 6, décidée le 19 décembre** (plan et décisions D22 à D35) : sept lots, chacun utilisable seul.
+
+1. **Le tracé** : la brique « doigt », la correction du tracé et la page d'essai (1re partie, faite) ; puis les
+   modèles de la cursive (lettres attachées, sens compté, D26) et, après l'essai (8.7), « J'écris avec Kiki » (Atelier :
+   capitales aux niveaux 1 à 4, le prénom au niveau 4 ; cursive aux niveaux 5 et 6, lettres puis petits mots) et
+   « Les chiffres de Basile » (Nombres, six niveaux), leurs compétences, leurs lieux dessinés, la voix.
+2. **Les sons** : les sons de Mona en vraie voix (D23), les sons suivis (D24), « Premiers pas » pour un enfant plus
+   jeune (D32).
+3. **Le corps et l'espace** : « Mon corps » ; l'île du Ciel (carte à huit îles, nouvel hôte) et le voyage dans l'espace.
+4. **Le temps**, dans l'île du Ciel : l'horloge (D28), les jours, les mois, les saisons.
+5. **L'orchestre** de Kiki (D33). 6. **Raisonner** : casse-têtes de Rico, défis de Basile. 7. **Les métiers**. Puis
+   une validation finale.
+
+Autour de la livraison 6, ordre proposé [proposition] :
 
 1. **Essai avec l'enfant** (8.1) et observation des points de 8.2, dont le lot G (la glace du volcan, « Touche-le »).
    Dépend du propriétaire.
@@ -529,10 +608,10 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 323 tests unitaires (moteur, contenus, voix, activités, données) | environ 1 min 30 |
+| `bun test` | 378 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 22 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
+| `bash scripts/e2e.sh` | les 23 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
 | `bash scripts/e2e.sh accessibilite` | 86 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
@@ -580,8 +659,9 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 
 ### 10.7 Préparer une nouvelle version
 
-- Nommer [proposition] : les retours d'un essai continuent les lettres (lot H, I… ; le lot G est fait) ; un chantier plus large devient
-  « livraison 6 » ; une étiquette `v2.x` sur chaque version publiée, si le propriétaire le veut (section 9).
+- Nommer [proposition] : les retours d'un essai continuent les lettres (lot H, I… ; le lot G est fait) ; un chantier
+  plus large devient une livraison, dont les lots sont numérotés (la livraison 6 : lots 1 à 7) ; une étiquette `v2.x`
+  sur chaque version publiée, si le propriétaire le veut (section 9).
 - Faire évoluer les données [proposition] : un champ nouveau est facultatif, avec sa valeur par défaut dans
   `normalize()` (`src/services.ts`) ; ne jamais renommer ni retirer un champ sans reprendre les anciennes données ; ne
   changer `version: 1` qu'avec une migration ; vérifier qu'une ancienne sauvegarde se restaure toujours
@@ -609,7 +689,7 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - La décision sur la v1 (D20) : proposée, pas confirmée.
 - Les alternatives étudiées pour la v1 (D1) : dans la proposition de la v1 (document externe), pas dans le dépôt.
 - La raison exacte du choix des marionnettes plutôt que des vidéos (D17) : non écrite.
-- Aucun objectif pédagogique daté ni nouvelle activité n'est fixé après la livraison 5.
+- Les tolérances du tracé sur le doigt d'un enfant (8.7).
 
 ---
 
@@ -702,7 +782,8 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Studio voix | les phrases que le parent enregistre lui-même (bonjour, bravo, effort, au revoir) |
 | Histoires sur mesure | histoires écrites par l'API Claude avec la clé du parent |
 | Atelier d'illustration, imagier, vitrine | la fabrique des images, les images des mots, la page cachée du système de design |
-| Livraison, lot | une étape de la refonte (0 à 5), un paquet de retours d'essai (A à F) |
+| Livraison, lot | une étape de la refonte (0 à 5) ou la livraison 6 (nouveaux contenus) ; un paquet de retours d'essai (A à G) ou une partie d'une livraison (lots 1 à 7 de la livraison 6) |
+| Tracé, planche, brique « doigt » | l'écriture au doigt sur un modèle ; la surface où l'on trace ; le code commun qui suit un seul doigt |
 | Relecture indépendante | relecture d'un changement par un agent neuf, qui n'a pas vu le travail |
 | Cohabitation | v1 et v2 sur le même site, chacune avec son stockage |
 | Accès guidé | réglage de l'iPad qui verrouille l'appareil sur l'appli |
@@ -713,10 +794,11 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le commit du lot G au-dessus de `4abec45`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 1 de la livraison 6 au-dessus de `25087eb`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
-4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2).
+4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et
+   l'essai du tracé (8.7) ; reprendre la livraison 6 là où elle en est (section 9).
 5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les
    questions, et attendre la réponse.
 6. Avant de finir : vérifications (10.3), voix si besoin, documentation et ce fichier à jour, construction, commit en

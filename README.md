@@ -36,6 +36,7 @@ des personnages et les émotions du théâtre de Pico, le carnet qu'on feuillett
 peints, les écrans à part dans le cadre des activités, l'espace parent harmonisé), **4** (animations et décor vivant)
 et **4 bis** (les derniers jeux dessinés).
 La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre les fondations en taille réelle.
+La **livraison 6** (nouveaux contenus) est en cours : voir sa section, après celles des lots F et G.
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
@@ -292,6 +293,65 @@ Deux retours de l'essai sur l'iPad, dans le volcan d'Octave.
   dans l'ordre ; deux intrus de la même partie du volcan dans une même séance : le second est sauté (une séance ne
   repose pas la même partie du volcan).
 
+## Livraison 6 : nouveaux contenus (en cours)
+
+Le plan est le document « Archipel 2 — plan de la livraison 6 », dans le compte claude.ai du propriétaire ; ses
+décisions sont les D22 à D35 de `PROJECT_CONTEXT.md`. Sept lots : le tracé (capitales, chiffres et cursive), les sons
+des lettres en vraie voix, le corps humain et l'île du Ciel avec l'espace, le temps, l'orchestre, raisonner, les
+métiers.
+
+### Lot 1, 1re partie : le tracé au doigt, et son essai
+
+- **La brique « doigt »** (`src/doigt.ts`) : une surface suit un seul doigt, du moment où il se pose
+  (`pointerdown`) à celui où il se lève (`pointerup`), avec ses points (même ceux que le navigateur regroupe, à
+  0,35 unité d'écart au moins), leurs temps, et la taille du contact, la plus grande vue pendant le trait (une paume
+  s'élargit en s'appuyant). Un deuxième doigt posé en même temps est ignoré, sauf si la surface le préfère (le
+  premier trait est alors annulé). Un trait coupé par le système (`pointercancel`) finit comme un doigt levé, ou
+  s'annule si la surface le demande ; la capture perdue sans doigt levé finit toujours le trait ; un nouveau premier
+  doigt alors qu'un trait au doigt est en cours veut dire que le doigt d'avant est parti sans qu'on le voie (un trait
+  au crayon, lui, continue). Le dessin pas à pas et le miroir de Kiki passent aussi par elle
+  (`tests/e2e/livraison2.py`).
+- **Les modèles** (`src/traces.ts`, sans DOM, testé) : les 26 capitales, les capitales accentuées d'un prénom
+  (À Â Ä Ç É È Ê Ë Î Ï Ô Ö Ù Û Ü Ÿ), le trait d'union et les chiffres de 0 à 9, en traits rangés dans l'ordre où on
+  les fait. Les traits droits descendent, sauf le petit trait du 1 (il monte) et le côté droit du U (il remonte) ;
+  les ronds partent du haut et tournent vers la gauche (le C et le G partent en haut à droite) ; le 1 a son petit
+  trait, le 7 n'a pas de barre (D27). Une capitale fait 76 unités de haut dans un carré de 100.
+- **La correction** (la tolérance `tol` vaut 9 unités par défaut) : un point du modèle est couvert quand l'encre passe
+  à moins de 0,8 × `tol` (7,2 unités ; le corps pâle de la lettre fait 6 unités de chaque côté). Un trait du modèle
+  est fait quand il est couvert à 75 % (85 % pour un trait fermé : O, 0, 8), chacun de ses morceaux entre deux coins
+  aussi (le petit trait du 1 et sa tige), sans morceau oublié de plus de 15 % de sa longueur, et suivi par un même
+  trait d'encre sur 40 % au moins. Un toucher (un trait d'encre de moins de 4 unités) ne fait aucun trait ; un point
+  du tréma se fait d'un toucher ou d'un petit trait (moins de 12 unités) posé à moins de 0,7 × `tol`. Le caractère est
+  réussi quand tous ses traits sont faits, que la moitié de l'encre au moins est « sur le modèle » (à moins de
+  1,35 × `tol`, 12 unités), qu'aucun trait d'encre n'en sort sur plus de 20 unités (un C fermé en O) et qu'aucun n'est
+  plus de deux fois et demie plus long que ce qu'il couvre (un gribouillis ; repasser un trait n'en est pas un).
+  L'ordre des traits est libre. Le sens de chaque trait est mesuré et montré, jamais exigé (D26). Un trait dont moins
+  de 35 % de l'encre est sur le modèle ne compte pas : il s'efface.
+- **La planche de tracé** (`src/screens/planche.ts`) : le corps du caractère en pâle, les traits à faire en petits
+  points, celui à faire maintenant plus foncé, avec ses flèches, et un point vert à son début ; un trait fait devient
+  ambre (chaque repère contraste à 3:1 au moins avec le corps pâle). Une paume ne prend jamais le trait d'un doigt
+  quand les deux tailles sont connues ; sans taille, un doigt qui trace sur le modèle garde son trait, et un contact
+  resté sur le modèle à moins de 3 unités de là où il s'est posé (une paume qui frémit) ne le cède qu'à un doigt posé
+  au point vert. Un trait coupé par le système (`pointercancel`) s'efface.
+  « Montrer » : un crayon orange suit les traits qui restent ; la planche ne prend pas l'encre pendant ce temps
+  (avec « Réduire les animations », chaque trait apparaît d'un coup). Trois guides, pour les activités : fort (tout
+  cela), léger (le corps et le point vert), aucun (rien, et les traits faits ne se peignent pas).
+- **L'essai du tracé**, page cachée pour l'adulte (https://musshadow.github.io/archipel/v2/#essai-trace, comme la
+  vitrine) : six lettres (L, E, A, M, O, S) et quatre chiffres (1, 2, 5, 8), trois tolérances (7, 9 ou 11 unités ;
+  9 par défaut), et le résultat de chaque essai (trait par trait : couvert, fait ou pourquoi pas, sens ; encre sur le
+  modèle ; durée ; ordre des traits ; et pourquoi un caractère aux traits tous faits n'est pas réussi). Sous chaque
+  caractère, ▭✓ et ▯✓ disent s'il a été réussi en paysage et en portrait. Un essai va du premier trait à « Effacer »,
+  « Suivant », un autre caractère, une autre tolérance ou la réussite. Les essais restent dans la page : rien n'est
+  enregistré ni envoyé, et la page prévient avant de les perdre (lien de retour, retour arrière). « Copier les tracés » donne leur texte (points et
+  temps, taille du contact, traits effacés ou annulés, orientation, tolérance, réglages de la correction, taille de
+  l'écran ; l'essai en cours aussi, sans le fermer), à coller dans la conversation, pour régler les tolérances des
+  activités sur de vrais tracés d'enfant.
+- Tests : `tests/traces.test.ts` (modèles, correction : encre dense, bord du corps pâle, touchers, points du tréma,
+  hachures, caractères voisins, gribouillis, sens, prénom en capitales, reconnaissance d'un chiffre),
+  `tests/planche.test.ts` (un seul doigt suivi, taille du contact, trait coupé, capture perdue, crayon, paume avant,
+  après ou qui frémit, démonstration interrompue, page d'essai) ; parcours `tests/e2e/essai_trace.py` (doigt simulé, paume posée avant ou pendant le trait, paysage et
+  portrait, texte copié, axe-core).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -342,6 +402,7 @@ python3 tests/e2e/voix.py         # voix naturelle : clips, prénom retiré, rep
 python3 tests/e2e/livraison3.py   # le voyage de la goutte, ses six niveaux (captures dans tests/e2e/shots3)
 python3 tests/e2e/volcan.py       # le volcan d'Octave, ses six niveaux, le magma monté au doigt (captures dans tests/e2e/shots5)
 python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à côté du dessin, sans clic, au clavier, après la question
+python3 tests/e2e/essai_trace.py  # l'essai du tracé (#essai-trace) : doigt simulé, paume posée la première, paysage et portrait, texte copié
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -412,6 +473,9 @@ embarquées, gardées hors ligne par le service worker).
 | `src/screens/` | Écrans de l'enfant (accueil, carte, coin calme, carnet, fin de séance, dessin, miroir, drapeau de mon île, histoires) et espace parent |
 | `src/shapes.ts` | Formes planes et solides (SVG) |
 | `src/drawings.ts` | Les dessins pas à pas (étapes, traits) et la correction d'un trait (couverture, précision) |
+| `src/traces.ts` | Modèles des capitales et des chiffres (traits, ordre, sens) et correction d'un tracé (sans DOM, testé) |
+| `src/doigt.ts` | Brique « doigt » : une surface suit un seul doigt (points, temps, taille du contact), la paume écartée |
+| `src/screens/planche.ts`, `essai_trace.ts` | Planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |

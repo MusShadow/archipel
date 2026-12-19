@@ -4,6 +4,7 @@ import { CLES } from "../identite";
 import { app } from "../app";
 import { applyEvidence, newSkill, stepStaircase } from "../core";
 import { DRAWINGS, DRAWING_BY_ID, drawingStickerSVG, drawingSVG, primD, primPolylines, primSVG, scoreStep, type Drawing, type Prim, type Pt } from "../drawings";
+import { Doigt } from "../doigt";
 import { habillerEcran, type StickerSpec } from "../host";
 import { boutonRond, ruban } from "../design/composants";
 import { imgHTML } from "../design/dessins";
@@ -54,7 +55,7 @@ class Board {
   onStrokeStart?: () => void;
   onFill?: () => void;
   private cur: Stroke | null = null;
-  private pid: number | null = null;
+  private doigt: Doigt;
   private px = 0;
   private ro: ResizeObserver | null = null;
 
@@ -68,45 +69,42 @@ class Board {
     this.ov.setAttribute("aria-hidden", "true");
     this.el.appendChild(this.ov);
     const ink = this.ink;
-    ink.addEventListener("pointerdown", (e) => this.down(e));
-    ink.addEventListener("pointermove", (e) => this.move(e));
-    for (const ev of ["pointerup", "pointercancel"]) ink.addEventListener(ev, (e) => this.up(e as PointerEvent));
+    // Livraison 6 : le doigt est suivi par la brique commune (src/doigt.ts), comme pour les lettres et les chiffres.
+    this.doigt = new Doigt(ink, {
+      vers: (e) => this.toPt(e),
+      actif: () => this.enabled && !this.fillMode,
+      debut: (t) => {
+        this.cur = { pts: t.pts, color: this.pen.color, width: this.pen.width, mirror: this.mirror };
+        this.onStrokeStart?.();
+        this.paintStroke(this.cur, true);
+      },
+      point: (_t, a, b) => { if (this.cur) this.paintSegment(this.cur, a, b); },
+      fin: () => {
+        const s = this.cur;
+        this.cur = null;
+        if (!s) return;
+        this.strokes.push(s);
+        this.onStrokeEnd?.(s);
+      },
+    });
+    // Coloriage : un toucher remplit la zone (pas de trait).
+    ink.addEventListener("pointerdown", (e) => {
+      if (!this.fillMode || this.doigt.enCours) return;
+      e.preventDefault();
+      if (!this.enabled) return;
+      const p = this.toPt(e);
+      this.fills.push({ x: p[0], y: p[1], color: this.fillMode });
+      this.floodAt(this.fills[this.fills.length - 1]);
+      this.onFill?.();
+    });
     if (typeof ResizeObserver !== "undefined") { this.ro = new ResizeObserver(() => this.fit()); this.ro.observe(this.el); }
     else (window as Window).addEventListener("resize", () => this.fit());
     requestAnimationFrame(() => this.fit());
   }
-  destroy() { this.ro?.disconnect(); }
+  destroy() { this.ro?.disconnect(); this.doigt.detruire(); }
   private toPt(e: PointerEvent): Pt {
     const r = this.ink.getBoundingClientRect();
     return [Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100)), Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100))];
-  }
-  private down(e: PointerEvent) {
-    if (this.pid !== null) return;
-    e.preventDefault();
-    if (this.fillMode) { if (this.enabled) { const p = this.toPt(e); this.fills.push({ x: p[0], y: p[1], color: this.fillMode }); this.floodAt(this.fills[this.fills.length - 1]); this.onFill?.(); } return; }
-    if (!this.enabled) return;
-    this.pid = e.pointerId;
-    try { this.ink.setPointerCapture(e.pointerId); } catch { /* ignore */ }
-    this.cur = { pts: [this.toPt(e)], color: this.pen.color, width: this.pen.width, mirror: this.mirror };
-    this.onStrokeStart?.();
-    this.paintStroke(this.cur, true);
-  }
-  private move(e: PointerEvent) {
-    if (e.pointerId !== this.pid || !this.cur) return;
-    const evs = (e as any).getCoalescedEvents?.() as PointerEvent[] | undefined;
-    for (const ev of evs && evs.length ? evs : [e]) {
-      const p = this.toPt(ev), last = this.cur.pts[this.cur.pts.length - 1];
-      if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.35) continue;
-      this.cur.pts.push(p);
-      this.paintSegment(this.cur, last, p);
-    }
-  }
-  private up(e: PointerEvent) {
-    if (e.pointerId !== this.pid || !this.cur) return;
-    const s = this.cur;
-    this.cur = null; this.pid = null;
-    this.strokes.push(s);
-    this.onStrokeEnd?.(s);
   }
   private copies(p: Pt, m: 0 | 2 | 4): Pt[] {
     if (m === 0) return [p];

@@ -1,0 +1,311 @@
+// Planche de tracé (livraison 6, lot 1) : une lettre ou un chiffre en grand, à suivre au doigt. Le modèle est peint
+// comme une lettre de pochoir (un corps clair et large), le trait à faire porte des petits points, un point vert là où
+// il commence et une flèche dans son sens ; l'encre de l'enfant se pose par-dessus. Chaque trait levé est corrigé
+// (src/traces.ts) : un trait du modèle couvert devient plein ; un trait trop loin s'efface doucement, sans gronder.
+// La planche ne parle pas : l'activité qui l'emploie dit ce qu'il faut (onTrait).
+import { primD } from "../drawings";
+import { Doigt, type InfoDoigt, type Pt, type TraitDoigt } from "../doigt";
+import { depart, distanceAuModele, echantillon, noter, pointLe, precisionTrait, type Glyphe, type NoteTrace } from "../traces";
+import { h } from "../ui";
+
+export type Guide = "fort" | "leger" | "aucun";
+export interface EvenementTrait {
+  trait: TraitDoigt;
+  /** le trait était trop loin du modèle : il s'efface */
+  loin: boolean;
+  note: NoteTrace | null;
+  /** traits du modèle faits par ce trait */
+  nouveaux: number[];
+  /** tous les traits du modèle sont faits */
+  fini: boolean;
+}
+// Le repère du dessin (0 à 100) et une marge tout autour, pour les accents et le point vert d'un trait au bord.
+export const CADRE_PLANCHE = { x: -8, y: -8, l: 116 } as const;
+const NS = "http://www.w3.org/2000/svg";
+const reduit = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+export const SEUIL_LOIN = 0.35;
+/** Un contact au moins aussi large (en px) et 1,6 fois plus large que l'autre est une paume. */
+export const PAUME = { LARGEUR: 30, RAPPORT: 1.6 } as const;
+/** Un contact resté à moins de 3 unités de là où il s'est posé ne trace pas (une paume qui frémit). */
+const IMMOBILE = 3;
+
+export class PlancheTrace {
+  el: HTMLElement;
+  private svg: SVGSVGElement;
+  private cv: HTMLCanvasElement;
+  private couches: Record<"corps" | "faits" | "points" | "aide" | "demo", SVGGElement>;
+  private doigt: Doigt;
+  private ro: ResizeObserver | null = null;
+  private px = 0;
+  private enCours: TraitDoigt | null = null;
+  glyphe: Glyphe | null = null;
+  guide: Guide = "fort";
+  /** l'encre gardée (les traits trop loin sont retirés) */
+  encre: TraitDoigt[] = [];
+  /** tous les traits posés, même ceux qui se sont effacés ou ont été annulés (pour l'essai) */
+  tous: { trait: TraitDoigt; loin: boolean; annule?: boolean }[] = [];
+  faits: boolean[] = [];
+  /** l'ordre dans lequel les traits du modèle ont été faits */
+  ordre: number[] = [];
+  note: NoteTrace | null = null;
+  tol = 9;
+  need = 0.75;
+  actif = false;
+  couleurFait = "#B86E00";
+  private jeton = 0;
+  private actifAvantDemo: boolean | null = null;
+  onTrait?: (ev: EvenementTrait) => void;
+  onDebut?: () => void;
+
+  constructor(opts: { label?: string } = {}) {
+    this.svg = document.createElementNS(NS, "svg") as SVGSVGElement;
+    this.svg.setAttribute("viewBox", `${CADRE_PLANCHE.x} ${CADRE_PLANCHE.y} ${CADRE_PLANCHE.l} ${CADRE_PLANCHE.l}`);
+    this.svg.setAttribute("aria-hidden", "true");
+    this.svg.setAttribute("class", "pl-svg");
+    const couche = (nom: string) => { const g = document.createElementNS(NS, "g") as SVGGElement; g.setAttribute("class", `pl-${nom}`); this.svg.appendChild(g); return g; };
+    this.couches = { corps: couche("corps"), faits: couche("faits"), points: couche("points"), aide: couche("aide"), demo: couche("demo") };
+    this.cv = h("canvas", { class: "pl-encre", "aria-hidden": "true" }) as HTMLCanvasElement;
+    this.el = h("div", { class: "planche", role: "img", "aria-label": opts.label ?? "Le modèle, à tracer au doigt" }, this.svg, this.cv);
+    this.doigt = new Doigt(this.el, {
+      vers: (e) => this.versRepere(e),
+      actif: () => this.actif && !!this.glyphe,
+      preferer: (p, info, actuel, quand) => this.preferer(p, info, actuel, quand),
+      debut: (t) => { this.enCours = t; this.onDebut?.(); this.peindre(t, true); },
+      point: (t, a, b) => this.segment(t, a, b),
+      fin: (t) => { this.enCours = null; this.leve(t); },
+      // un trait annulé (paume remplacée par le doigt, ou trait coupé par le système) : gardé pour l'essai, sans encre
+      annule: (t) => { this.enCours = null; if (this.glyphe) this.tous.push({ trait: t, loin: false, annule: true }); this.repeindre(); },
+      annulerSiCoupe: true,
+    });
+    if (typeof ResizeObserver !== "undefined") { this.ro = new ResizeObserver(() => this.ajuster()); this.ro.observe(this.el); }
+    requestAnimationFrame(() => this.ajuster());
+  }
+  detruire() { this.ro?.disconnect(); this.doigt.detruire(); this.actif = false; }
+
+  // ---------- Modèle ----------
+  /** Montre un caractère (et efface l'encre précédente). Une démonstration en cours s'arrête. */
+  montrer(g: Glyphe, guide: Guide = "fort") {
+    this.arreterDemo();
+    this.glyphe = g; this.guide = guide;
+    this.encre = []; this.tous = []; this.ordre = []; this.note = null;
+    this.faits = g.prims.map(() => false);
+    this.doigt.lacher(); this.enCours = null;
+    this.dessinerModele();
+    this.repeindre();
+  }
+  /** Le guide change (plus fort après un indice, par exemple) sans effacer l'encre. */
+  changerGuide(guide: Guide) { this.guide = guide; this.dessinerModele(); }
+  /** Efface l'encre et recommence le caractère. */
+  effacer() { if (this.glyphe) this.montrer(this.glyphe, this.guide); }
+  /** La planche ne prend plus l'encre, même après une démonstration en cours (le caractère est réussi, par exemple). */
+  desactiver() { this.actif = false; if (this.actifAvantDemo !== null) this.actifAvantDemo = false; }
+  /** Une démonstration est-elle en cours ? */
+  get enDemo(): boolean { return this.actifAvantDemo !== null; }
+  /** Arrête la démonstration en cours : son crayon s'efface, la planche reprend son état d'avant. */
+  arreterDemo() {
+    this.jeton++;
+    this.couches.demo.replaceChildren();
+    if (this.actifAvantDemo !== null) { this.actif = this.actifAvantDemo; this.actifAvantDemo = null; }
+  }
+  /** Le prochain trait à faire, dans l'ordre du modèle. */
+  prochain(): number { return this.faits.findIndex((f) => !f); }
+
+  private dessinerModele() {
+    const g = this.glyphe;
+    const { corps, faits, points, aide } = this.couches;
+    for (const c of [corps, faits, points, aide]) c.replaceChildren();
+    if (!g) return;
+    const k = this.prochain();
+    const svg = (html: string) => { const x = document.createElementNS(NS, "g"); x.innerHTML = html; return x; };
+    if (this.guide !== "aucun") {
+      corps.appendChild(svg(g.prims.map((p) => (p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="4.2"/>` : `<path d="${primD(p)}"/>`)).join("")));
+    }
+    // sans guide, les traits faits ne se peignent pas : ils montreraient le modèle
+    if (this.guide !== "aucun") faits.appendChild(svg(g.prims.map((p, i) => (!this.faits[i] ? "" : p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="3.4" fill="${this.couleurFait}"/>` : `<path d="${primD(p)}" stroke="${this.couleurFait}"/>`)).join("")));
+    if (this.guide === "fort") {
+      points.appendChild(svg(g.prims.map((p, i) => (this.faits[i] || p.t === "dot" ? "" : `<path class="${i === k ? "pl-courant" : ""}" d="${primD(p)}"/>`)).join("")));
+    }
+    if (k >= 0 && this.guide !== "aucun") {
+      const p = g.prims[k];
+      if (p.t === "dot") aide.appendChild(svg(`<circle class="pl-depart" cx="${p.x}" cy="${p.y}" r="3.6"/>`));
+      else {
+        const d = depart(p), e = echantillon(p);
+        const fleches = this.guide === "fort" && e.longueur >= 14 ? (e.longueur > 60 ? [0.3, 0.7] : [0.55]).map((u) => fleche(pointLe(p, e.ferme ? u * 0.85 : u))).join("") : "";
+        aide.appendChild(svg(`${fleches}<circle class="pl-depart" cx="${d.pt[0]}" cy="${d.pt[1]}" r="4"/>`));
+      }
+    }
+  }
+
+  // ---------- Démonstration : un crayon suit les traits à faire, dans l'ordre ----------
+  // Pendant la démonstration, la planche ne prend pas l'encre ; à la fin, elle reprend l'état d'avant. Une nouvelle
+  // démonstration, un autre caractère ou « effacer » arrêtent celle en cours (jeton).
+  async demo(seulement?: number[]): Promise<void> {
+    const g = this.glyphe;
+    if (!g) return;
+    const avant = this.actifAvantDemo ?? this.actif;
+    this.arreterDemo();
+    const jeton = this.jeton;
+    this.actifAvantDemo = avant;
+    this.actif = false;
+    const vivant = () => this.jeton === jeton && this.glyphe === g;
+    const demo = this.couches.demo;
+    const aFaire = g.prims.map((_, i) => i).filter((i) => (seulement ? seulement.includes(i) : !this.faits[i]));
+    for (const i of aFaire) {
+      if (!vivant()) return;
+      const p = g.prims[i];
+      const pts = echantillon(p).pts;
+      const trace = document.createElementNS(NS, "path");
+      trace.setAttribute("class", "pl-demo-trait");
+      demo.appendChild(trace);
+      if (reduit() || p.t === "dot") {
+        // sans animation : le trait entier apparaît, un instant
+        trace.setAttribute("d", p.t === "dot" ? `M${p.x} ${p.y} L${p.x + 0.01} ${p.y}` : primD(p));
+        await attendre(650);
+        if (!vivant()) return;
+        continue;
+      }
+      const crayon = document.createElementNS(NS, "circle");
+      crayon.setAttribute("r", "3.4"); crayon.setAttribute("class", "pl-crayon");
+      demo.appendChild(crayon);
+      const ms = Math.min(1700, 500 + echantillon(p).longueur * 11);
+      const t0 = performance.now();
+      await new Promise<void>((res) => {
+        const tick = () => {
+          if (!vivant()) return res();
+          const u = Math.min(1, (performance.now() - t0) / ms);
+          const n = Math.max(1, Math.round(u * (pts.length - 1)));
+          trace.setAttribute("d", `M${pts.slice(0, n + 1).map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(" L")}`);
+          crayon.setAttribute("cx", String(pts[n][0])); crayon.setAttribute("cy", String(pts[n][1]));
+          if (u < 1) requestAnimationFrame(tick); else res();
+        };
+        requestAnimationFrame(tick);
+      });
+      crayon.remove();
+      if (!vivant()) return;
+      await attendre(200);
+    }
+    if (!vivant()) return;
+    await attendre(350);
+    if (vivant()) this.arreterDemo();
+  }
+
+  // ---------- Le doigt ----------
+  private versRepere(e: PointerEvent): Pt {
+    // l'intérieur de la planche, sans sa bordure : le dessin et l'encre le couvrent exactement
+    const r = this.el.getBoundingClientRect();
+    const bx = this.el.clientWidth ? this.el.clientLeft : 0, by = this.el.clientHeight ? this.el.clientTop : 0;
+    const l = this.el.clientWidth || r.width || 1, hh = this.el.clientHeight || r.height || 1;
+    const x = CADRE_PLANCHE.x + ((e.clientX - r.left - bx) / l) * CADRE_PLANCHE.l;
+    const y = CADRE_PLANCHE.y + ((e.clientY - r.top - by) / hh) * CADRE_PLANCHE.l;
+    const borne = (v: number) => Math.max(CADRE_PLANCHE.x, Math.min(CADRE_PLANCHE.x + CADRE_PLANCHE.l, v));
+    return [Math.round(borne(x) * 10) / 10, Math.round(borne(y) * 10) / 10];
+  }
+  // Un deuxième contact se pose pendant un trait : le suivre à la place du premier ? Jamais s'il ne se pose pas sur un
+  // trait à faire. Quand les deux tailles sont connues, une paume ne gagne jamais, et un doigt gagne contre une paume.
+  // Sinon (Safari peut ne pas donner la taille) : le premier contact, s'il est loin du modèle, est une paume posée à
+  // côté ou un doigt qui s'égare ; s'il trace sur le modèle, on le garde ; s'il est posé sur le modèle sans bouger, on
+  // ne le quitte que pour un doigt posé au point vert du prochain trait (là où il n'est pas lui-même).
+  private preferer(p: Pt, info: InfoDoigt, actuel: TraitDoigt, _quand: number): boolean {
+    const g = this.glyphe;
+    if (!g) return false;
+    const restants = g.prims.map((_, i) => i).filter((i) => !this.faits[i]);
+    if (!restants.length || distanceAuModele(g, p, restants) > this.tol * 1.6) return false;
+    const a = actuel.info.largeur, b = info.largeur;
+    if (a > 0 && b > 0) {
+      if (b >= PAUME.LARGEUR && b >= a * PAUME.RAPPORT) return false;
+      if (a >= PAUME.LARGEUR && a >= b * PAUME.RAPPORT) return true;
+    }
+    if (precisionTrait(g, actuel.pts, this.tol) < SEUIL_LOIN) return true;
+    const p0 = actuel.pts[0];
+    if (actuel.pts.some((q) => Math.hypot(q[0] - p0[0], q[1] - p0[1]) >= IMMOBILE)) return false;
+    const k = this.prochain();
+    if (k < 0) return false;
+    const dep = depart(g.prims[k]).pt, pres = (q: Pt) => Math.hypot(q[0] - dep[0], q[1] - dep[1]) <= this.tol * 1.6;
+    return pres(p) && !pres(actuel.pts[0]);
+  }
+  private leve(t: TraitDoigt) {
+    const g = this.glyphe;
+    if (!g) return;
+    const loin = precisionTrait(g, t.pts, this.tol) < SEUIL_LOIN;
+    this.tous.push({ trait: t, loin });
+    if (loin) {
+      // trop loin du modèle : il s'efface doucement
+      setTimeout(() => this.repeindre(), 250);
+      this.onTrait?.({ trait: t, loin, note: this.note, nouveaux: [], fini: false });
+      return;
+    }
+    this.encre.push(t);
+    const note = noter(g, this.encre.map((x) => x.pts), this.tol, this.need);
+    this.note = note;
+    const nouveaux: number[] = [];
+    note.faits.forEach((f, i) => { if (f && !this.faits[i]) { this.faits[i] = true; this.ordre.push(i); nouveaux.push(i); } });
+    if (nouveaux.length) this.dessinerModele();
+    const fini = this.faits.every(Boolean);
+    this.onTrait?.({ trait: t, loin: false, note, nouveaux, fini });
+  }
+
+  // ---------- L'encre ----------
+  private ajuster() {
+    const l = this.el.clientWidth;
+    if (!l) return;
+    const dpr = Math.min(2, (typeof window !== "undefined" && window.devicePixelRatio) || 1);
+    const px = Math.round(l * dpr);
+    if (px === this.px) return;
+    this.px = px; this.cv.width = px; this.cv.height = px;
+    this.repeindre();
+  }
+  private ctx() {
+    const c = this.cv.getContext?.("2d");
+    if (!c) return null;
+    c.lineCap = "round"; c.lineJoin = "round"; c.strokeStyle = "#273043"; c.fillStyle = "#273043";
+    c.lineWidth = (this.px / CADRE_PLANCHE.l) * 5.2;
+    return c;
+  }
+  private xy(p: Pt): [number, number] { const k = this.px / CADRE_PLANCHE.l; return [(p[0] - CADRE_PLANCHE.x) * k, (p[1] - CADRE_PLANCHE.y) * k]; }
+  private peindre(t: TraitDoigt, seulDebut = false) {
+    const c = this.ctx();
+    if (!c || !t.pts.length) return;
+    const [x0, y0] = this.xy(t.pts[0]);
+    c.beginPath(); c.arc(x0, y0, c.lineWidth / 2, 0, Math.PI * 2); c.fill();
+    if (seulDebut || t.pts.length < 2) return;
+    c.beginPath(); c.moveTo(x0, y0);
+    for (const p of t.pts.slice(1)) { const [x, y] = this.xy(p); c.lineTo(x, y); }
+    c.stroke();
+  }
+  private segment(_t: TraitDoigt, a: Pt, b: Pt) {
+    const c = this.ctx();
+    if (!c) return;
+    const [x0, y0] = this.xy(a), [x1, y1] = this.xy(b);
+    c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke();
+  }
+  private repeindre() {
+    const c = this.ctx();
+    if (!c) return;
+    c.clearRect(0, 0, this.px, this.px);
+    for (const t of this.encre) this.peindre(t);
+    if (this.enCours) this.peindre(this.enCours);
+  }
+}
+
+function fleche(o: { pt: Pt; dir: Pt }): string {
+  const a = (Math.atan2(o.dir[1], o.dir[0]) * 180) / Math.PI;
+  return `<path class="pl-fleche" d="M-2.8 -3.3 L2.6 0 L-2.8 3.3" transform="translate(${o.pt[0].toFixed(1)} ${o.pt[1].toFixed(1)}) rotate(${a.toFixed(0)})"/>`;
+}
+const attendre = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+export const PLANCHE_CSS = `
+.planche{position:relative;aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+  background:linear-gradient(180deg,#FFFFFF 0%,var(--papier,#FFFDF8) 100%);border:max(2px,calc(var(--u,1px) * 3)) solid var(--bord,#E8DCC6);
+  border-radius:var(--rayon-grand,28px);box-shadow:var(--ombre-douce,0 4px 14px rgba(39,48,67,.08))}
+.planche .pl-svg,.planche .pl-encre{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pl-corps{fill:#EFE4D2;stroke:#EFE4D2;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.pl-corps path{fill:none}
+/* contrastes sur le corps pâle (#EFE4D2) : trait fait 3,2:1, petits points 3,3:1 et 5:1, point vert 3,8:1 (au moins 3:1) */
+.pl-faits{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.pl-points{fill:none;stroke:#8C7A5E;stroke-width:1.7;stroke-dasharray:0.1 4.2;stroke-linecap:round}
+.pl-points .pl-courant{stroke:#6E5D47;stroke-width:2.1}
+.pl-fleche{fill:none;stroke:#6E5D47;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pl-depart{fill:#23824A;stroke:#FFFFFF;stroke-width:1.3}
+.pl-demo-trait{fill:none;stroke:#FF7F50;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.pl-crayon{fill:#FF7F50;stroke:#FFFFFF;stroke-width:1}
+`;

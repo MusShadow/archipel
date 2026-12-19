@@ -10,6 +10,8 @@ import { FETE_CSS } from "./fete";
 import { CSS_COMPOSANTS } from "./design/composants";
 import { cssVariables } from "./design/jetons";
 import { estVitrine, pageVitrine } from "./vitrine";
+import { ESSAI_TRACE_CSS, estEssaiTrace, pageEssaiTrace } from "./screens/essai_trace";
+import { PLANCHE_CSS } from "./screens/planche";
 import { ILE_CSS } from "./screens/ile";
 import { VIVANT_CSS } from "./screens/vivant";
 import { CADRE_CSS, PEAU_ACTIVITE_CSS } from "./host";
@@ -26,7 +28,7 @@ import { STYLES_L4 } from "./screens/styles4";
 
 const style = document.createElement("style");
 // Système de design d'Archipel 2 (variables et composants album), puis les styles des écrans.
-style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS + THEATRE_SCENE_CSS;
+style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS + THEATRE_SCENE_CSS + PLANCHE_CSS + ESSAI_TRACE_CSS;
 document.head.appendChild(style);
 
 app.root = document.getElementById("app")!;
@@ -59,9 +61,20 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 registerChildScreens();
 registerParentScreens();
 // Vitrine du système de design (adresse …#vitrine) : page cachée, pour juger les fondations sur l'iPad.
+// Essai du tracé (adresse …#essai-trace, livraison 6) : page cachée, à faire sur l'iPad avec l'enfant.
 if (estVitrine()) app.show(pageVitrine());
+else if (estEssaiTrace()) app.show(pageEssaiTrace());
 else if (app.data.profiles.length) nav.start(); else nav.setup();
+let resterSurEssai = false;
 window.addEventListener("hashchange", () => {
+  if (estEssaiTrace() && resterSurEssai) { resterSurEssai = false; return; } // l'adulte a choisi de rester
+  const essai = document.querySelector(".et-page") as (HTMLElement & { essaisNonCopies?: () => boolean }) | null;
+  if (!estEssaiTrace() && essai?.essaisNonCopies?.() && !confirm("Des essais du tracé ne sont pas copiés : ils seront perdus. Quitter quand même ?")) {
+    resterSurEssai = true;
+    location.hash = "#essai-trace";
+    return;
+  }
   if (estVitrine()) app.show(pageVitrine());
-  else if (document.querySelector(".v-page")) location.reload(); // retour arrière : on quitte la vitrine
+  else if (estEssaiTrace()) app.show(pageEssaiTrace());
+  else if (document.querySelector(".v-page, .et-page")) location.reload(); // retour arrière : on quitte la page cachée
 });
