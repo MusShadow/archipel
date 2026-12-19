@@ -328,8 +328,9 @@ métiers.
   L'ordre des traits est libre. Le sens de chaque trait est mesuré et montré, jamais exigé (D26). Un trait dont moins
   de 35 % de l'encre est sur le modèle ne compte pas : il s'efface.
 - **La planche de tracé** (`src/screens/planche.ts`) : le corps du caractère en pâle, les traits à faire en petits
-  points, celui à faire maintenant plus foncé, avec ses flèches, et un point vert à son début ; un trait fait devient
-  ambre (chaque repère contraste à 3:1 au moins avec le corps pâle). Une paume ne prend jamais le trait d'un doigt
+  points, celui à faire maintenant plus foncé, avec ses flèches, et un point vert à son début (flèches et point vert
+  restent au-dessus de l'encre) ; un trait fait devient ambre (chaque repère contraste à 3:1 au moins avec le corps
+  pâle). Une paume ne prend jamais le trait d'un doigt
   quand les deux tailles sont connues ; sans taille, un doigt qui trace sur le modèle garde son trait, et un contact
   resté sur le modèle à moins de 3 unités de là où il s'est posé (une paume qui frémit) ne le cède qu'à un doigt posé
   au point vert. Un trait coupé par le système (`pointercancel`) s'efface.

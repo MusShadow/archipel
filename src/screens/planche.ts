@@ -32,6 +32,8 @@ const IMMOBILE = 3;
 export class PlancheTrace {
   el: HTMLElement;
   private svg: SVGSVGElement;
+  /** au-dessus de l'encre : les flèches, le point vert et le crayon de la démonstration restent visibles */
+  private dessus: SVGSVGElement;
   private cv: HTMLCanvasElement;
   private couches: Record<"corps" | "faits" | "points" | "aide" | "demo", SVGGElement>;
   private doigt: Doigt;
@@ -62,10 +64,12 @@ export class PlancheTrace {
     this.svg.setAttribute("viewBox", `${CADRE_PLANCHE.x} ${CADRE_PLANCHE.y} ${CADRE_PLANCHE.l} ${CADRE_PLANCHE.l}`);
     this.svg.setAttribute("aria-hidden", "true");
     this.svg.setAttribute("class", "pl-svg");
-    const couche = (nom: string) => { const g = document.createElementNS(NS, "g") as SVGGElement; g.setAttribute("class", `pl-${nom}`); this.svg.appendChild(g); return g; };
-    this.couches = { corps: couche("corps"), faits: couche("faits"), points: couche("points"), aide: couche("aide"), demo: couche("demo") };
+    this.dessus = this.svg.cloneNode(false) as SVGSVGElement;
+    this.dessus.setAttribute("class", "pl-svg pl-dessus");
+    const couche = (nom: string, dans: SVGSVGElement) => { const g = document.createElementNS(NS, "g") as SVGGElement; g.setAttribute("class", `pl-${nom}`); dans.appendChild(g); return g; };
+    this.couches = { corps: couche("corps", this.svg), faits: couche("faits", this.svg), points: couche("points", this.svg), aide: couche("aide", this.dessus), demo: couche("demo", this.dessus) };
     this.cv = h("canvas", { class: "pl-encre", "aria-hidden": "true" }) as HTMLCanvasElement;
-    this.el = h("div", { class: "planche", role: "img", "aria-label": opts.label ?? "Le modèle, à tracer au doigt" }, this.svg, this.cv);
+    this.el = h("div", { class: "planche", role: "img", "aria-label": opts.label ?? "Le modèle, à tracer au doigt" }, this.svg, this.cv, this.dessus);
     this.doigt = new Doigt(this.el, {
       vers: (e) => this.versRepere(e),
       actif: () => this.actif && !!this.glyphe,
