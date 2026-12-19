@@ -86,7 +86,7 @@ with sync_playwright() as p:
 
     # ---------- Paysage ----------
     ctx, page, cdp = ouvrir(browser, {"width": 1194, "height": 834})
-    check(page.locator("[data-car]").count() == 10, "dix caractères à essayer (six lettres, quatre chiffres)")
+    check(page.locator("[data-car]").count() == 16, "seize caractères à essayer (six lettres, quatre chiffres, six cursives)")
     traits = page.evaluate(TRAITS_JS)
     check(len(traits) == 2, "le L a deux traits")
     for t in traits: toucher(cdp, t); page.wait_for_timeout(60)
@@ -130,6 +130,18 @@ with sync_playwright() as p:
     r = resultat(page)
     check(", fait" in r.split("·")[0] and r.startswith("Trait 1"),
           f"une paume posée sur le L pendant que le doigt trace : le doigt garde son trait ({r[:70]})")
+
+    # une lettre cursive : le e, dans son sens, puis à l'envers
+    choisir(page, "e")
+    (e_,) = page.evaluate(TRAITS_JS)
+    toucher(cdp, e_)
+    page.wait_for_timeout(80)
+    check("Réussi" in resultat(page), f"le e cursif suivi au doigt est réussi : {resultat(page)[:70]}")
+    page.click("text=Effacer"); page.wait_for_timeout(100)
+    toucher(cdp, list(reversed(e_)))
+    page.wait_for_timeout(80)
+    check("le sens compte" in resultat(page), f"le e cursif fait à l'envers n'est pas réussi, et la page dit pourquoi : {resultat(page)[:70]}")
+    page.screenshot(path=str(SHOTS / "paysage-e-cursif.png"))
 
     choisir(page, "E")
     loin = [(boite["x"] + boite["width"] * 0.95, boite["y"] + boite["height"] * (0.2 + 0.6 * k / 10)) for k in range(11)]

@@ -300,7 +300,7 @@ décisions sont les D22 à D35 de `PROJECT_CONTEXT.md`. Sept lots : le tracé (c
 des lettres en vraie voix, le corps humain et l'île du Ciel avec l'espace, le temps, l'orchestre, raisonner, les
 métiers.
 
-### Lot 1, 1re partie : le tracé au doigt, et son essai
+### Lot 1, 1re partie : le tracé au doigt, la cursive, et leur essai
 
 - **La brique « doigt »** (`src/doigt.ts`) : une surface suit un seul doigt, du moment où il se pose
   (`pointerdown`) à celui où il se lève (`pointerup`), avec ses points (même ceux que le navigateur regroupe, à
@@ -327,6 +327,19 @@ métiers.
   plus de deux fois et demie plus long que ce qu'il couvre (un gribouillis ; repasser un trait n'en est pas un).
   L'ordre des traits est libre. Le sens de chaque trait est mesuré et montré, jamais exigé (D26). Un trait dont moins
   de 35 % de l'encre est sur le modèle ne compte pas : il s'efface.
+- **La cursive** (`src/cursive.ts`, sans DOM, testé ; D26, avancée au lot 1) : les 26 minuscules attachées et le é,
+  rangées par familles (Éduscol, 2025 : la boucle e l i u t b f, les ronds, les ponts, le reste). Repères d'Éduscol
+  (« la forme des lettres ») : les ronds (a, c, d, g, o, q) partent d'en haut à droite et tournent vers la gauche ; la
+  descente des boucles est droite ; les ponts (m, n) remontent sur le trait précédent sans boucle ; attaques et
+  sorties à mi-hauteur du corps, sorties hautes pour b, o, v, w ; boucles trois fois plus hautes que le corps, t et d
+  deux fois, jambages deux fois plus bas. Le tracé exact de chaque lettre est un choix de l'appli, à valider par le
+  propriétaire. Un mot s'assemble (`motCursif`) : chaque lettre part de la sortie de la précédente, un rond est
+  rejoint en haut à droite, après une sortie haute la liaison part du haut ; les points, barres et accents viennent
+  après le mot. Sur la planche (`cursiveSurPlanche`) : les lignes d'écriture, une taille à la mesure de la lettre (le
+  corps au plus 40 unités, une lettre à boucle et jambage plus petite), une tolérance de 0,28 × le corps (entre 4,5 et
+  9 unités), une encre et un corps pâle plus fins. En cursive, le sens et l'ordre comptent (`reussiCursive`) : le sens
+  se lit aux bouts du trait d'encre (le pont du n repasse sur lui-même), et un point ou une barre faits avant la
+  lettre ne passent pas.
 - **La planche de tracé** (`src/screens/planche.ts`) : le corps du caractère en pâle, les traits à faire en petits
   points, celui à faire maintenant plus foncé, avec ses flèches, et un point vert à son début (flèches et point vert
   restent au-dessus de l'encre) ; un trait fait devient ambre (chaque repère contraste à 3:1 au moins avec le corps
@@ -338,8 +351,8 @@ métiers.
   (avec « Réduire les animations », chaque trait apparaît d'un coup). Trois guides, pour les activités : fort (tout
   cela), léger (le corps et le point vert), aucun (rien, et les traits faits ne se peignent pas).
 - **L'essai du tracé**, page cachée pour l'adulte (https://musshadow.github.io/archipel/v2/#essai-trace, comme la
-  vitrine) : six lettres (L, E, A, M, O, S) et quatre chiffres (1, 2, 5, 8), trois tolérances (7, 9 ou 11 unités ;
-  9 par défaut), et le résultat de chaque essai (trait par trait : couvert, fait ou pourquoi pas, sens ; encre sur le
+  vitrine) : six lettres (L, E, A, M, O, S), quatre chiffres (1, 2, 5, 8) et six lettres cursives (e, l, t, a, n, f),
+  trois tolérances (7, 9 ou 11 unités ; 9 par défaut ; pour une cursive, sa propre tolérance dans le même rapport), et le résultat de chaque essai (trait par trait : couvert, fait ou pourquoi pas, sens ; encre sur le
   modèle ; durée ; ordre des traits ; et pourquoi un caractère aux traits tous faits n'est pas réussi). Sous chaque
   caractère, ▭✓ et ▯✓ disent s'il a été réussi en paysage et en portrait. Un essai va du premier trait à « Effacer »,
   « Suivant », un autre caractère, une autre tolérance ou la réussite. Les essais restent dans la page : rien n'est
@@ -347,7 +360,8 @@ métiers.
   temps, taille du contact, traits effacés ou annulés, orientation, tolérance, réglages de la correction, taille de
   l'écran ; l'essai en cours aussi, sans le fermer), à coller dans la conversation, pour régler les tolérances des
   activités sur de vrais tracés d'enfant.
-- Tests : `tests/traces.test.ts` (modèles, correction : encre dense, bord du corps pâle, touchers, points du tréma,
+- Tests : `tests/cursive.test.ts` (les 26 minuscules, familles, hauteurs, attaques et sorties, mots liés, pose sur la
+  planche, sens et ordre), `tests/traces.test.ts` (modèles, correction : encre dense, bord du corps pâle, touchers, points du tréma,
   hachures, caractères voisins, gribouillis, sens, prénom en capitales, reconnaissance d'un chiffre),
   `tests/planche.test.ts` (un seul doigt suivi, taille du contact, trait coupé, capture perdue, crayon, paume avant,
   après ou qui frémit, démonstration interrompue, page d'essai) ; parcours `tests/e2e/essai_trace.py` (doigt simulé, paume posée avant ou pendant le trait, paysage et

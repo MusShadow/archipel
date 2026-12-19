@@ -5,18 +5,30 @@
 // donne un texte à coller dans la conversation (avec l'essai en cours, sans le fermer), pour régler les tolérances sur
 // de vrais tracés d'enfant ; les traits effacés (trop loin) ou annulés (une paume remplacée par le doigt) y sont aussi.
 import { sfx } from "../services";
-import { echantillon, glyphe, HORS_MAX, NEED_FERME, noter, POINT, PRECISION_MIN, raison, RAYONS, reussi, SUIVI_MIN, SURPLUS_MAX, TOUCHER, TROU, type Glyphe, type NoteTrace } from "../traces";
+import { cursiveSurPlanche } from "../cursive";
+import { primD } from "../drawings";
+import { echantillon, glyphe, HORS_MAX, NEED_FERME, noter, POINT, PRECISION_MIN, raison, raisonCursive, RAYONS, reussi, reussiCursive, SUIVI_MIN, SURPLUS_MAX, TOUCHER, TROU, type Glyphe, type NoteTrace } from "../traces";
 import { h } from "../ui";
 import { PAUME, PlancheTrace, SEUIL_LOIN } from "./planche";
 
 export const estEssaiTrace = () => typeof location !== "undefined" && location.hash === "#essai-trace";
 export const CARACTERES_ESSAI = ["L", "E", "A", "M", "O", "S", "1", "2", "5", "8"];
+/** Quelques lettres cursives (D26) : la boucle (e, l, t), un rond (a), un pont (n), deux boucles et un jambage (f). */
+export const CURSIVES_ESSAI = ["e", "l", "t", "a", "n", "f"];
+const TOUS_ESSAI = [...CARACTERES_ESSAI, ...CURSIVES_ESSAI];
+const resoudre = (c: string): Glyphe => glyphe(c) ?? cursiveSurPlanche(c)!;
+// le bouton d'une lettre cursive montre son modèle, en petit
+function miniCursive(g: Glyphe): string {
+  return `<svg viewBox="8 8 84 84" width="40" height="40" aria-hidden="true" style="display:block">${g.prims.map((p) => (p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="3" fill="currentColor"/>` : `<path d="${primD(p)}" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`)).join("")}</svg>`;
+}
 export const TOLERANCES = [7, 9, 11];
 const NEED = 0.75;
 type Orientation = "paysage" | "portrait";
 
 interface Essai {
   g: string; o: Orientation; tol: number; ok: boolean; enCours?: boolean; ms: number; debut: number;
+  /** cursive : la tolérance vraiment employée (celle du caractère, mise à l'échelle par le bouton choisi) */
+  cursive?: boolean; tolEff?: number;
   ordre: number[]; rappel: number[]; trou: number[]; suivi: number[]; precision: number; surplus: number; hors: number; sens: number[];
   /** p : x, y (unités du repère, arrondies) et temps (ms) à la suite, un point tous les 1,5 au moins */
   traits: { p: number[]; i: { type: string; w: number; h: number; pr: number; pri: boolean }; loin?: boolean; annule?: boolean }[];
@@ -41,7 +53,9 @@ function compacter(pts: [number, number][], t: number[]): number[] {
 export function pageEssaiTrace(): HTMLElement {
   const t0 = Date.now();
   const essais: Essai[] = [];
-  let tol = 9, index = 0, debut = Date.now(), courant: Glyphe = glyphe(CARACTERES_ESSAI[0])!;
+  let tol = 9, index = 0, debut = Date.now(), courant: Glyphe = resoudre(TOUS_ESSAI[0]);
+  // la cursive a sa propre tolérance (plus serrée pour une petite lettre) ; le bouton la fait varier dans le même rapport
+  const tolEff = () => (courant.cursive && courant.tol ? Math.round(courant.tol * (tol / 9) * 10) / 10 : tol);
   let oDebut: Orientation = orientation();
   // des essais (ou des traits) que le texte copié ne contient pas encore
   let nonCopie = false, quitter = false;
@@ -49,8 +63,10 @@ export function pageEssaiTrace(): HTMLElement {
   const planche = new PlancheTrace({ label: "La lettre ou le chiffre à tracer au doigt" });
   planche.tol = tol; planche.need = NEED; planche.actif = true;
   const choix = h("div", { class: "et-choix", role: "group", "aria-label": "Lettre ou chiffre" });
-  const boutons = CARACTERES_ESSAI.map((c, i) => {
-    const b = h("button", { type: "button", class: "et-car", "data-car": c, "aria-pressed": "false" }, h("span", null, c), h("small", { class: "et-marques" }, ""));
+  const boutons = TOUS_ESSAI.map((c, i) => {
+    const g = resoudre(c);
+    const b = h("button", { type: "button", class: `et-car${g.cursive ? " et-cursive" : ""}`, "data-car": c, "aria-pressed": "false", ...(g.cursive ? { "aria-label": `${c} en cursive` } : {}) },
+      g.cursive ? h("span", { html: miniCursive(g) }) : h("span", null, c), h("small", { class: "et-marques" }, ""));
     b.addEventListener("click", () => { sfx.tap(); garder(false); aller(i); });
     choix.appendChild(b);
     return b;
@@ -59,7 +75,7 @@ export function pageEssaiTrace(): HTMLElement {
     ...TOLERANCES.map((v) => {
       const b = h("button", { type: "button", "data-tol": String(v), "aria-pressed": String(v === tol) }, String(v));
       // l'essai en cours est gardé (avec sa tolérance) avant de changer
-      b.addEventListener("click", () => { garder(false); tol = v; planche.tol = v; tolerances.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); recommencer(); });
+      b.addEventListener("click", () => { garder(false); tol = v; tolerances.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); recommencer(); });
       return b;
     }));
   const resultat = h("div", { class: "et-resultat", "aria-live": "polite" }, "");
@@ -68,7 +84,7 @@ export function pageEssaiTrace(): HTMLElement {
   const suivant = h("button", { type: "button", class: "et-btn et-principal" }, "Suivant");
   montrer.addEventListener("click", async () => { sfx.tap(); montrer.disabled = true; await planche.demo(); montrer.disabled = false; });
   effacer.addEventListener("click", () => { sfx.tap(); garder(false); recommencer(); });
-  suivant.addEventListener("click", () => { sfx.tap(); garder(false); aller((index + 1) % CARACTERES_ESSAI.length); });
+  suivant.addEventListener("click", () => { sfx.tap(); garder(false); aller((index + 1) % TOUS_ESSAI.length); });
   const texte = h("textarea", { class: "et-texte", readonly: "", "aria-label": "Les tracés, en texte", hidden: "" }) as HTMLTextAreaElement;
   const copier = h("button", { type: "button", class: "et-btn et-copier" }, "Copier les tracés");
   copier.addEventListener("click", async () => {
@@ -93,9 +109,9 @@ export function pageEssaiTrace(): HTMLElement {
   // réussite. Une planche sans trait n'est pas un essai.
   let garde = false;
   function instantane(ok: boolean): Essai {
-    const n = noter(courant, planche.encre.map((t) => t.pts), tol, NEED);
+    const n = noter(courant, planche.encre.map((t) => t.pts), tolEff(), NEED);
     return {
-      g: courant.id, o: oDebut, tol, ok, ms: Date.now() - debut, debut: debut - t0, ordre: planche.ordre.slice(),
+      g: courant.id, o: oDebut, tol, ok, ...(courant.cursive ? { cursive: true, tolEff: tolEff() } : {}), ms: Date.now() - debut, debut: debut - t0, ordre: planche.ordre.slice(),
       rappel: n.rappel.map(r2), trou: n.trou.map((x) => Math.round(x)), suivi: n.suivi.map(r2), precision: r2(n.precision), surplus: r2(n.surplus), hors: Math.round(n.hors), sens: n.sens.map(r2),
       traits: planche.tous.map(({ trait, loin, annule }) => ({
         p: compacter(trait.pts, trait.t),
@@ -113,22 +129,25 @@ export function pageEssaiTrace(): HTMLElement {
   }
   function marquer() {
     boutons.forEach((b, i) => {
-      const c = CARACTERES_ESSAI[i];
+      const c = TOUS_ESSAI[i];
       const fait = (o: string) => essais.some((e) => e.g === c && e.o === o && e.ok);
       (b.querySelector(".et-marques") as HTMLElement).textContent = `${fait("paysage") ? "▭✓" : ""}${fait("portrait") ? " ▯✓" : ""}`;
     });
     compte.textContent = `${essais.length} essai${essais.length > 1 ? "s" : ""} gardé${essais.length > 1 ? "s" : ""} (dans cette page seulement).`;
   }
   function aller(i: number) {
-    index = i; courant = glyphe(CARACTERES_ESSAI[i])!;
+    index = i; courant = resoudre(TOUS_ESSAI[i]);
     boutons.forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
     recommencer();
   }
   function recommencer() {
     garde = false; debut = Date.now();
+    planche.tol = tolEff();
     planche.montrer(courant, "fort");
     planche.actif = true;
-    resultat.textContent = `Tracer « ${courant.id} » : ${courant.prims.length} trait${courant.prims.length > 1 ? "s" : ""}, en partant du point vert.`;
+    resultat.textContent = courant.cursive
+      ? `Tracer « ${courant.id} » en cursive : ${courant.prims.length} trait${courant.prims.length > 1 ? "s" : ""}, en partant du point vert ; le sens et l'ordre comptent (tolérance ${String(tolEff()).replace(".", ",")}).`
+      : `Tracer « ${courant.id} » : ${courant.prims.length} trait${courant.prims.length > 1 ? "s" : ""}, en partant du point vert.`;
   }
   planche.onDebut = () => { if (!planche.tous.length) { oDebut = orientation(); debut = Date.now(); } nonCopie = true; quitter = false; };
   // un trait assez couvert mais pas fait : pourquoi
@@ -143,14 +162,19 @@ export function pageEssaiTrace(): HTMLElement {
     const lignes = courant.prims.map((_, i) => `Trait ${i + 1} : couvert ${pct(n.rappel[i])}${planche.faits[i] ? ", fait" : pourquoi(n, i)}, ${sensMot(n.sens[i])}`);
     lignes.push(`Encre sur le modèle : ${pct(n.precision)}`);
     if (ev.nouveaux.length) sfx.hop();
-    if (ev.fini && reussi(n)) {
+    const ok = courant.cursive ? reussiCursive(n, planche.ordre) : reussi(n);
+    if (ev.fini && ok) {
       sfx.success();
       lignes.unshift(`Réussi en ${Math.round((Date.now() - debut) / 100) / 10} s (ordre des traits : ${planche.ordre.map((i) => i + 1).join(", ")}).`);
       planche.desactiver();
       garder(true);
     } else if (ev.fini) {
-      const r = raison(n);
-      lignes.unshift(r === "gribouillis"
+      const r = courant.cursive ? raisonCursive(n, planche.ordre) : raison(n);
+      lignes.unshift(r === "envers"
+        ? "Tous les traits sont faits, mais un trait est fait à l'envers : en cursive, le sens compte. « Effacer » pour recommencer."
+        : r === "ordre"
+        ? "Tous les traits sont faits, mais pas dans l'ordre (en cursive, le point ou la barre viennent après) : « Effacer » pour recommencer."
+        : r === "gribouillis"
         ? `Tous les traits sont faits, mais un trait d'encre est plus de ${String(SURPLUS_MAX).replace(".", ",")} fois plus long que ce qu'il couvre (gribouillis) : « Effacer » pour recommencer.`
         : r === "en-trop"
         ? `Tous les traits sont faits, mais un trait d'encre sort du modèle sur ${Math.round(n.hors)} unités (plus de ${HORS_MAX}) : « Effacer » pour recommencer.`
@@ -171,7 +195,7 @@ export function pageEssaiTrace(): HTMLElement {
   const page = h("div", { class: "et-page screen", "data-essai-trace": "1" },
     h("header", { class: "et-tete" },
       h("h1", null, "Essai du tracé"),
-      h("p", null, "Avec l'enfant, sur l'iPad : il trace chaque lettre et chaque chiffre au doigt, en paysage puis en portrait. Rien n'est enregistré ni envoyé : à la fin, touchez « Copier les tracés » et collez le texte dans la conversation. En quittant la page, les essais sont perdus."),
+      h("p", null, "Avec l'enfant, sur l'iPad : il trace chaque lettre et chaque chiffre au doigt, puis les lettres cursives, en paysage puis en portrait. Rien n'est enregistré ni envoyé : à la fin, touchez « Copier les tracés » et collez le texte dans la conversation. En quittant la page, les essais sont perdus."),
       retour),
     h("div", { class: "et-gauche" }, choix, tolerances, h("div", { class: "et-actions" }, montrer, effacer, suivant)),
     h("div", { class: "et-centre" }, planche.el),
@@ -200,6 +224,7 @@ export const ESSAI_TRACE_CSS = `
 .et-choix{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .et-car{min-height:58px;border-radius:14px;border:2px solid #E2D5BF;background:#fff;color:inherit;font:700 26px/1 Andika,system-ui,sans-serif;display:grid;place-items:center;padding:4px 0;cursor:pointer}
 .et-car small{font:600 11px/1 Inter,system-ui,sans-serif;color:#2E7D4F;min-height:11px}
+.et-cursive span{display:grid;place-items:center}
 .et-car[aria-pressed=true]{border-color:#12737B;box-shadow:0 0 0 3px rgba(18,115,123,.25)}
 .et-tol{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .et-tol span{flex-basis:100%;color:#4A4F5C}

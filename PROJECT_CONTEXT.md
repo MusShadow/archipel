@@ -149,8 +149,8 @@ Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studi
 Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,7 Mo) ;
 1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
 
-Au 19 décembre (livraison 6, lot 1, 1re partie) : 378 tests unitaires (38 fichiers), types vérifiés ; parcours repassés :
-`essai_trace` (nouveau, 21 vérifications, axe-core compris), `livraison2` (le dessin passe par la brique « doigt »),
+Au 19 décembre (livraison 6, lot 1, 1re partie) : 395 tests unitaires (39 fichiers), types vérifiés ; parcours repassés :
+`essai_trace` (nouveau, 23 vérifications, axe-core compris), `livraison2` (le dessin passe par la brique « doigt »),
 `smoke` et `intrus` ; la voix ne change pas (aucune phrase nouvelle). Le reste ne change pas depuis le lot G.
 
 Qualité au 17 décembre 2026 (lot G, tout repassé ce jour-là) : 323 tests unitaires (36 fichiers) ; 22 parcours de bout
@@ -237,6 +237,7 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/design/` | jetons (`jetons.ts`), composants, dessins, marionnettes |
 | `src/iles.ts`, `src/fete.ts`, `src/stories.ts`, `src/vitrine.ts` | îles extensibles, fêtes, histoires sur mesure, vitrine |
 | `src/traces.ts`, `src/doigt.ts` | modèles des capitales et des chiffres et correction d'un tracé (sans DOM, testé) ; brique « doigt » (un seul doigt suivi) |
+| `src/cursive.ts` | les 26 minuscules cursives et le é, l'assemblage d'un mot, la pose sur la planche (sans DOM, testé) |
 | `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
@@ -431,6 +432,10 @@ Puis la livraison 6, lot 1, 1re partie (19 décembre ; détail dans le README, �
   `RAYONS`, `TOUCHER`, `POINT`, `TROU`, `NEED_FERME`, `SUIVI_MIN`, `HORS_MAX`, `SURPLUS_MAX`, `PRECISION_MIN`) ; `prenomEnCapitales` (pour
   le niveau 4 de « J'écris avec Kiki ») ; `reconnaitre` (un chiffre écrit sans modèle, niveau 4 des chiffres de
   Basile ; pas encore au point, 8.7).
+- `src/cursive.ts` (nouveau, sans DOM ; la cursive avancée au lot 1, D26) : les 26 minuscules attachées et le é,
+  l'assemblage d'un mot (`motCursif`), la pose sur la planche (`cursiveSurPlanche` : lignes d'écriture, taille et
+  tolérance à la mesure de la lettre) ; dans `src/traces.ts`, `sensParBouts` et `reussiCursive` (le sens et l'ordre
+  comptent). La page d'essai a six lettres cursives (e, l, t, a, n, f).
 - `src/doigt.ts` (nouveau) : la brique « doigt ». `src/screens/draw.ts` : le tableau du dessin pas à pas et du miroir
   l'utilise. Différences voulues : la capture perdue finit le trait (la garde des doubles appuis pouvait avaler le
   `pointerup`), le bouton droit de la souris ne dessine plus, un nouveau premier doigt finit un trait au doigt resté
@@ -536,6 +541,9 @@ Dette connue (rien de bloquant) :
   tests.
 - Constaté : sur le corps pâle, les repères (trait fait, petits points, point vert) contrastent à 3:1 au moins ; à
   observer pendant l'essai.
+- [hypothèse] Le tracé exact des lettres cursives est un choix de l'appli, proche des modèles usuels de l'école : à
+  valider par le propriétaire (aperçu envoyé le 19 décembre). La tolérance de la cursive (0,28 × le corps, entre 4,5 et
+  9 unités) n'a été réglée que sur des tracés simulés ; le f, petit (corps de 15 unités), sera le plus dur au doigt.
 - [hypothèse] Safari donne la taille du contact (`width`, `height` des événements du doigt) ; si non, seule la
   position compte pour écarter une paume. Le texte copié de la page d'essai le dira (`i.w`, `i.h`).
 - Prochaine action : l'essai `#essai-trace` avec l'enfant (six lettres, quatre chiffres, paysage et portrait), le texte
@@ -608,7 +616,7 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 378 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
+| `bun test` | 395 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
 | `bash scripts/e2e.sh` | les 23 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |

@@ -11,7 +11,17 @@
 // la cursive.
 import { primPolylines, resamplePolyline, type Prim, type Pt } from "./drawings";
 
-export interface Glyphe { id: string; prims: Prim[] }
+export interface Glyphe {
+  id: string; prims: Prim[];
+  /** écriture cursive : le sens et l'ordre des traits comptent (D26) */
+  cursive?: boolean;
+  /** lignes d'écriture à montrer (y du repère), pour la cursive */
+  lignes?: { y: number; type: "boucle" | "corps" | "ligne" | "jambage" }[];
+  /** tolérance conseillée pour ce caractère (la cursive, plus petite, en demande une plus serrée) */
+  tol?: number;
+  /** cursive : hauteur du corps des lettres, en unités du repère (l'épaisseur du dessin s'y règle) */
+  corps?: number;
+}
 const P = (d: string): Prim => ({ t: "path", d });
 const D = (x: number, y: number): Prim => ({ t: "dot", x, y });
 
@@ -265,6 +275,29 @@ function plusLongTrou(couvert: boolean[], ferme: boolean): number {
   return best * 1.5;
 }
 /**
+ * Le sens d'un trait d'après les bouts du trait d'encre qui le suit le plus : son début près du début du modèle et sa
+ * fin près de sa fin. Pour la cursive, où un trait repasse sur lui-même (le pont du n, la tige du a) et où suivre
+ * l'avancée le long du trait serait ambigu. 1 : dans le sens du modèle, -1 : à l'envers, 0 : on ne sait pas.
+ */
+export function sensParBouts(p: Prim, traits: Pt[][], tol: number): number {
+  const e = echantillon(p);
+  if (e.point || e.pts.length < 3 || !traits.length) return 0;
+  let principal: Pt[] | null = null, couvre = 0;
+  for (const t of traits) {
+    if (t.length < 2) continue;
+    const enc = encreDe(t);
+    const c = e.pts.filter((q) => proche(q, enc, tol * RAYONS.COUVRE)).length / e.pts.length;
+    if (c > couvre) { couvre = c; principal = t; }
+  }
+  if (!principal || couvre < 0.3) return 0;
+  const a = e.pts[0], b = e.pts[e.pts.length - 1], u = principal[0], v = principal[principal.length - 1];
+  const d = (p1: Pt, p2: Pt) => Math.hypot(p1[0] - p2[0], p1[1] - p2[1]);
+  const droit = d(u, a) + d(v, b), envers = d(u, b) + d(v, a);
+  if (Math.abs(droit - envers) < tol) return 0;
+  return droit < envers ? 1 : -1;
+}
+
+/**
  * Note un tracé : `traits` est l'encre de l'enfant (un tableau de points par trait levé), `tol` la tolérance (en unités du
  * repère), `need` la part de chaque trait à couvrir. Comme pour les dessins pas à pas : couverture mesurée un peu plus
  * serrée, précision un peu plus large (on ne reproche pas un trait un peu à côté). Un toucher ne valide qu'un point (le
@@ -285,7 +318,7 @@ export function noter(g: Glyphe, traits: Pt[][], tol: number, need: number): Not
   const suivi = ech.map((e) => (e.point ? 1 : Math.max(0, ...longs.map((t) => e.pts.filter((q) => proche(q, t, rc)).length / Math.max(1, e.pts.length)))));
   const tout = ech.flatMap((e) => e.pts);
   const precision = encre.length ? encre.filter((q) => proche(q, tout, tol * RAYONS.SUR)).length / encre.length : 0;
-  const sens = g.prims.map((p) => sensSur(p, traits, tol));
+  const sens = g.prims.map((p) => (g.cursive ? sensParBouts(p, traits, tol) : sensSur(p, traits, tol)));
   // le gribouillis se juge trait d'encre par trait d'encre : repasser sur un trait déjà fait n'en est pas un
   const surplus = Math.max(0, ...longs.map((t) => longueurDe(t) / Math.max(6, tout.filter((q) => proche(q, t, rc)).length * 1.5)));
   // l'encre (rééchantillonnée tous les 1) qui sort du modèle, trait d'encre par trait d'encre
@@ -301,6 +334,18 @@ export function noter(g: Glyphe, traits: Pt[][], tol: number, need: number): Not
 }
 /** Le tracé est réussi : chaque trait fait, l'encre posée sur le modèle, sans gribouillis. */
 export const reussi = (n: NoteTrace, precisionMin = PRECISION_MIN) => n.faits.every(Boolean) && raison(n, precisionMin) === null;
+/**
+ * En cursive, le sens et l'ordre comptent (D26) : un trait fait à l'envers, ou les traits faits dans un autre ordre
+ * que le modèle (le point du i avant le i), et le tracé n'est pas réussi. `ordre` : les traits dans l'ordre où ils ont
+ * été faits.
+ */
+export function raisonCursive(n: NoteTrace, ordre: number[], precisionMin = PRECISION_MIN): "envers" | "ordre" | "gribouillis" | "a-cote" | "en-trop" | null {
+  if (!n.faits.every(Boolean)) return null;
+  if (n.sens.some((x) => x < 0)) return "envers";
+  if (ordre.some((i, k) => k > 0 && i < ordre[k - 1])) return "ordre";
+  return raison(n, precisionMin);
+}
+export const reussiCursive = (n: NoteTrace, ordre: number[], precisionMin = PRECISION_MIN) => n.faits.every(Boolean) && raisonCursive(n, ordre, precisionMin) === null;
 /** Part d'un trait d'encre posée sur le modèle : sous ce seuil, le trait est trop loin (il s'efface doucement). */
 export function precisionTrait(g: Glyphe, trait: Pt[], tol: number): number {
   const encre = encreDe(trait);

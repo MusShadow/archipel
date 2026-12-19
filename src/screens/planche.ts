@@ -121,11 +121,23 @@ export class PlancheTrace {
     if (!g) return;
     const k = this.prochain();
     const svg = (html: string) => { const x = document.createElementNS(NS, "g"); x.innerHTML = html; return x; };
+    // les lignes d'écriture de la cursive, sous tout le reste (même sans guide : elles sont sur le cahier)
+    if (g.lignes?.length) {
+      corps.appendChild(svg(g.lignes.map((l) => `<line class="pl-ligne pl-ligne-${l.type}" x1="${CADRE_PLANCHE.x + 2}" x2="${CADRE_PLANCHE.x + CADRE_PLANCHE.l - 2}" y1="${l.y}" y2="${l.y}"/>`).join("")));
+    }
     if (this.guide !== "aucun") {
-      corps.appendChild(svg(g.prims.map((p) => (p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="4.2"/>` : `<path d="${primD(p)}"/>`)).join("")));
+      // le corps pâle : 12 unités pour les capitales ; pour la cursive, à la mesure de la lettre (sa boucle reste ouverte)
+      const large = g.cursive ? Math.max(5, Math.min(12, Math.round((g.corps ?? 40) * 0.22 * 10) / 10)) : 12;
+      const corpsG = svg(g.prims.map((p) => (p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="${(large * 0.35).toFixed(1)}"/>` : `<path d="${primD(p)}"/>`)).join(""));
+      corpsG.setAttribute("stroke-width", String(large));
+      corps.appendChild(corpsG);
     }
     // sans guide, les traits faits ne se peignent pas : ils montreraient le modèle
-    if (this.guide !== "aucun") faits.appendChild(svg(g.prims.map((p, i) => (!this.faits[i] ? "" : p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="3.4" fill="${this.couleurFait}"/>` : `<path d="${primD(p)}" stroke="${this.couleurFait}"/>`)).join("")));
+    if (this.guide !== "aucun") {
+      const fg = svg(g.prims.map((p, i) => (!this.faits[i] ? "" : p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="3.4" fill="${this.couleurFait}"/>` : `<path d="${primD(p)}" stroke="${this.couleurFait}"/>`)).join(""));
+      if (g.cursive) fg.setAttribute("stroke-width", String(Math.round(this.largeurEncre() * 1.7 * 10) / 10));
+      faits.appendChild(fg);
+    }
     if (this.guide === "fort") {
       points.appendChild(svg(g.prims.map((p, i) => (this.faits[i] || p.t === "dot" ? "" : `<path class="${i === k ? "pl-courant" : ""}" d="${primD(p)}"/>`)).join("")));
     }
@@ -262,9 +274,11 @@ export class PlancheTrace {
     const c = this.cv.getContext?.("2d");
     if (!c) return null;
     c.lineCap = "round"; c.lineJoin = "round"; c.strokeStyle = "#273043"; c.fillStyle = "#273043";
-    c.lineWidth = (this.px / CADRE_PLANCHE.l) * 5.2;
+    c.lineWidth = (this.px / CADRE_PLANCHE.l) * this.largeurEncre();
     return c;
   }
+  /** l'épaisseur de l'encre : 5,2 unités ; pour la cursive, à la mesure de la lettre (3,6 pour un corps de 40) */
+  private largeurEncre(): number { return this.glyphe?.cursive ? Math.max(2.4, Math.min(4.2, (this.glyphe.corps ?? 40) * 0.09)) : 5.2; }
   private xy(p: Pt): [number, number] { const k = this.px / CADRE_PLANCHE.l; return [(p[0] - CADRE_PLANCHE.x) * k, (p[1] - CADRE_PLANCHE.y) * k]; }
   private peindre(t: TraitDoigt, seulDebut = false) {
     const c = this.ctx();
@@ -303,6 +317,8 @@ export const PLANCHE_CSS = `
   border-radius:var(--rayon-grand,28px);box-shadow:var(--ombre-douce,0 4px 14px rgba(39,48,67,.08))}
 .planche .pl-svg,.planche .pl-encre{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .pl-corps{fill:#EFE4D2;stroke:#EFE4D2;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.pl-ligne{stroke:#C9D6E6;stroke-width:.6;stroke-linecap:butt}
+.pl-ligne-ligne,.pl-ligne-corps{stroke:#8FA6C2;stroke-width:.8}
 .pl-corps path{fill:none}
 /* contrastes sur le corps pâle (#EFE4D2) : trait fait 3,2:1, petits points 3,3:1 et 5:1, point vert 3,8:1 (au moins 3:1) */
 .pl-faits{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}

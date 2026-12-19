@@ -351,12 +351,14 @@ describe("la planche de tracé", () => {
 });
 
 describe("la page cachée de l'essai du tracé", () => {
-  withDom("six lettres et quatre chiffres, trois tolérances ; un tracé réussi se garde et se copie en texte", async () => {
-    const { pageEssaiTrace, CARACTERES_ESSAI } = await import("../src/screens/essai_trace");
+  withDom("six lettres, quatre chiffres et six cursives, trois tolérances ; un tracé réussi se garde et se copie en texte", async () => {
+    const { pageEssaiTrace, CARACTERES_ESSAI, CURSIVES_ESSAI } = await import("../src/screens/essai_trace");
     expect(CARACTERES_ESSAI).toEqual(["L", "E", "A", "M", "O", "S", "1", "2", "5", "8"]);
+    expect(CURSIVES_ESSAI).toEqual(["e", "l", "t", "a", "n", "f"]);
     const page = pageEssaiTrace();
     document.body.replaceChildren(page);
-    expect(page.querySelectorAll("[data-car]")).toHaveLength(10);
+    expect(page.querySelectorAll("[data-car]")).toHaveLength(16);
+    expect(page.querySelectorAll(".et-cursive svg path").length).toBeGreaterThanOrEqual(6);
     expect(page.querySelectorAll("[data-tol]")).toHaveLength(3);
     const planche = page.querySelector(".planche") as HTMLElement;
     planche.getBoundingClientRect = () => ({ left: 0, top: 0, width: 116, height: 116, right: 116, bottom: 116, x: 0, y: 0, toJSON() {} }) as DOMRect;
@@ -429,6 +431,22 @@ describe("la page cachée de l'essai du tracé", () => {
     const r = page.querySelector(".et-resultat")!.textContent!;
     expect(r).not.toContain("Réussi");
     expect(r).toContain("gribouillis");
+  });
+  withDom("une lettre cursive : réussie dans le sens du modèle ; à l'envers, la page dit que le sens compte", async () => {
+    const { cursiveSurPlanche } = await import("../src/cursive");
+    const { page, planche, copier } = await nouvellePage();
+    (page.querySelector('[data-car="e"]') as HTMLButtonElement).click();
+    const g = cursiveSurPlanche("e")!;
+    const pts = echantillon(g.prims[0]).pts.map(ecran);
+    trait(planche, pts.slice().reverse());
+    expect(page.querySelector(".et-resultat")!.textContent).toContain("le sens compte");
+    (page.querySelector(".et-btn:nth-child(2)") as HTMLButtonElement).click(); // Effacer
+    trait(planche, pts);
+    expect(page.querySelector(".et-resultat")!.textContent).toContain("Réussi");
+    const json = await copier();
+    const e = json.essais.filter((x: { g: string }) => x.g === "e");
+    expect(e.map((x: { ok: boolean }) => x.ok)).toEqual([false, true]);
+    expect(e[1]).toMatchObject({ cursive: true, tol: 9, tolEff: g.tol });
   });
   withDom("« Revenir à l'appli » prévient une fois quand des essais ne sont pas copiés", async () => {
     const { page, planche } = await nouvellePage();
