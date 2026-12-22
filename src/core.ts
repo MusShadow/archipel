@@ -4,7 +4,8 @@
 export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouvertes" | "atelier" | "coeur";
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
-  | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires";
+  | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
+  | "ecrire" | "chiffres";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -36,6 +37,10 @@ export const SKILLS: SkillDef[] = [
   { id: "NUM.COMPLEMENT.10", domain: "nombres", label: "Compléter à 10", palier: 2, dRef: 0.8, activity: "marche" },
   { id: "NUM.DIZAINES.LIRE", domain: "nombres", label: "Dizaines et unités : combien en tout ?", palier: 3, dRef: 1.3, activity: "marche" },
   { id: "NUM.DIZAINES.FAIRE", domain: "nombres", label: "Dizaines et unités : préparer un nombre", palier: 3, dRef: 1.7, activity: "marche" },
+  // livraison 6, lot 1 : les chiffres de Basile
+  { id: "NUM.CHIFFRE.TRACER", domain: "nombres", label: "Tracer les chiffres dans le bon sens", palier: 1, dRef: -0.4, activity: "chiffres" },
+  { id: "NUM.CHIFFRE.QUANTITE", domain: "nombres", label: "Associer un chiffre et une quantité", palier: 1, dRef: -0.2, activity: "chiffres" },
+  { id: "NUM.CHIFFRE.ECRIRE", domain: "nombres", label: "Compter, puis écrire le nombre sans modèle", palier: 2, dRef: 0.6, activity: "chiffres" },
   { id: "NUM.LIGNE.REPERE", domain: "nombres", label: "Trouver un nombre sur la ligne", palier: 1, dRef: -0.4, activity: "nenuphars" },
   { id: "NUM.LIGNE.ORDRE", domain: "nombres", label: "Trouver le nombre qui manque", palier: 1, dRef: 0.1, activity: "nenuphars" },
   { id: "NUM.LIGNE.PLUS", domain: "nombres", label: "Avancer de quelques bonds (+)", palier: 2, dRef: 0.6, activity: "nenuphars" },
@@ -93,6 +98,12 @@ export const SKILLS: SkillDef[] = [
   { id: "ART.TRACE", domain: "atelier", label: "Suivre un tracé au doigt", palier: 1, dRef: -0.2, activity: "dessin" },
   { id: "ART.ETAPES", domain: "atelier", label: "Dessiner un modèle étape par étape", palier: 2, dRef: 0.6, activity: "dessin" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },
+  // livraison 6, lot 1 : J'écris avec Kiki (capitales, prénom, une lettre en trois écritures, cursive)
+  { id: "ECRIT.CAPITALES", domain: "lecture", label: "Tracer les capitales dans le bon sens", palier: 1, dRef: -0.2, activity: "ecrire" },
+  { id: "ECRIT.CORRESPONDANCE", domain: "lecture", label: "Une lettre, trois écritures : capitale, script, cursive", palier: 2, dRef: 0.5, activity: "ecrire" },
+  { id: "ECRIT.PRENOM", domain: "lecture", label: "Écrire son prénom en capitales", palier: 2, dRef: 0.6, activity: "ecrire" },
+  { id: "ECRIT.CURSIVE", domain: "lecture", label: "Tracer les lettres attachées (cursive)", palier: 3, dRef: 1.2, activity: "ecrire" },
+  { id: "ECRIT.MOT", domain: "lecture", label: "Écrire un mot court en lettres attachées", palier: 3, dRef: 1.6, activity: "ecrire" },
 ];
 export const SKILL_BY_ID: Record<string, SkillDef> = Object.fromEntries(SKILLS.map((s) => [s.id, s]));
 

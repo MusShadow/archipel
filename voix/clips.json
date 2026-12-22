@@ -20,6 +20,246 @@
   ]
  },
  {
+  "key": "bravo c'est une belle lettre|.",
+  "text": "Bravo, c'est une belle lettre !",
+  "say": "Bravo, c'est une belle lettre !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot ami|.",
+  "text": "Bravo, tu as écrit le mot ami !",
+  "say": "Bravo, tu as écrit le mot ami !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot bébé|.",
+  "text": "Bravo, tu as écrit le mot bébé !",
+  "say": "Bravo, tu as écrit le mot bébé !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot bol|.",
+  "text": "Bravo, tu as écrit le mot bol !",
+  "say": "Bravo, tu as écrit le mot bol !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot dodo|.",
+  "text": "Bravo, tu as écrit le mot dodo !",
+  "say": "Bravo, tu as écrit le mot dodo !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot école|.",
+  "text": "Bravo, tu as écrit le mot école !",
+  "say": "Bravo, tu as écrit le mot école !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lama|.",
+  "text": "Bravo, tu as écrit le mot lama !",
+  "say": "Bravo, tu as écrit le mot lama !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lion|.",
+  "text": "Bravo, tu as écrit le mot lion !",
+  "say": "Bravo, tu as écrit le mot lion !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lit|.",
+  "text": "Bravo, tu as écrit le mot lit !",
+  "say": "Bravo, tu as écrit le mot lit !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lune|.",
+  "text": "Bravo, tu as écrit le mot lune !",
+  "say": "Bravo, tu as écrit le mot lune !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot maman|.",
+  "text": "Bravo, tu as écrit le mot maman !",
+  "say": "Bravo, tu as écrit le mot maman !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot menu|.",
+  "text": "Bravo, tu as écrit le mot menu !",
+  "say": "Bravo, tu as écrit le mot menu !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot midi|.",
+  "text": "Bravo, tu as écrit le mot midi !",
+  "say": "Bravo, tu as écrit le mot midi !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot moto|.",
+  "text": "Bravo, tu as écrit le mot moto !",
+  "say": "Bravo, tu as écrit le mot moto !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot nid|.",
+  "text": "Bravo, tu as écrit le mot nid !",
+  "say": "Bravo, tu as écrit le mot nid !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot nuit|.",
+  "text": "Bravo, tu as écrit le mot nuit !",
+  "say": "Bravo, tu as écrit le mot nuit !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot olive|.",
+  "text": "Bravo, tu as écrit le mot olive !",
+  "say": "Bravo, tu as écrit le mot olive !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot papa|.",
+  "text": "Bravo, tu as écrit le mot papa !",
+  "say": "Bravo, tu as écrit le mot papa !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot pomme|.",
+  "text": "Bravo, tu as écrit le mot pomme !",
+  "say": "Bravo, tu as écrit le mot pomme !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot une|.",
+  "text": "Bravo, tu as écrit le mot une !",
+  "say": "Bravo, tu as écrit le mot une !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot vélo|.",
+  "text": "Bravo, tu as écrit le mot vélo !",
+  "say": "Bravo, tu as écrit le mot vélo !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit ton prénom|.",
+  "text": "Bravo, tu as écrit ton prénom !",
+  "say": "Bravo, tu as écrit ton prénom !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé une lettre attachée|.",
+  "text": "Bravo, tu as tracé une lettre attachée !",
+  "say": "Bravo, tu as tracé une lettre attachée !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu l'as bien tracée|.",
+  "text": "Bravo, tu l'as bien tracée !",
+  "say": "Bravo, tu l'as bien tracée !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
   "key": "c'est comme un miroir|.",
   "text": "C'est comme un miroir !",
   "say": "C'est comme un miroir !",
@@ -27,6 +267,16 @@
   "words": 4,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "ce n'est pas la même lettre|.",
+  "text": "Ce n'est pas la même lettre.",
+  "say": "Ce n'est pas la même lettre.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "ecrire:erreur"
   ]
  },
  {
@@ -170,6 +420,16 @@
   ]
  },
  {
+  "key": "commence au point vert|.",
+  "text": "Commence au point vert.",
+  "say": "Commence au point vert.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
   "key": "continue il manque encore un morceau|.",
   "text": "Continue, il manque encore un morceau.",
   "say": "Continue, il manque encore un morceau.",
@@ -280,13 +540,213 @@
   ]
  },
  {
-  "key": "essaie de passer sur les petits points|.",
-  "text": "Essaie de passer sur les petits points.",
-  "say": "Essaie de passer sur les petits points.",
+  "key": "écris le mot ami en lettres attachées|.",
+  "text": "Écris le mot ami, en lettres attachées.",
+  "say": "Écris le mot ami, en lettres attachées.",
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "dessin"
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot bébé en lettres attachées|.",
+  "text": "Écris le mot bébé, en lettres attachées.",
+  "say": "Écris le mot bébé, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot bol en lettres attachées|.",
+  "text": "Écris le mot bol, en lettres attachées.",
+  "say": "Écris le mot bol, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot dodo en lettres attachées|.",
+  "text": "Écris le mot dodo, en lettres attachées.",
+  "say": "Écris le mot dodo, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot école en lettres attachées|.",
+  "text": "Écris le mot école, en lettres attachées.",
+  "say": "Écris le mot école, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lama en lettres attachées|.",
+  "text": "Écris le mot lama, en lettres attachées.",
+  "say": "Écris le mot lama, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lion en lettres attachées|.",
+  "text": "Écris le mot lion, en lettres attachées.",
+  "say": "Écris le mot lion, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lit en lettres attachées|.",
+  "text": "Écris le mot lit, en lettres attachées.",
+  "say": "Écris le mot lit, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lune en lettres attachées|.",
+  "text": "Écris le mot lune, en lettres attachées.",
+  "say": "Écris le mot lune, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot maman en lettres attachées|.",
+  "text": "Écris le mot maman, en lettres attachées.",
+  "say": "Écris le mot maman, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot menu en lettres attachées|.",
+  "text": "Écris le mot menu, en lettres attachées.",
+  "say": "Écris le mot menu, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot midi en lettres attachées|.",
+  "text": "Écris le mot midi, en lettres attachées.",
+  "say": "Écris le mot midi, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot moto en lettres attachées|.",
+  "text": "Écris le mot moto, en lettres attachées.",
+  "say": "Écris le mot moto, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot nid en lettres attachées|.",
+  "text": "Écris le mot nid, en lettres attachées.",
+  "say": "Écris le mot nid, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot nuit en lettres attachées|.",
+  "text": "Écris le mot nuit, en lettres attachées.",
+  "say": "Écris le mot nuit, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot olive en lettres attachées|.",
+  "text": "Écris le mot olive, en lettres attachées.",
+  "say": "Écris le mot olive, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot papa en lettres attachées|.",
+  "text": "Écris le mot papa, en lettres attachées.",
+  "say": "Écris le mot papa, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot pomme en lettres attachées|.",
+  "text": "Écris le mot pomme, en lettres attachées.",
+  "say": "Écris le mot pomme, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot une en lettres attachées|.",
+  "text": "Écris le mot une, en lettres attachées.",
+  "say": "Écris le mot une, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot vélo en lettres attachées|.",
+  "text": "Écris le mot vélo, en lettres attachées.",
+  "say": "Écris le mot vélo, en lettres attachées.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris ton prénom en capitales lettre après lettre|.",
+  "text": "Écris ton prénom en capitales, lettre après lettre.",
+  "say": "Écris ton prénom en capitales, lettre après lettre.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {
@@ -440,6 +900,16 @@
   ]
  },
  {
+  "key": "j'écris avec kiki pour apprendre à tracer les lettres|.",
+  "text": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
+  "say": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "ecrire:pitch"
+  ]
+ },
+ {
   "key": "je te conseille l'arbre|.",
   "text": "Je te conseille l'arbre.",
   "say": "Je te conseille l'arbre.",
@@ -555,16 +1025,6 @@
   "say": "Je te conseille le soleil.",
   "pack": "atelier",
   "words": 5,
-  "fams": [
-   "dessin"
-  ]
- },
- {
-  "key": "je te remontre|.",
-  "text": "Je te remontre.",
-  "say": "Je te remontre.",
-  "pack": "atelier",
-  "words": 3,
   "fams": [
    "dessin"
   ]
@@ -800,6 +1260,16 @@
   ]
  },
  {
+  "key": "oui c'est la même lettre|.",
+  "text": "Oui, c'est la même lettre !",
+  "say": "Oui, c'est la même lettre !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
   "key": "qu'est-ce que tu veux dessiner avec kiki|?",
   "text": "Qu'est-ce que tu veux dessiner avec Kiki ?",
   "say": "Qu'est-ce que tu veux dessiner avec Kiki ?",
@@ -807,6 +1277,16 @@
   "words": 7,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "regarde bien en petit la lettre ressemble parfois à la grande et parfois pas du tout|.",
+  "text": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
+  "say": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
+  "pack": "atelier",
+  "words": 16,
+  "fams": [
+   "ecrire:indice"
   ]
  },
  {
@@ -820,13 +1300,23 @@
   ]
  },
  {
-  "key": "regarde bien où passe le crayon|.",
-  "text": "Regarde bien où passe le crayon.",
-  "say": "Regarde bien où passe le crayon.",
+  "key": "regarde bien sa forme|.",
+  "text": "Regarde bien sa forme.",
+  "say": "Regarde bien sa forme.",
   "pack": "atelier",
-  "words": 6,
+  "words": 4,
   "fams": [
-   "dessin"
+   "ecrire:erreur"
+  ]
+ },
+ {
+  "key": "regarde celles qui restent|.",
+  "text": "Regarde celles qui restent.",
+  "say": "Regarde celles qui restent.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "ecrire:indice"
   ]
  },
  {
@@ -1060,6 +1550,26 @@
   ]
  },
  {
+  "key": "regarde kiki il trace le trait suivant|.",
+  "text": "Regarde Kiki : il trace le trait suivant.",
+  "say": "Regarde Kiki : il trace le trait suivant.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
+  "key": "regarde kiki puis recommence|.",
+  "text": "Regarde Kiki, puis recommence.",
+  "say": "Regarde Kiki, puis recommence.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "ecrire:trace"
+  ]
+ },
+ {
   "key": "regarde l'autre fenêtre|.",
   "text": "Regarde : l'autre fenêtre.",
   "say": "Regarde : l'autre fenêtre.",
@@ -1277,6 +1787,16 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "regarde où kiki commence ce trait|.",
+  "text": "Regarde où Kiki commence ce trait.",
+  "say": "Regarde où Kiki commence ce trait.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "ecrire:trace"
   ]
  },
  {
@@ -1670,6 +2190,16 @@
   ]
  },
  {
+  "key": "suis le crayon de kiki avec ton doigt|.",
+  "text": "Suis le crayon de Kiki avec ton doigt.",
+  "say": "Suis le crayon de Kiki avec ton doigt.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
   "key": "super|.",
   "text": "Super !",
   "say": "Super !",
@@ -1830,6 +2360,26 @@
   ]
  },
  {
+  "key": "touche la même en lettres attachées|.",
+  "text": "Touche la même, en lettres attachées.",
+  "say": "Touche la même, en lettres attachées.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "touche la même lettre écrite en petit|.",
+  "text": "Touche la même lettre, écrite en petit.",
+  "say": "Touche la même lettre, écrite en petit.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
   "key": "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.",
   "text": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
   "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -1837,6 +2387,46 @@
   "words": 12,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "trace cette lettre attachée en partant du point vert|.",
+  "text": "Trace cette lettre attachée, en partant du point vert.",
+  "say": "Trace cette lettre attachée, en partant du point vert.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "trace cette lettre attachée sans lever le doigt|.",
+  "text": "Trace cette lettre attachée, sans lever le doigt.",
+  "say": "Trace cette lettre attachée, sans lever le doigt.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "trace cette lettre capitale avec ton doigt|.",
+  "text": "Trace cette lettre capitale avec ton doigt.",
+  "say": "Trace cette lettre capitale avec ton doigt.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "très belle lettre|.",
+  "text": "Très belle lettre !",
+  "say": "Très belle lettre !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "ecrire:reussite"
   ]
  },
  {
@@ -2477,6 +3067,26 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "voici une lettre capitale|.",
+  "text": "Voici une lettre capitale.",
+  "say": "Voici une lettre capitale.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "voici une lettre en capitale et en petit|.",
+  "text": "Voici une lettre, en capitale et en petit.",
+  "say": "Voici une lettre, en capitale et en petit.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {
@@ -8528,6 +9138,7 @@
   "words": 1,
   "fams": [
    "chants:consigne",
+   "chants:erreur",
    "chants:indice",
    "mots",
    "options"
@@ -8830,6 +9441,17 @@
   ]
  },
  {
+  "key": "c'est bien|.",
+  "text": "C'est bien !",
+  "say": "C'est bien !",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "chiffres:trace",
+   "ecrire:trace"
+  ]
+ },
+ {
   "key": "c'est ça|.",
   "text": "C'est ça !",
   "say": "C'est ça !",
@@ -8847,7 +9469,7 @@
   "words": 4,
   "fams": [
    "dechets:indice",
-   "flotte:indice",
+   "ecrire:indice",
    "goutte:indice",
    "histoires",
    "volcan:indice"
@@ -9396,6 +10018,7 @@
   "words": 4,
   "fams": [
    "dechets:indice",
+   "ecrire:indice",
    "formes:indice",
    "syllabes:indice"
   ]
@@ -9408,6 +10031,7 @@
   "words": 4,
   "fams": [
    "atelierdrapeaux:indice",
+   "chiffres:indice",
    "drapeau:indice",
    "volcan:indice"
   ]
@@ -9478,6 +10102,17 @@
   ]
  },
  {
+  "key": "celle-ci c'est parce que tu as compté puis écrit les nombres tout seul|.",
+  "text": "Celle-ci, c'est parce que tu as compté, puis écrit les nombres tout seul.",
+  "say": "Celle-ci, c'est parce que tu as compté, puis écrit les nombres tout seul.",
+  "pack": "commun",
+  "words": 13,
+  "fams": [
+   "carte:gommette",
+   "chiffres:gommette"
+  ]
+ },
+ {
   "key": "celle-ci c'est parce que tu as continué à chercher|.",
   "text": "Celle-ci, c'est parce que tu as continué à chercher.",
   "say": "Celle-ci, c'est parce que tu as continué à chercher.",
@@ -9496,6 +10131,17 @@
   "fams": [
    "carte:gommette",
    "marche:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est parce que tu as écrit ton prénom tout seul|.",
+  "text": "Celle-ci, c'est parce que tu as écrit ton prénom tout seul.",
+  "say": "Celle-ci, c'est parce que tu as écrit ton prénom tout seul.",
+  "pack": "commun",
+  "words": 11,
+  "fams": [
+   "carte:gommette",
+   "ecrire:gommette"
   ]
  },
  {
@@ -9584,6 +10230,17 @@
   "fams": [
    "carte:gommette",
    "marche:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour avoir relié les chiffres et les fruits|.",
+  "text": "Celle-ci, c'est pour avoir relié les chiffres et les fruits.",
+  "say": "Celle-ci, c'est pour avoir relié les chiffres et les fruits.",
+  "pack": "commun",
+  "words": 10,
+  "fams": [
+   "carte:gommette",
+   "chiffres:gommette"
   ]
  },
  {
@@ -10088,6 +10745,28 @@
   ]
  },
  {
+  "key": "celle-ci c'est pour les beaux chiffres que tu as tracés|.",
+  "text": "Celle-ci, c'est pour les beaux chiffres que tu as tracés.",
+  "say": "Celle-ci, c'est pour les beaux chiffres que tu as tracés.",
+  "pack": "commun",
+  "words": 10,
+  "fams": [
+   "carte:gommette",
+   "chiffres:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les belles lettres que tu as tracées|.",
+  "text": "Celle-ci, c'est pour les belles lettres que tu as tracées.",
+  "say": "Celle-ci, c'est pour les belles lettres que tu as tracées.",
+  "pack": "commun",
+  "words": 10,
+  "fams": [
+   "carte:gommette",
+   "ecrire:gommette"
+  ]
+ },
+ {
   "key": "celle-ci c'est pour les bugs que tu as trouvés comme une vraie informaticienne ou un vrai informaticien|.",
   "text": "Celle-ci, c'est pour les bugs que tu as trouvés, comme une vraie informaticienne ou un vrai informaticien.",
   "say": "Celle-ci, c'est pour les bugs que tu as trouvés, comme une vraie informaticienne ou un vrai informaticien.",
@@ -10206,6 +10885,17 @@
   "fams": [
    "carte:gommette",
    "motifs:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour tes belles lettres attachées|.",
+  "text": "Celle-ci, c'est pour tes belles lettres attachées.",
+  "say": "Celle-ci, c'est pour tes belles lettres attachées.",
+  "pack": "commun",
+  "words": 7,
+  "fams": [
+   "carte:gommette",
+   "ecrire:gommette"
   ]
  },
  {
@@ -10604,7 +11294,6 @@
    "lis:indice",
    "mots",
    "syllabes:consigne",
-   "syllabes:erreur",
    "syllabes:indice"
   ]
  },
@@ -10666,6 +11355,7 @@
   "pack": "commun",
   "words": 3,
   "fams": [
+   "chiffres:consigne",
    "fin"
   ]
  },
@@ -10789,7 +11479,6 @@
   "pack": "commun",
   "words": 1,
   "fams": [
-   "chants:erreur",
    "chants:indice",
    "mots",
    "syllabes:consigne",
@@ -11488,6 +12177,17 @@
   ]
  },
  {
+  "key": "en lettres attachées on part du point vert|.",
+  "text": "En lettres attachées, on part du point vert.",
+  "say": "En lettres attachées, on part du point vert.",
+  "pack": "commun",
+  "words": 8,
+  "fams": [
+   "chiffres:trace",
+   "ecrire:trace"
+  ]
+ },
+ {
   "key": "en route pour l'archipel|.",
   "text": "En route pour l'archipel !",
   "say": "En route pour l'archipel !",
@@ -12174,6 +12874,26 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "j'écris avec kiki|,",
+  "text": "J'écris avec Kiki,",
+  "say": "J'écris avec Kiki,",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "j'écris avec kiki|.",
+  "text": "j'écris avec kiki.",
+  "say": "j'écris avec kiki.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "carte"
   ]
  },
  {
@@ -13652,6 +14372,7 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "lis:indice",
    "mots",
@@ -14673,6 +15394,17 @@
   ]
  },
  {
+  "key": "le point la barre et l'accent se font à la fin|.",
+  "text": "Le point, la barre et l'accent se font à la fin.",
+  "say": "Le point, la barre et l'accent se font à la fin.",
+  "pack": "commun",
+  "words": 11,
+  "fams": [
+   "chiffres:trace",
+   "ecrire:trace"
+  ]
+ },
+ {
   "key": "le poisson|.",
   "text": "Le poisson.",
   "say": "Le poisson.",
@@ -15114,6 +15846,26 @@
   "key": "les chants de mona|.",
   "text": "les chants de mona.",
   "say": "les chants de mona.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "les chiffres de basile|,",
+  "text": "Les chiffres de Basile,",
+  "say": "Les chiffres de Basile,",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "les chiffres de basile|.",
+  "text": "les chiffres de basile.",
+  "say": "les chiffres de basile.",
   "pack": "commun",
   "words": 4,
   "fams": [
@@ -16163,7 +16915,6 @@
   "pack": "commun",
   "words": 1,
   "fams": [
-   "chants:erreur",
    "chants:indice",
    "mots",
    "syllabes:consigne",
@@ -16548,6 +17299,7 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite",
+   "chiffres:reussite",
    "dechets:reussite",
    "drapeau:reussite",
    "flotte:reussite",
@@ -17094,11 +17846,31 @@
   ]
  },
  {
+  "key": "pour apprendre à écrire les chiffres|.",
+  "text": "pour apprendre à écrire les chiffres.",
+  "say": "pour apprendre à écrire les chiffres.",
+  "pack": "commun",
+  "words": 6,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
   "key": "pour apprendre à faire de vrais dessins avec kiki|.",
   "text": "pour apprendre à faire de vrais dessins avec Kiki.",
   "say": "pour apprendre à faire de vrais dessins avec Kiki.",
   "pack": "commun",
   "words": 9,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "pour apprendre à tracer les lettres|.",
+  "text": "pour apprendre à tracer les lettres.",
+  "say": "pour apprendre à tracer les lettres.",
+  "pack": "commun",
+  "words": 6,
   "fams": [
    "carte"
   ]
@@ -18392,6 +19164,26 @@
   ]
  },
  {
+  "key": "ton défi pour la maison avec ton doigt trace un chiffre dans le dos d'un adulte il doit le deviner|.",
+  "text": "Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "say": "Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "pack": "commun",
+  "words": 20,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison avec ton doigt trace une lettre dans le dos d'un adulte il doit la deviner|.",
+  "text": "Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "say": "Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "pack": "commun",
+  "words": 20,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison avec un adulte fabrique un mini château d'eau un entonnoir un tuyau de l'eau|.",
   "text": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
   "say": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
@@ -18477,6 +19269,26 @@
   "say": "Ton défi pour la maison : Cherche dans la maison un objet qui commence comme ballon.",
   "pack": "commun",
   "words": 15,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison cherche dans la maison une lettre de ton prénom écrite sur une boîte ou dans un livre|.",
+  "text": "Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "say": "Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "pack": "commun",
+  "words": 22,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison cherche des chiffres dans la maison sur le téléphone la télécommande le calendrier|.",
+  "text": "Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "say": "Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "pack": "commun",
+  "words": 18,
   "fams": [
    "fin"
   ]
@@ -18582,6 +19394,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison dessine trois ronds sur une feuille puis écris le chiffre trois à côté|.",
+  "text": "Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "say": "Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "pack": "commun",
+  "words": 18,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison dessine un animal en commençant par de grands ronds|.",
   "text": "Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
   "say": "Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
@@ -18637,6 +19459,16 @@
   "say": "Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
   "pack": "commun",
   "words": 16,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison écris ton prénom en capitales sur ton prochain dessin c'est ta signature|.",
+  "text": "Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "say": "Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "pack": "commun",
+  "words": 17,
   "fams": [
    "fin"
   ]
@@ -18939,6 +19771,17 @@
   "words": 8,
   "fams": [
    "carnet"
+  ]
+ },
+ {
+  "key": "ton rond tourne dans l'autre sens|.",
+  "text": "Ton rond tourne dans l'autre sens.",
+  "say": "Ton rond tourne dans l'autre sens.",
+  "pack": "commun",
+  "words": 6,
+  "fams": [
+   "chiffres:trace",
+   "ecrire:trace"
   ]
  },
  {
@@ -39011,7 +39854,6 @@
   "pack": "mots",
   "words": 1,
   "fams": [
-   "chants:erreur",
    "chants:indice",
    "chants:reussite",
    "syllabes:consigne",
@@ -40646,6 +41488,7 @@
   "pack": "mots",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "chants:reussite"
   ]
@@ -40901,7 +41744,6 @@
   "words": 1,
   "fams": [
    "syllabes:consigne",
-   "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
   ]
@@ -49958,7 +50800,6 @@
   "pack": "mots",
   "words": 1,
   "fams": [
-   "chants:erreur",
    "chants:indice",
    "chants:reussite"
   ]
@@ -55601,6 +56442,36 @@
   ]
  },
  {
+  "key": "basile a vendu toutes ses oranges|.",
+  "text": "Basile a vendu toutes ses oranges.",
+  "say": "Basile a vendu toutes ses oranges.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "basile a vendu toutes ses poires|.",
+  "text": "Basile a vendu toutes ses poires.",
+  "say": "Basile a vendu toutes ses poires.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "basile a vendu toutes ses pommes|.",
+  "text": "Basile a vendu toutes ses pommes.",
+  "say": "Basile a vendu toutes ses pommes.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
   "key": "basile voudrait 10 oranges|.",
   "text": "Basile voudrait 10 oranges.",
   "say": "Basile voudrait dix oranges.",
@@ -55991,6 +56862,216 @@
   ]
  },
  {
+  "key": "bravo tu as tracé le chiffre cinq|.",
+  "text": "Bravo, tu as tracé le chiffre cinq !",
+  "say": "Bravo, tu as tracé le chiffre cinq !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre deux|.",
+  "text": "Bravo, tu as tracé le chiffre deux !",
+  "say": "Bravo, tu as tracé le chiffre deux !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre huit|.",
+  "text": "Bravo, tu as tracé le chiffre huit !",
+  "say": "Bravo, tu as tracé le chiffre huit !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre neuf|.",
+  "text": "Bravo, tu as tracé le chiffre neuf !",
+  "say": "Bravo, tu as tracé le chiffre neuf !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre quatre|.",
+  "text": "Bravo, tu as tracé le chiffre quatre !",
+  "say": "Bravo, tu as tracé le chiffre quatre !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre sept|.",
+  "text": "Bravo, tu as tracé le chiffre sept !",
+  "say": "Bravo, tu as tracé le chiffre sept !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre six|.",
+  "text": "Bravo, tu as tracé le chiffre six !",
+  "say": "Bravo, tu as tracé le chiffre six !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre trois|.",
+  "text": "Bravo, tu as tracé le chiffre trois !",
+  "say": "Bravo, tu as tracé le chiffre trois !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre un|.",
+  "text": "Bravo, tu as tracé le chiffre un !",
+  "say": "Bravo, tu as tracé le chiffre un !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le chiffre zéro|.",
+  "text": "Bravo, tu as tracé le chiffre zéro !",
+  "say": "Bravo, tu as tracé le chiffre zéro !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre dix-huit|.",
+  "text": "Bravo, tu as tracé le nombre dix-huit !",
+  "say": "Bravo, tu as tracé le nombre dix-huit !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre dix-neuf|.",
+  "text": "Bravo, tu as tracé le nombre dix-neuf !",
+  "say": "Bravo, tu as tracé le nombre dix-neuf !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre dix-sept|.",
+  "text": "Bravo, tu as tracé le nombre dix-sept !",
+  "say": "Bravo, tu as tracé le nombre dix-sept !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre dix|.",
+  "text": "Bravo, tu as tracé le nombre dix !",
+  "say": "Bravo, tu as tracé le nombre dix !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre douze|.",
+  "text": "Bravo, tu as tracé le nombre douze !",
+  "say": "Bravo, tu as tracé le nombre douze !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre onze|.",
+  "text": "Bravo, tu as tracé le nombre onze !",
+  "say": "Bravo, tu as tracé le nombre onze !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre quatorze|.",
+  "text": "Bravo, tu as tracé le nombre quatorze !",
+  "say": "Bravo, tu as tracé le nombre quatorze !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre quinze|.",
+  "text": "Bravo, tu as tracé le nombre quinze !",
+  "say": "Bravo, tu as tracé le nombre quinze !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre seize|.",
+  "text": "Bravo, tu as tracé le nombre seize !",
+  "say": "Bravo, tu as tracé le nombre seize !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre treize|.",
+  "text": "Bravo, tu as tracé le nombre treize !",
+  "say": "Bravo, tu as tracé le nombre treize !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé le nombre vingt|.",
+  "text": "Bravo, tu as tracé le nombre vingt !",
+  "say": "Bravo, tu as tracé le nombre vingt !",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
   "key": "c'est 1|.",
   "text": "c'est 1 !",
   "say": "c'est un !",
@@ -56154,6 +57235,96 @@
   ]
  },
  {
+  "key": "c'est le chiffre cinq|.",
+  "text": "C'est le chiffre cinq.",
+  "say": "C'est le chiffre cinq.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre deux|.",
+  "text": "C'est le chiffre deux.",
+  "say": "C'est le chiffre deux.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre huit|.",
+  "text": "C'est le chiffre huit.",
+  "say": "C'est le chiffre huit.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre neuf|.",
+  "text": "C'est le chiffre neuf.",
+  "say": "C'est le chiffre neuf.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre quatre|.",
+  "text": "C'est le chiffre quatre.",
+  "say": "C'est le chiffre quatre.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre sept|.",
+  "text": "C'est le chiffre sept.",
+  "say": "C'est le chiffre sept.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre six|.",
+  "text": "C'est le chiffre six.",
+  "say": "C'est le chiffre six.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre trois|.",
+  "text": "C'est le chiffre trois.",
+  "say": "C'est le chiffre trois.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "c'est le chiffre un|.",
+  "text": "C'est le chiffre un.",
+  "say": "C'est le chiffre un.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "c'est le nénuphar qui brille|.",
   "text": "C'est le nénuphar qui brille.",
   "say": "C'est le nénuphar qui brille.",
@@ -56161,6 +57332,16 @@
   "words": 5,
   "fams": [
    "nenuphars:indice"
+  ]
+ },
+ {
+  "key": "c'est le panier qui brille|.",
+  "text": "C'est le panier qui brille.",
+  "say": "C'est le panier qui brille.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -57365,6 +58546,286 @@
   ]
  },
  {
+  "key": "cherche le panier où il y a cinq oranges|.",
+  "text": "Cherche le panier où il y a cinq oranges.",
+  "say": "Cherche le panier où il y a cinq oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a cinq poires|.",
+  "text": "Cherche le panier où il y a cinq poires.",
+  "say": "Cherche le panier où il y a cinq poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a cinq pommes|.",
+  "text": "Cherche le panier où il y a cinq pommes.",
+  "say": "Cherche le panier où il y a cinq pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a deux oranges|.",
+  "text": "Cherche le panier où il y a deux oranges.",
+  "say": "Cherche le panier où il y a deux oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a deux poires|.",
+  "text": "Cherche le panier où il y a deux poires.",
+  "say": "Cherche le panier où il y a deux poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a deux pommes|.",
+  "text": "Cherche le panier où il y a deux pommes.",
+  "say": "Cherche le panier où il y a deux pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a huit oranges|.",
+  "text": "Cherche le panier où il y a huit oranges.",
+  "say": "Cherche le panier où il y a huit oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a huit poires|.",
+  "text": "Cherche le panier où il y a huit poires.",
+  "say": "Cherche le panier où il y a huit poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a huit pommes|.",
+  "text": "Cherche le panier où il y a huit pommes.",
+  "say": "Cherche le panier où il y a huit pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a neuf oranges|.",
+  "text": "Cherche le panier où il y a neuf oranges.",
+  "say": "Cherche le panier où il y a neuf oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a neuf poires|.",
+  "text": "Cherche le panier où il y a neuf poires.",
+  "say": "Cherche le panier où il y a neuf poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a neuf pommes|.",
+  "text": "Cherche le panier où il y a neuf pommes.",
+  "say": "Cherche le panier où il y a neuf pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a quatre oranges|.",
+  "text": "Cherche le panier où il y a quatre oranges.",
+  "say": "Cherche le panier où il y a quatre oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a quatre poires|.",
+  "text": "Cherche le panier où il y a quatre poires.",
+  "say": "Cherche le panier où il y a quatre poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a quatre pommes|.",
+  "text": "Cherche le panier où il y a quatre pommes.",
+  "say": "Cherche le panier où il y a quatre pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a sept oranges|.",
+  "text": "Cherche le panier où il y a sept oranges.",
+  "say": "Cherche le panier où il y a sept oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a sept poires|.",
+  "text": "Cherche le panier où il y a sept poires.",
+  "say": "Cherche le panier où il y a sept poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a sept pommes|.",
+  "text": "Cherche le panier où il y a sept pommes.",
+  "say": "Cherche le panier où il y a sept pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a six oranges|.",
+  "text": "Cherche le panier où il y a six oranges.",
+  "say": "Cherche le panier où il y a six oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a six poires|.",
+  "text": "Cherche le panier où il y a six poires.",
+  "say": "Cherche le panier où il y a six poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a six pommes|.",
+  "text": "Cherche le panier où il y a six pommes.",
+  "say": "Cherche le panier où il y a six pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a trois oranges|.",
+  "text": "Cherche le panier où il y a trois oranges.",
+  "say": "Cherche le panier où il y a trois oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a trois poires|.",
+  "text": "Cherche le panier où il y a trois poires.",
+  "say": "Cherche le panier où il y a trois poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a trois pommes|.",
+  "text": "Cherche le panier où il y a trois pommes.",
+  "say": "Cherche le panier où il y a trois pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a une orange|.",
+  "text": "Cherche le panier où il y a une orange.",
+  "say": "Cherche le panier où il y a une orange.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a une poire|.",
+  "text": "Cherche le panier où il y a une poire.",
+  "say": "Cherche le panier où il y a une poire.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier où il y a une pomme|.",
+  "text": "Cherche le panier où il y a une pomme.",
+  "say": "Cherche le panier où il y a une pomme.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "cherche le panier vide|.",
+  "text": "Cherche le panier vide.",
+  "say": "Cherche le panier vide.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "combien d'oranges en tout|?",
   "text": "Combien d'oranges en tout ?",
   "say": "Combien d'oranges en tout ?",
@@ -57475,6 +58936,26 @@
   ]
  },
  {
+  "key": "commence au point vert et pense au modèle|.",
+  "text": "Commence au point vert, et pense au modèle.",
+  "say": "Commence au point vert, et pense au modèle.",
+  "pack": "nombres",
+  "words": 8,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "commence au point vert puis suis les petits points|.",
+  "text": "Commence au point vert, puis suis les petits points.",
+  "say": "Commence au point vert, puis suis les petits points.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "compte à voix haute en ajoutant les oranges une par une|.",
   "text": "Compte à voix haute en ajoutant les oranges une par une.",
   "say": "Compte à voix haute en ajoutant les oranges une par une.",
@@ -57502,6 +58983,36 @@
   "words": 11,
   "fams": [
    "marche:indice"
+  ]
+ },
+ {
+  "key": "compte encore les oranges une par une puis écris le nombre|.",
+  "text": "Compte encore les oranges, une par une, puis écris le nombre.",
+  "say": "Compte encore les oranges, une par une, puis écris le nombre.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "compte encore les poires une par une puis écris le nombre|.",
+  "text": "Compte encore les poires, une par une, puis écris le nombre.",
+  "say": "Compte encore les poires, une par une, puis écris le nombre.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "compte encore les pommes une par une puis écris le nombre|.",
+  "text": "Compte encore les pommes, une par une, puis écris le nombre.",
+  "say": "Compte encore les pommes, une par une, puis écris le nombre.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:erreur"
   ]
  },
  {
@@ -57545,33 +59056,63 @@
   ]
  },
  {
-  "key": "compte les oranges avec ton doigt|,",
-  "text": "Compte les oranges avec ton doigt,",
-  "say": "Compte les oranges avec ton doigt,",
+  "key": "compte les oranges avec ton doigt une par une|.",
+  "text": "Compte les oranges avec ton doigt, une par une.",
+  "say": "Compte les oranges avec ton doigt, une par une.",
   "pack": "nombres",
-  "words": 6,
+  "words": 9,
   "fams": [
-   "marche:indice"
+   "chiffres:indice"
   ]
  },
  {
-  "key": "compte les poires avec ton doigt|,",
-  "text": "Compte les poires avec ton doigt,",
-  "say": "Compte les poires avec ton doigt,",
+  "key": "compte les oranges|.",
+  "text": "Compte les oranges.",
+  "say": "Compte les oranges.",
   "pack": "nombres",
-  "words": 6,
+  "words": 3,
   "fams": [
-   "marche:indice"
+   "chiffres:consigne"
   ]
  },
  {
-  "key": "compte les pommes avec ton doigt|,",
-  "text": "Compte les pommes avec ton doigt,",
-  "say": "Compte les pommes avec ton doigt,",
+  "key": "compte les poires avec ton doigt une par une|.",
+  "text": "Compte les poires avec ton doigt, une par une.",
+  "say": "Compte les poires avec ton doigt, une par une.",
   "pack": "nombres",
-  "words": 6,
+  "words": 9,
   "fams": [
-   "marche:indice"
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "compte les poires|.",
+  "text": "Compte les poires.",
+  "say": "Compte les poires.",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "compte les pommes avec ton doigt une par une|.",
+  "text": "Compte les pommes avec ton doigt, une par une.",
+  "say": "Compte les pommes avec ton doigt, une par une.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "compte les pommes|.",
+  "text": "Compte les pommes.",
+  "say": "Compte les pommes.",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:consigne"
   ]
  },
  {
@@ -57605,6 +59146,16 @@
   ]
  },
  {
+  "key": "continue il manque encore un trait|.",
+  "text": "Continue, il manque encore un trait.",
+  "say": "Continue, il manque encore un trait.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
   "key": "de 2 en 2 0 2 4|.",
   "text": "De 2 en 2 : 0, 2, 4…",
   "say": "De deux en deux : zéro, deux, quatre…",
@@ -57622,6 +59173,106 @@
   "words": 7,
   "fams": [
    "nenuphars:indice"
+  ]
+ },
+ {
+  "key": "dix c'est un sac de dix et rien de plus|.",
+  "text": "Dix, c'est un sac de dix, et rien de plus.",
+  "say": "Dix, c'est un sac de dix, et rien de plus.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-huit c'est un sac de dix et huit oranges|.",
+  "text": "dix-huit, c'est un sac de dix et huit oranges.",
+  "say": "dix-huit, c'est un sac de dix et huit oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-huit c'est un sac de dix et huit poires|.",
+  "text": "dix-huit, c'est un sac de dix et huit poires.",
+  "say": "dix-huit, c'est un sac de dix et huit poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-huit c'est un sac de dix et huit pommes|.",
+  "text": "dix-huit, c'est un sac de dix et huit pommes.",
+  "say": "dix-huit, c'est un sac de dix et huit pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-neuf c'est un sac de dix et neuf oranges|.",
+  "text": "dix-neuf, c'est un sac de dix et neuf oranges.",
+  "say": "dix-neuf, c'est un sac de dix et neuf oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-neuf c'est un sac de dix et neuf poires|.",
+  "text": "dix-neuf, c'est un sac de dix et neuf poires.",
+  "say": "dix-neuf, c'est un sac de dix et neuf poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-neuf c'est un sac de dix et neuf pommes|.",
+  "text": "dix-neuf, c'est un sac de dix et neuf pommes.",
+  "say": "dix-neuf, c'est un sac de dix et neuf pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-sept c'est un sac de dix et sept oranges|.",
+  "text": "dix-sept, c'est un sac de dix et sept oranges.",
+  "say": "dix-sept, c'est un sac de dix et sept oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-sept c'est un sac de dix et sept poires|.",
+  "text": "dix-sept, c'est un sac de dix et sept poires.",
+  "say": "dix-sept, c'est un sac de dix et sept poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "dix-sept c'est un sac de dix et sept pommes|.",
+  "text": "dix-sept, c'est un sac de dix et sept pommes.",
+  "say": "dix-sept, c'est un sac de dix et sept pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -57715,6 +59366,76 @@
   ]
  },
  {
+  "key": "douze c'est un sac de dix et deux oranges|.",
+  "text": "douze, c'est un sac de dix et deux oranges.",
+  "say": "douze, c'est un sac de dix et deux oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "douze c'est un sac de dix et deux poires|.",
+  "text": "douze, c'est un sac de dix et deux poires.",
+  "say": "douze, c'est un sac de dix et deux poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "douze c'est un sac de dix et deux pommes|.",
+  "text": "douze, c'est un sac de dix et deux pommes.",
+  "say": "douze, c'est un sac de dix et deux pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "écris combien il y en a puis touche la coche|.",
+  "text": "Écris combien il y en a, puis touche la coche.",
+  "say": "Écris combien il y en a, puis touche la coche.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "écris le nombre bien grand avec ton doigt puis touche la coche|.",
+  "text": "Écris le nombre bien grand avec ton doigt, puis touche la coche.",
+  "say": "Écris le nombre bien grand avec ton doigt, puis touche la coche.",
+  "pack": "nombres",
+  "words": 12,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "écris le nombre puis touche la coche|.",
+  "text": "Écris le nombre, puis touche la coche.",
+  "say": "Écris le nombre, puis touche la coche.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "écris-le encore bien grand|.",
+  "text": "Écris-le encore, bien grand.",
+  "say": "Écris-le encore, bien grand.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
   "key": "elle fait 1 bond en arrière|.",
   "text": "Elle fait 1 bond en arrière.",
   "say": "Elle fait un bond en arrière.",
@@ -57802,6 +59523,36 @@
   "words": 2,
   "fams": [
    "nenuphars:indice"
+  ]
+ },
+ {
+  "key": "essaie de passer sur les petits points|.",
+  "text": "Essaie de passer sur les petits points.",
+  "say": "Essaie de passer sur les petits points.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "essaie de suivre le modèle sans gribouiller|.",
+  "text": "Essaie de suivre le modèle, sans gribouiller.",
+  "say": "Essaie de suivre le modèle, sans gribouiller.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "essaie de suivre les petits points sans gribouiller|.",
+  "text": "Essaie de suivre les petits points, sans gribouiller.",
+  "say": "Essaie de suivre les petits points, sans gribouiller.",
+  "pack": "nombres",
+  "words": 8,
+  "fams": [
+   "chiffres:trace"
   ]
  },
  {
@@ -58782,6 +60533,46 @@
   "words": 6,
   "fams": [
    "partage:consigne"
+  ]
+ },
+ {
+  "key": "il manque le sac de dix|.",
+  "text": "Il manque le sac de dix.",
+  "say": "Il manque le sac de dix.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il n'y a pas assez de oranges dans ce panier|.",
+  "text": "Il n'y a pas assez de oranges dans ce panier.",
+  "say": "Il n'y a pas assez de oranges dans ce panier.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il n'y a pas assez de poires dans ce panier|.",
+  "text": "Il n'y a pas assez de poires dans ce panier.",
+  "say": "Il n'y a pas assez de poires dans ce panier.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il n'y a pas assez de pommes dans ce panier|.",
+  "text": "Il n'y a pas assez de pommes dans ce panier.",
+  "say": "Il n'y a pas assez de pommes dans ce panier.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:erreur"
   ]
  },
  {
@@ -60575,6 +62366,306 @@
   ]
  },
  {
+  "key": "il y a cinq oranges|.",
+  "text": "Il y a cinq oranges.",
+  "say": "Il y a cinq oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a cinq poires|.",
+  "text": "Il y a cinq poires.",
+  "say": "Il y a cinq poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a cinq pommes|.",
+  "text": "Il y a cinq pommes.",
+  "say": "Il y a cinq pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a deux oranges|.",
+  "text": "Il y a deux oranges.",
+  "say": "Il y a deux oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a deux poires|.",
+  "text": "Il y a deux poires.",
+  "say": "Il y a deux poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a deux pommes|.",
+  "text": "Il y a deux pommes.",
+  "say": "Il y a deux pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a huit oranges|.",
+  "text": "Il y a huit oranges.",
+  "say": "Il y a huit oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a huit poires|.",
+  "text": "Il y a huit poires.",
+  "say": "Il y a huit poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a huit pommes|.",
+  "text": "Il y a huit pommes.",
+  "say": "Il y a huit pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a neuf oranges|.",
+  "text": "Il y a neuf oranges.",
+  "say": "Il y a neuf oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a neuf poires|.",
+  "text": "Il y a neuf poires.",
+  "say": "Il y a neuf poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a neuf pommes|.",
+  "text": "Il y a neuf pommes.",
+  "say": "Il y a neuf pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a quatre oranges|.",
+  "text": "Il y a quatre oranges.",
+  "say": "Il y a quatre oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a quatre poires|.",
+  "text": "Il y a quatre poires.",
+  "say": "Il y a quatre poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a quatre pommes|.",
+  "text": "Il y a quatre pommes.",
+  "say": "Il y a quatre pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a sept oranges|.",
+  "text": "Il y a sept oranges.",
+  "say": "Il y a sept oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a sept poires|.",
+  "text": "Il y a sept poires.",
+  "say": "Il y a sept poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a sept pommes|.",
+  "text": "Il y a sept pommes.",
+  "say": "Il y a sept pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a six oranges|.",
+  "text": "Il y a six oranges.",
+  "say": "Il y a six oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a six poires|.",
+  "text": "Il y a six poires.",
+  "say": "Il y a six poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a six pommes|.",
+  "text": "Il y a six pommes.",
+  "say": "Il y a six pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a trois oranges|.",
+  "text": "Il y a trois oranges.",
+  "say": "Il y a trois oranges.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a trois poires|.",
+  "text": "Il y a trois poires.",
+  "say": "Il y a trois poires.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a trois pommes|.",
+  "text": "Il y a trois pommes.",
+  "say": "Il y a trois pommes.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a trop de oranges dans ce panier|.",
+  "text": "Il y a trop de oranges dans ce panier.",
+  "say": "Il y a trop de oranges dans ce panier.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il y a trop de poires dans ce panier|.",
+  "text": "Il y a trop de poires dans ce panier.",
+  "say": "Il y a trop de poires dans ce panier.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il y a trop de pommes dans ce panier|.",
+  "text": "Il y a trop de pommes dans ce panier.",
+  "say": "Il y a trop de pommes dans ce panier.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "il y a une orange|.",
+  "text": "Il y a une orange.",
+  "say": "Il y a une orange.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a une poire|.",
+  "text": "Il y a une poire.",
+  "say": "Il y a une poire.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "il y a une pomme|.",
+  "text": "Il y a une pomme.",
+  "say": "Il y a une pomme.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "il y a une seule orange|.",
   "text": "Il y a une seule orange.",
   "say": "Il y a une seule orange.",
@@ -60685,6 +62776,16 @@
   ]
  },
  {
+  "key": "je n'arrive pas bien à lire ton chiffre|.",
+  "text": "Je n'arrive pas bien à lire ton chiffre.",
+  "say": "Je n'arrive pas bien à lire ton chiffre.",
+  "pack": "nombres",
+  "words": 8,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
   "key": "je redonne un biscuit du panier à chacun|.",
   "text": "Je redonne un biscuit du panier à chacun.",
   "say": "Je redonne un biscuit du panier à chacun.",
@@ -60712,6 +62813,16 @@
   "words": 8,
   "fams": [
    "partage:indice"
+  ]
+ },
+ {
+  "key": "je te remontre|.",
+  "text": "Je te remontre.",
+  "say": "Je te remontre.",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:trace"
   ]
  },
  {
@@ -61189,6 +63300,16 @@
   "words": 11,
   "fams": [
    "partage:pitch"
+  ]
+ },
+ {
+  "key": "les chiffres de basile pour apprendre à écrire les chiffres|.",
+  "text": "Les chiffres de Basile, pour apprendre à écrire les chiffres.",
+  "say": "Les chiffres de Basile, pour apprendre à écrire les chiffres.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:pitch"
   ]
  },
  {
@@ -61779,6 +63900,36 @@
   "words": 5,
   "fams": [
    "nenuphars:erreur"
+  ]
+ },
+ {
+  "key": "onze c'est un sac de dix et une orange|.",
+  "text": "onze, c'est un sac de dix et une orange.",
+  "say": "onze, c'est un sac de dix et une orange.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "onze c'est un sac de dix et une poire|.",
+  "text": "onze, c'est un sac de dix et une poire.",
+  "say": "onze, c'est un sac de dix et une poire.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "onze c'est un sac de dix et une pomme|.",
+  "text": "onze, c'est un sac de dix et une pomme.",
+  "say": "onze, c'est un sac de dix et une pomme.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -63862,13 +66013,523 @@
   ]
  },
  {
+  "key": "oui cinq oranges|.",
+  "text": "Oui, cinq oranges !",
+  "say": "Oui, cinq oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui cinq poires|.",
+  "text": "Oui, cinq poires !",
+  "say": "Oui, cinq poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui cinq pommes|.",
+  "text": "Oui, cinq pommes !",
+  "say": "Oui, cinq pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui deux oranges|.",
+  "text": "Oui, deux oranges !",
+  "say": "Oui, deux oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui deux poires|.",
+  "text": "Oui, deux poires !",
+  "say": "Oui, deux poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui deux pommes|.",
+  "text": "Oui, deux pommes !",
+  "say": "Oui, deux pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui huit oranges|.",
+  "text": "Oui, huit oranges !",
+  "say": "Oui, huit oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui huit poires|.",
+  "text": "Oui, huit poires !",
+  "say": "Oui, huit poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui huit pommes|.",
+  "text": "Oui, huit pommes !",
+  "say": "Oui, huit pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a cinq oranges|.",
+  "text": "Oui, il y a cinq oranges !",
+  "say": "Oui, il y a cinq oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a cinq poires|.",
+  "text": "Oui, il y a cinq poires !",
+  "say": "Oui, il y a cinq poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a cinq pommes|.",
+  "text": "Oui, il y a cinq pommes !",
+  "say": "Oui, il y a cinq pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a deux oranges|.",
+  "text": "Oui, il y a deux oranges !",
+  "say": "Oui, il y a deux oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a deux poires|.",
+  "text": "Oui, il y a deux poires !",
+  "say": "Oui, il y a deux poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a deux pommes|.",
+  "text": "Oui, il y a deux pommes !",
+  "say": "Oui, il y a deux pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a huit oranges|.",
+  "text": "Oui, il y a huit oranges !",
+  "say": "Oui, il y a huit oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a huit poires|.",
+  "text": "Oui, il y a huit poires !",
+  "say": "Oui, il y a huit poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a huit pommes|.",
+  "text": "Oui, il y a huit pommes !",
+  "say": "Oui, il y a huit pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a neuf oranges|.",
+  "text": "Oui, il y a neuf oranges !",
+  "say": "Oui, il y a neuf oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a neuf poires|.",
+  "text": "Oui, il y a neuf poires !",
+  "say": "Oui, il y a neuf poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a neuf pommes|.",
+  "text": "Oui, il y a neuf pommes !",
+  "say": "Oui, il y a neuf pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a quatre oranges|.",
+  "text": "Oui, il y a quatre oranges !",
+  "say": "Oui, il y a quatre oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a quatre poires|.",
+  "text": "Oui, il y a quatre poires !",
+  "say": "Oui, il y a quatre poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a quatre pommes|.",
+  "text": "Oui, il y a quatre pommes !",
+  "say": "Oui, il y a quatre pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a sept oranges|.",
+  "text": "Oui, il y a sept oranges !",
+  "say": "Oui, il y a sept oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a sept poires|.",
+  "text": "Oui, il y a sept poires !",
+  "say": "Oui, il y a sept poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a sept pommes|.",
+  "text": "Oui, il y a sept pommes !",
+  "say": "Oui, il y a sept pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a six oranges|.",
+  "text": "Oui, il y a six oranges !",
+  "say": "Oui, il y a six oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a six poires|.",
+  "text": "Oui, il y a six poires !",
+  "say": "Oui, il y a six poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a six pommes|.",
+  "text": "Oui, il y a six pommes !",
+  "say": "Oui, il y a six pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a trois oranges|.",
+  "text": "Oui, il y a trois oranges !",
+  "say": "Oui, il y a trois oranges !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a trois poires|.",
+  "text": "Oui, il y a trois poires !",
+  "say": "Oui, il y a trois poires !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a trois pommes|.",
+  "text": "Oui, il y a trois pommes !",
+  "say": "Oui, il y a trois pommes !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a une orange|.",
+  "text": "Oui, il y a une orange !",
+  "say": "Oui, il y a une orange !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a une poire|.",
+  "text": "Oui, il y a une poire !",
+  "say": "Oui, il y a une poire !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui il y a une pomme|.",
+  "text": "Oui, il y a une pomme !",
+  "say": "Oui, il y a une pomme !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui neuf oranges|.",
+  "text": "Oui, neuf oranges !",
+  "say": "Oui, neuf oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui neuf poires|.",
+  "text": "Oui, neuf poires !",
+  "say": "Oui, neuf poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui neuf pommes|.",
+  "text": "Oui, neuf pommes !",
+  "say": "Oui, neuf pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui quatre oranges|.",
+  "text": "Oui, quatre oranges !",
+  "say": "Oui, quatre oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui quatre poires|.",
+  "text": "Oui, quatre poires !",
+  "say": "Oui, quatre poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui quatre pommes|.",
+  "text": "Oui, quatre pommes !",
+  "say": "Oui, quatre pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui sept oranges|.",
+  "text": "Oui, sept oranges !",
+  "say": "Oui, sept oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui sept poires|.",
+  "text": "Oui, sept poires !",
+  "say": "Oui, sept poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui sept pommes|.",
+  "text": "Oui, sept pommes !",
+  "say": "Oui, sept pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui six oranges|.",
+  "text": "Oui, six oranges !",
+  "say": "Oui, six oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui six poires|.",
+  "text": "Oui, six poires !",
+  "say": "Oui, six poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui six pommes|.",
+  "text": "Oui, six pommes !",
+  "say": "Oui, six pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui trois oranges|.",
+  "text": "Oui, trois oranges !",
+  "say": "Oui, trois oranges !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui trois poires|.",
+  "text": "Oui, trois poires !",
+  "say": "Oui, trois poires !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui trois pommes|.",
+  "text": "Oui, trois pommes !",
+  "say": "Oui, trois pommes !",
+  "pack": "nombres",
+  "words": 3,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
   "key": "oui une orange|.",
   "text": "Oui, une orange !",
   "say": "Oui, une orange !",
   "pack": "nombres",
   "words": 3,
   "fams": [
-   "marche:reussite"
+   "chiffres:reussite"
   ]
  },
  {
@@ -63878,7 +66539,7 @@
   "pack": "nombres",
   "words": 3,
   "fams": [
-   "marche:reussite"
+   "chiffres:reussite"
   ]
  },
  {
@@ -63888,7 +66549,27 @@
   "pack": "nombres",
   "words": 3,
   "fams": [
-   "marche:reussite"
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui zéro il n'en reste plus|.",
+  "text": "Oui, zéro : il n'en reste plus !",
+  "say": "Oui, zéro : il n'en reste plus !",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "oui zéro il n'y a rien dans ce panier|.",
+  "text": "Oui, zéro : il n'y a rien dans ce panier !",
+  "say": "Oui, zéro : il n'y a rien dans ce panier !",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
   ]
  },
  {
@@ -66732,6 +69413,16 @@
   ]
  },
  {
+  "key": "quand il n'y a plus rien on écrit zéro|.",
+  "text": "Quand il n'y a plus rien, on écrit zéro.",
+  "say": "Quand il n'y a plus rien, on écrit zéro.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "quand il n'y en a plus assez pour tout le monde le reste va dans le panier de basile|.",
   "text": "Quand il n'y en a plus assez pour tout le monde, le reste va dans le panier de Basile.",
   "say": "Quand il n'y en a plus assez pour tout le monde, le reste va dans le panier de Basile.",
@@ -67132,6 +69823,116 @@
   ]
  },
  {
+  "key": "quatorze c'est un sac de dix et quatre oranges|.",
+  "text": "quatorze, c'est un sac de dix et quatre oranges.",
+  "say": "quatorze, c'est un sac de dix et quatre oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "quatorze c'est un sac de dix et quatre poires|.",
+  "text": "quatorze, c'est un sac de dix et quatre poires.",
+  "say": "quatorze, c'est un sac de dix et quatre poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "quatorze c'est un sac de dix et quatre pommes|.",
+  "text": "quatorze, c'est un sac de dix et quatre pommes.",
+  "say": "quatorze, c'est un sac de dix et quatre pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "quinze c'est un sac de dix et cinq oranges|.",
+  "text": "quinze, c'est un sac de dix et cinq oranges.",
+  "say": "quinze, c'est un sac de dix et cinq oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "quinze c'est un sac de dix et cinq poires|.",
+  "text": "quinze, c'est un sac de dix et cinq poires.",
+  "say": "quinze, c'est un sac de dix et cinq poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "quinze c'est un sac de dix et cinq pommes|.",
+  "text": "quinze, c'est un sac de dix et cinq pommes.",
+  "say": "quinze, c'est un sac de dix et cinq pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde basile il trace le trait suivant|.",
+  "text": "Regarde Basile : il trace le trait suivant.",
+  "say": "Regarde Basile : il trace le trait suivant.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde basile puis recommence|.",
+  "text": "Regarde Basile, puis recommence.",
+  "say": "Regarde Basile, puis recommence.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde bien dans le panier il n'y a plus de orange|.",
+  "text": "Regarde bien dans le panier : il n'y a plus de orange.",
+  "say": "Regarde bien dans le panier : il n'y a plus de orange.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde bien dans le panier il n'y a plus de poire|.",
+  "text": "Regarde bien dans le panier : il n'y a plus de poire.",
+  "say": "Regarde bien dans le panier : il n'y a plus de poire.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde bien dans le panier il n'y a plus de pomme|.",
+  "text": "Regarde bien dans le panier : il n'y a plus de pomme.",
+  "say": "Regarde bien dans le panier : il n'y a plus de pomme.",
+  "pack": "nombres",
+  "words": 11,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
   "key": "regarde bien est-ce que tout le monde en a autant|?",
   "text": "Regarde bien : est-ce que tout le monde en a autant ?",
   "say": "Regarde bien : est-ce que tout le monde en a autant ?",
@@ -67142,6 +69943,86 @@
   ]
  },
  {
+  "key": "regarde bien le chiffre de basile|.",
+  "text": "Regarde bien le chiffre de Basile.",
+  "say": "Regarde bien le chiffre de Basile.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien le modèle et essaie encore|.",
+  "text": "Regarde bien le modèle, et essaie encore.",
+  "say": "Regarde bien le modèle, et essaie encore.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde bien le modèle et recommence|.",
+  "text": "Regarde bien le modèle, et recommence.",
+  "say": "Regarde bien le modèle, et recommence.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde bien le nombre de basile|.",
+  "text": "Regarde bien le nombre de Basile.",
+  "say": "Regarde bien le nombre de Basile.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien où passe le crayon|.",
+  "text": "Regarde bien où passe le crayon.",
+  "say": "Regarde bien où passe le crayon.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde bien puis fais pareil|.",
+  "text": "Regarde bien, puis fais pareil.",
+  "say": "Regarde bien, puis fais pareil.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde le chiffre de basile|.",
+  "text": "Regarde le chiffre de Basile.",
+  "say": "Regarde le chiffre de Basile.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "regarde le nombre de basile|.",
+  "text": "Regarde le nombre de Basile.",
+  "say": "Regarde le nombre de Basile.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
   "key": "regarde le nombre juste avant le point d'interrogation|.",
   "text": "Regarde le nombre juste avant le point d'interrogation.",
   "say": "Regarde le nombre juste avant le point d'interrogation.",
@@ -67149,6 +70030,126 @@
   "words": 8,
   "fams": [
    "nenuphars:erreur"
+  ]
+ },
+ {
+  "key": "regarde les paniers qui restent|.",
+  "text": "Regarde les paniers qui restent.",
+  "say": "Regarde les paniers qui restent.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde où basile commence ce trait|.",
+  "text": "Regarde où Basile commence ce trait.",
+  "say": "Regarde où Basile commence ce trait.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre cinq|.",
+  "text": "Regarde : voici le chiffre cinq.",
+  "say": "Regarde : voici le chiffre cinq.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre deux|.",
+  "text": "Regarde : voici le chiffre deux.",
+  "say": "Regarde : voici le chiffre deux.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre huit|.",
+  "text": "Regarde : voici le chiffre huit.",
+  "say": "Regarde : voici le chiffre huit.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre neuf|.",
+  "text": "Regarde : voici le chiffre neuf.",
+  "say": "Regarde : voici le chiffre neuf.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre quatre|.",
+  "text": "Regarde : voici le chiffre quatre.",
+  "say": "Regarde : voici le chiffre quatre.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre sept|.",
+  "text": "Regarde : voici le chiffre sept.",
+  "say": "Regarde : voici le chiffre sept.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre six|.",
+  "text": "Regarde : voici le chiffre six.",
+  "say": "Regarde : voici le chiffre six.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre trois|.",
+  "text": "Regarde : voici le chiffre trois.",
+  "say": "Regarde : voici le chiffre trois.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le chiffre un|.",
+  "text": "Regarde : voici le chiffre un.",
+  "say": "Regarde : voici le chiffre un.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde voici le zéro|.",
+  "text": "Regarde : voici le zéro.",
+  "say": "Regarde : voici le zéro.",
+  "pack": "nombres",
+  "words": 4,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -67179,6 +70180,36 @@
   "words": 3,
   "fams": [
    "partage:consigne"
+  ]
+ },
+ {
+  "key": "seize c'est un sac de dix et six oranges|.",
+  "text": "seize, c'est un sac de dix et six oranges.",
+  "say": "seize, c'est un sac de dix et six oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "seize c'est un sac de dix et six poires|.",
+  "text": "seize, c'est un sac de dix et six poires.",
+  "say": "seize, c'est un sac de dix et six poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "seize c'est un sac de dix et six pommes|.",
+  "text": "seize, c'est un sac de dix et six pommes.",
+  "say": "seize, c'est un sac de dix et six pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -67312,6 +70343,26 @@
   ]
  },
  {
+  "key": "suis le crayon de basile avec ton doigt|.",
+  "text": "Suis le crayon de Basile avec ton doigt.",
+  "say": "Suis le crayon de Basile avec ton doigt.",
+  "pack": "nombres",
+  "words": 8,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "ton trait va un peu trop loin|.",
+  "text": "Ton trait va un peu trop loin.",
+  "say": "Ton trait va un peu trop loin.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:trace"
+  ]
+ },
+ {
   "key": "touche 2|.",
   "text": "Touche 2.",
   "say": "Touche deux.",
@@ -67412,6 +70463,36 @@
   ]
  },
  {
+  "key": "touche le panier où il y a autant de oranges|.",
+  "text": "Touche le panier où il y a autant de oranges.",
+  "say": "Touche le panier où il y a autant de oranges.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "touche le panier où il y a autant de poires|.",
+  "text": "Touche le panier où il y a autant de poires.",
+  "say": "Touche le panier où il y a autant de poires.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "touche le panier où il y a autant de pommes|.",
+  "text": "Touche le panier où il y a autant de pommes.",
+  "say": "Touche le panier où il y a autant de pommes.",
+  "pack": "nombres",
+  "words": 10,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
   "key": "tout le monde en a autant touche la coche|.",
   "text": "Tout le monde en a autant : touche la coche !",
   "say": "Tout le monde en a autant : touche la coche !",
@@ -67419,6 +70500,246 @@
   "words": 9,
   "fams": [
    "partage:indice"
+  ]
+ },
+ {
+  "key": "trace le chiffre cinq avec ton doigt|.",
+  "text": "Trace le chiffre cinq avec ton doigt.",
+  "say": "Trace le chiffre cinq avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre deux avec ton doigt|.",
+  "text": "Trace le chiffre deux avec ton doigt.",
+  "say": "Trace le chiffre deux avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre huit avec ton doigt|.",
+  "text": "Trace le chiffre huit avec ton doigt.",
+  "say": "Trace le chiffre huit avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre neuf avec ton doigt|.",
+  "text": "Trace le chiffre neuf avec ton doigt.",
+  "say": "Trace le chiffre neuf avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre quatre avec ton doigt|.",
+  "text": "Trace le chiffre quatre avec ton doigt.",
+  "say": "Trace le chiffre quatre avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre sept avec ton doigt|.",
+  "text": "Trace le chiffre sept avec ton doigt.",
+  "say": "Trace le chiffre sept avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre six avec ton doigt|.",
+  "text": "Trace le chiffre six avec ton doigt.",
+  "say": "Trace le chiffre six avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre trois avec ton doigt|.",
+  "text": "Trace le chiffre trois avec ton doigt.",
+  "say": "Trace le chiffre trois avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre un avec ton doigt|.",
+  "text": "Trace le chiffre un avec ton doigt.",
+  "say": "Trace le chiffre un avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le chiffre zéro avec ton doigt|.",
+  "text": "Trace le chiffre zéro avec ton doigt.",
+  "say": "Trace le chiffre zéro avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre dix avec ton doigt|.",
+  "text": "Trace le nombre dix avec ton doigt.",
+  "say": "Trace le nombre dix avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre dix-huit avec ton doigt|.",
+  "text": "Trace le nombre dix-huit avec ton doigt.",
+  "say": "Trace le nombre dix-huit avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre dix-neuf avec ton doigt|.",
+  "text": "Trace le nombre dix-neuf avec ton doigt.",
+  "say": "Trace le nombre dix-neuf avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre dix-sept avec ton doigt|.",
+  "text": "Trace le nombre dix-sept avec ton doigt.",
+  "say": "Trace le nombre dix-sept avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre douze avec ton doigt|.",
+  "text": "Trace le nombre douze avec ton doigt.",
+  "say": "Trace le nombre douze avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre onze avec ton doigt|.",
+  "text": "Trace le nombre onze avec ton doigt.",
+  "say": "Trace le nombre onze avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre quatorze avec ton doigt|.",
+  "text": "Trace le nombre quatorze avec ton doigt.",
+  "say": "Trace le nombre quatorze avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre quinze avec ton doigt|.",
+  "text": "Trace le nombre quinze avec ton doigt.",
+  "say": "Trace le nombre quinze avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre seize avec ton doigt|.",
+  "text": "Trace le nombre seize avec ton doigt.",
+  "say": "Trace le nombre seize avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre treize avec ton doigt|.",
+  "text": "Trace le nombre treize avec ton doigt.",
+  "say": "Trace le nombre treize avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "trace le nombre vingt avec ton doigt|.",
+  "text": "Trace le nombre vingt avec ton doigt.",
+  "say": "Trace le nombre vingt avec ton doigt.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:consigne"
+  ]
+ },
+ {
+  "key": "treize c'est un sac de dix et trois oranges|.",
+  "text": "treize, c'est un sac de dix et trois oranges.",
+  "say": "treize, c'est un sac de dix et trois oranges.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "treize c'est un sac de dix et trois poires|.",
+  "text": "treize, c'est un sac de dix et trois poires.",
+  "say": "treize, c'est un sac de dix et trois poires.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
+  ]
+ },
+ {
+  "key": "treize c'est un sac de dix et trois pommes|.",
+  "text": "treize, c'est un sac de dix et trois pommes.",
+  "say": "treize, c'est un sac de dix et trois pommes.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -67502,13 +70823,103 @@
   ]
  },
  {
-  "key": "une par une|.",
-  "text": "une par une.",
-  "say": "une par une.",
+  "key": "un sac de dix ça fait dix|.",
+  "text": "Un sac de dix, ça fait dix.",
+  "say": "Un sac de dix, ça fait dix.",
   "pack": "nombres",
-  "words": 3,
+  "words": 7,
   "fams": [
-   "marche:indice"
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et cinq ça fait quinze|.",
+  "text": "Un sac de dix et cinq, ça fait quinze.",
+  "say": "Un sac de dix et cinq, ça fait quinze.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et deux ça fait douze|.",
+  "text": "Un sac de dix et deux, ça fait douze.",
+  "say": "Un sac de dix et deux, ça fait douze.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et huit ça fait dix-huit|.",
+  "text": "Un sac de dix et huit, ça fait dix-huit.",
+  "say": "Un sac de dix et huit, ça fait dix-huit.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et neuf ça fait dix-neuf|.",
+  "text": "Un sac de dix et neuf, ça fait dix-neuf.",
+  "say": "Un sac de dix et neuf, ça fait dix-neuf.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et quatre ça fait quatorze|.",
+  "text": "Un sac de dix et quatre, ça fait quatorze.",
+  "say": "Un sac de dix et quatre, ça fait quatorze.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et sept ça fait dix-sept|.",
+  "text": "Un sac de dix et sept, ça fait dix-sept.",
+  "say": "Un sac de dix et sept, ça fait dix-sept.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et six ça fait seize|.",
+  "text": "Un sac de dix et six, ça fait seize.",
+  "say": "Un sac de dix et six, ça fait seize.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et trois ça fait treize|.",
+  "text": "Un sac de dix et trois, ça fait treize.",
+  "say": "Un sac de dix et trois, ça fait treize.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
+  ]
+ },
+ {
+  "key": "un sac de dix et un ça fait onze|.",
+  "text": "Un sac de dix et un, ça fait onze.",
+  "say": "Un sac de dix et un, ça fait onze.",
+  "pack": "nombres",
+  "words": 9,
+  "fams": [
+   "chiffres:reussite"
   ]
  },
  {
@@ -67519,6 +70930,16 @@
   "words": 1,
   "fams": [
    "marche:indice"
+  ]
+ },
+ {
+  "key": "zéro c'est quand il n'y a rien|.",
+  "text": "Zéro, c'est quand il n'y a rien.",
+  "say": "Zéro, c'est quand il n'y a rien.",
+  "pack": "nombres",
+  "words": 7,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {
@@ -72136,6 +75557,16 @@
   "say": "Où se trouve le Togo ?",
   "pack": "port",
   "words": 5,
+  "fams": [
+   "drapeau:consigne"
+  ]
+ },
+ {
+  "key": "où se trouve le viêt nam|?",
+  "text": "Où se trouve le Viêt Nam ?",
+  "say": "Où se trouve le Viêt Nam ?",
+  "pack": "port",
+  "words": 6,
   "fams": [
    "drapeau:consigne"
   ]

@@ -949,15 +949,6 @@
     ]
    },
    "remplissages": {
-    "D": {
-     "fichier": "iles/nombres/remplissage-D.webp",
-     "boite": [
-      446.5,
-      207.5,
-      277.0,
-      225.0
-     ]
-    },
     "E": {
      "fichier": "iles/nombres/remplissage-E.webp",
      "boite": [
@@ -983,7 +974,7 @@
      "boite": [
       161.0,
       289.5,
-      380.5,
+      331.0,
       307.5
      ]
     },
@@ -1003,6 +994,15 @@
       588.0,
       363.5,
       141.5
+     ]
+    },
+    "chiffres": {
+     "fichier": "iles/nombres/lieu-chiffres.webp",
+     "boite": [
+      522.5,
+      233.5,
+      149.5,
+      189.0
      ]
     }
    },
@@ -1167,7 +1167,8 @@
    "lieuxEmplacement": {
     "marche": "A",
     "nenuphars": "B",
-    "partage": "C"
+    "partage": "C",
+    "chiffres": "D"
    },
    "pastilles": {
     "marche": [
@@ -1181,6 +1182,10 @@
     "partage": [
      560,
      750
+    ],
+    "chiffres": [
+     585,
+     458
     ]
    },
    "plume": [
@@ -1224,8 +1229,8 @@
       639
      ],
      [
-      600,
-      548
+      990,
+      629
      ]
     ],
     "fumees": [
@@ -2105,15 +2110,6 @@
       137.5
      ]
     },
-    "D": {
-     "fichier": "iles/atelier/remplissage-D.webp",
-     "boite": [
-      488.0,
-      226.5,
-      203.0,
-      205.5
-     ]
-    },
     "E": {
      "fichier": "iles/atelier/remplissage-E.webp",
      "boite": [
@@ -2150,6 +2146,15 @@
       331.5,
       231.0,
       204.5
+     ]
+    },
+    "ecrire": {
+     "fichier": "iles/atelier/lieu-ecrire.webp",
+     "boite": [
+      487.0,
+      212.0,
+      236.5,
+      211.0
      ]
     }
    },
@@ -2267,7 +2272,8 @@
    },
    "lieuxEmplacement": {
     "dessin": "A",
-    "miroir": "B"
+    "miroir": "B",
+    "ecrire": "D"
    },
    "pastilles": {
     "dessin": [
@@ -2277,6 +2283,10 @@
     "miroir": [
      842,
      584
+    ],
+    "ecrire": [
+     578,
+     460
     ]
    },
    "plume": [

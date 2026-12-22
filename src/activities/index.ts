@@ -6,9 +6,11 @@ import { portraitSVG } from "../ui";
 import { atelierdrapeaux } from "./atelierdrapeaux";
 import { bip, bipStickerSVG } from "./bip";
 import { chants, emojiStickerSVG } from "./chants";
+import { chiffres, chiffreStickerSVG } from "./chiffres";
 import { dechets } from "./dechets";
 import { dechetsStickerSVG } from "./dechets_art";
 import { drapeau, flagStickerSVG } from "./drapeau";
+import { ecrire, lettreStickerSVG } from "./ecrire";
 import { flotte } from "./flotte";
 import { formes } from "./formes";
 import { goutte } from "./goutte";
@@ -25,7 +27,7 @@ import { triStickerSVG } from "./tri_art";
 import { volcan } from "./volcan";
 import { volcanStickerSVG } from "./volcan_art";
 
-export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre];
+export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, ecrire];
 export const ACTIVITY_BY_ID: Record<string, ActivityModule<any>> = Object.fromEntries(ACTIVITIES.map((a) => [a.id, a]));
 export const ACTIVITIES_BY_ISLAND: Record<string, ActivityModule<any>[]> = {};
 for (const a of ACTIVITIES) (ACTIVITIES_BY_ISLAND[a.island] ??= []).push(a);
@@ -61,6 +63,8 @@ export function stickerArt(kind: string, ref?: string): string {
   if (kind === "tri") return triStickerSVG(ref);
   if (kind === "dechets") return dechetsStickerSVG(ref);
   if (kind === "dessin") return drawingStickerSVG(ref);
+  if (kind === "lettre") return lettreStickerSVG(ref);
+  if (kind === "chiffre") return chiffreStickerSVG(ref);
   return appleStickerSVG();
 }
 export const departStickerSVG = () => `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="38" r="33" fill="#E6DAC4"/><circle cx="35" cy="35" r="33" fill="#fff" stroke="#E4D9C5" stroke-width="1.5"/><g transform="translate(9 9) scale(0.62)">${portraitSVG("plume")}</g></svg>`;

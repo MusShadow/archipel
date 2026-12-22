@@ -1,9 +1,10 @@
 # PROJECT_CONTEXT — Archipel 2
 
 Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude ou un autre assistant).
-**État au 19 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
+**État au 22 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
 lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entier par la voix), puis la livraison 6 en
-cours (nouveaux contenus) : lot 1, 1re partie (le tracé au doigt et sa page d'essai), commit suivant.
+cours (nouveaux contenus) : lot 1 complet, 1re partie (`f1fb18c`, `807a834`, `2b9754d` : le tracé au doigt, sa page
+d'essai, la cursive) et 2e partie (« J'écris avec Kiki », « Les chiffres de Basile »), commit suivant.
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -116,7 +117,7 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1, 1re partie (19 déc. 2026, commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, puis le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -130,12 +131,12 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 
 | Île | Hôte | Lieux |
 | --- | --- | --- |
-| Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4) |
+| Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4), Les chiffres de Basile (6) |
 | Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), Mes histoires (histoires sur mesure) |
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
-| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3), le miroir de Kiki |
+| Île de l'Atelier | Kiki (caméléon) | J'écris avec Kiki (6), Dessine pas à pas (3), le miroir de Kiki |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), le coin calme |
 
 Écrans de l'enfant : bienvenue (premier lancement, pour le parent), accueil sur la plage avec le compagnon de voyage
@@ -146,12 +147,16 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Chiffres : 73 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 181 clips en 9 fichiers (52,7 Mo) ;
+Chiffres : 81 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 523 clips en 9 fichiers (55,5 Mo) ;
 1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
 
-Au 19 décembre (livraison 6, lot 1, 1re partie) : 395 tests unitaires (39 fichiers), types vérifiés ; parcours repassés :
-`essai_trace` (nouveau, 23 vérifications, axe-core compris), `livraison2` (le dessin passe par la brique « doigt »),
-`smoke` et `intrus` ; la voix ne change pas (aucune phrase nouvelle). Le reste ne change pas depuis le lot G.
+Au 22 décembre (livraison 6, lot 1, 2e partie) : 428 tests unitaires (40 fichiers), types vérifiés. Les 24 parcours
+passés l'un après l'autre sur une version d'avant la relecture (21 du premier coup ; `vivant`, `vitrine` et `ecrire`
+corrigés puis repassés). Sur la version finale : `ecrire` (56 vérifications), `essai_trace`, `voix`, `vitrine`, `smoke`,
+`livraison2`, `livraison3`, `retours`, `jeux`, `intrus`, `parent` ; l'accessibilité (90 écrans, les deux nouvelles
+activités comprises : aucun défaut) ; les performances (60 images par seconde sur chaque île ; l'éruption du volcan,
+que ce lot ne touche pas, à 56, au-dessus du seuil de 50) ; couverture de la voix 100 % (16 671 phrases sur 16 671,
+graine 42). Au 19 décembre (1re partie) : `essai_trace` nouveau (23 vérifications), `livraison2`, `smoke`, `intrus`.
 
 Qualité au 17 décembre 2026 (lot G, tout repassé ce jour-là) : 323 tests unitaires (36 fichiers) ; 22 parcours de bout
 en bout dans Chrome (la série complète, l'un après l'autre, sur la première version du lot G ; après la relecture
@@ -192,7 +197,8 @@ La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisi
 | 9 déc. | Livraison 5 : validation finale | données, hors-ligne et mises à jour, espace parent et confidentialité, accessibilité, performances, captures finales | `1d78678` |
 | 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | `a8cdf6d`, `4abec45` |
 | 17-18 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix ; décision D21 | `2f207e4`, `25087eb` |
-| 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé | commit suivant |
+| 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé, la cursive | `f1fb18c`, `807a834`, `2b9754d` |
+| 22 déc. | Livraison 6, lot 1 (2e partie) | « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres) : six niveaux chacun, leurs lieux dessinés, huit compétences, la voix | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -238,7 +244,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/iles.ts`, `src/fete.ts`, `src/stories.ts`, `src/vitrine.ts` | îles extensibles, fêtes, histoires sur mesure, vitrine |
 | `src/traces.ts`, `src/doigt.ts` | modèles des capitales et des chiffres et correction d'un tracé (sans DOM, testé) ; brique « doigt » (un seul doigt suivi) |
 | `src/cursive.ts` | les 26 minuscules cursives et le é, l'assemblage d'un mot, la pose sur la planche (sans DOM, testé) |
-| `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
+| `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration, écriture libre) ; page cachée de l'essai du tracé (`#essai-trace`) |
+| `src/activities/trace_commun.ts`, `ecrire.ts`, `chiffres.ts` | le tracé dans une activité (démonstration, retours, essais, aides) ; « J'écris avec Kiki » ; « Les chiffres de Basile » |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
 | `scripts/illustration/` | atelier d'illustration (Python) |
@@ -247,7 +254,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, scènes et fêtes activées, réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
+du volcan imposés, exercices de l'écriture et des chiffres imposés (`ecrire`, `chiffres`), scènes et fêtes activées,
+réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
 ### 3.3 Branches, CI et publication
@@ -452,6 +460,49 @@ Puis la livraison 6, lot 1, 1re partie (19 décembre ; détail dans le README, �
 - Pas encore d'activité ni de compétence nouvelle : elles viennent dans la suite du lot, après l'essai (8.7), avec la
   cursive (D26).
 
+Puis la livraison 6, lot 1, 2e partie (22 décembre ; détail dans le README, « Lot 1, 2e partie ») : le propriétaire a
+écrit « Continue » sans résultat de l'essai du tracé [constaté] ; la suite du lot garde les seuils de la 1re partie
+[hypothèse] (8.7).
+- `src/activities/trace_commun.ts` (nouveau) : le tracé dans une activité (démonstration du crayon de l'hôte, retours
+  au fil des traits, essais, relance après cinq secondes, aides de Plume, ménage quand l'exercice s'en va).
+- `src/activities/ecrire.ts` (nouveau) : « J'écris avec Kiki », six niveaux (capitales droites, obliques, rondes ; le
+  prénom ; la cursive, famille de la boucle ; les ronds et les ponts, puis vingt mots courts), « une lettre, trois
+  écritures » dès le niveau 2. Choix de ce lot, à valider [proposition] : les lettres ne sont jamais nommées par la voix
+  (les sons viennent au lot 2) ; pas de mot qui monte et descend à la fois (la lettre serait trop petite) ; le prénom
+  revient une fois par jour au niveau 4.
+- `src/activities/chiffres.ts` (nouveau) : « Les chiffres de Basile », six niveaux (tracer et relier de 1 à 3, 6, 9 ;
+  écrire sans modèle ; le zéro ; 10 à 20). Les fruits, la corbeille, le sac de dix et l'ardoise viennent du marché.
+- `src/traces.ts` : `nombreATracer` (deux chiffres côte à côte), `lireChiffre` (remplace `reconnaitre` pour écrire
+  sans modèle : variantes du 1, du 7, du 4 et du 9, proportions gardées et étirées), `verifierChiffre` et ses seuils
+  `LECTURE` (8.7). `src/screens/planche.ts` : cadre plus large pour un mot ou un nombre, écriture libre,
+  `tracerPendantDemo` (l'enfant peut suivre le crayon). `src/cursive.ts` : un mot se pose sur une planche plus large.
+- `src/core.ts` : huit compétences (ECRIT.*, NUM.CHIFFRE.*) ; `src/content.ts` : leurs défis pour la maison ;
+  `src/activities/index.ts` : les deux activités et leurs gommettes.
+- Atelier d'illustration : le tableau noir de Kiki (`ile_atelier.py`, emplacement D) et l'ardoise de trottoir de Basile
+  (`iles.py`, emplacement D) ; l'enseigne « 1 2 3 » de l'étal du marché est retirée (`decors.stall(enseigne=False)`) :
+  elle aurait été cachée par l'étiquette du nouveau lieu, et l'ardoise des chiffres la remplace. Les papillons de l'île
+  des Nombres ont changé de place (le choix des places évite la nouvelle étiquette).
+- Voix : 346 clips nouveaux (« nombres » 259, « atelier » 64, « commun » 22, et une phrase rare du Port), contrôlés par
+  la reconnaissance vocale et les consonnes finales ; aucun nouveau clip à revoir ; 4 morceaux de phrase retirés. Les phrases « Compte les pommes avec
+  ton doigt, une par une. » sont maintenant enregistrées entières (le marché les lisait en deux morceaux).
+- Tests : `tests/lot1_activites.test.ts`, parcours `tests/e2e/ecrire.py` (ajouté à `scripts/e2e.sh`, 24 parcours).
+- La relecture indépendante (tout le lot 1, la cursive comprise) a trouvé : une lettre reprise après coup refusée en
+  cursive, avec un message faux (bloquant : l'ordre comptait les lettres entre elles) ; un trait à l'envers jamais
+  remontré quand il termine le caractère (O, 8…) ; un rond tourné vers la droite accepté en cursive ; un 1 penché lu
+  7, une tache qui rendait un chiffre illisible, et l'illisible compté comme erreur ; une phrase sans enregistrement
+  (« Regarde où Basile commence ce trait ») ; le f et les mots en portrait trop petits pour la tolérance ; des messages
+  qui ne collaient pas ; deux boutons morts après l'aide 4 ; le point vert qui battait 2,4 s. Tout est corrigé et testé
+  (README, « Lot 1, 2e partie », et `src/traces.ts` : `datesDesTraits`, `ordreCursiveFaux`, `rondsAEnvers`, chiffres
+  penchés, `TACHE`). Restent, mineurs : le x (8.7) ; une planche quittée pour la carte n'est défaite que par le
+  ramasse-miettes (ses minuteries vérifient qu'elle est affichée : rien n'est dit ni joué).
+- Deuxième passage de la relecture : une lettre cursive faite en trois morceaux dans le bon sens était refusée « à
+  l'envers » (le sens se lisait aux bouts du plus long morceau) : le sens se lit maintenant morceau par morceau
+  (`sensParMorceaux`, sur l'encre alignée). Aussi corrigés : un message propre au rond qui tourne à l'envers
+  (« Ton rond tourne dans l'autre sens… »), les aides après des écritures illisibles comptées par l'hôte
+  (`View.aide`, nouveau et facultatif : les autres activités ne changent pas), les traits courts loin du chiffre
+  écartés, « Ton trait va un peu trop loin » (sans accord en genre), les contrôles coûteux de la cursive seulement
+  quand tous les traits sont faits.
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -536,9 +587,23 @@ Dette connue (rien de bloquant) :
   tolérance, pas plus de 20 unités d'encre hors du modèle par trait, gribouillis au-delà de 2,5 fois ce qu'un trait
   d'encre couvre, trait « loin » sous 35 %) et le choix du doigt quand une paume est posée ont été réglés sur des tracés simulés
   (tests), jamais sur le doigt d'un enfant. Le texte copié les rappelle (`reglages`).
-- Constaté par la relecture : `reconnaitre` lit un 1 en simple barre comme un 7, un 0 étroit comme un 8, un 1 avec un
-  socle comme un 2. À reprendre avec le niveau 4 des chiffres de Basile (écrire sans modèle), avec ces variantes en
-  tests.
+- Écrire sans modèle (niveaux 4 et 5 des chiffres de Basile) : `verifierChiffre` lit le 1 en simple barre, le 1 avec
+  un socle, le 7 barré, un 0 étroit, des chiffres penchés et des chiffres avec une petite tache (tests). Ses seuils
+  (`LECTURE`) sont réglés sur les modèles déformés (penchés, étirés, tremblés) : 98 % des chiffres bien faits sont lus
+  justes, un autre chiffre est pris pour le bon 1,3 fois sur 100 (surtout 5 et 6, 6 et 8, 1 et 7). Jamais essayé avec
+  de vrais chiffres d'enfant [hypothèse].
+- Cursive : le sens morceau par morceau, le sens de rotation des ronds (`ROND_CURSIF`) et l'ordre des points, barres
+  et accents (après le mot entier, `datesDesTraits`) sont réglés sur des tracés simulés ; un doigt qui dérive de deux à
+  trois unités, une lettre faite en deux ou trois morceaux ne font jamais dire « à l'envers » (tests). La tolérance
+  minimale des activités (`TOL_MIN_PX`, 30 px) est une hypothèse : le f garde 24 px de couverture (36 à 47 px pour une
+  capitale) et reste le plus exigeant. Le calcul d'un mot coûte 30 à 70 ms par trait levé dans Chrome, sur cette
+  machine chargée [non vérifié sur iPad].
+- Le x attaché : son deuxième arc est rangé avec les traits faits après le mot, et un mot avec un x se lie mal (la
+  lettre suivante démarre trop haut). Aucun niveau ni aucun mot ne l'utilise ; à reprendre avant d'en mettre un.
+- Dans les activités, l'enfant peut tracer pendant que le crayon montre le geste ; sur la page d'essai, non. À observer :
+  un enfant qui trace en même temps que le crayon, ou qui attend qu'il ait fini [non vérifié sur iPad].
+- Les mots en lettres attachées (niveau 6) : un corps de 21 à 40 unités, plus petit qu'une lettre seule ; la lettre la
+  plus petite d'un mot fait environ 90 px de haut en portrait [hypothèse : assez grand pour le doigt].
 - Constaté : sur le corps pâle, les repères (trait fait, petits points, point vert) contrastent à 3:1 au moins ; à
   observer pendant l'essai.
 - [hypothèse] Le tracé exact des lettres cursives est un choix de l'appli, proche des modèles usuels de l'école : à
@@ -546,8 +611,9 @@ Dette connue (rien de bloquant) :
   9 unités) n'a été réglée que sur des tracés simulés ; le f, petit (corps de 15 unités), sera le plus dur au doigt.
 - [hypothèse] Safari donne la taille du contact (`width`, `height` des événements du doigt) ; si non, seule la
   position compte pour écarter une paume. Le texte copié de la page d'essai le dira (`i.w`, `i.h`).
-- Prochaine action : l'essai `#essai-trace` avec l'enfant (six lettres, quatre chiffres, paysage et portrait), le texte
-  « Copier les tracés » collé dans la conversation, puis régler les seuils avant d'écrire les activités du lot 1.
+- Prochaine action : l'essai `#essai-trace` avec l'enfant (six lettres, quatre chiffres, six cursives, paysage et
+  portrait), le texte « Copier les tracés » collé dans la conversation, puis régler les seuils ; et les deux activités
+  sur l'iPad (liste du compte rendu du 22 décembre).
 
 ---
 
@@ -555,10 +621,8 @@ Dette connue (rien de bloquant) :
 
 **Livraison 6, décidée le 19 décembre** (plan et décisions D22 à D35) : sept lots, chacun utilisable seul.
 
-1. **Le tracé** : la brique « doigt », la correction du tracé et la page d'essai (1re partie, faite) ; puis les
-   modèles de la cursive (lettres attachées, sens compté, D26) et, après l'essai (8.7), « J'écris avec Kiki » (Atelier :
-   capitales aux niveaux 1 à 4, le prénom au niveau 4 ; cursive aux niveaux 5 et 6, lettres puis petits mots) et
-   « Les chiffres de Basile » (Nombres, six niveaux), leurs compétences, leurs lieux dessinés, la voix.
+1. **Le tracé** (fait le 22 décembre) : la brique « doigt », la correction du tracé, la page d'essai, la cursive,
+   « J'écris avec Kiki » et « Les chiffres de Basile ». Reste : régler les seuils sur l'essai avec l'enfant (8.7).
 2. **Les sons** : les sons de Mona en vraie voix (D23), les sons suivis (D24), « Premiers pas » pour un enfant plus
    jeune (D32).
 3. **Le corps et l'espace** : « Mon corps » ; l'île du Ciel (carte à huit îles, nouvel hôte) et le voyage dans l'espace.
@@ -616,11 +680,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 395 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
+| `bun test` | 428 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 23 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
-| `bash scripts/e2e.sh accessibilite` | 86 écrans, axe-core, cibles au doigt | environ 6 min |
+| `bash scripts/e2e.sh` | les 24 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
+| `bash scripts/e2e.sh accessibilite` | 90 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |

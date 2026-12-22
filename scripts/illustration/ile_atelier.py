@@ -1,5 +1,6 @@
 """Île de l'Atelier (livraison 3) : le chevalet du dessin pas à pas, le miroir de Kiki (un papillon peint en deux
-moitiés), les pots de peinture et les tournesols. Kiki salue au bord de l'eau. Couleur de l'île : jaune."""
+moitiés), les pots de peinture et les tournesols. Kiki salue au bord de l'eau. Couleur de l'île : jaune.
+Livraison 6, lot 1 : le tableau noir de « J'écris avec Kiki » (une capitale et des boucles attachées, à la craie)."""
 import math
 import numpy as np
 from moteur import *
@@ -11,8 +12,8 @@ import ile_commun as C
 JAUNE, JAUNE_F = "#FFC145", "#976100"
 DISPOSITION = {
     "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"dessin": "A", "miroir": "B"},
-    "pastilles": {"dessin": (318, 546), "miroir": (842, 584)},
+    "lieux": {"dessin": "A", "miroir": "B", "ecrire": "D"},
+    "pastilles": {"dessin": (318, 546), "miroir": (842, 584), "ecrire": (578, 460)},
     "plume": (726, 330),
     "animes": ["kiki"],
     # décor vivant (livraison 4) : un arc-en-ciel paraît dans le ciel, puis s'efface
@@ -131,6 +132,44 @@ def miroir(R):
     part(R, pal, "#D9A26E", Mat(puff=4, profile="pillow", line_w=1.1, tex=1.0),
          decal=[(R.mask(circle(px, py, 5)), cc, 0.6) for (px, py, cc) in ((x + 96, y - 14, "#E8504A"), (x + 110, y - 18, "#3D8BEA"), (x + 122, y - 12, JAUNE))])
 
+def tableau(R):
+    """J'écris avec Kiki : un tableau noir d'école sur ses deux pieds, une capitale A et des boucles attachées à la
+    craie sur une ligne d'écriture ; dans l'auget, des craies et la brosse."""
+    x, y = DISPOSITION["emplacements"]["D"]
+    bois, bois_f = "#A9703F", "#8E5F37"
+    D.ground_shadow(R, x + 8, y + 3, 92, 10, 0.26, dx=6, blur=5)
+    # les deux pieds, avec leur patin au sol
+    for px in (x - 78, x + 78):
+        part(R, R.mask(rrect(px - 5, y - 182, 10, 182, 3)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+        part(R, R.mask(rrect(px - 20, y - 8, 40, 9, 4)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+    # le cadre et l'ardoise verte
+    part(R, R.mask(rrect(x - 90, y - 176, 180, 120, 7)), bois, Mat(puff=3, profile="pillow", line_w=1.3, tex=1.0))
+    part(R, R.mask(rrect(x - 81, y - 167, 162, 102, 3)), "#2F5D50", Mat(puff=2, line_w=0.8, tex=0.9), shadow=False)
+    craie, jaune = "#F4F1E8", "#FFE08A"
+    # la capitale A (trois traits, à la craie blanche)
+    ax, ay = x - 48, y - 116
+    flat(R, R.line_mask([(ax - 17, ay + 30), (ax, ay - 30), (ax + 17, ay + 30)], 3.4, smooth_it=False), craie)
+    flat(R, R.line_mask([(ax - 9, ay + 10), (ax + 9, ay + 10)], 3.4, smooth_it=False), craie)
+    # la ligne d'écriture et quatre boucles attachées, à la craie jaune (comme le e et le l de la cursive)
+    yb = y - 88
+    flat(R, R.line_mask([(x - 20, yb + 1), (x + 72, yb + 1)], 1.3, smooth_it=False), "#8FB0A5")
+    a, b = 2.3, 11.0
+    t = np.linspace(-0.6, 4 * 2 * math.pi - 1.2, 160)
+    boucles = [(x - 14 + a * u - b * math.sin(u) * 0.6, yb - b * (1 - math.cos(u))) for u in t]
+    flat(R, R.line_mask(boucles, 2.8), jaune)
+    # l'auget sous l'ardoise : trois craies et la brosse
+    part(R, R.mask(rrect(x - 84, y - 60, 168, 9, 3)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+    for k, cc in enumerate((craie, jaune, "#F6B8C8")):
+        part(R, R.mask(rrect(x - 66 + k * 16, y - 67, 12, 6, 3)), cc, Mat(puff=1.5, line_w=0.8), shadow=False)
+    part(R, R.mask(rrect(x + 28, y - 72, 34, 12, 4)), "#D9A26E", Mat(puff=3, profile="pillow", line_w=1.0, tex=1.0), shadow=False)
+    part(R, R.mask(rrect(x + 28, y - 63, 34, 5, 2)), "#5B6475", Mat(puff=1.5, line_w=0.8), shadow=False)
+    # Kiki a laissé un pot à crayons au pied du tableau
+    D.ground_shadow(R, x + 108, y + 1, 16, 4, 0.22, dx=3, blur=3)
+    part(R, R.mask(rrect(x + 94, y - 28, 26, 28, 5)), "#E8504A", Mat(puff=4, profile="pillow", line_w=1.1))
+    for k, cc in enumerate((JAUNE, "#3D8BEA", "#34B37A")):
+        bx = x + 99 + k * 8
+        part(R, R.mask(rrect(bx - 2.5, y - 52 + (k % 2) * 6, 5, 28, 2)), cc, Mat(puff=1.5, line_w=0.7), shadow=False)
+
 def anime(R, nom):
     if nom == "kiki":
         # Kiki sur sa branche, posée sur un rocher du rivage
@@ -141,6 +180,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"dessin": dessin, "miroir": miroir}[activite](R)
+    {"dessin": dessin, "miroir": miroir, "ecrire": tableau}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

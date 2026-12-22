@@ -36,11 +36,11 @@ function consigne(it: { kind: Kind; n: number; have?: number }, f: Fruit) {
 
 // Livraison 4 : les objets du marché sont dessinés (atelier : scripts/illustration/jeux.py), comme les nénuphars.
 // Les fruits sont ceux de l'imagier ; le sac de dix est en toile de jute, l'appli écrit « 10 » sur son étiquette.
-const IMG: Record<string, string> = Object.fromEntries(FRUITS.map((f) => [f.id, imgImagier(imageImagier(f.e)!.fichier)]));
+export const IMG: Record<string, string> = Object.fromEntries(FRUITS.map((f) => [f.id, imgImagier(imageImagier(f.e)!.fichier)]));
 const POMME = IMG.pomme;
 const dessin = (nom: string) => urlImage(`illustrations/${ELEMENTS[nom].fichier}`);
 const pc = (f: number) => `${Math.round(f * 10000) / 100}%`;
-function sacHTML() {
+export function sacHTML() {
   const [ex, ey] = ELEMENTS["activites/sac-10"].points?.etiquette ?? [0.5, 0.69];
   return `<span class="sac10" aria-hidden="true"><img src="${dessin("activites/sac-10")}" alt="" draggable="false"><b style="left:${pc(ex)};top:${pc(ey)}">10</b></span>`;
 }

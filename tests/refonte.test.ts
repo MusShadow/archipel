@@ -97,7 +97,7 @@ describe("écran de l'île", () => {
     const { el } = ecranIle(ilesV2().nombres, { conseil: "nenuphars", disponible: (id) => id !== "partage", onLieu: (id) => ouverts.push(id) });
     document.body.appendChild(el);
     const pills = Array.from(el.querySelectorAll<HTMLElement>(".a-pastille[data-act]"));
-    expect(pills.map((p) => p.dataset.act).sort()).toEqual(["marche", "nenuphars", "partage"]);
+    expect(pills.map((p) => p.dataset.act).sort()).toEqual(["chiffres", "marche", "nenuphars", "partage"]);
     expect(el.querySelector('.a-pastille[data-act="nenuphars"]')!.classList.contains("conseillee")).toBe(true);
     expect(el.querySelector('.a-pastille[data-act="partage"]')!.getAttribute("aria-label")).toContain("pas encore ouverte");
     (el.querySelector('.a-pastille[data-act="marche"]') as HTMLElement).click();

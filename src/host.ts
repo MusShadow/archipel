@@ -15,7 +15,9 @@ export interface Item { skill: string; difficulty: number; form: Form; guess: nu
 // objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
 export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
 // finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
-export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void }
+// aide (livraison 6, lot 1) : l'activité demande une aide de Plume, au moins de ce rang (écrire sans modèle : après deux
+// écritures illisibles, qui ne comptent pas comme des erreurs), et elle compte comme une aide.
+export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void; aide?: (etape: number) => void }
 export interface RoundSummary { items: number; firstTry: number; helped: number; errors: number; last: Item | null; learned: string[] }
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
@@ -204,7 +206,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
   let finScene: Promise<unknown> | null = null;
-  const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; } };
+  const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; }, aide: (n) => giveHint(Math.min(4, Math.max(hints + 1, n))) };
   // Lot D : quand le personnage de l'hôte est déjà dans la scène (Octave dans le volcan, dans la présentation du tri),
   // l'hôte du coin s'efface : un seul Octave à l'écran.
   const unSeulHote = () => hote?.el.classList.toggle("efface", !!stage.querySelector("[data-sans-hote]"));

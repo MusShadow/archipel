@@ -173,6 +173,16 @@ export const DEFIS: Record<string, string[]> = {
     "Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
     "Dessine un animal en commençant par de grands ronds.",
   ],
+  ecrire: [
+    "Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+    "Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+    "Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  ],
+  chiffres: [
+    "Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+    "Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+    "Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  ],
   histoires: [
     "Raconte l'histoire que tu as lue à quelqu'un de la famille.",
     "Invente une autre fin pour ton histoire.",

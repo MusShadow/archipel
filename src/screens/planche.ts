@@ -19,8 +19,10 @@ export interface EvenementTrait {
   /** tous les traits du modèle sont faits */
   fini: boolean;
 }
-// Le repère du dessin (0 à 100) et une marge tout autour, pour les accents et le point vert d'un trait au bord.
-export const CADRE_PLANCHE = { x: -8, y: -8, l: 116 } as const;
+// Le repère du dessin (0 à 100) et une marge tout autour, pour les accents et le point vert d'un trait au bord. Un mot
+// en cursive a son propre cadre, plus large (Glyphe.cadre) : la planche prend alors sa forme.
+export interface Cadre { x: number; y: number; l: number; h: number }
+export const CADRE_PLANCHE: Cadre = { x: -8, y: -8, l: 116, h: 116 };
 const NS = "http://www.w3.org/2000/svg";
 const reduit = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 export const SEUIL_LOIN = 0.35;
@@ -40,10 +42,21 @@ export class PlancheTrace {
   private ro: ResizeObserver | null = null;
   private px = 0;
   private enCours: TraitDoigt | null = null;
+  /** le cadre du caractère montré (un mot en cursive est plus large que haut) */
+  cadre: Cadre = CADRE_PLANCHE;
   glyphe: Glyphe | null = null;
   guide: Guide = "fort";
   /** l'encre gardée (les traits trop loin sont retirés) */
   encre: TraitDoigt[] = [];
+  /** écriture libre (un nombre écrit sans modèle) : l'encre reste telle quelle, rien n'est noté ni effacé */
+  libre = false;
+  /** dans une activité, l'enfant peut tracer pendant la démonstration (« Suis le crayon de Kiki avec ton doigt ») ;
+   *  sur la page d'essai, la planche attend la fin de la démonstration */
+  tracerPendantDemo = false;
+  /** tolérance minimale, en pixels de l'écran (0 : aucune). Dans les activités, la précision demandée suit la taille du
+   *  doigt, pas celle de la lettre : une petite lettre (le f) ou un mot sur une planche étroite (en portrait) gardent au
+   *  moins cette marge. La page d'essai n'en a pas : elle mesure à la tolérance choisie. */
+  tolMinPx = 0;
   /** tous les traits posés, même ceux qui se sont effacés ou ont été annulés (pour l'essai) */
   tous: { trait: TraitDoigt; loin: boolean; annule?: boolean }[] = [];
   faits: boolean[] = [];
@@ -52,6 +65,12 @@ export class PlancheTrace {
   note: NoteTrace | null = null;
   tol = 9;
   need = 0.75;
+  /** La tolérance appliquée : `tol`, ou plus si la planche est petite à l'écran (`tolMinPx`). */
+  get tolEff(): number {
+    const l = this.el?.clientWidth ?? 0;
+    if (!this.tolMinPx || !l) return this.tol;
+    return Math.max(this.tol, Math.round(((this.tolMinPx * this.cadre.l) / l) * 10) / 10);
+  }
   actif = false;
   couleurFait = "#B86E00";
   private jeton = 0;
@@ -61,7 +80,7 @@ export class PlancheTrace {
 
   constructor(opts: { label?: string } = {}) {
     this.svg = document.createElementNS(NS, "svg") as SVGSVGElement;
-    this.svg.setAttribute("viewBox", `${CADRE_PLANCHE.x} ${CADRE_PLANCHE.y} ${CADRE_PLANCHE.l} ${CADRE_PLANCHE.l}`);
+    this.svg.setAttribute("viewBox", `${CADRE_PLANCHE.x} ${CADRE_PLANCHE.y} ${CADRE_PLANCHE.l} ${CADRE_PLANCHE.h}`);
     this.svg.setAttribute("aria-hidden", "true");
     this.svg.setAttribute("class", "pl-svg");
     this.dessus = this.svg.cloneNode(false) as SVGSVGElement;
@@ -91,6 +110,14 @@ export class PlancheTrace {
   montrer(g: Glyphe, guide: Guide = "fort") {
     this.arreterDemo();
     this.glyphe = g; this.guide = guide;
+    const c = g.cadre ?? CADRE_PLANCHE;
+    if (c.l !== this.cadre.l || c.h !== this.cadre.h || c.x !== this.cadre.x || c.y !== this.cadre.y) {
+      this.cadre = c;
+      for (const v of [this.svg, this.dessus]) v.setAttribute("viewBox", `${c.x} ${c.y} ${c.l} ${c.h}`);
+      this.el.style.aspectRatio = `${c.l} / ${c.h}`;
+      this.px = 0;
+      requestAnimationFrame(() => this.ajuster());
+    }
     this.encre = []; this.tous = []; this.ordre = []; this.note = null;
     this.faits = g.prims.map(() => false);
     this.doigt.lacher(); this.enCours = null;
@@ -99,6 +126,8 @@ export class PlancheTrace {
   }
   /** Le guide change (plus fort après un indice, par exemple) sans effacer l'encre. */
   changerGuide(guide: Guide) { this.guide = guide; this.dessinerModele(); }
+  /** Retire le dernier trait d'encre (écriture libre : la gomme de l'enfant). */
+  retirerDernier() { if (this.encre.pop()) this.repeindre(); }
   /** Efface l'encre et recommence le caractère. */
   effacer() { if (this.glyphe) this.montrer(this.glyphe, this.guide); }
   /** La planche ne prend plus l'encre, même après une démonstration en cours (le caractère est réussi, par exemple). */
@@ -123,7 +152,7 @@ export class PlancheTrace {
     const svg = (html: string) => { const x = document.createElementNS(NS, "g"); x.innerHTML = html; return x; };
     // les lignes d'écriture de la cursive, sous tout le reste (même sans guide : elles sont sur le cahier)
     if (g.lignes?.length) {
-      corps.appendChild(svg(g.lignes.map((l) => `<line class="pl-ligne pl-ligne-${l.type}" x1="${CADRE_PLANCHE.x + 2}" x2="${CADRE_PLANCHE.x + CADRE_PLANCHE.l - 2}" y1="${l.y}" y2="${l.y}"/>`).join("")));
+      corps.appendChild(svg(g.lignes.map((l) => `<line class="pl-ligne pl-ligne-${l.type}" x1="${this.cadre.x + 2}" x2="${this.cadre.x + this.cadre.l - 2}" y1="${l.y}" y2="${l.y}"/>`).join("")));
     }
     if (this.guide !== "aucun") {
       // le corps pâle : 12 unités pour les capitales ; pour la cursive, à la mesure de la lettre (sa boucle reste ouverte)
@@ -162,7 +191,7 @@ export class PlancheTrace {
     this.arreterDemo();
     const jeton = this.jeton;
     this.actifAvantDemo = avant;
-    this.actif = false;
+    this.actif = this.tracerPendantDemo && avant;
     const vivant = () => this.jeton === jeton && this.glyphe === g;
     const demo = this.couches.demo;
     const aFaire = g.prims.map((_, i) => i).filter((i) => (seulement ? seulement.includes(i) : !this.faits[i]));
@@ -211,10 +240,11 @@ export class PlancheTrace {
     const r = this.el.getBoundingClientRect();
     const bx = this.el.clientWidth ? this.el.clientLeft : 0, by = this.el.clientHeight ? this.el.clientTop : 0;
     const l = this.el.clientWidth || r.width || 1, hh = this.el.clientHeight || r.height || 1;
-    const x = CADRE_PLANCHE.x + ((e.clientX - r.left - bx) / l) * CADRE_PLANCHE.l;
-    const y = CADRE_PLANCHE.y + ((e.clientY - r.top - by) / hh) * CADRE_PLANCHE.l;
-    const borne = (v: number) => Math.max(CADRE_PLANCHE.x, Math.min(CADRE_PLANCHE.x + CADRE_PLANCHE.l, v));
-    return [Math.round(borne(x) * 10) / 10, Math.round(borne(y) * 10) / 10];
+    const c = this.cadre;
+    const x = c.x + ((e.clientX - r.left - bx) / l) * c.l;
+    const y = c.y + ((e.clientY - r.top - by) / hh) * c.h;
+    const borne = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+    return [Math.round(borne(x, c.x, c.x + c.l) * 10) / 10, Math.round(borne(y, c.y, c.y + c.h) * 10) / 10];
   }
   // Un deuxième contact se pose pendant un trait : le suivre à la place du premier ? Jamais s'il ne se pose pas sur un
   // trait à faire. Quand les deux tailles sont connues, une paume ne gagne jamais, et un doigt gagne contre une paume.
@@ -224,25 +254,38 @@ export class PlancheTrace {
   private preferer(p: Pt, info: InfoDoigt, actuel: TraitDoigt, _quand: number): boolean {
     const g = this.glyphe;
     if (!g) return false;
+    if (this.libre) {
+      // écriture libre : pas de modèle pour départager ; seule la taille compte (un doigt gagne contre une paume)
+      const a = actuel.info.largeur, b = info.largeur;
+      return a > 0 && b > 0 && a >= PAUME.LARGEUR && a >= b * PAUME.RAPPORT;
+    }
     const restants = g.prims.map((_, i) => i).filter((i) => !this.faits[i]);
-    if (!restants.length || distanceAuModele(g, p, restants) > this.tol * 1.6) return false;
+    const tol = this.tolEff;
+    if (!restants.length || distanceAuModele(g, p, restants) > tol * 1.6) return false;
     const a = actuel.info.largeur, b = info.largeur;
     if (a > 0 && b > 0) {
       if (b >= PAUME.LARGEUR && b >= a * PAUME.RAPPORT) return false;
       if (a >= PAUME.LARGEUR && a >= b * PAUME.RAPPORT) return true;
     }
-    if (precisionTrait(g, actuel.pts, this.tol) < SEUIL_LOIN) return true;
+    if (precisionTrait(g, actuel.pts, tol) < SEUIL_LOIN) return true;
     const p0 = actuel.pts[0];
     if (actuel.pts.some((q) => Math.hypot(q[0] - p0[0], q[1] - p0[1]) >= IMMOBILE)) return false;
     const k = this.prochain();
     if (k < 0) return false;
-    const dep = depart(g.prims[k]).pt, pres = (q: Pt) => Math.hypot(q[0] - dep[0], q[1] - dep[1]) <= this.tol * 1.6;
+    const dep = depart(g.prims[k]).pt, pres = (q: Pt) => Math.hypot(q[0] - dep[0], q[1] - dep[1]) <= tol * 1.6;
     return pres(p) && !pres(actuel.pts[0]);
   }
   private leve(t: TraitDoigt) {
     const g = this.glyphe;
     if (!g) return;
-    const loin = precisionTrait(g, t.pts, this.tol) < SEUIL_LOIN;
+    if (this.libre) {
+      // écriture libre : l'encre reste, sans note (on lira le nombre à la fin)
+      this.tous.push({ trait: t, loin: false });
+      this.encre.push(t);
+      this.onTrait?.({ trait: t, loin: false, note: null, nouveaux: [], fini: false });
+      return;
+    }
+    const loin = precisionTrait(g, t.pts, this.tolEff) < SEUIL_LOIN;
     this.tous.push({ trait: t, loin });
     if (loin) {
       // trop loin du modèle : il s'efface doucement
@@ -251,7 +294,7 @@ export class PlancheTrace {
       return;
     }
     this.encre.push(t);
-    const note = noter(g, this.encre.map((x) => x.pts), this.tol, this.need);
+    const note = noter(g, this.encre.map((x) => x.pts), this.tolEff, this.need);
     this.note = note;
     const nouveaux: number[] = [];
     note.faits.forEach((f, i) => { if (f && !this.faits[i]) { this.faits[i] = true; this.ordre.push(i); nouveaux.push(i); } });
@@ -267,19 +310,20 @@ export class PlancheTrace {
     const dpr = Math.min(2, (typeof window !== "undefined" && window.devicePixelRatio) || 1);
     const px = Math.round(l * dpr);
     if (px === this.px) return;
-    this.px = px; this.cv.width = px; this.cv.height = px;
+    // la toile a la forme du cadre : px de large, et autant d'unités en hauteur qu'en largeur
+    this.px = px; this.cv.width = px; this.cv.height = Math.round((px * this.cadre.h) / this.cadre.l);
     this.repeindre();
   }
   private ctx() {
     const c = this.cv.getContext?.("2d");
     if (!c) return null;
     c.lineCap = "round"; c.lineJoin = "round"; c.strokeStyle = "#273043"; c.fillStyle = "#273043";
-    c.lineWidth = (this.px / CADRE_PLANCHE.l) * this.largeurEncre();
+    c.lineWidth = (this.px / this.cadre.l) * this.largeurEncre();
     return c;
   }
   /** l'épaisseur de l'encre : 5,2 unités ; pour la cursive, à la mesure de la lettre (3,6 pour un corps de 40) */
   private largeurEncre(): number { return this.glyphe?.cursive ? Math.max(2.4, Math.min(4.2, (this.glyphe.corps ?? 40) * 0.09)) : 5.2; }
-  private xy(p: Pt): [number, number] { const k = this.px / CADRE_PLANCHE.l; return [(p[0] - CADRE_PLANCHE.x) * k, (p[1] - CADRE_PLANCHE.y) * k]; }
+  private xy(p: Pt): [number, number] { const k = this.px / this.cadre.l; return [(p[0] - this.cadre.x) * k, (p[1] - this.cadre.y) * k]; }
   private peindre(t: TraitDoigt, seulDebut = false) {
     const c = this.ctx();
     if (!c || !t.pts.length) return;
@@ -299,7 +343,7 @@ export class PlancheTrace {
   private repeindre() {
     const c = this.ctx();
     if (!c) return;
-    c.clearRect(0, 0, this.px, this.px);
+    c.clearRect(0, 0, this.cv.width, this.cv.height);
     for (const t of this.encre) this.peindre(t);
     if (this.enCours) this.peindre(this.enCours);
   }

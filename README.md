@@ -170,8 +170,8 @@ suivi ; ses constats sont tous traités (liste ci-dessous, avec les corrections)
   de la dernière copie.
 - **« Tout effacer » efface tout** ce que la v2 garde sur l'appareil : profils, progrès, dessins, enregistrements du
   studio voix, clé des histoires, réglages, code. Jamais la v1. Supprimer un enfant supprime aussi ses dessins.
-- **Accessibilité** (`tests/e2e/accessibilite.py`) : 86 écrans passés au crible d'axe-core (règles WCAG 2.1 A et AA ;
-  43 en paysage, les mêmes en portrait, avec « Réduire les animations »), avec un enfant qui a déjà progressé (les
+- **Accessibilité** (`tests/e2e/accessibilite.py`) : 90 écrans passés au crible d'axe-core (règles WCAG 2.1 A et AA ;
+  45 en paysage, les mêmes en portrait, avec « Réduire les animations »), avec un enfant qui a déjà progressé (les
   pastilles du Suivi à chaque état), sans défaut grave. Corrigé en route : six éléments décrits sans rôle (boîte du
   goûter, coups du tambour, modèle du drapeau, modèle du dessin, programme de Bip, points du code parent ; les
   nombres sont lus par VoiceOver), les titres des domaines du Suivi en couleurs trop claires (de 1,6 à 4 pour 1 :
@@ -337,9 +337,17 @@ métiers.
   rejoint en haut à droite, après une sortie haute la liaison part du haut ; les points, barres et accents viennent
   après le mot. Sur la planche (`cursiveSurPlanche`) : les lignes d'écriture, une taille à la mesure de la lettre (le
   corps au plus 40 unités, une lettre à boucle et jambage plus petite), une tolérance de 0,28 × le corps (entre 4,5 et
-  9 unités), une encre et un corps pâle plus fins. En cursive, le sens et l'ordre comptent (`reussiCursive`) : le sens
-  se lit aux bouts du trait d'encre (le pont du n repasse sur lui-même), et un point ou une barre faits avant la
-  lettre ne passent pas.
+  9 unités), une encre et un corps pâle plus fins. En cursive, le sens compte (`reussiCursive`, D26) : il se lit aux
+  morceaux d'encre posés sur la lettre (`sensParMorceaux` : chaque trait d'encre est aligné sur le modèle, ce qui rend
+  à chaque lettre d'un mot écrit d'un trait sa part ; chaque morceau vote pour le sens où il s'aligne le mieux, selon
+  ce qu'il couvre : une lettre faite en trois morceaux dans le bon sens est dans le bon sens) ; le sens de rotation
+  d'un rond ou d'une boucle (o, a, d, e, l…) se lit sur sa part de l'encre (`rondsAEnvers`, les morceaux repassés
+  comme la tige du d mis de côté) : un o qui part bien à 2 heures mais tourne vers la droite est refusé. Ces contrôles
+  ne tournent que quand tous les traits sont faits (avant, le sens approché par les bouts de l'encre). L'ordre suit
+  Éduscol : les points, barres et accents se font après le mot entier (`ordreCursiveFaux` : l'un d'eux commencé avant
+  qu'une lettre du mot ne soit commencée ne passe pas) ; l'ordre des lettres est libre, et une lettre reprise après
+  coup passe. Limite connue : le deuxième arc du x est rangé avec les traits faits après le mot, et un mot avec un x
+  se lie mal ; aucun niveau ni aucun mot ne l'utilise.
 - **La planche de tracé** (`src/screens/planche.ts`) : le corps du caractère en pâle, les traits à faire en petits
   points, celui à faire maintenant plus foncé, avec ses flèches, et un point vert à son début (flèches et point vert
   restent au-dessus de l'encre) ; un trait fait devient ambre (chaque repère contraste à 3:1 au moins avec le corps
@@ -347,9 +355,11 @@ métiers.
   quand les deux tailles sont connues ; sans taille, un doigt qui trace sur le modèle garde son trait, et un contact
   resté sur le modèle à moins de 3 unités de là où il s'est posé (une paume qui frémit) ne le cède qu'à un doigt posé
   au point vert. Un trait coupé par le système (`pointercancel`) s'efface.
-  « Montrer » : un crayon orange suit les traits qui restent ; la planche ne prend pas l'encre pendant ce temps
-  (avec « Réduire les animations », chaque trait apparaît d'un coup). Trois guides, pour les activités : fort (tout
-  cela), léger (le corps et le point vert), aucun (rien, et les traits faits ne se peignent pas).
+  « Montrer » : un crayon orange suit les traits qui restent ; sur la page d'essai, la planche ne prend pas l'encre
+  pendant ce temps ; dans les activités, l'enfant peut tracer en même temps (« Suis le crayon de Kiki ») (avec
+  « Réduire les animations », chaque trait apparaît d'un coup). Trois guides : fort (tout cela), léger (le corps et le
+  point vert), aucun (rien, et les traits faits ne se peignent pas). En écriture libre (un nombre écrit sans modèle),
+  la planche garde l'encre sans la noter ; sans modèle pour départager, seule la taille du contact écarte une paume.
 - **L'essai du tracé**, page cachée pour l'adulte (https://musshadow.github.io/archipel/v2/#essai-trace, comme la
   vitrine) : six lettres (L, E, A, M, O, S), quatre chiffres (1, 2, 5, 8) et six lettres cursives (e, l, t, a, n, f),
   trois tolérances (7, 9 ou 11 unités ; 9 par défaut ; pour une cursive, sa propre tolérance dans le même rapport), et le résultat de chaque essai (trait par trait : couvert, fait ou pourquoi pas, sens ; encre sur le
@@ -366,6 +376,78 @@ métiers.
   `tests/planche.test.ts` (un seul doigt suivi, taille du contact, trait coupé, capture perdue, crayon, paume avant,
   après ou qui frémit, démonstration interrompue, page d'essai) ; parcours `tests/e2e/essai_trace.py` (doigt simulé, paume posée avant ou pendant le trait, paysage et
   portrait, texte copié, axe-core).
+
+### Lot 1, 2e partie : J'écris avec Kiki et les chiffres de Basile
+
+Les tolérances du tracé sont celles de la 1re partie, réglées sur des tracés simulés [hypothèse] : elles seront revues
+sur les tracés de l'essai (page `#essai-trace`).
+
+- **J'écris avec Kiki** (`src/activities/ecrire.ts`, île de l'Atelier, emplacement D : un tableau noir d'école, une
+  capitale et des boucles attachées à la craie). Six niveaux : 1, les capitales en traits droits (I L T E F H) ; 2, les
+  obliques (V A N M W Z K X Y) ; 3, les rondes (O C D P B R S G Q J U) ; 4, son prénom en capitales ; 5, la cursive,
+  famille de la boucle (e l i u t b f) ; 6, les ronds et les ponts (o a c d g q, n m p v), puis des mots courts (vingt
+  mots faits de ces lettres : lune, moto, vélo, maman, école… ; aucun qui monte et descend à la fois, sa lettre serait
+  trop petite pour le doigt). Les lettres nouvelles d'un niveau ont le guide fort et le crayon de Kiki au début ; les
+  anciennes reviennent en révision, avec le guide léger. Dès le niveau 2, « une lettre, trois écritures » : une
+  capitale, et trois minuscules en script (Andika) pour retrouver la même ; aux niveaux 5 et 6, la capitale et la
+  minuscule, et trois lettres attachées. Les lettres ne sont jamais nommées par la voix. Cinq compétences :
+  ECRIT.CAPITALES, ECRIT.CORRESPONDANCE, ECRIT.PRENOM, ECRIT.CURSIVE, ECRIT.MOT.
+- **Le prénom** (niveau 4) : il s'affiche en haut, en capitales, une case par lettre (accents et trait d'union
+  compris) ; la case à tracer brille, la planche montre sa lettre (guide léger), puis la suivante. Il n'est jamais dit
+  (« Écris ton prénom en capitales, lettre après lettre. »), ni gardé dans l'identité de l'exercice (« prenom » et le
+  jour : il revient une fois par jour), ni dans la gommette (une étiquette dessinée). Un prénom dont une lettre n'a pas
+  de modèle (Æ) n'a pas d'exercice du prénom.
+- **Les chiffres de Basile** (`src/activities/chiffres.ts`, île des Nombres, emplacement D : l'ardoise de trottoir de
+  Basile, « 1 2 3 » et trois pommes à la craie ; l'enseigne « 1 2 3 » de l'étal s'y est installée). Six
+  niveaux : 1 à 3, tracer les chiffres de 1 à 3, puis jusqu'à 6, puis jusqu'à 9 (« Trace le chiffre trois avec ton
+  doigt. »), et relier un chiffre à une quantité (le chiffre de Basile sur son ardoise, trois paniers de fruits du
+  marché ; un mauvais panier : « trop de », « pas assez ») ; 4, compter les fruits d'une corbeille, écrire leur nombre
+  sans modèle, puis toucher la coche ; 5, le zéro, une fois sur deux (le tracer, le panier vide, « Basile a vendu
+  toutes ses pommes. Combien en reste-t-il ? ») ; 6, de 10 à 20 : un sac de dix et des fruits, et les deux chiffres
+  côte à côte sur une planche plus large (`nombreATracer`). Trois compétences : NUM.CHIFFRE.TRACER,
+  NUM.CHIFFRE.QUANTITE, NUM.CHIFFRE.ECRIRE.
+- **Le tracé dans une activité** (`src/activities/trace_commun.ts`) : Plume dit la consigne pendant que le crayon de
+  l'hôte trace le caractère ; l'enfant peut tracer en même temps. Capitales et chiffres : un trait fait à l'envers
+  passe, l'hôte remontre où il commence, sans erreur (D26) ; quand c'est le dernier (ou le seul : O, C, 8…), la
+  réussite attend la fin de la démonstration. Cursive : une lettre faite à l'envers (« En lettres attachées, on part du
+  point vert… »), un rond qui tourne dans l'autre sens alors que l'enfant est bien parti du point vert (« Ton rond
+  tourne dans l'autre sens… »), ou un point, une barre ou un accent fait avant la fin du mot, est un essai ; la planche
+  s'efface et le crayon remontre. Un trait loin du modèle s'efface sans compter ; au troisième de suite, c'est un essai et le crayon
+  remontre. Tous les traits faits, mais un gribouillis (« Essaie de suivre les petits points… », ou « …le modèle… »
+  quand il n'y a pas de petits points), un débord (« Ton trait va un peu trop loin… ») ou de l'encre à côté : un essai.
+  Cinq secondes sans rien après un trait fait : « Continue, il manque encore un trait » (une fois). Les aides de
+  Plume : le point vert grossit (en 300 ms, sans clignoter, et le reste), puis le crayon trace le trait suivant (le
+  guide devient fort), puis tout le caractère, puis « Suis le crayon de Kiki avec ton doigt ». La tolérance ne
+  descend pas sous 30 px à l'écran (`TOL_MIN_PX` [hypothèse] : la marge d'un doigt d'enfant) : le f, petit, et un mot
+  sur une planche étroite (en portrait) gardent 24 px de couverture, contre 36 à 47 px pour une capitale ; le f reste
+  le plus exigeant (en tracés simulés, il réussit 33 fois sur 40 avec un doigt qui dérive beaucoup, contre 40 sur 40
+  pour le e) [hypothèse : assez pour un enfant de 5 ans] ; la page d'essai, elle, mesure à la tolérance choisie.
+- **Écrire sans modèle** (`verifierChiffre`, `src/traces.ts`) : à la coche, l'appli lit le chiffre en comparant
+  l'encre à chaque chiffre et à ses autres écritures (le 1 en simple barre ou avec un socle, le 7 barré, le 4 fermé, le
+  9 à tige droite), droites ou penchées d'environ 11°, avec leurs proportions et étirées dans un carré ; un petit trait
+  (moins de 6 unités : une tache, un doigt posé par mégarde), ou un trait de moins de 18 unités loin du chiffre, est
+  laissé de côté. Le chiffre attendu est juste
+  s'il est lu, ou s'il est presque aussi proche que le chiffre lu, sans gribouillis (une encre bien plus longue que le
+  chiffre). Un autre chiffre bien lisible : « Compte encore les pommes… » (une erreur) ; une encre illisible : « Je
+  n'arrive pas bien à lire ton chiffre… », sans erreur (la lecture n'est pas sûre) ; la deuxième fois, Plume donne
+  l'aide qui montre le chiffre en petit, la troisième celle où Basile le trace (l'hôte les compte comme des aides :
+  `View.aide`) ; rien d'écrit : la coche demande d'écrire, sans erreur. La gomme efface le dernier trait. Les
+  aides : compter avec le doigt, le chiffre montré en petit, puis la planche montre le chiffre et Basile le trace (la
+  gomme et la coche s'effacent). Seuils [hypothèse], réglés sur des chiffres simulés (les modèles déformés : penchés,
+  étirés, tremblés) : 98 % des chiffres bien faits mais déformés sont lus justes (96 % très déformés), un autre chiffre
+  est pris pour le bon 1,3 fois sur 100 (2,3 très déformés ; surtout 5 et 6, 6 et 8, 1 et 7) ; à revoir sur de vrais
+  chiffres d'enfant.
+- Défis pour la maison, astuces parent, gommettes (une capitale, une lettre attachée, l'étiquette du prénom ; le
+  chiffre), et la voix enregistrée de toutes les phrases (`voiceLines` des deux activités).
+- Tests : `tests/lot1_activites.test.ts` (niveaux et contenus, relier, zéro, 10 à 20, lecture d'un chiffre écrit,
+  prénom jamais dit ni gardé, mots attachés assez grands pour le doigt, lettres jamais nommées, phrases enregistrées
+  avec les deux hôtes ; chiffres penchés ou avec une tache ; le tracé dans une activité : envers d'une capitale sans
+  erreur, même le dernier trait, envers d'une cursive compté, trois traits loin, tracer pendant la démonstration,
+  aides, tolérance minimale en pixels, écriture illisible sans erreur puis aides comptées, gomme) ;
+  `tests/cursive.test.ts` (ronds tournés à l'envers, seuls ou dans un mot d'un trait, lettre faite en deux ou trois
+  morceaux, doigt qui dérive sans fausse alerte, lettre reprise après coup, ordre des points, barres et accents) ; parcours `tests/e2e/ecrire.py` (les deux activités au doigt depuis leurs lieux :
+  capitales, envers, cursive, mot, prénom, chiffres, relier, écrire sans modèle et ses aides, 10 à 20, zéro,
+  portrait, axe-core, « Réduire les animations »).
 
 ## Retours de test sur iPad (novembre 2026)
 
@@ -418,6 +500,7 @@ python3 tests/e2e/livraison3.py   # le voyage de la goutte, ses six niveaux (cap
 python3 tests/e2e/volcan.py       # le volcan d'Octave, ses six niveaux, le magma monté au doigt (captures dans tests/e2e/shots5)
 python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à côté du dessin, sans clic, au clavier, après la question
 python3 tests/e2e/essai_trace.py  # l'essai du tracé (#essai-trace) : doigt simulé, paume posée la première, paysage et portrait, texte copié
+python3 tests/e2e/ecrire.py       # J'écris avec Kiki et les chiffres de Basile, au doigt : envers, cursive, prénom, écrire sans modèle (shots-ecrire)
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -433,7 +516,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 86 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 90 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -488,9 +571,11 @@ embarquées, gardées hors ligne par le service worker).
 | `src/screens/` | Écrans de l'enfant (accueil, carte, coin calme, carnet, fin de séance, dessin, miroir, drapeau de mon île, histoires) et espace parent |
 | `src/shapes.ts` | Formes planes et solides (SVG) |
 | `src/drawings.ts` | Les dessins pas à pas (étapes, traits) et la correction d'un trait (couverture, précision) |
-| `src/traces.ts` | Modèles des capitales et des chiffres (traits, ordre, sens) et correction d'un tracé (sans DOM, testé) |
+| `src/traces.ts` | Modèles des capitales et des chiffres (traits, ordre, sens), correction d'un tracé, lecture d'un chiffre écrit sans modèle (sans DOM, testé) |
 | `src/doigt.ts` | Brique « doigt » : une surface suit un seul doigt (points, temps, taille du contact), la paume écartée |
 | `src/screens/planche.ts`, `essai_trace.ts` | Planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
+| `src/activities/trace_commun.ts` | Le tracé dans une activité : démonstration, retours au fil des traits, essais, aides de Plume |
+| `src/activities/ecrire.ts`, `chiffres.ts` | J'écris avec Kiki (capitales, prénom, trois écritures, cursive, mots) ; les chiffres de Basile |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |

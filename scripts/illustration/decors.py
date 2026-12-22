@@ -386,7 +386,7 @@ def rock(R, x, y, rx, ry, c="#B9B3A8", seed=0):
     part(R, m, c, Mat(puff=min(rx, ry) * 0.9, line_w=1.3, tex=1.0, spec=0.05), shadow=False)
 
 # ============================================================================ marché de Basile
-def stall(R, cx=318, cy=470, arm="avec", expr="content"):
+def stall(R, cx=318, cy=470, arm="avec", expr="content", enseigne=True):
     st = R.style
     wood, wood_d, wood_l = "#C98D58", "#9E6538", "#E0AE78"
     ground_shadow(R, cx + 18, cy + 92, 132, 18, 0.32, dx=10, blur=7)
@@ -437,7 +437,9 @@ def stall(R, cx=318, cy=470, arm="avec", expr="content"):
             stripes.append(R.mask(np.array([(x0 + (k * 38) * 0 + 20 - 20 * 0.0 - 2, aw_top), (x0 + 38 - 2, aw_top), (x0 + 38, aw_top + 80), (x0, aw_top + 80)], float)))
     stripe_m = m_clip(m_union(*stripes), aw)
     part(R, aw, "#FFF6E8", Mat(puff=12, profile="pillow", line_w=1.7, tex=0.8, spec=0.03), decal=[(stripe_m, "#E8574A", 0.0)])
-    # enseigne ardoise « 1 2 3 »
+    # enseigne ardoise « 1 2 3 » (sur l'île, depuis la livraison 6, les chiffres ont leur propre ardoise, à côté)
+    if not enseigne:
+        return
     sign = R.mask(rrect(cx + 150, cy - 64, 66, 46, 8))
     part(R, R.mask(rrect(cx + 178, cy - 20, 8, 112, 3)), wood_d, Mat(puff=4, line_w=1.2, tex=1.0))
     part(R, sign, "#3B4A4F", Mat(puff=5, profile="pillow", line_w=1.6, tex=1.0), decal=[])

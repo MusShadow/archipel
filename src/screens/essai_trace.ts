@@ -7,7 +7,7 @@
 import { sfx } from "../services";
 import { cursiveSurPlanche } from "../cursive";
 import { primD } from "../drawings";
-import { echantillon, glyphe, HORS_MAX, NEED_FERME, noter, POINT, PRECISION_MIN, raison, raisonCursive, RAYONS, reussi, reussiCursive, SUIVI_MIN, SURPLUS_MAX, TOUCHER, TROU, type Glyphe, type NoteTrace } from "../traces";
+import { echantillon, glyphe, HORS_MAX, NEED_FERME, noter, POINT, PRECISION_MIN, raison, raisonCursive, RAYONS, reussi, reussiCursive, ROND_CURSIF, SUIVI_MIN, SURPLUS_MAX, TOUCHER, TROU, type Glyphe, type NoteTrace } from "../traces";
 import { h } from "../ui";
 import { PAUME, PlancheTrace, SEUIL_LOIN } from "./planche";
 
@@ -162,18 +162,21 @@ export function pageEssaiTrace(): HTMLElement {
     const lignes = courant.prims.map((_, i) => `Trait ${i + 1} : couvert ${pct(n.rappel[i])}${planche.faits[i] ? ", fait" : pourquoi(n, i)}, ${sensMot(n.sens[i])}`);
     lignes.push(`Encre sur le modèle : ${pct(n.precision)}`);
     if (ev.nouveaux.length) sfx.hop();
-    const ok = courant.cursive ? reussiCursive(n, planche.ordre) : reussi(n);
+    const encre = planche.encre.map((t) => t.pts);
+    const ok = courant.cursive ? reussiCursive(n, courant, encre, planche.tolEff) : reussi(n);
     if (ev.fini && ok) {
       sfx.success();
       lignes.unshift(`Réussi en ${Math.round((Date.now() - debut) / 100) / 10} s (ordre des traits : ${planche.ordre.map((i) => i + 1).join(", ")}).`);
       planche.desactiver();
       garder(true);
     } else if (ev.fini) {
-      const r = courant.cursive ? raisonCursive(n, planche.ordre) : raison(n);
+      const r = courant.cursive ? raisonCursive(n, courant, encre, planche.tolEff) : raison(n);
       lignes.unshift(r === "envers"
         ? "Tous les traits sont faits, mais un trait est fait à l'envers : en cursive, le sens compte. « Effacer » pour recommencer."
+        : r === "rond"
+        ? "Tous les traits sont faits, mais un rond tourne dans l'autre sens (en cursive, les ronds tournent vers la gauche) : « Effacer » pour recommencer."
         : r === "ordre"
-        ? "Tous les traits sont faits, mais pas dans l'ordre (en cursive, le point ou la barre viennent après) : « Effacer » pour recommencer."
+        ? "Tous les traits sont faits, mais un point, une barre ou un accent est venu avant la fin du mot (en cursive, ils viennent après le mot entier) : « Effacer » pour recommencer."
         : r === "gribouillis"
         ? `Tous les traits sont faits, mais un trait d'encre est plus de ${String(SURPLUS_MAX).replace(".", ",")} fois plus long que ce qu'il couvre (gribouillis) : « Effacer » pour recommencer.`
         : r === "en-trop"
@@ -188,7 +191,7 @@ export function pageEssaiTrace(): HTMLElement {
     return JSON.stringify({ v: 2, quand: new Date(t0).toISOString().slice(0, 16), ecran, dpr: typeof devicePixelRatio === "number" ? devicePixelRatio : 1,
       fenetre: [innerWidth, innerHeight], ua: typeof navigator !== "undefined" ? navigator.userAgent : "",
       // les réglages de la correction : rayons en part de la tolérance de chaque essai, longueurs en unités du repère
-      reglages: { need: NEED, needFerme: NEED_FERME, rayons: RAYONS, toucher: TOUCHER, point: POINT, trou: TROU, suivi: SUIVI_MIN, surplus: SURPLUS_MAX, hors: HORS_MAX, precision: PRECISION_MIN, loin: SEUIL_LOIN, paume: PAUME },
+      reglages: { need: NEED, needFerme: NEED_FERME, rayons: RAYONS, toucher: TOUCHER, point: POINT, trou: TROU, suivi: SUIVI_MIN, surplus: SURPLUS_MAX, hors: HORS_MAX, precision: PRECISION_MIN, loin: SEUIL_LOIN, paume: PAUME, rond: ROND_CURSIF },
       essais: tous });
   }
 

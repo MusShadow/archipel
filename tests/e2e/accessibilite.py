@@ -30,10 +30,10 @@ RAPPORT = Path(sys.argv[2]) if len(sys.argv) > 2 else None
 AXE = (ROOT / "node_modules" / "axe-core" / "axe.min.js").read_text()
 CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 now = int(time.time() * 1000)
-ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
+ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"),
              ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
-             ("coeur", "theatre")]
+             ("coeur", "theatre"), ("atelier", "ecrire")]
 A_PART = [("atelier", "dessin"), ("atelier", "miroir"), ("port", "monDrapeau"), ("mots", "histoires")]
 ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes"]
 

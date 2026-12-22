@@ -119,6 +119,8 @@ export interface MotCursif {
   mot: string;
   /** un trait par lettre (avec sa liaison), puis les traits faits après : points, barres, accents */
   traits: string[];
+  /** le nombre de traits des lettres (les suivants se font après le mot) */
+  nbCorps: number;
   /** pour chaque trait, la lettre (son rang dans le mot) */
   lettres: number[];
   /** étendue : x de 0 à largeur, y de haut à bas (la bande d'écriture), hautTout (avec points et accents) */
@@ -164,15 +166,15 @@ export function motCursif(mot: string): MotCursif | null {
   const [x0, , x1] = etendue([...traits, ...apres]);
   const dx = -x0;
   return {
-    mot, traits: [...traits, ...apres].map((d) => decaler(d, dx)), lettres: [...lettres, ...apresL],
+    mot, traits: [...traits, ...apres].map((d) => decaler(d, dx)), nbCorps: traits.length, lettres: [...lettres, ...apresL],
     largeur: x1 - x0, haut, bas, hautTout,
   };
 }
 
 // ---------- Sur la planche ----------
-// Une lettre ou un mot se pose sur la planche (carré de 0 à 100, la marge en plus) : la bande d'écriture utile (de
-// `haut` à `bas`) tient sur 76 unités au plus, le corps au plus sur 40 unités (une lettre sans boucle ne devient pas
-// géante), et le mot sur 84 unités de large. La tolérance suit la taille du corps (une lettre petite demande un doigt
+// Une lettre ou un mot se pose sur la planche (carré de 0 à 100, la marge en plus ; un mot, sur une planche plus
+// large) : la bande d'écriture utile (de `haut` à `bas`) tient sur 76 unités au plus, le corps au plus sur 40 unités
+// (une lettre sans boucle ne devient pas géante), une lettre sur 84 unités de large. La tolérance suit la taille du corps (une lettre petite demande un doigt
 // plus précis) : 0,28 × la hauteur du corps, entre 4,5 et 9 unités.
 export interface GlypheCursif extends Glyphe {
   cursive: true;
@@ -184,15 +186,22 @@ export interface GlypheCursif extends Glyphe {
   lettres: number[];
 }
 export const CORPS_MAX = 40;
+/** Un mot s'écrit sur une planche plus large : jusqu'à 2,4 fois sa hauteur (elle tient en paysage comme en portrait). */
+export const MOT_LARGEUR_MAX = 240;
 export function cursiveSurPlanche(texte: string): GlypheCursif | null {
   const m = motCursif(texte);
   if (!m) return null;
-  // tout ce qui s'écrit (points et accents compris) tient sur 76 unités de haut et 84 de large
+  const mot = [...texte.normalize("NFC")].length > 1;
+  // tout ce qui s'écrit (points et accents compris) tient sur 76 unités de haut ; une lettre sur 84 de large, un mot
+  // sur la largeur de sa planche
   const haut = Math.min(m.haut, m.hautTout - 10);
   const bande = m.bas - haut;
-  const k = Math.min(76 / bande, 84 / Math.max(m.largeur, 1), CORPS_MAX / 100);
+  const largeMax = mot ? MOT_LARGEUR_MAX - 16 : 84;
+  const k = Math.min(76 / bande, largeMax / Math.max(m.largeur, 1), CORPS_MAX / 100);
   const H = 100 * k;
-  const ox = 50 - (m.largeur * k) / 2;
+  // la zone de dessin : 100 de haut, au moins 100 de large (un mot court reste sur une planche carrée)
+  const W = mot ? Math.max(100, Math.round(m.largeur * k + 16)) : 100;
+  const ox = W / 2 - (m.largeur * k) / 2;
   // le tout est centré en hauteur
   const oy = 50 - ((haut + m.bas) / 2) * k;
   const pt = (x: number, y: number) => `${Math.round((ox + x * k) * 100) / 100} ${Math.round((oy + y * k) * 100) / 100}`;
@@ -207,5 +216,9 @@ export function cursiveSurPlanche(texte: string): GlypheCursif | null {
   const lignes: GlypheCursif["lignes"] = [{ y: Y(0), type: "ligne" }, { y: Y(-100), type: "corps" }];
   if (m.haut <= -200) lignes.push({ y: Y(m.haut), type: "boucle" });
   if (m.bas >= 200) lignes.push({ y: Y(200), type: "jambage" });
-  return { id: texte, cursive: true, prims, lignes, corps: H, tol: Math.round(Math.max(4.5, Math.min(9, 0.28 * H)) * 10) / 10, lettres: m.lettres };
+  return {
+    id: texte, cursive: true, prims, lignes, corps: H, tol: Math.round(Math.max(4.5, Math.min(9, 0.28 * H)) * 10) / 10, lettres: m.lettres,
+    apres: prims.map((_, i) => i >= m.nbCorps),
+    ...(W > 100 ? { cadre: { x: -8, y: -8, l: W + 16, h: 116 } } : {}),
+  };
 }

@@ -11,7 +11,7 @@
 # sous forte charge, ils peuvent échouer à tort. On les relance alors seuls.
 set -u
 cd "$(dirname "$0")/.."
-SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace)
+SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace ecrire)
 if [ $# -eq 0 ]; then set -- "${SUITES[@]}"; elif [ "$1" = "tout" ]; then set -- "${SUITES[@]}" accessibilite performances; fi
 LOGS="${LOGS:-/tmp/archipel-e2e}"
 mkdir -p "$LOGS"

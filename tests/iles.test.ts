@@ -55,8 +55,8 @@ test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous prés
   const d = DECORS_ILES.nombres;
   const q = ILES_V2.nombres.quartiers[0];
   expect(q.decor).toBe(d);
-  expect(Object.keys(d.lieux).sort()).toEqual(["marche", "nenuphars", "partage"]);
-  expect(Object.keys(d.remplissages).sort()).toEqual(["D", "E", "F"]);
+  expect(Object.keys(d.lieux).sort()).toEqual(["chiffres", "marche", "nenuphars", "partage"]);
+  expect(Object.keys(d.remplissages).sort()).toEqual(["E", "F"]);
   const images = [d.base, ...Object.values(d.lieux), ...Object.values(d.remplissages), ...Object.values(d.animes)];
   for (const im of images) {
     expect(existsSync(join(root, "public/illustrations", im.fichier))).toBe(true);
@@ -79,7 +79,7 @@ test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous prés
   }
   // les étiquettes ne se chevauchent pas : largeur estimée large (14 px par lettre et 60 px de marges), hauteur 82 px
   // avec la zone de toucher (le test de la vitrine mesure les vraies boîtes)
-  const titres: Record<string, string> = { marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter" };
+  const titres: Record<string, string> = { marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter", chiffres: "Les chiffres de Basile" };
   const boites = q.lieux.map((l) => { const w = titres[l.ids[0]].length * 14 + 60; return { x0: l.pastille.x - w / 2, x1: l.pastille.x + w / 2, y0: l.pastille.y - 41, y1: l.pastille.y + 41 }; });
   for (let i = 0; i < boites.length; i++) for (let j = i + 1; j < boites.length; j++) {
     const a = boites[i], b = boites[j];
@@ -90,11 +90,11 @@ test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous prés
 
 // Livraison 3 : les sept îles ont leur écran dessiné ; la fenêtre d'activités de la v1 ne sert plus.
 const TITRES_LIEUX: Record<string, string> = {
-  marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter",
+  marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter", chiffres: "Les chiffres de Basile",
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires",
   formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico",
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
-  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", theatre: "Le théâtre de Pico", calme: "Le coin calme",
+  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Kiki", theatre: "Le théâtre de Pico", calme: "Le coin calme",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
 };
 const IPAD = [{ l: 1194, h: 834 }, { l: 1180, h: 820 }, { l: 1210, h: 834 }, { l: 834, h: 1194 }, { l: 820, h: 1180 }, { l: 1366, h: 1024 }, { l: 1024, h: 1366 }];

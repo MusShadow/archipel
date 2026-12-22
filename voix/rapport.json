@@ -1,30 +1,30 @@
 {
- "clips": 7181,
- "octets": 52258857,
- "minutes": 203.5,
+ "clips": 7523,
+ "octets": 55130535,
+ "minutes": 214.8,
  "a_revoir": [
   {
    "key": "dos|.",
    "say": "dos !",
-   "heard": "Jeudi d'où.",
+   "heard": "",
    "per": 0.286
   },
   {
    "key": "papi|.",
    "say": "papi !",
-   "heard": "Je dis, papy.",
+   "heard": "",
    "per": 0.25
   },
   {
    "key": "regarde un phare et une poignée|.",
    "say": "Regarde : un phare et une poignée.",
-   "heard": "Regarde, un ph et une poignée.",
+   "heard": "",
    "per": 0.158
   },
   {
    "key": "un phare et une poignée|.",
    "say": "Un phare et une poignée.",
-   "heard": "Un ph et une poignée.",
+   "heard": "",
    "per": 0.231
   },
   {
@@ -36,25 +36,25 @@
   {
    "key": "ça se lit|,",
    "say": "Ça se li :",
-   "heard": "Cecily.",
+   "heard": "",
    "per": 0.333
   },
   {
    "key": "dans|,",
    "say": "dans,",
-   "heard": "Jeudi, donc.",
+   "heard": "",
    "per": 0.333
   },
   {
    "key": "dos|,",
    "say": "dos,",
-   "heard": "Jeudi Do.",
+   "heard": "",
    "per": 0.286
   },
   {
    "key": "est sous papi|.",
    "say": "est sous papi.",
-   "heard": "Et sous papy.",
+   "heard": "",
    "per": 0.286
   },
   {
@@ -72,7 +72,7 @@
   {
    "key": "et la vis|.",
    "say": "et la visse.",
-   "heard": "Et la vis.",
+   "heard": "",
    "per": 0.167
   },
   {
@@ -90,7 +90,7 @@
   {
    "key": "papi commence par|,",
    "say": "papi commence par :",
-   "heard": "Papy commence par...",
+   "heard": "",
    "per": 0.167
   },
   {
@@ -102,25 +102,25 @@
   {
    "key": "basile voudrait 11 poires|.",
    "say": "Basile voudrait onze poires.",
-   "heard": "Basile voudrait en spoir.",
+   "heard": "",
    "per": 0.188
   },
   {
    "key": "oui 11 poires|.",
    "say": "Oui, onze poires !",
-   "heard": "Oui, on se poire.",
+   "heard": "",
    "per": 0.25
   },
   {
    "key": "oui 16 poires|.",
    "say": "Oui, seize poires !",
-   "heard": "Oui, c'est soir.",
+   "heard": "",
    "per": 0.222
   },
   {
    "key": "ça se lit chili|.",
    "say": "Ça se li Chili.",
-   "heard": "Sassy Shidi.",
+   "heard": "",
    "per": 0.3
   },
   {
