@@ -1,3 +1,4 @@
+import { nombreDeChoix } from "../parcours";
 import { imageImagier } from "../imagier";
 import { urlImage } from "../images";
 // Île des Mots — « Les chants de Mona » : frapper les syllabes, trouver la rime, entendre le début d'un mot.
@@ -30,7 +31,7 @@ function frappe(level: number, rng: Rng): ChantItem {
     prompt: `Écoute : ${word.w}. Tape sur le tambour pour chaque morceau du mot, puis touche la coche.` };
 }
 
-function choice(kind: "rime" | "debut" | "son", level: number, rng: Rng, tricky = false): ChantItem {
+function choice(kind: "rime" | "debut" | "son", level: number, rng: Rng, tricky = false, nc = 3): ChantItem {
   const keyOk = (w: SoundWord) => {
     const mates = groupOf(kind, w);
     if (kind === "son") return w.son !== null && mates.some((m) => m.debut !== w.debut);
@@ -46,14 +47,14 @@ function choice(kind: "rime" | "debut" | "son", level: number, rng: Rng, tricky 
   // Distracteur « piège » pour la rime : un mot qui commence comme la cible mais ne rime pas.
   const traps = tricky ? others.filter((x) => x.debut === word.debut || x.son === word.son) : [];
   const dis: SoundWord[] = [];
-  for (const x of rng.shuffle(traps).concat(rng.shuffle(others))) { if (dis.length < 2 && !dis.includes(x)) dis.push(x); }
+  for (const x of rng.shuffle(traps).concat(rng.shuffle(others))) { if (dis.length < nc - 1 && !dis.includes(x)) dis.push(x); }
   const choices = rng.shuffle([right, ...dis]).map((x) => x.w);
   const skill = kind === "rime" ? "LECT.PHONO.RIME" : kind === "debut" ? "LECT.PHONO.ATTAQUE" : "LECT.PHONO.PHONEME";
   const difficulty = kind === "rime" ? (tricky ? 0.5 : 0) : kind === "debut" ? 0.4 : 0.9;
   const prompt = kind === "rime" ? `Qu'est-ce qui rime avec ${word.w} : ${naming(choices)} ?`
     : kind === "debut" ? `Qu'est-ce qui commence comme ${word.w} : ${naming(choices)} ?`
       : `Qu'est-ce qui commence par le même son que ${word.w} : ${naming(choices)} ?`;
-  return { kind, word, target: right.w, choices, tricky, skill, difficulty, form: "image", guess: 1 / 3, level, prompt };
+  return { kind, word, target: right.w, choices, tricky, skill, difficulty, form: "image", guess: 1 / nc, level, prompt };
 }
 
 function pictureCard(w: SoundWord, big = false) {
@@ -71,7 +72,7 @@ export const chants: ActivityModule<ChantItem> = {
   generate(level, ctx) {
     const r = ctx.rng;
     if (level <= 1) return frappe(1, r);
-    if (level === 2) return r.next() < 0.6 ? choice("rime", 2, r) : frappe(2, r);
+    if (level === 2) return r.next() < 0.6 ? choice("rime", 2, r, false, nombreDeChoix(ctx.profile, "LECT.PHONO.RIME", 3)) : frappe(2, r);
     if (level === 3) return r.next() < 0.5 ? choice("rime", 3, r, true) : frappe(3, r);
     if (level === 4) return r.next() < 0.7 ? choice("debut", 4, r) : choice("rime", 4, r, true);
     return r.next() < 0.7 ? choice("son", 5, r) : choice("debut", 5, r);

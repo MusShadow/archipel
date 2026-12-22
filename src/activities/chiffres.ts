@@ -3,6 +3,7 @@
 // rien »), les nombres de 10 à 20 au niveau 6 (un sac de dix et des fruits).
 // Le sens des traits est montré, jamais compté (D26) ; le 1 avec son petit trait, le 7 sans barre (D27). Les fruits
 // et le sac de dix sont ceux du marché de Basile.
+import { nombreDeChoix } from "../parcours";
 import type { ActivityModule, Item, View } from "../host";
 import type { Guide } from "../screens/planche";
 import { PlancheTrace } from "../screens/planche";
@@ -57,7 +58,7 @@ function tracerItem(n: number, level: number, f: Fruit, guide: Guide, demo: bool
   const difficulte = n >= 10 ? 0.5 : n === 0 ? 0 : [-0.9, -0.6, -0.3][Math.min(2, Math.ceil(n / 3) - 1)];
   return { ...base(level, f), kind: "tracer", n, guide, demo, skill: "NUM.CHIFFRE.TRACER", difficulty: guide === "fort" ? difficulte : difficulte + 0.2, prompt: consigne({ kind: "tracer", n }, f) };
 }
-function relierItem(n: number, level: number, f: Fruit, r: { next(): number; shuffle<T>(a: readonly T[]): T[] }): ChiffresItem {
+function relierItem(n: number, level: number, f: Fruit, r: { next(): number; shuffle<T>(a: readonly T[]): T[] }, nc = 3): ChiffresItem {
   let autres: number[];
   if (n >= 10) {
     // un sac et ses fruits : les pièges sont les fruits sans le sac, et un de plus ou de moins
@@ -67,7 +68,7 @@ function relierItem(n: number, level: number, f: Fruit, r: { next(): number; shu
     const max = level <= 3 ? level * 3 : 9, min = level >= 5 ? 0 : 1;
     autres = [n - 1, n + 1, n + 2, n - 2].filter((x) => x >= min && x <= max && x !== n);
   }
-  const choix = r.shuffle([n, ...r.shuffle(Array.from(new Set(autres))).slice(0, 2)]);
+  const choix = r.shuffle([n, ...r.shuffle(Array.from(new Set(autres))).slice(0, nc - 1)]);
   const difficulte = n >= 10 ? 0.8 : n === 0 ? 0.3 : [-0.7, -0.4, -0.1][Math.min(2, Math.ceil(n / 3) - 1)];
   return { ...base(level, f), kind: "relier", n, choix, form: "symbole", guess: 1 / choix.length, skill: "NUM.CHIFFRE.QUANTITE", difficulty: difficulte, prompt: consigne({ kind: "relier", n }, f) };
 }
@@ -201,7 +202,7 @@ export const chiffres: ActivityModule<ChiffresItem> = {
       // les chiffres du niveau d'abord (deux fois sur trois), puis ceux d'avant ; tracer, puis relier
       const n = r.next() < 0.65 ? r.pick(NOUVEAUX[level]) : r.int(1, level * 3);
       const neuf = NOUVEAUX[level].includes(n);
-      return r.next() < 0.6 ? tracerItem(n, level, f, neuf ? "fort" : "leger", neuf) : relierItem(n, level, f, r);
+      return r.next() < 0.6 ? tracerItem(n, level, f, neuf ? "fort" : "leger", neuf) : relierItem(n, level, f, r, nombreDeChoix(ctx.profile, "NUM.CHIFFRE.QUANTITE", 3));
     }
     if (level === 4) {
       const n = r.int(1, 9);

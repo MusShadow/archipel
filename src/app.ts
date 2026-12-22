@@ -1,6 +1,7 @@
 // État de l'application : données, profil actif, séance en cours, navigation entre écrans.
 import { compagnonLibre, estCompagnon } from "./compagnons";
 import { DOMAINS, SKILLS, newSkill, type ActivityId, type DomainId } from "./core";
+import { MINUTES_PREMIERS_PAS, minutesDeSeance, type Parcours } from "./parcours";
 import { loadData, saveData, speech, type AppData, type Profile, type SessionRecord, type Sticker } from "./services";
 
 export interface Session {
@@ -54,7 +55,7 @@ class App {
     const paused = s.pausedMs + (s.pauseStart != null ? Date.now() - s.pauseStart : 0);
     return Math.max(0, Date.now() - s.start - paused);
   }
-  sessionFraction() { return Math.min(1, this.elapsedMs() / (this.data.settings.sessionMinutes * 60_000)); }
+  sessionFraction() { return Math.min(1, this.elapsedMs() / (minutesDeSeance(this.profile, this.data.settings.sessionMinutes) * 60_000)); }
   timeUp() { return !!this.session && this.sessionFraction() >= 1; }
   // Enregistré au fil de l'eau : une séance interrompue (appli fermée) reste dans l'historique.
   addMinutes(domain: DomainId, ms: number, activity: ActivityId) {
@@ -152,12 +153,14 @@ function fondu(root: HTMLElement, ancien: HTMLElement) {
 }
 
 // ----- Création d'un profil à partir du questionnaire de repères -----
-export interface Intake { name: string; ageMonths: number; color: string; readingK: number; countTo: number; flags: 0 | 1 | 2; avatar?: string }
+export interface Intake { name: string; ageMonths: number; color: string; readingK: number; countTo: number; flags: 0 | 1 | 2; avatar?: string; parcours?: Parcours }
 export function createProfile(i: Intake): Profile {
   const p: Profile = {
     id: Math.random().toString(36).slice(2, 10), name: i.name.trim() || "Enfant", ageMonths: i.ageMonths, color: i.color, createdAt: Date.now(),
     knownK: i.readingK, skills: {}, stairs: {}, flags: {}, log: [], stickers: [], sessions: [], goals: [], departDone: false, stories: [],
     avatar: estCompagnon(i.avatar) ? i.avatar : compagnonLibre(app.data.profiles.map((q) => q.avatar)),
+    // « Premiers pas » (D32) : des séances plus courtes, et répondre seulement après la question ; le parent peut changer
+    ...(i.parcours === "premiers" ? { parcours: "premiers" as const, minutes: MINUTES_PREMIERS_PAS, attendreConsigne: true } : {}),
   };
   applyPriors(p, i);
   return p;
@@ -185,6 +188,11 @@ export function applyPriors(p: Profile, i: Intake) {
   set("LECT.PHONO.RIME", [-0.8, 0, 0.8, 1.4][readLevel]);
   set("LECT.PHONO.ATTAQUE", [-1, -0.2, 0.6, 1.2][readLevel]);
   set("LECT.PHONO.PHONEME", [-1.5, -0.6, 0.4, 1][readLevel]);
+  set("LECT.SON.MONTRER", [-1, 0.6, 1.5, 2.2][readLevel]);
+  set("LECT.SON.DIRE", [-1.4, 0.2, 1.2, 2][readLevel]);
+  set("LECT.SON.TRACER", [-1, -0.2, 0.4, 0.8][readLevel]);
+  set("LECT.MOT.COMPOSER", [-2.5, -1.4, -0.2, 0.8][readLevel]);
+  set("LECT.DIGRAMME", [-3, -2, -1, 0.4][readLevel]);
   set("LECT.GROUPE.LIRE", [-3.5, -3, -1, 0.4][readLevel]);
   set("LECT.PHRASE.LIRE", [-4, -3.5, -1.5, 0][readLevel]);
   set("NUM.LIGNE.REPERE", c >= 10 ? 0.6 : -0.6);

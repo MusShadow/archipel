@@ -82,6 +82,15 @@ export const RETRY = ["Hmm, regarde encore.", "Presque ! Essaie encore.", "On ch
 
 export const NUMBER_WORDS = (n: number) => String(n);
 
+// « Premiers pas » (3-4 ans) : les défis d'une activité qui demandent trop sont remplacés ; les autres servent aux deux.
+export const DEFIS_PREMIERS_PAS: Record<string, string[]> = {
+  marche: ["Compte les marches de l'escalier avec un adulte.", "Mets une cuillère devant chaque assiette, une par une.", "Montre deux doigts, puis trois doigts. Un adulte fait pareil !"],
+  formes: ["Cherche trois objets ronds dans la cuisine.", "Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.", "Cherche une fenêtre ou une porte : de quelle forme est-elle ?"],
+  chiffres: ["Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.", "Dessine trois ronds sur une feuille, et compte-les avec ton doigt."],
+  chants: ["Frappe dans tes mains les syllabes des prénoms de la famille.", "Chante une chanson en tapant dans tes mains."],
+  sons: ["Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.", "Avec un adulte, cherche dans la maison des choses qui commencent comme moto."],
+  theatre: ["Joue à « devine mon émotion » : fais une grimace, l'adulte devine.", "Raconte un moment qui t'a fait rire aujourd'hui."],
+};
 export const DEFIS: Record<string, string[]> = {
   marche: [
     "Compte les marches de l'escalier avec un adulte.",
@@ -172,6 +181,11 @@ export const DEFIS: Record<string, string[]> = {
     "Redessine sur une feuille le dessin que tu as fait avec Kiki.",
     "Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
     "Dessine un animal en commençant par de grands ronds.",
+  ],
+  sons: [
+    "Cherche dans la maison trois choses qui commencent par le même son.",
+    "Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+    "Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
   ],
   ecrire: [
     "Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",

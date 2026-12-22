@@ -5,6 +5,7 @@ import { stickerArt } from "../activities";
 import { app } from "../app";
 import { DRAWING_BY_ID } from "../drawings";
 import { FLAG_BY_CODE, cap, flagSVG } from "../flags";
+import { premiersPas } from "../parcours";
 import { sfx, speech } from "../services";
 import { h, portraitHTML, wobble } from "../ui";
 import { boutonRond, ruban } from "../design/composants";
@@ -30,6 +31,8 @@ export const VIDES_CARNET: Record<Exclude<Rubrique, "couverture">, string> = {
   dessins: "Va sur l'île de l'Atelier pour dessiner avec Kiki.",
   passeport: "Va au Port des Voyages pour découvrir tes premiers drapeaux.",
 };
+/** « Premiers pas » : le Port dort encore. */
+export const PASSEPORT_PLUS_TARD = "Ton passeport attend ses drapeaux. Le Port des Voyages se réveillera bientôt !";
 const paquets = <T,>(liste: T[], n: number): T[][] => {
   const out: T[][] = [];
   for (let i = 0; i < liste.length; i += n) out.push(liste.slice(i, i + n));
@@ -40,6 +43,7 @@ const angle = (i: number) => ((i * 37) % 9) - 4;
 
 export function carnetScreen(back: () => void) {
   const p = app.profile!;
+  const textesVides = premiersPas(p) ? { ...VIDES_CARNET, passeport: PASSEPORT_PLUS_TARD } : VIDES_CARNET;
   const pages: Page[] = [];
   const stickers = p.stickers.slice().reverse();
   const dessins = gallery.list(p.id).slice().reverse();
@@ -70,7 +74,7 @@ export function carnetScreen(back: () => void) {
       b.addEventListener("click", () => { sfx.tap(); wobble(b); speech.say(st.reason); });
       grille.appendChild(b);
     });
-    pages.push({ rubrique: "gommettes", contenu: paquet.length ? grille : vide(portraitHTML("plume"), VIDES_CARNET.gommettes) });
+    pages.push({ rubrique: "gommettes", contenu: paquet.length ? grille : vide(portraitHTML("plume"), textesVides.gommettes) });
   });
   // ---------- dessins : quatre par page, comme des photos scotchées
   paquets(dessins, PAR_PAGE.dessins).forEach((paquet, k) => {
@@ -81,7 +85,7 @@ export function carnetScreen(back: () => void) {
       b.addEventListener("click", () => { sfx.tap(); showDrawing(ecran, g); });
       grille.appendChild(b);
     });
-    pages.push({ rubrique: "dessins", contenu: paquet.length ? grille : vide(portraitHTML("kiki"), VIDES_CARNET.dessins) });
+    pages.push({ rubrique: "dessins", contenu: paquet.length ? grille : vide(portraitHTML("kiki"), textesVides.dessins) });
   });
   // ---------- passeport : six drapeaux par page, comme des tampons
   paquets(drapeaux, PAR_PAGE.passeport).forEach((paquet, k) => {
@@ -93,7 +97,7 @@ export function carnetScreen(back: () => void) {
       b.addEventListener("click", () => { sfx.tap(); wobble(b); speech.say(cap(fl.the)); });
       grille.appendChild(b);
     });
-    pages.push({ rubrique: "passeport", contenu: paquet.length ? grille : vide(portraitHTML("plume"), VIDES_CARNET.passeport) });
+    pages.push({ rubrique: "passeport", contenu: paquet.length ? grille : vide(portraitHTML("plume"), textesVides.passeport) });
   });
   function vide(image: string, texte: string) {
     return h("div", { class: "cn-vide" }, h("span", { class: "cn-vide-img", html: image }), h("p", {}, texte));
@@ -129,7 +133,7 @@ export function carnetScreen(back: () => void) {
     for (const r of vues.map((v) => v.rubrique)) {
       if (r === "couverture" || dejaDit.has(r)) continue;
       dejaDit.add(r);
-      out.push(vides[r] ? VIDES_CARNET[r] : PAROLES_CARNET[r]);
+      out.push(vides[r] ? textesVides[r] : PAROLES_CARNET[r]);
     }
     return out;
   };

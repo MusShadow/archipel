@@ -17,7 +17,7 @@ Le README décrit l'appli, les îles, l'organisation du code et les tests ; ici,
 - Livraison 3 (en cours) : île des Découvertes — le voyage de la goutte et le volcan d'Octave, puis le grand tri et le voyage des déchets.
 - Tests : `bun test`, `tsc --noEmit -p .`, et des parcours Playwright avec `/usr/bin/google-chrome` :
   `tests/e2e/smoke.py`, `livraison2.py`, `livraison3.py`, `volcan.py`, `offline.py`, `voix.py`, `ipad.py`, `retours.py`.
-- Pour qui : un enfant de 4 ans et demi, sur iPad, accompagné d'un adulte. Tout est en français ; le parent est
+- Pour qui : un enfant de 4-5 ans, sur iPad, accompagné d'un adulte. Tout est en français ; le parent est
   tutoyé dans la conversation, vouvoyé dans l'appli.
 
 ## Ce qui a été fait
@@ -101,6 +101,31 @@ donnent aussi dans `voiceLines()`, pour tous les réglages des poubelles.
 Les écritures des syllabes dites seules sont dans `voix/prononciation.json` (la première est préférée ; les
 suivantes ne servent que si la reconnaissance vocale l'entend mal). Les pseudo-mots changés sont repris dans les
 phrases (« sue » pour « su », « tôt » pour « to », « fut » pour « fût », « leil » pour « lèye »).
+
+## Les sons des lettres (décembre 2026, livraison 6, lot 2)
+
+La voix naturelle ne sait pas dire un son isolé (« mmm », « sss ») : elle nomme la lettre ou invente une syllabe. Ces
+sons sont donc de vrais enregistrements, découpés dans le corpus SIWIS (licence CC BY 4.0 : le crédit est dans le README
+et dans l'espace parent, carte « Les sons des lettres »).
+
+- **Dans un texte**, un son s'écrit « ⟨m⟩ », avec `son("m")` (`src/voix.ts`). C'est un mot à part : sa clé est toujours
+  `⟨m⟩|.`, quelle que soit la ponctuation autour. La lecture recolle la phrase et le son (`plan()`, 120 ms au moins entre
+  les deux). L'écran, VoiceOver et la voix de l'appareil passent par `sansSons` : jamais de « ⟨ » visible ni lu.
+- **Les enregistrements** : `voix/sons/*.wav` et `SOURCES.json` (d'où vient chaque son, et `gain_db`, son réglage de
+  volume). `generer.py` les encode tels quels : ni synthèse ni reconnaissance vocale. Pour en ajouter un (eu, è, au,
+  gn : plus tard, D25) : un WAV mono 24 kHz et sa ligne dans `SOURCES.json` ; le son dans l'ordre de `content.ts`
+  (`GRAPHEME_ORDER`) ; dans `src/sons.ts`, son mot repère (`REPERES`, obligatoire) et, pour deux lettres, `DIGRAMMES` ;
+  dans `src/voix.ts`, ce que dit la voix de l'appareil à sa place (`SON_SECOURS`).
+- **Les phrases autour d'un son** : `parSons` les coupe à l'enregistrement. Toute la famille « sons: » est enregistrée en
+  morceaux, avec le mot cité à part : dans une phrase entière, la voix faisait la liaison (« comme dans z-île ») et
+  l'enfant n'entendait plus le premier son du mot.
+- **Un morceau qui attend un son ou un mot** finit par « … », pas par deux-points : devant deux-points, la voix
+  prononçait la consonne muette (« dite », « danse »).
+- « os » se disait « o » : `voix/prononciation.json` écrit « osse ». « jus » se disait « jeu » : le mot repère du J est
+  « jambe ».
+- Une activité dont `voiceLines()` donne toutes les phrases a sa famille dans `COMPLETE` (`clips.ts`) : ses anciens
+  clips partent. Après plusieurs essais de textes, repartir de la liste du dernier commit
+  (`git show HEAD:voix/clips.json > voix/clips.json`) avant `clips.ts`, pour ne pas garder les clips des essais.
 
 ## Habitudes du projet
 

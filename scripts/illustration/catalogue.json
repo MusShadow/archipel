@@ -1262,17 +1262,7 @@
      834.0
     ]
    },
-   "remplissages": {
-    "F": {
-     "fichier": "iles/mots/remplissage-F.webp",
-     "boite": [
-      139.0,
-      573.0,
-      87.0,
-      76.5
-     ]
-    }
-   },
+   "remplissages": {},
    "lieux": {
     "lis": {
      "fichier": "iles/mots/lieu-lis.webp",
@@ -1295,9 +1285,9 @@
     "chants": {
      "fichier": "iles/mots/lieu-chants.webp",
      "boite": [
-      425.5,
+      436.5,
       500.0,
-      280.5,
+      269.5,
       196.0
      ]
     },
@@ -1317,6 +1307,15 @@
       575.0,
       140.5,
       130.5
+     ]
+    },
+    "sons": {
+     "fichier": "iles/mots/lieu-sons.webp",
+     "boite": [
+      297.0,
+      578.5,
+      144.0,
+      117.5
      ]
     }
    },
@@ -1402,7 +1401,7 @@
     "mona": {
      "fichier": "iles/mots/anime-mona.webp",
      "boite": [
-      178.5,
+      143.5,
       672.5,
       151.5,
       110.5
@@ -1412,7 +1411,7 @@
     "mona-cligne": {
      "fichier": "iles/mots/anime-mona-cligne.webp",
      "boite": [
-      178.5,
+      143.5,
       672.5,
       151.5,
       110.5
@@ -1442,8 +1441,8 @@
      640
     ],
     "F": [
-     232,
-     652
+     368,
+     676
     ]
    },
    "lieuxEmplacement": {
@@ -1451,19 +1450,20 @@
     "syllabes": "B",
     "chants": "C",
     "ecrire": "D",
-    "histoires": "E"
+    "histoires": "E",
+    "sons": "F"
    },
    "pastilles": {
     "lis": [
-     318,
-     606
+     272,
+     547
     ],
     "syllabes": [
      842,
      540
     ],
     "chants": [
-     560,
+     648,
      758
     ],
     "ecrire": [
@@ -1473,12 +1473,24 @@
     "histoires": [
      952,
      736
+    ],
+    "sons": [
+     392,
+     736
     ]
    },
    "plume": [
     726,
     330
    ],
+   "perchoirs": {
+    "sons": [
+     262,
+     616,
+     140,
+     -104
+    ]
+   },
    "vivant": {
     "etincelles": [
      [
@@ -1516,8 +1528,8 @@
       669
      ],
      [
-      211,
-      573
+      396,
+      543
      ]
     ],
     "fumees": [
@@ -1529,7 +1541,7 @@
     "surprise": {
      "type": "souffle",
      "point": [
-      262,
+      227,
       702
      ]
     }
@@ -10785,6 +10797,48 @@
    ],
    "module": "theatre_scene",
    "rendu": 3
+  },
+  "activites/coquille-corail": {
+   "fichier": "activites/coquille-corail.webp",
+   "boite": [
+    19.0,
+    25.0,
+    159.5,
+    167.5
+   ],
+   "cadre": [
+    200,
+    200
+   ],
+   "module": "jeux_mots"
+  },
+  "activites/coquille-or": {
+   "fichier": "activites/coquille-or.webp",
+   "boite": [
+    19.0,
+    25.0,
+    159.5,
+    167.5
+   ],
+   "cadre": [
+    200,
+    200
+   ],
+   "module": "jeux_mots"
+  },
+  "activites/coquille-lagon": {
+   "fichier": "activites/coquille-lagon.webp",
+   "boite": [
+    19.0,
+    25.0,
+    159.5,
+    167.5
+   ],
+   "cadre": [
+    200,
+    200
+   ],
+   "module": "jeux_mots"
   }
  }
 }

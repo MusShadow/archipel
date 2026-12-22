@@ -19,7 +19,7 @@ import vivant as V
 import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
-MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
+MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_mots", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
                     "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene"]
 def tous_elements(quoi=None):
     out = {}
@@ -149,7 +149,7 @@ def iles(cat, seules=None):
         cat["iles"][ile] = {
             "cadre": [I.W, I.H], "base": base, "remplissages": remplissages, "lieux": lieux, "animes": animes,
             "emplacements": {k: list(v) for k, v in disp["emplacements"].items()}, "lieuxEmplacement": dict(disp["lieux"]),
-            "pastilles": {k: list(v) for k, v in disp["pastilles"].items()}, "plume": list(disp["plume"]), "vivant": vivant,
+            "pastilles": {k: list(v) for k, v in disp["pastilles"].items()}, "plume": list(disp["plume"]), **({"perchoirs": {k: list(v) for k, v in disp["perchoirs"].items()}} if disp.get("perchoirs") else {}), "vivant": vivant,
         }
 
 def calques_vivants(ile, disp, d, A, note, lieux):
@@ -274,7 +274,7 @@ def ecrire_ts(cat):
         "}",
         "export interface DecorIle {",
         "  cadre: [number, number]; base: ImageCadree; remplissages: Record<string, ImageCadree>; lieux: Record<string, ImageCadree>; animes: Record<string, ImageCadree>;",
-        "  emplacements: Record<string, [number, number]>; lieuxEmplacement: Record<string, string>; pastilles: Record<string, [number, number]>; plume: [number, number];",
+        "  emplacements: Record<string, [number, number]>; lieuxEmplacement: Record<string, string>; pastilles: Record<string, [number, number]>; plume: [number, number]; perchoirs?: Record<string, [number, number, number, number]>;",
         "  vivant?: VivantIle;",
         "}",
         f"export const PERSONNAGES: Record<string, ImageCadree> = {json.dumps(cat['personnages'], ensure_ascii=False, sort_keys=True)};",

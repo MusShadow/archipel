@@ -10,11 +10,14 @@
 # Sortie : public/voix/index-<empreinte>.json et un paquet audio par île (MP3 mono 24 kHz, 32 kb/s, clips bout à bout).
 # Les clips déjà faits sont gardés dans un cache (VOIX_CACHE) : relancer ne refait que les nouveaux.
 #
+# Les sons isolés des lettres (« ⟨m⟩ », livraison 6, lot 2) ne passent pas par la synthèse, qui ne sait pas tenir un « m »
+# seul : ce sont de vrais enregistrements (voix/sons/, corpus SIWIS, licence CC BY 4.0), encodés comme les autres clips.
+#
 # Prérequis : pip install "sherpa-onnx==1.13.8" numpy soundfile espeakng-loader phonemizer-fork ; ffmpeg ;
 # modèles (VOIX_MODELES) depuis https://github.com/k2-fsa/sherpa-onnx/releases :
 #   tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2
 #   asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2   (contrôle, facultatif : VOIX_CONTROLE=0)
-import hashlib, json, os, re, subprocess, sys, time
+import hashlib, json, os, re, subprocess, sys, time, wave
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
@@ -181,8 +184,35 @@ def fix_text(s):
     for rx, rep in FIXES: s = rx.sub(rep, s)
     return _colon(SYL_LIST.sub(_slow, s))
 
+# ---------- Sons isolés des lettres ----------
+SONS = json.load(open(os.path.join(ROOT, "voix/sons/SOURCES.json"), encoding="utf-8"))["sons"]
+def son_de(clip):
+    """Le son d'un clip « ⟨m⟩ » (sinon None)."""
+    m = re.fullmatch(r"⟨(.+)⟩", clip["say"])
+    return m.group(1) if m else None
+
+def empreinte_son(g):
+    s = SONS[g]
+    return hashlib.sha1(b"son" + str(s.get("gain_db", 0)).encode() + open(os.path.join(ROOT, "voix/sons", s["fichier"]), "rb").read()).hexdigest()[:16]
+
+def make_son(g):
+    """Encode le son enregistré, au volume réglé pour la voix (gain_db), sans le recouper."""
+    h = empreinte_son(g)
+    meta_path, mp3 = f"{CACHE}/{h}.json", f"{CACHE}/{h}.mp3"
+    if os.path.exists(meta_path) and os.path.exists(mp3): return json.load(open(meta_path, encoding="utf-8"))
+    w = wave.open(os.path.join(ROOT, "voix/sons", SONS[g]["fichier"]))
+    assert w.getnchannels() == 1 and w.getsampwidth() == 2, g
+    sr = w.getframerate()
+    y = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768 * 10 ** (SONS[g].get("gain_db", 0) / 20)
+    assert np.max(np.abs(y)) < 0.95, f"{g} : trop fort"
+    encode(y, sr, mp3)
+    meta = {"h": h, "say": f"⟨{g}⟩", "per": 0.0, "heard": "", "ms": int(round(len(y) / sr * 1000)), "spelling": None}
+    json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
+    return meta
+
 def prepare(clip, chosen):
     """Texte dit par la voix, écritures à essayer et empreinte du clip dans le cache."""
+    if son_de(clip): return clip["say"], clip["say"], [], empreinte_son(son_de(clip))
     say = fix_text(clip["say"])
     tok = say.strip(" .,!?…:;")
     tries = ALT.get(tok.lower(), [tok]) if clip["words"] == 1 else []
@@ -197,6 +227,7 @@ REAL_WORDS = set("a i o u é la ma sa ta va pa ra si ni du tu vu nu lu pu le me 
 
 def make(clip, chosen):
     """Fabrique un clip (ou le reprend du cache). Renvoie les métadonnées."""
+    if son_de(clip): return make_son(son_de(clip))
     words = clip["words"]
     short = words <= 2
     say, tok, tries, h = prepare(clip, chosen)

@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres";
+  | "ecrire" | "chiffres" | "sons";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -98,7 +98,13 @@ export const SKILLS: SkillDef[] = [
   { id: "ART.TRACE", domain: "atelier", label: "Suivre un tracé au doigt", palier: 1, dRef: -0.2, activity: "dessin" },
   { id: "ART.ETAPES", domain: "atelier", label: "Dessiner un modèle étape par étape", palier: 2, dRef: 0.6, activity: "dessin" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },
-  // livraison 6, lot 1 : J'écris avec Kiki (capitales, prénom, une lettre en trois écritures, cursive)
+  // Livraison 6, lot 2 : les sons des lettres (« Les sons de Mona »)
+  { id: "LECT.SON.MONTRER", domain: "lecture", label: "Montrer la lettre d'un son entendu", palier: 1, dRef: -0.8, activity: "sons" },
+  { id: "LECT.SON.DIRE", domain: "lecture", label: "Retrouver le son d'une lettre", palier: 1, dRef: -0.4, activity: "sons" },
+  { id: "LECT.SON.TRACER", domain: "lecture", label: "Tracer une lettre en disant le son qu'elle fait", palier: 1, dRef: -0.5, activity: "sons" },
+  { id: "LECT.MOT.COMPOSER", domain: "lecture", label: "Composer un mot entendu, son après son", palier: 2, dRef: 0.9, activity: "sons" },
+  { id: "LECT.DIGRAMME", domain: "lecture", label: "Deux lettres pour un seul son : ou, ch, on, an, in, oi", palier: 2, dRef: 0.7, activity: "sons" },
+  // Livraison 6, lot 1 : « J'écris avec Mona » (capitales, prénom, une lettre en trois écritures, cursive)
   { id: "ECRIT.CAPITALES", domain: "lecture", label: "Tracer les capitales dans le bon sens", palier: 1, dRef: -0.2, activity: "ecrire" },
   { id: "ECRIT.CORRESPONDANCE", domain: "lecture", label: "Une lettre, trois écritures : capitale, script, cursive", palier: 2, dRef: 0.5, activity: "ecrire" },
   { id: "ECRIT.PRENOM", domain: "lecture", label: "Écrire son prénom en capitales", palier: 2, dRef: 0.6, activity: "ecrire" },

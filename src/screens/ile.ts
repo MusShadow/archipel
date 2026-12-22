@@ -57,6 +57,7 @@ export interface OptionsIle {
   conseil?: string; // lieu conseillé par Plume
   titre?: (id: string) => string | undefined; // nom d'un lieu (les écrans à part n'ont pas de module d'activité)
   disponible?: (id: string) => boolean; // un lieu fermé garde son étiquette, avec un cadenas
+  cache?: (id: string) => boolean; // un lieu hors du parcours de l'enfant : son dessin reste, sans étiquette, et ne s'ouvre pas
   onLieu?: (id: string, el: HTMLElement) => void;
   onRetour?: () => void;
   onEcoute?: () => void;
@@ -70,7 +71,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
   const dessus = h("div", { class: "ile-dessus" });
   const ancres: { el: HTMLElement; p: Point }[] = [];
   const ancrer = (el: HTMLElement, p: Point) => { const a = h("div", { class: "ile-ancre" }, el); dessus.appendChild(a); ancres.push({ el: a, p }); };
-  let pp: Point | null = null, plume: HTMLElement | null = null, bulleAncre: HTMLElement | null = null;
+  let pp: Point | null = null, ecartBulle: Point = { x: 132, y: -64 }, plume: HTMLElement | null = null, bulleAncre: HTMLElement | null = null;
   let vivant: DecorVivant | null = null;
   const toucher = (id: string, el: HTMLElement) => { if (o.onLieu) o.onLieu(id, el); else wobble(el); };
   if (d) {
@@ -91,13 +92,16 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
       if (!im) continue;
       // le lieu dessiné se touche aussi : c'est la plus grande cible de l'écran
       const lieu = poser(imgIllustration(im, "ile-lieu", ""), im.boite);
+      if (o.cache?.(id)) { lieu.style.pointerEvents = "none"; cadre.appendChild(lieu); continue; }
       lieu.dataset.lieu = id;
       lieu.addEventListener("click", () => toucher(id, lieu));
       cadre.appendChild(lieu);
     }
     cadre.append(...vivant.haut);
     const conseil = o.conseil ? d.lieux[o.conseil]?.boite : undefined;
-    pp = pointPlume(conseil, d.plume);
+    const perchoir = o.conseil ? d.perchoirs?.[o.conseil] : undefined; // un petit lieu : elle vole à côté, sans le cacher
+    pp = perchoir ? { x: perchoir[0], y: perchoir[1] } : pointPlume(conseil, d.plume);
+    if (perchoir) ecartBulle = { x: perchoir[2], y: perchoir[3] };
     plume = plumeAnime(PLUME_ECHELLE);
     plume.style.cssText = `position:absolute;left:${pp.x - PLUME_CADRE.ax * F}px;top:${pp.y - PLUME_CADRE.ay * F}px;width:${PLUME_CADRE.l * F}px;height:${PLUME_CADRE.h * F}px`;
     cadre.appendChild(plume);
@@ -107,10 +111,13 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
   }
   for (const l of q.lieux) {
     const id = l.ids[0];
+    if (o.cache?.(id)) continue;
     const titre = o.titre?.(id) ?? ACTIVITY_BY_ID[id]?.title ?? id;
     const ouvert = o.disponible ? o.disponible(id) : true;
-    const p = pastille({ titre, ile: ile.id, conseillee: id === o.conseil && ouvert, onclick: () => toucher(id, p) });
+    const court = ACTIVITY_BY_ID[id]?.court;
+    const p = pastille({ titre: court ?? titre, ile: ile.id, conseillee: id === o.conseil && ouvert, onclick: () => toucher(id, p) });
     p.dataset.act = id;
+    if (court) p.setAttribute("aria-label", titre);
     if (!ouvert) { p.classList.add("fermee"); p.setAttribute("aria-label", `${titre}, pas encore ouverte`); }
     ancrer(p, l.pastille);
   }
@@ -138,7 +145,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
       const ax = PLUME_CADRE.ax * F, w = PLUME_CADRE.l * F;
       const px = Math.min(Math.max(pp.x, x0 + ax), x1 - (w - ax));
       plume.style.left = `${px - ax}px`;
-      const e = versEcran({ x: px + 132, y: pp.y - 64 }, taille);
+      const e = versEcran({ x: px + ecartBulle.x, y: pp.y + ecartBulle.y }, taille);
       const demi = (bulleAncre.offsetWidth || 90) / 2 + 8;
       bulleAncre.style.left = `${Math.min(Math.max(e.x, demi), taille.l - demi)}px`;
       bulleAncre.style.top = `${e.y}px`;
@@ -162,7 +169,8 @@ export const ILE_CSS = `
 .ile-cadre img{display:block;user-select:none;-webkit-user-select:none;pointer-events:none}
 .ile-cadre img.ile-lieu{pointer-events:auto;cursor:pointer}
 .ile-dessus{position:absolute;inset:0;pointer-events:none}
-.ile-ancre{position:absolute;transform:translate(-50%,-50%);pointer-events:auto}
+.ile-ancre{position:absolute;transform:translate(-50%,-50%)}
+.ile-ancre>*{pointer-events:auto}
 .ile-haut{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:var(--esp-5) var(--esp-5) 0}
 .a-pastille.fermee{opacity:.72}
 .ile-ecran .a-pastille.saying{box-shadow:0 0 0 var(--esp-2) rgba(255,193,69,.75),var(--ombre-posee);transform:scale(1.06)}

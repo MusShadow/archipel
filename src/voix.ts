@@ -11,7 +11,29 @@ export const SENTINEL_NAME = "Zéphyrine";
 export type Punct = "" | "," | "." | "?";
 export interface Tok { w: string; p: Punct }
 
-const WORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
+// Livraison 6, lot 2 : le son d'une lettre, isolé, s'écrit « ⟨m⟩ » dans un texte (son("m")). C'est un mot à part : un vrai
+// enregistrement (voix/sons/, corpus SIWIS), que la lecture recolle aux phrases. L'enfant ne voit jamais cette écriture.
+export const son = (g: string) => `⟨${g.toLowerCase()}⟩`;
+const estSon = (w: string) => w.startsWith("⟨");
+const SON = /⟨[^⟩]+⟩/gu;
+const WORD = /⟨[^⟩]+⟩|[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
+/** Pour la voix de l'appareil (secours) : une syllabe qu'elle sait dire, à la place de chaque son. */
+const SON_SECOURS: Record<string, string> = { a: "a", i: "i", o: "o", u: "u", "é": "é", ou: "ou", on: "on", an: "an", in: "hein", oi: "oua", e: "e", c: "que", g: "gue", ch: "che" };
+export const sansSons = (text: string) => text.replace(SON, (m) => { const g = m.slice(1, -1); return SON_SECOURS[g] ?? `${g}e`; });
+/** Les morceaux d'une phrase autour de ses sons : « Oui, », « ⟨m⟩ », « comme dans moto ! » (à enregistrer à part). */
+export function parSons(sentence: string): string[] {
+  const out: string[] = [];
+  let i = 0;
+  for (const m of sentence.matchAll(/⟨[^⟩]+⟩/gu)) {
+    const avant = sentence.slice(i, m.index).replace(/^[\s,.:;!?…]+/u, "").trim();
+    if (avant) out.push(avant);
+    out.push(m[0]);
+    i = m.index! + m[0].length;
+  }
+  const reste = (i ? sentence.slice(i).replace(/^[\s,.:;!?…]+/u, "") : sentence).trim();
+  if (reste) out.push(reste);
+  return out;
+}
 
 // Mots en minuscules, apostrophes droites ; la ponctuation qui suit chaque mot est gardée à part.
 export function tokenize(text: string): Tok[] {
@@ -40,7 +62,7 @@ export function finalize(toks: Tok[]): Tok[] {
 }
 
 // Clé d'un clip : les mots, puis la ponctuation finale (une question et une affirmation ne se disent pas pareil).
-export const keyOf = (toks: Tok[]) => `${toks.map((t) => t.w).join(" ")}|${toks.length ? toks[toks.length - 1].p : "."}`;
+export const keyOf = (toks: Tok[]) => (toks.length === 1 && estSon(toks[0].w) ? `${toks[0].w}|.` : `${toks.map((t) => t.w).join(" ")}|${toks.length ? toks[toks.length - 1].p : "."}`);
 export const textKey = (text: string) => keyOf(finalize(tokenize(text)));
 
 // Le prénom de l'enfant n'est jamais enregistré : la voix naturelle dit la phrase sans lui
@@ -74,7 +96,10 @@ const FALLBACK: Record<Punct, [Punct, number][]> = {
   ".": [[".", 0], [",", 0.8], ["", 1.5]],
   "?": [["?", 0]],
 };
+// Un son n'a qu'un enregistrement, quelle que soit la ponctuation qui suit.
+const SON_SEUL: [Punct, number][] = [[".", 0]];
 export const GAP_MS: Record<Punct, number> = { "": 40, ",": 170, ".": 360, "?": 400 };
+const GAP_SON = 120;
 // Débuts de morceau qui se recollent à un seul mot : fins de liste (« rat, lapin | ou main ») et petites phrases
 // à lire (« papi | est sur la lune », « papi | est sous le lit », « papi | est dans la cabane »), qui se disent
 // naturellement en deux temps.
@@ -95,12 +120,13 @@ export function plan(toks: Tok[], lookup: Lookup, maxWords = 48): Seg[] | null {
       words = j === i ? toks[j].w : `${words} ${toks[j].w}`;
       const len = j - i + 1;
       // Jonction sans ponctuation : il faut deux morceaux d'au moins deux mots (ou une fin de liste « ou… », « et… »).
-      if (i > 0 && toks[i - 1].p === "") {
+      // Un son isolé se recolle partout : c'est un enregistrement à part.
+      if (i > 0 && toks[i - 1].p === "" && !estSon(toks[i].w) && !estSon(toks[i - 1].w)) {
         const listy = opens(toks, i);
         if (!listy && (len < 2 || lastLen[i] < 2)) continue;
       }
       let best: { key: string; extra: number } | null = null;
-      for (const [p, extra] of FALLBACK[toks[j].p]) {
+      for (const [p, extra] of len === 1 && estSon(toks[j].w) ? SON_SEUL : FALLBACK[toks[j].p]) {
         const key = lookup(words, p);
         if (key) { best = { key, extra }; break; }
       }
@@ -113,7 +139,9 @@ export function plan(toks: Tok[], lookup: Lookup, maxWords = 48): Seg[] | null {
   const segs: Seg[] = [];
   for (let j = n; j > 0; j = back[j].i) {
     const b = back[j];
-    segs.unshift({ key: b.key, from: b.i, to: j - 1, gapMs: j < n ? GAP_MS[toks[j - 1].p] : 0 });
+    // autour d'un son, une petite pause même sans ponctuation (« ⟨m⟩ ⟨o⟩ » : les sons d'un mot, l'un après l'autre)
+    const pause = j < n ? GAP_MS[toks[j - 1].p] : 0;
+    segs.unshift({ key: b.key, from: b.i, to: j - 1, gapMs: j < n && (estSon(toks[j - 1].w) || estSon(toks[j].w)) ? Math.max(pause, GAP_SON) : pause });
   }
   return segs;
 }

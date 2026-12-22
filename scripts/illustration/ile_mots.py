@@ -1,6 +1,7 @@
 """Île des Mots (livraison 3) : la cabane de lecture (Lis et trouve), l'établi des syllabes, la conque où chante Mona,
 le grand livre des histoires. Mona la baleine salue depuis la mer. Couleur de l'île : corail.
-Livraison 6 : le tableau noir de « J'écris avec Mona » (une capitale et des boucles attachées, à la craie)."""
+Livraison 6 : le tableau noir de « J'écris avec Mona » (une capitale et des boucles attachées, à la craie), et les trois
+tablettes de « Les sons de Mona » (S, O, N en lettres de sable, au bord de la crique). L'île a ses six lieux."""
 import math
 import numpy as np
 from moteur import *
@@ -11,13 +12,16 @@ import ile_commun as C
 
 CORAIL, CORAIL_F, CREME = "#FF7F50", "#E2603A", "#FFF4E2"
 DISPOSITION = {
-    "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"lis": "A", "syllabes": "B", "chants": "C", "ecrire": "D", "histoires": "E"},
-    "pastilles": {"lis": (318, 606), "syllabes": (842, 540), "chants": (560, 758), "ecrire": (572, 455), "histoires": (952, 736)},
+    "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (368, 676)},
+    "lieux": {"lis": "A", "syllabes": "B", "chants": "C", "ecrire": "D", "histoires": "E", "sons": "F"},
+    "pastilles": {"lis": (272, 547), "syllabes": (842, 540), "chants": (648, 758), "ecrire": (572, 455), "histoires": (952, 736), "sons": (392, 736)},
     "plume": (726, 330),
+    # où Plume vole quand elle conseille ce lieu, et où se pose sa bulle à côté d'elle (x, y, puis l'écart de la bulle) :
+    # les tablettes sont petites, elle reste à gauche et sa bulle au-dessus, pour ne pas les cacher
+    "perchoirs": {"sons": (262, 616, 140, -104)},
     "animes": ["mona"],
     # décor vivant (livraison 4) : l'hôte, et la surprise propre à l'île (Mona souffle un grand jet d'eau)
-    "vivant": {"hote": "mona", "surprise": {"type": "souffle", "point": [262, 702]}},
+    "vivant": {"hote": "mona", "surprise": {"type": "souffle", "point": [227, 702]}},
 }
 COTE = C.crique(C.contour(seed=21, amp=(22, 12), ondes=(2, 5)))
 
@@ -101,8 +105,9 @@ def chants(R):
     part(R, coquille, "#FFD3C2", Mat(puff=16, line_w=1.6, tex=0.8, spec=0.12),
          decal=[(m_clip(sillons, coquille), "#F2A58A", 0.6), (R.mask(ellipse(x, y - 70, 60, 44)), "#FFE6DB", 8.0)])
     part(R, R.mask(ellipse(x, y - 18, 26, 12)), "#F7B79F", Mat(puff=4, line_w=1.1), shadow=False)
-    # notes de musique qui sortent de la conque (sur les côtés : l'étiquette du tableau noir est juste au-dessus)
-    for (nx, ny, s, c) in ((x - 126, y - 76, 1.0, CORAIL), (x + 2, y - 84, 1.2, "#3D8BEA"), (x + 128, y - 66, 1.0, "#E85D9A")):
+    # notes de musique qui sortent de la conque (sur les côtés : l'étiquette du tableau noir est juste au-dessus ; celle de
+    # gauche, plus haut que l'image des tablettes « S O N », qui prendrait le doigt à sa place)
+    for (nx, ny, s, c) in ((x - 108, y - 138, 1.0, CORAIL), (x + 2, y - 84, 1.2, "#3D8BEA"), (x + 128, y - 66, 1.0, "#E85D9A")):
         C.note(R, nx, ny, s, c)
 
 def tableau(R):
@@ -144,6 +149,35 @@ def tableau(R):
     part(R, R.mask(catmull(branches, n=6)), CORAIL, Mat(puff=5, line_w=1.1, tex=0.9),
          decal=[(R.mask(circle(ex + math.cos(-math.pi / 2 + k * 2 * math.pi / 5) * 9, ey + math.sin(-math.pi / 2 + k * 2 * math.pi / 5) * 8, 1.7)), CREME, 0.4) for k in range(5)])
 
+def sons(R):
+    """Les sons de Mona : trois tablettes de bois aux lettres de sable (S, O, N : « son »), sur leur petit présentoir, et
+    un coquillage d'où sort un son. Consonnes roses, voyelle bleue, comme les lettres rugueuses de Montessori."""
+    x, y = DISPOSITION["emplacements"]["F"]
+    bois, bois_f = "#C98B55", "#8E5F37"
+    D.ground_shadow(R, x + 2, y + 2, 60, 8, 0.26, dx=3, blur=4)  # courte à droite : l'image ne passe pas sur la conque
+    # le présentoir : deux pieds, le fond et la tablette où reposent les lettres
+    for px in (x - 46, x + 46):
+        part(R, R.mask(rrect(px - 4, y - 34, 8, 34, 2)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+        part(R, R.mask(rrect(px - 11, y - 5, 22, 7, 3)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+    part(R, R.mask(rrect(x - 62, y - 76, 124, 44, 6)), bois, Mat(puff=3, profile="pillow", line_w=1.2, tex=1.0))
+    for k, (lettre, c, dy) in enumerate((("S", "#F08FA8", 0), ("O", "#5AA2EE", -5), ("N", "#F08FA8", 0))):
+        cx, haut = x - 39 + k * 39, y - 88 + dy
+        part(R, R.mask(rrect(cx - 17, haut, 34, 50 - dy, 5)), c, Mat(puff=3, profile="pillow", line_w=1.2, tex=0.8))
+        # la lettre, en sable : un trait clair, épais, avec quelques grains plus foncés
+        m = D.text_mask(R, lettre, cx, haut + 25, 31)
+        flat(R, m, "#FFF1CE")
+        rng = np.random.default_rng(40 + k)
+        grains = m_union(*[R.mask(circle(cx + rng.uniform(-13, 13), haut + 25 + rng.uniform(-14, 14), 0.8)) for _ in range(26)])
+        flat(R, m_clip(grains, m), "#D9B26A")
+    part(R, R.mask(rrect(x - 66, y - 40, 132, 10, 4)), bois_f, Mat(puff=2.5, profile="pillow", line_w=1.1, tex=1.0))
+    # le coquillage, au pied, et le son qui en sort (deux arcs)
+    ex, ey = x - 8, y - 4
+    coque = R.mask(catmull([(ex - 17, ey + 3), (ex - 15, ey - 11), (ex - 2, ey - 19), (ex + 12, ey - 13), (ex + 15, ey), (ex + 2, ey + 7)], n=8))
+    part(R, coque, "#FFD3C2", Mat(puff=6, line_w=1.2, tex=0.8), decal=[(R.mask(ellipse(ex + 9, ey - 3, 5, 7)), "#E98C74", 0.8)])
+    flat(R, m_clip(R.line_mask([(ex - 14, ey - 4), (ex - 4, ey - 13), (ex + 6, ey - 13)], 1.4), coque), "#E9A38E")
+    for r in (10, 17):
+        flat(R, R.line_mask([(ex + 14 + math.cos(math.radians(a)) * r, ey - 5 + math.sin(math.radians(a)) * r) for a in range(-42, 43, 12)], 2.4), CORAIL_F)
+
 def histoires(R):
     """Mes histoires : le grand livre ouvert sur son pupitre, sous un arbre, et un coussin pour écouter."""
     x, y = 962, 680
@@ -171,7 +205,7 @@ def histoires(R):
 def anime(R, nom):
     if nom == "mona":
         # Mona nage dans sa crique, au pied de la cabane de lecture
-        x, y = 250, 728
+        x, y = 215, 728
         R.paint(R.mask(ellipse(x + 4, y + 40, 74, 13)), "#BDEDE6", Mat(puff=4, profile="pillow", line=False, tex=0.4))
         HT.mona(R, x, y, 0.46, expr="content", salut=True)
         for k in range(3):
@@ -181,6 +215,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"lis": lis, "syllabes": syllabes, "chants": chants, "ecrire": tableau, "histoires": histoires}[activite](R)
+    {"lis": lis, "syllabes": syllabes, "chants": chants, "ecrire": tableau, "histoires": histoires, "sons": sons}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

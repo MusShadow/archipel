@@ -118,7 +118,7 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, puis le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -133,7 +133,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Île | Hôte | Lieux |
 | --- | --- | --- |
 | Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4), Les chiffres de Basile (6) |
-| Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), J'écris avec Mona (6), Mes histoires (histoires sur mesure) |
+| Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), J'écris avec Mona (6), Les sons de Mona (6), Mes histoires (histoires sur mesure) ; l'île est pleine (six lieux) |
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
@@ -148,10 +148,21 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Chiffres : 81 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 523 clips en 9 fichiers (55,5 Mo) ;
-1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
+Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : sept activités sans rien
+à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Au 22 décembre (livraison 6, lot 1, 2e partie, puis D36) : 429 tests unitaires (40 fichiers), types vérifiés. Les 24 parcours
+Chiffres : 86 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 766 clips en 9 fichiers (56,9 Mo) ;
+1 063 images embarquées (13,4 Mo) ; `dist/index.html` d'environ 1,1 Mo.
+
+Au 22 décembre (livraison 6, lot 2) : 495 tests unitaires (43 fichiers), types vérifiés. Les 25 parcours passés l'un
+après l'autre : seize avant la dernière correction de `src/host.ts` (« Revenir à la carte ? »), neuf après, dont tous
+ceux qui passent par cette question. `vivant` y a trouvé l'image des tablettes « S O N » qui prenait le doigt sur un bout
+de la conque, puis les coins de la bulle de Plume qui ne laissaient pas passer le doigt (corrigés). Sur la version
+finale : `vivant`, `livraison2`, `sons`, `smoke`, `parent` et l'accessibilité (92 écrans, aucun défaut). Performances : 60
+images par seconde partout, l'éruption du volcan comprise. Couverture de la voix 100 % (22 077 phrases sur 22 077,
+graine 42).
+
+Le même jour, avant le lot 2 (livraison 6, lot 1, 2e partie, puis D36) : 429 tests unitaires (40 fichiers), types vérifiés. Les 24 parcours
 passés l'un après l'autre sur une version d'avant la relecture (21 du premier coup ; `vivant`, `vitrine` et `ecrire`
 corrigés puis repassés). Sur la version finale : `ecrire` (56 vérifications), `essai_trace`, `voix`, `vitrine`, `smoke`,
 `livraison2`, `livraison3`, `retours`, `jeux`, `intrus`, `parent` ; l'accessibilité (90 écrans, les deux nouvelles
@@ -175,7 +186,8 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
-La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre), sections 7 et 9.
+La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre),
+sections 7 et 9 ; les lots 1 et 2 sont faits.
 
 ### 2.4 Historique des livraisons
 
@@ -202,7 +214,8 @@ La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisi
 | 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé, la cursive | `f1fb18c`, `807a834`, `2b9754d` |
 | 22 déc. | Livraison 6, lot 1 (2e partie) | « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres) : six niveaux chacun, leurs lieux dessinés, huit compétences, la voix | `d2cf86a` |
 | 22 déc. | Correction et feuille de route | Plume disait « il » pour Kiki (elle) dans l'aide 2 du tracé ; le miroir refait inscrit au lot 5 (D37) ; la place des lettres à trancher (D36) | `3dd4c85` |
-| 22 déc. | Les lettres sur l'île des Mots | « J'écris avec Kiki » (Atelier) devient « J'écris avec Mona » (Mots) : son tableau noir, l'hôte, sept clips (D36) | commit suivant |
+| 22 déc. | Les lettres sur l'île des Mots | « J'écris avec Kiki » (Atelier) devient « J'écris avec Mona » (Mots) : son tableau noir, l'hôte, sept clips (D36) | `0f027c5` |
+| 22 déc. | Livraison 6, lot 2 | « Les sons de Mona » en vraie voix, le suivi son par son que le parent confirme, « Premiers pas » pour un enfant plus jeune, le studio voix par enfant | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -250,6 +263,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/cursive.ts` | les 26 minuscules cursives et le é, l'assemblage d'un mot, la pose sur la planche (sans DOM, testé) |
 | `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration, écriture libre) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/activities/trace_commun.ts`, `ecrire.ts`, `chiffres.ts` | le tracé dans une activité (démonstration, retours, essais, aides) ; « J'écris avec Mona » ; « Les chiffres de Basile » |
+| `src/sons.ts`, `src/activities/sons.ts`, `voix/sons/` | les sons des lettres : mots repères, mots à composer, suivi son par son (sans DOM, testé) ; « Les sons de Mona » ; les enregistrements |
+| `src/parcours.ts` | « Explorateur » et « Premiers pas » : activités ouvertes, niveaux, nombre de réponses, durée (sans DOM, testé) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
 | `scripts/illustration/` | atelier d'illustration (Python) |
@@ -258,7 +273,7 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, exercices de l'écriture et des chiffres imposés (`ecrire`, `chiffres`), scènes et fêtes activées,
+du volcan imposés, exercices de l'écriture, des chiffres et des sons imposés (`ecrire`, `chiffres`, `sons`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
@@ -274,7 +289,8 @@ Ils font partie du contrat : ne pas les retirer.
 
 ### 3.4 Données sur l'appareil
 
-Clés (`src/identite.ts`) : `archipel2.donnees` (tout le modèle), `archipel2.voix` (enregistrements du studio voix),
+Clés (`src/identite.ts`) : `archipel2.donnees` (tout le modèle), `archipel2.voix` (enregistrements du studio voix,
+communs), `archipel2.voix.‹profil›` (ceux d'un seul enfant, qui passent avant ; effacés avec son profil),
 `archipel2.cleapi` (clé API du parent), `archipel2.dessins.‹profil›` (dessins), `archipel2.copie` (date de la dernière
 sauvegarde copiée). `archipel.v1` : lecture seule.
 
@@ -283,7 +299,9 @@ Modèle (`src/services.ts`) : `AppData { version: 1, pin, settings, profiles, ac
 couleurs des poubelles du grand tri. Profil : prénom, âge en mois, couleur, sons connus (`knownK`), compétences,
 escaliers, statistiques des drapeaux, journal des réponses, gommettes, séances, objectifs, fin du repos, grand départ
 fait, compagnon (`avatar`), histoires, drapeau de son île, exercices et objets déjà vus (`vus`), îles présentées le jour
-même, « Répondre après la question » (`attendreConsigne`).
+même, « Répondre après la question » (`attendreConsigne`), le suivi des sons (`sons` : pour chacun, quand il a été
+présenté, montré, retrouvé, ses jours réussis), le parcours (`parcours: "premiers"`, absent pour « Explorateur ») et sa
+propre durée de séance (`minutes`) ; les trois derniers sont facultatifs.
 `normalize()` répare une sauvegarde abîmée (garde ce qui a la bonne forme) ; `tests/validation-finale.test.ts` le vérifie.
 
 Sauvegarde (espace parent › Données) : le texte JSON de `archipel2.donnees`, à copier (dans Notes, par exemple) et à
@@ -343,16 +361,16 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D20 | v1 après la livraison 5 : reste en ligne, figée ; sur l'iPad, reprendre les progrès dans Archipel 2, garder une copie de la sauvegarde, ressaisir la clé des histoires, réenregistrer le studio voix, puis retirer l'icône de la v1 après quelques semaines | — | — | rien à coder | **proposée** |
 | D21 | Lot G : dans la question de l'intrus du volcan, la zone de l'intrus (son dessin et la marge d'un doigt) passe avant les parties qu'elle recouvre ; ce qui reste à toucher du cratère sous la glace et le chocolat fait 13 à 16 points (24 à 27 avant), exception à la règle des 78 points | une marge plus petite du côté des parties ; une glace et un chocolat plus grands ou ailleurs | ces parties sont de mauvaises réponses ; la glace, au bord du cratère, doit répondre à un doigt d'enfant un peu à côté | README, « Retours de l'essai, lot G » ; au clavier, chaque partie reste un bouton | active (exception voulue, décidée par le propriétaire le 18 déc. 2026) |
 | D22 | Livraison 6 : une île du Ciel (nouvel hôte, carte redessinée, huit îles) pour l'espace et le temps ; les métiers sur l'île des Découvertes ; les autres activités nouvelles sur des places libres | tout sur des places libres ; l'espace au Port ; un deuxième quartier des Découvertes | choix du propriétaire, plan de la livraison 6 (19 déc. 2026) | la carte et l'hôte au lot 3 | active |
-| D23 | Sons des lettres en vraie voix : la comédienne du corpus SIWIS (licence CC BY 4.0), sons découpés dans de vrais mots puis tenus ; les 26 sons validés à l'écoute ; p, t, d, b, c, g avec un petit e | sons fabriqués par synthèse (refusés à l'écoute : « pas du tout au niveau des attentes ») ; la voix du parent ; une voix payante | le propriétaire a validé l'essai à l'écoute [constaté] | crédit dans le README (Licences) au lot 2 | active |
-| D24 | Sons connus : l'appli propose d'avancer d'un son, le parent confirme ; il décidera après l'essai si elle avance seule | avance automatique dès le début | choix du propriétaire | lot 2 | active |
-| D25 | Alphabet : les 26 sons actuels ; eu, è, au, gn plus tard, à la fin de l'ordre | les ajouter tout de suite | choix du propriétaire | — | active |
+| D23 | Sons des lettres en vraie voix : la comédienne du corpus SIWIS (licence CC BY 4.0), sons découpés dans de vrais mots puis tenus ; les 26 sons validés à l'écoute ; p, t, d, b, c, g avec un petit e | sons fabriqués par synthèse (refusés à l'écoute : « pas du tout au niveau des attentes ») ; la voix du parent ; une voix payante | le propriétaire a validé l'essai à l'écoute [constaté] | fait au lot 2 (`voix/sons/`, `son()` de `src/voix.ts`) ; crédit dans le README (Licences) et dans l'espace parent | active |
+| D24 | Sons connus : l'appli propose d'avancer d'un son, le parent confirme ; il décidera après l'essai si elle avance seule | avance automatique dès le début | choix du propriétaire | fait au lot 2 (`src/sons.ts`) ; la règle « semble acquis » (section 5) est une proposition, à juger sur un vrai enfant [hypothèse] | active |
+| D25 | Alphabet : les 26 sons actuels ; eu, è, au, gn plus tard, à la fin de l'ordre | les ajouter tout de suite | choix du propriétaire | le z est enregistré, pas encore enseigné | active |
 | D26 | Écriture : les capitales, puis la cursive, toutes deux au lot 1 (« J'écris avec Mona », Kiki à l'origine : capitales aux niveaux 1 à 4, cursive aux niveaux 5 et 6) ; le sens des traits est montré pour les capitales et les chiffres (un trait à l'envers passe, Kiki remontre le geste), compté pour la cursive | compter le sens partout ; la cursive au lot 7 | choix du propriétaire ; la cursive avancée au lot 1 le 19 déc. (« Lot 1 ») | `src/traces.ts` mesure le sens de chaque trait | active |
 | D27 | Chiffres : le 1 avec son petit trait de départ, le 7 sans barre ; le zéro au niveau 5 | le 7 barré | choix du propriétaire | modèles de `src/traces.ts` | active |
 | D28 | Horloge : heures pile, demi-heures, puis quarts d'heure à un niveau plus haut ; but : lire l'heure numérique hh:mm | s'arrêter aux heures pile | choix du propriétaire | lot 4 | active |
 | D29 | Planètes : Pluton est une planète naine, dite au niveau 5 | la taire | choix du propriétaire | lot 3 | active |
 | D30 | Corps : « dedans » au palier 3, sans maladies, organes intimes ni nombre d'os, avec plus de détail sur la digestion (estomac, foie, intestins, rectum) | — | choix du propriétaire | lot 3 ; faits vérifiés dans des sources sûres | active |
 | D31 | Métiers : autant de femmes que d'hommes ; les numéros d'urgence 15, 17, 18 et 112 au niveau 6 | — | choix du propriétaire | lot 7 | active |
-| D32 | Un enfant plus jeune (3-4 ans) : « Premiers pas », séance de 8 minutes, ses propres enregistrements du studio voix en plus des communs | — | choix du propriétaire | lot 2 | active |
+| D32 | Un enfant plus jeune (3-4 ans) : « Premiers pas », séance de 8 minutes, ses propres enregistrements du studio voix en plus des communs | — | choix du propriétaire | fait au lot 2 (`src/parcours.ts`) | active |
 | D33 | Orchestre : 30 instruments ou plus, par niveaux, si chacun existe en enregistrement libre (à vérifier au lot 5) | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants [constaté] | lot 5 | active |
 | D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
 | D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
@@ -376,9 +394,27 @@ Moteur pédagogique (`src/core.ts`, testé par `tests/core.test.ts`) :
 - Missions (`suggestMissions`) : révisions dues, compétences à la frontière (probabilité entre 0,3 et 0,85), équilibre
   des domaines, objectifs du parent, un peu de hasard ; la carte en propose au plus deux, sur deux îles différentes.
 
+Sons des lettres (`src/sons.ts`, lot 2 de la livraison 6) :
+
+- Trois sons à apprendre à la fois, dans l'ordre de `content.ts`. Une leçon (jamais notée) présente chacun une seule fois ;
+  un son jamais présenté n'apparaît dans aucun exercice.
+- « Semble acquis » : deux jours réussis. Un jour est réussi quand le son est montré (« Montre-moi… » ou la chasse) et
+  retrouvé (« Qu'est-ce que c'est ? »), sans aide, sans une erreur sur ce son ce jour-là. Une erreur efface le dernier
+  jour réussi ; une aide sans erreur ne compte ni pour ni contre.
+- Un son qui semble acquis laisse la place au suivant dans l'activité. Il n'entre dans les sons connus (`knownK`), qui
+  décident des mots de « Lis et trouve » et des histoires, que si le parent répond « Ajouter » ; un son à la fois.
+- On fait entendre le son, jamais le nom de la lettre ; le son montré à l'écran est toujours une lettre, jamais « ⟨m⟩ ».
+
+Parcours (`src/parcours.ts`) :
+
+- « Explorateur » par défaut ; « Premiers pas » proposé à la création avant 4 ans, jamais imposé. En changer n'efface
+  rien : un niveau plus haut gagné dans l'autre parcours est gardé.
+- « Premiers pas » : les activités et leurs niveaux maximum sont dans `PREMIERS_PAS` ; deux réponses, puis trois au plus
+  après six réponses ; séance de 8 minutes ; « Répondre après la question » activé.
+
 Séance :
 
-- 12 minutes par défaut (réglable) ; le soleil glisse sur son arc ; à la fin, coucher de soleil et défi hors écran.
+- 12 minutes par défaut (réglable, et par enfant dans Profils › Modifier) ; le soleil glisse sur son arc ; à la fin, coucher de soleil et défi hors écran.
 - Après une séance complète, l'enfant se repose une heure ; le code parent permet d'en relancer une.
 - Pas deux fois le même exercice dans une séance, et les exercices et objets déjà vus reviennent le moins souvent
   possible d'une séance à l'autre (gardés dans le profil).
@@ -518,6 +554,40 @@ Puis la livraison 6, lot 1, 2e partie (22 décembre ; détail dans le README, «
   (l'étiquette du tableau passe au-dessus d'elle). L'emplacement D de l'Atelier a repris son arbre. Voix : sept clips
   nouveaux, 59 clips passés du fichier « atelier » au fichier « mots ».
 
+Puis la livraison 6, lot 2 (22 décembre ; détail dans le README, « Lot 2 ») :
+- `src/voix.ts` : l'écriture « ⟨m⟩ » d'un son isolé (`son`, `parSons`, `sansSons`) et sa lecture recollée ;
+  `scripts/voix/clips.ts` et `generer.py` : phrases coupées autour des sons, enregistrements de `voix/sons/` pris tels
+  quels ; `voix/prononciation.json` : « os » se dit « osse ».
+- `src/sons.ts`, `src/activities/sons.ts` (nouveaux) : « Les sons de Mona », six niveaux, la leçon, le suivi son par son.
+  `src/core.ts` : cinq compétences (LECT.SON.*, LECT.MOT.COMPOSER, LECT.DIGRAMME) ; `src/content.ts` : leurs défis.
+- `src/parcours.ts` (nouveau) : « Premiers pas ». Il touche `src/host.ts` (niveau maximum, un niveau plus haut gardé,
+  exercices par partie), `src/screens/child.ts` (activités ouvertes, missions, défis), `ile.ts` (un lieu hors du parcours
+  reste un décor), `depart.ts`, `draw.ts`, `carnet.ts`, `histoires.ts` et l'espace parent.
+- `src/host.ts`, pour toutes les activités : `Item.pause` (un silence pour répondre tout haut, puis les réponses parlent ;
+  avec « Répondre après la question », elles s'éveillent une fois dites ; redites après une erreur ou une aide),
+  `[data-ecouter]` (le bouton d'écoute de l'activité remplace le petit haut-parleur), `[data-adulte]` (un bouton de
+  l'adulte, qui répond même pendant la question), `onResult(…, aides)`, `court` (un nom court sur l'île).
+- `src/services.ts` : le studio voix par enfant (`voice.enfant`, `voice.oublier`) ; les champs `sons`, `parcours` et
+  `minutes` du profil, relus par `normalize()`.
+- Atelier d'illustration : le lieu « S O N » (`ile_mots.py`, emplacement F, le dernier de l'île), les trois coquillages
+  (`jeux_mots.py`), sept images de l'imagier. `perchoirs` (disposition d'une île) : pour un petit lieu, où se pose Plume
+  quand elle le conseille, et où va sa bulle, pour ne pas le cacher.
+- Voix : 243 clips nouveaux, dont les 26 sons ; contrôlés par la reconnaissance vocale (sauf les sons) et les
+  consonnes finales ; aucun clip douteux.
+- Choix de ce lot, à valider [proposition] : la chasse aux lettres, un exercice ajouté au plan ; « jambe » comme mot
+  repère du J (la voix dit « jeu » pour « jus ») ; la règle « semble acquis » (section 5) ; l'appui long de l'adulte.
+- La relecture indépendante a trouvé, entre autres : un I et un l pareils à l'écran dans la chasse ; une lettre jamais
+  présentée qui arrivait au milieu d'une partie ; toucher l'écran pendant le silence rendait les coquillages muets ; un
+  enfant qui touche au hasard « acquérait » trop de sons ; toujours la même mission dans « Premiers pas » ; « Elle »
+  pour le Port ; les coquillages à réécouter trop petits. Tout est corrigé et testé. Deuxième
+  passage : bon pour l'envoi, 37 comparaisons sans différence pour les autres activités ; « Tu veux revenir à la
+  carte ? » était coupé par la lecture des réponses (corrigé pour toutes les activités). Des casses volontaires du code
+  sont presque toutes vues par les tests unitaires ; quatre le sont seulement par le parcours `sons` (enregistrements
+  d'un enfant supprimé, lieux hors du parcours, double appui sur « Ajouter », taille des haut-parleurs). En reprenant le lot, un fichier de tests de la v1 (`tests/sons.test.ts`, les rimes)
+  que le nouveau avait remplacé par erreur a été remis en place.
+- Reste, mineur : un enregistrement du studio fait pour un enfant n'est pas dans la sauvegarde (comme les communs), et
+  reste sur l'iPad si on restaure la sauvegarde d'une autre famille.
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -556,6 +626,9 @@ Dette connue (rien de bloquant) :
   autres questions de la coupe (« Touche le cratère », l'étape 2 de « Octave se trompe », toucher l'endroit pour un
   outil) répondent toujours au clic seul : si la cause était un clic absent, elles auraient le même défaut ; les
   essais des lots D à F n'en ont rien dit [constaté].
+- Lot 2 : le volume et la netteté des sons des lettres sur les haut-parleurs de l'iPad (réglés dans les fichiers, écoutés
+  par le propriétaire sur une page d'essai, pas encore dans l'appli) ; les 2,6 secondes laissées pour répondre tout haut
+  avant que les coquillages parlent ; l'appui long de l'adulte sur « Dit tout seul ».
 - [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
   Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
   (`v2` et `main`) le présentent comme acquis.
@@ -638,8 +711,8 @@ Dette connue (rien de bloquant) :
 
 1. **Le tracé** (fait le 22 décembre) : la brique « doigt », la correction du tracé, la page d'essai, la cursive,
    « J'écris avec Mona » et « Les chiffres de Basile ». Reste : régler les seuils sur l'essai avec l'enfant (8.7).
-2. **Les sons** : les sons de Mona en vraie voix (D23), les sons suivis (D24), « Premiers pas » pour un enfant plus
-   jeune (D32).
+2. **Les sons** (fait le 22 décembre) : les sons de Mona en vraie voix (D23), les sons suivis (D24), « Premiers pas » pour
+   un enfant plus jeune (D32). Reste : voir avec un vrai enfant si la règle « semble acquis » avance au bon rythme.
 3. **Le corps et l'espace** : « Mon corps » ; l'île du Ciel (carte à huit îles, nouvel hôte) et le voyage dans l'espace.
 4. **Le temps**, dans l'île du Ciel : l'horloge (D28), les jours, les mois, les saisons.
 5. **L'Atelier de Kiki** : le miroir refait (D37, ci-dessous), puis l'orchestre (D33). 6. **Raisonner** : casse-têtes de
@@ -722,11 +795,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 429 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
+| `bun test` | 495 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons) | environ 2 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 24 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
-| `bash scripts/e2e.sh accessibilite` | 90 écrans, axe-core, cibles au doigt | environ 6 min |
+| `bash scripts/e2e.sh` | les 25 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 55 min (dont `vivant` 11 min, `intrus` 7 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 92 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -764,6 +837,10 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - Oublier `bun run build` avant de committer : la CI échoue (`dist/` pas à jour), rien n'est publié.
 - Lancer les parcours sans avoir construit : ils testent l'ancien `dist/`.
 - La voix naturelle ne marche pas en `file://` : les parcours de la voix passent par un serveur local.
+- Écrire le nom d'une lettre dans une phrase de Plume : la voix le dirait. Un son s'écrit `son("m")` (`src/voix.ts`), et le
+  morceau de phrase qui l'attend finit par « … » (`docs/reprise-voix.md`, « Les sons des lettres »).
+- Créer un fichier de tests au nom déjà pris : `tests/sons.test.ts` vérifie les rimes (v1), `tests/sons_mona.test.ts` les
+  sons des lettres.
 - Changer une phrase sans refaire la voix : test en échec, et sur l'iPad la phrase passe par la voix de l'appareil.
 - Écrire une clé `archipel.…` ou un cache `archipel-…` : c'est le stockage de la v1.
 - Mettre un vrai prénom, une vraie sauvegarde ou une clé dans un test ou une capture : le dépôt est public.
@@ -879,7 +956,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Île, hôte | une des sept îles et le personnage qui y accueille (Plume, Basile, Mona, Rico, Octave, Kiki, Pico) |
 | Lieu, emplacement, quartier | sur une île : le dessin d'une activité, l'une des six places du décor, un groupe de six lieux au-delà |
 | Activité, niveau | un jeu (`ActivityModule`) et son palier dans l'escalier de difficulté |
-| Compétence, domaine, maîtrise | ce qu'on apprend (73), ses sept familles, son état (nouveau → consolidée) |
+| Compétence, domaine, maîtrise | ce qu'on apprend (86), ses sept familles, son état (nouveau → consolidée) |
 | Mission | île entourée sur la carte, proposée par le moteur |
 | Séance, soleil, repos | une session de jeu, sa durée qui s'affiche, l'heure de pause après une séance complète |
 | Indice, oreille, points | l'aide graduée, le bouton qui redit la consigne, les ronds de progression d'une partie |
@@ -897,6 +974,10 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Histoires sur mesure | histoires écrites par l'API Claude avec la clé du parent |
 | Atelier d'illustration, imagier, vitrine | la fabrique des images, les images des mots, la page cachée du système de design |
 | Livraison, lot | une étape de la refonte (0 à 5) ou la livraison 6 (nouveaux contenus) ; un paquet de retours d'essai (A à G) ou une partie d'une livraison (lots 1 à 7 de la livraison 6) |
+| Son connu, acquis | connu : le parent l'a confirmé (`knownK`) ; « semble acquis » : l'enfant l'a montré et retrouvé deux jours |
+| Mot repère | le mot et l'image toujours associés à un son (moto pour le son de M) |
+| Coquillages | les réponses de « Qu'est-ce que c'est ? » : elles disent un son, elles ne montrent pas de lettre |
+| Explorateur, Premiers pas | les deux parcours d'un profil ; le second est pour un enfant plus jeune (3-4 ans) |
 | Tracé, planche, brique « doigt » | l'écriture au doigt sur un modèle ; la surface où l'on trace ; le code commun qui suit un seul doigt |
 | Relecture indépendante | relecture d'un changement par un agent neuf, qui n'a pas vu le travail |
 | Cohabitation | v1 et v2 sur le même site, chacune avec son stockage |
@@ -908,7 +989,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 1 de la livraison 6 au-dessus de `25087eb`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 2 de la livraison 6 au-dessus de `0f027c5`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et

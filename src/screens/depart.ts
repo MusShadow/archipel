@@ -3,15 +3,21 @@
 import { ACTIVITY_BY_ID, departStickerSVG } from "../activities";
 import { app } from "../app";
 import { activityScreen } from "../host";
+import { premiersPas } from "../parcours";
 import { sfx, speech, type Profile } from "../services";
 import { h, icon, medallion, plumeSVG } from "../ui";
 
 interface Stage { mod: string; host: string; intro: string }
-const stagesFor = (p: Profile): Stage[] => [
+// Le « petit départ » (Premiers pas, D32) : voir combien, écouter les mots, les formes ; pas de drapeaux.
+export const stagesFor = (p: Profile): Stage[] => (premiersPas(p) ? [
+  { mod: "marche", host: "basile", intro: "Basile a besoin d'aide à son marché." },
+  { mod: "chants", host: "mona", intro: "Mona veut jouer avec les mots." },
+  { mod: "formes", host: "rico", intro: "Rico a mélangé toutes ses formes." },
+] : [
   { mod: "marche", host: "basile", intro: "Basile a besoin d'aide à son marché." },
   { mod: p.knownK >= 11 ? "syllabes" : "chants", host: "mona", intro: "Mona veut jouer avec les mots." },
   { mod: "drapeau", host: "plume", intro: "On prépare le voyage avec les drapeaux du monde." },
-];
+]);
 
 export function grandDepart(p: Profile, done: () => void, calm: (back: () => void) => void) {
   const stages = stagesFor(p);

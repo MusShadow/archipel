@@ -1,5 +1,6 @@
 // Île des Énigmes — « Les formes de Rico » : formes planes (2D) puis solides (3D).
 // Nommer, compter les côtés, retrouver un solide dans les objets, deviner la trace laissée par un solide.
+import { nombreDeChoix } from "../parcours";
 import type { Rng } from "../core";
 import type { ActivityModule, Item } from "../host";
 import { emoji } from "../lexique";
@@ -22,17 +23,17 @@ function fresh<T extends string>(pool: readonly T[], r: Rng): T {
   return v;
 }
 
-function nom2d(level: number, r: Rng): FormItem {
+function nom2d(level: number, r: Rng, nc = 3): FormItem {
   const pool = level <= 1 ? SHAPES_BASIC : SHAPES_ALL;
   const target = fresh(pool, r);
   // Pièges utiles : carré / rectangle / losange, cercle / ovale.
   const near: Partial<Record<Shape2D, Shape2D[]>> = { carre: ["rectangle", "losange"], rectangle: ["carre"], cercle: ["ovale"], ovale: ["cercle"], losange: ["carre"], pentagone: ["hexagone"], hexagone: ["pentagone"] };
   const others = r.shuffle(pool.filter((s) => s !== target));
   const tricky = level >= 2 ? (near[target] ?? []).filter((s) => pool.includes(s)) : [];
-  const dis = Array.from(new Set([...tricky, ...others])).slice(0, 2);
+  const dis = Array.from(new Set([...tricky, ...others])).slice(0, nc - 1);
   const choices = r.shuffle([target, ...dis]);
   const opts = Object.fromEntries(choices.map((c) => [c, { id: c, html: showShape(c, r) }]));
-  return { kind: "nom2d", target, choices, opts, shape: target, skill: "GEO.FORMES2D.NOM", difficulty: level <= 1 ? -0.5 : 0, form: "image", guess: 1 / 3, level, prompt: `Montre-moi ${SHAPE_NAME[target]}.` };
+  return { kind: "nom2d", target, choices, opts, shape: target, skill: "GEO.FORMES2D.NOM", difficulty: level <= 1 ? -0.5 : 0, form: "image", guess: 1 / nc, level, prompt: `Montre-moi ${SHAPE_NAME[target]}.` };
 }
 function cotes(level: number, r: Rng): FormItem {
   const shape = fresh(["triangle", "carre", "rectangle", "losange", "pentagone", "hexagone"] as Shape2D[], r);
@@ -79,7 +80,7 @@ export const formes: ActivityModule<FormItem> = {
 
   generate(level, ctx) {
     const r = ctx.rng;
-    if (level <= 1) return nom2d(1, r);
+    if (level <= 1) return nom2d(1, r, nombreDeChoix(ctx.profile, "GEO.FORMES2D.NOM", 3));
     if (level === 2) return r.next() < 0.55 ? nom2d(2, r) : cotes(2, r);
     if (level === 3) return r.next() < 0.7 ? nom3d(3, r) : nom2d(3, r);
     if (level === 4) return r.next() < 0.55 ? objet(4, r) : nom3d(4, r);

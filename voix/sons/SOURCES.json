@@ -1,0 +1,156 @@
+{
+ "_": "Sons isolés des lettres : découpés dans le corpus SIWIS (voix d'une comédienne), puis tenus ou coupés court. Validés à l'écoute par le propriétaire le 19 décembre 2026 (décision D23).",
+ "corpus": "The SIWIS French Speech Synthesis Database, Honnet, Lazaridis, Garner, Yamagishi, 2017",
+ "adresse": "https://datashare.ed.ac.uk/handle/10283/2353",
+ "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/deed.fr",
+ "modifications": "extrait court de chaque enregistrement ; son tenu à environ 0,6 s (voyelles et consonnes qui durent) ou gardé avec un petit e (p, t, d, b, c, g) ; hauteur et volume ajustés",
+ "sons": {
+  "a": {
+   "fichier": "a.wav",
+   "enregistrement": "siwis_neut_book_s08_0245",
+   "mot": "pas"
+  },
+  "i": {
+   "fichier": "i.wav",
+   "enregistrement": "siwis_neut_book_s01_0325",
+   "mot": "ainsi"
+  },
+  "o": {
+   "fichier": "o.wav",
+   "enregistrement": "siwis_neut_parl_s06_0339",
+   "mot": "trop"
+  },
+  "u": {
+   "fichier": "u.wav",
+   "enregistrement": "siwis_neut_parl_s05_0073",
+   "mot": "venu"
+  },
+  "é": {
+   "fichier": "e-aigu.wav",
+   "enregistrement": "siwis_neut_parl_s03_0294",
+   "mot": "député"
+  },
+  "l": {
+   "fichier": "l.wav",
+   "enregistrement": "siwis_neut_parl_s01_0561",
+   "mot": "nouvelle"
+  },
+  "m": {
+   "fichier": "m.wav",
+   "enregistrement": "siwis_neut_book_s03_0329",
+   "mot": "mais"
+  },
+  "r": {
+   "fichier": "r.wav",
+   "enregistrement": "siwis_neut_book_s08_0297",
+   "mot": "rien"
+  },
+  "s": {
+   "fichier": "s.wav",
+   "enregistrement": "siwis_neut_parl_s02_0364",
+   "mot": "seul",
+   "gain_db": -3
+  },
+  "p": {
+   "fichier": "p.wav",
+   "enregistrement": "siwis_neut_parl_s01_0236",
+   "mot": "peu",
+   "gain_db": 3
+  },
+  "t": {
+   "fichier": "t.wav",
+   "enregistrement": "siwis_neut_book_s04_0061",
+   "mot": "tenez",
+   "gain_db": 3
+  },
+  "f": {
+   "fichier": "f.wav",
+   "enregistrement": "siwis_neut_parl_s02_0560",
+   "mot": "neuf",
+   "gain_db": -2.5
+  },
+  "v": {
+   "fichier": "v.wav",
+   "enregistrement": "siwis_neut_parl_s03_0134",
+   "mot": "voilà"
+  },
+  "n": {
+   "fichier": "n.wav",
+   "enregistrement": "siwis_neut_parl_s04_0568",
+   "mot": "non"
+  },
+  "d": {
+   "fichier": "d.wav",
+   "enregistrement": "siwis_neut_book_s10_0055",
+   "mot": "de",
+   "gain_db": 2.5
+  },
+  "ch": {
+   "fichier": "ch.wav",
+   "enregistrement": "siwis_neut_parl_s01_0660",
+   "mot": "chacun",
+   "gain_db": -3
+  },
+  "j": {
+   "fichier": "j.wav",
+   "enregistrement": "siwis_neut_parl_s03_0635",
+   "mot": "je",
+   "gain_db": -1.5
+  },
+  "ou": {
+   "fichier": "ou.wav",
+   "enregistrement": "siwis_neut_parl_s03_0577",
+   "mot": "nous"
+  },
+  "on": {
+   "fichier": "on.wav",
+   "enregistrement": "siwis_neut_parl_s02_0562",
+   "mot": "fond"
+  },
+  "e": {
+   "fichier": "e.wav",
+   "enregistrement": "siwis_neut_book_s06_0058",
+   "mot": "peu"
+  },
+  "b": {
+   "fichier": "b.wav",
+   "enregistrement": "siwis_neut_parl_s05_0595",
+   "mot": "besoin",
+   "gain_db": 2.5
+  },
+  "c": {
+   "fichier": "c.wav",
+   "enregistrement": "siwis_neut_parl_s06_0388",
+   "mot": "que",
+   "gain_db": 3
+  },
+  "g": {
+   "fichier": "g.wav",
+   "enregistrement": "siwis_neut_parl_s02_0192",
+   "mot": "collègue",
+   "gain_db": 4
+  },
+  "an": {
+   "fichier": "an.wav",
+   "enregistrement": "siwis_neut_parl_s05_0387",
+   "mot": "évidemment"
+  },
+  "in": {
+   "fichier": "in.wav",
+   "enregistrement": "siwis_neut_book_s03_0361",
+   "mot": "matin"
+  },
+  "oi": {
+   "fichier": "oi.wav",
+   "enregistrement": "siwis_neut_parl_s03_0457",
+   "mot": "fois"
+  },
+  "z": {
+   "fichier": "z.wav",
+   "enregistrement": "siwis_neut_parl_s04_0081",
+   "mot": "opposé",
+   "gain_db": -2
+  }
+ },
+ "_volume": "gain_db : volume réglé pour que le son s'entende comme la voix de Plume (−21 LUFS en moyenne) : les souffles (s, ch, f, j, z) un peu moins fort, les sons brefs (p, t, d, b, c, g) un peu plus fort."
+}

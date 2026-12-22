@@ -6,6 +6,7 @@ import { applyEvidence, newSkill } from "../core";
 import { habillerEcran, type StickerSpec } from "../host";
 import { ruban } from "../design/composants";
 import { emoji } from "../lexique";
+import { premiersPas } from "../parcours";
 import { sfx, speech, type Profile, type Story } from "../services";
 import { HEROES, LENGTHS, STORY_ERRORS, THEMES, apiKey, difficultWords, requestStory } from "../stories";
 import { celebrate } from "../fete";
@@ -47,6 +48,7 @@ export function storiesTab(p: Profile, rerender: () => void): HTMLElement[] {
   const level = p.knownK <= 0 ? "ne lit pas encore : l'histoire sera surtout lue à voix haute" : `connaît ${p.knownK} sons ; Claude utilisera surtout des mots déchiffrables avec ces sons`;
   const orderCard = h("div", { class: "p-card" },
     h("h2", {}, `Une histoire pour ${p.name}`),
+    premiersPas(p) ? h("div", { class: "note", style: "margin-bottom:10px" }, `Avec « Premiers pas », « Mes histoires » n'est pas ouvert sur l'île des Mots : ${p.name} retrouvera cette histoire en passant à « Explorateur » (Profils › Modifier).`) : null,
     h("p", { class: "muted" }, `${p.name} ${level}. Les mots probablement trop difficiles seront signalés : vous pourrez réécrire l'histoire ou la lire ensemble.`),
     h("p", { class: "plabel" }, "Thème"), chips(THEMES.map((t) => ({ label: t, value: t })), () => theme, (v) => { theme = v; }), customIn,
     h("p", { class: "plabel" }, "Héros"), heroRow,

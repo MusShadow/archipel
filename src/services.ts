@@ -2,7 +2,9 @@
 import { attribuerCompagnons, estCompagnon } from "./compagnons";
 import { CACHE_VOIX, CLE_V1, CLES } from "./identite";
 import type { ActivityId, Form, SkillState, Staircase } from "./core";
-import { planText, stretch, type Seg, type VoixIndex } from "./voix";
+import type { Parcours } from "./parcours";
+import { suivisValides, type Suivis } from "./sons";
+import { planText, sansSons, stretch, type Seg, type VoixIndex } from "./voix";
 
 // ---------- Données ----------
 export interface LogEntry { t: number; activity: ActivityId; level: number; skill: string; correct: boolean; hints: number; form: Form; ms: number }
@@ -31,6 +33,11 @@ export interface Profile {
   ilesPresentees?: Record<string, string>;
   // Lot F (réglage du parent, pour chaque enfant) : répondre seulement quand Plume a fini de poser la question.
   attendreConsigne?: boolean;
+  // Livraison 6, lot 2 : ce que l'enfant sait de chaque son (présenté, montré, retrouvé), voir sons.ts ; son parcours
+  // (« Premiers pas » : 3-4 ans) et sa propre durée de séance, en minutes, voir parcours.ts.
+  sons?: Suivis;
+  parcours?: Parcours;
+  minutes?: number;
 }
 export interface Story {
   id: string; t: number; titre: string; phrases: string[]; question: { texte: string; choix: string[]; bonne: number }; k: number;
@@ -95,6 +102,9 @@ export function normalize(d: any): AppData {
     ilesPresentees: p.ilesPresentees && typeof p.ilesPresentees === "object" && !Array.isArray(p.ilesPresentees)
       ? Object.fromEntries(Object.entries(p.ilesPresentees).filter(([, v]) => typeof v === "string")) as Record<string, string> : {},
     ...(p.attendreConsigne === true ? { attendreConsigne: true } : {}),
+    ...(suivisValides(p.sons) ? { sons: suivisValides(p.sons) } : {}),
+    ...(p.parcours === "premiers" ? { parcours: "premiers" as const } : {}),
+    ...(typeof p.minutes === "number" && p.minutes >= 3 && p.minutes <= 60 ? { minutes: p.minutes } : {}),
   })) : [];
   attribuerCompagnons(profiles);
   const st = objet(d.settings), b = base.settings;
@@ -232,7 +242,7 @@ class Speech {
     if (!this.available) return Promise.resolve();
     this.lastPath = "appareil";
     return new Promise((resolve) => {
-      const u = new SpeechSynthesisUtterance(text);
+      const u = new SpeechSynthesisUtterance(sansSons(text));
       u.lang = this.voice?.lang ?? "fr-FR";
       if (this.voice) u.voice = this.voice;
       u.rate = rate ?? this.rate;
@@ -504,23 +514,40 @@ export const VOICE_SLOTS: { id: string; label: string; idea: string }[] = [
   { id: "aurevoir", label: "À la fin de la séance", idea: "Bravo pour ce voyage, à demain !" },
 ];
 const VOICE_KEY = CLES.voix;
+// Livraison 6, lot 2 : en plus des enregistrements communs, un enfant peut avoir les siens (une clé à part) ; pour lui,
+// les siens passent avant. « pour » : un enfant ; sans lui : ce qu'entend l'enfant qui joue ; COMMUNS : les communs seuls.
+export const COMMUNS = "";
+type Clips = Record<string, string>;
+const lireClips = (cle: string): Clips => { try { return JSON.parse(localStorage.getItem(cle) ?? "{}") ?? {}; } catch { return {}; } };
 class Voice {
-  private clips: Record<string, string> = {};
+  private clips: Clips = {};
+  private propres: Record<string, Clips> = {};
   private audio: HTMLAudioElement | null = null;
-  constructor() {
-    try { this.clips = JSON.parse(localStorage.getItem(VOICE_KEY) ?? "{}") ?? {}; } catch { this.clips = {}; }
+  /** l'enfant qui joue (main.ts) */
+  enfant: () => string | null = () => null;
+  constructor() { this.relire(); }
+  relire() { this.clips = lireClips(VOICE_KEY); this.propres = {}; }
+  private de(pour: string): Clips { return pour ? (this.propres[pour] ??= lireClips(CLES.voixEnfant(pour))) : this.clips; }
+  source(slot: string, pour?: string): string | undefined {
+    if (pour !== undefined) return this.de(pour)[slot];
+    const qui = this.enfant();
+    return (qui ? this.de(qui)[slot] : undefined) ?? this.clips[slot];
   }
-  has(slot: string) { return typeof this.clips[slot] === "string"; }
-  set(slot: string, dataUrl: string) {
-    this.clips[slot] = dataUrl;
-    try { localStorage.setItem(VOICE_KEY, JSON.stringify(this.clips)); return true; } catch { delete this.clips[slot]; return false; }
+  has(slot: string, pour?: string) { return typeof this.source(slot, pour) === "string"; }
+  private garder(pour: string) { localStorage.setItem(pour ? CLES.voixEnfant(pour) : VOICE_KEY, JSON.stringify(this.de(pour))); }
+  set(slot: string, dataUrl: string, pour = COMMUNS) {
+    const c = this.de(pour), avant = c[slot];
+    c[slot] = dataUrl;
+    try { this.garder(pour); return true; } catch { if (avant === undefined) delete c[slot]; else c[slot] = avant; return false; }
   }
-  remove(slot: string) {
-    delete this.clips[slot];
-    try { localStorage.setItem(VOICE_KEY, JSON.stringify(this.clips)); } catch { /* rien */ }
+  remove(slot: string, pour = COMMUNS) {
+    delete this.de(pour)[slot];
+    try { this.garder(pour); } catch { /* rien */ }
   }
-  play(slot: string): Promise<void> {
-    const src = this.clips[slot];
+  /** un enfant est supprimé : ses enregistrements aussi */
+  oublier(pour: string) { delete this.propres[pour]; try { localStorage.removeItem(CLES.voixEnfant(pour)); } catch { /* rien */ } }
+  play(slot: string, pour?: string): Promise<void> {
+    const src = this.source(slot, pour);
     if (!src || typeof Audio === "undefined") return Promise.resolve();
     speech.stop();
     this.audio?.pause();

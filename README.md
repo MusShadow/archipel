@@ -450,6 +450,61 @@ sur les tracés de l'essai (page `#essai-trace`).
   capitales, envers, cursive, mot, prénom, chiffres, relier, écrire sans modèle et ses aides, 10 à 20, zéro,
   portrait, axe-core, « Réduire les animations »).
 
+### Lot 2 : les sons de Mona, et « Premiers pas »
+
+- **Le son des lettres, en vraie voix** (D23, `voix/sons/`) : 27 enregistrements découpés dans le corpus SIWIS (la voix
+  d'une comédienne, licence CC BY 4.0), tenus ou coupés court, validés à l'écoute. Dans un texte, un son s'écrit
+  « ⟨m⟩ » (`son("m")`, `src/voix.ts`) : un mot à part, que la lecture recolle aux phrases ; l'écran, VoiceOver et la
+  voix de l'appareil ne le montrent ni ne le lisent jamais (la voix de l'appareil dit « me »). `clips.ts` coupe les
+  phrases autour des sons et du mot cité : dans une phrase entière, la voix faisait la liaison (« comme dans z-île »).
+  `generer.py` encode les enregistrements tels quels, au volume de la voix (`gain_db` dans `voix/sons/SOURCES.json`).
+- **Les sons de Mona** (`src/activities/sons.ts`, `src/sons.ts`, île des Mots, emplacement F : trois tablettes, S, O, N,
+  en lettres de sable ; l'île a ses six lieux). La leçon en trois temps : « C'est… », une scène au début de la partie,
+  jamais notée (le son deux fois, la lettre suivie du doigt, puis l'image repère : moto, étoile…), seulement pour les
+  sons jamais présentés, trois au plus ; « Montre-moi… » ; « Qu'est-ce que c'est ? » : l'enfant dit le son tout haut, un
+  silence de 2,6 s, puis des coquillages le disent et il touche le bon. Chaque coquillage a son haut-parleur (78 px au
+  moins), et ils parlent encore après une erreur ou une aide. L'appli n'écoute pas l'enfant ; en mode accompagné, un
+  appui long de l'adulte (1,2 s) sur « Dit tout seul » compte une réussite sans aide. Six niveaux : 1, montrer
+  parmi deux, retrouver, tracer ; 2, montrer parmi trois, la chasse (trois fois la même lettre parmi six cartes) ; 3, le
+  premier son d'un mot, et la minuscule à côté de la capitale ; 4, composer un mot de deux ou trois sons avec des
+  lettres mobiles (après une erreur, les bonnes lettres restent) ; 5, les sons à deux lettres (ou, ch, on, an, in, oi) ;
+  6, des mots de quatre ou cinq sons, puis les lire. L'enfant ne voit jamais une lettre qu'il n'a pas rencontrée ; un
+  niveau qui demande plus de sons propose des exercices plus simples. Jamais ensemble, parce qu'une « mauvaise » réponse
+  serait défendable : j et g (girafe), s et c (citron), é et e, et, dans la chasse en minuscules, I et l (la même barre à
+  l'écran). Cinq compétences nouvelles : LECT.SON.MONTRER, LECT.SON.DIRE, LECT.SON.TRACER, LECT.MOT.COMPOSER,
+  LECT.DIGRAMME.
+- **Les sons suivis** (D24) : trois sons à apprendre à la fois, dans l'ordre de l'appli. Un son semble acquis après deux
+  jours réussis (montré, puis retrouvé, sans aide et sans se tromper) ; une erreur efface le dernier jour réussi, une
+  aide sans erreur ne compte ni pour ni contre. Il laisse alors la place au suivant, qui attend sa leçon au début de la
+  partie d'après, et l'espace parent propose « Le son « m » semble acquis. L'ajouter aux sons connus ? » (Ajouter, ou Pas
+  encore : la question revient après un nouveau jour réussi). Un seul son à la fois, et seulement si le parent confirme :
+  les sons connus décident des mots de « Lis et trouve » et des histoires. Si le parent retire des sons connus, ils
+  redeviennent « à retravailler ». Tant qu'il en reste à faire dans la journée, plus d'un exercice sur deux porte sur les
+  sons nouveaux, à tous les niveaux. En jeu simulé (six exercices par jour, un mois, en partant de zéro), un enfant qui
+  réussit tout avance de 25 sons, un enfant qui réussit huit fois sur dix de 12, un enfant qui touche au hasard d'un
+  environ [hypothèse : à comparer à un vrai enfant].
+- **Premiers pas** (D32, `src/parcours.ts`), pour un enfant plus jeune (3-4 ans) : le parcours est proposé à la création
+  avant 4 ans, le parent décide et peut changer (Profils › Modifier), rien ne s'efface. Sept lieux de jeu : les sons
+  (niveaux 1 à 3), les chants (1 et 2), les chiffres (1 et 2), le marché (voir de 1 à 4), les formes plates, les
+  émotions, le dessin (premier niveau), avec le miroir et le coin calme ; le Port et les Découvertes dorment, et les
+  autres lieux restent des décors sans étiquette. Deux réponses au début, trois au plus après six réponses ; rien à
+  lire ; « Répondre après la question » activé (les coquillages ne s'éveillent qu'une fois écoutés) ; des séances de
+  8 minutes (chaque enfant peut avoir sa durée) ; un petit départ sans drapeaux (le marché, les chants, les formes) ;
+  quatre exercices par partie au marché, aux formes et au théâtre, dont le premier niveau a peu de questions ; ses
+  défis « hors de l'écran » ; des missions tirées des seules compétences du parcours, pour qu'elles varient.
+- **Le studio voix, par enfant** : en plus des enregistrements communs, chaque enfant peut avoir les siens (clé
+  `archipel2.voix.<enfant>`), qui passent avant pour lui ; ils s'effacent avec son profil.
+- **Espace parent** : la proposition en haut du Suivi et dans Réglages › Lecture ; une carte « Les sons des lettres » (où
+  en est chacun ; un son touché s'entend) ; avec « Premiers pas », le Suivi ne montre que les compétences de ce parcours.
+- Images : trois coquillages (`jeux_mots.py`), le lieu de l'île (`ile_mots.py`), sept images de l'imagier (usine, os,
+  fil, bol, arc, tour, jambe). « jambe » est le mot repère du J : la voix dit « jeu » pour « jus ».
+- Tests : `tests/sons_voix.test.ts` (l'écriture des sons, la lecture recollée, les 27 enregistrements et leur source),
+  `tests/sons_mona.test.ts` (contenus, suivi, six niveaux, réponses défendables, leçon, scènes, aides, silence, phrases
+  enregistrées, un mois de jeu simulé), `tests/premiers_pas.test.ts` (activités, missions, niveaux, choix, durée,
+  sauvegarde, studio par enfant) ; parcours `tests/e2e/sons.py` (la leçon au doigt, chaque exercice et ses quatre aides
+  sur iPad Pro 11 et iPad mini, dans les deux sens, deux jours de suite et la réponse du parent, la création d'un profil,
+  le petit départ, la carte, le studio, axe-core).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -502,6 +557,7 @@ python3 tests/e2e/volcan.py       # le volcan d'Octave, ses six niveaux, le magm
 python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à côté du dessin, sans clic, au clavier, après la question
 python3 tests/e2e/essai_trace.py  # l'essai du tracé (#essai-trace) : doigt simulé, paume posée la première, paysage et portrait, texte copié
 python3 tests/e2e/ecrire.py       # J'écris avec Mona et les chiffres de Basile, au doigt : envers, cursive, prénom, écrire sans modèle (shots-ecrire)
+python3 tests/e2e/sons.py         # les sons de Mona au doigt (leçon, exercices, suivi, parent) et « Premiers pas » (shots-sons)
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -517,7 +573,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 90 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 92 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -534,7 +590,8 @@ python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par er
 
 L'inventaire tire les exercices au hasard : `clips.ts` garde donc les clips de la liste précédente qui ne sont pas
 ressortis cette fois (`KEEP=0` pour repartir de zéro). Une activité peut aussi donner la liste complète de ses phrases
-(`voiceLines()` dans la goutte, le volcan, le grand tri et le voyage des déchets), reprise telle quelle par l'inventaire.
+(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona…), reprise telle quelle par
+l'inventaire.
 
 `generer.py` reprend tels quels les clips du pack publié (voir `voix/pack.json`) et ne fabrique que les nouveaux.
 Prérequis et modèles : en tête du script (sherpa-onnx 1.13, ffmpeg, modèles téléchargés depuis les versions publiées
@@ -577,6 +634,8 @@ embarquées, gardées hors ligne par le service worker).
 | `src/screens/planche.ts`, `essai_trace.ts` | Planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/activities/trace_commun.ts` | Le tracé dans une activité : démonstration, retours au fil des traits, essais, aides de Plume |
 | `src/activities/ecrire.ts`, `chiffres.ts` | J'écris avec Mona (capitales, prénom, trois écritures, cursive, mots) ; les chiffres de Basile |
+| `src/activities/sons.ts`, `src/sons.ts` | Les sons de Mona ; mots repères, mots à composer et suivi son par son (sans DOM, testé) |
+| `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |
@@ -626,6 +685,10 @@ Le mode d'emploi complet (installation d'Archipel 2 sur l'écran d'accueil, repr
   [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE), qui interdit certains usages
   (Attachment A) et demande d'indiquer qu'un contenu est généré par une machine : l'espace parent précise que c'est
   une voix de synthèse. Le modèle lui-même n'est pas distribué avec l'appli, seulement les clips.
+- **Sons des lettres** (« Les sons de Mona ») : extraits de *The SIWIS French Speech Synthesis Database* (Pierre-Edouard
+  Honnet, Alexandros Lazaridis, Philip N. Garner, Junichi Yamagishi, 2017, https://datashare.ed.ac.uk/handle/10283/2353),
+  sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) ; modifiés : un court extrait de chaque
+  enregistrement, tenu ou coupé court, hauteur et volume ajustés. La source de chacun est dans `voix/sons/SOURCES.json`.
 - Génération : [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0). Contrôle des clips, outils non
   distribués : *Parakeet TDT 0.6B v3* (NVIDIA, CC-BY-4.0) et eSpeak NG (GPL-3.0).
 - Voix écartées après essai : Kokoro v1.0 (« ff_siwis ») et Piper (« siwis », « upmc »), moins nettes en français.

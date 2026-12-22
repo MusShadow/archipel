@@ -8,7 +8,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ACTIVITIES } from "../../src/activities";
-import { SENTINEL_NAME, clauses, elideName, familleSyllabes, finalize, keyOf, sentences, seule, syllabeSeule, tokenize } from "../../src/voix";
+import { SENTINEL_NAME, clauses, elideName, familleSyllabes, finalize, keyOf, parSons, sentences, seule, syllabeSeule, tokenize } from "../../src/voix";
 
 const root = join(import.meta.dir, "../..");
 const inv: { text: string; src: string[] }[] = JSON.parse(readFileSync(process.env.INV ?? join(root, "voix/inventaire.json"), "utf8"));
@@ -53,17 +53,22 @@ const FAUTIVES = new Set(["celle-ci c'est pour le drapeau des pays-bas que tu as
 const keyFinal = (s: string) => keyOf(finalize(tokenize(s)));
 const minutes = (m: Map<string, number>) => [...m.values()].reduce((a, b) => a + b + 6, 0) / 13 / 60;
 const mode = new Map<string, "S" | "F">();
-for (const [f, x] of fam) mode.set(f, minutes(x.S) > 3 && minutes(x.S) > 1.6 * minutes(x.F) ? "F" : "S");
+// « Les sons de Mona » : toujours en morceaux. Le mot cité est dit seul (« comme dans : | île. ») : dans une phrase entière,
+// la voix faisait la liaison (« comme dans z-île ») et l'enfant n'entendait plus le premier son.
+const EN_MORCEAUX = /^sons:(?!trace|gommette)/;
+for (const [f, x] of fam) mode.set(f, EN_MORCEAUX.test(f) || (minutes(x.S) > 3 && minutes(x.S) > 1.6 * minutes(x.F)) ? "F" : "S");
 
 for (const u of units) {
   const f = u.src[0];
   for (const s of u.sents) {
     if (s.includes(SENTINEL_NAME)) throw new Error(`Prénom resté dans « ${s} »`);
-    if (mode.get(f) === "S" && !FAUTIVES.has(keyFinal(s)) && !syllabeSeule(s, f)) { addClip(s, true, f); continue; }
+    // Un son isolé (« ⟨m⟩ », livraison 6, lot 2) est un vrai enregistrement, à part : la phrase est coupée autour.
+    const ajouter = (bout: string, fin: boolean) => { const m = parSons(bout); m.forEach((x, i) => addClip(x, fin && i === m.length - 1, f)); };
+    if (mode.get(f) === "S" && !FAUTIVES.has(keyFinal(s)) && !syllabeSeule(s, f)) { ajouter(s, true); continue; }
     const cl = clauses(s);
     cl.forEach((c, ci) => {
       const fr = fragments(c, f);
-      fr.forEach((g, gi) => addClip(g, ci === cl.length - 1 && gi === fr.length - 1, f));
+      fr.forEach((g, gi) => ajouter(g, ci === cl.length - 1 && gi === fr.length - 1));
     });
   }
 }
@@ -100,13 +105,14 @@ const previous: { key: string; text: string; say: string; pack: string; words: n
   try { return process.env.KEEP === "0" ? [] : JSON.parse(readFileSync(OUT, "utf8")); } catch { return []; }
 })();
 // Sauf pour les activités qui donnent la liste complète de leurs phrases (voiceLines) : un clip absent y est périmé.
-const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:", "chiffres:", "ecrire:"];
+const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:", "chiffres:", "ecrire:", "sons:"];
 const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && !c.fams.every((f) => COMPLETE.some((x) => f.startsWith(x)))
   && !c.fams.some((f) => syllabeSeule(c.text, f))
   // les anciennes phrases des « visages » du théâtre (lot C : Pico en entier) : remplacées
   && !(c.fams.every((f) => f.startsWith("theatre:")) && /^(Touche le visage|Oui, ce visage|Ce visage-là|Cherche celui qui|Un visage)/.test(c.text))
   // les anciennes phrases du jeu des syllabes qui finissaient par une syllabe sans pause (« Touche u. ») : remplacées
-  && !(c.fams.some(familleSyllabes) && c.text.trim().split(/\s+/).length > 1 && seule(c.text.replace(/[\s.!?,:;…«»]+$/u, "").split(/\s+/).pop()!)));
+  // (seulement les phrases finies : « Togo commence par : » et « go : », en suspens, sont de vrais morceaux)
+  && !(c.fams.some(familleSyllabes) && c.key.endsWith("|.") && c.text.trim().split(/\s+/).length > 1 && seule(c.text.replace(/[\s.!?,:;…«»]+$/u, "").split(/\s+/).pop()!)));
 const out = [...kept.map((c) => ({ ...c })), ...[...clips.values()].map((c) => ({
   key: c.key, text: c.text, say: spoken(c.text),
   pack: c.packs.size === 1 ? [...c.packs][0] : "commun",

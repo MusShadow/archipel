@@ -24,8 +24,7 @@ TAILLE, TRAVAIL = 320, 512
 
 # Les emoji de l'appli : tout ce qui est écrit dans src/ (lexique, activités, écrans), hors fichiers générés.
 def inventaire():
-    import unicodedata
-    vus = {}
+    vus, formes = {}, {}
     for f in sorted((RACINE / "src").rglob("*.ts")):
         if f.name in ("imagier.ts", "illustrations.ts", "art_static.ts"):
             continue
@@ -37,7 +36,10 @@ def inventaire():
                 j = i + 1
                 while j < len(texte) and (texte[j] in "️⃣" or (texte[j] == "‍" and j + 1 < len(texte) and _pictographique(texte[j + 1]))):
                     j += 2 if texte[j] == "‍" else 1
-                vus.setdefault(texte[i:j], set()).add(str(f.relative_to(RACINE)))
+                # « ❤ » et « ❤️ » (avec sélecteur de variante) sont la même image : une seule entrée dans src/imagier.ts
+                brut = texte[i:j]
+                cle = formes.setdefault(norm(brut), brut)
+                vus.setdefault(cle, set()).add(str(f.relative_to(RACINE)))
                 i = j
             else:
                 i += 1

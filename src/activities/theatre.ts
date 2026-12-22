@@ -1,5 +1,6 @@
 // Île du Cœur — « Le théâtre de Pico » : reconnaître les émotions, comprendre ce qui les cause, savoir aider,
 // puis comprendre que chacun a ses goûts, qu'on peut se tromper (fausse croyance) et cacher ce qu'on ressent.
+import { nombreDeChoix } from "../parcours";
 import type { Rng } from "../core";
 import { image, vignette } from "../design/dessins";
 import type { ActivityModule, Item, View } from "../host";
@@ -137,12 +138,12 @@ function nu(level: number, r: Rng): TheatreItem {
 
 // Les visages de Pico proposés aux exercices « visage » (niveau 1, puis à partir du niveau 2).
 export const VISAGES_PICO: Record<1 | 2, Emo[]> = { 1: ["joie", "triste", "colere", "peur"], 2: ["joie", "triste", "colere", "peur", "surprise"] };
-function visage(level: number, r: Rng): TheatreItem {
+function visage(level: number, r: Rng, nc = 3): TheatreItem {
   const pool: Emo[] = VISAGES_PICO[level <= 1 ? 1 : 2];
   const target = fresh(pool, (x) => x, r);
-  const choices = r.shuffle([target, ...r.shuffle(pool.filter((e) => e !== target)).slice(0, 2)]);
+  const choices = r.shuffle([target, ...r.shuffle(pool.filter((e) => e !== target)).slice(0, nc - 1)]);
   return { kind: "visage", who: "pico", target, choices, opts: Object.fromEntries(choices.map((c) => [c, faceOpt(c as Emo, "pico")])), scene: [], line: "", why: "",
-    skill: "COEUR.EMOTIONS", difficulty: level <= 1 ? -0.8 : -0.3, form: "image", guess: 1 / 3, level, prompt: touche(target) };
+    skill: "COEUR.EMOTIONS", difficulty: level <= 1 ? -0.8 : -0.3, form: "image", guess: 1 / nc, level, prompt: touche(target) };
 }
 function cause(level: number, r: Rng, choisi?: (typeof CAUSES)[number]): TheatreItem {
   const c = choisi ?? fresh(CAUSES, (x) => x.s, r);
@@ -229,7 +230,7 @@ export const theatre: ActivityModule<TheatreItem> = {
     const essai = (globalThis as { __archipelTest?: { theatre?: string[] } }).__archipelTest;
     const voulu = essai?.theatre?.shift();
     if (voulu) { const it = impose(voulu, Math.max(2, level), r); if (it) return it; }
-    if (level <= 1) return visage(1, r);
+    if (level <= 1) return visage(1, r, nombreDeChoix(ctx.profile, "COEUR.EMOTIONS", 3));
     if (level === 2) return r.next() < 0.5 ? cause(2, r) : r.next() < 0.6 ? aider(2, r) : visage(2, r);
     // lot D : les émotions sans signes, aux niveaux 3 et 4
     if (level === 3) { const x = r.next(); return x < 0.35 ? nu(3, r) : x < 0.65 ? desir(3, r) : x < 0.83 ? aider(3, r) : cause(3, r); }

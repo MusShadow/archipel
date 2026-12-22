@@ -110,7 +110,7 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - grand sourire le long de la mâchoire ;
   - joue rose.
 - **Silhouette** : un haricot, grosse tête ronde à droite ; la queue en V se relève. Pour saluer, elle lève sa nageoire.
-- **Lieux** : les chants, l'atelier des syllabes, lis et trouve, j'écris avec Mona, mes histoires.
+- **Lieux** : les sons, les chants, l'atelier des syllabes, lis et trouve, j'écris avec Mona, mes histoires.
 - **Caractère** : douce et musicale, elle chante les sons et les syllabes. Elle adore quand il pleut sur la mer.
 - **Elle.**
 

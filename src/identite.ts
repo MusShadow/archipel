@@ -6,6 +6,7 @@ export const NOM_APPLI = "Archipel 2";
 export const CLES = {
   donnees: "archipel2.donnees",
   voix: "archipel2.voix",
+  voixEnfant: (pid: string) => `archipel2.voix.${pid}`, // les enregistrements du parent pour un seul enfant (livraison 6)
   cleApi: "archipel2.cleapi",
   dessins: (pid: string) => `archipel2.dessins.${pid}`,
   copie: "archipel2.copie",                          // date de la dernière sauvegarde copiée (espace parent › Données)

@@ -3,6 +3,7 @@
 import { CLES } from "../identite";
 import { app } from "../app";
 import { applyEvidence, newSkill, stepStaircase } from "../core";
+import { DESSIN_PREMIERS_PAS, premiersPas } from "../parcours";
 import { DRAWINGS, DRAWING_BY_ID, drawingStickerSVG, drawingSVG, primD, primPolylines, primSVG, scoreStep, type Drawing, type Prim, type Pt } from "../drawings";
 import { Doigt } from "../doigt";
 import { habillerEcran, type StickerSpec } from "../host";
@@ -212,12 +213,14 @@ const svgEl = (html: string) => { const g = document.createElementNS("http://www
 // ---------- Choisir un dessin ----------
 export function drawPicker(back: (sticker?: StickerSpec) => void) {
   const p = app.profile!;
-  const level = p.stairs.dessin?.level ?? 1;
+  // « Premiers pas » (D32) : les dessins du premier niveau seulement
+  const plafond = premiersPas(p) ? DESSIN_PREMIERS_PAS : 3;
+  const level = Math.min(plafond, p.stairs.dessin?.level ?? 1);
   const done = new Set(gallery.list(p.id).map((g) => g.id));
   const fits = DRAWINGS.filter((d) => d.stars === Math.min(3, level));
   const advised = fits.find((d) => !done.has(d.id)) ?? pick(fits);
   const grid = h("div", { class: "drawpick" });
-  for (const d of DRAWINGS) {
+  for (const d of DRAWINGS.filter((x) => x.stars <= plafond)) {
     const b = h("button", { type: "button", class: `actcard${d === advised ? " advised" : ""}`, "data-draw": d.id, "aria-label": `${d.nom}${d === advised ? ", Kiki conseille" : ""}` },
       h("span", { class: "thumb", html: drawingSVG(d) }),
       h("span", { class: "acttitle" }, cap(d.nom)),
@@ -241,8 +244,9 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 // ---------- La leçon : modèle, puis étapes ----------
 function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
   const p = app.profile!;
-  const stair = p.stairs.dessin ?? { level: 1, up: 0, down: 0 };
-  const level = Math.max(1, Math.min(3, stair.level));
+  const plafond = premiersPas(p) ? DESSIN_PREMIERS_PAS : 3, garde = p.stairs.dessin, plusHaut = garde && garde.level > plafond ? garde : null;
+  const stair = plusHaut ? { level: plafond, up: 0, down: 0 } : garde ?? { level: 1, up: 0, down: 0 };
+  const level = Math.max(1, Math.min(plafond, stair.level));
   const tol = level === 1 ? 7 : level === 2 ? 8 : 10;
   const need = level === 1 ? 0.8 : level === 2 ? 0.75 : 0.68;
   const t0 = Date.now();
@@ -429,7 +433,7 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
     const now = Date.now();
     p.skills[skill] = applyEvidence(p.skills[skill] ?? newSkill(), { skill, correct, hints, guess: 0, difficulty: -0.4 + 0.35 * (d.stars - 1) + 0.35 * (level - 1), form: "manipulation" }, now);
     p.log.push({ t: now, activity: "dessin", level, skill, correct, hints, form: "manipulation", ms: now - t0 });
-    p.stairs.dessin = stepStaircase(stair, correct && hints === 0, !correct, 3);
+    p.stairs.dessin = plusHaut ?? stepStaircase(stair, correct && hints === 0, !correct, plafond);
     app.save();
   }
 

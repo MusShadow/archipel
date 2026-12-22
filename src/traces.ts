@@ -104,16 +104,16 @@ function decalerPrim(p: Prim, dx: number): Prim {
   return { t: "path", d: p.d.replace(/(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/g, (_, x, y) => `${Math.round((Number(x) + dx) * 100) / 100} ${y}`) };
 }
 /**
- * Un nombre de 10 à 99 à tracer : ses chiffres côte à côte, à la taille des chiffres seuls (12 unités entre eux), sur
- * une planche plus large que haute. Les traits suivent l'ordre de lecture : le premier chiffre, puis le deuxième.
- * Un nombre d'un seul chiffre : le modèle du chiffre.
+ * Un nombre de 10 à 99 (ou deux capitales : « OU », lot 2) à tracer : ses caractères côte à côte, à la taille d'un
+ * caractère seul (ecart : 12 unités entre deux chiffres, davantage entre deux lettres), sur une planche plus large que
+ * haute. Les traits suivent l'ordre de lecture : le premier caractère, puis le deuxième. Un seul caractère : son modèle.
  */
-export function nombreATracer(n: number): Glyphe | null {
-  const cs = [...String(n)];
+export const nombreATracer = (n: number): Glyphe | null => groupeATracer(String(n));
+export function groupeATracer(texte: string, ecart = 12): Glyphe | null {
+  const cs = [...texte];
   if (cs.length === 1) return glyphe(cs[0]);
   const gs = cs.map((c) => glyphe(c));
   if (!gs.every(Boolean)) return null;
-  const ecart = 12;
   const bornes = gs.map((g) => { const xs = g!.prims.flatMap((p) => echantillon(p).pts.map((q) => q[0])); return [Math.min(...xs), Math.max(...xs)]; });
   const total = bornes.reduce((s, [a, b]) => s + (b - a), 0) + ecart * (gs.length - 1);
   const W = Math.max(100, Math.round(total + 30));
@@ -124,7 +124,7 @@ export function nombreATracer(n: number): Glyphe | null {
     prims.push(...g!.prims.map((p) => decalerPrim(p, dx)));
     x += bornes[i][1] - bornes[i][0] + ecart;
   });
-  return { id: String(n), prims, ...(W > 100 ? { cadre: { x: -8, y: -8, l: W + 16, h: 116 } } : {}) };
+  return { id: texte, prims, ...(W > 100 ? { cadre: { x: -8, y: -8, l: W + 16, h: 116 } } : {}) };
 }
 
 /** Un prénom écrit en capitales, et ses caractères à tracer (sans les espaces) ; null si un caractère n'a pas de modèle. */

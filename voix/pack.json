@@ -4211,6 +4211,162 @@
 "per": 0.0,
 "spelling": null
 },
+"⟨a⟩|.": {
+"h": "4baecfa95d0f6379",
+"say": "⟨a⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨an⟩|.": {
+"h": "4e3b134377c24cd5",
+"say": "⟨an⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨b⟩|.": {
+"h": "a779cf896c7eadf1",
+"say": "⟨b⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨c⟩|.": {
+"h": "476ab619145e20e0",
+"say": "⟨c⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨ch⟩|.": {
+"h": "db33a8cf89af9b1b",
+"say": "⟨ch⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨d⟩|.": {
+"h": "0a5a79fccabaa001",
+"say": "⟨d⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨e⟩|.": {
+"h": "c09f80f271be1a9c",
+"say": "⟨e⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨é⟩|.": {
+"h": "ab8ac1f3edbd50c0",
+"say": "⟨é⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨f⟩|.": {
+"h": "85a7ccddb8a984fb",
+"say": "⟨f⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨g⟩|.": {
+"h": "cf21cbbe7aaeeab3",
+"say": "⟨g⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨i⟩|.": {
+"h": "a0497103dc00f57f",
+"say": "⟨i⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨in⟩|.": {
+"h": "b7fa82113bf83d41",
+"say": "⟨in⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨j⟩|.": {
+"h": "ec056d7b8a0c8aec",
+"say": "⟨j⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨l⟩|.": {
+"h": "12f4f2a9d18509d3",
+"say": "⟨l⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨m⟩|.": {
+"h": "1838d64055175fb4",
+"say": "⟨m⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨n⟩|.": {
+"h": "ddfce243b9c972d6",
+"say": "⟨n⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨o⟩|.": {
+"h": "730842bcb5ee7aa3",
+"say": "⟨o⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨oi⟩|.": {
+"h": "091378462d98254e",
+"say": "⟨oi⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨on⟩|.": {
+"h": "a04d2575dabbb19a",
+"say": "⟨on⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨ou⟩|.": {
+"h": "2a9d32d9d39efb4a",
+"say": "⟨ou⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨p⟩|.": {
+"h": "3e6667cbb5bd30c3",
+"say": "⟨p⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨r⟩|.": {
+"h": "8c624de7d0f7b46e",
+"say": "⟨r⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨s⟩|.": {
+"h": "8e28923dec0f3774",
+"say": "⟨s⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨t⟩|.": {
+"h": "e980cd8b466818ff",
+"say": "⟨t⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨u⟩|.": {
+"h": "da718ae6f5ed6b39",
+"say": "⟨u⟩",
+"per": 0.0,
+"spelling": null
+},
+"⟨v⟩|.": {
+"h": "c481bea556ada890",
+"say": "⟨v⟩",
+"per": 0.0,
+"spelling": null
+},
 "0|.": {
 "h": "8323337d33564d3c",
 "say": "zéro",
@@ -4860,8 +5016,8 @@
 "spelling": null
 },
 "ancre|.": {
-"h": "84bf88a04bfd5898",
-"say": "ancre",
+"h": "233a42883646845d",
+"say": "ancre.",
 "per": 0.0,
 "spelling": null
 },
@@ -4872,8 +5028,8 @@
 "spelling": null
 },
 "arbre|.": {
-"h": "3d54fdb3089ccbfa",
-"say": "arbre",
+"h": "b4f8a03da9e41d24",
+"say": "arbre.",
 "per": 0.0,
 "spelling": null
 },
@@ -4926,8 +5082,8 @@
 "spelling": null
 },
 "avion|.": {
-"h": "b88b78780c325808",
-"say": "avion",
+"h": "2867ea292d37d39f",
+"say": "avion !",
 "per": 0.0,
 "spelling": null
 },
@@ -4944,8 +5100,8 @@
 "spelling": null
 },
 "banane|.": {
-"h": "6841136ff73d2175",
-"say": "banane",
+"h": "a6b0a43c16b34943",
+"say": "banane.",
 "per": 0.0,
 "spelling": null
 },
@@ -4998,8 +5154,8 @@
 "spelling": null
 },
 "bébé|.": {
-"h": "4bb21b38a2a1ab63",
-"say": "bébé",
+"h": "dbf8c9573e4e320a",
+"say": "bébé !",
 "per": 0.0,
 "spelling": null
 },
@@ -5076,8 +5232,8 @@
 "spelling": null
 },
 "blé|.": {
-"h": "c5282d8e81502825",
-"say": "blé",
+"h": "3c05c692e5271114",
+"say": "blé !",
 "per": 0.0,
 "spelling": null
 },
@@ -5094,8 +5250,8 @@
 "spelling": null
 },
 "bonbon|.": {
-"h": "088b736917e5c3ee",
-"say": "bonbon",
+"h": "8295c9744c41c146",
+"say": "bonbon !",
 "per": 0.0,
 "spelling": null
 },
@@ -5160,9 +5316,9 @@
 "spelling": null
 },
 "brocoli|.": {
-"h": "5190c5fdd66df7d8",
-"say": "brocoli",
-"per": 0.0,
+"h": "c4632cf93a9aac78",
+"say": "brocoli !",
+"per": 0.091,
 "spelling": null
 },
 "bulgarie|.": {
@@ -5172,8 +5328,8 @@
 "spelling": null
 },
 "bus|.": {
-"h": "01ca23a5e1a4e4d4",
-"say": "bus",
+"h": "e0f79ff18df3fa30",
+"say": "bus !",
 "per": 0.0,
 "spelling": null
 },
@@ -5418,8 +5574,8 @@
 "spelling": null
 },
 "cactus|.": {
-"h": "f2af2d064c7a17a7",
-"say": "cactus.",
+"h": "e8b150041c04cb76",
+"say": "cactus !",
 "per": 0.0,
 "spelling": null
 },
@@ -5430,8 +5586,8 @@
 "spelling": null
 },
 "café|.": {
-"h": "013c4375b8c1e6ba",
-"say": "café.",
+"h": "1abfceabbf35c5fb",
+"say": "café !",
 "per": 0.0,
 "spelling": null
 },
@@ -5442,8 +5598,8 @@
 "spelling": null
 },
 "camion|.": {
-"h": "be62a86bb58bc0ef",
-"say": "camion.",
+"h": "21424d6220ebe603",
+"say": "camion !",
 "per": 0.0,
 "spelling": null
 },
@@ -5484,8 +5640,8 @@
 "spelling": null
 },
 "castor|.": {
-"h": "4e60d2475e97b5f8",
-"say": "castor.",
+"h": "01a4e6e4fe2f1dd8",
+"say": "castor !",
 "per": 0.0,
 "spelling": null
 },
@@ -5939,6 +6095,18 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour les lettres que tu as tracées avec mona|.": {
+"h": "cc51fae658799853",
+"say": "Celle-ci, c'est pour les lettres que tu as tracées avec Mona.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les mots que tu as composés son après son|.": {
+"h": "75dfba73862eaeab",
+"say": "Celle-ci, c'est pour les mots que tu as composés, son après son.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les mots que tu as écrits|.": {
 "h": "5ddf62b86610ddf2",
 "say": "Celle-ci, c'est pour les mots que tu as écrits.",
@@ -5972,6 +6140,12 @@
 "celle-ci c'est pour les solides que tu as reconnus|.": {
 "h": "77a7b940bd7eba74",
 "say": "Celle-ci, c'est pour les solides que tu as reconnu.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les sons que tu as trouvés avec mona|.": {
+"h": "3a98c4daabc8df0f",
+"say": "Celle-ci, c'est pour les sons que tu as trouvés avec Mona.",
 "per": 0.0,
 "spelling": null
 },
@@ -6102,8 +6276,8 @@
 "spelling": null
 },
 "chapeau|.": {
-"h": "e981379b7b6890c8",
-"say": "chapeau",
+"h": "f6599fd49492dcef",
+"say": "chapeau.",
 "per": 0.0,
 "spelling": null
 },
@@ -6114,8 +6288,8 @@
 "spelling": null
 },
 "château|.": {
-"h": "e033a2b5f6d97e32",
-"say": "château",
+"h": "57616d110e7732f5",
+"say": "château.",
 "per": 0.0,
 "spelling": null
 },
@@ -6138,14 +6312,14 @@
 "spelling": null
 },
 "cheval|.": {
-"h": "1f5a1bd79e02aab8",
-"say": "cheval.",
+"h": "10a5e2819399fb2a",
+"say": "cheval !",
 "per": 0.0,
 "spelling": null
 },
 "chien|.": {
-"h": "ea9f57732528c743",
-"say": "chien",
+"h": "e4951afb65e8c3e5",
+"say": "chien.",
 "per": 0.0,
 "spelling": null
 },
@@ -6192,8 +6366,8 @@
 "spelling": null
 },
 "clé|.": {
-"h": "2e355bf855a011c0",
-"say": "clé.",
+"h": "09331c6fbe5ce8ca",
+"say": "clé !",
 "per": 0.0,
 "spelling": null
 },
@@ -6204,8 +6378,8 @@
 "spelling": "co"
 },
 "cochon|.": {
-"h": "26b5b8b38cb90909",
-"say": "cochon.",
+"h": "8ca03fe6b124595e",
+"say": "cochon !",
 "per": 0.0,
 "spelling": null
 },
@@ -6318,8 +6492,8 @@
 "spelling": null
 },
 "dauphin|.": {
-"h": "83aecf05e275a536",
-"say": "dauphin",
+"h": "5fe0913cf1a8dc0a",
+"say": "dauphin.",
 "per": 0.0,
 "spelling": null
 },
@@ -6504,8 +6678,8 @@
 "spelling": "dil"
 },
 "dinosaure|.": {
-"h": "27d3c5190b4fd5d5",
-"say": "dinosaure",
+"h": "d90d340a077efa87",
+"say": "dinosaure.",
 "per": 0.0,
 "spelling": null
 },
@@ -6564,8 +6738,8 @@
 "spelling": null
 },
 "dragon|.": {
-"h": "d6678188569942f5",
-"say": "dragon.",
+"h": "c67c7291aacb7af9",
+"say": "dragon !",
 "per": 0.0,
 "spelling": null
 },
@@ -6882,8 +7056,8 @@
 "spelling": null
 },
 "flocon|.": {
-"h": "b34591b5393241e2",
-"say": "flocon.",
+"h": "7e5519303ee4f8cc",
+"say": "flocon !",
 "per": 0.0,
 "spelling": null
 },
@@ -6900,8 +7074,8 @@
 "spelling": null
 },
 "fourmi|.": {
-"h": "16b41f8f5d9da9e5",
-"say": "fourmi.",
+"h": "a90bd33b0ca4bcf6",
+"say": "fourmi !",
 "per": 0.0,
 "spelling": null
 },
@@ -7010,6 +7184,12 @@
 "hongrie|.": {
 "h": "738b27583f5744c4",
 "say": "Hongrie",
+"per": 0.0,
+"spelling": null
+},
+"il se réveillera bientôt|.": {
+"h": "390de34936485ec9",
+"say": "Il se réveillera bientôt !",
 "per": 0.0,
 "spelling": null
 },
@@ -7956,8 +8136,8 @@
 "spelling": null
 },
 "lapin|.": {
-"h": "dc6f218227a4d644",
-"say": "lapin.",
+"h": "14378ff197003bea",
+"say": "lapin !",
 "per": 0.0,
 "spelling": null
 },
@@ -8543,6 +8723,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le port des voyages se réveillera bientôt|.": {
+"h": "7fde4a51e770ae85",
+"say": "Le Port des Voyages se réveillera bientôt !",
+"per": 0.0,
+"spelling": null
+},
 "le port des voyages|.": {
 "h": "f39d8a46d2e91777",
 "say": "Le Port des Voyages !",
@@ -8891,6 +9077,18 @@
 "per": 0.0,
 "spelling": null
 },
+"les sons de mona|,": {
+"h": "1b1c8ae01f6947e1",
+"say": "Les sons de Mona,",
+"per": 0.0,
+"spelling": null
+},
+"les sons de mona|.": {
+"h": "711c0e418bef7886",
+"say": "les sons de mona.",
+"per": 0.0,
+"spelling": null
+},
 "les toilettes|.": {
 "h": "24074e96803c8b01",
 "say": "Les toilettes.",
@@ -8928,8 +9126,8 @@
 "spelling": null
 },
 "lion|.": {
-"h": "1b7639d2c99ddac4",
-"say": "lion.",
+"h": "39db430d64962421",
+"say": "lion !",
 "per": 0.0,
 "spelling": null
 },
@@ -9066,8 +9264,8 @@
 "spelling": null
 },
 "maman|.": {
-"h": "66198410d516d873",
-"say": "maman.",
+"h": "f36723c6c7377a1d",
+"say": "maman !",
 "per": 0.0,
 "spelling": null
 },
@@ -9192,8 +9390,8 @@
 "spelling": "mion"
 },
 "miroir|.": {
-"h": "0a3530ad75a8c464",
-"say": "miroir.",
+"h": "c1a1a2aef8980814",
+"say": "miroir !",
 "per": 0.0,
 "spelling": null
 },
@@ -9240,8 +9438,8 @@
 "spelling": null
 },
 "mouton|.": {
-"h": "395a2c22fbdae5d2",
-"say": "mouton.",
+"h": "c1d1fc8459bf12dd",
+"say": "mouton !",
 "per": 0.0,
 "spelling": null
 },
@@ -9252,8 +9450,8 @@
 "spelling": "mu"
 },
 "mur|.": {
-"h": "2ff40dc714560eef",
-"say": "mur.",
+"h": "487a151d51b21070",
+"say": "mur !",
 "per": 0.0,
 "spelling": null
 },
@@ -9354,8 +9552,8 @@
 "spelling": null
 },
 "nounours|.": {
-"h": "e80ae5011f1460f6",
-"say": "nounourse.",
+"h": "267f8a003ca323c8",
+"say": "nounourse !",
 "per": 0.1,
 "spelling": null
 },
@@ -9582,14 +9780,14 @@
 "spelling": null
 },
 "panda|.": {
-"h": "3c722c56bf435b91",
-"say": "panda.",
+"h": "13d6f72c2f1387fd",
+"say": "panda !",
 "per": 0.0,
 "spelling": null
 },
 "papa|.": {
-"h": "fc6b7bbaf86fd455",
-"say": "papa.",
+"h": "0dfa365fc79916b9",
+"say": "papa !",
 "per": 0.0,
 "spelling": null
 },
@@ -9830,6 +10028,12 @@
 "pour apprendre à tracer les lettres|.": {
 "h": "2fec75a80c7bf910",
 "say": "pour apprendre à tracer les lettres.",
+"per": 0.0,
+"spelling": null
+},
+"pour apprendre le son des lettres|.": {
+"h": "92f78cba936ebdd5",
+"say": "pour apprendre le son des lettres.",
 "per": 0.0,
 "spelling": null
 },
@@ -10091,6 +10295,12 @@
 "per": 0.0,
 "spelling": null
 },
+"rico a mélangé toutes ses formes|.": {
+"h": "239d40e3cb7578c9",
+"say": "Rico a mélangé toutes ses formes.",
+"per": 0.0,
+"spelling": null
+},
 "rico te fait coucou|.": {
 "h": "f28f762742413b01",
 "say": "Rikô te fait coucou !",
@@ -10188,8 +10398,8 @@
 "spelling": "sa"
 },
 "sac|.": {
-"h": "b0c669977f598333",
-"say": "sac.",
+"h": "36d1b2b48c94342e",
+"say": "sac !",
 "per": 0.0,
 "spelling": null
 },
@@ -10218,14 +10428,14 @@
 "spelling": null
 },
 "sapin|.": {
-"h": "c8e46d7f0580f0c3",
-"say": "sapin.",
+"h": "35d4e4e04d7732fc",
+"say": "sapin !",
 "per": 0.0,
 "spelling": null
 },
 "savon|.": {
-"h": "85aeafc529dab9cb",
-"say": "savon.",
+"h": "7e69c17c70d4c155",
+"say": "savon !",
 "per": 0.0,
 "spelling": null
 },
@@ -10398,8 +10608,8 @@
 "spelling": "thé"
 },
 "télé|.": {
-"h": "a44b5a77115ba356",
-"say": "télé.",
+"h": "09cc75b27ffec7e2",
+"say": "télé !",
 "per": 0.0,
 "spelling": null
 },
@@ -10452,8 +10662,8 @@
 "spelling": null
 },
 "tiroir|.": {
-"h": "f73984f15a2e3c00",
-"say": "tiroir.",
+"h": "b7ad593f2a01d57c",
+"say": "tiroir !",
 "per": 0.0,
 "spelling": null
 },
@@ -10517,6 +10727,12 @@
 "per": 0.016,
 "spelling": null
 },
+"ton défi pour la maison avec un adulte cherche dans la maison des choses qui commencent comme moto|.": {
+"h": "cd583834a296ba27",
+"say": "Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison avec un adulte fabrique un mini château d'eau un entonnoir un tuyau de l'eau|.": {
 "h": "b8be3a82c07c54a1",
 "say": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
@@ -10553,10 +10769,22 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison chante une chanson en tapant dans tes mains|.": {
+"h": "79b4232a86b95cd1",
+"say": "Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison cherche dans la cuisine trois emballages qui vont dans le bac jaune|.": {
 "h": "b97f05384e7d4239",
 "say": "Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
 "per": 0.037,
+"spelling": null
+},
+"ton défi pour la maison cherche dans la maison trois choses qui commencent par le même son|.": {
+"h": "ac2a4f297e6a8f91",
+"say": "Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+"per": 0.0,
 "spelling": null
 },
 "ton défi pour la maison cherche dans la maison un objet dont le nom commence par ma|.": {
@@ -10601,6 +10829,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison cherche une fenêtre ou une porte de quelle forme est-elle|?": {
+"h": "64abc70de1285cea",
+"say": "Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison cherche une pierre ponce à la maison et pose-la dans l'eau flotte-t-elle|?": {
 "h": "c6ee1154b6a9dd05",
 "say": "Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
@@ -10640,6 +10874,12 @@
 "ton défi pour la maison dessine ta maison étape par étape les murs le toit la porte les fenêtres|.": {
 "h": "9b0ea2b7e9753c4d",
 "say": "Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison dessine trois ronds sur une feuille et compte-les avec ton doigt|.": {
+"h": "b03dde9ff682607d",
+"say": "Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
 "per": 0.0,
 "spelling": null
 },
@@ -10745,6 +10985,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison joue à la devinette dis le premier son d'un objet un adulte doit le trouver|.": {
+"h": "529db59743ae8819",
+"say": "Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison joue au robot un adulte te dit 2 pas en avant 1 pas à droite et tu avances|.": {
 "h": "35ba05843ad365f0",
 "say": "Ton défi pour la maison : Joue au robot, un adulte te dit deux pas en avant, un pas à droite, et tu avances.",
@@ -10755,6 +11001,18 @@
 "h": "fc28c5a9bc83853f",
 "say": "Ton défi pour la maison : Mets di cuillères sur la table, puis enlèves-en trois.",
 "per": 0.021,
+"spelling": null
+},
+"ton défi pour la maison mets une cuillère devant chaque assiette une par une|.": {
+"h": "9846c7220bcb39f5",
+"say": "Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison montre deux doigts puis trois doigts|.": {
+"h": "89119d1aee8797fa",
+"say": "Ton défi pour la maison : Montre deux doigts, puis trois doigts.",
+"per": 0.0,
 "spelling": null
 },
 "ton défi pour la maison montre sur un globe ou une carte le pays de ton drapeau préféré|.": {
@@ -10817,6 +11075,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison raconte un moment qui t'a fait rire aujourd'hui|.": {
+"h": "3345bf24df65e22f",
+"say": "Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison range les couverts en suite fourchette cuillère fourchette cuillère|.": {
 "h": "f9255bd270d68a53",
 "say": "Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
@@ -10847,6 +11111,12 @@
 "per": 0.05,
 "spelling": null
 },
+"ton défi pour la maison trace une lettre dans la farine ou le sable en disant le son qu'elle fait|.": {
+"h": "af7a1e57fe8b4d7b",
+"say": "Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison trempe un gobelet dans la peinture et regarde la trace qu'il laisse|.": {
 "h": "818c38d48225daf0",
 "say": "Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
@@ -10862,6 +11132,12 @@
 "ton défi pour la maison trouve un mot qui rime avec moto|.": {
 "h": "1f5c3f0d44658adf",
 "say": "Ton défi pour la maison : Trouve un mot qui rimme avec moto.",
+"per": 0.0,
+"spelling": null
+},
+"ton passeport attend ses drapeaux|.": {
+"h": "65ef685316632d64",
+"say": "Ton passeport attend ses drapeaux.",
 "per": 0.0,
 "spelling": null
 },
@@ -10938,14 +11214,14 @@
 "spelling": null
 },
 "tour|.": {
-"h": "4bfc1ad66ff0e87d",
-"say": "tour.",
+"h": "3a7cd1aec6e7a84d",
+"say": "tour !",
 "per": 0.0,
 "spelling": null
 },
 "tournesol|.": {
-"h": "88d4c3e4ed23b180",
-"say": "tournesol.",
+"h": "ec84354c39d89076",
+"say": "tournesol !",
 "per": 0.083,
 "spelling": null
 },
@@ -11066,6 +11342,12 @@
 "ukraine|.": {
 "h": "d85a16916d026fd1",
 "say": "Ukraine",
+"per": 0.0,
+"spelling": null
+},
+"un adulte fait pareil|.": {
+"h": "e06de54999fcf107",
+"say": "Un adulte fait pareil !",
 "per": 0.0,
 "spelling": null
 },
@@ -11208,14 +11490,14 @@
 "spelling": null
 },
 "violon|.": {
-"h": "34610ee3acde36b4",
-"say": "violon.",
+"h": "500a4908bc9c58f3",
+"say": "violon !",
 "per": 0.0,
 "spelling": null
 },
 "vis|.": {
-"h": "faa7e7f5d3058cac",
-"say": "vis.",
+"h": "d3604c016cead8c7",
+"say": "vis !",
 "per": 0.0,
 "spelling": null
 },
@@ -11268,8 +11550,8 @@
 "spelling": null
 },
 "volcan|.": {
-"h": "c443140491012432",
-"say": "volcan.",
+"h": "20e8a022ced3f07c",
+"say": "volcan !",
 "per": 0.0,
 "spelling": null
 },
@@ -22631,9 +22913,45 @@
 "per": 0.2,
 "spelling": "a"
 },
+"abeille commence par|,": {
+"h": "46ee78d4a7d8da86",
+"say": "Abeille commence par :",
+"per": 0.0,
+"spelling": null
+},
+"abeille|.": {
+"h": "a92f01afbb98303c",
+"say": "abeille.",
+"per": 0.0,
+"spelling": null
+},
 "ami commence par|,": {
 "h": "6fcbf3a9ef4d82c7",
 "say": "ami commence par :",
+"per": 0.0,
+"spelling": null
+},
+"ancre commence par|,": {
+"h": "841ebc11c9ce2902",
+"say": "Ancre commence par :",
+"per": 0.0,
+"spelling": null
+},
+"arbre commence par|,": {
+"h": "94287fcda9fca9b2",
+"say": "Arbre commence par :",
+"per": 0.0,
+"spelling": null
+},
+"arc|.": {
+"h": "ef1d16c07fa32e7e",
+"say": "arc !",
+"per": 0.0,
+"spelling": null
+},
+"avion commence par|,": {
+"h": "653e622fdf0439a2",
+"say": "Avion commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -22642,6 +22960,12 @@
 "say": "ba :",
 "per": 0.0,
 "spelling": "ba"
+},
+"ballon commence par|,": {
+"h": "a613f0b0ed2f7ebc",
+"say": "Ballon commence par :",
+"per": 0.0,
+"spelling": null
 },
 "ballon|": {
 "h": "8c9f7c804249728a",
@@ -22652,6 +22976,12 @@
 "ballon|,": {
 "h": "696b24e1af2c4e0b",
 "say": "ballon…",
+"per": 0.0,
+"spelling": null
+},
+"banane commence par|,": {
+"h": "bc0c39a9049a0be8",
+"say": "Banane commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -22670,6 +23000,12 @@
 "bas|,": {
 "h": "f85b99f67ca2237e",
 "say": "bas…",
+"per": 0.0,
+"spelling": null
+},
+"bateau commence par|,": {
+"h": "c591f3a6719a7104",
+"say": "Bateau commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -22697,6 +23033,12 @@
 "per": 0.0,
 "spelling": null
 },
+"bébé commence par|,": {
+"h": "1e01966920a9a84f",
+"say": "Bébé commence par :",
+"per": 0.0,
+"spelling": null
+},
 "bébé|": {
 "h": "4bb21b38a2a1ab63",
 "say": "bébé",
@@ -22709,6 +23051,12 @@
 "per": 0.0,
 "spelling": null
 },
+"beurre commence par|,": {
+"h": "521b5fbdb703cc4a",
+"say": "Beurre commence par :",
+"per": 0.0,
+"spelling": null
+},
 "beurre|": {
 "h": "603269e328b418ce",
 "say": "beurre",
@@ -22718,6 +23066,24 @@
 "beurre|,": {
 "h": "9033935787740492",
 "say": "beurre…",
+"per": 0.0,
+"spelling": null
+},
+"blé commence par|,": {
+"h": "ce00085bd047bf77",
+"say": "Blé commence par :",
+"per": 0.0,
+"spelling": null
+},
+"bois commence par|,": {
+"h": "b5865fc0cf6dd388",
+"say": "Bois commence par :",
+"per": 0.0,
+"spelling": null
+},
+"bol|.": {
+"h": "a4440be2f24c1732",
+"say": "bol !",
 "per": 0.0,
 "spelling": null
 },
@@ -22736,6 +23102,18 @@
 "bonbon|,": {
 "h": "2ccabd7cf64e057e",
 "say": "bonbon…",
+"per": 0.0,
+"spelling": null
+},
+"bouée commence par|,": {
+"h": "3bbb9242f72bfbd5",
+"say": "Bouée commence par :",
+"per": 0.0,
+"spelling": null
+},
+"boule commence par|,": {
+"h": "a97c027d37ad11de",
+"say": "Boule commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -22883,6 +23261,18 @@
 "per": 0.0,
 "spelling": null
 },
+"brocoli commence par|,": {
+"h": "b1c1e56e70ccc228",
+"say": "Brocoli commence par :",
+"per": 0.0,
+"spelling": null
+},
+"bus commence par|,": {
+"h": "a73fe634112e70e3",
+"say": "Bus commence par :",
+"per": 0.091,
+"spelling": null
+},
 "c'est celle qui brille|,": {
 "h": "aa008a77025f481c",
 "say": "C'est celle qui brille :",
@@ -22949,9 +23339,21 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est écrit|,": {
+"h": "15445be9a9088d18",
+"say": "C'est écrit :",
+"per": 0.0,
+"spelling": null
+},
 "c'est l'image qui brille|.": {
 "h": "8d8dc30a046bcfb4",
 "say": "C'est l'image qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le coquillage qui brille|.": {
+"h": "baa05dc6678537b4",
+"say": "C'est le coquillage qui brille.",
 "per": 0.0,
 "spelling": null
 },
@@ -23159,6 +23561,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cabane commence par|,": {
+"h": "9e5cbeba53dcc83e",
+"say": "Cabane commence par :",
+"per": 0.0,
+"spelling": null
+},
 "cabane|": {
 "h": "3c66c34d79139361",
 "say": "cabane",
@@ -23168,6 +23576,18 @@
 "cabane|,": {
 "h": "e341ef606d5323f6",
 "say": "cabane…",
+"per": 0.0,
+"spelling": null
+},
+"cactus commence par|,": {
+"h": "60b5ba3ddeb5813d",
+"say": "Cactus commence par :",
+"per": 0.0,
+"spelling": null
+},
+"cadeau commence par|,": {
+"h": "ae58a84520ef1b05",
+"say": "Cadeau commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23183,6 +23603,12 @@
 "per": 0.0,
 "spelling": null
 },
+"café commence par|,": {
+"h": "7221e57f17efaff9",
+"say": "Café commence par :",
+"per": 0.0,
+"spelling": null
+},
 "café|": {
 "h": "f5a0b79e91036fea",
 "say": "café",
@@ -23192,6 +23618,12 @@
 "café|,": {
 "h": "c8e71b847197ca5a",
 "say": "café…",
+"per": 0.0,
+"spelling": null
+},
+"camion commence par|,": {
+"h": "b2c227b4890385e5",
+"say": "Camion commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23213,6 +23645,12 @@
 "per": 0.0,
 "spelling": null
 },
+"canard commence par|,": {
+"h": "d739fc5a9df35599",
+"say": "Canard commence par :",
+"per": 0.0,
+"spelling": null
+},
 "canard|": {
 "h": "ae5703c588deccc2",
 "say": "canard",
@@ -23222,6 +23660,30 @@
 "canard|,": {
 "h": "945a866130504aa4",
 "say": "canard…",
+"per": 0.0,
+"spelling": null
+},
+"cartable commence par|,": {
+"h": "abf6872c39cbdff2",
+"say": "Cartable commence par :",
+"per": 0.0,
+"spelling": null
+},
+"carte commence par|,": {
+"h": "8096ae00cb53dd98",
+"say": "Carte commence par :",
+"per": 0.0,
+"spelling": null
+},
+"castor commence par|,": {
+"h": "9d7cef9492abebd4",
+"say": "Castor commence par :",
+"per": 0.0,
+"spelling": null
+},
+"ce coquillage dit|,": {
+"h": "66ec8d8fcb7612ad",
+"say": "Ce coquillage dit…",
 "per": 0.0,
 "spelling": null
 },
@@ -23663,15 +24125,39 @@
 "per": 0.0,
 "spelling": null
 },
+"ce sont celles qui brillent|.": {
+"h": "f884221a42969812",
+"say": "Ce sont celles qui brillent.",
+"per": 0.0,
+"spelling": null
+},
 "ce sont des petits mots qu'on connaît par cœur|.": {
 "h": "ac8b9c805ad799c0",
 "say": "ce sont des petits mots qu'on connaît par cœur.",
 "per": 0.0,
 "spelling": null
 },
+"ces lettres disent|,": {
+"h": "c7ee831febd8b49f",
+"say": "Ces lettres disent…",
+"per": 0.0,
+"spelling": null
+},
 "ces|,": {
 "h": "d71656e465e1fc30",
 "say": "ces,",
+"per": 0.0,
+"spelling": null
+},
+"cette lettre dit|,": {
+"h": "63c9f6e9f8e114a7",
+"say": "Cette lettre dit…",
+"per": 0.0,
+"spelling": null
+},
+"chapeau commence par|,": {
+"h": "ad269e2543d534ca",
+"say": "Chapeau commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23687,6 +24173,12 @@
 "per": 0.0,
 "spelling": null
 },
+"chat commence par|,": {
+"h": "b2debe8fb10d0abb",
+"say": "Cha commence par :",
+"per": 0.0,
+"spelling": null
+},
 "chat|": {
 "h": "ff2226ff73ab4097",
 "say": "cha",
@@ -23696,6 +24188,12 @@
 "chat|,": {
 "h": "9cdb748a61ef25be",
 "say": "cha,",
+"per": 0.0,
+"spelling": null
+},
+"château commence par|,": {
+"h": "12849884bd4c1b8c",
+"say": "Château commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23717,9 +24215,39 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche deux lettres|,": {
+"h": "be4d818a8c509fbe",
+"say": "Cherche deux lettres,",
+"per": 0.0,
+"spelling": null
+},
 "cherche la deuxième|.": {
 "h": "163e2b00833fe3a8",
 "say": "Cherche la deuzième.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le coquillage qui le dit|.": {
+"h": "05a60735ea1700e8",
+"say": "Cherche le coquillage qui le dit.",
+"per": 0.0,
+"spelling": null
+},
+"cherche sa lettre|.": {
+"h": "193ef0229bae8cae",
+"say": "Cherche sa lettre.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ses deux lettres|.": {
+"h": "6d3c3cc73c3557b1",
+"say": "Cherche ses deux lettres.",
+"per": 0.0,
+"spelling": null
+},
+"chien commence par|,": {
+"h": "65e9ac2f04b0777e",
+"say": "Chien commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23732,6 +24260,12 @@
 "chien|,": {
 "h": "3950fbc8c204f759",
 "say": "chien,",
+"per": 0.0,
+"spelling": null
+},
+"chocolat commence par|,": {
+"h": "e0cacf632573a218",
+"say": "Chocolat commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -23777,6 +24311,12 @@
 "per": 0.0,
 "spelling": null
 },
+"clé commence par|,": {
+"h": "c5e3cb8d61498690",
+"say": "Clé commence par :",
+"per": 0.0,
+"spelling": null
+},
 "clé|": {
 "h": "4a7b75fecb4c23c1",
 "say": "clé",
@@ -23794,6 +24334,12 @@
 "say": "co…",
 "per": 0.0,
 "spelling": "co"
+},
+"cochon commence par|,": {
+"h": "4e44d755d9c6fdee",
+"say": "Cochon commence par :",
+"per": 0.0,
+"spelling": null
 },
 "cochon|": {
 "h": "de4966a82dee35f3",
@@ -23819,6 +24365,18 @@
 "per": 0.0,
 "spelling": null
 },
+"colis commence par|,": {
+"h": "59736ab9ec0888c5",
+"say": "Colis commence par :",
+"per": 0.0,
+"spelling": null
+},
+"comme dans|,": {
+"h": "f46d702b67dcf37a",
+"say": "comme dans…",
+"per": 0.0,
+"spelling": null
+},
 "commence au point vert|.": {
 "h": "3f65459fc69f93be",
 "say": "Commence au point vert.",
@@ -23831,10 +24389,28 @@
 "per": 0.0,
 "spelling": null
 },
+"continue|,": {
+"h": "f845e8079be1a5fc",
+"say": "Continue,",
+"per": 0.0,
+"spelling": null
+},
+"crabe commence par|,": {
+"h": "6486b98b8c92bf05",
+"say": "Crabe commence par :",
+"per": 0.0,
+"spelling": null
+},
 "croc|,": {
 "h": "233fc0074cb00175",
 "say": "croc…",
 "per": 0.143,
+"spelling": null
+},
+"crocodile commence par|,": {
+"h": "2fec5724676a582b",
+"say": "Crocodile commence par :",
+"per": 0.0,
 "spelling": null
 },
 "crocodile|": {
@@ -23879,6 +24455,12 @@
 "per": 0.0,
 "spelling": null
 },
+"dauphin commence par|,": {
+"h": "f9831375ce60f025",
+"say": "Dauphin commence par :",
+"per": 0.0,
+"spelling": null
+},
 "dauphin|": {
 "h": "83aecf05e275a536",
 "say": "dauphin",
@@ -23888,6 +24470,12 @@
 "dauphin|,": {
 "h": "90b64c612f3cba51",
 "say": "dauphin,",
+"per": 0.0,
+"spelling": null
+},
+"dé commence par|,": {
+"h": "3b5caf934153eae6",
+"say": "Dé commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -24413,6 +25001,12 @@
 "per": 0.143,
 "spelling": "dil"
 },
+"dinosaure commence par|,": {
+"h": "074f2b3a89348e80",
+"say": "Dinosaure commence par :",
+"per": 0.0,
+"spelling": null
+},
 "dinosaure|": {
 "h": "27d3c5190b4fd5d5",
 "say": "dinosaure",
@@ -24422,6 +25016,24 @@
 "dinosaure|,": {
 "h": "5d9ecd9ebc98e88f",
 "say": "dinosaure,",
+"per": 0.0,
+"spelling": null
+},
+"dis le mot tout doucement|,": {
+"h": "c2f36cc4c4c67af6",
+"say": "Dis le mot tout doucement :",
+"per": 0.0,
+"spelling": null
+},
+"dis tout haut le son de ces deux lettres|.": {
+"h": "973cd3244284b851",
+"say": "Dis tout haut le son de ces deux lettres.",
+"per": 0.0,
+"spelling": null
+},
+"dis tout haut le son de cette lettre|.": {
+"h": "ac9a94fd94cee6f5",
+"say": "Dis tout haut le son de cette lettre.",
 "per": 0.0,
 "spelling": null
 },
@@ -24443,6 +25055,18 @@
 "per": 0.286,
 "spelling": null
 },
+"douche commence par|,": {
+"h": "e361dd5bf3bf2433",
+"say": "Douche commence par :",
+"per": 0.0,
+"spelling": null
+},
+"dragon commence par|,": {
+"h": "88aeecacbe17e37f",
+"say": "Dragon commence par :",
+"per": 0.0,
+"spelling": null
+},
 "du|,": {
 "h": "d37a83701d13a1a7",
 "say": "du,",
@@ -24455,6 +25079,18 @@
 "per": 0.2,
 "spelling": null
 },
+"écharpe commence par|,": {
+"h": "9f88ef5f8f4cbab3",
+"say": "Écharpe commence par :",
+"per": 0.077,
+"spelling": null
+},
+"école commence par|,": {
+"h": "7ee3d24800fa59bc",
+"say": "École commence par :",
+"per": 0.0,
+"spelling": null
+},
 "écoute bien la fin de chaque mot|,": {
 "h": "545581b64364bc5e",
 "say": "Écoute bien la fin de chaque mot :",
@@ -24464,6 +25100,18 @@
 "écoute bien le début de chaque mot|,": {
 "h": "da2f404ef5d8c063",
 "say": "Écoute bien le début de chaque mot :",
+"per": 0.0,
+"spelling": null
+},
+"écoute bien le début de|,": {
+"h": "d8aa9dc8a581e710",
+"say": "Écoute bien le début de :",
+"per": 0.0,
+"spelling": null
+},
+"écoute bien le début|.": {
+"h": "c3d3836d824e264d",
+"say": "Écoute bien le début.",
 "per": 0.0,
 "spelling": null
 },
@@ -24488,6 +25136,12 @@
 "écoute les morceaux|,": {
 "h": "656ccf418e917b20",
 "say": "Écoute les morceaux :",
+"per": 0.0,
+"spelling": null
+},
+"écoute les sons|,": {
+"h": "daff4d6f1e1455db",
+"say": "Écoute les sons :",
 "per": 0.0,
 "spelling": null
 },
@@ -24620,6 +25274,42 @@
 "écris ton prénom en capitales lettre après lettre|.": {
 "h": "045df0854c27ab30",
 "say": "Écris ton prénom en capitales, lettre après lettre.",
+"per": 0.0,
+"spelling": null
+},
+"écureuil commence par|,": {
+"h": "d0898a76eaec5acb",
+"say": "Écureuil commence par :",
+"per": 0.071,
+"spelling": null
+},
+"écureuil|.": {
+"h": "f7834ee024e03c3a",
+"say": "écureuil.",
+"per": 0.1,
+"spelling": null
+},
+"éléphant commence par|,": {
+"h": "61a16b9c562d0a70",
+"say": "Éléphant commence par :",
+"per": 0.077,
+"spelling": null
+},
+"éléphant|.": {
+"h": "8552b9d7e971c1c7",
+"say": "éléphant.",
+"per": 0.0,
+"spelling": null
+},
+"elles sont parfois en grand|,": {
+"h": "3c1d6b098c306800",
+"say": "Elles sont parfois en grand,",
+"per": 0.0,
+"spelling": null
+},
+"en disant|,": {
+"h": "7b2522dc4519d65e",
+"say": "en disant :",
 "per": 0.0,
 "spelling": null
 },
@@ -26009,6 +26699,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et écoute encore|.": {
+"h": "23274949bba3ce9c",
+"say": "et écoute encore.",
+"per": 0.0,
+"spelling": null
+},
 "et feu|.": {
 "h": "cb82064dfc657ab7",
 "say": "et feu.",
@@ -26897,6 +27593,12 @@
 "per": 0.0,
 "spelling": null
 },
+"étoile commence par|,": {
+"h": "ace4f4a3e81e72b5",
+"say": "Étoile commence par :",
+"per": 0.0,
+"spelling": null
+},
 "fa|,": {
 "h": "8e36153ff79089e9",
 "say": "fa,",
@@ -27209,9 +27911,21 @@
 "per": 0.0,
 "spelling": null
 },
+"fée commence par|,": {
+"h": "d38b0d961375a819",
+"say": "Fée commence par :",
+"per": 0.0,
+"spelling": null
+},
 "fée|,": {
 "h": "3c7dc2f43b350fc7",
 "say": "fée,",
+"per": 0.0,
+"spelling": null
+},
+"feu commence par|,": {
+"h": "839560b5daf3e571",
+"say": "Feu commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27233,9 +27947,21 @@
 "per": 0.167,
 "spelling": "fi"
 },
+"fil|.": {
+"h": "1ec63d02f47b4bc6",
+"say": "fil !",
+"per": 0.0,
+"spelling": null
+},
 "fin|,": {
 "h": "c6ac39bb85598f79",
 "say": "fin :",
+"per": 0.0,
+"spelling": null
+},
+"fleur commence par|,": {
+"h": "e4d5da33a534df61",
+"say": "Fleur commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27251,9 +27977,21 @@
 "per": 0.0,
 "spelling": null
 },
+"flocon commence par|,": {
+"h": "05934232d62dd63a",
+"say": "Flocon commence par :",
+"per": 0.0,
+"spelling": null
+},
 "four|,": {
 "h": "cbe22affa59b5d3e",
 "say": "four…",
+"per": 0.0,
+"spelling": null
+},
+"fourmi commence par|,": {
+"h": "87eccd782ebab4ae",
+"say": "Fourmi commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27266,6 +28004,12 @@
 "fourmi|,": {
 "h": "8e6134758f4bb288",
 "say": "fourmi,",
+"per": 0.0,
+"spelling": null
+},
+"fraise commence par|,": {
+"h": "fe3d7aaf0fe351a3",
+"say": "Fraise commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27293,6 +28037,12 @@
 "per": 0.0,
 "spelling": null
 },
+"fusée commence par|,": {
+"h": "ac169dd392cf8171",
+"say": "Fusée commence par :",
+"per": 0.0,
+"spelling": null
+},
 "fusée|": {
 "h": "9d508921aff91b7a",
 "say": "fusée",
@@ -27311,9 +28061,27 @@
 "per": 0.0,
 "spelling": "fu"
 },
+"gant commence par|,": {
+"h": "592bd4e1a807e595",
+"say": "Gant commence par :",
+"per": 0.0,
+"spelling": null
+},
+"gant|.": {
+"h": "f744fb16785de3ad",
+"say": "gant.",
+"per": 0.0,
+"spelling": null
+},
 "gars|,": {
 "h": "c19f15fa26a3d524",
 "say": "ga…",
+"per": 0.0,
+"spelling": null
+},
+"gâteau commence par|,": {
+"h": "4b4457614c0c8f7a",
+"say": "Gâteau commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27341,6 +28109,18 @@
 "per": 0.0,
 "spelling": null
 },
+"glace commence par|,": {
+"h": "0530fd7965fe2364",
+"say": "Glace commence par :",
+"per": 0.0,
+"spelling": null
+},
+"glace|.": {
+"h": "61409afd7c7fb201",
+"say": "glace.",
+"per": 0.0,
+"spelling": null
+},
 "go|,": {
 "h": "a6ce6984d1d61b46",
 "say": "go :",
@@ -27356,6 +28136,12 @@
 "goût|,": {
 "h": "4a08aec2d12e3431",
 "say": "goût…",
+"per": 0.0,
+"spelling": null
+},
+"guitare commence par|,": {
+"h": "df4f7df58554c356",
+"say": "Guitare commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -27401,6 +28187,18 @@
 "per": 0.0,
 "spelling": null
 },
+"île commence par|,": {
+"h": "34ab5bc25d91bdf0",
+"say": "Ile commence par :",
+"per": 0.0,
+"spelling": null
+},
+"île|.": {
+"h": "c036b517c533a389",
+"say": "ile.",
+"per": 0.0,
+"spelling": null
+},
 "ils commencent pareil|.": {
 "h": "a382d0a08521ab8d",
 "say": "ils commencent pareil.",
@@ -27413,6 +28211,18 @@
 "per": 0.0,
 "spelling": null
 },
+"jambe commence par|,": {
+"h": "6e72008e2d7e1ad1",
+"say": "Jambe commence par :",
+"per": 0.0,
+"spelling": null
+},
+"jambe|.": {
+"h": "3b42d39019551638",
+"say": "jambe.",
+"per": 0.0,
+"spelling": null
+},
 "je pose la première lettre|.": {
 "h": "e500fd9fa43b9d7f",
 "say": "Je pose la première lettre.",
@@ -27422,6 +28232,12 @@
 "je pose le début|.": {
 "h": "b30ad3182c7a83a8",
 "say": "Je pose le début.",
+"per": 0.0,
+"spelling": null
+},
+"je pose une lettre|.": {
+"h": "249fde417fe133e8",
+"say": "Je pose une lettre.",
 "per": 0.0,
 "spelling": null
 },
@@ -27971,6 +28787,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le mot commence par|,": {
+"h": "f2b03f5aa91a3676",
+"say": "Le mot commence par :",
+"per": 0.0,
+"spelling": null
+},
 "le mouton|": {
 "h": "47584433ece6c20b",
 "say": "le mouton",
@@ -28061,6 +28883,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le son de ces deux lettres|,": {
+"h": "da6748e55ab792d1",
+"say": "Le son de ces deux lettres,",
+"per": 0.0,
+"spelling": null
+},
+"le son de cette lettre|,": {
+"h": "e514e2db6a7a6cc0",
+"say": "Le son de cette lettre,",
+"per": 0.0,
+"spelling": null
+},
 "le tigre|": {
 "h": "37dbb6a98d534df9",
 "say": "le tigre",
@@ -28139,6 +28973,24 @@
 "per": 0.143,
 "spelling": "lèye"
 },
+"licorne commence par|,": {
+"h": "cc7cbadece187631",
+"say": "Licorne commence par :",
+"per": 0.071,
+"spelling": null
+},
+"lion commence par|,": {
+"h": "3e2540566ea453a1",
+"say": "Lion commence par :",
+"per": 0.0,
+"spelling": null
+},
+"lis bien ce mot|,": {
+"h": "616b8efe464fc7fe",
+"say": "Lis bien ce mot,",
+"per": 0.0,
+"spelling": null
+},
 "lis ce mot dans ta tête ou tout haut puis touche la bonne image|.": {
 "h": "dcca538449832580",
 "say": "Lis ce mot dans ta tête ou tout haut, puis touche la bonne image.",
@@ -28187,6 +29039,12 @@
 "per": 0.0,
 "spelling": null
 },
+"lit commence par|,": {
+"h": "77491288a33fa446",
+"say": "Li commence par :",
+"per": 0.0,
+"spelling": null
+},
 "lit|": {
 "h": "ec006214abbb53a7",
 "say": "li",
@@ -28199,6 +29057,12 @@
 "per": 0.167,
 "spelling": "li"
 },
+"livre commence par|,": {
+"h": "cc1ae842c139c836",
+"say": "Livre commence par :",
+"per": 0.0,
+"spelling": null
+},
 "long|,": {
 "h": "e57febf17b964c4a",
 "say": "long :",
@@ -28208,6 +29072,12 @@
 "lot|,": {
 "h": "3894b64afab4b867",
 "say": "lot,",
+"per": 0.0,
+"spelling": null
+},
+"loup commence par|,": {
+"h": "229dbe859472de3a",
+"say": "Lou commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -28223,17 +29093,41 @@
 "per": 0.0,
 "spelling": null
 },
+"loupe commence par|,": {
+"h": "b2703424f90063bb",
+"say": "Loupe commence par :",
+"per": 0.0,
+"spelling": null
+},
+"loutre commence par|,": {
+"h": "730ca2dd29f5fc5e",
+"say": "Loutre commence par :",
+"per": 0.0,
+"spelling": null
+},
 "lu|,": {
 "h": "acf8cf30b2f64d6c",
 "say": "lu,",
 "per": 0.0,
 "spelling": "lu"
 },
+"lune commence par|,": {
+"h": "b3a0d97ed04cf79f",
+"say": "Lune commence par :",
+"per": 0.0,
+"spelling": null
+},
 "ma|,": {
 "h": "9768413ae535ac1d",
 "say": "ma,",
 "per": 0.0,
 "spelling": "ma"
+},
+"main commence par|,": {
+"h": "7a5d7b95ac00c6c7",
+"say": "Main commence par :",
+"per": 0.1,
+"spelling": null
 },
 "main|": {
 "h": "a817e31a36e38c1c",
@@ -28250,6 +29144,12 @@
 "mais|,": {
 "h": "6f9cbda879b0cb11",
 "say": "mais…",
+"per": 0.0,
+"spelling": null
+},
+"maison commence par|,": {
+"h": "1e608c983f76df5e",
+"say": "Maison commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -28271,9 +29171,21 @@
 "per": 0.0,
 "spelling": null
 },
+"maman commence par|,": {
+"h": "e1b2e27313ccbe23",
+"say": "Maman commence par :",
+"per": 0.0,
+"spelling": null
+},
 "maman|": {
 "h": "719d5420bea772d2",
 "say": "maman",
+"per": 0.0,
+"spelling": null
+},
+"mamie commence par|,": {
+"h": "de78168bcd8393be",
+"say": "Mamie commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -28283,9 +29195,27 @@
 "per": 0.0,
 "spelling": null
 },
+"manchot commence par|,": {
+"h": "432d629bf6ef6fb4",
+"say": "Manchot commence par :",
+"per": 0.0,
+"spelling": null
+},
+"mandarine commence par|,": {
+"h": "833363da2389ba55",
+"say": "Mandarine commence par :",
+"per": 0.0,
+"spelling": null
+},
 "mare|,": {
 "h": "e9bd2fea6457c813",
 "say": "mare…",
+"per": 0.0,
+"spelling": null
+},
+"marteau commence par|,": {
+"h": "97486db05f2c0663",
+"say": "Marteau commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -28325,9 +29255,21 @@
 "per": 0.0,
 "spelling": "mion"
 },
+"miroir commence par|,": {
+"h": "12d7063dafc72b37",
+"say": "Miroir commence par :",
+"per": 0.0,
+"spelling": null
+},
 "monaco commence par|,": {
 "h": "8581310eaf477246",
 "say": "Monaco commence par :",
+"per": 0.0,
+"spelling": null
+},
+"montre-moi|,": {
+"h": "45db2c5498ed9213",
+"say": "Montre-moi :",
 "per": 0.0,
 "spelling": null
 },
@@ -28361,6 +29303,12 @@
 "per": 0.0,
 "spelling": null
 },
+"mouton commence par|,": {
+"h": "b81aa4e95812e51e",
+"say": "Mouton commence par :",
+"per": 0.0,
+"spelling": null
+},
 "mouton|": {
 "h": "ae4d3f9636765fe2",
 "say": "mouton",
@@ -28379,6 +29327,12 @@
 "per": 0.0,
 "spelling": "mu"
 },
+"mur commence par|,": {
+"h": "f9a70906acdc7230",
+"say": "Mur commence par :",
+"per": 0.0,
+"spelling": null
+},
 "na|,": {
 "h": "6a7a45e51346462a",
 "say": "na,",
@@ -28391,11 +29345,23 @@
 "per": 0.0,
 "spelling": null
 },
+"navire commence par|,": {
+"h": "7db7191ab248b77a",
+"say": "Navire commence par :",
+"per": 0.0,
+"spelling": null
+},
 "né|,": {
 "h": "8caa0aa2217a1ede",
 "say": "né,",
 "per": 0.0,
 "spelling": "né"
+},
+"nez commence par|,": {
+"h": "c61cc74c84b530ed",
+"say": "Né commence par :",
+"per": 0.1,
+"spelling": null
 },
 "nez|": {
 "h": "c0246ca4f3b52507",
@@ -28409,6 +29375,12 @@
 "per": 0.0,
 "spelling": "né"
 },
+"nid commence par|,": {
+"h": "7be95f1c0a4b27c1",
+"say": "Nid commence par :",
+"per": 0.0,
+"spelling": null
+},
 "nid|,": {
 "h": "15128e85cf55b0ee",
 "say": "nid,",
@@ -28421,11 +29393,35 @@
 "per": 0.0,
 "spelling": null
 },
+"note commence par|,": {
+"h": "65f8233e0da7a8b7",
+"say": "Note commence par :",
+"per": 0.0,
+"spelling": null
+},
+"nounours commence par|,": {
+"h": "4761ff6ca71b86cb",
+"say": "Nounourse commence par :",
+"per": 0.071,
+"spelling": null
+},
 "nu|,": {
 "h": "11fc3916d7e2b36d",
 "say": "nu,",
 "per": 0.0,
 "spelling": "nu"
+},
+"nuage commence par|,": {
+"h": "30d337021f37dea2",
+"say": "Nuage commence par :",
+"per": 0.0,
+"spelling": null
+},
+"nuage|.": {
+"h": "cd4db09e33521fdf",
+"say": "nuage.",
+"per": 0.0,
+"spelling": null
 },
 "numéro commence par|,": {
 "h": "16cee050cd7b890e",
@@ -28439,6 +29435,24 @@
 "per": 0.0,
 "spelling": "o"
 },
+"oiseau commence par|,": {
+"h": "f58f085576949c1f",
+"say": "Oiseau commence par :",
+"per": 0.0,
+"spelling": null
+},
+"oiseau|.": {
+"h": "97344425730889d5",
+"say": "oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"olive commence par|,": {
+"h": "a6de8f68fd6bb22f",
+"say": "Olive commence par :",
+"per": 0.0,
+"spelling": null
+},
 "on cherche|,": {
 "h": "94355704b84682b5",
 "say": "On cherche :",
@@ -28451,6 +29465,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ordinateur commence par|,": {
+"h": "bf7e6ceeac436cae",
+"say": "Ordinateur commence par :",
+"per": 0.0,
+"spelling": null
+},
 "ordinateur|": {
 "h": "bfeb3dddb5da9a9c",
 "say": "ordinateur",
@@ -28460,6 +29480,18 @@
 "ordinateur|,": {
 "h": "b8ee8d6966190ec1",
 "say": "ordinateur,",
+"per": 0.0,
+"spelling": null
+},
+"os commence par|,": {
+"h": "1e2e594d91830bfa",
+"say": "Osse commence par :",
+"per": 0.1,
+"spelling": null
+},
+"os|.": {
+"h": "c37d3509394d7766",
+"say": "osse !",
 "per": 0.0,
 "spelling": null
 },
@@ -28961,6 +29993,24 @@
 "per": 0.0,
 "spelling": null
 },
+"ours commence par|,": {
+"h": "6f8082627051ce27",
+"say": "Ourse commence par :",
+"per": 0.0,
+"spelling": null
+},
+"ours|.": {
+"h": "343a8a022c5094c9",
+"say": "ourse !",
+"per": 0.0,
+"spelling": null
+},
+"pain commence par|,": {
+"h": "db90b6b5ae4bcea1",
+"say": "Pain commence par :",
+"per": 0.0,
+"spelling": null
+},
 "pain|": {
 "h": "22325efd96349a6c",
 "say": "pain",
@@ -28985,6 +30035,12 @@
 "per": 0.0,
 "spelling": null
 },
+"panda commence par|,": {
+"h": "419a880218963cca",
+"say": "Panda commence par :",
+"per": 0.0,
+"spelling": null
+},
 "panda|": {
 "h": "f73ba920e6b0209d",
 "say": "panda",
@@ -28997,6 +30053,12 @@
 "per": 0.0,
 "spelling": null
 },
+"papa commence par|,": {
+"h": "c8f1978f4865b3c0",
+"say": "Papa commence par :",
+"per": 0.0,
+"spelling": null
+},
 "papa|": {
 "h": "d7a6ca6d2277a6cc",
 "say": "papa",
@@ -29004,8 +30066,8 @@
 "spelling": null
 },
 "papi commence par|,": {
-"h": "906714c081c7939e",
-"say": "papi commence par :",
+"h": "04fc8e8223c2854e",
+"say": "Papi commence par :",
 "per": 0.167,
 "spelling": null
 },
@@ -29013,6 +30075,12 @@
 "h": "67653e4ee3cb8017",
 "say": "papi",
 "per": 0.25,
+"spelling": null
+},
+"papillon commence par|,": {
+"h": "893e70d6e33a08fa",
+"say": "Papillon commence par :",
+"per": 0.0,
 "spelling": null
 },
 "papillon|": {
@@ -29024,6 +30092,12 @@
 "papillon|,": {
 "h": "6709475d909ac7c5",
 "say": "papillon,",
+"per": 0.0,
+"spelling": null
+},
+"parapluie commence par|,": {
+"h": "b0f420b34b481d12",
+"say": "Parapluie commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -29039,6 +30113,12 @@
 "per": 0.0,
 "spelling": null
 },
+"parfois en petit|.": {
+"h": "4a1e5afbae8b6e5d",
+"say": "parfois en petit.",
+"per": 0.0,
+"spelling": null
+},
 "pas tout à fait|.": {
 "h": "f11bbe409addce28",
 "say": "Pas tout à fait.",
@@ -29051,15 +30131,27 @@
 "per": 0.0,
 "spelling": null
 },
+"patate commence par|,": {
+"h": "7d4a87cb8cff01a1",
+"say": "Patate commence par :",
+"per": 0.0,
+"spelling": null
+},
 "pé|,": {
 "h": "a4ab73215bb7c079",
 "say": "pé,",
 "per": 0.0,
 "spelling": "pé"
 },
+"pense à l'image|,": {
+"h": "6d50def15488a33e",
+"say": "Pense à l'image :",
+"per": 0.0,
+"spelling": null
+},
 "piano commence par|,": {
-"h": "773139ecb0f7219d",
-"say": "piano commence par :",
+"h": "9349724447eebb0a",
+"say": "Piano commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -29081,6 +30173,12 @@
 "per": 0.167,
 "spelling": null
 },
+"pied commence par|,": {
+"h": "71d7ef217970120d",
+"say": "Pied commence par :",
+"per": 0.0,
+"spelling": null
+},
 "pied|": {
 "h": "c87681af3b90012b",
 "say": "pied",
@@ -29093,9 +30191,21 @@
 "per": 0.0,
 "spelling": null
 },
+"pile commence par|,": {
+"h": "4f80f6a0a4cddb38",
+"say": "Pile commence par :",
+"per": 0.0,
+"spelling": null
+},
 "pin|,": {
 "h": "15f7d9403210cd14",
 "say": "pin :",
+"per": 0.0,
+"spelling": null
+},
+"plante commence par|,": {
+"h": "25d76cd44964c98f",
+"say": "Plante commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -29105,10 +30215,28 @@
 "per": 0.0,
 "spelling": null
 },
+"plume commence par|,": {
+"h": "526e33efeb161d8a",
+"say": "Plume commence par :",
+"per": 0.0,
+"spelling": null
+},
+"poire commence par|,": {
+"h": "c611667b5bfb89de",
+"say": "Poire commence par :",
+"per": 0.0,
+"spelling": null
+},
 "pois|,": {
 "h": "318b868a8b5448d4",
 "say": "pois…",
 "per": 0.143,
+"spelling": null
+},
+"poisson commence par|,": {
+"h": "53b78567e88dd85c",
+"say": "Poisson commence par :",
+"per": 0.0,
 "spelling": null
 },
 "poisson|": {
@@ -29120,6 +30248,12 @@
 "poisson|,": {
 "h": "793a253757ce0f41",
 "say": "poisson,",
+"per": 0.0,
+"spelling": null
+},
+"pomme commence par|,": {
+"h": "3a551fb344e99e41",
+"say": "Pomme commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -29135,6 +30269,24 @@
 "per": 0.0,
 "spelling": null
 },
+"porte commence par|,": {
+"h": "8f6161ef34cf6259",
+"say": "Porte commence par :",
+"per": 0.0,
+"spelling": null
+},
+"pose la lettre qui brille|.": {
+"h": "42648fa9f79c5f2e",
+"say": "Pose la lettre qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"pose les lettres|,": {
+"h": "d191447f7cdc6091",
+"say": "Pose les lettres,",
+"per": 0.0,
+"spelling": null
+},
 "pot|,": {
 "h": "776ea52c588b9981",
 "say": "pot :",
@@ -29147,6 +30299,12 @@
 "per": 0.0,
 "spelling": null
 },
+"poule commence par|,": {
+"h": "2f85a156051abf19",
+"say": "Poule commence par :",
+"per": 0.0,
+"spelling": null
+},
 "poule|": {
 "h": "25bf34dc8e8054e7",
 "say": "poule",
@@ -29156,6 +30314,18 @@
 "poule|,": {
 "h": "ccdc12cd9629e177",
 "say": "poule,",
+"per": 0.0,
+"spelling": null
+},
+"pour un seul son|.": {
+"h": "90600d6350b68119",
+"say": "pour un seul son.",
+"per": 0.0,
+"spelling": null
+},
+"poussin commence par|,": {
+"h": "0f5825d2705f136e",
+"say": "Poussin commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -29177,6 +30347,12 @@
 "per": 0.0,
 "spelling": "pu"
 },
+"puis cherche le coquillage qui dit pareil|.": {
+"h": "3b75cd72e2875664",
+"say": "Puis cherche le coquillage qui dit pareil.",
+"per": 0.0,
+"spelling": null
+},
 "puis colle-les ensemble|.": {
 "h": "be21ed7dff34659f",
 "say": "puis colle-les ensemble.",
@@ -29190,8 +30366,8 @@
 "spelling": null
 },
 "puis touche la bonne image|.": {
-"h": "fac8f5eeaca25150",
-"say": "puis touche la bonne image.",
+"h": "4fbc50abe64f843d",
+"say": "Puis touche la bonne image.",
 "per": 0.0,
 "spelling": null
 },
@@ -30107,6 +31283,12 @@
 "per": 0.0,
 "spelling": null
 },
+"quel son entends-tu au début|?": {
+"h": "970aebeea5f8bd23",
+"say": "Quel son entends-tu au début ?",
+"per": 0.0,
+"spelling": null
+},
 "qui|,": {
 "h": "26e9ff77a9e10ce0",
 "say": "qui…",
@@ -30114,8 +31296,8 @@
 "spelling": null
 },
 "radio commence par|,": {
-"h": "c9d57a4a4e6eeb6c",
-"say": "radio commence par :",
+"h": "c297f2b5ed590e3e",
+"say": "Radio commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30134,6 +31316,12 @@
 "raie|,": {
 "h": "db4e4980ca730e41",
 "say": "raie…",
+"per": 0.0,
+"spelling": null
+},
+"raisin commence par|,": {
+"h": "0c5a652a62b70109",
+"say": "Raisin commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30287,6 +31475,12 @@
 "per": 0.0,
 "spelling": null
 },
+"rat commence par|,": {
+"h": "758cb030af428b8c",
+"say": "Ra commence par :",
+"per": 0.0,
+"spelling": null
+},
 "rat|": {
 "h": "1b2aa0faeee74534",
 "say": "ra",
@@ -30314,6 +31508,24 @@
 "regarde bien l'image et relis doucement|.": {
 "h": "d834d2b74354a02f",
 "say": "Regarde bien l'image, et relis doucement.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien la forme des lettres|.": {
+"h": "8b5de5dc1e53844e",
+"say": "Regarde bien la forme des lettres.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien la lettre|,": {
+"h": "47cbd9f76ffdc98c",
+"say": "Regarde bien la lettre,",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien les deux lettres|,": {
+"h": "57b4500f09c8d857",
+"say": "Regarde bien les deux lettres,",
 "per": 0.0,
 "spelling": null
 },
@@ -30347,9 +31559,21 @@
 "per": 0.0,
 "spelling": null
 },
+"relis le mot|,": {
+"h": "80064da305830895",
+"say": "Relis le mot,",
+"per": 0.0,
+"spelling": null
+},
 "relis le mot|.": {
 "h": "4a03ab2d01d334d8",
 "say": "Relis le mot.",
+"per": 0.0,
+"spelling": null
+},
+"renard commence par|,": {
+"h": "d33c3d50ea6dbb32",
+"say": "Renard commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30359,11 +31583,29 @@
 "per": 0.0,
 "spelling": null
 },
+"riz commence par|,": {
+"h": "07f60a55b9041503",
+"say": "Ri commence par :",
+"per": 0.1,
+"spelling": null
+},
 "riz|,": {
 "h": "6d8c9def91c017b6",
 "say": "ri :",
 "per": 0.0,
 "spelling": "ri"
+},
+"robe commence par|,": {
+"h": "219ade6f5a27db21",
+"say": "Robe commence par :",
+"per": 0.0,
+"spelling": null
+},
+"robot commence par|,": {
+"h": "d29a8e2b4dbd6eca",
+"say": "Robot commence par :",
+"per": 0.0,
+"spelling": null
 },
 "robot|": {
 "h": "e43303f335f08f0a",
@@ -30401,6 +31643,12 @@
 "per": 0.0,
 "spelling": "sa"
 },
+"sac commence par|,": {
+"h": "f4387ec511d73832",
+"say": "Sac commence par :",
+"per": 0.091,
+"spelling": null
+},
 "sac|": {
 "h": "ed10288949d047ba",
 "say": "sac",
@@ -30419,6 +31667,12 @@
 "per": 0.167,
 "spelling": null
 },
+"salade commence par|,": {
+"h": "6fc7a3a12f4ee1f0",
+"say": "Salade commence par :",
+"per": 0.0,
+"spelling": null
+},
 "salami commence par|,": {
 "h": "cd1a679ef8d5f557",
 "say": "salami commence par :",
@@ -30429,6 +31683,12 @@
 "h": "9b5c3ba1cdbbe677",
 "say": "salé commence par :",
 "per": 0.083,
+"spelling": null
+},
+"sapin commence par|,": {
+"h": "b2bb7e165b712ce5",
+"say": "Sapin commence par :",
+"per": 0.0,
 "spelling": null
 },
 "sapin|": {
@@ -30443,6 +31703,18 @@
 "per": 0.0,
 "spelling": null
 },
+"savon commence par|,": {
+"h": "271f0a1ae600d6e2",
+"say": "Savon commence par :",
+"per": 0.0,
+"spelling": null
+},
+"seau commence par|,": {
+"h": "0fb485f320f8d7a2",
+"say": "Seau commence par :",
+"per": 0.1,
+"spelling": null
+},
 "seau|": {
 "h": "ab6710f26e4eb37c",
 "say": "seau",
@@ -30452,6 +31724,12 @@
 "seau|,": {
 "h": "19c67fc61c88b721",
 "say": "seau,",
+"per": 0.0,
+"spelling": null
+},
+"serpent commence par|,": {
+"h": "d1b280db6f5f9e8d",
+"say": "Serpent commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30480,8 +31758,8 @@
 "spelling": "si"
 },
 "sofa commence par|,": {
-"h": "2ac6e3c78dcfb28f",
-"say": "sofa commence par :",
+"h": "fc650037a99261c2",
+"say": "Sofa commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30489,6 +31767,12 @@
 "h": "7234a57ddfa9d352",
 "say": "sol…",
 "per": 0.143,
+"spelling": null
+},
+"soleil commence par|,": {
+"h": "a429380782f50aa8",
+"say": "Soleil commence par :",
+"per": 0.0,
 "spelling": null
 },
 "soleil|": {
@@ -30512,6 +31796,18 @@
 "sort|,": {
 "h": "1b20d3f987a8accc",
 "say": "sort :",
+"per": 0.0,
+"spelling": null
+},
+"soupe commence par|,": {
+"h": "74decbb03096fdb3",
+"say": "Soupe commence par :",
+"per": 0.0,
+"spelling": null
+},
+"souris commence par|,": {
+"h": "53dc38d51b246446",
+"say": "Souri commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30539,9 +31835,21 @@
 "per": 0.0,
 "spelling": "sue"
 },
+"suis la lettre avec ton doigt|.": {
+"h": "bf7abe002867beaf",
+"say": "Suis la lettre avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
 "suis le crayon de mona avec ton doigt|.": {
 "h": "4970e466fed3b890",
 "say": "Suis le crayon de Mona avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"suis les lettres avec ton doigt|.": {
+"h": "4aeae8f87b41c22d",
+"say": "Suis les lettres avec ton doigt.",
 "per": 0.0,
 "spelling": null
 },
@@ -30593,6 +31901,18 @@
 "per": 0.0,
 "spelling": null
 },
+"télé commence par|,": {
+"h": "daae9be98238f37d",
+"say": "Télé commence par :",
+"per": 0.0,
+"spelling": null
+},
+"télévision commence par|,": {
+"h": "a45a41695444142a",
+"say": "Télévision commence par :",
+"per": 0.0,
+"spelling": null
+},
 "télévision|": {
 "h": "1cc6247adee11fb3",
 "say": "télévision",
@@ -30623,15 +31943,33 @@
 "per": 0.167,
 "spelling": "ti"
 },
+"tigre commence par|,": {
+"h": "67a01b52a84a0a12",
+"say": "Tigre commence par :",
+"per": 0.0,
+"spelling": null
+},
 "tipi commence par|,": {
 "h": "133b2df7752d3c7b",
 "say": "tipi commence par :",
 "per": 0.083,
 "spelling": null
 },
+"tiroir commence par|,": {
+"h": "de96e79a02c09041",
+"say": "Tiroir commence par :",
+"per": 0.0,
+"spelling": null
+},
 "togo commence par|,": {
 "h": "f445596f7cb921c8",
 "say": "Togo commence par :",
+"per": 0.0,
+"spelling": null
+},
+"tomate commence par|,": {
+"h": "8a8b21d1ee789cb1",
+"say": "Tomate commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30656,6 +31994,12 @@
 "tort|,": {
 "h": "d272e7c075716ac2",
 "say": "tort…",
+"per": 0.0,
+"spelling": null
+},
+"tortue commence par|,": {
+"h": "454df2a2c2bfba09",
+"say": "Tortue commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -30701,6 +32045,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tournesol commence par|,": {
+"h": "36dc94ae2be70e9f",
+"say": "Tournesol commence par :",
+"per": 0.0,
+"spelling": null
+},
 "trac|,": {
 "h": "67523cfa6a8cc3b0",
 "say": "trac…",
@@ -30725,6 +32075,24 @@
 "per": 0.0,
 "spelling": null
 },
+"trace la lettre|,": {
+"h": "bb69fb1221ae7534",
+"say": "Trace la lettre,",
+"per": 0.0,
+"spelling": null
+},
+"trace les deux lettres|,": {
+"h": "d111b36a74cc768b",
+"say": "Trace les deux lettres,",
+"per": 0.0,
+"spelling": null
+},
+"tracteur commence par|,": {
+"h": "f7aef7d3eef01bfb",
+"say": "Tracteur commence par :",
+"per": 0.0,
+"spelling": null
+},
 "tracteur|": {
 "h": "8e566471fb706bf1",
 "say": "tracteur",
@@ -30734,6 +32102,12 @@
 "tracteur|,": {
 "h": "96078ca84a2269e7",
 "say": "tracteur,",
+"per": 0.0,
+"spelling": null
+},
+"train commence par|,": {
+"h": "97497849d1f9722b",
+"say": "Train commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -31277,9 +32651,21 @@
 "per": 0.0,
 "spelling": null
 },
+"trouve trois fois|,": {
+"h": "3b491006360d724b",
+"say": "Trouve trois fois :",
+"per": 0.0,
+"spelling": null
+},
 "tu as bien compris l'histoire|.": {
 "h": "7e8f7a32c8730fbf",
 "say": "Tu as bien compris l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"tu as écrit|,": {
+"h": "3816dd8d97c0a843",
+"say": "Tu as écrit :",
 "per": 0.0,
 "spelling": null
 },
@@ -31343,6 +32729,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tulipe commence par|,": {
+"h": "b49c5439ea683b45",
+"say": "Tulipe commence par :",
+"per": 0.0,
+"spelling": null
+},
 "ture|,": {
 "h": "8dba94eb5812b061",
 "say": "ture :",
@@ -31355,9 +32747,27 @@
 "per": 0.0,
 "spelling": "u"
 },
+"un son après l'autre|.": {
+"h": "ab9a331cd8c1f4a0",
+"say": "un son après l'autre.",
+"per": 0.0,
+"spelling": null
+},
 "une nouvelle histoire t'attend|.": {
 "h": "b5088c58c6406d90",
 "say": "Une nouvelle histoire t'attend !",
+"per": 0.0,
+"spelling": null
+},
+"usine commence par|,": {
+"h": "2dffe2d0da93b406",
+"say": "Usine commence par :",
+"per": 0.0,
+"spelling": null
+},
+"usine|.": {
+"h": "8db5a33c0fabeb83",
+"say": "usine.",
 "per": 0.0,
 "spelling": null
 },
@@ -31366,6 +32776,12 @@
 "say": "va,",
 "per": 0.0,
 "spelling": "va"
+},
+"vache commence par|,": {
+"h": "0fa52a6c75e14232",
+"say": "Vache commence par :",
+"per": 0.0,
+"spelling": null
 },
 "vache|": {
 "h": "82ba0ed19eae1f51",
@@ -31392,8 +32808,8 @@
 "spelling": null
 },
 "vélo commence par|,": {
-"h": "7daf5cb27beba91b",
-"say": "vélo commence par :",
+"h": "8ea40f046180bccf",
+"say": "Vélo commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -31415,6 +32831,36 @@
 "per": 0.0,
 "spelling": null
 },
+"violon commence par|,": {
+"h": "046337d5b3aa74a2",
+"say": "Violon commence par :",
+"per": 0.0,
+"spelling": null
+},
+"vis commence par|,": {
+"h": "09553f6b47b86b11",
+"say": "Vis commence par :",
+"per": 0.0,
+"spelling": null
+},
+"voici un autre son|.": {
+"h": "cfc150b17935e611",
+"say": "Voici un autre son.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son qui s'écrit avec deux lettres|.": {
+"h": "0c92ed4e6d470011",
+"say": "Voici un son qui s'écrit avec deux lettres.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son|.": {
+"h": "5e670058f8f592eb",
+"say": "Voici un son.",
+"per": 0.0,
+"spelling": null
+},
 "voici une lettre capitale|.": {
 "h": "01737c00ee34e466",
 "say": "Voici une lettre capitale.",
@@ -31424,6 +32870,12 @@
 "voici une lettre en capitale et en petit|.": {
 "h": "3fe91ca4fec6346b",
 "say": "Voici une lettre, en capitale et en petit.",
+"per": 0.0,
+"spelling": null
+},
+"voiture commence par|,": {
+"h": "a158efd8f90f9c41",
+"say": "Voiture commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -31442,6 +32894,12 @@
 "voix|,": {
 "h": "cf0f80f7c26fb939",
 "say": "voix…",
+"per": 0.0,
+"spelling": null
+},
+"volcan commence par|,": {
+"h": "b4e3a2b5f7583beb",
+"say": "Volcan commence par :",
 "per": 0.0,
 "spelling": null
 },

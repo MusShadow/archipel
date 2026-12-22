@@ -190,7 +190,7 @@ with sync_playwright() as pw:
     page.wait_for_timeout(300)
     page.fill('input[aria-label="Prénom"]', "Lou")
     page.click("text=Lit des syllabes")
-    page.click('.opts >> nth=1 >> text="20"')
+    page.click('.field:has-text("compte") .opts >> text="20"')
     shot(page, "02-profil")
     page.click("text=Créer le profil")
     page.click("text=C'est parti pour Lou")

@@ -154,6 +154,11 @@ export const SCREENS_CSS = `
 .gchips{display:flex;flex-wrap:wrap;gap:6px}
 .gchip{min-width:40px;padding:8px 10px;border-radius:10px;border:1px solid #D8CDB8;background:#fff;font-family:Andika,system-ui,sans-serif;font-size:18px;cursor:pointer}
 .gchip.on{background:#FFE0D3;border-color:#FF7F50}
+.gchip[data-son]{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:52px;min-height:56px;padding:6px 10px;color:#273043}
+.gchip[data-son] i{font:600 12px/1 Inter,system-ui,sans-serif;min-height:12px;color:#4A5468}
+.gchip.son-connu{background:#FFE0D3;border-color:#FF7F50}
+.gchip.son-acquis{background:#D5F0E1;border-color:#1E7A50;border-width:2px}
+.gchip.son-retrouve,.gchip.son-montre,.gchip.son-vu{background:#F2F7FF;border-color:#7FA6DC}
 .p-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .p-list{display:flex;flex-direction:column;gap:8px}
 .p-item{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #F0E8DA}

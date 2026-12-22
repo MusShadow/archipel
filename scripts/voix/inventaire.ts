@@ -22,8 +22,8 @@ window.addEventListener("error", (e: any) => e.preventDefault?.());
 const root = join(import.meta.dir, "../..");
 const { speech } = await import("../../src/services");
 const { app, createProfile } = await import("../../src/app");
-const { ACTIVITIES, ISLAND_SPOKEN } = await import("../../src/activities");
-const { PRAISE, PRAISE_AFTER_EFFORT, RETRY, DEFIS, knownSet, SAY_SYL, WORDS } = await import("../../src/content");
+const { ACTIVITIES, ISLAND_SPOKEN, dortEncore } = await import("../../src/activities");
+const { PRAISE, PRAISE_AFTER_EFFORT, RETRY, DEFIS, DEFIS_PREMIERS_PAS, knownSet, SAY_SYL, WORDS } = await import("../../src/content");
 const { makeRng } = await import("../../src/core");
 const { FLAGS, CONTINENTS, cap } = await import("../../src/flags");
 const { DRAWINGS } = await import("../../src/drawings");
@@ -155,7 +155,8 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // séances simulées n'en voit qu'une partie).
 // Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
-for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire"]) {
+// Lot 2 : « Les sons de Mona » (les 26 sons, leurs mots repères, les premiers sons et les mots à composer).
+for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }
@@ -195,7 +196,7 @@ add("Demande à un adulte de t'écrire une histoire, dans l'espace parent.");
 const entries = [...ACTIVITIES.map((a) => ({ island: a.island, title: a.title, pitch: a.pitch })), ...extra];
 for (const id of islands) {
   const I = cap(ISLAND_SPOKEN[id]);
-  add(`${I} dort encore. Elle se réveillera bientôt !`);
+  add(dortEncore(id));
   const here = entries.filter((e) => e.island === id);
   // Toutes les sous-listes d'activités présentées (certaines peuvent être fermées), puis le conseil.
   const subsets = (1 << here.length);
@@ -232,17 +233,17 @@ add("Voici ton carnet. Touche une gommette pour savoir pourquoi tu l'as gagnée.
 add("Celle-ci, c'est ton passeport d'explorateur : tu as réussi le grand départ !");
 {
   // livraison 3 : le carnet qu'on feuillette, Plume nomme chaque rubrique en y arrivant
-  const { PAROLES_CARNET, VIDES_CARNET } = await import("../../src/screens/carnet");
-  for (const t of [...Object.values(PAROLES_CARNET), ...Object.values(VIDES_CARNET)]) add(t);
+  const { PAROLES_CARNET, PASSEPORT_PLUS_TARD, VIDES_CARNET } = await import("../../src/screens/carnet");
+  for (const t of [...Object.values(PAROLES_CARNET), ...Object.values(VIDES_CARNET), PASSEPORT_PLUS_TARD]) add(t);
 }
 where = "fin";
-for (const list of Object.values(DEFIS)) for (const defi of list) {
+for (const list of [...Object.values(DEFIS), ...Object.values(DEFIS_PREMIERS_PAS)]) for (const defi of list) {
   add(`Merci pour ce voyage, ${N} ! Ton défi pour la maison : ${defi}`);
   add(`Le soleil se couche. Bravo pour ce beau voyage, ${N} ! Ton défi pour la maison : ${defi}`);
 }
 where = "depart";
 add(`Bienvenue sur l'archipel, ${N} ! Avant le grand départ, j'ai trois petits jeux pour mieux te connaître. Tu es prêt ?`);
-for (const x of ["Basile a besoin d'aide à son marché.", "Mona veut jouer avec les mots.", "On prépare le voyage avec les drapeaux du monde."]) add(x);
+for (const x of ["Basile a besoin d'aide à son marché.", "Mona veut jouer avec les mots.", "On prépare le voyage avec les drapeaux du monde.", "Rico a mélangé toutes ses formes."]) add(x);
 add(`Bravo ${N} ! Tu as gagné ta première gommette : ton passeport d'explorateur. En route pour l'archipel !`);
 where = "dessin";
 for (const d of DRAWINGS as any[]) {

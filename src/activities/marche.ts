@@ -1,4 +1,5 @@
 // Île des Nombres — « Le marché de Basile » : quantités, compléments à 10, dizaines et unités.
+import { nombreDeChoix } from "../parcours";
 import type { ActivityModule, Item, View } from "../host";
 import { imageImagier } from "../imagier";
 import { urlImage } from "../images";
@@ -124,7 +125,8 @@ export const marche: ActivityModule<MarketItem> = {
     const f = choisirFruit(ctx.objets), fruit = f.id;
     if (level <= 1) {
       const n = r.int(1, 4);
-      return { kind: "voir", n, fruit, choices: r.shuffle([n, ...near(n, 1, 5, r.next).slice(0, 2)]), skill: "NUM.VOIR.4", difficulty: -1, form: "image", guess: 1 / 3, level, prompt: consigne({ kind: "voir", n }, f) };
+      const nc = nombreDeChoix(ctx.profile, "NUM.VOIR.4", 3);
+      return { kind: "voir", n, fruit, choices: r.shuffle([n, ...near(n, 1, 5, r.next).slice(0, nc - 1)]), skill: "NUM.VOIR.4", difficulty: -1, form: "image", guess: 1 / nc, level, prompt: consigne({ kind: "voir", n }, f) };
     }
     if (level === 2) {
       const n = r.int(3, 7);

@@ -10,8 +10,12 @@ import { DECORS_ILES, PERSONNAGES } from "./illustrations";
 import { urlImage } from "./images";
 import { dots, h, icon, sleep, wobble } from "./ui";
 import { imagerEmojis } from "./lexique";
+import { exercicesPartie, niveauMax } from "./parcours";
+import { sansSons } from "./voix";
 
-export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number }
+// pause (livraison 6, lot 2) : après la question, le temps de répondre tout haut avant que Plume lise les réponses (ms) ;
+// ces réponses s'écoutent (les coquillages de Mona) : avec « Répondre après la question », elles s'éveillent une fois dites.
+export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number; pause?: number }
 // objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
 export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
 // finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
@@ -22,6 +26,8 @@ export interface RoundSummary { items: number; firstTry: number; helped: number;
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
   id: ActivityId; title: string; domain: DomainId; island: string; host: string;
+  /** Un nom plus court, sur l'étiquette de son lieu, quand la place manque (« Les sons » pour « Les sons de Mona »). */
+  court?: string;
   /** Les images de l'hôte à côté du jeu, si ce ne sont pas les siennes (lot D : Octave en combinaison, au volcan). */
   hoteImages?: string;
   maxLevel: number; items: number; skills: string[];
@@ -30,7 +36,8 @@ export interface ActivityModule<I extends Item = Item> {
   render(item: I, view: View): void;
   hint(item: I, step: number, view: View): string;
   intro?(item: I, ctx: Ctx): { text: string; el: HTMLElement } | null;
-  onResult?(item: I, firstTry: boolean, ctx: Ctx, summary: RoundSummary): void;
+  /** l'exercice est réussi ; firstTry : sans erreur ; aides : le nombre d'aides reçues (0 : tout seul) */
+  onResult?(item: I, firstTry: boolean, ctx: Ctx, summary: RoundSummary, aides?: number): void;
   sticker(summary: RoundSummary, ctx: Ctx): StickerSpec;
   tip(item: I): string;
   // Phrase dite après une bonne réponse : elle redit ce qui a été trouvé (« Oui, c'est le drapeau du Japon ! »).
@@ -159,13 +166,16 @@ export type ExitReason = "done" | "early" | "calm";
 export function activityScreen(mod: ActivityModule<any>, onExit: (summary: RoundSummary | null, reason: ExitReason) => void, opts: RoundOptions = {}): { el: HTMLElement; cleanup: () => void } {
   // Les tests de bout en bout peuvent raccourcir une partie (__archipelTest.exercices) sans couper ses scènes.
   const essai = (globalThis as { __archipelTest?: { graine?: number; exercices?: number } }).__archipelTest;
-  const total = opts.items ?? essai?.exercices ?? mod.items;
   const p = app.profile!;
+  const total = opts.items ?? essai?.exercices ?? exercicesPartie(mod, p);
   // Graine du hasard des exercices ; les tests de bout en bout peuvent la fixer pour rejouer une séance à l'identique.
   const graine = essai?.graine;
   const rng = makeRng((graine ?? (Date.now() ^ Math.floor(Math.random() * 1e9))) >>> 0);
   const ctx: Ctx = { profile: p, rng, known: knownSet(p.knownK), now: Date.now() };
-  let stair = p.stairs[mod.id] ?? { level: mod.startLevel(p), up: 0, down: 0 };
+  // « Premiers pas » (D32) : le niveau s'arrête plus tôt ; un niveau plus haut, gagné dans l'autre parcours, est gardé tel quel.
+  const plafond = niveauMax(mod, p);
+  const garde = p.stairs[mod.id], plusHaut = garde && garde.level > plafond ? garde : null;
+  let stair = plusHaut ? { level: plafond, up: 0, down: 0 } : garde ?? { level: Math.min(plafond, mod.startLevel(p)), up: 0, down: 0 };
   const summary: RoundSummary = { items: 0, firstTry: 0, helped: 0, errors: 0, last: null, learned: [] };
   // Les exercices déjà faits dans la séance, pour cette activité (sans séance : pour cet écran), et ceux des séances
   // précédentes, gardés dans le profil.
@@ -217,8 +227,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     const now = Date.now();
     p.skills[current.skill] = applyEvidence(p.skills[current.skill] ?? newSkill(), ev, now);
     p.log.push({ t: now, activity: mod.id, level: current.level, skill: current.skill, correct, hints, form: current.form, ms: now - itemStart });
-    stair = (opts.fast ? fastStep : stepStaircase)(stair, correct && hints === 0, !correct, mod.maxLevel);
-    p.stairs[mod.id] = stair;
+    stair = (opts.fast ? fastStep : stepStaircase)(stair, correct && hints === 0, !correct, plafond);
+    p.stairs[mod.id] = plusHaut ?? stair;
     app.save();
   }
 
@@ -284,7 +294,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     imagerEmojis(stage);
     options = spokenOptions(stage);
     for (const o of options) if (o.card) addSpeaker(o);
-    if (p.attendreConsigne) endormir(item.prompt); else reveiller();
+    if (p.attendreConsigne) endormir(item.prompt, item.pause ? item.pause + 1800 * options.length : 0); else reveiller();
     sayPrompt();
   }
 
@@ -303,13 +313,13 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     signal = Date.now();
     if (!reduit()) oreille.animate?.([{ transform: "scale(1)" }, { transform: "scale(1.1)" }, { transform: "scale(1)" }], { duration: 320, easing: "ease-out" });
   }
-  function endormir(texte: string) {
+  function endormir(texte: string, plus = 0) {
     ecoute = true;
     clearTimeout(finEcoute);
     stage.classList.add("ecoute");
     stage.setAttribute("aria-busy", "true");
     oreille.classList.add("oreille-ecoute");
-    finEcoute = setTimeout(reveiller, Math.min(16000, 4000 + texte.length * 90));
+    finEcoute = setTimeout(reveiller, Math.min(16000, 4000 + texte.length * 90) + plus);
   }
   function reveiller() {
     clearTimeout(finEcoute);
@@ -328,6 +338,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   // Un doigt posé pendant la question et levé après : son « clic » ne répond pas non plus.
   let tenu = false;
   const pasEncore = (e: Event) => {
+    if ((e.target as Element | null)?.closest?.("[data-adulte]")) return; // le bouton de l'adulte répond tout de suite
     const t = e.type, pose = t === "pointerdown" || t === "touchstart" || t === "mousedown";
     if (!ecoute) {
       if (pose) tenu = false;
@@ -355,19 +366,38 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     const list = optionsInPrompt(options, current.prompt) ? [] : options;
     speech.say(current.prompt).then(async () => {
       if (run !== reading) return;
-      reveiller(); // la question a été dite jusqu'au bout : les réponses s'éveillent
-      readingOptions = true;
-      for (const o of list) {
-        if (run !== reading || !alive || locked || !o.el.isConnected) break;
-        o.el.classList.add("saying");
-        await speech.say(o.text);
-        o.el.classList.remove("saying");
-      }
-      if (run === reading) readingOptions = false;
+      // la question a été dite jusqu'au bout : les réponses s'éveillent (celles qui s'écoutent : une fois dites, plus bas)
+      const aEcouter = !!current?.pause && list.length > 0;
+      if (!aEcouter) reveiller();
+      // (toucher l'écran pendant le temps de répondre tout haut n'annule pas la lecture qui suit)
+      if (aEcouter) await sleep(current!.pause!);
+      if (await direReponses(run, list)) reveiller();
     });
   }
+  /** Plume dit les réponses l'une après l'autre ; faux si autre chose a pris la parole entre-temps. */
+  async function direReponses(run: number, list: SpokenOption[]): Promise<boolean> {
+    if (run !== reading) return false;
+    readingOptions = true;
+    for (const o of list) {
+      if (run !== reading || !alive || locked || !o.el.isConnected) break;
+      o.el.classList.add("saying");
+      await speech.say(o.text);
+      o.el.classList.remove("saying");
+    }
+    if (run !== reading) return false;
+    readingOptions = false;
+    return true;
+  }
+  // Des réponses qui s'écoutent (les coquillages de Mona) sont redites après une erreur ou une aide : « écoute encore ».
+  function redireReponses(apres: Promise<void>) {
+    if (!current?.pause || !options.length) return;
+    const run = reading;
+    void apres.then(async () => { await sleep(400); if (alive && !locked) await direReponses(run, options); });
+  }
   function addSpeaker(o: SpokenOption) {
-    const b = h("span", { class: "sayit", role: "button", "aria-label": `Écouter : ${o.text}`, html: icon("sound", "#12737B", 2.4) });
+    // une activité peut donner son propre bouton d'écoute, à côté de la carte (data-ecouter)
+    const sien = o.el.parentElement?.querySelector<HTMLElement>(":scope > [data-ecouter]");
+    const b = sien ?? h("span", { class: "sayit", role: "button", "aria-label": `Écouter : ${sansSons(o.text)}`, html: icon("sound", "#12737B", 2.4) });
     const hear = (e: Event) => {
       e.stopPropagation(); e.preventDefault();
       if (locked) return;
@@ -378,13 +408,15 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     };
     b.addEventListener("pointerdown", (e) => e.stopPropagation());
     b.addEventListener("click", hear);
+    if (sien) return;
     o.el.classList.add("hasay");
     o.el.appendChild(b);
   }
   // Ce que l'activité ajoute plus tard (une réponse dévoilée, une étape) prend aussi les images de l'imagier.
   if (typeof MutationObserver !== "undefined") new MutationObserver(() => { if (alive) imagerEmojis(stage); }).observe(stage, { childList: true, subtree: true });
   // Un geste de l'enfant pendant la lecture des réponses l'arrête (sauf le haut-parleur, qui relance la sienne).
-  stage.addEventListener("pointerdown", () => { if (readingOptions) { stopReading(); speech.stop(); } });
+  // (le bouton de l'adulte non plus : son appui long peut être relâché trop tôt, et les réponses doivent être dites)
+  stage.addEventListener("pointerdown", (e) => { if (readingOptions && !(e.target as Element | null)?.closest?.("[data-adulte]")) { stopReading(); speech.stop(); } });
 
   function answer(correct: boolean, el: Element | null, retry?: string) {
     if (!alive || locked || !current) return; // écran quitté : une animation en retard ne répond plus à sa place
@@ -410,7 +442,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       summary.items++; summary.last = current;
       if (firstTry) summary.firstTry++; else summary.helped++;
       errorsInRow = 0;
-      mod.onResult?.(current, attempts === 0, ctx, summary);
+      mod.onResult?.(current, attempts === 0, ctx, summary, hints);
       app.save();
       const line = mod.success?.(current);
       const pool = firstTry ? PRAISE : PRAISE_AFTER_EFFORT;
@@ -429,7 +461,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       if (errorsInRow >= 4) { errorsInRow = 0; offerCalm(); return; }
       if (attempts >= 3) giveHint(4);
       else if (attempts === 2) giveHint(Math.max(hints + 1, 2));
-      else speech.say(retry ?? pick(RETRY));
+      else redireReponses(speech.say(retry ?? pick(RETRY)));
     }
   }
 
@@ -449,7 +481,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     hints = Math.min(4, target ?? hints + 1);
     const text = mod.hint(current, hints, view);
     hote?.expr("pensif", false, 2600);
-    if (text) speech.say(text);
+    if (text) { const dit = speech.say(text); if (hints < 4) redireReponses(dit); }
   }
 
   function offerCalm() {
@@ -465,13 +497,17 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   }
 
   function askExit() {
+    // la question et les réponses se taisent : sinon, une réponse coupait « Tu veux revenir à la carte ? »
+    const coupee = ecoute;
+    stopReading();
     const ov = h("div", { class: "overlay" },
       h("div", { class: "sheet" },
         h("p", { class: "title", style: "font-size:28px;margin:0" }, "Revenir à la carte ?"),
         h("div", { class: "row" },
           // pendant la scène de la fin, les exercices sont faits : la partie compte comme finie (la gommette arrive)
           h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); finish(!clos); } }, "Oui"),
-          h("button", { type: "button", class: "bigbtn alt", onclick: () => ov.remove() }, "Non, je reste"))));
+          // la question n'avait pas fini d'être posée (« Répondre après la question ») : Plume la reprend, les réponses s'éveillent après
+          h("button", { type: "button", class: "bigbtn alt", onclick: () => { ov.remove(); if (coupee && ecoute) sayPrompt(); } }, "Non, je reste"))));
     screen.appendChild(ov);
     speech.say("Tu veux revenir à la carte ?");
   }
@@ -485,7 +521,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   function exit(s: RoundSummary | null, why: ExitReason) {
     alive = false;
     app.addMinutes(mod.domain, Date.now() - t0, mod.id);
-    p.stairs[mod.id] = stair;
+    p.stairs[mod.id] = plusHaut ?? stair;
     app.save();
     onExit(s, why);
   }
@@ -552,7 +588,7 @@ export const PEAU_ACTIVITE_CSS = `
 
 // Ce qui répond aux appuis de l'enfant dans un exercice (le plus extérieur seulement : une carte, pas son image).
 const CIBLES = "button,[role=button],.card,.tile,.pad,[data-t],[data-c],[data-n]";
-const REPONSES = `:is(${CIBLES}):not(:is(${CIBLES}) *):not([aria-disabled="true"])`;
+const REPONSES = `:is(${CIBLES}):not(:is(${CIBLES}) *):not([aria-disabled="true"]):not([data-adulte])`;
 export const CADRE_CSS = `
 .fondu{position:absolute;inset:0;z-index:100;pointer-events:none}
 .garde-appui{position:fixed;inset:0;z-index:2147483000;background:transparent;touch-action:none;-webkit-tap-highlight-color:transparent}

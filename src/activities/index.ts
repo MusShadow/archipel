@@ -11,6 +11,7 @@ import { dechets } from "./dechets";
 import { dechetsStickerSVG } from "./dechets_art";
 import { drapeau, flagStickerSVG } from "./drapeau";
 import { ecrire, lettreStickerSVG } from "./ecrire";
+import { sons, sonStickerSVG } from "./sons";
 import { flotte } from "./flotte";
 import { formes } from "./formes";
 import { goutte } from "./goutte";
@@ -27,7 +28,7 @@ import { triStickerSVG } from "./tri_art";
 import { volcan } from "./volcan";
 import { volcanStickerSVG } from "./volcan_art";
 
-export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, ecrire];
+export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, ecrire];
 export const ACTIVITY_BY_ID: Record<string, ActivityModule<any>> = Object.fromEntries(ACTIVITIES.map((a) => [a.id, a]));
 export const ACTIVITIES_BY_ISLAND: Record<string, ActivityModule<any>[]> = {};
 for (const a of ACTIVITIES) (ACTIVITIES_BY_ISLAND[a.island] ??= []).push(a);
@@ -41,6 +42,8 @@ export const META: ActivityMeta[] = [
 ];
 export const META_BY_ID: Record<string, ActivityMeta> = Object.fromEntries(META.map((m) => [m.id, m]));
 
+/** Une île sans activité pour cet enfant (« Premiers pas ») : le Port est « il », les îles sont « elles ». */
+export const dortEncore = (id: string) => { const nom = ISLAND_SPOKEN[id]; return `${nom.charAt(0).toUpperCase()}${nom.slice(1)} dort encore. ${id === "port" ? "Il" : "Elle"} se réveillera bientôt !`; };
 export const ISLAND_SPOKEN: Record<string, string> = {
   nombres: "l'île des Nombres", mots: "l'île des Mots", port: "le Port des Voyages", enigmes: "l'île des Énigmes",
   decouvertes: "l'île des Découvertes", atelier: "l'île de l'Atelier", coeur: "l'île du Cœur",
@@ -64,6 +67,7 @@ export function stickerArt(kind: string, ref?: string): string {
   if (kind === "dechets") return dechetsStickerSVG(ref);
   if (kind === "dessin") return drawingStickerSVG(ref);
   if (kind === "lettre") return lettreStickerSVG(ref);
+  if (kind === "son") return sonStickerSVG(ref);
   if (kind === "chiffre") return chiffreStickerSVG(ref);
   return appleStickerSVG();
 }

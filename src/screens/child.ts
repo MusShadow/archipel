@@ -1,14 +1,15 @@
 // Écrans de l'enfant : accueil, carte de l'archipel, gommettes, coin calme, carnet, coucher du soleil.
-import { ACTIVITIES, ISLAND_SPOKEN, META_BY_ID, stickerArt } from "../activities";
+import { ACTIVITIES, ISLAND_SPOKEN, META_BY_ID, dortEncore, stickerArt } from "../activities";
 import { app } from "../app";
 import { FACES, ISLANDS } from "../art_static";
-import { DEFIS, knownSet } from "../content";
+import { DEFIS, DEFIS_PREMIERS_PAS, knownSet } from "../content";
 import { makeRng, suggestMissions, type ActivityId, type DomainId } from "../core";
 import { DRAWING_BY_ID, drawingSVG } from "../drawings";
 import { cap } from "../flags";
 import { emoji } from "../lexique";
 import { activityScreen, isAvailable, type ActivityModule, type RoundSummary, type StickerSpec } from "../host";
 import { MOUVEMENTS, type IleId } from "../design/jetons";
+import { COMPETENCES_PREMIERS_PAS, activiteOuverte, premiersPas } from "../parcours";
 import { ilesV2 } from "../iles";
 import { nav } from "../nav";
 import { sfx, speech, voice, type Profile } from "../services";
@@ -153,16 +154,20 @@ interface Entry {
   plan?: { id: ActivityId; domain: DomainId; skills: string[] };
 }
 const MIRROR_CARD = `<svg viewBox="0 0 60 44" aria-hidden="true" style="display:block;width:1.3em;height:.95em"><path d="M30 4 V40" stroke="#5B6475" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><path d="M28 22 C20 6 6 8 6 18 C6 28 18 30 28 26" fill="#8C6BE0" stroke="#273043" stroke-width="2"/><path d="M32 22 C40 6 54 8 54 18 C54 28 42 30 32 26" fill="#8C6BE0" stroke="#273043" stroke-width="2"/></svg>`;
+// « Premiers pas » (D32) : seulement les activités de ce parcours ; les écrans à part gardés sont le dessin, le miroir et
+// le coin calme. Une île sans activité dort sur la carte.
+const A_PART_PREMIERS_PAS = ["dessin", "miroir", "calme"];
 function entries(p: Profile): Entry[] {
-  const mods: Entry[] = ACTIVITIES.map((a) => ({ id: a.id, island: a.island, title: a.title, card: a.card, pitch: a.pitch, mod: a, available: a.available ? (q: Profile) => a.available!(q) : undefined, lockedReason: a.lockedReason, plan: { id: a.id, domain: a.domain, skills: a.skills } }));
+  const mods: Entry[] = ACTIVITIES.filter((a) => activiteOuverte(a.id, p)).map((a) => ({ id: a.id, island: a.island, title: a.title, card: a.card, pitch: a.pitch, mod: a, available: a.available ? (q: Profile) => a.available!(q) : undefined, lockedReason: a.lockedReason, plan: { id: a.id, domain: a.domain, skills: a.skills } }));
+  const aPart = (e: Entry) => !premiersPas(p) || A_PART_PREMIERS_PAS.includes(e.id);
   const flag = p.myFlag ?? { layout: "v3", colors: ["bleu", "jaune", "vert"], symbol: "etoile", symbolColor: "blanc" };
-  return [...mods,
+  return [...mods, ...([
     { id: "dessin", island: "atelier", title: "Dessine pas à pas", card: `<span style="display:block;width:1.1em;height:1.1em">${drawingSVG(DRAWING_BY_ID.chat, { stroke: 3 })}</span>`, pitch: "Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki.", open: (back) => drawPicker(back), plan: { id: "dessin", domain: "atelier", skills: META_BY_ID.dessin.skills } },
     { id: "miroir", island: "atelier", title: "Le miroir de Kiki", card: MIRROR_CARD, pitch: "Le miroir de Kiki, pour dessiner des deux côtés à la fois.", open: (back) => mirrorScreen(() => back()) },
     { id: "histoires", island: "mots", title: "Mes histoires", card: emoji("📖"), pitch: "Mes histoires, pour lire les histoires écrites rien que pour toi.", available: (q) => q.stories.length > 0, lockedReason: "Demande à un adulte de t'écrire une histoire, dans l'espace parent.", open: (back) => storyShelf(back), plan: { id: "histoires", domain: "lecture", skills: META_BY_ID.histoires.skills } },
     { id: "monDrapeau", island: "port", title: "Le drapeau de mon île", card: `<span style="display:block;width:1.3em;height:.9em">${myFlagSVG(flag)}</span>`, pitch: "Le drapeau de ton île, pour inventer ton propre drapeau.", open: (back) => myFlagScreen(() => back()) },
     { id: "calme", island: "coeur", title: "Le coin calme", card: `<span style="display:block;width:1em;height:1em">${PICO}</span>`, pitch: "Le coin calme, pour respirer avec Pico.", open: (back) => calmScreen(() => back()) },
-  ];
+  ] as Entry[]).filter(aPart)];
 }
 const islandOf = (id: string) => META_BY_ID[id]?.island ?? "";
 const ok = (e: Entry, p: Profile) => !e.available || e.available(p);
@@ -171,14 +176,18 @@ const ok = (e: Entry, p: Profile) => !e.available || e.available(p);
 // équilibre entre domaines, objectifs du parent), sur deux îles différentes si possible.
 function missionsFor(p: Profile): string[] {
   const list = entries(p).filter((e) => e.plan && ok(e, p));
+  // « Premiers pas » : le moteur ne regarde que les compétences de ce parcours, sinon celles qu'on n'y travaille jamais
+  // restent « à la frontière », et la même activité est proposée tous les jours
   const plan = suggestMissions({
-    activities: list.map((e) => e.plan!),
+    activities: list.map((e) => (premiersPas(p) && e.id !== "dessin" ? { ...e.plan!, skills: e.plan!.skills.filter((s) => COMPETENCES_PREMIERS_PAS.includes(s)) } : e.plan!)),
     skills: p.skills, minutesByDomain: app.minutesThisWeek(p), goals: p.goals, now: Date.now(),
   }, Math.random, list.length);
   const out: string[] = [];
   for (const id of plan) if (out.length < 2 && !out.some((o) => islandOf(o) === islandOf(id))) out.push(id);
   return out;
 }
+
+export { entries as lieuxDe, missionsFor as missionsPour };
 
 let lastLine = "";
 function say(line: string) { lastLine = line; return speech.say(line); }
@@ -338,7 +347,7 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
     if (leaving) return; // Plume vole déjà vers une île : la première choisie l'emporte
     g.classList.remove("tapped"); void (g as HTMLElement).offsetWidth; g.classList.add("tapped");
     const acts = all.filter((e) => e.island === id);
-    if (!acts.length) { sfx.soft(); say(`${cap(ISLAND_SPOKEN[id])} dort encore. Elle se réveillera bientôt !`); return; }
+    if (!acts.length) { sfx.soft(); say(dortEncore(id)); return; }
     sfx.tap();
     const advised = acts.find((a) => missionActs.includes(a.id)) ?? acts.find((a) => a.plan && ok(a, p!)) ?? acts.find((a) => ok(a, p!));
     // Île dessinée : Plume s'envole vers elle, puis son écran s'ouvre (chaque lieu y ouvre son activité). Pendant le vol,
@@ -430,6 +439,7 @@ function islandScreen(id: IleId, acts: Entry[], advised: Entry | undefined) {
   const { el, vivant } = ecranIle(ilesV2()[id], {
     conseil: advised?.id,
     titre: (a) => byId.get(a)?.title,
+    cache: (a) => !byId.has(a) && premiersPas(p), // hors de son parcours : le lieu reste un décor
     disponible: (a) => { const e = byId.get(a); return !!e && ok(e, p); },
     onLieu: choisir,
     onRetour: () => { sfx.tap(); go(() => mapScreen()); },
@@ -582,8 +592,9 @@ export function sessionEnd(opts: { early?: boolean } = {}) {
   if (!p) { nav.start(); return; }
   const s = app.session;
   const done = s?.activities ?? [];
-  const pool = done.flatMap((id) => DEFIS[id] ?? []);
-  const defi = pick(pool.length ? pool : [...DEFIS.syllabes, ...DEFIS.marche]);
+  const defis = (id: string) => (premiersPas(p) ? DEFIS_PREMIERS_PAS[id] : undefined) ?? DEFIS[id] ?? [];
+  const pool = done.flatMap(defis);
+  const defi = pick(pool.length ? pool : [...(premiersPas(p) ? defis("chants") : DEFIS.syllabes), ...defis("marche")]);
   const stickers = s?.stickers ?? [];
   const rest = !opts.early && app.timeUp();
   app.endSession(rest);

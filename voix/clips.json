@@ -7105,6 +7105,396 @@
   ]
  },
  {
+  "key": "⟨a⟩|.",
+  "text": "⟨a⟩",
+  "say": "⟨a⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨an⟩|.",
+  "text": "⟨an⟩",
+  "say": "⟨an⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨b⟩|.",
+  "text": "⟨b⟩",
+  "say": "⟨b⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨c⟩|.",
+  "text": "⟨c⟩",
+  "say": "⟨c⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨ch⟩|.",
+  "text": "⟨ch⟩",
+  "say": "⟨ch⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨d⟩|.",
+  "text": "⟨d⟩",
+  "say": "⟨d⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨e⟩|.",
+  "text": "⟨e⟩",
+  "say": "⟨e⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨é⟩|.",
+  "text": "⟨é⟩",
+  "say": "⟨é⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨f⟩|.",
+  "text": "⟨f⟩",
+  "say": "⟨f⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨g⟩|.",
+  "text": "⟨g⟩",
+  "say": "⟨g⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨i⟩|.",
+  "text": "⟨i⟩",
+  "say": "⟨i⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨in⟩|.",
+  "text": "⟨in⟩",
+  "say": "⟨in⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨j⟩|.",
+  "text": "⟨j⟩",
+  "say": "⟨j⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨l⟩|.",
+  "text": "⟨l⟩",
+  "say": "⟨l⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨m⟩|.",
+  "text": "⟨m⟩",
+  "say": "⟨m⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨n⟩|.",
+  "text": "⟨n⟩",
+  "say": "⟨n⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨o⟩|.",
+  "text": "⟨o⟩",
+  "say": "⟨o⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨oi⟩|.",
+  "text": "⟨oi⟩",
+  "say": "⟨oi⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨on⟩|.",
+  "text": "⟨on⟩",
+  "say": "⟨on⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨ou⟩|.",
+  "text": "⟨ou⟩",
+  "say": "⟨ou⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨p⟩|.",
+  "text": "⟨p⟩",
+  "say": "⟨p⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨r⟩|.",
+  "text": "⟨r⟩",
+  "say": "⟨r⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨s⟩|.",
+  "text": "⟨s⟩",
+  "say": "⟨s⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨t⟩|.",
+  "text": "⟨t⟩",
+  "say": "⟨t⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨u⟩|.",
+  "text": "⟨u⟩",
+  "say": "⟨u⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "⟨v⟩|.",
+  "text": "⟨v⟩",
+  "say": "⟨v⟩",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:lecon",
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "0|.",
   "text": "0",
   "say": "zéro",
@@ -8211,14 +8601,18 @@
  },
  {
   "key": "ancre|.",
-  "text": "ancre",
-  "say": "ancre",
+  "text": "ancre.",
+  "say": "ancre.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8234,14 +8628,18 @@
  },
  {
   "key": "arbre|.",
-  "text": "arbre",
-  "say": "arbre",
+  "text": "arbre.",
+  "say": "arbre.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8326,14 +8724,18 @@
  },
  {
   "key": "avion|.",
-  "text": "avion",
-  "say": "avion",
+  "text": "avion !",
+  "say": "avion !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8360,13 +8762,16 @@
    "chants:consigne",
    "chants:indice",
    "dechets:option",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
   "key": "banane|.",
-  "text": "banane",
-  "say": "banane",
+  "text": "banane.",
+  "say": "banane.",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -8374,7 +8779,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8437,7 +8846,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -8467,8 +8879,8 @@
  },
  {
   "key": "bébé|.",
-  "text": "bébé",
-  "say": "bébé",
+  "text": "bébé !",
+  "say": "bébé !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -8477,7 +8889,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8501,7 +8917,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -8606,14 +9025,18 @@
  },
  {
   "key": "blé|.",
-  "text": "blé",
-  "say": "blé",
+  "text": "blé !",
+  "say": "blé !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8625,7 +9048,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -8643,8 +9069,8 @@
  },
  {
   "key": "bonbon|.",
-  "text": "bonbon",
-  "say": "bonbon",
+  "text": "bonbon !",
+  "say": "bonbon !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -8653,7 +9079,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8697,7 +9127,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -8709,7 +9142,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -8768,14 +9204,18 @@
  },
  {
   "key": "brocoli|.",
-  "text": "brocoli",
-  "say": "brocoli",
+  "text": "brocoli !",
+  "say": "brocoli !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -8790,14 +9230,18 @@
  },
  {
   "key": "bus|.",
-  "text": "bus",
-  "say": "bus",
+  "text": "bus !",
+  "say": "bus !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -9156,6 +9600,9 @@
   "words": 1,
   "fams": [
    "bip:indice",
+   "sons:aide",
+   "sons:erreur",
+   "sons:lecon",
    "syllabes:erreur",
    "syllabes:indice"
   ]
@@ -9206,7 +9653,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -9222,14 +9672,18 @@
  },
  {
   "key": "cactus|.",
-  "text": "cactus.",
-  "say": "cactus.",
+  "text": "cactus !",
+  "say": "cactus !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -9242,13 +9696,16 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
   "key": "café|.",
-  "text": "café.",
-  "say": "café.",
+  "text": "café !",
+  "say": "café !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -9257,7 +9714,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -9272,8 +9733,8 @@
  },
  {
   "key": "camion|.",
-  "text": "camion.",
-  "say": "camion.",
+  "text": "camion !",
+  "say": "camion !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -9282,7 +9743,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -9309,7 +9774,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -9332,7 +9801,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -9344,7 +9816,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -9360,14 +9835,18 @@
  },
  {
   "key": "castor|.",
-  "text": "castor.",
-  "say": "castor.",
+  "text": "castor !",
+  "say": "castor !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -10149,6 +10628,28 @@
   ]
  },
  {
+  "key": "celle-ci c'est pour les lettres que tu as tracées avec mona|.",
+  "text": "Celle-ci, c'est pour les lettres que tu as tracées avec Mona.",
+  "say": "Celle-ci, c'est pour les lettres que tu as tracées avec Mona.",
+  "pack": "commun",
+  "words": 11,
+  "fams": [
+   "carte:gommette",
+   "sons:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les mots que tu as composés son après son|.",
+  "text": "Celle-ci, c'est pour les mots que tu as composés, son après son.",
+  "say": "Celle-ci, c'est pour les mots que tu as composés, son après son.",
+  "pack": "commun",
+  "words": 12,
+  "fams": [
+   "carte:gommette",
+   "sons:gommette"
+  ]
+ },
+ {
   "key": "celle-ci c'est pour les mots que tu as écrits|.",
   "text": "Celle-ci, c'est pour les mots que tu as écrits.",
   "say": "Celle-ci, c'est pour les mots que tu as écrits.",
@@ -10178,7 +10679,7 @@
   "words": 9,
   "fams": [
    "carte:gommette",
-   "syllabes:gommette"
+   "sons:gommette"
   ]
  },
  {
@@ -10212,6 +10713,17 @@
   "fams": [
    "carte:gommette",
    "formes:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les sons que tu as trouvés avec mona|.",
+  "text": "Celle-ci, c'est pour les sons que tu as trouvés avec Mona.",
+  "say": "Celle-ci, c'est pour les sons que tu as trouvés avec Mona.",
+  "pack": "commun",
+  "words": 11,
+  "fams": [
+   "carte:gommette",
+   "sons:gommette"
   ]
  },
  {
@@ -10447,20 +10959,23 @@
  },
  {
   "key": "chapeau|.",
-  "text": "chapeau",
-  "say": "chapeau",
+  "text": "chapeau.",
+  "say": "chapeau.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
   "key": "chat|.",
-  "text": "« chat ».",
+  "text": "chat.",
   "say": "chat.",
   "pack": "commun",
   "words": 1,
@@ -10471,20 +10986,27 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "château|.",
-  "text": "château",
-  "say": "château",
+  "text": "château.",
+  "say": "château.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10523,20 +11045,24 @@
  },
  {
   "key": "cheval|.",
-  "text": "cheval.",
-  "say": "cheval.",
+  "text": "cheval !",
+  "say": "cheval !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "chien|.",
-  "text": "chien",
-  "say": "chien",
+  "text": "chien.",
+  "say": "chien.",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -10544,7 +11070,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10590,7 +11119,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10630,8 +11162,8 @@
  },
  {
   "key": "clé|.",
-  "text": "« clé ».",
-  "say": "clé.",
+  "text": "clé !",
+  "say": "clé !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -10641,7 +11173,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -10654,13 +11190,14 @@
    "lis:indice",
    "mots",
    "syllabes:consigne",
+   "syllabes:erreur",
    "syllabes:indice"
   ]
  },
  {
   "key": "cochon|.",
-  "text": "cochon.",
-  "say": "cochon.",
+  "text": "cochon !",
+  "say": "cochon !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -10669,7 +11206,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -10695,7 +11236,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10770,7 +11314,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10806,7 +11353,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -10839,6 +11389,7 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "mots",
    "syllabes:consigne",
@@ -10879,15 +11430,19 @@
  },
  {
   "key": "dauphin|.",
-  "text": "dauphin",
-  "say": "dauphin",
+  "text": "dauphin.",
+  "say": "dauphin.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -11000,6 +11555,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -11202,15 +11761,18 @@
  },
  {
   "key": "dinosaure|.",
-  "text": "dinosaure",
-  "say": "dinosaure",
+  "text": "dinosaure.",
+  "say": "dinosaure.",
   "pack": "commun",
   "words": 1,
   "fams": [
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11306,7 +11868,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11322,14 +11887,18 @@
  },
  {
   "key": "dragon|.",
-  "text": "dragon.",
-  "say": "dragon.",
+  "text": "dragon !",
+  "say": "dragon !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -11401,7 +11970,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11413,7 +11985,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11716,7 +12291,11 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -11809,6 +12388,9 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -11836,7 +12418,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11886,7 +12471,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -11902,14 +12490,18 @@
  },
  {
   "key": "flocon|.",
-  "text": "flocon.",
-  "say": "flocon.",
+  "text": "flocon !",
+  "say": "flocon !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -11935,8 +12527,8 @@
  },
  {
   "key": "fourmi|.",
-  "text": "fourmi.",
-  "say": "fourmi.",
+  "text": "fourmi !",
+  "say": "fourmi !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -11945,7 +12537,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -11957,7 +12553,10 @@
   "fams": [
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -12012,7 +12611,11 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -12059,7 +12662,11 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -12123,7 +12730,10 @@
   "fams": [
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -12144,6 +12754,16 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "il se réveillera bientôt|.",
+  "text": "Il se réveillera bientôt !",
+  "say": "Il se réveillera bientôt !",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte"
   ]
  },
  {
@@ -12478,6 +13098,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -13765,6 +14389,10 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -13781,8 +14409,8 @@
  },
  {
   "key": "lapin|.",
-  "text": "lapin.",
-  "say": "lapin.",
+  "text": "lapin !",
+  "say": "lapin !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -13791,7 +14419,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -14785,6 +15417,16 @@
   ]
  },
  {
+  "key": "le port des voyages se réveillera bientôt|.",
+  "text": "Le Port des Voyages se réveillera bientôt !",
+  "say": "Le Port des Voyages se réveillera bientôt !",
+  "pack": "commun",
+  "words": 7,
+  "fams": [
+   "carnet"
+  ]
+ },
+ {
   "key": "le port des voyages|.",
   "text": "Le Port des Voyages !",
   "say": "Le Port des Voyages !",
@@ -15376,6 +16018,27 @@
   ]
  },
  {
+  "key": "les sons de mona|,",
+  "text": "Les sons de Mona,",
+  "say": "Les sons de Mona,",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte",
+   "sons:pitch"
+  ]
+ },
+ {
+  "key": "les sons de mona|.",
+  "text": "les sons de mona.",
+  "say": "les sons de mona.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
   "key": "les toilettes|.",
   "text": "Les toilettes.",
   "say": "Les toilettes.",
@@ -15441,19 +16104,26 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
   "key": "lion|.",
-  "text": "lion.",
-  "say": "lion.",
+  "text": "lion !",
+  "say": "lion !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -15480,6 +16150,9 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -15505,7 +16178,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15570,7 +16246,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15582,7 +16261,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15594,7 +16276,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15651,7 +16336,11 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -15690,10 +16379,12 @@
   "words": 1,
   "fams": [
    "chants:consigne",
-   "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15716,7 +16407,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15733,14 +16427,18 @@
  },
  {
   "key": "maman|.",
-  "text": "maman.",
-  "say": "maman.",
+  "text": "maman !",
+  "say": "maman !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -15752,7 +16450,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15775,7 +16476,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15787,7 +16491,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15830,7 +16537,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -15974,14 +16684,18 @@
  },
  {
   "key": "miroir|.",
-  "text": "miroir.",
-  "say": "miroir.",
+  "text": "miroir !",
+  "say": "miroir !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16055,6 +16769,10 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -16072,8 +16790,8 @@
  },
  {
   "key": "mouton|.",
-  "text": "mouton.",
-  "say": "mouton.",
+  "text": "mouton !",
+  "say": "mouton !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -16082,7 +16800,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16101,14 +16823,18 @@
  },
  {
   "key": "mur|.",
-  "text": "« mur ».",
-  "say": "mur.",
+  "text": "mur !",
+  "say": "mur !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16157,7 +16883,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16195,7 +16924,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16208,6 +16940,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -16275,6 +17011,7 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "mots",
    "syllabes:consigne",
@@ -16292,7 +17029,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16308,15 +17048,19 @@
  },
  {
   "key": "nounours|.",
-  "text": "nounours.",
-  "say": "nounours.",
+  "text": "nounours !",
+  "say": "nounours !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "dechets:option",
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16388,7 +17132,11 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16503,7 +17251,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16671,6 +17422,7 @@
    "mots",
    "nenuphars:reussite",
    "partage:reussite",
+   "sons:reussite",
    "syllabes:reussite",
    "theatre:reussite",
    "volcan:reussite"
@@ -16699,7 +17451,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16739,8 +17494,8 @@
  },
  {
   "key": "panda|.",
-  "text": "panda.",
-  "say": "panda.",
+  "text": "panda !",
+  "say": "panda !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -16749,19 +17504,27 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "papa|.",
-  "text": "papa.",
-  "say": "papa.",
+  "text": "papa !",
+  "say": "papa !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -16774,6 +17537,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -16788,7 +17555,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16801,7 +17571,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16847,7 +17620,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16919,6 +17695,10 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -16958,7 +17738,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -16970,7 +17753,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17005,7 +17791,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17050,7 +17839,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17083,7 +17875,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17106,7 +17901,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17128,7 +17926,11 @@
   "fams": [
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -17151,7 +17953,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17192,7 +17997,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17233,6 +18041,17 @@
   "words": 6,
   "fams": [
    "carte"
+  ]
+ },
+ {
+  "key": "pour apprendre le son des lettres|.",
+  "text": "pour apprendre le son des lettres.",
+  "say": "pour apprendre le son des lettres.",
+  "pack": "commun",
+  "words": 6,
+  "fams": [
+   "carte",
+   "sons:pitch"
   ]
  },
  {
@@ -17465,7 +18284,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17591,6 +18413,10 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -17625,7 +18451,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17642,6 +18471,9 @@
    "lis:reussite",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -17693,7 +18525,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17704,6 +18539,16 @@
   "words": 1,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "rico a mélangé toutes ses formes|.",
+  "text": "Rico a mélangé toutes ses formes.",
+  "say": "Rico a mélangé toutes ses formes.",
+  "pack": "commun",
+  "words": 6,
+  "fams": [
+   "depart"
   ]
  },
  {
@@ -17768,6 +18613,9 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -17794,7 +18642,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17809,7 +18660,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -17899,8 +18754,8 @@
  },
  {
   "key": "sac|.",
-  "text": "sac.",
-  "say": "sac.",
+  "text": "sac !",
+  "say": "sac !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -17908,7 +18763,11 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -17932,7 +18791,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -17961,8 +18823,8 @@
  },
  {
   "key": "sapin|.",
-  "text": "sapin.",
-  "say": "sapin.",
+  "text": "sapin !",
+  "say": "sapin !",
   "pack": "commun",
   "words": 1,
   "fams": [
@@ -17971,19 +18833,27 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "savon|.",
-  "text": "savon.",
-  "say": "savon.",
+  "text": "savon !",
+  "say": "savon !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -18008,6 +18878,9 @@
    "chants:indice",
    "mots",
    "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
@@ -18034,7 +18907,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18083,6 +18959,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -18107,7 +18987,11 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -18174,7 +19058,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18189,7 +19076,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18314,14 +19204,18 @@
  },
  {
   "key": "télé|.",
-  "text": "télé.",
-  "say": "télé.",
+  "text": "télé !",
+  "say": "télé !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -18334,7 +19228,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18407,7 +19304,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18425,14 +19325,18 @@
  },
  {
   "key": "tiroir|.",
-  "text": "tiroir.",
-  "say": "tiroir.",
+  "text": "tiroir !",
+  "say": "tiroir !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -18470,7 +19374,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -18544,6 +19451,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison avec un adulte cherche dans la maison des choses qui commencent comme moto|.",
+  "text": "Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "say": "Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "pack": "commun",
+  "words": 18,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison avec un adulte fabrique un mini château d'eau un entonnoir un tuyau de l'eau|.",
   "text": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
   "say": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
@@ -18604,9 +19521,29 @@
   ]
  },
  {
+  "key": "ton défi pour la maison chante une chanson en tapant dans tes mains|.",
+  "text": "Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "say": "Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "pack": "commun",
+  "words": 13,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison cherche dans la cuisine trois emballages qui vont dans le bac jaune|.",
   "text": "Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
   "say": "Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
+  "pack": "commun",
+  "words": 17,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison cherche dans la maison trois choses qui commencent par le même son|.",
+  "text": "Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+  "say": "Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
   "pack": "commun",
   "words": 17,
   "fams": [
@@ -18684,6 +19621,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison cherche une fenêtre ou une porte de quelle forme est-elle|?",
+  "text": "Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "say": "Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "pack": "commun",
+  "words": 15,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison cherche une pierre ponce à la maison et pose-la dans l'eau flotte-t-elle|?",
   "text": "Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
   "say": "Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
@@ -18749,6 +19696,16 @@
   "say": "Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
   "pack": "commun",
   "words": 19,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison dessine trois ronds sur une feuille et compte-les avec ton doigt|.",
+  "text": "Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "say": "Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "pack": "commun",
+  "words": 16,
   "fams": [
    "fin"
   ]
@@ -18924,6 +19881,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison joue à la devinette dis le premier son d'un objet un adulte doit le trouver|.",
+  "text": "Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "say": "Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "pack": "commun",
+  "words": 20,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison joue au robot un adulte te dit 2 pas en avant 1 pas à droite et tu avances|.",
   "text": "Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
   "say": "Ton défi pour la maison : Joue au robot : un adulte te dit deux pas en avant, un pas à droite, et tu avances.",
@@ -18939,6 +19906,26 @@
   "say": "Ton défi pour la maison : Mets dix cuillères sur la table, puis enlèves-en trois.",
   "pack": "commun",
   "words": 14,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison mets une cuillère devant chaque assiette une par une|.",
+  "text": "Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "say": "Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "pack": "commun",
+  "words": 14,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison montre deux doigts puis trois doigts|.",
+  "text": "Ton défi pour la maison : Montre deux doigts, puis trois doigts.",
+  "say": "Ton défi pour la maison : Montre deux doigts, puis trois doigts.",
+  "pack": "commun",
+  "words": 11,
   "fams": [
    "fin"
   ]
@@ -19044,6 +20031,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison raconte un moment qui t'a fait rire aujourd'hui|.",
+  "text": "Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "say": "Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "pack": "commun",
+  "words": 13,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison range les couverts en suite fourchette cuillère fourchette cuillère|.",
   "text": "Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
   "say": "Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
@@ -19094,6 +20091,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison trace une lettre dans la farine ou le sable en disant le son qu'elle fait|.",
+  "text": "Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "say": "Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "pack": "commun",
+  "words": 20,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison trempe un gobelet dans la peinture et regarde la trace qu'il laisse|.",
   "text": "Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
   "say": "Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
@@ -19121,6 +20128,16 @@
   "words": 12,
   "fams": [
    "fin"
+  ]
+ },
+ {
+  "key": "ton passeport attend ses drapeaux|.",
+  "text": "Ton passeport attend ses drapeaux.",
+  "say": "Ton passeport attend ses drapeaux.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "carnet"
   ]
  },
  {
@@ -19189,7 +20206,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -19261,25 +20282,32 @@
  },
  {
   "key": "tour|.",
-  "text": "« tour ».",
-  "say": "tour.",
+  "text": "tour !",
+  "say": "tour !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
-   "mots"
+   "mots",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "tournesol|.",
-  "text": "tournesol.",
-  "say": "tournesol.",
+  "text": "tournesol !",
+  "say": "tournesol !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -19302,7 +20330,10 @@
    "chants:consigne",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -19316,7 +20347,10 @@
    "chants:erreur",
    "chants:indice",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -19479,7 +20513,10 @@
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -19502,6 +20539,16 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "un adulte fait pareil|.",
+  "text": "Un adulte fait pareil !",
+  "say": "Un adulte fait pareil !",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "fin"
   ]
  },
  {
@@ -19670,7 +20717,11 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -19725,6 +20776,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite",
    "syllabes:consigne",
    "syllabes:reussite"
   ]
@@ -19766,26 +20821,34 @@
  },
  {
   "key": "violon|.",
-  "text": "violon.",
-  "say": "violon.",
+  "text": "violon !",
+  "say": "violon !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
   "key": "vis|.",
-  "text": "« vis ».",
-  "say": "vis.",
+  "text": "vis !",
+  "say": "vis !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -19831,7 +20894,10 @@
    "lis:indice",
    "lis:reussite",
    "mots",
-   "options"
+   "options",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -19877,14 +20943,18 @@
  },
  {
   "key": "volcan|.",
-  "text": "volcan.",
-  "say": "volcan.",
+  "text": "volcan !",
+  "say": "volcan !",
   "pack": "commun",
   "words": 1,
   "fams": [
    "lis:indice",
    "lis:reussite",
-   "mots"
+   "mots",
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -39204,6 +40274,7 @@
   "pack": "mots",
   "words": 5,
   "fams": [
+   "sons:aide",
    "syllabes:indice"
   ]
  },
@@ -39214,12 +40285,35 @@
   "pack": "mots",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "chants:reussite",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "abeille commence par|,",
+  "text": "Abeille commence par :",
+  "say": "Abeille commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "abeille|.",
+  "text": "abeille.",
+  "say": "abeille.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -39233,6 +40327,48 @@
   ]
  },
  {
+  "key": "ancre commence par|,",
+  "text": "Ancre commence par :",
+  "say": "Ancre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "arbre commence par|,",
+  "text": "Arbre commence par :",
+  "say": "Arbre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "arc|.",
+  "text": "arc !",
+  "say": "arc !",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "avion commence par|,",
+  "text": "Avion commence par :",
+  "say": "Avion commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "ba|,",
   "text": "ba :",
   "say": "ba :",
@@ -39240,6 +40376,16 @@
   "words": 1,
   "fams": [
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "ballon commence par|,",
+  "text": "Ballon commence par :",
+  "say": "Ballon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -39264,6 +40410,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "banane commence par|,",
+  "text": "Banane commence par :",
+  "say": "Banane commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -39300,6 +40456,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "bateau commence par|,",
+  "text": "Bateau commence par :",
+  "say": "Bateau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -39349,6 +40515,16 @@
   ]
  },
  {
+  "key": "bébé commence par|,",
+  "text": "Bébé commence par :",
+  "say": "Bébé commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "bébé|",
   "text": "bébé",
   "say": "bébé",
@@ -39373,6 +40549,16 @@
   ]
  },
  {
+  "key": "beurre commence par|,",
+  "text": "Beurre commence par :",
+  "say": "Beurre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "beurre|",
   "text": "beurre",
   "say": "beurre",
@@ -39394,6 +40580,38 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "blé commence par|,",
+  "text": "Blé commence par :",
+  "say": "Blé commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "bois commence par|,",
+  "text": "Bois commence par :",
+  "say": "Bois commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "bol|.",
+  "text": "bol !",
+  "say": "bol !",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -39430,6 +40648,26 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "bouée commence par|,",
+  "text": "Bouée commence par :",
+  "say": "Bouée commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "boule commence par|,",
+  "text": "Boule commence par :",
+  "say": "Boule commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -39673,6 +40911,26 @@
   ]
  },
  {
+  "key": "brocoli commence par|,",
+  "text": "Brocoli commence par :",
+  "say": "Brocoli commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "bus commence par|,",
+  "text": "Bus commence par :",
+  "say": "Bus commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "c'est celle qui brille|,",
   "text": "C'est celle qui brille :",
   "say": "C'est celle qui brille :",
@@ -39783,6 +41041,16 @@
   ]
  },
  {
+  "key": "c'est écrit|,",
+  "text": "C'est écrit :",
+  "say": "C'est écrit :",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "c'est l'image qui brille|.",
   "text": "C'est l'image qui brille.",
   "say": "C'est l'image qui brille.",
@@ -39790,6 +41058,16 @@
   "words": 4,
   "fams": [
    "lis:indice"
+  ]
+ },
+ {
+  "key": "c'est le coquillage qui brille|.",
+  "text": "C'est le coquillage qui brille.",
+  "say": "C'est le coquillage qui brille.",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
   ]
  },
  {
@@ -40136,7 +41414,18 @@
   "pack": "mots",
   "words": 1,
   "fams": [
+   "sons:erreur",
    "syllabes:erreur"
+  ]
+ },
+ {
+  "key": "cabane commence par|,",
+  "text": "Cabane commence par :",
+  "say": "Cabane commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -40164,6 +41453,26 @@
   ]
  },
  {
+  "key": "cactus commence par|,",
+  "text": "Cactus commence par :",
+  "say": "Cactus commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "cadeau commence par|,",
+  "text": "Cadeau commence par :",
+  "say": "Cadeau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "cadeau|",
   "text": "cadeau",
   "say": "cadeau",
@@ -40188,6 +41497,16 @@
   ]
  },
  {
+  "key": "café commence par|,",
+  "text": "Café commence par :",
+  "say": "Café commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "café|",
   "text": "café",
   "say": "café",
@@ -40209,6 +41528,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "camion commence par|,",
+  "text": "Camion commence par :",
+  "say": "Camion commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -40246,6 +41575,16 @@
   ]
  },
  {
+  "key": "canard commence par|,",
+  "text": "Canard commence par :",
+  "say": "Canard commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "canard|",
   "text": "canard",
   "say": "canard",
@@ -40267,6 +41606,46 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "cartable commence par|,",
+  "text": "Cartable commence par :",
+  "say": "Cartable commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "carte commence par|,",
+  "text": "Carte commence par :",
+  "say": "Carte commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "castor commence par|,",
+  "text": "Castor commence par :",
+  "say": "Castor commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "ce coquillage dit|,",
+  "text": "Ce coquillage dit…",
+  "say": "Ce coquillage dit…",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
   ]
  },
  {
@@ -41000,6 +42379,16 @@
   ]
  },
  {
+  "key": "ce sont celles qui brillent|.",
+  "text": "Ce sont celles qui brillent.",
+  "say": "Ce sont celles qui brillent.",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
   "key": "ce sont des petits mots qu'on connaît par cœur|.",
   "text": "ce sont des petits mots qu'on connaît par cœur.",
   "say": "ce sont des petits mots qu'on connaît par cœur.",
@@ -41010,6 +42399,16 @@
   ]
  },
  {
+  "key": "ces lettres disent|,",
+  "text": "Ces lettres disent…",
+  "say": "Ces lettres disent…",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "ces|,",
   "text": "ces,",
   "say": "ces,",
@@ -41017,6 +42416,26 @@
   "words": 1,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "cette lettre dit|,",
+  "text": "Cette lettre dit…",
+  "say": "Cette lettre dit…",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
+  "key": "chapeau commence par|,",
+  "text": "Chapeau commence par :",
+  "say": "Chapeau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41044,6 +42463,16 @@
   ]
  },
  {
+  "key": "chat commence par|,",
+  "text": "Chat commence par :",
+  "say": "Chat commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "chat|",
   "text": "chat",
   "say": "chat",
@@ -41065,6 +42494,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "château commence par|,",
+  "text": "Château commence par :",
+  "say": "Château commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41104,6 +42543,16 @@
   ]
  },
  {
+  "key": "cherche deux lettres|,",
+  "text": "Cherche deux lettres,",
+  "say": "Cherche deux lettres,",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
   "key": "cherche la deuxième|.",
   "text": "Cherche la deuxième.",
   "say": "Cherche la deuxième.",
@@ -41111,6 +42560,46 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "cherche le coquillage qui le dit|.",
+  "text": "Cherche le coquillage qui le dit.",
+  "say": "Cherche le coquillage qui le dit.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "cherche sa lettre|.",
+  "text": "Cherche sa lettre.",
+  "say": "Cherche sa lettre.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "cherche ses deux lettres|.",
+  "text": "Cherche ses deux lettres.",
+  "say": "Cherche ses deux lettres.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "chien commence par|,",
+  "text": "Chien commence par :",
+  "say": "Chien commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41135,6 +42624,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "chocolat commence par|,",
+  "text": "Chocolat commence par :",
+  "say": "Chocolat commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41216,6 +42715,16 @@
   ]
  },
  {
+  "key": "clé commence par|,",
+  "text": "Clé commence par :",
+  "say": "Clé commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "clé|",
   "text": "clé",
   "say": "clé",
@@ -41250,6 +42759,16 @@
    "chants:indice",
    "chants:reussite",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "cochon commence par|,",
+  "text": "Cochon commence par :",
+  "say": "Cochon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41301,6 +42820,27 @@
   ]
  },
  {
+  "key": "colis commence par|,",
+  "text": "Colis commence par :",
+  "say": "Colis commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "comme dans|,",
+  "text": "comme dans…",
+  "say": "comme dans…",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "sons:aide",
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "commence au point vert|.",
   "text": "Commence au point vert.",
   "say": "Commence au point vert.",
@@ -41321,6 +42861,26 @@
   ]
  },
  {
+  "key": "continue|,",
+  "text": "Continue,",
+  "say": "Continue,",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "crabe commence par|,",
+  "text": "Crabe commence par :",
+  "say": "Crabe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "croc|,",
   "text": "croc…",
   "say": "croc…",
@@ -41330,6 +42890,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "crocodile commence par|,",
+  "text": "Crocodile commence par :",
+  "say": "Crocodile commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -41364,6 +42934,7 @@
   "words": 1,
   "fams": [
    "syllabes:consigne",
+   "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
   ]
@@ -41411,6 +42982,16 @@
   ]
  },
  {
+  "key": "dauphin commence par|,",
+  "text": "Dauphin commence par :",
+  "say": "Dauphin commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "dauphin|",
   "text": "dauphin",
   "say": "dauphin",
@@ -41432,6 +43013,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "dé commence par|,",
+  "text": "Dé commence par :",
+  "say": "Dé commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -42389,6 +43980,16 @@
   ]
  },
  {
+  "key": "dinosaure commence par|,",
+  "text": "Dinosaure commence par :",
+  "say": "Dinosaure commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "dinosaure|",
   "text": "dinosaure",
   "say": "dinosaure",
@@ -42410,6 +44011,36 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "dis le mot tout doucement|,",
+  "text": "Dis le mot tout doucement :",
+  "say": "Dis le mot tout doucement :",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "dis tout haut le son de ces deux lettres|.",
+  "text": "Dis tout haut le son de ces deux lettres.",
+  "say": "Dis tout haut le son de ces deux lettres.",
+  "pack": "mots",
+  "words": 9,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
+  "key": "dis tout haut le son de cette lettre|.",
+  "text": "Dis tout haut le son de cette lettre.",
+  "say": "Dis tout haut le son de cette lettre.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "sons:consigne"
   ]
  },
  {
@@ -42455,6 +44086,26 @@
   ]
  },
  {
+  "key": "douche commence par|,",
+  "text": "Douche commence par :",
+  "say": "Douche commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "dragon commence par|,",
+  "text": "Dragon commence par :",
+  "say": "Dragon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "du|,",
   "text": "du,",
   "say": "du,",
@@ -42475,6 +44126,26 @@
   ]
  },
  {
+  "key": "écharpe commence par|,",
+  "text": "Écharpe commence par :",
+  "say": "Écharpe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "école commence par|,",
+  "text": "École commence par :",
+  "say": "École commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "écoute bien la fin de chaque mot|,",
   "text": "Écoute bien la fin de chaque mot :",
   "say": "Écoute bien la fin de chaque mot :",
@@ -42492,6 +44163,26 @@
   "words": 7,
   "fams": [
    "chants:indice"
+  ]
+ },
+ {
+  "key": "écoute bien le début de|,",
+  "text": "Écoute bien le début de :",
+  "say": "Écoute bien le début de :",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
+  "key": "écoute bien le début|.",
+  "text": "Écoute bien le début.",
+  "say": "Écoute bien le début.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:aide"
   ]
  },
  {
@@ -42523,6 +44214,8 @@
   "pack": "mots",
   "words": 2,
   "fams": [
+   "sons:aide",
+   "sons:lecon",
    "syllabes:indice"
   ]
  },
@@ -42538,6 +44231,16 @@
   ]
  },
  {
+  "key": "écoute les sons|,",
+  "text": "Écoute les sons :",
+  "say": "Écoute les sons :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
   "key": "écoute|,",
   "text": "Écoute :",
   "say": "Écoute :",
@@ -42547,6 +44250,7 @@
    "chants:consigne",
    "chants:erreur",
    "chants:indice",
+   "sons:consigne",
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice"
@@ -42760,6 +44464,70 @@
   "words": 8,
   "fams": [
    "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écureuil commence par|,",
+  "text": "Écureuil commence par :",
+  "say": "Écureuil commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "écureuil|.",
+  "text": "écureuil.",
+  "say": "écureuil.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
+  ]
+ },
+ {
+  "key": "éléphant commence par|,",
+  "text": "Éléphant commence par :",
+  "say": "Éléphant commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "éléphant|.",
+  "text": "éléphant.",
+  "say": "éléphant.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
+  ]
+ },
+ {
+  "key": "elles sont parfois en grand|,",
+  "text": "Elles sont parfois en grand,",
+  "say": "Elles sont parfois en grand,",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "en disant|,",
+  "text": "en disant :",
+  "say": "en disant :",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "sons:consigne"
   ]
  },
  {
@@ -45280,6 +47048,16 @@
   ]
  },
  {
+  "key": "et écoute encore|.",
+  "text": "et écoute encore.",
+  "say": "et écoute encore.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "et feu|.",
   "text": "et feu.",
   "say": "et feu.",
@@ -46858,6 +48636,16 @@
   ]
  },
  {
+  "key": "étoile commence par|,",
+  "text": "Étoile commence par :",
+  "say": "Étoile commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "fa|,",
   "text": "fa,",
   "say": "fa,",
@@ -47379,6 +49167,16 @@
   ]
  },
  {
+  "key": "fée commence par|,",
+  "text": "Fée commence par :",
+  "say": "Fée commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "fée|,",
   "text": "fée,",
   "say": "fée,",
@@ -47387,6 +49185,16 @@
   "fams": [
    "chants:reussite",
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "feu commence par|,",
+  "text": "Feu commence par :",
+  "say": "Feu commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47424,6 +49232,18 @@
   ]
  },
  {
+  "key": "fil|.",
+  "text": "fil !",
+  "say": "fil !",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "fin|,",
   "text": "fin :",
   "say": "fin :",
@@ -47431,6 +49251,16 @@
   "words": 1,
   "fams": [
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "fleur commence par|,",
+  "text": "Fleur commence par :",
+  "say": "Fleur commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47458,6 +49288,16 @@
   ]
  },
  {
+  "key": "flocon commence par|,",
+  "text": "Flocon commence par :",
+  "say": "Flocon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "four|,",
   "text": "four…",
   "say": "four…",
@@ -47467,6 +49307,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "fourmi commence par|,",
+  "text": "Fourmi commence par :",
+  "say": "Fourmi commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47491,6 +49341,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "fraise commence par|,",
+  "text": "Fraise commence par :",
+  "say": "Fraise commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47540,6 +49400,16 @@
   ]
  },
  {
+  "key": "fusée commence par|,",
+  "text": "Fusée commence par :",
+  "say": "Fusée commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "fusée|",
   "text": "fusée",
   "say": "fusée",
@@ -47577,6 +49447,28 @@
   ]
  },
  {
+  "key": "gant commence par|,",
+  "text": "Gant commence par :",
+  "say": "Gant commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "gant|.",
+  "text": "gant.",
+  "say": "gant.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "gars|,",
   "text": "gars…",
   "say": "gars…",
@@ -47586,6 +49478,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "gâteau commence par|,",
+  "text": "Gâteau commence par :",
+  "say": "Gâteau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47636,6 +49538,28 @@
   ]
  },
  {
+  "key": "glace commence par|,",
+  "text": "Glace commence par :",
+  "say": "Glace commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "glace|.",
+  "text": "glace.",
+  "say": "glace.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "go|,",
   "text": "go :",
   "say": "go :",
@@ -47667,6 +49591,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "guitare commence par|,",
+  "text": "Guitare commence par :",
+  "say": "Guitare commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -47746,6 +49680,29 @@
   ]
  },
  {
+  "key": "île commence par|,",
+  "text": "Île commence par :",
+  "say": "Île commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "île|.",
+  "text": "île.",
+  "say": "île.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "ils commencent pareil|.",
   "text": "ils commencent pareil.",
   "say": "ils commencent pareil.",
@@ -47763,6 +49720,29 @@
   "words": 9,
   "fams": [
    "ecrire:pitch"
+  ]
+ },
+ {
+  "key": "jambe commence par|,",
+  "text": "Jambe commence par :",
+  "say": "Jambe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "jambe|.",
+  "text": "jambe.",
+  "say": "jambe.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -47786,6 +49766,16 @@
   ]
  },
  {
+  "key": "je pose une lettre|.",
+  "text": "Je pose une lettre.",
+  "say": "Je pose une lettre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
   "key": "ju|,",
   "text": "ju,",
   "say": "ju,",
@@ -47793,6 +49783,7 @@
   "words": 1,
   "fams": [
    "syllabes:consigne",
+   "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
   ]
@@ -47804,6 +49795,7 @@
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -48394,6 +50386,7 @@
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -48797,6 +50790,16 @@
   ]
  },
  {
+  "key": "le mot commence par|,",
+  "text": "Le mot commence par :",
+  "say": "Le mot commence par :",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
   "key": "le mouton|",
   "text": "le mouton",
   "say": "le mouton",
@@ -48880,6 +50883,7 @@
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:aide",
    "syllabes:indice"
   ]
  },
@@ -48958,6 +50962,26 @@
   "fams": [
    "lis:indice",
    "lis:reussite"
+  ]
+ },
+ {
+  "key": "le son de ces deux lettres|,",
+  "text": "Le son de ces deux lettres,",
+  "say": "Le son de ces deux lettres,",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "le son de cette lettre|,",
+  "text": "Le son de cette lettre,",
+  "say": "Le son de cette lettre,",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
   ]
  },
  {
@@ -49098,6 +51122,36 @@
   ]
  },
  {
+  "key": "licorne commence par|,",
+  "text": "Licorne commence par :",
+  "say": "Licorne commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "lion commence par|,",
+  "text": "Lion commence par :",
+  "say": "Lion commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "lis bien ce mot|,",
+  "text": "Lis bien ce mot,",
+  "say": "Lis bien ce mot,",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
   "key": "lis ce mot dans ta tête ou tout haut puis touche la bonne image|.",
   "text": "Lis ce mot dans ta tête ou tout haut, puis touche la bonne image.",
   "say": "Lis ce mot dans ta tête ou tout haut, puis touche la bonne image.",
@@ -49178,6 +51232,16 @@
   ]
  },
  {
+  "key": "lit commence par|,",
+  "text": "Lit commence par :",
+  "say": "Lit commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "lit|",
   "text": "lit",
   "say": "lit",
@@ -49204,6 +51268,16 @@
   ]
  },
  {
+  "key": "livre commence par|,",
+  "text": "Livre commence par :",
+  "say": "Livre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "long|,",
   "text": "long :",
   "say": "long :",
@@ -49223,6 +51297,16 @@
    "chants:reussite",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "loup commence par|,",
+  "text": "Loup commence par :",
+  "say": "Loup commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49250,6 +51334,26 @@
   ]
  },
  {
+  "key": "loupe commence par|,",
+  "text": "Loupe commence par :",
+  "say": "Loupe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "loutre commence par|,",
+  "text": "Loutre commence par :",
+  "say": "Loutre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "lu|,",
   "text": "lu,",
   "say": "lu,",
@@ -49257,6 +51361,16 @@
   "words": 1,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "lune commence par|,",
+  "text": "Lune commence par :",
+  "say": "Lune commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49271,6 +51385,16 @@
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "main commence par|,",
+  "text": "Main commence par :",
+  "say": "Main commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49310,6 +51434,16 @@
   ]
  },
  {
+  "key": "maison commence par|,",
+  "text": "Maison commence par :",
+  "say": "Maison commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "maison|",
   "text": "maison",
   "say": "maison",
@@ -49344,6 +51478,16 @@
   ]
  },
  {
+  "key": "maman commence par|,",
+  "text": "Maman commence par :",
+  "say": "Maman commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "maman|",
   "text": "maman",
   "say": "maman",
@@ -49352,6 +51496,16 @@
   "fams": [
    "lis:indice",
    "lis:reussite"
+  ]
+ },
+ {
+  "key": "mamie commence par|,",
+  "text": "Mamie commence par :",
+  "say": "Mamie commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49366,6 +51520,26 @@
   ]
  },
  {
+  "key": "manchot commence par|,",
+  "text": "Manchot commence par :",
+  "say": "Manchot commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "mandarine commence par|,",
+  "text": "Mandarine commence par :",
+  "say": "Mandarine commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "mare|,",
   "text": "mare…",
   "say": "mare…",
@@ -49375,6 +51549,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "marteau commence par|,",
+  "text": "Marteau commence par :",
+  "say": "Marteau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49449,6 +51633,16 @@
   ]
  },
  {
+  "key": "miroir commence par|,",
+  "text": "Miroir commence par :",
+  "say": "Miroir commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "monaco commence par|,",
   "text": "Monaco commence par :",
   "say": "Monaco commence par :",
@@ -49456,6 +51650,17 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "montre-moi|,",
+  "text": "Montre-moi :",
+  "say": "Montre-moi :",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -49481,6 +51686,7 @@
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -49521,6 +51727,16 @@
   ]
  },
  {
+  "key": "mouton commence par|,",
+  "text": "Mouton commence par :",
+  "say": "Mouton commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "mouton|",
   "text": "mouton",
   "say": "mouton",
@@ -49555,6 +51771,16 @@
   ]
  },
  {
+  "key": "mur commence par|,",
+  "text": "Mur commence par :",
+  "say": "Mur commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "na|,",
   "text": "na,",
   "say": "na,",
@@ -49581,6 +51807,16 @@
   ]
  },
  {
+  "key": "navire commence par|,",
+  "text": "Navire commence par :",
+  "say": "Navire commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "né|,",
   "text": "né,",
   "say": "né,",
@@ -49588,6 +51824,16 @@
   "words": 1,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "nez commence par|,",
+  "text": "Nez commence par :",
+  "say": "Nez commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49615,6 +51861,16 @@
   ]
  },
  {
+  "key": "nid commence par|,",
+  "text": "Nid commence par :",
+  "say": "Nid commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "nid|,",
   "text": "nid,",
   "say": "nid,",
@@ -49639,6 +51895,26 @@
   ]
  },
  {
+  "key": "note commence par|,",
+  "text": "Note commence par :",
+  "say": "Note commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "nounours commence par|,",
+  "text": "Nounours commence par :",
+  "say": "Nounours commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "nu|,",
   "text": "nu,",
   "say": "nu,",
@@ -49649,6 +51925,28 @@
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "nuage commence par|,",
+  "text": "Nuage commence par :",
+  "say": "Nuage commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "nuage|.",
+  "text": "nuage.",
+  "say": "nuage.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
   ]
  },
  {
@@ -49672,12 +51970,46 @@
   ]
  },
  {
+  "key": "oiseau commence par|,",
+  "text": "Oiseau commence par :",
+  "say": "Oiseau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "oiseau|.",
+  "text": "oiseau.",
+  "say": "oiseau.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "olive commence par|,",
+  "text": "Olive commence par :",
+  "say": "Olive commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "on cherche|,",
   "text": "On cherche :",
   "say": "On cherche :",
   "pack": "mots",
   "words": 2,
   "fams": [
+   "sons:erreur",
    "syllabes:erreur"
   ]
  },
@@ -49691,6 +52023,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "ordinateur commence par|,",
+  "text": "Ordinateur commence par :",
+  "say": "Ordinateur commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -49715,6 +52057,29 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "os commence par|,",
+  "text": "Os commence par :",
+  "say": "Os commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "os|.",
+  "text": "os !",
+  "say": "os !",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
   ]
  },
  {
@@ -50620,6 +52985,39 @@
   ]
  },
  {
+  "key": "ours commence par|,",
+  "text": "Ours commence par :",
+  "say": "Ours commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "ours|.",
+  "text": "ours !",
+  "say": "ours !",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "pain commence par|,",
+  "text": "Pain commence par :",
+  "say": "Pain commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pain|",
   "text": "pain",
   "say": "pain",
@@ -50650,6 +53048,7 @@
   "pack": "mots",
   "words": 1,
   "fams": [
+   "chants:erreur",
    "chants:indice",
    "chants:reussite"
   ]
@@ -50662,6 +53061,16 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "panda commence par|,",
+  "text": "Panda commence par :",
+  "say": "Panda commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -50689,6 +53098,16 @@
   ]
  },
  {
+  "key": "papa commence par|,",
+  "text": "Papa commence par :",
+  "say": "Papa commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "papa|",
   "text": "papa",
   "say": "papa",
@@ -50701,11 +53120,12 @@
  },
  {
   "key": "papi commence par|,",
-  "text": "papi commence par :",
-  "say": "papi commence par :",
+  "text": "Papi commence par :",
+  "say": "Papi commence par :",
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -50718,6 +53138,16 @@
   "fams": [
    "lis:indice",
    "lis:reussite"
+  ]
+ },
+ {
+  "key": "papillon commence par|,",
+  "text": "Papillon commence par :",
+  "say": "Papillon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -50745,6 +53175,16 @@
   ]
  },
  {
+  "key": "parapluie commence par|,",
+  "text": "Parapluie commence par :",
+  "say": "Parapluie commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "parapluie|",
   "text": "parapluie",
   "say": "parapluie",
@@ -50766,6 +53206,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "parfois en petit|.",
+  "text": "parfois en petit.",
+  "say": "parfois en petit.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:aide"
   ]
  },
  {
@@ -50795,6 +53245,16 @@
   ]
  },
  {
+  "key": "patate commence par|,",
+  "text": "Patate commence par :",
+  "say": "Patate commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pé|,",
   "text": "pé,",
   "say": "pé,",
@@ -50805,12 +53265,23 @@
   ]
  },
  {
-  "key": "piano commence par|,",
-  "text": "piano commence par :",
-  "say": "piano commence par :",
+  "key": "pense à l'image|,",
+  "text": "Pense à l'image :",
+  "say": "Pense à l'image :",
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "piano commence par|,",
+  "text": "Piano commence par :",
+  "say": "Piano commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -50855,6 +53326,16 @@
   ]
  },
  {
+  "key": "pied commence par|,",
+  "text": "Pied commence par :",
+  "say": "Pied commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pied|",
   "text": "pied",
   "say": "pied",
@@ -50879,6 +53360,16 @@
   ]
  },
  {
+  "key": "pile commence par|,",
+  "text": "Pile commence par :",
+  "say": "Pile commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pin|,",
   "text": "pin :",
   "say": "pin :",
@@ -50886,6 +53377,16 @@
   "words": 1,
   "fams": [
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "plante commence par|,",
+  "text": "Plante commence par :",
+  "say": "Plante commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -50899,6 +53400,26 @@
   ]
  },
  {
+  "key": "plume commence par|,",
+  "text": "Plume commence par :",
+  "say": "Plume commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "poire commence par|,",
+  "text": "Poire commence par :",
+  "say": "Poire commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pois|,",
   "text": "pois…",
   "say": "pois…",
@@ -50908,6 +53429,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "poisson commence par|,",
+  "text": "Poisson commence par :",
+  "say": "Poisson commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -50935,6 +53466,16 @@
   ]
  },
  {
+  "key": "pomme commence par|,",
+  "text": "Pomme commence par :",
+  "say": "Pomme commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "pomme|",
   "text": "pomme",
   "say": "pomme",
@@ -50956,6 +53497,36 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "porte commence par|,",
+  "text": "Porte commence par :",
+  "say": "Porte commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "pose la lettre qui brille|.",
+  "text": "Pose la lettre qui brille.",
+  "say": "Pose la lettre qui brille.",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "pose les lettres|,",
+  "text": "Pose les lettres,",
+  "say": "Pose les lettres,",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:consigne"
   ]
  },
  {
@@ -50982,6 +53553,16 @@
   ]
  },
  {
+  "key": "poule commence par|,",
+  "text": "Poule commence par :",
+  "say": "Poule commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "poule|",
   "text": "poule",
   "say": "poule",
@@ -51003,6 +53584,26 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "pour un seul son|.",
+  "text": "pour un seul son.",
+  "say": "pour un seul son.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
+  "key": "poussin commence par|,",
+  "text": "Poussin commence par :",
+  "say": "Poussin commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -51040,6 +53641,16 @@
   ]
  },
  {
+  "key": "puis cherche le coquillage qui dit pareil|.",
+  "text": "Puis cherche le coquillage qui dit pareil.",
+  "say": "Puis cherche le coquillage qui dit pareil.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
   "key": "puis colle-les ensemble|.",
   "text": "puis colle-les ensemble.",
   "say": "puis colle-les ensemble.",
@@ -51062,12 +53673,13 @@
  },
  {
   "key": "puis touche la bonne image|.",
-  "text": "puis touche la bonne image.",
-  "say": "puis touche la bonne image.",
+  "text": "Puis touche la bonne image.",
+  "say": "Puis touche la bonne image.",
   "pack": "mots",
   "words": 5,
   "fams": [
-   "lis:consigne"
+   "lis:consigne",
+   "sons:consigne"
   ]
  },
  {
@@ -52744,6 +55356,16 @@
   ]
  },
  {
+  "key": "quel son entends-tu au début|?",
+  "text": "Quel son entends-tu au début ?",
+  "say": "Quel son entends-tu au début ?",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
   "key": "qui|,",
   "text": "qui…",
   "say": "qui…",
@@ -52757,11 +55379,12 @@
  },
  {
   "key": "radio commence par|,",
-  "text": "radio commence par :",
-  "say": "radio commence par :",
+  "text": "Radio commence par :",
+  "say": "Radio commence par :",
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -52799,6 +55422,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "raisin commence par|,",
+  "text": "Raisin commence par :",
+  "say": "Raisin commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53056,6 +55689,16 @@
   ]
  },
  {
+  "key": "rat commence par|,",
+  "text": "Rat commence par :",
+  "say": "Rat commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "rat|",
   "text": "rat",
   "say": "rat",
@@ -53114,6 +55757,36 @@
   ]
  },
  {
+  "key": "regarde bien la forme des lettres|.",
+  "text": "Regarde bien la forme des lettres.",
+  "say": "Regarde bien la forme des lettres.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "sons:aide"
+  ]
+ },
+ {
+  "key": "regarde bien la lettre|,",
+  "text": "Regarde bien la lettre,",
+  "say": "Regarde bien la lettre,",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien les deux lettres|,",
+  "text": "Regarde bien les deux lettres,",
+  "say": "Regarde bien les deux lettres,",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "regarde bien sa forme|.",
   "text": "Regarde bien sa forme.",
   "say": "Regarde bien sa forme.",
@@ -53164,6 +55837,16 @@
   ]
  },
  {
+  "key": "relis le mot|,",
+  "text": "Relis le mot,",
+  "say": "Relis le mot,",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "relis le mot|.",
   "text": "Relis le mot.",
   "say": "Relis le mot.",
@@ -53171,6 +55854,16 @@
   "words": 3,
   "fams": [
    "syllabes:erreur"
+  ]
+ },
+ {
+  "key": "renard commence par|,",
+  "text": "Renard commence par :",
+  "say": "Renard commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53184,6 +55877,16 @@
   ]
  },
  {
+  "key": "riz commence par|,",
+  "text": "Riz commence par :",
+  "say": "Riz commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "riz|,",
   "text": "riz :",
   "say": "riz :",
@@ -53192,6 +55895,26 @@
   "fams": [
    "chants:reussite",
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "robe commence par|,",
+  "text": "Robe commence par :",
+  "say": "Robe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "robot commence par|,",
+  "text": "Robot commence par :",
+  "say": "Robot commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53269,6 +55992,16 @@
   ]
  },
  {
+  "key": "sac commence par|,",
+  "text": "Sac commence par :",
+  "say": "Sac commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "sac|",
   "text": "sac",
   "say": "sac",
@@ -53303,6 +56036,16 @@
   ]
  },
  {
+  "key": "salade commence par|,",
+  "text": "Salade commence par :",
+  "say": "Salade commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "salami commence par|,",
   "text": "salami commence par :",
   "say": "salami commence par :",
@@ -53320,6 +56063,16 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "sapin commence par|,",
+  "text": "Sapin commence par :",
+  "say": "Sapin commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53344,6 +56097,26 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "savon commence par|,",
+  "text": "Savon commence par :",
+  "say": "Savon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "seau commence par|,",
+  "text": "Seau commence par :",
+  "say": "Seau commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53372,6 +56145,16 @@
    "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
+  ]
+ },
+ {
+  "key": "serpent commence par|,",
+  "text": "Serpent commence par :",
+  "say": "Serpent commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53425,11 +56208,12 @@
  },
  {
   "key": "sofa commence par|,",
-  "text": "sofa commence par :",
-  "say": "sofa commence par :",
+  "text": "Sofa commence par :",
+  "say": "Sofa commence par :",
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -53443,6 +56227,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "soleil commence par|,",
+  "text": "Soleil commence par :",
+  "say": "Soleil commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53487,6 +56281,26 @@
   "words": 1,
   "fams": [
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "soupe commence par|,",
+  "text": "Soupe commence par :",
+  "say": "Soupe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "souris commence par|,",
+  "text": "Souris commence par :",
+  "say": "Souris commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53537,6 +56351,16 @@
   ]
  },
  {
+  "key": "suis la lettre avec ton doigt|.",
+  "text": "Suis la lettre avec ton doigt.",
+  "say": "Suis la lettre avec ton doigt.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "sons:lecon"
+  ]
+ },
+ {
   "key": "suis le crayon de mona avec ton doigt|.",
   "text": "Suis le crayon de Mona avec ton doigt.",
   "say": "Suis le crayon de Mona avec ton doigt.",
@@ -53544,6 +56368,16 @@
   "words": 8,
   "fams": [
    "ecrire:indice"
+  ]
+ },
+ {
+  "key": "suis les lettres avec ton doigt|.",
+  "text": "Suis les lettres avec ton doigt.",
+  "say": "Suis les lettres avec ton doigt.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "sons:lecon"
   ]
  },
  {
@@ -53627,6 +56461,26 @@
   ]
  },
  {
+  "key": "télé commence par|,",
+  "text": "Télé commence par :",
+  "say": "Télé commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "télévision commence par|,",
+  "text": "Télévision commence par :",
+  "say": "Télévision commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "télévision|",
   "text": "télévision",
   "say": "télévision",
@@ -53687,6 +56541,16 @@
   ]
  },
  {
+  "key": "tigre commence par|,",
+  "text": "Tigre commence par :",
+  "say": "Tigre commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "tipi commence par|,",
   "text": "tipi commence par :",
   "say": "tipi commence par :",
@@ -53697,6 +56561,16 @@
   ]
  },
  {
+  "key": "tiroir commence par|,",
+  "text": "Tiroir commence par :",
+  "say": "Tiroir commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "togo commence par|,",
   "text": "Togo commence par :",
   "say": "Togo commence par :",
@@ -53704,6 +56578,16 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "tomate commence par|,",
+  "text": "Tomate commence par :",
+  "say": "Tomate commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53750,6 +56634,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "tortue commence par|,",
+  "text": "Tortue commence par :",
+  "say": "Tortue commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -53831,6 +56725,16 @@
   ]
  },
  {
+  "key": "tournesol commence par|,",
+  "text": "Tournesol commence par :",
+  "say": "Tournesol commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "trac|,",
   "text": "trac…",
   "say": "trac…",
@@ -53873,6 +56777,36 @@
   ]
  },
  {
+  "key": "trace la lettre|,",
+  "text": "Trace la lettre,",
+  "say": "Trace la lettre,",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
+  "key": "trace les deux lettres|,",
+  "text": "Trace les deux lettres,",
+  "say": "Trace les deux lettres,",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
+  "key": "tracteur commence par|,",
+  "text": "Tracteur commence par :",
+  "say": "Tracteur commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "tracteur|",
   "text": "tracteur",
   "say": "tracteur",
@@ -53894,6 +56828,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "train commence par|,",
+  "text": "Train commence par :",
+  "say": "Train commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -54886,6 +57830,16 @@
   ]
  },
  {
+  "key": "trouve trois fois|,",
+  "text": "Trouve trois fois :",
+  "say": "Trouve trois fois :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:consigne"
+  ]
+ },
+ {
   "key": "tu as bien compris l'histoire|.",
   "text": "Tu as bien compris l'histoire.",
   "say": "Tu as bien compris l'histoire.",
@@ -54893,6 +57847,16 @@
   "words": 5,
   "fams": [
    "histoires"
+  ]
+ },
+ {
+  "key": "tu as écrit|,",
+  "text": "Tu as écrit :",
+  "say": "Tu as écrit :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:erreur"
   ]
  },
  {
@@ -54985,7 +57949,6 @@
   "fams": [
    "chants:reussite",
    "syllabes:consigne",
-   "syllabes:erreur",
    "syllabes:indice",
    "syllabes:reussite"
   ]
@@ -54998,6 +57961,16 @@
   "words": 3,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "tulipe commence par|,",
+  "text": "Tulipe commence par :",
+  "say": "Tulipe commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -55023,6 +57996,18 @@
   ]
  },
  {
+  "key": "un son après l'autre|.",
+  "text": "un son après l'autre.",
+  "say": "un son après l'autre.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur"
+  ]
+ },
+ {
   "key": "une nouvelle histoire t'attend|.",
   "text": "Une nouvelle histoire t'attend !",
   "say": "Une nouvelle histoire t'attend !",
@@ -55033,6 +58018,29 @@
   ]
  },
  {
+  "key": "usine commence par|,",
+  "text": "Usine commence par :",
+  "say": "Usine commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "usine|.",
+  "text": "usine.",
+  "say": "usine.",
+  "pack": "mots",
+  "words": 1,
+  "fams": [
+   "sons:aide",
+   "sons:consigne",
+   "sons:erreur",
+   "sons:reussite"
+  ]
+ },
+ {
   "key": "va|,",
   "text": "va,",
   "say": "va,",
@@ -55040,6 +58048,16 @@
   "words": 1,
   "fams": [
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "vache commence par|,",
+  "text": "Vache commence par :",
+  "say": "Vache commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -55094,11 +58112,12 @@
  },
  {
   "key": "vélo commence par|,",
-  "text": "vélo commence par :",
-  "say": "vélo commence par :",
+  "text": "Vélo commence par :",
+  "say": "Vélo commence par :",
   "pack": "mots",
   "words": 3,
   "fams": [
+   "sons:reussite",
    "syllabes:indice"
   ]
  },
@@ -55140,6 +58159,56 @@
   ]
  },
  {
+  "key": "violon commence par|,",
+  "text": "Violon commence par :",
+  "say": "Violon commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "vis commence par|,",
+  "text": "Vis commence par :",
+  "say": "Vis commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
+  ]
+ },
+ {
+  "key": "voici un autre son|.",
+  "text": "Voici un autre son.",
+  "say": "Voici un autre son.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "sons:lecon"
+  ]
+ },
+ {
+  "key": "voici un son qui s'écrit avec deux lettres|.",
+  "text": "Voici un son qui s'écrit avec deux lettres.",
+  "say": "Voici un son qui s'écrit avec deux lettres.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "sons:lecon"
+  ]
+ },
+ {
+  "key": "voici un son|.",
+  "text": "Voici un son.",
+  "say": "Voici un son.",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:lecon"
+  ]
+ },
+ {
   "key": "voici une lettre capitale|.",
   "text": "Voici une lettre capitale.",
   "say": "Voici une lettre capitale.",
@@ -55157,6 +58226,16 @@
   "words": 8,
   "fams": [
    "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "voiture commence par|,",
+  "text": "Voiture commence par :",
+  "say": "Voiture commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {
@@ -55193,6 +58272,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "volcan commence par|,",
+  "text": "Volcan commence par :",
+  "say": "Volcan commence par :",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "sons:reussite"
   ]
  },
  {

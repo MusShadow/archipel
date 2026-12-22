@@ -1,7 +1,7 @@
 {
- "clips": 7523,
- "octets": 55126311,
- "minutes": 214.7,
+ "clips": 7766,
+ "octets": 56431038,
+ "minutes": 219.7,
  "a_revoir": [
   {
    "key": "dos|.",
@@ -89,8 +89,8 @@
   },
   {
    "key": "papi commence par|,",
-   "say": "papi commence par :",
-   "heard": "",
+   "say": "Papi commence par :",
+   "heard": "Papy commence par.",
    "per": 0.167
   },
   {
