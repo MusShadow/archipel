@@ -4,7 +4,8 @@ Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude 
 **État au 22 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
 lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entier par la voix), puis la livraison 6 en
 cours (nouveaux contenus) : lot 1 complet, 1re partie (`f1fb18c`, `807a834`, `2b9754d` : le tracé au doigt, sa page
-d'essai, la cursive) et 2e partie (« J'écris avec Kiki », « Les chiffres de Basile »), commit suivant.
+d'essai, la cursive) et 2e partie (`d2cf86a` : « J'écris avec Mona », « Les chiffres de Basile » ; `3dd4c85`, puis le
+commit suivant : les lettres passent de l'Atelier à l'île des Mots, D36).
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -117,7 +118,7 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, puis le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, puis le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -132,11 +133,11 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Île | Hôte | Lieux |
 | --- | --- | --- |
 | Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4), Les chiffres de Basile (6) |
-| Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), Mes histoires (histoires sur mesure) |
+| Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), J'écris avec Mona (6), Mes histoires (histoires sur mesure) |
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
-| Île de l'Atelier | Kiki (caméléon) | J'écris avec Kiki (6), Dessine pas à pas (3), le miroir de Kiki |
+| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3), le miroir de Kiki |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), le coin calme |
 
 Écrans de l'enfant : bienvenue (premier lancement, pour le parent), accueil sur la plage avec le compagnon de voyage
@@ -150,13 +151,14 @@ Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studi
 Chiffres : 81 compétences dans 7 domaines (`src/core.ts`) ; pack de voix de 7 523 clips en 9 fichiers (55,5 Mo) ;
 1 053 images embarquées (13,3 Mo) ; `dist/index.html` d'environ 1 Mo.
 
-Au 22 décembre (livraison 6, lot 1, 2e partie) : 428 tests unitaires (40 fichiers), types vérifiés. Les 24 parcours
+Au 22 décembre (livraison 6, lot 1, 2e partie, puis D36) : 429 tests unitaires (40 fichiers), types vérifiés. Les 24 parcours
 passés l'un après l'autre sur une version d'avant la relecture (21 du premier coup ; `vivant`, `vitrine` et `ecrire`
 corrigés puis repassés). Sur la version finale : `ecrire` (56 vérifications), `essai_trace`, `voix`, `vitrine`, `smoke`,
 `livraison2`, `livraison3`, `retours`, `jeux`, `intrus`, `parent` ; l'accessibilité (90 écrans, les deux nouvelles
 activités comprises : aucun défaut) ; les performances (60 images par seconde sur chaque île ; l'éruption du volcan,
-que ce lot ne touche pas, à 56, au-dessus du seuil de 50) ; couverture de la voix 100 % (16 671 phrases sur 16 671,
-graine 42). Au 19 décembre (1re partie) : `essai_trace` nouveau (23 vérifications), `livraison2`, `smoke`, `intrus`.
+que ce lot ne touche pas, à 56, au-dessus du seuil de 50) ; couverture de la voix 100 % (16 684 phrases sur 16 684,
+graine 42). Après le déplacement de l'écriture (D36), repassés : `ecrire`, `vitrine`, `smoke`, `voix`, `livraison2`,
+`livraison3`, `retours`, `vivant` et l'accessibilité (90 écrans). Au 19 décembre (1re partie) : `essai_trace` nouveau (23 vérifications), `livraison2`, `smoke`, `intrus`.
 
 Qualité au 17 décembre 2026 (lot G, tout repassé ce jour-là) : 323 tests unitaires (36 fichiers) ; 22 parcours de bout
 en bout dans Chrome (la série complète, l'un après l'autre, sur la première version du lot G ; après la relecture
@@ -199,7 +201,8 @@ La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisi
 | 17-18 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix ; décision D21 | `2f207e4`, `25087eb` |
 | 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé, la cursive | `f1fb18c`, `807a834`, `2b9754d` |
 | 22 déc. | Livraison 6, lot 1 (2e partie) | « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres) : six niveaux chacun, leurs lieux dessinés, huit compétences, la voix | `d2cf86a` |
-| 22 déc. | Correction et feuille de route | Plume disait « il » pour Kiki (elle) dans l'aide 2 du tracé ; le miroir refait inscrit au lot 5 (D37) ; la place des lettres à trancher (D36) | commit suivant |
+| 22 déc. | Correction et feuille de route | Plume disait « il » pour Kiki (elle) dans l'aide 2 du tracé ; le miroir refait inscrit au lot 5 (D37) ; la place des lettres à trancher (D36) | `3dd4c85` |
+| 22 déc. | Les lettres sur l'île des Mots | « J'écris avec Kiki » (Atelier) devient « J'écris avec Mona » (Mots) : son tableau noir, l'hôte, sept clips (D36) | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -246,7 +249,7 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/traces.ts`, `src/doigt.ts` | modèles des capitales et des chiffres et correction d'un tracé (sans DOM, testé) ; brique « doigt » (un seul doigt suivi) |
 | `src/cursive.ts` | les 26 minuscules cursives et le é, l'assemblage d'un mot, la pose sur la planche (sans DOM, testé) |
 | `src/screens/planche.ts`, `src/screens/essai_trace.ts` | planche de tracé (modèle, guide, démonstration, écriture libre) ; page cachée de l'essai du tracé (`#essai-trace`) |
-| `src/activities/trace_commun.ts`, `ecrire.ts`, `chiffres.ts` | le tracé dans une activité (démonstration, retours, essais, aides) ; « J'écris avec Kiki » ; « Les chiffres de Basile » |
+| `src/activities/trace_commun.ts`, `ecrire.ts`, `chiffres.ts` | le tracé dans une activité (démonstration, retours, essais, aides) ; « J'écris avec Mona » ; « Les chiffres de Basile » |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
 | `scripts/illustration/` | atelier d'illustration (Python) |
@@ -343,7 +346,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D23 | Sons des lettres en vraie voix : la comédienne du corpus SIWIS (licence CC BY 4.0), sons découpés dans de vrais mots puis tenus ; les 26 sons validés à l'écoute ; p, t, d, b, c, g avec un petit e | sons fabriqués par synthèse (refusés à l'écoute : « pas du tout au niveau des attentes ») ; la voix du parent ; une voix payante | le propriétaire a validé l'essai à l'écoute [constaté] | crédit dans le README (Licences) au lot 2 | active |
 | D24 | Sons connus : l'appli propose d'avancer d'un son, le parent confirme ; il décidera après l'essai si elle avance seule | avance automatique dès le début | choix du propriétaire | lot 2 | active |
 | D25 | Alphabet : les 26 sons actuels ; eu, è, au, gn plus tard, à la fin de l'ordre | les ajouter tout de suite | choix du propriétaire | — | active |
-| D26 | Écriture : les capitales, puis la cursive, toutes deux au lot 1 (« J'écris avec Kiki » : capitales aux niveaux 1 à 4, cursive aux niveaux 5 et 6) ; le sens des traits est montré pour les capitales et les chiffres (un trait à l'envers passe, Kiki remontre le geste), compté pour la cursive | compter le sens partout ; la cursive au lot 7 | choix du propriétaire ; la cursive avancée au lot 1 le 19 déc. (« Lot 1 ») | `src/traces.ts` mesure le sens de chaque trait | active |
+| D26 | Écriture : les capitales, puis la cursive, toutes deux au lot 1 (« J'écris avec Mona », Kiki à l'origine : capitales aux niveaux 1 à 4, cursive aux niveaux 5 et 6) ; le sens des traits est montré pour les capitales et les chiffres (un trait à l'envers passe, Kiki remontre le geste), compté pour la cursive | compter le sens partout ; la cursive au lot 7 | choix du propriétaire ; la cursive avancée au lot 1 le 19 déc. (« Lot 1 ») | `src/traces.ts` mesure le sens de chaque trait | active |
 | D27 | Chiffres : le 1 avec son petit trait de départ, le 7 sans barre ; le zéro au niveau 5 | le 7 barré | choix du propriétaire | modèles de `src/traces.ts` | active |
 | D28 | Horloge : heures pile, demi-heures, puis quarts d'heure à un niveau plus haut ; but : lire l'heure numérique hh:mm | s'arrêter aux heures pile | choix du propriétaire | lot 4 | active |
 | D29 | Planètes : Pluton est une planète naine, dite au niveau 5 | la taire | choix du propriétaire | lot 3 | active |
@@ -353,7 +356,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D33 | Orchestre : 30 instruments ou plus, par niveaux, si chacun existe en enregistrement libre (à vérifier au lot 5) | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants [constaté] | lot 5 | active |
 | D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
 | D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
-| D36 | Les lettres et les chiffres, chacun sur l'île de sa matière : « J'écris » passe de l'Atelier à l'île des Mots, avec Mona à la place de Kiki ; « Les chiffres de Basile » sont déjà sur l'île des Nombres | les deux à l'Atelier (les chiffres, surtout du comptage, quitteraient les Nombres) ; laisser comme au lot 1 | question du propriétaire le 22 déc. 2026 : les deux au même endroit, ou chacun sur son île ; dans `DOMAINS` (`src/core.ts`), chaque matière a son île, et 18 activités sur 19 la suivent [constaté] ; l'espace parent range déjà l'écriture dans « Lecture » ; au lot 2, Mona fait entendre et tracer les mêmes lettres | un lieu à dessiner sur l'île des Mots, six clips qui nomment Kiki à refaire ; après le lot 2, l'île des Mots est pleine (6 sur 6) | **proposée** (attend la réponse du propriétaire) |
+| D36 | Chaque activité vit sur l'île de sa matière, avec l'hôte de cette île : « J'écris » passe de l'Atelier à l'île des Mots, avec Mona à la place de Kiki ; « Les chiffres de Basile » étaient déjà sur l'île des Nombres | les deux à l'Atelier (deux exercices de chiffres sur trois font compter) ; laisser comme au lot 1 | question du propriétaire le 22 déc. 2026, puis « Oui go » ; dans `DOMAINS` (`src/core.ts`), chaque matière a son île, et 18 activités sur 19 la suivaient déjà ; l'espace parent range l'écriture dans « Lecture » ; au lot 2, Mona fait entendre et tracer les mêmes lettres | un test (`tests/iles.test.ts`) refuse une activité hors de l'île de sa matière, sauf exception écrite ; après le lot 2, l'île des Mots est pleine (6 sur 6) ; au lot 3, l'île du Ciel demande sa matière, et « Mon corps » chez Pico est à ranger (matière « Cœur » ou exception) | active |
 | D37 | Le miroir de Kiki refait : l'appli montre la moitié d'une image, l'enfant dessine l'autre moitié, par niveaux ; le miroir libre d'aujourd'hui reste, sans note | garder seulement le dessin libre | demande du propriétaire le 22 déc. 2026 (rendre l'exercice plus instructif) ; il a laissé à Claude le choix du lot et l'amélioration de l'idée | lot 5, avec l'orchestre : même île, même hôte, et les seuils du tracé seront réglés (8.7) ; niveaux et retours proposés en section 9 | active |
 
 ---
@@ -481,7 +484,7 @@ Puis la livraison 6, lot 1, 2e partie (22 décembre ; détail dans le README, «
   `tracerPendantDemo` (l'enfant peut suivre le crayon). `src/cursive.ts` : un mot se pose sur une planche plus large.
 - `src/core.ts` : huit compétences (ECRIT.*, NUM.CHIFFRE.*) ; `src/content.ts` : leurs défis pour la maison ;
   `src/activities/index.ts` : les deux activités et leurs gommettes.
-- Atelier d'illustration : le tableau noir de Kiki (`ile_atelier.py`, emplacement D) et l'ardoise de trottoir de Basile
+- Atelier d'illustration : le tableau noir (`ile_mots.py`, emplacement D, chez Mona depuis D36) et l'ardoise de trottoir de Basile
   (`iles.py`, emplacement D) ; l'enseigne « 1 2 3 » de l'étal du marché est retirée (`decors.stall(enseigne=False)`) :
   elle aurait été cachée par l'étiquette du nouveau lieu, et l'ardoise des chiffres la remplace. Les papillons de l'île
   des Nombres ont changé de place (le choix des places évite la nouvelle étiquette).
@@ -509,6 +512,11 @@ Puis la livraison 6, lot 1, 2e partie (22 décembre ; détail dans le README, «
   « elle » (`guide-personnages.md`). La phrase est maintenant sans pronom (« Regarde Kiki tracer le trait suivant »),
   pour tous les hôtes ; un test refuse « il » ou « elle » dans les phrases qui nomment l'hôte. Deux clips refaits.
   `scripts/voix/finales.py` accepte aussi une très courte liste de clés.
+- Le même jour, D36 : l'activité est passée de l'île de l'Atelier (Kiki) à l'île des Mots (Mona). Son identifiant
+  (`ecrire`), ses compétences et les progrès ne changent pas. L'île des Mots : le tableau noir à l'emplacement D (une
+  étoile de mer à son pied), la guirlande « a e i o u » accrochée à son montant, les notes de la conque sur les côtés
+  (l'étiquette du tableau passe au-dessus d'elle). L'emplacement D de l'Atelier a repris son arbre. Voix : sept clips
+  nouveaux, 59 clips passés du fichier « atelier » au fichier « mots ».
 
 Dette connue (rien de bloquant) :
 
@@ -629,15 +637,13 @@ Dette connue (rien de bloquant) :
 **Livraison 6, décidée le 19 décembre** (plan et décisions D22 à D37) : sept lots, chacun utilisable seul.
 
 1. **Le tracé** (fait le 22 décembre) : la brique « doigt », la correction du tracé, la page d'essai, la cursive,
-   « J'écris avec Kiki » et « Les chiffres de Basile ». Reste : régler les seuils sur l'essai avec l'enfant (8.7).
+   « J'écris avec Mona » et « Les chiffres de Basile ». Reste : régler les seuils sur l'essai avec l'enfant (8.7).
 2. **Les sons** : les sons de Mona en vraie voix (D23), les sons suivis (D24), « Premiers pas » pour un enfant plus
    jeune (D32).
 3. **Le corps et l'espace** : « Mon corps » ; l'île du Ciel (carte à huit îles, nouvel hôte) et le voyage dans l'espace.
 4. **Le temps**, dans l'île du Ciel : l'horloge (D28), les jours, les mois, les saisons.
 5. **L'Atelier de Kiki** : le miroir refait (D37, ci-dessous), puis l'orchestre (D33). 6. **Raisonner** : casse-têtes de
    Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
-
-Avant le lot 2, si le propriétaire dit oui à D36 : « J'écris » passe sur l'île des Mots.
 
 **Le miroir de Kiki, refait (lot 5).** Aujourd'hui, c'est un écran à part (`mirrorScreen`, `src/screens/draw.ts`) : du
 dessin libre en symétrie, sans niveau ni compétence. Il devient une activité du moteur, au même endroit de l'île.
@@ -716,7 +722,7 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 428 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
+| `bun test` | 429 tests unitaires (moteur, contenus, voix, activités, données, tracé) | environ 1 min 30 |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
 | `bash scripts/e2e.sh` | les 24 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 50 min (dont `vivant` 11 min, `intrus` 7 min et `jeux` 5 min) |
@@ -906,7 +912,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et
-   l'essai du tracé (8.7), et sa réponse sur la place des lettres (D36, avant le lot 2) ; reprendre la livraison 6 là où elle en est (section 9).
+   l'essai du tracé (8.7) ; reprendre la livraison 6 là où elle en est (section 9).
 5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les
    questions, et attendre la réponse.
 6. Avant de finir : vérifications (10.3), voix si besoin, documentation et ce fichier à jour, construction, commit en

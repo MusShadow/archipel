@@ -1263,15 +1263,6 @@
     ]
    },
    "remplissages": {
-    "D": {
-     "fichier": "iles/mots/remplissage-D.webp",
-     "boite": [
-      469.0,
-      214.5,
-      196.5,
-      217.0
-     ]
-    },
     "F": {
      "fichier": "iles/mots/remplissage-F.webp",
      "boite": [
@@ -1304,10 +1295,19 @@
     "chants": {
      "fichier": "iles/mots/lieu-chants.webp",
      "boite": [
-      436.5,
-      446.0,
-      257.5,
-      250.0
+      425.5,
+      500.0,
+      280.5,
+      196.0
+     ]
+    },
+    "ecrire": {
+     "fichier": "iles/mots/lieu-ecrire.webp",
+     "boite": [
+      467.0,
+      212.0,
+      218.5,
+      211.0
      ]
     },
     "histoires": {
@@ -1450,6 +1450,7 @@
     "lis": "A",
     "syllabes": "B",
     "chants": "C",
+    "ecrire": "D",
     "histoires": "E"
    },
    "pastilles": {
@@ -1464,6 +1465,10 @@
     "chants": [
      560,
      758
+    ],
+    "ecrire": [
+     572,
+     455
     ],
     "histoires": [
      952,
@@ -1507,12 +1512,12 @@
     ],
     "papillons": [
      [
-      493,
-      361
-     ],
-     [
       807,
       669
+     ],
+     [
+      211,
+      573
      ]
     ],
     "fumees": [
@@ -2110,6 +2115,15 @@
       137.5
      ]
     },
+    "D": {
+     "fichier": "iles/atelier/remplissage-D.webp",
+     "boite": [
+      488.0,
+      226.5,
+      203.0,
+      205.5
+     ]
+    },
     "E": {
      "fichier": "iles/atelier/remplissage-E.webp",
      "boite": [
@@ -2146,15 +2160,6 @@
       331.5,
       231.0,
       204.5
-     ]
-    },
-    "ecrire": {
-     "fichier": "iles/atelier/lieu-ecrire.webp",
-     "boite": [
-      487.0,
-      212.0,
-      236.5,
-      211.0
      ]
     }
    },
@@ -2272,8 +2277,7 @@
    },
    "lieuxEmplacement": {
     "dessin": "A",
-    "miroir": "B",
-    "ecrire": "D"
+    "miroir": "B"
    },
    "pastilles": {
     "dessin": [
@@ -2283,10 +2287,6 @@
     "miroir": [
      842,
      584
-    ],
-    "ecrire": [
-     578,
-     460
     ]
    },
    "plume": [

@@ -1,9 +1,9 @@
-"""Test de bout en bout (livraison 6, lot 1) : « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres),
+"""Test de bout en bout (livraison 6, lot 1) : « J'écris avec Mona » (Mots) et « Les chiffres de Basile » (Nombres),
 au doigt, comme sur l'iPad Pro 11 (paysage 1194 × 834, portrait 834 × 1194), avec des événements tactiles :
 - les deux lieux sont sur leur île (l'étiquette ouvre l'activité) ;
-- une capitale suivie au doigt pendant que le crayon de Kiki la montre : réussie ;
-- une capitale dont un trait est fait à l'envers : réussie du premier coup, Kiki remontre le geste (aucune erreur notée) ;
-  le O d'un seul trait fait à l'envers aussi : Kiki le remontre, puis il est réussi ;
+- une capitale suivie au doigt pendant que le crayon de Mona la montre : réussie ;
+- une capitale dont un trait est fait à l'envers : réussie du premier coup, Mona remontre le geste (aucune erreur notée) ;
+  le O d'un seul trait fait à l'envers aussi : Mona le remontre, puis il est réussi ;
 - une lettre attachée faite à l'envers : un essai (Plume le dit), puis réussie dans le bon sens ;
 - le prénom (niveau 4) : lettre après lettre, la bande avance ; le prénom n'est jamais dit ;
 - une lettre en trois écritures : la bonne minuscule ; un mot en lettres attachées, sur une planche plus large ;
@@ -34,7 +34,7 @@ AUDIT = """async () => {
 }"""
 now = int(time.time() * 1000)
 PAYSAGE, PORTRAIT = {"width": 1194, "height": 834}, {"width": 834, "height": 1194}
-ILE = {"ecrire": "atelier", "chiffres": "nombres"}
+ILE = {"ecrire": "mots", "chiffres": "nombres"}
 INDICE = '[aria-label="Demander un indice à Plume"]'
 
 errors, vus = [], []
@@ -145,28 +145,28 @@ MESURES_JS = """() => {
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=CHROME)
 
-    # ---------- J'écris avec Kiki (paysage) ----------
+    # ---------- J'écris avec Mona (paysage) ----------
     imposes = [{"kind": "tracer", "cible": "E"}, {"kind": "tracer", "cible": "L"}, {"kind": "tracer", "cible": "O"}, {"kind": "retrouver", "cible": "A"}]
     ctx, page, cdp = ouvrir(browser, "ecrire", 2, imposes)
     it = attendre(page, 1)
-    check(it["kind"] == "tracer" and it["cible"] == "E", "J'écris avec Kiki s'ouvre depuis son lieu de l'Atelier : le E à tracer")
-    check(page.locator(".stage .pl-demo path").count() > 0, "le crayon de Kiki montre la lettre au début")
+    check(it["kind"] == "tracer" and it["cible"] == "E", "J'écris avec Mona s'ouvre depuis son lieu de l'île des Mots : le E à tracer")
+    check(page.locator(".stage .pl-demo path").count() > 0, "le crayon de Mona montre la lettre au début")
     page.screenshot(path=str(OUT / "ecrire-E-demo-paysage.png"))
     tracer_modele(page, cdp)
     check(suivant(page, 1, "E"), "le E suivi au doigt pendant la démonstration est réussi")
     it = attendre(page, 2)
     tracer_modele(page, cdp, inverse=(0,))
     check(suivant(page, 2, "L"), "le L avec son premier trait fait à l'envers est réussi")
-    check("C'est bien ! Regarde où Kiki commence ce trait." in dits(page), "à l'envers : Kiki remontre où commence le trait")
+    check("C'est bien ! Regarde où Mona commence ce trait." in dits(page), "à l'envers : Mona remontre où commence le trait")
     log = [e for e in journal(page) if e.get("skill") == "ECRIT.CAPITALES"]
     check(len(log) >= 2 and log[-1]["correct"] and log[-1].get("hints", 0) == 0, f"le trait à l'envers ne compte pas comme une erreur ({log[-1] if log else None})")
     it = attendre(page, 3)
     avant = len(dits(page))
     tracer_modele(page, cdp, inverse=(0,))
     page.wait_for_timeout(300)
-    check(page.evaluate("() => window.__archipelTest.n") == 3, "le O fait à l'envers : la réussite attend que Kiki remontre le geste")
+    check(page.evaluate("() => window.__archipelTest.n") == 3, "le O fait à l'envers : la réussite attend que Mona remontre le geste")
     check(suivant(page, 3, "O"), "le O d'un seul trait fait à l'envers est réussi après la démonstration")
-    check("C'est bien ! Regarde où Kiki commence ce trait." in dits(page)[avant:], "le O à l'envers : Kiki remontre où il commence")
+    check("C'est bien ! Regarde où Mona commence ce trait." in dits(page)[avant:], "le O à l'envers : Mona remontre où il commence")
     log = [e for e in journal(page) if e.get("skill") == "ECRIT.CAPITALES"]
     check(bool(log) and log[-1]["correct"], "le O à l'envers ne compte pas comme une erreur")
     it = attendre(page, 4)

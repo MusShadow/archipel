@@ -11,159 +11,9 @@
 "per": 0.0,
 "spelling": null
 },
-"bravo c'est une belle lettre|.": {
-"h": "c01cdb16dd5d0698",
-"say": "Bravo, c'est une belle lettre !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot ami|.": {
-"h": "71dc4f2cda5ca869",
-"say": "Bravo, tu as écrit le mot ami !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot bébé|.": {
-"h": "d4a162f9db5229e0",
-"say": "Bravo, tu as écrit le mot bébé !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot bol|.": {
-"h": "8a9bcfeb7e6b53f7",
-"say": "Bravo, tu as écrit le mot bol !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot dodo|.": {
-"h": "f87f1addb5fca97c",
-"say": "Bravo, tu as écrit le mot dodo !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot école|.": {
-"h": "ebd8ac550c0190a0",
-"say": "Bravo, tu as écrit le mot école !",
-"per": 0.048,
-"spelling": null
-},
-"bravo tu as écrit le mot lama|.": {
-"h": "e0f9ef94905b03ce",
-"say": "Bravo, tu as écrit le mot lama !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot lion|.": {
-"h": "a9ad1768864d323a",
-"say": "Bravo, tu as écrit le mot lion !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot lit|.": {
-"h": "9dbad7ef7d7d27f3",
-"say": "Bravo, tu as écrit le mot li !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot lune|.": {
-"h": "a48e2202bedbc336",
-"say": "Bravo, tu as écrit le mot lune !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot maman|.": {
-"h": "9e7f288b8e6da7fc",
-"say": "Bravo, tu as écrit le mot maman !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot menu|.": {
-"h": "17c83cfcd5a3fcee",
-"say": "Bravo, tu as écrit le mot menu !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot midi|.": {
-"h": "e4b172b024c9ee20",
-"say": "Bravo, tu as écrit le mot midi !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot moto|.": {
-"h": "e458b194f10ac133",
-"say": "Bravo, tu as écrit le mot moto !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot nid|.": {
-"h": "7e0e0642a0ee4e96",
-"say": "Bravo, tu as écrit le mot nid !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot nuit|.": {
-"h": "581537ce9c9f9025",
-"say": "Bravo, tu as écrit le mot nuit !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot olive|.": {
-"h": "2b6524bb8c255438",
-"say": "Bravo, tu as écrit le mot olive !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot papa|.": {
-"h": "da85e3f0e62c8b3a",
-"say": "Bravo, tu as écrit le mot papa !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot pomme|.": {
-"h": "ac6cdcf25649acda",
-"say": "Bravo, tu as écrit le mot pomme !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot une|.": {
-"h": "01fbe91adca0a0ff",
-"say": "Bravo, tu as écrit le mot une !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit le mot vélo|.": {
-"h": "706c2154f2643e3c",
-"say": "Bravo, tu as écrit le mot vélo !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as écrit ton prénom|.": {
-"h": "fed319266b3dfbae",
-"say": "Bravo, tu as écrit ton prénom !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu as tracé une lettre attachée|.": {
-"h": "a54ddc0ac1042c60",
-"say": "Bravo, tu as tracé une lettre attachée !",
-"per": 0.0,
-"spelling": null
-},
-"bravo tu l'as bien tracée|.": {
-"h": "d89f95ddb310762b",
-"say": "Bravo, tu l'as bien tracée !",
-"per": 0.0,
-"spelling": null
-},
 "c'est comme un miroir|.": {
 "h": "57092c3e2271e01b",
 "say": "C'est comme un miroir !",
-"per": 0.0,
-"spelling": null
-},
-"ce n'est pas la même lettre|.": {
-"h": "033f2908f33dc2fb",
-"say": "Ce n'est pas la même lettre.",
 "per": 0.0,
 "spelling": null
 },
@@ -251,12 +101,6 @@
 "per": 0.0,
 "spelling": null
 },
-"commence au point vert|.": {
-"h": "3f65459fc69f93be",
-"say": "Commence au point vert.",
-"per": 0.0,
-"spelling": null
-},
 "continue il manque encore un morceau|.": {
 "h": "971a8b8f2562dc83",
 "say": "Continue, il manque encore un morceau.",
@@ -320,132 +164,6 @@
 "deux points pour les yeux|.": {
 "h": "e574403cda63bd78",
 "say": "Deux points pour les yeux.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot ami en lettres attachées|.": {
-"h": "4063241c2cc87e98",
-"say": "Écris le mot ami, en lettres attachées.",
-"per": 0.045,
-"spelling": null
-},
-"écris le mot bébé en lettres attachées|.": {
-"h": "416d49ba7c19f9d9",
-"say": "Écris le mot bébé, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot bol en lettres attachées|.": {
-"h": "c583640d1253d8c9",
-"say": "Écris le mot bol, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot dodo en lettres attachées|.": {
-"h": "5ac53a9b438b03ff",
-"say": "Écris le mot dodo, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot école en lettres attachées|.": {
-"h": "5d7e92a973e2ad55",
-"say": "Écris le mot école, en lettres attachées.",
-"per": 0.043,
-"spelling": null
-},
-"écris le mot lama en lettres attachées|.": {
-"h": "39aa6a8566d3d6a8",
-"say": "Écris le mot lama, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot lion en lettres attachées|.": {
-"h": "fcafba97b0a3a1d7",
-"say": "Écris le mot lion, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot lit en lettres attachées|.": {
-"h": "7c55e26aac129a94",
-"say": "Écris le mot li, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot lune en lettres attachées|.": {
-"h": "a780e9abbad59c37",
-"say": "Écris le mot lune, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot maman en lettres attachées|.": {
-"h": "0ecf946fdd4641c1",
-"say": "Écris le mot maman, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot menu en lettres attachées|.": {
-"h": "4db70e383a14790f",
-"say": "Écris le mot menu, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot midi en lettres attachées|.": {
-"h": "62c74dc2ba0d457b",
-"say": "Écris le mot midi, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot moto en lettres attachées|.": {
-"h": "f0ff5c7460378b39",
-"say": "Écris le mot moto, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot nid en lettres attachées|.": {
-"h": "ebfd6aa9ff20c14d",
-"say": "Écris le mot nid, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot nuit en lettres attachées|.": {
-"h": "01bd5d76bc79cbd4",
-"say": "Écris le mot nuit, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot olive en lettres attachées|.": {
-"h": "8c64dad691e46744",
-"say": "Écris le mot olive, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot papa en lettres attachées|.": {
-"h": "c0e17101aedd4075",
-"say": "Écris le mot papa, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot pomme en lettres attachées|.": {
-"h": "b5ac983e6bf9a2fc",
-"say": "Écris le mot pomme, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris le mot une en lettres attachées|.": {
-"h": "8614248660b7d2a1",
-"say": "Écris le mot une, en lettres attachées.",
-"per": 0.143,
-"spelling": null
-},
-"écris le mot vélo en lettres attachées|.": {
-"h": "582a134660084fce",
-"say": "Écris le mot vélo, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"écris ton prénom en capitales lettre après lettre|.": {
-"h": "045df0854c27ab30",
-"say": "Écris ton prénom en capitales, lettre après lettre.",
 "per": 0.0,
 "spelling": null
 },
@@ -536,12 +254,6 @@
 "il va disparaître et on va le dessiner ensemble étape par étape|.": {
 "h": "0b7cefef398ed356",
 "say": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-"per": 0.0,
-"spelling": null
-},
-"j'écris avec kiki pour apprendre à tracer les lettres|.": {
-"h": "766dae028e78ef75",
-"say": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
 "per": 0.0,
 "spelling": null
 },
@@ -755,39 +467,15 @@
 "per": 0.0,
 "spelling": null
 },
-"oui c'est la même lettre|.": {
-"h": "97b43478af7153ce",
-"say": "Oui, c'est la même lettre !",
-"per": 0.0,
-"spelling": null
-},
 "qu'est-ce que tu veux dessiner avec kiki|?": {
 "h": "f12c9958d1cfe49b",
 "say": "Qu'est-ce que tu veux dessiner avec Kiki ?",
 "per": 0.0,
 "spelling": null
 },
-"regarde bien en petit la lettre ressemble parfois à la grande et parfois pas du tout|.": {
-"h": "58328016cfed07b9",
-"say": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
-"per": 0.0,
-"spelling": null
-},
 "regarde bien où kiki a dessiné et essaie encore|.": {
 "h": "d65b04a65d14dbec",
 "say": "Regarde bien où Kiki a dessiné, et essaie encore.",
-"per": 0.0,
-"spelling": null
-},
-"regarde bien sa forme|.": {
-"h": "7b50ad50eb27c31a",
-"say": "Regarde bien sa forme.",
-"per": 0.0,
-"spelling": null
-},
-"regarde celles qui restent|.": {
-"h": "900cbfdd744e86c1",
-"say": "Regarde celles qui restent.",
 "per": 0.0,
 "spelling": null
 },
@@ -929,18 +617,6 @@
 "per": 0.0,
 "spelling": null
 },
-"regarde kiki puis recommence|.": {
-"h": "b1a303770b0a5128",
-"say": "Regarde Kiki, puis recommence.",
-"per": 0.0,
-"spelling": null
-},
-"regarde kiki tracer le trait suivant|.": {
-"h": "f42bb998a721d1c4",
-"say": "Regarde Kiki tracer le trait suivant.",
-"per": 0.0,
-"spelling": null
-},
 "regarde l'autre fenêtre|.": {
 "h": "ec1d36a536eed9ff",
 "say": "Regarde : l'autre fenêtre.",
@@ -1070,12 +746,6 @@
 "regarde les moustaches|.": {
 "h": "148ecd798963d8d5",
 "say": "Regarde : les moustaches.",
-"per": 0.0,
-"spelling": null
-},
-"regarde où kiki commence ce trait|.": {
-"h": "47161fa2a7979cc6",
-"say": "Regarde où Kiki commence ce trait.",
 "per": 0.0,
 "spelling": null
 },
@@ -1313,12 +983,6 @@
 "per": 0.0,
 "spelling": null
 },
-"suis le crayon de kiki avec ton doigt|.": {
-"h": "8fb933416e545a4c",
-"say": "Suis le crayon de Kiki avec ton doigt.",
-"per": 0.0,
-"spelling": null
-},
 "super|.": {
 "h": "96d9d38da9a59aa9",
 "say": "Super !",
@@ -1415,45 +1079,9 @@
 "per": 0.0,
 "spelling": null
 },
-"touche la même en lettres attachées|.": {
-"h": "331c65a1628e305e",
-"say": "Touche la même, en lettres attachées.",
-"per": 0.0,
-"spelling": null
-},
-"touche la même lettre écrite en petit|.": {
-"h": "1eb56cbc340bde34",
-"say": "Touche la même lettre, écrite en petit.",
-"per": 0.0,
-"spelling": null
-},
 "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.": {
 "h": "29d5f4abe720dc69",
 "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
-"per": 0.0,
-"spelling": null
-},
-"trace cette lettre attachée en partant du point vert|.": {
-"h": "b372a9081c2550e1",
-"say": "Trace cette lettre attachée, en partant du point vert.",
-"per": 0.0,
-"spelling": null
-},
-"trace cette lettre attachée sans lever le doigt|.": {
-"h": "9e291c968e931990",
-"say": "Trace cette lettre attachée, sans lever le doigt.",
-"per": 0.0,
-"spelling": null
-},
-"trace cette lettre capitale avec ton doigt|.": {
-"h": "9e9779e7d7186495",
-"say": "Trace cette lettre capitale avec ton doigt.",
-"per": 0.0,
-"spelling": null
-},
-"très belle lettre|.": {
-"h": "a0245d287301964b",
-"say": "Très belle lettre !",
 "per": 0.0,
 "spelling": null
 },
@@ -1838,18 +1466,6 @@
 "voici une fleur|.": {
 "h": "5ec36e3ab37e8147",
 "say": "Voici une fleur !",
-"per": 0.0,
-"spelling": null
-},
-"voici une lettre capitale|.": {
-"h": "01737c00ee34e466",
-"say": "Voici une lettre capitale.",
-"per": 0.0,
-"spelling": null
-},
-"voici une lettre en capitale et en petit|.": {
-"h": "3fe91ca4fec6346b",
-"say": "Voici une lettre, en capitale et en petit.",
 "per": 0.0,
 "spelling": null
 },
@@ -7451,15 +7067,15 @@
 "per": 0.0,
 "spelling": null
 },
-"j'écris avec kiki|,": {
-"h": "33d71a9132e2c6e1",
-"say": "J'écris avec Kiki,",
+"j'écris avec mona|,": {
+"h": "e8efa18ac973b31f",
+"say": "J'écris avec Mona,",
 "per": 0.0,
 "spelling": null
 },
-"j'écris avec kiki|.": {
-"h": "b48a902f4a7074f1",
-"say": "j'écris avec kiki.",
+"j'écris avec mona|.": {
+"h": "d7680a66d58e4c71",
+"say": "j'écris avec mona.",
 "per": 0.0,
 "spelling": null
 },
@@ -23123,6 +22739,150 @@
 "per": 0.0,
 "spelling": null
 },
+"bravo c'est une belle lettre|.": {
+"h": "c01cdb16dd5d0698",
+"say": "Bravo, c'est une belle lettre !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot ami|.": {
+"h": "71dc4f2cda5ca869",
+"say": "Bravo, tu as écrit le mot ami !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot bébé|.": {
+"h": "d4a162f9db5229e0",
+"say": "Bravo, tu as écrit le mot bébé !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot bol|.": {
+"h": "8a9bcfeb7e6b53f7",
+"say": "Bravo, tu as écrit le mot bol !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot dodo|.": {
+"h": "f87f1addb5fca97c",
+"say": "Bravo, tu as écrit le mot dodo !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot école|.": {
+"h": "ebd8ac550c0190a0",
+"say": "Bravo, tu as écrit le mot école !",
+"per": 0.048,
+"spelling": null
+},
+"bravo tu as écrit le mot lama|.": {
+"h": "e0f9ef94905b03ce",
+"say": "Bravo, tu as écrit le mot lama !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot lion|.": {
+"h": "a9ad1768864d323a",
+"say": "Bravo, tu as écrit le mot lion !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot lit|.": {
+"h": "9dbad7ef7d7d27f3",
+"say": "Bravo, tu as écrit le mot li !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot lune|.": {
+"h": "a48e2202bedbc336",
+"say": "Bravo, tu as écrit le mot lune !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot maman|.": {
+"h": "9e7f288b8e6da7fc",
+"say": "Bravo, tu as écrit le mot maman !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot menu|.": {
+"h": "17c83cfcd5a3fcee",
+"say": "Bravo, tu as écrit le mot menu !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot midi|.": {
+"h": "e4b172b024c9ee20",
+"say": "Bravo, tu as écrit le mot midi !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot moto|.": {
+"h": "e458b194f10ac133",
+"say": "Bravo, tu as écrit le mot moto !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot nid|.": {
+"h": "7e0e0642a0ee4e96",
+"say": "Bravo, tu as écrit le mot nid !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot nuit|.": {
+"h": "581537ce9c9f9025",
+"say": "Bravo, tu as écrit le mot nuit !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot olive|.": {
+"h": "2b6524bb8c255438",
+"say": "Bravo, tu as écrit le mot olive !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot papa|.": {
+"h": "da85e3f0e62c8b3a",
+"say": "Bravo, tu as écrit le mot papa !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot pomme|.": {
+"h": "ac6cdcf25649acda",
+"say": "Bravo, tu as écrit le mot pomme !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot une|.": {
+"h": "01fbe91adca0a0ff",
+"say": "Bravo, tu as écrit le mot une !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit le mot vélo|.": {
+"h": "706c2154f2643e3c",
+"say": "Bravo, tu as écrit le mot vélo !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as écrit ton prénom|.": {
+"h": "fed319266b3dfbae",
+"say": "Bravo, tu as écrit ton prénom !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as tracé une lettre attachée|.": {
+"h": "a54ddc0ac1042c60",
+"say": "Bravo, tu as tracé une lettre attachée !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu l'as bien tracée|.": {
+"h": "d89f95ddb310762b",
+"say": "Bravo, tu l'as bien tracée !",
+"per": 0.0,
+"spelling": null
+},
 "c'est celle qui brille|,": {
 "h": "aa008a77025f481c",
 "say": "C'est celle qui brille :",
@@ -23663,6 +23423,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ce n'est pas la même lettre|.": {
+"h": "033f2908f33dc2fb",
+"say": "Ce n'est pas la même lettre.",
+"per": 0.0,
+"spelling": null
+},
 "ce n'est pas lama|.": {
 "h": "60bf03935e571ae4",
 "say": "Ce n'est pas lama.",
@@ -24050,6 +23816,12 @@
 "cœur|,": {
 "h": "765ec78c553a0a58",
 "say": "cœur,",
+"per": 0.0,
+"spelling": null
+},
+"commence au point vert|.": {
+"h": "3f65459fc69f93be",
+"say": "Commence au point vert.",
 "per": 0.0,
 "spelling": null
 },
@@ -24722,6 +24494,132 @@
 "écoute|,": {
 "h": "24b265484c8a0014",
 "say": "Écoute :",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot ami en lettres attachées|.": {
+"h": "4063241c2cc87e98",
+"say": "Écris le mot ami, en lettres attachées.",
+"per": 0.045,
+"spelling": null
+},
+"écris le mot bébé en lettres attachées|.": {
+"h": "416d49ba7c19f9d9",
+"say": "Écris le mot bébé, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot bol en lettres attachées|.": {
+"h": "c583640d1253d8c9",
+"say": "Écris le mot bol, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot dodo en lettres attachées|.": {
+"h": "5ac53a9b438b03ff",
+"say": "Écris le mot dodo, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot école en lettres attachées|.": {
+"h": "5d7e92a973e2ad55",
+"say": "Écris le mot école, en lettres attachées.",
+"per": 0.043,
+"spelling": null
+},
+"écris le mot lama en lettres attachées|.": {
+"h": "39aa6a8566d3d6a8",
+"say": "Écris le mot lama, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot lion en lettres attachées|.": {
+"h": "fcafba97b0a3a1d7",
+"say": "Écris le mot lion, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot lit en lettres attachées|.": {
+"h": "7c55e26aac129a94",
+"say": "Écris le mot li, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot lune en lettres attachées|.": {
+"h": "a780e9abbad59c37",
+"say": "Écris le mot lune, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot maman en lettres attachées|.": {
+"h": "0ecf946fdd4641c1",
+"say": "Écris le mot maman, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot menu en lettres attachées|.": {
+"h": "4db70e383a14790f",
+"say": "Écris le mot menu, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot midi en lettres attachées|.": {
+"h": "62c74dc2ba0d457b",
+"say": "Écris le mot midi, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot moto en lettres attachées|.": {
+"h": "f0ff5c7460378b39",
+"say": "Écris le mot moto, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot nid en lettres attachées|.": {
+"h": "ebfd6aa9ff20c14d",
+"say": "Écris le mot nid, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot nuit en lettres attachées|.": {
+"h": "01bd5d76bc79cbd4",
+"say": "Écris le mot nuit, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot olive en lettres attachées|.": {
+"h": "8c64dad691e46744",
+"say": "Écris le mot olive, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot papa en lettres attachées|.": {
+"h": "c0e17101aedd4075",
+"say": "Écris le mot papa, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot pomme en lettres attachées|.": {
+"h": "b5ac983e6bf9a2fc",
+"say": "Écris le mot pomme, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris le mot une en lettres attachées|.": {
+"h": "8614248660b7d2a1",
+"say": "Écris le mot une, en lettres attachées.",
+"per": 0.143,
+"spelling": null
+},
+"écris le mot vélo en lettres attachées|.": {
+"h": "582a134660084fce",
+"say": "Écris le mot vélo, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"écris ton prénom en capitales lettre après lettre|.": {
+"h": "045df0854c27ab30",
+"say": "Écris ton prénom en capitales, lettre après lettre.",
 "per": 0.0,
 "spelling": null
 },
@@ -27509,6 +27407,12 @@
 "per": 0.0,
 "spelling": null
 },
+"j'écris avec mona pour apprendre à tracer les lettres|.": {
+"h": "76af4e09b0171333",
+"say": "J'écris avec Mona, pour apprendre à tracer les lettres.",
+"per": 0.0,
+"spelling": null
+},
 "je pose la première lettre|.": {
 "h": "e500fd9fa43b9d7f",
 "say": "Je pose la première lettre.",
@@ -28997,6 +28901,12 @@
 "per": 0.0,
 "spelling": null
 },
+"oui c'est la même lettre|.": {
+"h": "97b43478af7153ce",
+"say": "Oui, c'est la même lettre !",
+"per": 0.0,
+"spelling": null
+},
 "oui domino|.": {
 "h": "849cbe69302aabbe",
 "say": "Oui, domino !",
@@ -30395,9 +30305,45 @@
 "per": 0.0,
 "spelling": "ré"
 },
+"regarde bien en petit la lettre ressemble parfois à la grande et parfois pas du tout|.": {
+"h": "58328016cfed07b9",
+"say": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien l'image et relis doucement|.": {
 "h": "d834d2b74354a02f",
 "say": "Regarde bien l'image, et relis doucement.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien sa forme|.": {
+"h": "7b50ad50eb27c31a",
+"say": "Regarde bien sa forme.",
+"per": 0.0,
+"spelling": null
+},
+"regarde celles qui restent|.": {
+"h": "900cbfdd744e86c1",
+"say": "Regarde celles qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"regarde mona puis recommence|.": {
+"h": "ac4c60f4b705aed2",
+"say": "Regarde Mona, puis recommence.",
+"per": 0.0,
+"spelling": null
+},
+"regarde mona tracer le trait suivant|.": {
+"h": "9d9acf754b56ebe0",
+"say": "Regarde Mona tracer le trait suivant.",
+"per": 0.0,
+"spelling": null
+},
+"regarde où mona commence ce trait|.": {
+"h": "db9c50217d8a0ec5",
+"say": "Regarde où Mona commence ce trait.",
 "per": 0.0,
 "spelling": null
 },
@@ -30593,6 +30539,12 @@
 "per": 0.0,
 "spelling": "sue"
 },
+"suis le crayon de mona avec ton doigt|.": {
+"h": "4970e466fed3b890",
+"say": "Suis le crayon de Mona avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
 "sur|,": {
 "h": "52d2d38446247206",
 "say": "sur,",
@@ -30731,6 +30683,18 @@
 "per": 0.0,
 "spelling": null
 },
+"touche la même en lettres attachées|.": {
+"h": "331c65a1628e305e",
+"say": "Touche la même, en lettres attachées.",
+"per": 0.0,
+"spelling": null
+},
+"touche la même lettre écrite en petit|.": {
+"h": "1eb56cbc340bde34",
+"say": "Touche la même lettre, écrite en petit.",
+"per": 0.0,
+"spelling": null
+},
 "touche|,": {
 "h": "4dd2455f175eccc2",
 "say": "Touche :",
@@ -30740,6 +30704,24 @@
 "trac|,": {
 "h": "67523cfa6a8cc3b0",
 "say": "trac…",
+"per": 0.0,
+"spelling": null
+},
+"trace cette lettre attachée en partant du point vert|.": {
+"h": "b372a9081c2550e1",
+"say": "Trace cette lettre attachée, en partant du point vert.",
+"per": 0.0,
+"spelling": null
+},
+"trace cette lettre attachée sans lever le doigt|.": {
+"h": "9e291c968e931990",
+"say": "Trace cette lettre attachée, sans lever le doigt.",
+"per": 0.0,
+"spelling": null
+},
+"trace cette lettre capitale avec ton doigt|.": {
+"h": "9e9779e7d7186495",
+"say": "Trace cette lettre capitale avec ton doigt.",
 "per": 0.0,
 "spelling": null
 },
@@ -30764,6 +30746,12 @@
 "train|,": {
 "h": "8cda0f00d979a3fd",
 "say": "train,",
+"per": 0.0,
+"spelling": null
+},
+"très belle lettre|.": {
+"h": "a0245d287301964b",
+"say": "Très belle lettre !",
 "per": 0.0,
 "spelling": null
 },
@@ -31424,6 +31412,18 @@
 "vie|,": {
 "h": "3d3e7537570aef78",
 "say": "vie…",
+"per": 0.0,
+"spelling": null
+},
+"voici une lettre capitale|.": {
+"h": "01737c00ee34e466",
+"say": "Voici une lettre capitale.",
+"per": 0.0,
+"spelling": null
+},
+"voici une lettre en capitale et en petit|.": {
+"h": "3fe91ca4fec6346b",
+"say": "Voici une lettre, en capitale et en petit.",
 "per": 0.0,
 "spelling": null
 },

@@ -153,7 +153,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // trouve » (lot F : près de 100 mots, phrases avec sur, sous, dans, deux, trois) : la
 // liste complète de leurs phrases, pour chaque gourmandise, chaque fruit, chaque objet et chaque émotion (le hasard des
 // séances simulées n'en voit qu'une partie).
-// Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Kiki » (tous les nombres, tous les mots, et ce que dit le
+// Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
 for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);

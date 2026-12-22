@@ -1,6 +1,7 @@
-// Île de l'Atelier — « J'écris avec Kiki » (livraison 6, lot 1) : tracer les capitales au doigt (niveaux 1 à 3), une
-// lettre en trois écritures (capitale, script, cursive), son prénom en capitales (niveau 4), puis la cursive : la
-// famille de la boucle (niveau 5), les ronds et les ponts, puis des mots courts (niveau 6).
+// Île des Mots — « J'écris avec Mona » (livraison 6, lot 1 ; d'abord sur l'île de l'Atelier avec Kiki, déplacée le
+// 22 décembre, D36) : tracer les capitales au doigt (niveaux 1 à 3), une lettre en trois écritures (capitale, script,
+// cursive), son prénom en capitales (niveau 4), puis la cursive : la famille de la boucle (niveau 5), les ronds et les
+// ponts, puis des mots courts (niveau 6).
 // Capitales : le sens des traits est montré, jamais compté ; cursive : le sens et l'ordre comptent (D26). Les lettres
 // ne sont pas nommées par la voix (les sons viennent au lot 2) ; le prénom est seulement affiché, jamais dit.
 import type { ActivityModule, Item, View } from "../host";
@@ -134,7 +135,7 @@ function rendrePrenom(item: EcrireItem, view: View) {
   const marquer = () => cases.forEach((k, j) => { k.classList.toggle("fait", j < i); k.classList.toggle("courant", j === i); });
   marquer();
   const s = tracer(view, zone, glyphe(cars[0])!, {
-    hote: "Kiki", guide: item.guide ?? "leger", demo: false, label: "La lettre de ton prénom à tracer avec le doigt",
+    hote: "Mona", guide: item.guide ?? "leger", demo: false, label: "La lettre de ton prénom à tracer avec le doigt",
     reussite: () => {
       i++;
       marquer();
@@ -146,11 +147,11 @@ function rendrePrenom(item: EcrireItem, view: View) {
 }
 
 export const ecrire: ActivityModule<EcrireItem> = {
-  id: "ecrire", title: "J'écris avec Kiki", domain: "lecture", island: "atelier", host: "kiki",
+  id: "ecrire", title: "J'écris avec Mona", domain: "lecture", island: "mots", host: "mona",
   maxLevel: 6, items: 5,
   skills: ["ECRIT.CAPITALES", "ECRIT.CORRESPONDANCE", "ECRIT.PRENOM", "ECRIT.CURSIVE", "ECRIT.MOT"],
   card: `<span style="display:block;width:1.1em;height:1.1em">${svgModele(glyphe("A")!, { trait: 10 })}</span>`,
-  pitch: "J'écris avec Kiki, pour apprendre à tracer les lettres.",
+  pitch: "J'écris avec Mona, pour apprendre à tracer les lettres.",
   startLevel: () => 1,
   // le prénom revient une fois par jour (son identité porte le jour, jamais le prénom)
   identity: (it) => (it.kind === "prenom" ? `prenom:${it.jour}` : `${it.kind}:${it.cible}${it.ecriture ? `:${it.ecriture}` : ""}`),
@@ -203,7 +204,7 @@ export const ecrire: ActivityModule<EcrireItem> = {
     if (g.cadre) { zone.classList.add("tr-mot"); zone.style.setProperty("--forme", String(g.cadre.l / g.cadre.h)); }
     view.stage.appendChild(zone);
     const label = item.kind === "mot" ? `Le mot ${item.cible}, à écrire avec le doigt` : item.kind === "cursive" ? "La lettre attachée, à tracer avec le doigt" : "La lettre capitale, à tracer avec le doigt";
-    tracer(view, zone, g, { hote: "Kiki", guide: item.guide ?? "fort", demo: !!item.demo, label });
+    tracer(view, zone, g, { hote: "Mona", guide: item.guide ?? "fort", demo: !!item.demo, label });
   },
 
   hint(item, step, view) {
@@ -276,7 +277,7 @@ export function voiceLines(): { fam: string; text: string }[] {
   const vue = { stage: { querySelector: () => null, querySelectorAll: () => [] } } as unknown as View;
   for (const s of [2, 3, 4]) add("indice", ecrire.hint({ kind: "retrouver", cible: "A", prompt: "" } as unknown as EcrireItem, s, vue));
   add("erreur", "Ce n'est pas la même lettre. Regarde bien sa forme.");
-  for (const t of phrasesTrace("Kiki")) add("trace", t);
+  for (const t of phrasesTrace("Mona")) add("trace", t);
   return out;
 }
 

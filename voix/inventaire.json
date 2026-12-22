@@ -9809,7 +9809,7 @@
   ]
  },
  {
-  "text": "C'est bien ! Regarde où Kiki commence ce trait.",
+  "text": "C'est bien ! Regarde où Mona commence ce trait.",
   "src": [
    "ecrire:trace"
   ]
@@ -49632,7 +49632,7 @@
   ]
  },
  {
-  "text": "En lettres attachées, on part du point vert. Regarde Kiki, puis recommence.",
+  "text": "En lettres attachées, on part du point vert. Regarde Mona, puis recommence.",
   "src": [
    "ecrire:trace"
   ]
@@ -57092,7 +57092,7 @@
   ]
  },
  {
-  "text": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
+  "text": "J'écris avec Mona, pour apprendre à tracer les lettres.",
   "src": [
    "ecrire:pitch"
   ]
@@ -57260,7 +57260,7 @@
   ]
  },
  {
-  "text": "Je te conseille : j'écris avec kiki.",
+  "text": "Je te conseille : j'écris avec mona.",
   "src": [
    "carte"
   ]
@@ -59135,30 +59135,6 @@
   ]
  },
  {
-  "text": "L'île de l'Atelier ! J'écris avec Kiki, pour apprendre à tracer les lettres.",
-  "src": [
-   "carte"
-  ]
- },
- {
-  "text": "L'île de l'Atelier ! J'écris avec Kiki, pour apprendre à tracer les lettres. Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki.",
-  "src": [
-   "carte"
-  ]
- },
- {
-  "text": "L'île de l'Atelier ! J'écris avec Kiki, pour apprendre à tracer les lettres. Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki. Le miroir de Kiki, pour dessiner des deux côtés à la fois.",
-  "src": [
-   "carte"
-  ]
- },
- {
-  "text": "L'île de l'Atelier ! J'écris avec Kiki, pour apprendre à tracer les lettres. Le miroir de Kiki, pour dessiner des deux côtés à la fois.",
-  "src": [
-   "carte"
-  ]
- },
- {
   "text": "L'île de l'Atelier ! Le miroir de Kiki, pour dessiner des deux côtés à la fois.",
   "src": [
    "carte"
@@ -59411,7 +59387,31 @@
   ]
  },
  {
+  "text": "L'île des Mots ! J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
   "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
   "src": [
    "carte"
   ]
@@ -59423,7 +59423,31 @@
   ]
  },
  {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Les chants de Mona, pour jouer avec les sons des mots. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Les chants de Mona, pour jouer avec les sons des mots. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
   "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
   "src": [
    "carte"
   ]
@@ -59447,6 +59471,18 @@
   ]
  },
  {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
   "text": "L'île des Mots ! L'atelier des syllabes, pour fabriquer des syllabes et des mots. Lis et trouve, pour lire des mots et des petites phrases. Mes histoires, pour lire les histoires écrites rien que pour toi.",
   "src": [
    "carte"
@@ -59465,7 +59501,31 @@
   ]
  },
  {
+  "text": "L'île des Mots ! Les chants de Mona, pour jouer avec les sons des mots. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! Les chants de Mona, pour jouer avec les sons des mots. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
   "text": "L'île des Mots ! Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! Les chants de Mona, pour jouer avec les sons des mots. Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
   "src": [
    "carte"
   ]
@@ -59484,6 +59544,18 @@
  },
  {
   "text": "L'île des Mots ! Lis et trouve, pour lire des mots et des petites phrases.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île des Mots ! Lis et trouve, pour lire des mots et des petites phrases. J'écris avec Mona, pour apprendre à tracer les lettres. Mes histoires, pour lire les histoires écrites rien que pour toi.",
   "src": [
    "carte"
   ]
@@ -67927,7 +67999,7 @@
   ]
  },
  {
-  "text": "Le point, la barre et l'accent se font à la fin. Regarde Kiki, puis recommence.",
+  "text": "Le point, la barre et l'accent se font à la fin. Regarde Mona, puis recommence.",
   "src": [
    "ecrire:trace"
   ]
@@ -110757,13 +110829,6 @@
   ]
  },
  {
-  "text": "Regarde Kiki tracer le trait suivant.",
-  "src": [
-   "ecrire:indice",
-   "ecrire:trace"
-  ]
- },
- {
   "text": "Regarde la ligne du point d'interrogation : quelle forme ? Puis sa colonne : quelle couleur ?",
   "src": [
    "motifs:indice"
@@ -110811,6 +110876,13 @@
   "src": [
    "chiffres:consigne",
    "chiffres:indice"
+  ]
+ },
+ {
+  "text": "Regarde Mona tracer le trait suivant.",
+  "src": [
+   "ecrire:indice",
+   "ecrire:trace"
   ]
  },
  {
@@ -112416,7 +112488,7 @@
   ]
  },
  {
-  "text": "Suis le crayon de Kiki avec ton doigt.",
+  "text": "Suis le crayon de Mona avec ton doigt.",
   "src": [
    "ecrire:indice",
    "ecrire:trace"
@@ -113215,7 +113287,7 @@
   ]
  },
  {
-  "text": "Ton rond tourne dans l'autre sens. Regarde Kiki, puis recommence.",
+  "text": "Ton rond tourne dans l'autre sens. Regarde Mona, puis recommence.",
   "src": [
    "ecrire:trace"
   ]
@@ -117262,12 +117334,6 @@
  },
  {
   "text": "Tu as fabriqué : veau. On cherche : veau.",
-  "src": [
-   "syllabes:erreur"
-  ]
- },
- {
-  "text": "Tu as fabriqué : veau. On cherche : vu.",
   "src": [
    "syllabes:erreur"
   ]

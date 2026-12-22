@@ -2,7 +2,8 @@
 import { expect, test } from "bun:test";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { META } from "../src/activities/index";
+import { ACTIVITIES, META } from "../src/activities/index";
+import { DOMAINS } from "../src/core";
 import { CADRE, ECRANS_A_PART, EMPLACEMENTS_PAR_QUARTIER, echelle, ilesV2, lieuDe, placer, verifier, versEcran } from "../src/iles";
 
 const ILES_V2 = ilesV2();
@@ -19,6 +20,13 @@ test("chaque activité et chaque écran à part a un lieu, et un seul, sur la bo
   }
   // aucun lieu n'ouvre une activité inconnue
   expect(places.sort()).toEqual(attendus.map((a) => a.id).sort());
+});
+
+// D36 (22 décembre) : une activité vit sur l'île de sa matière, avec l'hôte de cette île. Une exception voulue se note ici.
+const HORS_DE_SON_ILE: string[] = [];
+test("chaque activité est sur l'île de sa matière, et son hôte est celui de l'île (D36)", () => {
+  const ailleurs = ACTIVITIES.filter((a) => DOMAINS.find((d) => d.id === a.domain)?.island !== a.island || ILES_V2[a.island as keyof typeof ILES_V2].hote !== a.host).map((a) => a.id);
+  expect(ailleurs.sort()).toEqual([...HORS_DE_SON_ILE].sort());
 });
 
 test("les lieux suivent la liste de l'écran de choix de la v1 (écrans à part compris)", () => {
@@ -94,7 +102,7 @@ const TITRES_LIEUX: Record<string, string> = {
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires",
   formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico",
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
-  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Kiki", theatre: "Le théâtre de Pico", calme: "Le coin calme",
+  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
 };
 const IPAD = [{ l: 1194, h: 834 }, { l: 1180, h: 820 }, { l: 1210, h: 834 }, { l: 834, h: 1194 }, { l: 820, h: 1180 }, { l: 1366, h: 1024 }, { l: 1024, h: 1366 }];

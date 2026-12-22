@@ -356,7 +356,7 @@ métiers.
   resté sur le modèle à moins de 3 unités de là où il s'est posé (une paume qui frémit) ne le cède qu'à un doigt posé
   au point vert. Un trait coupé par le système (`pointercancel`) s'efface.
   « Montrer » : un crayon orange suit les traits qui restent ; sur la page d'essai, la planche ne prend pas l'encre
-  pendant ce temps ; dans les activités, l'enfant peut tracer en même temps (« Suis le crayon de Kiki ») (avec
+  pendant ce temps ; dans les activités, l'enfant peut tracer en même temps (« Suis le crayon de Mona ») (avec
   « Réduire les animations », chaque trait apparaît d'un coup). Trois guides : fort (tout cela), léger (le corps et le
   point vert), aucun (rien, et les traits faits ne se peignent pas). En écriture libre (un nombre écrit sans modèle),
   la planche garde l'encre sans la noter ; sans modèle pour départager, seule la taille du contact écarte une paume.
@@ -377,17 +377,18 @@ métiers.
   après ou qui frémit, démonstration interrompue, page d'essai) ; parcours `tests/e2e/essai_trace.py` (doigt simulé, paume posée avant ou pendant le trait, paysage et
   portrait, texte copié, axe-core).
 
-### Lot 1, 2e partie : J'écris avec Kiki et les chiffres de Basile
+### Lot 1, 2e partie : J'écris avec Mona et les chiffres de Basile
 
 Les tolérances du tracé sont celles de la 1re partie, réglées sur des tracés simulés [hypothèse] : elles seront revues
 sur les tracés de l'essai (page `#essai-trace`).
 
-- **J'écris avec Kiki** (`src/activities/ecrire.ts`, île de l'Atelier, emplacement D : un tableau noir d'école, une
-  capitale et des boucles attachées à la craie). Six niveaux : 1, les capitales en traits droits (I L T E F H) ; 2, les
+- **J'écris avec Mona** (`src/activities/ecrire.ts`, île des Mots, emplacement D : un tableau noir d'école, une
+  capitale et des boucles attachées à la craie ; publiée le 22 décembre au matin sur l'île de l'Atelier avec Kiki, puis
+  déplacée le jour même : chaque activité vit sur l'île de sa matière, D36, `tests/iles.test.ts`). Six niveaux : 1, les capitales en traits droits (I L T E F H) ; 2, les
   obliques (V A N M W Z K X Y) ; 3, les rondes (O C D P B R S G Q J U) ; 4, son prénom en capitales ; 5, la cursive,
   famille de la boucle (e l i u t b f) ; 6, les ronds et les ponts (o a c d g q, n m p v), puis des mots courts (vingt
   mots faits de ces lettres : lune, moto, vélo, maman, école… ; aucun qui monte et descend à la fois, sa lettre serait
-  trop petite pour le doigt). Les lettres nouvelles d'un niveau ont le guide fort et le crayon de Kiki au début ; les
+  trop petite pour le doigt). Les lettres nouvelles d'un niveau ont le guide fort et le crayon de Mona au début ; les
   anciennes reviennent en révision, avec le guide léger. Dès le niveau 2, « une lettre, trois écritures » : une
   capitale, et trois minuscules en script (Andika) pour retrouver la même ; aux niveaux 5 et 6, la capitale et la
   minuscule, et trois lettres attachées. Les lettres ne sont jamais nommées par la voix. Cinq compétences :
@@ -417,7 +418,7 @@ sur les tracés de l'essai (page `#essai-trace`).
   quand il n'y a pas de petits points), un débord (« Ton trait va un peu trop loin… ») ou de l'encre à côté : un essai.
   Cinq secondes sans rien après un trait fait : « Continue, il manque encore un trait » (une fois). Les aides de
   Plume : le point vert grossit (en 300 ms, sans clignoter, et le reste), puis le crayon trace le trait suivant (le
-  guide devient fort), puis tout le caractère, puis « Suis le crayon de Kiki avec ton doigt ». La tolérance ne
+  guide devient fort), puis tout le caractère, puis « Suis le crayon de Mona avec ton doigt ». La tolérance ne
   descend pas sous 30 px à l'écran (`TOL_MIN_PX` [hypothèse] : la marge d'un doigt d'enfant) : le f, petit, et un mot
   sur une planche étroite (en portrait) gardent 24 px de couverture, contre 36 à 47 px pour une capitale ; le f reste
   le plus exigeant (en tracés simulés, il réussit 33 fois sur 40 avec un doigt qui dérive beaucoup, contre 40 sur 40
@@ -500,7 +501,7 @@ python3 tests/e2e/livraison3.py   # le voyage de la goutte, ses six niveaux (cap
 python3 tests/e2e/volcan.py       # le volcan d'Octave, ses six niveaux, le magma monté au doigt (captures dans tests/e2e/shots5)
 python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à côté du dessin, sans clic, au clavier, après la question
 python3 tests/e2e/essai_trace.py  # l'essai du tracé (#essai-trace) : doigt simulé, paume posée la première, paysage et portrait, texte copié
-python3 tests/e2e/ecrire.py       # J'écris avec Kiki et les chiffres de Basile, au doigt : envers, cursive, prénom, écrire sans modèle (shots-ecrire)
+python3 tests/e2e/ecrire.py       # J'écris avec Mona et les chiffres de Basile, au doigt : envers, cursive, prénom, écrire sans modèle (shots-ecrire)
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -575,7 +576,7 @@ embarquées, gardées hors ligne par le service worker).
 | `src/doigt.ts` | Brique « doigt » : une surface suit un seul doigt (points, temps, taille du contact), la paume écartée |
 | `src/screens/planche.ts`, `essai_trace.ts` | Planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |
 | `src/activities/trace_commun.ts` | Le tracé dans une activité : démonstration, retours au fil des traits, essais, aides de Plume |
-| `src/activities/ecrire.ts`, `chiffres.ts` | J'écris avec Kiki (capitales, prénom, trois écritures, cursive, mots) ; les chiffres de Basile |
+| `src/activities/ecrire.ts`, `chiffres.ts` | J'écris avec Mona (capitales, prénom, trois écritures, cursive, mots) ; les chiffres de Basile |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |

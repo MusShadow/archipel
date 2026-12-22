@@ -1,6 +1,6 @@
 import { afterAll, describe, expect, test } from "bun:test";
 
-// Livraison 6, lot 1 : « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres). Les niveaux et leurs
+// Livraison 6, lot 1 : « J'écris avec Mona » (Mots) et « Les chiffres de Basile » (Nombres). Les niveaux et leurs
 // contenus, la lecture d'un chiffre écrit sans modèle, les nombres de 10 à 20, le prénom (jamais dit, jamais gardé),
 // et le tracé dans une activité (src/activities/trace_commun.ts) : un trait à l'envers d'une capitale passe sans
 // erreur, une lettre attachée à l'envers est un essai, trois traits loin du modèle font un essai.
@@ -101,14 +101,14 @@ describe("les chiffres de Basile", () => {
     const grib: Pt[] = Array.from({ length: 120 }, (_, i) => [20 + ((i * 37) % 60), 15 + (i % 12) * 6]);
     expect(verifierChiffre([grib], "8")).not.toBe("juste");
   });
-  test("toutes les phrases du tracé, avec Basile comme avec Kiki, ont leur ligne dans la liste de la voix", () => {
-    const basile = new Set(lignesChiffres().map((x) => x.text)), kiki = new Set(lignesEcrire().map((x) => x.text));
+  test("toutes les phrases du tracé, avec Basile comme avec Mona, ont leur ligne dans la liste de la voix", () => {
+    const basile = new Set(lignesChiffres().map((x) => x.text)), mona = new Set(lignesEcrire().map((x) => x.text));
     for (const t of phrasesTrace("Basile")) expect({ t, ok: basile.has(t) }).toEqual({ t, ok: true });
-    for (const t of phrasesTrace("Kiki")) expect({ t, ok: kiki.has(t) }).toEqual({ t, ok: true });
+    for (const t of phrasesTrace("Mona")) expect({ t, ok: mona.has(t) }).toEqual({ t, ok: true });
     // aucune phrase ne dit « allé » ou « prêt » : elles valent pour une fille comme pour un garçon
-    for (const t of [...phrasesTrace("Kiki"), ...phrasesTrace("Basile")]) expect(t).not.toMatch(/\b(allé|prêt|content|parti)\b/);
-    // ni « il » ni « elle » pour l'hôte : les mêmes phrases servent à Kiki (elle) et à Basile (il)
-    for (const hote of ["Kiki", "Basile"] as const) for (const t of phrasesTrace(hote).filter((x) => x.includes(hote))) expect(t).not.toMatch(/\b(il|elle)\b/i);
+    for (const t of [...phrasesTrace("Mona"), ...phrasesTrace("Basile")]) expect(t).not.toMatch(/\b(allé|prêt|content|parti)\b/);
+    // ni « il » ni « elle » pour l'hôte : les mêmes phrases servent à Mona (elle) et à Basile (il)
+    for (const hote of ["Mona", "Basile"] as const) for (const t of phrasesTrace(hote).filter((x) => x.includes(hote))) expect(t).not.toMatch(/\b(il|elle)\b/i);
   });
   test("gommette : le dernier chiffre, dessiné ; toutes les phrases ont leur ligne dans la liste de la voix", () => {
     expect(chiffreStickerSVG("4")).toContain(glyphe("4")!.prims.map((p) => (p.t === "path" ? p.d : ""))[0]);
@@ -120,7 +120,7 @@ describe("les chiffres de Basile", () => {
   });
 });
 
-describe("J'écris avec Kiki", () => {
+describe("J'écris avec Mona", () => {
   test("niveaux 1 à 3 : les capitales en traits droits, puis obliques, puis rondes ; les nouvelles avec le guide fort", () => {
     for (const level of [1, 2, 3]) {
       const avant = Object.entries(CAPITALES_NIVEAU).filter(([k]) => Number(k) < level).flatMap(([, l]) => l);
@@ -180,7 +180,7 @@ describe("J'écris avec Kiki", () => {
       expect(lignes.has(ecrire.success!(it))).toBe(true);
       if (it.kind !== "mot") expect(it.prompt.split(/[\s,.!?;:'’«»]+/)).not.toContain(it.cible);
     }
-    for (const t of Object.values(PHRASES_TRACE)) expect(lignes.has(typeof t === "string" ? t : t("Kiki"))).toBe(true);
+    for (const t of Object.values(PHRASES_TRACE)) expect(lignes.has(typeof t === "string" ? t : t("Mona"))).toBe(true);
   });
   test("gommettes : une capitale, une lettre attachée, l'étiquette du prénom", () => {
     expect(lettreStickerSVG("E")).toContain("<path");
@@ -226,7 +226,7 @@ describe("le tracé dans une activité", () => {
     const { stage, view, reponses } = scene();
     const zone = document.createElement("div"); stage.appendChild(zone);
     const g = glyphe("L")!;
-    tracer(view, zone, g, { hote: "Kiki", guide: "fort" });
+    tracer(view, zone, g, { hote: "Mona", guide: "fort" });
     const el = poser(stage);
     trait(el, traitDe(g, 0));
     expect(reponses).toEqual([]);
@@ -237,15 +237,15 @@ describe("le tracé dans une activité", () => {
     const { stage, view, reponses, dit } = scene();
     const zone = document.createElement("div"); stage.appendChild(zone);
     const g = glyphe("L")!;
-    tracer(view, zone, g, { hote: "Kiki", guide: "fort" });
+    tracer(view, zone, g, { hote: "Mona", guide: "fort" });
     const el = poser(stage);
     trait(el, [...traitDe(g, 0)].reverse());
-    expect(dit).toContain(PHRASES_TRACE.envers("Kiki"));
+    expect(dit).toContain(PHRASES_TRACE.envers("Mona"));
     expect(seanceDe(stage)!.planche.enDemo).toBe(true);
     trait(el, traitDe(g, 1));
     expect(reponses).toEqual([{ ok: true, retry: undefined }]);
   });
-  withDom("capitale ou chiffre d'un seul trait fait à l'envers : Kiki remontre le geste, puis c'est réussi, sans erreur", async () => {
+  withDom("capitale ou chiffre d'un seul trait fait à l'envers : Mona remontre le geste, puis c'est réussi, sans erreur", async () => {
     const mm = globalThis.matchMedia;
     globalThis.matchMedia = ((q: string) => ({ matches: q.includes("reduce"), media: q, addEventListener() {}, removeEventListener() {} })) as never;
     try {
@@ -253,10 +253,10 @@ describe("le tracé dans une activité", () => {
         const { stage, view, reponses, dit } = scene();
         const zone = document.createElement("div"); stage.appendChild(zone);
         const g = glyphe(c)!;
-        tracer(view, zone, g, { hote: "Kiki", guide: "fort" });
+        tracer(view, zone, g, { hote: "Mona", guide: "fort" });
         const el = poser(stage);
         trait(el, [...traitDe(g, 0)].reverse());
-        expect(dit).toContain(PHRASES_TRACE.envers("Kiki"));
+        expect(dit).toContain(PHRASES_TRACE.envers("Mona"));
         expect(reponses).toEqual([]); // la réussite attend la démonstration
         expect(seanceDe(stage)!.planche.enDemo).toBe(true);
         await new Promise((r) => setTimeout(r, 1400));
@@ -317,10 +317,10 @@ describe("le tracé dans une activité", () => {
     const { stage, view, reponses } = scene();
     const zone = document.createElement("div"); stage.appendChild(zone);
     const g = cursiveSurPlanche("e")!;
-    tracer(view, zone, g, { hote: "Kiki", guide: "fort", tol: g.tol });
+    tracer(view, zone, g, { hote: "Mona", guide: "fort", tol: g.tol });
     const el = poser(stage);
     trait(el, [...traitDe(g, 0)].reverse());
-    expect(reponses).toEqual([{ ok: false, retry: PHRASES_TRACE.enversCursive("Kiki") }]);
+    expect(reponses).toEqual([{ ok: false, retry: PHRASES_TRACE.enversCursive("Mona") }]);
     const s = seanceDe(stage)!;
     expect(s.planche.encre).toHaveLength(0);
     expect(s.planche.enDemo).toBe(true);
@@ -344,7 +344,7 @@ describe("le tracé dans une activité", () => {
     const { stage, view, reponses } = scene();
     const zone = document.createElement("div"); stage.appendChild(zone);
     const g = glyphe("T")!;
-    tracer(view, zone, g, { hote: "Kiki", guide: "fort", demo: true });
+    tracer(view, zone, g, { hote: "Mona", guide: "fort", demo: true });
     const el = poser(stage);
     const s = seanceDe(stage)!;
     expect(s.planche.enDemo).toBe(true);
@@ -357,14 +357,14 @@ describe("le tracé dans une activité", () => {
   withDom("les aides de Plume : le point vert, puis le crayon montre le trait suivant, puis tout, en guide fort", () => {
     const { stage, view } = scene();
     const zone = document.createElement("div"); stage.appendChild(zone);
-    tracer(view, zone, glyphe("E")!, { hote: "Kiki", guide: "leger" });
+    tracer(view, zone, glyphe("E")!, { hote: "Mona", guide: "leger" });
     poser(stage);
     const s = seanceDe(stage)!;
     expect(s.aide(1)).toBe(PHRASES_TRACE.aide1Leger);
-    expect(s.aide(2)).toBe(PHRASES_TRACE.aide2("Kiki"));
+    expect(s.aide(2)).toBe(PHRASES_TRACE.aide2("Mona"));
     expect(s.guide).toBe("fort");
     expect(s.planche.enDemo).toBe(true);
-    expect(s.aide(4)).toBe(PHRASES_TRACE.aide4("Kiki"));
+    expect(s.aide(4)).toBe(PHRASES_TRACE.aide4("Mona"));
   });
   withDom("une activité rendue : la planche, la consigne, et les aides passent par la séance de tracé", () => {
     const { stage, view } = scene();

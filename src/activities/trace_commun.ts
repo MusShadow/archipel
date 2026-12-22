@@ -1,4 +1,4 @@
-// Le tracé dans une activité (livraison 6, lot 1) : « J'écris avec Kiki » et « Les chiffres de Basile » posent une ou
+// Le tracé dans une activité (livraison 6, lot 1) : « J'écris avec Mona » et « Les chiffres de Basile » posent une ou
 // plusieurs planches de tracé dans la scène, et ce module fait le reste : la démonstration du début, les retours au fil
 // des traits, la réponse à l'hôte (view.answer), les aides de Plume (hint) et le ménage quand l'exercice s'en va.
 //
@@ -18,7 +18,7 @@ import { noter, raison, raisonCursive, reussi, reussiCursive, type Glyphe } from
 import { sleep } from "../ui";
 import { h } from "../ui";
 
-export type Hote = "Kiki" | "Basile";
+export type Hote = "Mona" | "Basile";
 /** La tolérance d'une activité ne descend pas sous 30 px à l'écran (la marge d'un doigt d'enfant) [hypothèse]. */
 export const TOL_MIN_PX = 30;
 /** Toutes les phrases du tracé, pour un hôte (la voix les enregistre toutes : voiceLines des activités). */
@@ -38,7 +38,7 @@ export const PHRASES_TRACE = {
   enTrop: "Ton trait va un peu trop loin. Regarde bien le modèle, et recommence.",
   aide1: "Commence au point vert, puis suis les petits points.",
   aide1Leger: "Commence au point vert, et pense au modèle.",
-  aide2: (hote: Hote) => `Regarde ${hote} tracer le trait suivant.`, // sans « il » ni « elle » : Kiki est « elle », Basile « il »
+  aide2: (hote: Hote) => `Regarde ${hote} tracer le trait suivant.`, // sans « il » ni « elle » : Mona est « elle », Basile « il »
   aide3: "Regarde bien, puis fais pareil.",
   aide4: (hote: Hote) => `Suis le crayon de ${hote} avec ton doigt.`,
 } as const;

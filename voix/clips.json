@@ -20,246 +20,6 @@
   ]
  },
  {
-  "key": "bravo c'est une belle lettre|.",
-  "text": "Bravo, c'est une belle lettre !",
-  "say": "Bravo, c'est une belle lettre !",
-  "pack": "atelier",
-  "words": 5,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot ami|.",
-  "text": "Bravo, tu as écrit le mot ami !",
-  "say": "Bravo, tu as écrit le mot ami !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot bébé|.",
-  "text": "Bravo, tu as écrit le mot bébé !",
-  "say": "Bravo, tu as écrit le mot bébé !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot bol|.",
-  "text": "Bravo, tu as écrit le mot bol !",
-  "say": "Bravo, tu as écrit le mot bol !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot dodo|.",
-  "text": "Bravo, tu as écrit le mot dodo !",
-  "say": "Bravo, tu as écrit le mot dodo !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot école|.",
-  "text": "Bravo, tu as écrit le mot école !",
-  "say": "Bravo, tu as écrit le mot école !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot lama|.",
-  "text": "Bravo, tu as écrit le mot lama !",
-  "say": "Bravo, tu as écrit le mot lama !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot lion|.",
-  "text": "Bravo, tu as écrit le mot lion !",
-  "say": "Bravo, tu as écrit le mot lion !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot lit|.",
-  "text": "Bravo, tu as écrit le mot lit !",
-  "say": "Bravo, tu as écrit le mot lit !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot lune|.",
-  "text": "Bravo, tu as écrit le mot lune !",
-  "say": "Bravo, tu as écrit le mot lune !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot maman|.",
-  "text": "Bravo, tu as écrit le mot maman !",
-  "say": "Bravo, tu as écrit le mot maman !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot menu|.",
-  "text": "Bravo, tu as écrit le mot menu !",
-  "say": "Bravo, tu as écrit le mot menu !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot midi|.",
-  "text": "Bravo, tu as écrit le mot midi !",
-  "say": "Bravo, tu as écrit le mot midi !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot moto|.",
-  "text": "Bravo, tu as écrit le mot moto !",
-  "say": "Bravo, tu as écrit le mot moto !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot nid|.",
-  "text": "Bravo, tu as écrit le mot nid !",
-  "say": "Bravo, tu as écrit le mot nid !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot nuit|.",
-  "text": "Bravo, tu as écrit le mot nuit !",
-  "say": "Bravo, tu as écrit le mot nuit !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot olive|.",
-  "text": "Bravo, tu as écrit le mot olive !",
-  "say": "Bravo, tu as écrit le mot olive !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot papa|.",
-  "text": "Bravo, tu as écrit le mot papa !",
-  "say": "Bravo, tu as écrit le mot papa !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot pomme|.",
-  "text": "Bravo, tu as écrit le mot pomme !",
-  "say": "Bravo, tu as écrit le mot pomme !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot une|.",
-  "text": "Bravo, tu as écrit le mot une !",
-  "say": "Bravo, tu as écrit le mot une !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit le mot vélo|.",
-  "text": "Bravo, tu as écrit le mot vélo !",
-  "say": "Bravo, tu as écrit le mot vélo !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as écrit ton prénom|.",
-  "text": "Bravo, tu as écrit ton prénom !",
-  "say": "Bravo, tu as écrit ton prénom !",
-  "pack": "atelier",
-  "words": 6,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu as tracé une lettre attachée|.",
-  "text": "Bravo, tu as tracé une lettre attachée !",
-  "say": "Bravo, tu as tracé une lettre attachée !",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
-  "key": "bravo tu l'as bien tracée|.",
-  "text": "Bravo, tu l'as bien tracée !",
-  "say": "Bravo, tu l'as bien tracée !",
-  "pack": "atelier",
-  "words": 5,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
   "key": "c'est comme un miroir|.",
   "text": "C'est comme un miroir !",
   "say": "C'est comme un miroir !",
@@ -267,16 +27,6 @@
   "words": 4,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "ce n'est pas la même lettre|.",
-  "text": "Ce n'est pas la même lettre.",
-  "say": "Ce n'est pas la même lettre.",
-  "pack": "atelier",
-  "words": 6,
-  "fams": [
-   "ecrire:erreur"
   ]
  },
  {
@@ -420,16 +170,6 @@
   ]
  },
  {
-  "key": "commence au point vert|.",
-  "text": "Commence au point vert.",
-  "say": "Commence au point vert.",
-  "pack": "atelier",
-  "words": 4,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
   "key": "continue il manque encore un morceau|.",
   "text": "Continue, il manque encore un morceau.",
   "say": "Continue, il manque encore un morceau.",
@@ -537,216 +277,6 @@
   "words": 5,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "écris le mot ami en lettres attachées|.",
-  "text": "Écris le mot ami, en lettres attachées.",
-  "say": "Écris le mot ami, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot bébé en lettres attachées|.",
-  "text": "Écris le mot bébé, en lettres attachées.",
-  "say": "Écris le mot bébé, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot bol en lettres attachées|.",
-  "text": "Écris le mot bol, en lettres attachées.",
-  "say": "Écris le mot bol, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot dodo en lettres attachées|.",
-  "text": "Écris le mot dodo, en lettres attachées.",
-  "say": "Écris le mot dodo, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot école en lettres attachées|.",
-  "text": "Écris le mot école, en lettres attachées.",
-  "say": "Écris le mot école, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot lama en lettres attachées|.",
-  "text": "Écris le mot lama, en lettres attachées.",
-  "say": "Écris le mot lama, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot lion en lettres attachées|.",
-  "text": "Écris le mot lion, en lettres attachées.",
-  "say": "Écris le mot lion, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot lit en lettres attachées|.",
-  "text": "Écris le mot lit, en lettres attachées.",
-  "say": "Écris le mot lit, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot lune en lettres attachées|.",
-  "text": "Écris le mot lune, en lettres attachées.",
-  "say": "Écris le mot lune, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot maman en lettres attachées|.",
-  "text": "Écris le mot maman, en lettres attachées.",
-  "say": "Écris le mot maman, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot menu en lettres attachées|.",
-  "text": "Écris le mot menu, en lettres attachées.",
-  "say": "Écris le mot menu, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot midi en lettres attachées|.",
-  "text": "Écris le mot midi, en lettres attachées.",
-  "say": "Écris le mot midi, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot moto en lettres attachées|.",
-  "text": "Écris le mot moto, en lettres attachées.",
-  "say": "Écris le mot moto, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot nid en lettres attachées|.",
-  "text": "Écris le mot nid, en lettres attachées.",
-  "say": "Écris le mot nid, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot nuit en lettres attachées|.",
-  "text": "Écris le mot nuit, en lettres attachées.",
-  "say": "Écris le mot nuit, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot olive en lettres attachées|.",
-  "text": "Écris le mot olive, en lettres attachées.",
-  "say": "Écris le mot olive, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot papa en lettres attachées|.",
-  "text": "Écris le mot papa, en lettres attachées.",
-  "say": "Écris le mot papa, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot pomme en lettres attachées|.",
-  "text": "Écris le mot pomme, en lettres attachées.",
-  "say": "Écris le mot pomme, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot une en lettres attachées|.",
-  "text": "Écris le mot une, en lettres attachées.",
-  "say": "Écris le mot une, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris le mot vélo en lettres attachées|.",
-  "text": "Écris le mot vélo, en lettres attachées.",
-  "say": "Écris le mot vélo, en lettres attachées.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "écris ton prénom en capitales lettre après lettre|.",
-  "text": "Écris ton prénom en capitales, lettre après lettre.",
-  "say": "Écris ton prénom en capitales, lettre après lettre.",
-  "pack": "atelier",
-  "words": 8,
-  "fams": [
-   "ecrire:consigne"
   ]
  },
  {
@@ -897,16 +427,6 @@
   "words": 12,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "j'écris avec kiki pour apprendre à tracer les lettres|.",
-  "text": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
-  "say": "J'écris avec Kiki, pour apprendre à tracer les lettres.",
-  "pack": "atelier",
-  "words": 9,
-  "fams": [
-   "ecrire:pitch"
   ]
  },
  {
@@ -1260,16 +780,6 @@
   ]
  },
  {
-  "key": "oui c'est la même lettre|.",
-  "text": "Oui, c'est la même lettre !",
-  "say": "Oui, c'est la même lettre !",
-  "pack": "atelier",
-  "words": 5,
-  "fams": [
-   "ecrire:reussite"
-  ]
- },
- {
   "key": "qu'est-ce que tu veux dessiner avec kiki|?",
   "text": "Qu'est-ce que tu veux dessiner avec Kiki ?",
   "say": "Qu'est-ce que tu veux dessiner avec Kiki ?",
@@ -1280,16 +790,6 @@
   ]
  },
  {
-  "key": "regarde bien en petit la lettre ressemble parfois à la grande et parfois pas du tout|.",
-  "text": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
-  "say": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
-  "pack": "atelier",
-  "words": 16,
-  "fams": [
-   "ecrire:indice"
-  ]
- },
- {
   "key": "regarde bien où kiki a dessiné et essaie encore|.",
   "text": "Regarde bien où Kiki a dessiné, et essaie encore.",
   "say": "Regarde bien où Kiki a dessiné, et essaie encore.",
@@ -1297,26 +797,6 @@
   "words": 9,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "regarde bien sa forme|.",
-  "text": "Regarde bien sa forme.",
-  "say": "Regarde bien sa forme.",
-  "pack": "atelier",
-  "words": 4,
-  "fams": [
-   "ecrire:erreur"
-  ]
- },
- {
-  "key": "regarde celles qui restent|.",
-  "text": "Regarde celles qui restent.",
-  "say": "Regarde celles qui restent.",
-  "pack": "atelier",
-  "words": 4,
-  "fams": [
-   "ecrire:indice"
   ]
  },
  {
@@ -1550,26 +1030,6 @@
   ]
  },
  {
-  "key": "regarde kiki puis recommence|.",
-  "text": "Regarde Kiki, puis recommence.",
-  "say": "Regarde Kiki, puis recommence.",
-  "pack": "atelier",
-  "words": 4,
-  "fams": [
-   "ecrire:trace"
-  ]
- },
- {
-  "key": "regarde kiki tracer le trait suivant|.",
-  "text": "Regarde Kiki tracer le trait suivant.",
-  "say": "Regarde Kiki tracer le trait suivant.",
-  "pack": "atelier",
-  "words": 6,
-  "fams": [
-   "ecrire:indice"
-  ]
- },
- {
   "key": "regarde l'autre fenêtre|.",
   "text": "Regarde : l'autre fenêtre.",
   "say": "Regarde : l'autre fenêtre.",
@@ -1787,16 +1247,6 @@
   "words": 3,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "regarde où kiki commence ce trait|.",
-  "text": "Regarde où Kiki commence ce trait.",
-  "say": "Regarde où Kiki commence ce trait.",
-  "pack": "atelier",
-  "words": 6,
-  "fams": [
-   "ecrire:trace"
   ]
  },
  {
@@ -2190,16 +1640,6 @@
   ]
  },
  {
-  "key": "suis le crayon de kiki avec ton doigt|.",
-  "text": "Suis le crayon de Kiki avec ton doigt.",
-  "say": "Suis le crayon de Kiki avec ton doigt.",
-  "pack": "atelier",
-  "words": 8,
-  "fams": [
-   "ecrire:indice"
-  ]
- },
- {
   "key": "super|.",
   "text": "Super !",
   "say": "Super !",
@@ -2360,26 +1800,6 @@
   ]
  },
  {
-  "key": "touche la même en lettres attachées|.",
-  "text": "Touche la même, en lettres attachées.",
-  "say": "Touche la même, en lettres attachées.",
-  "pack": "atelier",
-  "words": 6,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "touche la même lettre écrite en petit|.",
-  "text": "Touche la même lettre, écrite en petit.",
-  "say": "Touche la même lettre, écrite en petit.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
   "key": "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.",
   "text": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
   "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -2387,46 +1807,6 @@
   "words": 12,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "trace cette lettre attachée en partant du point vert|.",
-  "text": "Trace cette lettre attachée, en partant du point vert.",
-  "say": "Trace cette lettre attachée, en partant du point vert.",
-  "pack": "atelier",
-  "words": 9,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "trace cette lettre attachée sans lever le doigt|.",
-  "text": "Trace cette lettre attachée, sans lever le doigt.",
-  "say": "Trace cette lettre attachée, sans lever le doigt.",
-  "pack": "atelier",
-  "words": 8,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "trace cette lettre capitale avec ton doigt|.",
-  "text": "Trace cette lettre capitale avec ton doigt.",
-  "say": "Trace cette lettre capitale avec ton doigt.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "très belle lettre|.",
-  "text": "Très belle lettre !",
-  "say": "Très belle lettre !",
-  "pack": "atelier",
-  "words": 3,
-  "fams": [
-   "ecrire:reussite"
   ]
  },
  {
@@ -3067,26 +2447,6 @@
   "words": 3,
   "fams": [
    "dessin"
-  ]
- },
- {
-  "key": "voici une lettre capitale|.",
-  "text": "Voici une lettre capitale.",
-  "say": "Voici une lettre capitale.",
-  "pack": "atelier",
-  "words": 4,
-  "fams": [
-   "ecrire:consigne"
-  ]
- },
- {
-  "key": "voici une lettre en capitale et en petit|.",
-  "text": "Voici une lettre, en capitale et en petit.",
-  "say": "Voici une lettre, en capitale et en petit.",
-  "pack": "atelier",
-  "words": 8,
-  "fams": [
-   "ecrire:consigne"
   ]
  },
  {
@@ -12877,9 +12237,9 @@
   ]
  },
  {
-  "key": "j'écris avec kiki|,",
-  "text": "J'écris avec Kiki,",
-  "say": "J'écris avec Kiki,",
+  "key": "j'écris avec mona|,",
+  "text": "J'écris avec Mona,",
+  "say": "J'écris avec Mona,",
   "pack": "commun",
   "words": 3,
   "fams": [
@@ -12887,9 +12247,9 @@
   ]
  },
  {
-  "key": "j'écris avec kiki|.",
-  "text": "j'écris avec kiki.",
-  "say": "j'écris avec kiki.",
+  "key": "j'écris avec mona|.",
+  "text": "j'écris avec mona.",
+  "say": "j'écris avec mona.",
   "pack": "commun",
   "words": 3,
   "fams": [
@@ -40073,6 +39433,246 @@
   ]
  },
  {
+  "key": "bravo c'est une belle lettre|.",
+  "text": "Bravo, c'est une belle lettre !",
+  "say": "Bravo, c'est une belle lettre !",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot ami|.",
+  "text": "Bravo, tu as écrit le mot ami !",
+  "say": "Bravo, tu as écrit le mot ami !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot bébé|.",
+  "text": "Bravo, tu as écrit le mot bébé !",
+  "say": "Bravo, tu as écrit le mot bébé !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot bol|.",
+  "text": "Bravo, tu as écrit le mot bol !",
+  "say": "Bravo, tu as écrit le mot bol !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot dodo|.",
+  "text": "Bravo, tu as écrit le mot dodo !",
+  "say": "Bravo, tu as écrit le mot dodo !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot école|.",
+  "text": "Bravo, tu as écrit le mot école !",
+  "say": "Bravo, tu as écrit le mot école !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lama|.",
+  "text": "Bravo, tu as écrit le mot lama !",
+  "say": "Bravo, tu as écrit le mot lama !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lion|.",
+  "text": "Bravo, tu as écrit le mot lion !",
+  "say": "Bravo, tu as écrit le mot lion !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lit|.",
+  "text": "Bravo, tu as écrit le mot lit !",
+  "say": "Bravo, tu as écrit le mot lit !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot lune|.",
+  "text": "Bravo, tu as écrit le mot lune !",
+  "say": "Bravo, tu as écrit le mot lune !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot maman|.",
+  "text": "Bravo, tu as écrit le mot maman !",
+  "say": "Bravo, tu as écrit le mot maman !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot menu|.",
+  "text": "Bravo, tu as écrit le mot menu !",
+  "say": "Bravo, tu as écrit le mot menu !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot midi|.",
+  "text": "Bravo, tu as écrit le mot midi !",
+  "say": "Bravo, tu as écrit le mot midi !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot moto|.",
+  "text": "Bravo, tu as écrit le mot moto !",
+  "say": "Bravo, tu as écrit le mot moto !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot nid|.",
+  "text": "Bravo, tu as écrit le mot nid !",
+  "say": "Bravo, tu as écrit le mot nid !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot nuit|.",
+  "text": "Bravo, tu as écrit le mot nuit !",
+  "say": "Bravo, tu as écrit le mot nuit !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot olive|.",
+  "text": "Bravo, tu as écrit le mot olive !",
+  "say": "Bravo, tu as écrit le mot olive !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot papa|.",
+  "text": "Bravo, tu as écrit le mot papa !",
+  "say": "Bravo, tu as écrit le mot papa !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot pomme|.",
+  "text": "Bravo, tu as écrit le mot pomme !",
+  "say": "Bravo, tu as écrit le mot pomme !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot une|.",
+  "text": "Bravo, tu as écrit le mot une !",
+  "say": "Bravo, tu as écrit le mot une !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit le mot vélo|.",
+  "text": "Bravo, tu as écrit le mot vélo !",
+  "say": "Bravo, tu as écrit le mot vélo !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as écrit ton prénom|.",
+  "text": "Bravo, tu as écrit ton prénom !",
+  "say": "Bravo, tu as écrit ton prénom !",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as tracé une lettre attachée|.",
+  "text": "Bravo, tu as tracé une lettre attachée !",
+  "say": "Bravo, tu as tracé une lettre attachée !",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu l'as bien tracée|.",
+  "text": "Bravo, tu l'as bien tracée !",
+  "say": "Bravo, tu l'as bien tracée !",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
   "key": "c'est celle qui brille|,",
   "text": "C'est celle qui brille :",
   "say": "C'est celle qui brille :",
@@ -41000,6 +40600,16 @@
   ]
  },
  {
+  "key": "ce n'est pas la même lettre|.",
+  "text": "Ce n'est pas la même lettre.",
+  "say": "Ce n'est pas la même lettre.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "ecrire:erreur"
+  ]
+ },
+ {
   "key": "ce n'est pas lama|.",
   "text": "Ce n'est pas lama.",
   "say": "Ce n'est pas lama.",
@@ -41688,6 +41298,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "commence au point vert|.",
+  "text": "Commence au point vert.",
+  "say": "Commence au point vert.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {
@@ -42930,6 +42550,216 @@
    "syllabes:consigne",
    "syllabes:erreur",
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "écris le mot ami en lettres attachées|.",
+  "text": "Écris le mot ami, en lettres attachées.",
+  "say": "Écris le mot ami, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot bébé en lettres attachées|.",
+  "text": "Écris le mot bébé, en lettres attachées.",
+  "say": "Écris le mot bébé, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot bol en lettres attachées|.",
+  "text": "Écris le mot bol, en lettres attachées.",
+  "say": "Écris le mot bol, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot dodo en lettres attachées|.",
+  "text": "Écris le mot dodo, en lettres attachées.",
+  "say": "Écris le mot dodo, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot école en lettres attachées|.",
+  "text": "Écris le mot école, en lettres attachées.",
+  "say": "Écris le mot école, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lama en lettres attachées|.",
+  "text": "Écris le mot lama, en lettres attachées.",
+  "say": "Écris le mot lama, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lion en lettres attachées|.",
+  "text": "Écris le mot lion, en lettres attachées.",
+  "say": "Écris le mot lion, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lit en lettres attachées|.",
+  "text": "Écris le mot lit, en lettres attachées.",
+  "say": "Écris le mot lit, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot lune en lettres attachées|.",
+  "text": "Écris le mot lune, en lettres attachées.",
+  "say": "Écris le mot lune, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot maman en lettres attachées|.",
+  "text": "Écris le mot maman, en lettres attachées.",
+  "say": "Écris le mot maman, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot menu en lettres attachées|.",
+  "text": "Écris le mot menu, en lettres attachées.",
+  "say": "Écris le mot menu, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot midi en lettres attachées|.",
+  "text": "Écris le mot midi, en lettres attachées.",
+  "say": "Écris le mot midi, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot moto en lettres attachées|.",
+  "text": "Écris le mot moto, en lettres attachées.",
+  "say": "Écris le mot moto, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot nid en lettres attachées|.",
+  "text": "Écris le mot nid, en lettres attachées.",
+  "say": "Écris le mot nid, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot nuit en lettres attachées|.",
+  "text": "Écris le mot nuit, en lettres attachées.",
+  "say": "Écris le mot nuit, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot olive en lettres attachées|.",
+  "text": "Écris le mot olive, en lettres attachées.",
+  "say": "Écris le mot olive, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot papa en lettres attachées|.",
+  "text": "Écris le mot papa, en lettres attachées.",
+  "say": "Écris le mot papa, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot pomme en lettres attachées|.",
+  "text": "Écris le mot pomme, en lettres attachées.",
+  "say": "Écris le mot pomme, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot une en lettres attachées|.",
+  "text": "Écris le mot une, en lettres attachées.",
+  "say": "Écris le mot une, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris le mot vélo en lettres attachées|.",
+  "text": "Écris le mot vélo, en lettres attachées.",
+  "say": "Écris le mot vélo, en lettres attachées.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "écris ton prénom en capitales lettre après lettre|.",
+  "text": "Écris ton prénom en capitales, lettre après lettre.",
+  "say": "Écris ton prénom en capitales, lettre après lettre.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {
@@ -47926,6 +47756,16 @@
   ]
  },
  {
+  "key": "j'écris avec mona pour apprendre à tracer les lettres|.",
+  "text": "J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "say": "J'écris avec Mona, pour apprendre à tracer les lettres.",
+  "pack": "mots",
+  "words": 9,
+  "fams": [
+   "ecrire:pitch"
+  ]
+ },
+ {
   "key": "je pose la première lettre|.",
   "text": "Je pose la première lettre.",
   "say": "Je pose la première lettre.",
@@ -50680,6 +50520,16 @@
   ]
  },
  {
+  "key": "oui c'est la même lettre|.",
+  "text": "Oui, c'est la même lettre !",
+  "say": "Oui, c'est la même lettre !",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "ecrire:reussite"
+  ]
+ },
+ {
   "key": "oui domino|.",
   "text": "Oui, domino !",
   "say": "Oui, domino !",
@@ -53244,6 +53094,16 @@
   ]
  },
  {
+  "key": "regarde bien en petit la lettre ressemble parfois à la grande et parfois pas du tout|.",
+  "text": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
+  "say": "Regarde bien : en petit, la lettre ressemble parfois à la grande, et parfois pas du tout.",
+  "pack": "mots",
+  "words": 16,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
   "key": "regarde bien l'image et relis doucement|.",
   "text": "Regarde bien l'image, et relis doucement.",
   "say": "Regarde bien l'image, et relis doucement.",
@@ -53251,6 +53111,56 @@
   "words": 6,
   "fams": [
    "lis:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien sa forme|.",
+  "text": "Regarde bien sa forme.",
+  "say": "Regarde bien sa forme.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "ecrire:erreur"
+  ]
+ },
+ {
+  "key": "regarde celles qui restent|.",
+  "text": "Regarde celles qui restent.",
+  "say": "Regarde celles qui restent.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
+  "key": "regarde mona puis recommence|.",
+  "text": "Regarde Mona, puis recommence.",
+  "say": "Regarde Mona, puis recommence.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "ecrire:trace"
+  ]
+ },
+ {
+  "key": "regarde mona tracer le trait suivant|.",
+  "text": "Regarde Mona tracer le trait suivant.",
+  "say": "Regarde Mona tracer le trait suivant.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
+  "key": "regarde où mona commence ce trait|.",
+  "text": "Regarde où Mona commence ce trait.",
+  "say": "Regarde où Mona commence ce trait.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "ecrire:trace"
   ]
  },
  {
@@ -53627,6 +53537,16 @@
   ]
  },
  {
+  "key": "suis le crayon de mona avec ton doigt|.",
+  "text": "Suis le crayon de Mona avec ton doigt.",
+  "say": "Suis le crayon de Mona avec ton doigt.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "ecrire:indice"
+  ]
+ },
+ {
   "key": "sur|,",
   "text": "sur,",
   "say": "sur,",
@@ -53881,6 +53801,26 @@
   ]
  },
  {
+  "key": "touche la même en lettres attachées|.",
+  "text": "Touche la même, en lettres attachées.",
+  "say": "Touche la même, en lettres attachées.",
+  "pack": "mots",
+  "words": 6,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "touche la même lettre écrite en petit|.",
+  "text": "Touche la même lettre, écrite en petit.",
+  "say": "Touche la même lettre, écrite en petit.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
   "key": "touche|,",
   "text": "Touche :",
   "say": "Touche :",
@@ -53900,6 +53840,36 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "trace cette lettre attachée en partant du point vert|.",
+  "text": "Trace cette lettre attachée, en partant du point vert.",
+  "say": "Trace cette lettre attachée, en partant du point vert.",
+  "pack": "mots",
+  "words": 9,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "trace cette lettre attachée sans lever le doigt|.",
+  "text": "Trace cette lettre attachée, sans lever le doigt.",
+  "say": "Trace cette lettre attachée, sans lever le doigt.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "trace cette lettre capitale avec ton doigt|.",
+  "text": "Trace cette lettre capitale avec ton doigt.",
+  "say": "Trace cette lettre capitale avec ton doigt.",
+  "pack": "mots",
+  "words": 7,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {
@@ -53948,6 +53918,16 @@
    "chants:erreur",
    "chants:indice",
    "chants:reussite"
+  ]
+ },
+ {
+  "key": "très belle lettre|.",
+  "text": "Très belle lettre !",
+  "say": "Très belle lettre !",
+  "pack": "mots",
+  "words": 3,
+  "fams": [
+   "ecrire:reussite"
   ]
  },
  {
@@ -55157,6 +55137,26 @@
    "chants:indice",
    "chants:reussite",
    "syllabes:indice"
+  ]
+ },
+ {
+  "key": "voici une lettre capitale|.",
+  "text": "Voici une lettre capitale.",
+  "say": "Voici une lettre capitale.",
+  "pack": "mots",
+  "words": 4,
+  "fams": [
+   "ecrire:consigne"
+  ]
+ },
+ {
+  "key": "voici une lettre en capitale et en petit|.",
+  "text": "Voici une lettre, en capitale et en petit.",
+  "say": "Voici une lettre, en capitale et en petit.",
+  "pack": "mots",
+  "words": 8,
+  "fams": [
+   "ecrire:consigne"
   ]
  },
  {

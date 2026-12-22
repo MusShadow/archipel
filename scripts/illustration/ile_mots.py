@@ -1,5 +1,6 @@
 """Île des Mots (livraison 3) : la cabane de lecture (Lis et trouve), l'établi des syllabes, la conque où chante Mona,
-le grand livre des histoires. Mona la baleine salue depuis la mer. Couleur de l'île : corail."""
+le grand livre des histoires. Mona la baleine salue depuis la mer. Couleur de l'île : corail.
+Livraison 6 : le tableau noir de « J'écris avec Mona » (une capitale et des boucles attachées, à la craie)."""
 import math
 import numpy as np
 from moteur import *
@@ -11,8 +12,8 @@ import ile_commun as C
 CORAIL, CORAIL_F, CREME = "#FF7F50", "#E2603A", "#FFF4E2"
 DISPOSITION = {
     "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"lis": "A", "syllabes": "B", "chants": "C", "histoires": "E"},
-    "pastilles": {"lis": (318, 606), "syllabes": (842, 540), "chants": (560, 758), "histoires": (952, 736)},
+    "lieux": {"lis": "A", "syllabes": "B", "chants": "C", "ecrire": "D", "histoires": "E"},
+    "pastilles": {"lis": (318, 606), "syllabes": (842, 540), "chants": (560, 758), "ecrire": (572, 455), "histoires": (952, 736)},
     "plume": (726, 330),
     "animes": ["mona"],
     # décor vivant (livraison 4) : l'hôte, et la surprise propre à l'île (Mona souffle un grand jet d'eau)
@@ -32,10 +33,9 @@ def base(R):
     D.palm(R, 126, 604, 0.9, lean=-10, seed=13)
     for (fx, fy, c) in ((420, 694, CORAIL), (700, 706, "#FFC145"), (510, 566, "#E85D9A"), (700, 470, CORAIL), (1030, 596, "#FFC145")):
         D.flower_stem(R, fx, fy, c, h=14)
-    # fanions à lettres entre deux poteaux, au-dessus du chemin
-    C.poteau(R, 650, 470, 86)
-    C.poteau(R, 760, 452, 86)
-    C.fanions(R, (650, 388), (760, 370), [CORAIL, "#FFC145", "#3D8BEA", "#34B37A", "#E85D9A"], n=5, creux=14, lettres="aeiou")
+    # fanions à lettres, du tableau noir à un poteau
+    C.poteau(R, 774, 452, 86)
+    C.fanions(R, (656, 356), (774, 370), [CORAIL, "#FFC145", "#3D8BEA", "#34B37A", "#E85D9A"], n=5, creux=14, lettres="aeiou")
 
 def remplissage(R, ident):
     if ident == "D":
@@ -101,9 +101,48 @@ def chants(R):
     part(R, coquille, "#FFD3C2", Mat(puff=16, line_w=1.6, tex=0.8, spec=0.12),
          decal=[(m_clip(sillons, coquille), "#F2A58A", 0.6), (R.mask(ellipse(x, y - 70, 60, 44)), "#FFE6DB", 8.0)])
     part(R, R.mask(ellipse(x, y - 18, 26, 12)), "#F7B79F", Mat(puff=4, line_w=1.1), shadow=False)
-    # notes de musique qui montent
-    for (nx, ny, s, c) in ((x - 78, y - 160, 1.1, CORAIL), (x + 6, y - 186, 1.25, "#3D8BEA"), (x + 92, y - 150, 1.0, "#E85D9A")):
+    # notes de musique qui sortent de la conque (sur les côtés : l'étiquette du tableau noir est juste au-dessus)
+    for (nx, ny, s, c) in ((x - 126, y - 76, 1.0, CORAIL), (x + 2, y - 84, 1.2, "#3D8BEA"), (x + 128, y - 66, 1.0, "#E85D9A")):
         C.note(R, nx, ny, s, c)
+
+def tableau(R):
+    """J'écris avec Mona : un tableau noir d'école sur ses deux pieds, une capitale A et des boucles attachées à la
+    craie sur une ligne d'écriture ; dans l'auget, des craies et la brosse ; au pied, une étoile de mer."""
+    x, y = DISPOSITION["emplacements"]["D"]
+    x -= 20  # un peu à gauche : la guirlande de lettres part de son montant droit
+    bois, bois_f = "#A9703F", "#8E5F37"
+    D.ground_shadow(R, x + 8, y + 3, 92, 10, 0.26, dx=6, blur=5)
+    # les deux pieds, avec leur patin au sol
+    for px in (x - 78, x + 78):
+        part(R, R.mask(rrect(px - 5, y - 182, 10, 182, 3)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+        part(R, R.mask(rrect(px - 20, y - 8, 40, 9, 4)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+    # le cadre et l'ardoise verte
+    part(R, R.mask(rrect(x - 90, y - 176, 180, 120, 7)), bois, Mat(puff=3, profile="pillow", line_w=1.3, tex=1.0))
+    part(R, R.mask(rrect(x - 81, y - 167, 162, 102, 3)), "#2F5D50", Mat(puff=2, line_w=0.8, tex=0.9), shadow=False)
+    craie, jaune = "#F4F1E8", "#FFE08A"
+    # la capitale A (trois traits, à la craie blanche)
+    ax, ay = x - 48, y - 116
+    flat(R, R.line_mask([(ax - 17, ay + 30), (ax, ay - 30), (ax + 17, ay + 30)], 3.4, smooth_it=False), craie)
+    flat(R, R.line_mask([(ax - 9, ay + 10), (ax + 9, ay + 10)], 3.4, smooth_it=False), craie)
+    # la ligne d'écriture et quatre boucles attachées, à la craie jaune (comme le e et le l de la cursive)
+    yb = y - 88
+    flat(R, R.line_mask([(x - 20, yb + 1), (x + 72, yb + 1)], 1.3, smooth_it=False), "#8FB0A5")
+    a, b = 2.3, 11.0
+    t = np.linspace(-0.6, 4 * 2 * math.pi - 1.2, 160)
+    boucles = [(x - 14 + a * u - b * math.sin(u) * 0.6, yb - b * (1 - math.cos(u))) for u in t]
+    flat(R, R.line_mask(boucles, 2.8), jaune)
+    # l'auget sous l'ardoise : trois craies et la brosse
+    part(R, R.mask(rrect(x - 84, y - 60, 168, 9, 3)), bois_f, Mat(puff=2, line_w=1.0, tex=1.0))
+    for k, cc in enumerate((craie, jaune, "#F6B8C8")):
+        part(R, R.mask(rrect(x - 66 + k * 16, y - 67, 12, 6, 3)), cc, Mat(puff=1.5, line_w=0.8), shadow=False)
+    part(R, R.mask(rrect(x + 28, y - 72, 34, 12, 4)), "#D9A26E", Mat(puff=3, profile="pillow", line_w=1.0, tex=1.0), shadow=False)
+    part(R, R.mask(rrect(x + 28, y - 63, 34, 5, 2)), "#5B6475", Mat(puff=1.5, line_w=0.8), shadow=False)
+    # Mona a laissé une étoile de mer au pied du tableau
+    ex, ey = x + 32, y - 10
+    D.ground_shadow(R, ex + 3, ey + 11, 18, 4, 0.22, dx=3, blur=3)
+    branches = [(ex + math.cos(-math.pi / 2 + k * math.pi / 5) * (19 if k % 2 == 0 else 8.5), ey + math.sin(-math.pi / 2 + k * math.pi / 5) * (17 if k % 2 == 0 else 7.5)) for k in range(10)]
+    part(R, R.mask(catmull(branches, n=6)), CORAIL, Mat(puff=5, line_w=1.1, tex=0.9),
+         decal=[(R.mask(circle(ex + math.cos(-math.pi / 2 + k * 2 * math.pi / 5) * 9, ey + math.sin(-math.pi / 2 + k * 2 * math.pi / 5) * 8, 1.7)), CREME, 0.4) for k in range(5)])
 
 def histoires(R):
     """Mes histoires : le grand livre ouvert sur son pupitre, sous un arbre, et un coussin pour écouter."""
@@ -142,6 +181,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"lis": lis, "syllabes": syllabes, "chants": chants, "histoires": histoires}[activite](R)
+    {"lis": lis, "syllabes": syllabes, "chants": chants, "ecrire": tableau, "histoires": histoires}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}
