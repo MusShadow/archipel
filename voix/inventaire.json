@@ -110441,7 +110441,7 @@
   ]
  },
  {
-  "text": "Regarde Basile : il trace le trait suivant.",
+  "text": "Regarde Basile tracer le trait suivant.",
   "src": [
    "chiffres:indice",
    "chiffres:trace"
@@ -110757,7 +110757,7 @@
   ]
  },
  {
-  "text": "Regarde Kiki : il trace le trait suivant.",
+  "text": "Regarde Kiki tracer le trait suivant.",
   "src": [
    "ecrire:indice",
    "ecrire:trace"
@@ -117262,6 +117262,12 @@
  },
  {
   "text": "Tu as fabriqué : veau. On cherche : veau.",
+  "src": [
+   "syllabes:erreur"
+  ]
+ },
+ {
+  "text": "Tu as fabriqué : veau. On cherche : vu.",
   "src": [
    "syllabes:erreur"
   ]

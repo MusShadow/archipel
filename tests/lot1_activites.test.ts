@@ -107,6 +107,8 @@ describe("les chiffres de Basile", () => {
     for (const t of phrasesTrace("Kiki")) expect({ t, ok: kiki.has(t) }).toEqual({ t, ok: true });
     // aucune phrase ne dit « allé » ou « prêt » : elles valent pour une fille comme pour un garçon
     for (const t of [...phrasesTrace("Kiki"), ...phrasesTrace("Basile")]) expect(t).not.toMatch(/\b(allé|prêt|content|parti)\b/);
+    // ni « il » ni « elle » pour l'hôte : les mêmes phrases servent à Kiki (elle) et à Basile (il)
+    for (const hote of ["Kiki", "Basile"] as const) for (const t of phrasesTrace(hote).filter((x) => x.includes(hote))) expect(t).not.toMatch(/\b(il|elle)\b/i);
   });
   test("gommette : le dernier chiffre, dessiné ; toutes les phrases ont leur ligne dans la liste de la voix", () => {
     expect(chiffreStickerSVG("4")).toContain(glyphe("4")!.prims.map((p) => (p.t === "path" ? p.d : ""))[0]);

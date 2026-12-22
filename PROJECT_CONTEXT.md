@@ -117,7 +117,7 @@ nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volc
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, puis le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6, lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, puis le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -173,7 +173,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
-La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, sections 7 et 9.
+La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre), sections 7 et 9.
 
 ### 2.4 Historique des livraisons
 
@@ -198,7 +198,8 @@ La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisi
 | 9 déc. | Dossier de reprise | ce fichier, `scripts/e2e.sh`, corrections de documentation | `a8cdf6d`, `4abec45` |
 | 17-18 déc. | Lot G (retours de l'essai) | la glace du volcan au doigt (zone élargie, réponse au doigt), « -le » dit en entier par la voix ; décision D21 | `2f207e4`, `25087eb` |
 | 19 déc. | Livraison 6, lot 1 (1re partie) | la brique « doigt », les modèles des capitales et des chiffres et leur correction, la planche de tracé, la page cachée de l'essai du tracé, la cursive | `f1fb18c`, `807a834`, `2b9754d` |
-| 22 déc. | Livraison 6, lot 1 (2e partie) | « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres) : six niveaux chacun, leurs lieux dessinés, huit compétences, la voix | commit suivant |
+| 22 déc. | Livraison 6, lot 1 (2e partie) | « J'écris avec Kiki » (Atelier) et « Les chiffres de Basile » (Nombres) : six niveaux chacun, leurs lieux dessinés, huit compétences, la voix | `d2cf86a` |
+| 22 déc. | Correction et feuille de route | Plume disait « il » pour Kiki (elle) dans l'aide 2 du tracé ; le miroir refait inscrit au lot 5 (D37) ; la place des lettres à trancher (D36) | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -352,6 +353,8 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D33 | Orchestre : 30 instruments ou plus, par niveaux, si chacun existe en enregistrement libre (à vérifier au lot 5) | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants [constaté] | lot 5 | active |
 | D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
 | D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
+| D36 | Les lettres et les chiffres, chacun sur l'île de sa matière : « J'écris » passe de l'Atelier à l'île des Mots, avec Mona à la place de Kiki ; « Les chiffres de Basile » sont déjà sur l'île des Nombres | les deux à l'Atelier (les chiffres, surtout du comptage, quitteraient les Nombres) ; laisser comme au lot 1 | question du propriétaire le 22 déc. 2026 : les deux au même endroit, ou chacun sur son île ; dans `DOMAINS` (`src/core.ts`), chaque matière a son île, et 18 activités sur 19 la suivent [constaté] ; l'espace parent range déjà l'écriture dans « Lecture » ; au lot 2, Mona fait entendre et tracer les mêmes lettres | un lieu à dessiner sur l'île des Mots, six clips qui nomment Kiki à refaire ; après le lot 2, l'île des Mots est pleine (6 sur 6) | **proposée** (attend la réponse du propriétaire) |
+| D37 | Le miroir de Kiki refait : l'appli montre la moitié d'une image, l'enfant dessine l'autre moitié, par niveaux ; le miroir libre d'aujourd'hui reste, sans note | garder seulement le dessin libre | demande du propriétaire le 22 déc. 2026 (rendre l'exercice plus instructif) ; il a laissé à Claude le choix du lot et l'amélioration de l'idée | lot 5, avec l'orchestre : même île, même hôte, et les seuils du tracé seront réglés (8.7) ; niveaux et retours proposés en section 9 | active |
 
 ---
 
@@ -502,6 +505,10 @@ Puis la livraison 6, lot 1, 2e partie (22 décembre ; détail dans le README, «
   (`View.aide`, nouveau et facultatif : les autres activités ne changent pas), les traits courts loin du chiffre
   écartés, « Ton trait va un peu trop loin » (sans accord en genre), les contrôles coûteux de la cursive seulement
   quand tous les traits sont faits.
+- Correction après l'envoi : l'aide 2 du tracé disait « Regarde Kiki : il trace le trait suivant », alors que Kiki est
+  « elle » (`guide-personnages.md`). La phrase est maintenant sans pronom (« Regarde Kiki tracer le trait suivant »),
+  pour tous les hôtes ; un test refuse « il » ou « elle » dans les phrases qui nomment l'hôte. Deux clips refaits.
+  `scripts/voix/finales.py` accepte aussi une très courte liste de clés.
 
 Dette connue (rien de bloquant) :
 
@@ -619,7 +626,7 @@ Dette connue (rien de bloquant) :
 
 ## 9. Feuille de route
 
-**Livraison 6, décidée le 19 décembre** (plan et décisions D22 à D35) : sept lots, chacun utilisable seul.
+**Livraison 6, décidée le 19 décembre** (plan et décisions D22 à D37) : sept lots, chacun utilisable seul.
 
 1. **Le tracé** (fait le 22 décembre) : la brique « doigt », la correction du tracé, la page d'essai, la cursive,
    « J'écris avec Kiki » et « Les chiffres de Basile ». Reste : régler les seuils sur l'essai avec l'enfant (8.7).
@@ -627,8 +634,37 @@ Dette connue (rien de bloquant) :
    jeune (D32).
 3. **Le corps et l'espace** : « Mon corps » ; l'île du Ciel (carte à huit îles, nouvel hôte) et le voyage dans l'espace.
 4. **Le temps**, dans l'île du Ciel : l'horloge (D28), les jours, les mois, les saisons.
-5. **L'orchestre** de Kiki (D33). 6. **Raisonner** : casse-têtes de Rico, défis de Basile. 7. **Les métiers**. Puis
-   une validation finale.
+5. **L'Atelier de Kiki** : le miroir refait (D37, ci-dessous), puis l'orchestre (D33). 6. **Raisonner** : casse-têtes de
+   Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
+
+Avant le lot 2, si le propriétaire dit oui à D36 : « J'écris » passe sur l'île des Mots.
+
+**Le miroir de Kiki, refait (lot 5).** Aujourd'hui, c'est un écran à part (`mirrorScreen`, `src/screens/draw.ts`) : du
+dessin libre en symétrie, sans niveau ni compétence. Il devient une activité du moteur, au même endroit de l'île.
+
+- L'idée du propriétaire : une moitié d'image est donnée, l'enfant dessine l'autre, avec des niveaux de difficulté.
+- Niveaux [proposition] : 1, trouver la moitié qui manque (la bonne ; la même moitié recopiée sans être retournée ; la
+  moitié d'une autre image) ; 2, la dessiner sur des pointillés ; 3, avec les coins pour seuls repères ; 4, sans aide ;
+  5, le reflet dans l'eau (le miroir est couché) ; 6, une figure sur un quadrillage de points, en comptant.
+- Retours [proposition] : l'erreur classique est de recopier la moitié sans la retourner ; l'appli la reconnaît et le
+  dit. Dessin réussi : l'image se peint sous le trait, puis la feuille se plie pour comparer les deux moitiés (sans
+  mouvement si « Réduire les animations » est demandé).
+- Compétences [proposition] : ART.MIROIR.TROUVER (palier 1), ART.MIROIR.DESSINER (2), ART.MIROIR.REFLET (3). Trouver et
+  dessiner font deux formes d'exercice, ce qu'il faut pour « consolidée ».
+- Le miroir libre reste, derrière un bouton. Jamais de lettre ni de chiffre qui s'inverse (b et d, E, 3), par prudence ;
+  les capitales aux deux moitiés pareilles (A, M, T…) sont possibles.
+- Faisable, essayé le 22 décembre hors de l'appli : 80 des 375 images de l'imagier ont deux moitiés pareilles et un
+  contour simple (12 coins au plus), calculé depuis l'image ; `noter` (`src/traces.ts`), sans changement et avec une
+  tolérance de 12, accepte 93 à 100 % des dessins simulés et refuse 97 à 99 % des copies non retournées ; comparer le
+  tracé au reflet et à la copie reconnaît la copie 99 fois sur 100. Jamais essayé avec de vrais dessins d'enfant
+  [hypothèse] ; le lieu existe déjà, aucune image nouvelle à peindre pour les niveaux 1 à 4.
+- Sources : compléter une figure symétrique, sur papier quadrillé ou pointé, est un attendu de fin de CE1
+  ([Éduscol](https://eduscol.education.fr/document/13948/download)) ; le mot « symétrie » n'a pas été trouvé dans le
+  [programme de maternelle](https://www.education.gouv.fr/sites/default/files/ensel135_annexe2.pdf) : c'est au-dessus de
+  l'âge, d'où des aides qui s'effacent lentement et le quadrillage en dernier. La copie par glissement est relevée chez des élèves de CE2, de CM2
+  et de 6e ([IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/medias/fichier/79n4_1554797279085-pdf)). La symétrie
+  gauche-droite se perçoit plus facilement que haut-bas
+  ([étude](https://escholarship.org/content/qt4bb316x7/qt4bb316x7.pdf)) : le reflet vient après.
 
 Autour de la livraison 6, ordre proposé [proposition] :
 
@@ -870,7 +906,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et
-   l'essai du tracé (8.7) ; reprendre la livraison 6 là où elle en est (section 9).
+   l'essai du tracé (8.7), et sa réponse sur la place des lettres (D36, avant le lot 2) ; reprendre la livraison 6 là où elle en est (section 9).
 5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les
    questions, et attendre la réponse.
 6. Avant de finir : vérifications (10.3), voix si besoin, documentation et ce fichier à jour, construction, commit en

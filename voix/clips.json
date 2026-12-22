@@ -1550,16 +1550,6 @@
   ]
  },
  {
-  "key": "regarde kiki il trace le trait suivant|.",
-  "text": "Regarde Kiki : il trace le trait suivant.",
-  "say": "Regarde Kiki : il trace le trait suivant.",
-  "pack": "atelier",
-  "words": 7,
-  "fams": [
-   "ecrire:indice"
-  ]
- },
- {
   "key": "regarde kiki puis recommence|.",
   "text": "Regarde Kiki, puis recommence.",
   "say": "Regarde Kiki, puis recommence.",
@@ -1567,6 +1557,16 @@
   "words": 4,
   "fams": [
    "ecrire:trace"
+  ]
+ },
+ {
+  "key": "regarde kiki tracer le trait suivant|.",
+  "text": "Regarde Kiki tracer le trait suivant.",
+  "say": "Regarde Kiki tracer le trait suivant.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "ecrire:indice"
   ]
  },
  {
@@ -69883,16 +69883,6 @@
   ]
  },
  {
-  "key": "regarde basile il trace le trait suivant|.",
-  "text": "Regarde Basile : il trace le trait suivant.",
-  "say": "Regarde Basile : il trace le trait suivant.",
-  "pack": "nombres",
-  "words": 7,
-  "fams": [
-   "chiffres:indice"
-  ]
- },
- {
   "key": "regarde basile puis recommence|.",
   "text": "Regarde Basile, puis recommence.",
   "say": "Regarde Basile, puis recommence.",
@@ -69900,6 +69890,16 @@
   "words": 4,
   "fams": [
    "chiffres:trace"
+  ]
+ },
+ {
+  "key": "regarde basile tracer le trait suivant|.",
+  "text": "Regarde Basile tracer le trait suivant.",
+  "say": "Regarde Basile tracer le trait suivant.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "chiffres:indice"
   ]
  },
  {

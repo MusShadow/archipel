@@ -70,7 +70,9 @@ def main():
         silent = bool(SILENT.match(last)) and last not in SOUNDED
         res.append((r, silent, c["say"], c["key"]))
     base = [r for r, s, _, _ in res if not s]
-    print(f"{len(res)} clips ; souffle aigu final (fins sans lettre muette) : médiane {np.median(base):.0f} ms, 95e centile {np.percentile(base, 95):.0f} ms")
+    # une petite liste de clés peut n'avoir aucune fin sans lettre muette : pas de repère, le contrôle continue
+    if base: print(f"{len(res)} clips ; souffle aigu final (fins sans lettre muette) : médiane {np.median(base):.0f} ms, 95e centile {np.percentile(base, 95):.0f} ms")
+    else: print(f"{len(res)} clips")
     subset = [(c, g.cached(c, None)) for c in clips if (only is None or c["key"] in only) and c not in singles]
     hs = heard_suspects([(c, m) for c, m in subset if m])
     print(f"mots entendus avec un son en trop : {len(hs)}")

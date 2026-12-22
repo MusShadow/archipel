@@ -38,7 +38,7 @@ export const PHRASES_TRACE = {
   enTrop: "Ton trait va un peu trop loin. Regarde bien le modèle, et recommence.",
   aide1: "Commence au point vert, puis suis les petits points.",
   aide1Leger: "Commence au point vert, et pense au modèle.",
-  aide2: (hote: Hote) => `Regarde ${hote} : il trace le trait suivant.`,
+  aide2: (hote: Hote) => `Regarde ${hote} tracer le trait suivant.`, // sans « il » ni « elle » : Kiki est « elle », Basile « il »
   aide3: "Regarde bien, puis fais pareil.",
   aide4: (hote: Hote) => `Suis le crayon de ${hote} avec ton doigt.`,
 } as const;

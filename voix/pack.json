@@ -929,15 +929,15 @@
 "per": 0.0,
 "spelling": null
 },
-"regarde kiki il trace le trait suivant|.": {
-"h": "d9a3005c5cbd50f0",
-"say": "Regarde Kiki : il trace le trait suivant.",
-"per": 0.0,
-"spelling": null
-},
 "regarde kiki puis recommence|.": {
 "h": "b1a303770b0a5128",
 "say": "Regarde Kiki, puis recommence.",
+"per": 0.0,
+"spelling": null
+},
+"regarde kiki tracer le trait suivant|.": {
+"h": "f42bb998a721d1c4",
+"say": "Regarde Kiki tracer le trait suivant.",
 "per": 0.0,
 "spelling": null
 },
@@ -40235,15 +40235,15 @@
 "per": 0.045,
 "spelling": null
 },
-"regarde basile il trace le trait suivant|.": {
-"h": "920184ca1c85cf32",
-"say": "Regarde Basile : il trace le trait suivant.",
-"per": 0.0,
-"spelling": null
-},
 "regarde basile puis recommence|.": {
 "h": "5d0c2d34d8967a52",
 "say": "Regarde Basile, puis recommence.",
+"per": 0.0,
+"spelling": null
+},
+"regarde basile tracer le trait suivant|.": {
+"h": "4bcd41d7afa81852",
+"say": "Regarde Basile tracer le trait suivant.",
 "per": 0.0,
 "spelling": null
 },
