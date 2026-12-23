@@ -54,7 +54,7 @@ def _pictographique(c):
     if 0x1F000 <= o <= 0x1FAFF:
         return not (0x1F3FB <= o <= 0x1F3FF)  # pas les modificateurs de couleur de peau
     if 0x2600 <= o <= 0x26FF:
-        return o not in (0x2605, 0x2606)
+        return o not in (0x2605, 0x2606, 0x266A)  # ♪ marque un son dans une phrase (src/musique.ts), ce n'est pas une image
     return o in _DINGBATS or o in (0x2B50, 0x2B55, 0x2B1B, 0x2B1C, 0x23F0, 0x23F3, 0x231A, 0x231B)
 
 norm = lambda s: s.replace("️", "").replace("⃣", "")

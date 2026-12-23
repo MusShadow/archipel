@@ -16,6 +16,8 @@ DISPOSITION = {
     "lieux": {"drapeau": "A", "atelierdrapeaux": "B", "monDrapeau": "D"},
     "pastilles": {"drapeau": (318, 548), "atelierdrapeaux": (842, 600), "monDrapeau": (604, 462)},
     "plume": (726, 330),
+    # au pied du mât : le drapeau flotte au-dessus d'elle et de sa bulle, sans qu'elles le cachent
+    "perchoirs": {"monDrapeau": (508, 366, 132, -62)},
     "animes": [],
     # décor vivant (livraison 4) : un voilier passe au loin, sur l'horizon
     "vivant": {"surprise": {"type": "voilier", "point": [0, 254]}},

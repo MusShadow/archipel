@@ -31,6 +31,7 @@ const { LAYOUTS, SYMBOLS } = await import("../../src/screens/myflag");
 const { SOUND_WORDS, READ_WORDS, avecArticle } = await import("../../src/lexique");
 const { SENTINEL_NAME } = await import("../../src/voix");
 const { spokenOptions } = await import("../../src/host");
+const { aMusique, bouts } = await import("../../src/musique");
 
 // ---------- Collecte ----------
 type Entry = { text: string; src: Set<string> };
@@ -38,6 +39,8 @@ const found = new Map<string, Entry>();
 let where = "";
 function add(text: string | null | undefined, src = where) {
   if (!text) return;
+  // un instrument joue au milieu de la phrase (« Écoute. ♪violon♪ Quel instrument joue ? ») : la voix dit chaque morceau à part
+  if (aMusique(text)) { for (const b of bouts(text)) add(b.texte, src); return; }
   const t = String(text).replace(/\s+/g, " ").trim();
   if (!t) return;
   const e = found.get(t) ?? { text: t, src: new Set<string>() };
@@ -157,7 +160,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
 // Lot 2 : « Les sons de Mona » (les 26 sons, leurs mots repères, les premiers sons et les mots à composer).
-for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier", "miroir"]) {
+for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier", "miroir", "orchestre"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }

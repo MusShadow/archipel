@@ -9,14 +9,15 @@ const root = join(import.meta.dir, "..");
 const voixDir = join(root, "public/voix");
 const voixFiles = existsSync(voixDir) ? readdirSync(voixDir).filter((f) => /\.(json|mp3)$/.test(f)).sort() : [];
 const voixIndex = voixFiles.find((f) => /^index-[0-9a-f]+\.json$/.test(f));
-// Images de l'atelier d'illustration et de l'imagier : une empreinte par fichier. L'adresse d'une image porte son
-// empreinte (?v=…) : le service worker garde les images d'une version à l'autre et ne retélécharge que celles qui changent.
+// Images de l'atelier d'illustration et de l'imagier, sons des instruments : une empreinte par fichier. L'adresse d'une image
+// porte son empreinte (?v=…) : le service worker garde les images d'une version à l'autre et ne retélécharge que celles qui
+// changent ; les sons suivent le même chemin.
 const images: Record<string, string> = {};
-for (const d of ["illustrations", "imagier"]) {
+for (const d of ["illustrations", "imagier", "musique"]) {
   const dir = join(root, "public", d);
   if (!existsSync(dir)) continue;
   for (const f of (readdirSync(dir, { recursive: true }) as string[]).sort()) {
-    if (!/\.(webp|png|jpg|svg)$/.test(f)) continue;
+    if (!/\.(webp|png|jpg|svg|mp3)$/.test(f)) continue;
     images[`${d}/${f.split(sep).join("/")}`] = createHash("sha256").update(readFileSync(join(dir, f))).digest("hex").slice(0, 10);
   }
 }
@@ -42,7 +43,7 @@ mkdirSync(join(root, "dist"), { recursive: true });
 writeFileSync(join(root, "dist/index.html"), html);
 // Appli installable : icônes et manifeste, puis service worker (hors ligne) dont la version suit le contenu.
 // Les dossiers copiés de public/ sont refaits à neuf : un fichier retiré (une image, un paquet de voix) ne traîne pas dans dist/.
-for (const d of ["voix", "illustrations", "imagier"]) rmSync(join(root, "dist", d), { recursive: true, force: true });
+for (const d of ["voix", "illustrations", "imagier", "musique"]) rmSync(join(root, "dist", d), { recursive: true, force: true });
 cpSync(join(root, "public"), join(root, "dist"), { recursive: true });
 const version = createHash("sha256").update(html).digest("hex").slice(0, 10);
 const polices = policesToutes.filter((f) => /-latin-\d+-normal\.woff2$/.test(f));
@@ -53,6 +54,7 @@ const sw = readFileSync(join(root, "src/sw.js"), "utf8").replaceAll("__VERSION__
   .replace("__IMAGES_FILES__", JSON.stringify(Object.entries(images).map(([f, v]) => `./${f}?v=${v}`)));
 writeFileSync(join(root, "dist/sw.js"), sw);
 const voixBytes = voixFiles.reduce((a, f) => a + readFileSync(join(voixDir, f)).byteLength, 0);
-const imagesBytes = Object.keys(images).reduce((a, f) => a + readFileSync(join(root, "public", f)).byteLength, 0);
+const poids = (l: string[]) => (l.reduce((a, f) => a + readFileSync(join(root, "public", f)).byteLength, 0) / 1e6).toFixed(1);
+const sons = Object.keys(images).filter((f) => f.startsWith("musique/")), dessins = Object.keys(images).filter((f) => !f.startsWith("musique/"));
 console.log(`dist/index.html : ${(html.length / 1024).toFixed(0)} Ko` + (voixIndex ? `, voix naturelle : ${voixFiles.length} fichiers, ${(voixBytes / 1e6).toFixed(1)} Mo` : ", sans voix naturelle")
-  + `, images : ${Object.keys(images).length} fichiers, ${(imagesBytes / 1e6).toFixed(1)} Mo`);
+  + `, images : ${dessins.length} fichiers, ${poids(dessins)} Mo, instruments : ${sons.length} sons, ${poids(sons)} Mo`);

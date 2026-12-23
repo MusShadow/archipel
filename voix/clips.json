@@ -800,6 +800,171 @@
   ]
  },
  {
+  "key": "ça c'est l'accordéon|.",
+  "text": "Ça, c'est l'accordéon.",
+  "say": "Ça, c'est l'accordéon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est l'harmonica|.",
+  "text": "Ça, c'est l'harmonica.",
+  "say": "Ça, c'est l'harmonica.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est l'ocarina|.",
+  "text": "Ça, c'est l'ocarina.",
+  "say": "Ça, c'est l'ocarina.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est l'orgue|.",
+  "text": "Ça, c'est l'orgue.",
+  "say": "Ça, c'est l'orgue.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la batterie|.",
+  "text": "Ça, c'est la batterie.",
+  "say": "Ça, c'est la batterie.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la clarinette|.",
+  "text": "Ça, c'est la clarinette.",
+  "say": "Ça, c'est la clarinette.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la contrebasse|.",
+  "text": "Ça, c'est la contrebasse.",
+  "say": "Ça, c'est la contrebasse.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la cornemuse|.",
+  "text": "Ça, c'est la cornemuse.",
+  "say": "Ça, c'est la cornemuse.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la derbouka|.",
+  "text": "Ça, c'est la derbouka.",
+  "say": "Ça, c'est la derbouka.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la flûte à bec|.",
+  "text": "Ça, c'est la flûte à bec.",
+  "say": "Ça, c'est la flûte à bec.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la flûte de pan|.",
+  "text": "Ça, c'est la flûte de Pan.",
+  "say": "Ça, c'est la flûte de Pan.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la flûte traversière|.",
+  "text": "Ça, c'est la flûte traversière.",
+  "say": "Ça, c'est la flûte traversière.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la guitare électrique|.",
+  "text": "Ça, c'est la guitare électrique.",
+  "say": "Ça, c'est la guitare électrique.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la guitare|.",
+  "text": "Ça, c'est la guitare.",
+  "say": "Ça, c'est la guitare.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la harpe|.",
+  "text": "Ça, c'est la harpe.",
+  "say": "Ça, c'est la harpe.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
   "key": "ça c'est la moitié de l'aimant|.",
   "text": "Ça, c'est la moitié de l'aimant.",
   "say": "Ça, c'est la moitié de l'aimant.",
@@ -1260,6 +1425,149 @@
   ]
  },
  {
+  "key": "ça c'est la sanza|.",
+  "text": "Ça, c'est la sanza.",
+  "say": "Ça, c'est la sanza.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la trompette|.",
+  "text": "Ça, c'est la trompette.",
+  "say": "Ça, c'est la trompette.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le balafon|.",
+  "text": "Ça, c'est le balafon.",
+  "say": "Ça, c'est le balafon.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le banjo|.",
+  "text": "Ça, c'est le banjo.",
+  "say": "Ça, c'est le banjo.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le basson|.",
+  "text": "Ça, c'est le basson.",
+  "say": "Ça, c'est le basson.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le carillon|.",
+  "text": "Ça, c'est le carillon.",
+  "say": "Ça, c'est le carillon.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le clavecin|.",
+  "text": "Ça, c'est le clavecin.",
+  "say": "Ça, c'est le clavecin.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le cor|.",
+  "text": "Ça, c'est le cor.",
+  "say": "Ça, c'est le cor.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le didgeridoo|.",
+  "text": "Ça, c'est le didgeridoo.",
+  "say": "Ça, c'est le didgeridoo.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le gong|.",
+  "text": "Ça, c'est le gong.",
+  "say": "Ça, c'est le gong.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le güiro|.",
+  "text": "Ça, c'est le güiro.",
+  "say": "Ça, c'est le güiro.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le hautbois|.",
+  "text": "Ça, c'est le hautbois.",
+  "say": "Ça, c'est le hautbois.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le piano|.",
+  "text": "Ça, c'est le piano.",
+  "say": "Ça, c'est le piano.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
   "key": "ça c'est le reflet de l'arbre|.",
   "text": "Ça, c'est le reflet de l'arbre.",
   "say": "Ça, c'est le reflet de l'arbre.",
@@ -1460,6 +1768,181 @@
   ]
  },
  {
+  "key": "ça c'est le saxophone|.",
+  "text": "Ça, c'est le saxophone.",
+  "say": "Ça, c'est le saxophone.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le sitar|.",
+  "text": "Ça, c'est le sitar.",
+  "say": "Ça, c'est le sitar.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le steel drum|.",
+  "text": "Ça, c'est le steel drum.",
+  "say": "Ça, c'est le steel drum.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le tambourin|.",
+  "text": "Ça, c'est le tambourin.",
+  "say": "Ça, c'est le tambourin.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le trombone|.",
+  "text": "Ça, c'est le trombone.",
+  "say": "Ça, c'est le trombone.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le tuba|.",
+  "text": "Ça, c'est le tuba.",
+  "say": "Ça, c'est le tuba.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le violon|.",
+  "text": "Ça, c'est le violon.",
+  "say": "Ça, c'est le violon.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le violoncelle|.",
+  "text": "Ça, c'est le violoncelle.",
+  "say": "Ça, c'est le violoncelle.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le xylophone|.",
+  "text": "Ça, c'est le xylophone.",
+  "say": "Ça, c'est le xylophone.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les cloches|.",
+  "text": "Ça, ce sont les cloches.",
+  "say": "Ça, ce sont les cloches.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les congas|.",
+  "text": "Ça, ce sont les congas.",
+  "say": "Ça, ce sont les congas.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les cymbales|.",
+  "text": "Ça, ce sont les cymbales.",
+  "say": "Ça, ce sont les cymbales.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les grelots|.",
+  "text": "Ça, ce sont les grelots.",
+  "say": "Ça, ce sont les grelots.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les maracas|.",
+  "text": "Ça, ce sont les maracas.",
+  "say": "Ça, ce sont les maracas.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça ce sont les timbales|.",
+  "text": "Ça, ce sont les timbales.",
+  "say": "Ça, ce sont les timbales.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ce n'est pas cette bulle|.",
+  "text": "Ce n'est pas cette bulle.",
+  "say": "Ce n'est pas cette bulle.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
   "key": "ce que tu dessines apparaît quatre fois comme dans un kaléidoscope|.",
   "text": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
   "say": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
@@ -1510,6 +1993,16 @@
   ]
  },
  {
+  "key": "celle-ci c'est pour les familles d'instruments|.",
+  "text": "Celle-ci, c'est pour les familles d'instruments.",
+  "say": "Celle-ci, c'est pour les familles d'instruments.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:gommette"
+  ]
+ },
+ {
   "key": "celle-ci c'est pour les figures que tu as finies en comptant les points|.",
   "text": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
   "say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
@@ -1517,6 +2010,26 @@
   "words": 13,
   "fams": [
    "miroir:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les instruments que tu as reconnus les yeux fermés|.",
+  "text": "Celle-ci, c'est pour les instruments que tu as reconnus les yeux fermés.",
+  "say": "Celle-ci, c'est pour les instruments que tu as reconnus les yeux fermés.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les instruments que tu as retrouvés|.",
+  "text": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
+  "say": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:gommette"
   ]
  },
  {
@@ -1547,6 +2060,16 @@
   "words": 11,
   "fams": [
    "miroir:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les sons que tu as bien écoutés|.",
+  "text": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
+  "say": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:gommette"
   ]
  },
  {
@@ -1710,6 +2233,26 @@
   ]
  },
  {
+  "key": "cherche le même son|.",
+  "text": "Cherche le même son.",
+  "say": "Cherche le même son.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "key": "cherche le son qui va avec|.",
+  "text": "Cherche le son qui va avec.",
+  "say": "Cherche le son qui va avec.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
   "key": "choisis une couleur puis touche une partie de ton dessin|.",
   "text": "Choisis une couleur, puis touche une partie de ton dessin.",
   "say": "Choisis une couleur, puis touche une partie de ton dessin.",
@@ -1717,6 +2260,16 @@
   "words": 10,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "comme un très grand violon on en joue assis avec un archet|.",
+  "text": "Comme un très grand violon : on en joue assis, avec un archet.",
+  "say": "Comme un très grand violon : on en joue assis, avec un archet.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
   ]
  },
  {
@@ -1757,6 +2310,26 @@
   "words": 5,
   "fams": [
    "miroir:aide"
+  ]
+ },
+ {
+  "key": "comment en joue-t-on|?",
+  "text": "Comment en joue-t-on ?",
+  "say": "Comment en joue-t-on ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "comment s'appelle cet instrument|?",
+  "text": "Comment s'appelle cet instrument ?",
+  "say": "Comment s'appelle cet instrument ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -1831,6 +2404,36 @@
   ]
  },
  {
+  "key": "dans les autres on souffle|.",
+  "text": "Dans les autres, on souffle.",
+  "say": "Dans les autres, on souffle.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "key": "dans quel instrument est-ce qu'on souffle|?",
+  "text": "Dans quel instrument est-ce qu'on souffle ?",
+  "say": "Dans quel instrument est-ce qu'on souffle ?",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "dans quelle famille faut-il ranger cet instrument|?",
+  "text": "Dans quelle famille faut-il ranger cet instrument ?",
+  "say": "Dans quelle famille faut-il ranger cet instrument ?",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
   "key": "dans un miroir elle se retourne|.",
   "text": "Dans un miroir, elle se retourne.",
   "say": "Dans un miroir, elle se retourne.",
@@ -1851,6 +2454,26 @@
   ]
  },
  {
+  "key": "de gros tambours ronds en forme de marmite|.",
+  "text": "De gros tambours ronds, en forme de marmite.",
+  "say": "De gros tambours ronds, en forme de marmite.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "de hauts tambours qu'on tape avec les mains|.",
+  "text": "De hauts tambours, qu'on tape avec les mains.",
+  "say": "De hauts tambours, qu'on tape avec les mains.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "des écailles comme des petites lunes|.",
   "text": "Des écailles, comme des petites lunes.",
   "say": "Des écailles, comme des petites lunes.",
@@ -1858,6 +2481,16 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "des tambours et des cymbales pour un seul musicien|.",
+  "text": "Des tambours et des cymbales, pour un seul musicien.",
+  "say": "Des tambours et des cymbales, pour un seul musicien.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
   ]
  },
  {
@@ -2382,6 +3015,16 @@
   ]
  },
  {
+  "key": "deux grands disques de métal qu'on tape l'un contre l'autre|.",
+  "text": "Deux grands disques de métal, qu'on tape l'un contre l'autre.",
+  "say": "Deux grands disques de métal, qu'on tape l'un contre l'autre.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "deux hublots ronds|.",
   "text": "Deux hublots ronds.",
   "say": "Deux hublots ronds.",
@@ -2422,6 +3065,77 @@
   ]
  },
  {
+  "key": "écoute celles qui restent|.",
+  "text": "Écoute celles qui restent.",
+  "say": "Écoute celles qui restent.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "key": "écoute ces deux sons|.",
+  "text": "Écoute ces deux sons.",
+  "say": "Écoute ces deux sons.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "écoute cet instrument|.",
+  "text": "Écoute cet instrument.",
+  "say": "Écoute cet instrument.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "key": "écoute ceux qui restent|.",
+  "text": "Écoute ceux qui restent.",
+  "say": "Écoute ceux qui restent.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "key": "écoute l'instrument qu'on cherche|.",
+  "text": "Écoute l'instrument qu'on cherche.",
+  "say": "Écoute l'instrument qu'on cherche.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "key": "écoute|.",
+  "text": "Écoute.",
+  "say": "Écoute.",
+  "pack": "atelier",
+  "words": 1,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "elle se branche un haut-parleur la fait sonner très fort|.",
+  "text": "Elle se branche : un haut-parleur la fait sonner très fort.",
+  "say": "Elle se branche : un haut-parleur la fait sonner très fort.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "en haut c'est déjà peint|.",
   "text": "En haut, c'est déjà peint.",
   "say": "En haut, c'est déjà peint.",
@@ -2429,6 +3143,16 @@
   "words": 5,
   "fams": [
    "miroir:erreur"
+  ]
+ },
+ {
+  "key": "encore plus grande que le violoncelle elle joue les sons très graves|.",
+  "text": "Encore plus grande que le violoncelle : elle joue les sons très graves.",
+  "say": "Encore plus grande que le violoncelle : elle joue les sons très graves.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
   ]
  },
  {
@@ -2452,6 +3176,16 @@
   ]
  },
  {
+  "key": "est-ce qu'on souffle dedans est-ce qu'on tape dessus ou est-ce qu'il a des cordes|?",
+  "text": "Est-ce qu'on souffle dedans, est-ce qu'on tape dessus, ou est-ce qu'il a des cordes ?",
+  "say": "Est-ce qu'on souffle dedans, est-ce qu'on tape dessus, ou est-ce qu'il a des cordes ?",
+  "pack": "atelier",
+  "words": 14,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
   "key": "est-ce que c'est pareil|?",
   "text": "Est-ce que c'est pareil ?",
   "say": "Est-ce que c'est pareil ?",
@@ -2459,6 +3193,36 @@
   "words": 4,
   "fams": [
    "miroir:aide"
+  ]
+ },
+ {
+  "key": "est-ce un son fort ou un son doux|?",
+  "text": "Est-ce un son fort, ou un son doux ?",
+  "say": "Est-ce un son fort, ou un son doux ?",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "est-ce un son grave ou un son aigu|?",
+  "text": "Est-ce un son grave, ou un son aigu ?",
+  "say": "Est-ce un son grave, ou un son aigu ?",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "est-ce un son long ou un son court|?",
+  "text": "Est-ce un son long, ou un son court ?",
+  "say": "Est-ce un son long, ou un son court ?",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -2592,6 +3356,16 @@
   ]
  },
  {
+  "key": "et voici le son à trouver|.",
+  "text": "Et voici le son à trouver.",
+  "say": "Et voici le son à trouver.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:aide"
+  ]
+ },
+ {
   "key": "fais glisser ton doigt dans le rond une ligne un rond ce que tu veux|.",
   "text": "Fais glisser ton doigt dans le rond : une ligne, un rond, ce que tu veux.",
   "say": "Fais glisser ton doigt dans le rond : une ligne, un rond, ce que tu veux.",
@@ -2622,6 +3396,103 @@
   ]
  },
  {
+  "key": "ici il n'y a pas de cordes à frotter|.",
+  "text": "Ici, il n'y a pas de cordes à frotter.",
+  "say": "Ici, il n'y a pas de cordes à frotter.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici il n'y a pas de cordes à gratter|.",
+  "text": "Ici, il n'y a pas de cordes à gratter.",
+  "say": "Ici, il n'y a pas de cordes à gratter.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici il n'y a pas de cordes à pincer|.",
+  "text": "Ici, il n'y a pas de cordes à pincer.",
+  "say": "Ici, il n'y a pas de cordes à pincer.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici il n'y a pas de touches|.",
+  "text": "Ici, il n'y a pas de touches.",
+  "say": "Ici, il n'y a pas de touches.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici on ne secoue pas|.",
+  "text": "Ici, on ne secoue pas.",
+  "say": "Ici, on ne secoue pas.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici on ne souffle pas|.",
+  "text": "Ici, on ne souffle pas.",
+  "say": "Ici, on ne souffle pas.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "ici on ne tape pas|.",
+  "text": "Ici, on ne tape pas.",
+  "say": "Ici, on ne tape pas.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "key": "il est en métal tout courbé et on souffle dedans|.",
+  "text": "Il est en métal, tout courbé, et on souffle dedans.",
+  "say": "Il est en métal, tout courbé, et on souffle dedans.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "il ressemble au piano mais il pince ses cordes|.",
+  "text": "Il ressemble au piano, mais il pince ses cordes.",
+  "say": "Il ressemble au piano, mais il pince ses cordes.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "il va disparaître et on va le dessiner ensemble étape par étape|.",
   "text": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
   "say": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
@@ -2629,6 +3500,26 @@
   "words": 12,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "il vient de l'inde et son manche est très long|.",
+  "text": "Il vient de l'Inde, et son manche est très long.",
+  "say": "Il vient de l'Inde, et son manche est très long.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "ils jouent ensemble c'est un orchestre|.",
+  "text": "Ils jouent ensemble : c'est un orchestre !",
+  "say": "Ils jouent ensemble : c'est un orchestre !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:scene"
   ]
  },
  {
@@ -2832,6 +3723,16 @@
   ]
  },
  {
+  "key": "l'orchestre de kiki pour écouter et reconnaître les instruments|.",
+  "text": "L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+  "say": "L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:pitch"
+  ]
+ },
+ {
   "key": "la carrosserie de la voiture|.",
   "text": "La carrosserie de la voiture.",
   "say": "La carrosserie de la voiture.",
@@ -2909,6 +3810,16 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "la souris fait un son tout doux|.",
+  "text": "La souris fait un son tout doux.",
+  "say": "La souris fait un son tout doux.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:indice"
   ]
  },
  {
@@ -3052,6 +3963,16 @@
   ]
  },
  {
+  "key": "le lion rugit très fort|.",
+  "text": "Le lion rugit très fort.",
+  "say": "Le lion rugit très fort.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "le mât tout droit vers le haut|.",
   "text": "Le mât, tout droit vers le haut.",
   "say": "Le mât, tout droit vers le haut.",
@@ -3142,6 +4063,104 @@
   ]
  },
  {
+  "key": "lequel dure le plus longtemps|?",
+  "text": "Lequel dure le plus longtemps ?",
+  "say": "Lequel dure le plus longtemps ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "lequel est le plus aigu|?",
+  "text": "Lequel est le plus aigu ?",
+  "say": "Lequel est le plus aigu ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "lequel est le plus court|?",
+  "text": "Lequel est le plus court ?",
+  "say": "Lequel est le plus court ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "lequel est le plus doux|?",
+  "text": "Lequel est le plus doux ?",
+  "say": "Lequel est le plus doux ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "lequel est le plus fort|?",
+  "text": "Lequel est le plus fort ?",
+  "say": "Lequel est le plus fort ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "lequel est le plus grave|?",
+  "text": "Lequel est le plus grave ?",
+  "say": "Lequel est le plus grave ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "key": "les autres on tape dessus ou on les secoue|.",
+  "text": "Les autres, on tape dessus, ou on les secoue.",
+  "say": "Les autres, on tape dessus, ou on les secoue.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "key": "les autres ont des cordes|.",
+  "text": "Les autres ont des cordes.",
+  "say": "Les autres ont des cordes.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "key": "les cordes on fait trembler une corde|.",
+  "text": "Les cordes : on fait trembler une corde.",
+  "say": "Les cordes : on fait trembler une corde.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:famille",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "les deux moitiés doivent aller ensemble|.",
   "text": "Les deux moitiés doivent aller ensemble.",
   "say": "Les deux moitiés doivent aller ensemble.",
@@ -3192,6 +4211,40 @@
   ]
  },
  {
+  "key": "les percussions on tape dessus ou on les secoue|.",
+  "text": "Les percussions : on tape dessus, ou on les secoue.",
+  "say": "Les percussions : on tape dessus, ou on les secoue.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:famille",
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "les vents on souffle de l'air dedans|.",
+  "text": "Les vents : on souffle de l'air dedans.",
+  "say": "Les vents : on souffle de l'air dedans.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:erreur",
+   "orchestre:famille",
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "maintenant à toi de jouer|.",
+  "text": "Maintenant, à toi de jouer !",
+  "say": "Maintenant, à toi de jouer !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "maintenant fais-le voler vers le haut|.",
   "text": "Maintenant, fais-le voler vers le haut.",
   "say": "Maintenant, fais-le voler vers le haut.",
@@ -3199,6 +4252,726 @@
   "words": 6,
   "fams": [
    "miroir:scene"
+  ]
+ },
+ {
+  "key": "on appuie sur ses touches blanches et noires|.",
+  "text": "On appuie sur ses touches blanches et noires.",
+  "say": "On appuie sur ses touches blanches et noires.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on appuie sur ses touches et l'air souffle dans ses grands tuyaux|.",
+  "text": "On appuie sur ses touches, et l'air souffle dans ses grands tuyaux.",
+  "say": "On appuie sur ses touches, et l'air souffle dans ses grands tuyaux.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on en joue assis tellement il est grand|.",
+  "text": "On en joue assis, tellement il est grand.",
+  "say": "On en joue assis, tellement il est grand.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on en joue debout ou sur un grand tabouret|.",
+  "text": "On en joue debout, ou sur un grand tabouret.",
+  "say": "On en joue debout, ou sur un grand tabouret.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on frotte ses quatre cordes avec un archet|.",
+  "text": "On frotte ses quatre cordes avec un archet.",
+  "say": "On frotte ses quatre cordes avec un archet.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on frotte ses rainures avec un petit bâton|.",
+  "text": "On frotte ses rainures avec un petit bâton.",
+  "say": "On frotte ses rainures avec un petit bâton.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on gratte ses six cordes avec les doigts|.",
+  "text": "On gratte ses six cordes avec les doigts.",
+  "say": "On gratte ses six cordes avec les doigts.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on la tient sur le côté et on souffle au bord d'un trou|.",
+  "text": "On la tient sur le côté, et on souffle au bord d'un trou.",
+  "say": "On la tient sur le côté, et on souffle au bord d'un trou.",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on le tape ou on le secoue et ses petites cymbales tintent|.",
+  "text": "On le tape ou on le secoue, et ses petites cymbales tintent.",
+  "say": "On le tape ou on le secoue, et ses petites cymbales tintent.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on le tape ou on le secoue|.",
+  "text": "On le tape, ou on le secoue.",
+  "say": "On le tape, ou on le secoue.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on les secoue de petits grains sautent dedans|.",
+  "text": "On les secoue : de petits grains sautent dedans.",
+  "say": "On les secoue : de petits grains sautent dedans.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on les secoue et ils tintent|.",
+  "text": "On les secoue, et ils tintent.",
+  "say": "On les secoue, et ils tintent.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on ouvre et on ferme son soufflet et on appuie sur ses touches|.",
+  "text": "On ouvre et on ferme son soufflet, et on appuie sur ses touches.",
+  "say": "On ouvre et on ferme son soufflet, et on appuie sur ses touches.",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on pince ses cordes ou on les frotte|.",
+  "text": "On pince ses cordes, ou on les frotte.",
+  "say": "On pince ses cordes, ou on les frotte.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on pince ses longues cordes avec les doigts|.",
+  "text": "On pince ses longues cordes avec les doigts.",
+  "say": "On pince ses longues cordes avec les doigts.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on pince ses petites lames de métal avec les pouces|.",
+  "text": "On pince ses petites lames de métal avec les pouces.",
+  "say": "On pince ses petites lames de métal avec les pouces.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle dans son bec et on bouche ses trous avec les doigts|.",
+  "text": "On souffle dans son bec, et on bouche ses trous avec les doigts.",
+  "say": "On souffle dans son bec, et on bouche ses trous avec les doigts.",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle dans un grand sac et l'air ressort par ses tuyaux|.",
+  "text": "On souffle dans un grand sac, et l'air ressort par ses tuyaux.",
+  "say": "On souffle dans un grand sac, et l'air ressort par ses tuyaux.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle dedans et on appuie sur ses trois pistons|.",
+  "text": "On souffle dedans, et on appuie sur ses trois pistons.",
+  "say": "On souffle dedans, et on appuie sur ses trois pistons.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle entre deux petites lames de roseau|.",
+  "text": "On souffle entre deux petites lames de roseau.",
+  "say": "On souffle entre deux petites lames de roseau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle et on aspire dans ses petits trous|.",
+  "text": "On souffle et on aspire dans ses petits trous.",
+  "say": "On souffle et on aspire dans ses petits trous.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on souffle et on fait glisser un long tube la coulisse|.",
+  "text": "On souffle, et on fait glisser un long tube : la coulisse.",
+  "say": "On souffle, et on fait glisser un long tube : la coulisse.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on tape dessus avec une petite baguette de métal|.",
+  "text": "On tape dessus avec une petite baguette de métal.",
+  "say": "On tape dessus avec une petite baguette de métal.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on tape sur sa peau avec deux baguettes|.",
+  "text": "On tape sur sa peau avec deux baguettes.",
+  "say": "On tape sur sa peau avec deux baguettes.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on tape sur ses lames avec des baguettes|.",
+  "text": "On tape sur ses lames avec des baguettes.",
+  "say": "On tape sur ses lames avec des baguettes.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on tire sur la corde et la cloche sonne|.",
+  "text": "On tire sur la corde, et la cloche sonne.",
+  "say": "On tire sur la corde, et la cloche sonne.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "on tire sur une corde pour les faire sonner|.",
+  "text": "On tire sur une corde, pour les faire sonner.",
+  "say": "On tire sur une corde, pour les faire sonner.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "où est l'accordéon|?",
+  "text": "Où est l'accordéon ?",
+  "say": "Où est l'accordéon ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est l'harmonica|?",
+  "text": "Où est l'harmonica ?",
+  "say": "Où est l'harmonica ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est l'ocarina|?",
+  "text": "Où est l'ocarina ?",
+  "say": "Où est l'ocarina ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est l'orgue|?",
+  "text": "Où est l'orgue ?",
+  "say": "Où est l'orgue ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la batterie|?",
+  "text": "Où est la batterie ?",
+  "say": "Où est la batterie ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la clarinette|?",
+  "text": "Où est la clarinette ?",
+  "say": "Où est la clarinette ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la contrebasse|?",
+  "text": "Où est la contrebasse ?",
+  "say": "Où est la contrebasse ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la cornemuse|?",
+  "text": "Où est la cornemuse ?",
+  "say": "Où est la cornemuse ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la derbouka|?",
+  "text": "Où est la derbouka ?",
+  "say": "Où est la derbouka ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la flûte à bec|?",
+  "text": "Où est la flûte à bec ?",
+  "say": "Où est la flûte à bec ?",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la flûte de pan|?",
+  "text": "Où est la flûte de Pan ?",
+  "say": "Où est la flûte de Pan ?",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la flûte traversière|?",
+  "text": "Où est la flûte traversière ?",
+  "say": "Où est la flûte traversière ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la guitare électrique|?",
+  "text": "Où est la guitare électrique ?",
+  "say": "Où est la guitare électrique ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la guitare|?",
+  "text": "Où est la guitare ?",
+  "say": "Où est la guitare ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la harpe|?",
+  "text": "Où est la harpe ?",
+  "say": "Où est la harpe ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la sanza|?",
+  "text": "Où est la sanza ?",
+  "say": "Où est la sanza ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est la trompette|?",
+  "text": "Où est la trompette ?",
+  "say": "Où est la trompette ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le balafon|?",
+  "text": "Où est le balafon ?",
+  "say": "Où est le balafon ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le banjo|?",
+  "text": "Où est le banjo ?",
+  "say": "Où est le banjo ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le basson|?",
+  "text": "Où est le basson ?",
+  "say": "Où est le basson ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le carillon|?",
+  "text": "Où est le carillon ?",
+  "say": "Où est le carillon ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le clavecin|?",
+  "text": "Où est le clavecin ?",
+  "say": "Où est le clavecin ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le cor|?",
+  "text": "Où est le cor ?",
+  "say": "Où est le cor ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le didgeridoo|?",
+  "text": "Où est le didgeridoo ?",
+  "say": "Où est le didgeridoo ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le gong|?",
+  "text": "Où est le gong ?",
+  "say": "Où est le gong ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le güiro|?",
+  "text": "Où est le güiro ?",
+  "say": "Où est le güiro ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le hautbois|?",
+  "text": "Où est le hautbois ?",
+  "say": "Où est le hautbois ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le piano|?",
+  "text": "Où est le piano ?",
+  "say": "Où est le piano ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le saxophone|?",
+  "text": "Où est le saxophone ?",
+  "say": "Où est le saxophone ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le sitar|?",
+  "text": "Où est le sitar ?",
+  "say": "Où est le sitar ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le steel drum|?",
+  "text": "Où est le steel drum ?",
+  "say": "Où est le steel drum ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le tambour|?",
+  "text": "Où est le tambour ?",
+  "say": "Où est le tambour ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le tambourin|?",
+  "text": "Où est le tambourin ?",
+  "say": "Où est le tambourin ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le triangle|?",
+  "text": "Où est le triangle ?",
+  "say": "Où est le triangle ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le trombone|?",
+  "text": "Où est le trombone ?",
+  "say": "Où est le trombone ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le tuba|?",
+  "text": "Où est le tuba ?",
+  "say": "Où est le tuba ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le violon|?",
+  "text": "Où est le violon ?",
+  "say": "Où est le violon ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le violoncelle|?",
+  "text": "Où est le violoncelle ?",
+  "say": "Où est le violoncelle ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où est le xylophone|?",
+  "text": "Où est le xylophone ?",
+  "say": "Où est le xylophone ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les cloches|?",
+  "text": "Où sont les cloches ?",
+  "say": "Où sont les cloches ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les congas|?",
+  "text": "Où sont les congas ?",
+  "say": "Où sont les congas ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les cymbales|?",
+  "text": "Où sont les cymbales ?",
+  "say": "Où sont les cymbales ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les grelots|?",
+  "text": "Où sont les grelots ?",
+  "say": "Où sont les grelots ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les maracas|?",
+  "text": "Où sont les maracas ?",
+  "say": "Où sont les maracas ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "où sont les timbales|?",
+  "text": "Où sont les timbales ?",
+  "say": "Où sont les timbales ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -3312,6 +5085,16 @@
   ]
  },
  {
+  "key": "quand ton concert est fini touche la coche verte|.",
+  "text": "Quand ton concert est fini, touche la coche verte.",
+  "say": "Quand ton concert est fini, touche la coche verte.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "quand ton dessin te plaît touche la coche verte|.",
   "text": "Quand ton dessin te plaît, touche la coche verte.",
   "say": "Quand ton dessin te plaît, touche la coche verte.",
@@ -3329,6 +5112,66 @@
   "words": 3,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument a des cordes qu'on frotte|?",
+  "text": "Quel instrument a des cordes qu'on frotte ?",
+  "say": "Quel instrument a des cordes qu'on frotte ?",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument a des cordes qu'on gratte|?",
+  "text": "Quel instrument a des cordes qu'on gratte ?",
+  "say": "Quel instrument a des cordes qu'on gratte ?",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument a des cordes qu'on pince|?",
+  "text": "Quel instrument a des cordes qu'on pince ?",
+  "say": "Quel instrument a des cordes qu'on pince ?",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument a des touches|?",
+  "text": "Quel instrument a des touches ?",
+  "say": "Quel instrument a des touches ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument est-ce qu'on secoue|?",
+  "text": "Quel instrument est-ce qu'on secoue ?",
+  "say": "Quel instrument est-ce qu'on secoue ?",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "quel instrument joue|?",
+  "text": "Quel instrument joue ?",
+  "say": "Quel instrument joue ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -3369,6 +5212,27 @@
   "words": 5,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "regarde bien l'instrument et essaie encore|.",
+  "text": "Regarde bien l'instrument, et essaie encore.",
+  "say": "Regarde bien l'instrument, et essaie encore.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:aide",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien l'instrument y a-t-il des cordes des touches un endroit où souffler|?",
+  "text": "Regarde bien l'instrument : y a-t-il des cordes, des touches, un endroit où souffler ?",
+  "say": "Regarde bien l'instrument : y a-t-il des cordes, des touches, un endroit où souffler ?",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "orchestre:aide"
   ]
  },
  {
@@ -3419,6 +5283,16 @@
   "words": 4,
   "fams": [
    "miroir:aide"
+  ]
+ },
+ {
+  "key": "regarde comment on joue de chacun|.",
+  "text": "Regarde comment on joue de chacun.",
+  "say": "Regarde comment on joue de chacun.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:aide"
   ]
  },
  {
@@ -4342,6 +6216,26 @@
   ]
  },
  {
+  "key": "ses lames sont en métal il sonne comme de petites cloches|.",
+  "text": "Ses lames sont en métal : il sonne comme de petites cloches.",
+  "say": "Ses lames sont en métal : il sonne comme de petites cloches.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "son ventre rond est tendu d'une peau comme un tambour|.",
+  "text": "Son ventre rond est tendu d'une peau, comme un tambour.",
+  "say": "Son ventre rond est tendu d'une peau, comme un tambour.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "suis le crayon de kiki avec ton doigt|.",
   "text": "Suis le crayon de Kiki avec ton doigt.",
   "say": "Suis le crayon de Kiki avec ton doigt.",
@@ -4379,6 +6273,16 @@
   "words": 1,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "sur quel instrument est-ce qu'on tape|?",
+  "text": "Sur quel instrument est-ce qu'on tape ?",
+  "say": "Sur quel instrument est-ce qu'on tape ?",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -4542,6 +6446,76 @@
   ]
  },
  {
+  "key": "touche celui qui n'en est pas|.",
+  "text": "Touche celui qui n'en est pas.",
+  "say": "Touche celui qui n'en est pas.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "key": "touche chaque instrument pour l'écouter|.",
+  "text": "Touche chaque instrument, pour l'écouter.",
+  "say": "Touche chaque instrument, pour l'écouter.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "key": "touche un instrument il joue|.",
+  "text": "Touche un instrument : il joue.",
+  "say": "Touche un instrument : il joue.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "key": "touche un instrument pour le faire jouer avec les autres|.",
+  "text": "Touche un instrument, pour le faire jouer avec les autres.",
+  "say": "Touche un instrument, pour le faire jouer avec les autres.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "key": "touche un instrument que tu n'as pas encore écouté|.",
+  "text": "Touche un instrument que tu n'as pas encore écouté.",
+  "say": "Touche un instrument que tu n'as pas encore écouté.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "key": "touche-le encore il se tait|.",
+  "text": "Touche-le encore : il se tait.",
+  "say": "Touche-le encore : il se tait.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "key": "touche-le pour l'écouter|.",
+  "text": "Touche-le, pour l'écouter.",
+  "say": "Touche-le, pour l'écouter.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.",
   "text": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
   "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -4559,6 +6533,16 @@
   "words": 2,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "trois de ces instruments sont de la même famille|.",
+  "text": "Trois de ces instruments sont de la même famille.",
+  "say": "Trois de ces instruments sont de la même famille.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:consigne"
   ]
  },
  {
@@ -4753,6 +6737,16 @@
   ]
  },
  {
+  "key": "tu les as tous écoutés|.",
+  "text": "Tu les as tous écoutés.",
+  "say": "Tu les as tous écoutés.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "tu peux en commencer un autre|.",
   "text": "Tu peux en commencer un autre.",
   "say": "Tu peux en commencer un autre.",
@@ -4773,6 +6767,26 @@
   ]
  },
  {
+  "key": "un bidon de métal devenu tambour il vient de l'île de trinité|.",
+  "text": "Un bidon de métal devenu tambour : il vient de l'île de Trinité.",
+  "say": "Un bidon de métal devenu tambour : il vient de l'île de Trinité.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un grand disque de métal qui sonne longtemps|.",
+  "text": "Un grand disque de métal, qui sonne longtemps.",
+  "say": "Un grand disque de métal, qui sonne longtemps.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "un grand ovale pour le corps|.",
   "text": "Un grand ovale pour le corps.",
   "say": "Un grand ovale pour le corps.",
@@ -4783,6 +6797,16 @@
   ]
  },
  {
+  "key": "un gros ours fait un son grave|.",
+  "text": "Un gros ours fait un son grave.",
+  "say": "Un gros ours fait un son grave.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "un gros ovale pour le corps|.",
   "text": "Un gros ovale pour le corps.",
   "say": "Un gros ovale pour le corps.",
@@ -4790,6 +6814,36 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "un long tube de bois qui vient d'australie|.",
+  "text": "Un long tube de bois qui vient d'Australie.",
+  "say": "Un long tube de bois qui vient d'Australie.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un long tube de métal enroulé comme un escargot|.",
+  "text": "Un long tube de métal, enroulé comme un escargot.",
+  "say": "Un long tube de métal, enroulé comme un escargot.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un long tube noir avec beaucoup de petites clés|.",
+  "text": "Un long tube noir, avec beaucoup de petites clés.",
+  "say": "Un long tube noir, avec beaucoup de petites clés.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
   ]
  },
  {
@@ -4850,6 +6904,16 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "un petit oiseau fait un son aigu|.",
+  "text": "Un petit oiseau fait un son aigu.",
+  "say": "Un petit oiseau fait un son aigu.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:indice"
   ]
  },
  {
@@ -4953,6 +7017,56 @@
   ]
  },
  {
+  "key": "un son court s'arrête tout de suite|.",
+  "text": "Un son court s'arrête tout de suite.",
+  "say": "Un son court s'arrête tout de suite.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "un son long c'est comme un long serpent|.",
+  "text": "Un son long, c'est comme un long serpent.",
+  "say": "Un son long, c'est comme un long serpent.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "un tambour en forme de verre qu'on tape avec les doigts|.",
+  "text": "Un tambour en forme de verre, qu'on tape avec les doigts.",
+  "say": "Un tambour en forme de verre, qu'on tape avec les doigts.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un très gros instrument de métal au son très grave|.",
+  "text": "Un très gros instrument de métal, au son très grave.",
+  "say": "Un très gros instrument de métal, au son très grave.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un très long tube de bois plié en deux|.",
+  "text": "Un très long tube de bois, plié en deux.",
+  "say": "Un très long tube de bois, plié en deux.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "un triangle pour la queue|.",
   "text": "Un triangle pour la queue.",
   "say": "Un triangle pour la queue.",
@@ -4970,6 +7084,26 @@
   "words": 5,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "un tuyau pour chaque note le plus long est le plus grave|.",
+  "text": "Un tuyau pour chaque note : le plus long est le plus grave.",
+  "say": "Un tuyau pour chaque note : le plus long est le plus grave.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "key": "un xylophone d'afrique avec des calebasses sous ses lames|.",
+  "text": "Un xylophone d'Afrique, avec des calebasses sous ses lames.",
+  "say": "Un xylophone d'Afrique, avec des calebasses sous ses lames.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "orchestre:fiche"
   ]
  },
  {
@@ -5133,6 +7267,16 @@
   ]
  },
  {
+  "key": "une petite flûte en forme d'œuf souvent en terre cuite|.",
+  "text": "Une petite flûte en forme d'œuf, souvent en terre cuite.",
+  "say": "Une petite flûte en forme d'œuf, souvent en terre cuite.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "orchestre:fiche"
+  ]
+ },
+ {
   "key": "une petite voile de l'autre côté|.",
   "text": "Une petite voile de l'autre côté.",
   "say": "Une petite voile de l'autre côté.",
@@ -5183,6 +7327,16 @@
   ]
  },
  {
+  "key": "voici de nouveaux instruments|.",
+  "text": "Voici de nouveaux instruments !",
+  "say": "Voici de nouveaux instruments !",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "voici des points pour t'aider|.",
   "text": "Voici des points pour t'aider.",
   "say": "Voici des points pour t'aider.",
@@ -5190,6 +7344,17 @@
   "words": 5,
   "fams": [
    "miroir:aide"
+  ]
+ },
+ {
+  "key": "voici l'accordéon|.",
+  "text": "Voici l'accordéon.",
+  "say": "Voici l'accordéon.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
   ]
  },
  {
@@ -5223,6 +7388,17 @@
   ]
  },
  {
+  "key": "voici l'harmonica|.",
+  "text": "Voici l'harmonica.",
+  "say": "Voici l'harmonica.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici l'île|.",
   "text": "Voici l'île.",
   "say": "Voici l'île.",
@@ -5233,6 +7409,39 @@
   ]
  },
  {
+  "key": "voici l'ocarina|.",
+  "text": "Voici l'ocarina.",
+  "say": "Voici l'ocarina.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici l'orgue|.",
+  "text": "Voici l'orgue.",
+  "say": "Voici l'orgue.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la batterie|.",
+  "text": "Voici la batterie.",
+  "say": "Voici la batterie.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici la cabane|.",
   "text": "Voici la cabane.",
   "say": "Voici la cabane.",
@@ -5240,6 +7449,116 @@
   "words": 3,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la clarinette|.",
+  "text": "Voici la clarinette.",
+  "say": "Voici la clarinette.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la contrebasse|.",
+  "text": "Voici la contrebasse.",
+  "say": "Voici la contrebasse.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la cornemuse|.",
+  "text": "Voici la cornemuse.",
+  "say": "Voici la cornemuse.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la derbouka|.",
+  "text": "Voici la derbouka.",
+  "say": "Voici la derbouka.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la flûte à bec|.",
+  "text": "Voici la flûte à bec.",
+  "say": "Voici la flûte à bec.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la flûte de pan|.",
+  "text": "Voici la flûte de Pan.",
+  "say": "Voici la flûte de Pan.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la flûte traversière|.",
+  "text": "Voici la flûte traversière.",
+  "say": "Voici la flûte traversière.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la guitare électrique|.",
+  "text": "Voici la guitare électrique.",
+  "say": "Voici la guitare électrique.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la guitare|.",
+  "text": "Voici la guitare.",
+  "say": "Voici la guitare.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici la harpe|.",
+  "text": "Voici la harpe.",
+  "say": "Voici la harpe.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
   ]
  },
  {
@@ -5723,6 +8042,17 @@
   ]
  },
  {
+  "key": "voici la sanza|.",
+  "text": "Voici la sanza.",
+  "say": "Voici la sanza.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici la tortue|.",
   "text": "Voici la tortue.",
   "say": "Voici la tortue.",
@@ -5740,6 +8070,50 @@
   "words": 3,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la trompette|.",
+  "text": "Voici la trompette.",
+  "say": "Voici la trompette.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le balafon|.",
+  "text": "Voici le balafon.",
+  "say": "Voici le balafon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le banjo|.",
+  "text": "Voici le banjo.",
+  "say": "Voici le banjo.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le basson|.",
+  "text": "Voici le basson.",
+  "say": "Voici le basson.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
   ]
  },
  {
@@ -5770,6 +8144,17 @@
   "words": 3,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le carillon|.",
+  "text": "Voici le carillon.",
+  "say": "Voici le carillon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
   ]
  },
  {
@@ -5813,6 +8198,27 @@
   ]
  },
  {
+  "key": "voici le clavecin|.",
+  "text": "Voici le clavecin.",
+  "say": "Voici le clavecin.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le cor|.",
+  "text": "Voici le cor.",
+  "say": "Voici le cor.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici le cygne|.",
   "text": "Voici le cygne.",
   "say": "Voici le cygne.",
@@ -5823,6 +8229,17 @@
   ]
  },
  {
+  "key": "voici le didgeridoo|.",
+  "text": "Voici le didgeridoo.",
+  "say": "Voici le didgeridoo.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici le flamant rose|.",
   "text": "Voici le flamant rose.",
   "say": "Voici le flamant rose.",
@@ -5830,6 +8247,39 @@
   "words": 4,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le gong|.",
+  "text": "Voici le gong.",
+  "say": "Voici le gong.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le güiro|.",
+  "text": "Voici le güiro.",
+  "say": "Voici le güiro.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le hautbois|.",
+  "text": "Voici le hautbois.",
+  "say": "Voici le hautbois.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
   ]
  },
  {
@@ -5853,6 +8303,17 @@
   ]
  },
  {
+  "key": "voici le piano|.",
+  "text": "Voici le piano.",
+  "say": "Voici le piano.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici le sapin|.",
   "text": "Voici le sapin.",
   "say": "Voici le sapin.",
@@ -5863,6 +8324,116 @@
   ]
  },
  {
+  "key": "voici le saxophone|.",
+  "text": "Voici le saxophone.",
+  "say": "Voici le saxophone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le sitar|.",
+  "text": "Voici le sitar.",
+  "say": "Voici le sitar.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le steel drum|.",
+  "text": "Voici le steel drum.",
+  "say": "Voici le steel drum.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le tambour|.",
+  "text": "Voici le tambour.",
+  "say": "Voici le tambour.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le tambourin|.",
+  "text": "Voici le tambourin.",
+  "say": "Voici le tambourin.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le triangle|.",
+  "text": "Voici le triangle.",
+  "say": "Voici le triangle.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le trombone|.",
+  "text": "Voici le trombone.",
+  "say": "Voici le trombone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le tuba|.",
+  "text": "Voici le tuba.",
+  "say": "Voici le tuba.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le violon|.",
+  "text": "Voici le violon.",
+  "say": "Voici le violon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici le violoncelle|.",
+  "text": "Voici le violoncelle.",
+  "say": "Voici le violoncelle.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
   "key": "voici le voilier|.",
   "text": "Voici le voilier.",
   "say": "Voici le voilier.",
@@ -5870,6 +8441,93 @@
   "words": 3,
   "fams": [
    "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le xylophone|.",
+  "text": "Voici le xylophone.",
+  "say": "Voici le xylophone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les cloches|.",
+  "text": "Voici les cloches.",
+  "say": "Voici les cloches.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les congas|.",
+  "text": "Voici les congas.",
+  "say": "Voici les congas.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les cymbales|.",
+  "text": "Voici les cymbales.",
+  "say": "Voici les cymbales.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les grelots|.",
+  "text": "Voici les grelots.",
+  "say": "Voici les grelots.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les maracas|.",
+  "text": "Voici les maracas.",
+  "say": "Voici les maracas.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici les timbales|.",
+  "text": "Voici les timbales.",
+  "say": "Voici les timbales.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:consigne",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "key": "voici ton orchestre|.",
+  "text": "Voici ton orchestre !",
+  "say": "Voici ton orchestre !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:scene"
   ]
  },
  {
@@ -5933,6 +8591,16 @@
   ]
  },
  {
+  "key": "voici un nouvel instrument|.",
+  "text": "Voici un nouvel instrument !",
+  "say": "Voici un nouvel instrument !",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:scene"
+  ]
+ },
+ {
   "key": "voici un oiseau|.",
   "text": "Voici un oiseau !",
   "say": "Voici un oiseau !",
@@ -5983,6 +8651,66 @@
   ]
  },
  {
+  "key": "voici un son aigu|.",
+  "text": "Voici un son aigu.",
+  "say": "Voici un son aigu.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "voici un son court|.",
+  "text": "Voici un son court.",
+  "say": "Voici un son court.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "voici un son doux|.",
+  "text": "Voici un son doux.",
+  "say": "Voici un son doux.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "voici un son fort|.",
+  "text": "Voici un son fort.",
+  "say": "Voici un son fort.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "voici un son grave|.",
+  "text": "Voici un son grave.",
+  "say": "Voici un son grave.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "voici un son long|.",
+  "text": "Voici un son long.",
+  "say": "Voici un son long.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:erreur"
+  ]
+ },
+ {
   "key": "voici une fleur|.",
   "text": "Voici une fleur !",
   "say": "Voici une fleur !",
@@ -6010,6 +8738,16 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "voilà l'accordéon|.",
+  "text": "Voilà l'accordéon.",
+  "say": "Voilà l'accordéon.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6043,6 +8781,36 @@
   ]
  },
  {
+  "key": "voilà l'harmonica|.",
+  "text": "Voilà l'harmonica.",
+  "say": "Voilà l'harmonica.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà l'ocarina|.",
+  "text": "Voilà l'ocarina.",
+  "say": "Voilà l'ocarina.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà l'orgue|.",
+  "text": "Voilà l'orgue.",
+  "say": "Voilà l'orgue.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà l'ours en entier|.",
   "text": "Voilà l'ours en entier.",
   "say": "Voilà l'ours en entier.",
@@ -6050,6 +8818,16 @@
   "words": 4,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la batterie|.",
+  "text": "Voilà la batterie.",
+  "say": "Voilà la batterie.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6083,6 +8861,16 @@
   ]
  },
  {
+  "key": "voilà la clarinette|.",
+  "text": "Voilà la clarinette.",
+  "say": "Voilà la clarinette.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà la coccinelle en entier|.",
   "text": "Voilà la coccinelle en entier.",
   "say": "Voilà la coccinelle en entier.",
@@ -6093,6 +8881,26 @@
   ]
  },
  {
+  "key": "voilà la contrebasse|.",
+  "text": "Voilà la contrebasse.",
+  "say": "Voilà la contrebasse.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la cornemuse|.",
+  "text": "Voilà la cornemuse.",
+  "say": "Voilà la cornemuse.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà la couronne en entier|.",
   "text": "Voilà la couronne en entier.",
   "say": "Voilà la couronne en entier.",
@@ -6100,6 +8908,16 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la derbouka|.",
+  "text": "Voilà la derbouka.",
+  "say": "Voilà la derbouka.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6123,6 +8941,36 @@
   ]
  },
  {
+  "key": "voilà la flûte à bec|.",
+  "text": "Voilà la flûte à bec.",
+  "say": "Voilà la flûte à bec.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la flûte de pan|.",
+  "text": "Voilà la flûte de Pan.",
+  "say": "Voilà la flûte de Pan.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la flûte traversière|.",
+  "text": "Voilà la flûte traversière.",
+  "say": "Voilà la flûte traversière.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà la goutte d'eau en entier|.",
   "text": "Voilà la goutte d'eau en entier.",
   "say": "Voilà la goutte d'eau en entier.",
@@ -6143,6 +8991,46 @@
   ]
  },
  {
+  "key": "voilà la guitare électrique|.",
+  "text": "Voilà la guitare électrique.",
+  "say": "Voilà la guitare électrique.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la guitare|.",
+  "text": "Voilà la guitare.",
+  "say": "Voilà la guitare.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la harpe|.",
+  "text": "Voilà la harpe.",
+  "say": "Voilà la harpe.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà la sanza|.",
+  "text": "Voilà la sanza.",
+  "say": "Voilà la sanza.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà la tomate en entier|.",
   "text": "Voilà la tomate en entier.",
   "say": "Voilà la tomate en entier.",
@@ -6150,6 +9038,16 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la trompette|.",
+  "text": "Voilà la trompette.",
+  "say": "Voilà la trompette.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6163,6 +9061,36 @@
   ]
  },
  {
+  "key": "voilà le balafon|.",
+  "text": "Voilà le balafon.",
+  "say": "Voilà le balafon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le banjo|.",
+  "text": "Voilà le banjo.",
+  "say": "Voilà le banjo.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le basson|.",
+  "text": "Voilà le basson.",
+  "say": "Voilà le basson.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le cadeau en entier|.",
   "text": "Voilà le cadeau en entier.",
   "say": "Voilà le cadeau en entier.",
@@ -6170,6 +9098,16 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le carillon|.",
+  "text": "Voilà le carillon.",
+  "say": "Voilà le carillon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6203,6 +9141,16 @@
   ]
  },
  {
+  "key": "voilà le clavecin|.",
+  "text": "Voilà le clavecin.",
+  "say": "Voilà le clavecin.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le cochon en entier|.",
   "text": "Voilà le cochon en entier.",
   "say": "Voilà le cochon en entier.",
@@ -6223,6 +9171,16 @@
   ]
  },
  {
+  "key": "voilà le cor|.",
+  "text": "Voilà le cor.",
+  "say": "Voilà le cor.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le crabe en entier|.",
   "text": "Voilà le crabe en entier.",
   "say": "Voilà le crabe en entier.",
@@ -6230,6 +9188,16 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le didgeridoo|.",
+  "text": "Voilà le didgeridoo.",
+  "say": "Voilà le didgeridoo.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6250,6 +9218,36 @@
   "words": 7,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le gong|.",
+  "text": "Voilà le gong.",
+  "say": "Voilà le gong.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le güiro|.",
+  "text": "Voilà le güiro.",
+  "say": "Voilà le güiro.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le hautbois|.",
+  "text": "Voilà le hautbois.",
+  "say": "Voilà le hautbois.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6353,6 +9351,16 @@
   ]
  },
  {
+  "key": "voilà le piano|.",
+  "text": "Voilà le piano.",
+  "say": "Voilà le piano.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le poussin en entier|.",
   "text": "Voilà le poussin en entier.",
   "say": "Voilà le poussin en entier.",
@@ -6413,6 +9421,16 @@
   ]
  },
  {
+  "key": "voilà le saxophone|.",
+  "text": "Voilà le saxophone.",
+  "say": "Voilà le saxophone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le singe en entier|.",
   "text": "Voilà le singe en entier.",
   "say": "Voilà le singe en entier.",
@@ -6423,6 +9441,16 @@
   ]
  },
  {
+  "key": "voilà le sitar|.",
+  "text": "Voilà le sitar.",
+  "say": "Voilà le sitar.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà le soleil en entier|.",
   "text": "Voilà le soleil en entier.",
   "say": "Voilà le soleil en entier.",
@@ -6430,6 +9458,36 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le steel drum|.",
+  "text": "Voilà le steel drum.",
+  "say": "Voilà le steel drum.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tambour|.",
+  "text": "Voilà le tambour.",
+  "say": "Voilà le tambour.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tambourin|.",
+  "text": "Voilà le tambourin.",
+  "say": "Voilà le tambourin.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -6463,6 +9521,106 @@
   ]
  },
  {
+  "key": "voilà le triangle|.",
+  "text": "Voilà le triangle.",
+  "say": "Voilà le triangle.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le trombone|.",
+  "text": "Voilà le trombone.",
+  "say": "Voilà le trombone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tuba|.",
+  "text": "Voilà le tuba.",
+  "say": "Voilà le tuba.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le violon|.",
+  "text": "Voilà le violon.",
+  "say": "Voilà le violon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le violoncelle|.",
+  "text": "Voilà le violoncelle.",
+  "say": "Voilà le violoncelle.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà le xylophone|.",
+  "text": "Voilà le xylophone.",
+  "say": "Voilà le xylophone.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà les cloches|.",
+  "text": "Voilà les cloches.",
+  "say": "Voilà les cloches.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà les congas|.",
+  "text": "Voilà les congas.",
+  "say": "Voilà les congas.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà les cymbales|.",
+  "text": "Voilà les cymbales.",
+  "say": "Voilà les cymbales.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà les grelots|.",
+  "text": "Voilà les grelots.",
+  "say": "Voilà les grelots.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "voilà les lunettes en entier|.",
   "text": "Voilà les lunettes en entier.",
   "say": "Voilà les lunettes en entier.",
@@ -6470,6 +9628,26 @@
   "words": 5,
   "fams": [
    "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà les maracas|.",
+  "text": "Voilà les maracas.",
+  "say": "Voilà les maracas.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "voilà les timbales|.",
+  "text": "Voilà les timbales.",
+  "say": "Voilà les timbales.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "orchestre:reussite"
   ]
  },
  {
@@ -13393,16 +16571,6 @@
   "words": 4,
   "fams": [
    "horloge:consigne"
-  ]
- },
- {
-  "key": "dis son nom tout haut|.",
-  "text": "Dis son nom tout haut.",
-  "say": "Dis son nom tout haut.",
-  "pack": "ciel",
-  "words": 5,
-  "fams": [
-   "espace:consigne"
   ]
  },
  {
@@ -37424,6 +40592,18 @@
   ]
  },
  {
+  "key": "aigu comme un petit oiseau|.",
+  "text": "Aigu, comme un petit oiseau.",
+  "say": "Aigu, comme un petit oiseau.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "allemagne|.",
   "text": "Allemagne",
   "say": "Allemagne",
@@ -38561,6 +41741,30 @@
   ]
  },
  {
+  "key": "ça c'est le tambour|.",
+  "text": "Ça, c'est le tambour.",
+  "say": "Ça, c'est le tambour.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "formes:erreur",
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le triangle|.",
+  "text": "Ça, c'est le triangle.",
+  "say": "Ça, c'est le triangle.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "formes:erreur",
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
   "key": "ça commence par|,",
   "text": "Ça commence par :",
   "say": "Ça commence par :",
@@ -38826,6 +42030,7 @@
    "chiffres:indice",
    "drapeau:indice",
    "miroir:aide",
+   "orchestre:aide",
    "volcan:indice"
   ]
  },
@@ -40266,6 +43471,7 @@
    "miroir:reflet-non",
    "miroir:trouver-non-1",
    "miroir:trouver-non-2",
+   "orchestre:erreur",
    "volcan:erreur"
   ]
  },
@@ -40558,6 +43764,18 @@
   "words": 2,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "court comme une petite fourmi|.",
+  "text": "Court, comme une petite fourmi.",
+  "say": "Court, comme une petite fourmi.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
   ]
  },
  {
@@ -41145,6 +44363,17 @@
   ]
  },
  {
+  "key": "dis son nom tout haut|.",
+  "text": "Dis son nom tout haut.",
+  "say": "Dis son nom tout haut.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "espace:consigne",
+   "orchestre:consigne"
+  ]
+ },
+ {
   "key": "dit|.",
   "text": "dit !",
   "say": "dit !",
@@ -41384,6 +44613,18 @@
   ]
  },
  {
+  "key": "doux comme une souris|.",
+  "text": "Doux, comme une souris.",
+  "say": "Doux, comme une souris.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "douze heures douze|.",
   "text": "Douze heures douze.",
   "say": "Douze heures douze.",
@@ -41538,7 +44779,9 @@
   "words": 2,
   "fams": [
    "corps:erreur",
-   "espace:erreur"
+   "espace:erreur",
+   "orchestre:aide",
+   "orchestre:erreur"
   ]
  },
  {
@@ -41849,6 +45092,16 @@
   ]
  },
  {
+  "key": "et reconnaître les instruments|.",
+  "text": "et reconnaître les instruments.",
+  "say": "et reconnaître les instruments.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
   "key": "et souffle tout doucement comme pour faire danser une bougie|.",
   "text": "Et souffle tout doucement, comme pour faire danser une bougie.",
   "say": "Et souffle tout doucement, comme pour faire danser une bougie.",
@@ -42132,6 +45385,18 @@
   ]
  },
  {
+  "key": "fort comme un lion|.",
+  "text": "Fort, comme un lion.",
+  "say": "Fort, comme un lion.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "four|.",
   "text": "« four ».",
   "say": "four.",
@@ -42306,6 +45571,18 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "grave comme un gros ours|.",
+  "text": "Grave, comme un gros ours.",
+  "say": "Grave, comme un gros ours.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
   ]
  },
  {
@@ -42904,6 +46181,16 @@
   ]
  },
  {
+  "key": "l'accordéon|.",
+  "text": "L'accordéon.",
+  "say": "L'accordéon.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "l'aider à le chercher|.",
   "text": "L'aider à le chercher.",
   "say": "L'aider à le chercher.",
@@ -43117,6 +46404,16 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "l'harmonica|.",
+  "text": "L'harmonica.",
+  "say": "L'harmonica.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -43355,6 +46652,16 @@
   ]
  },
  {
+  "key": "l'ocarina|.",
+  "text": "L'ocarina.",
+  "say": "L'ocarina.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "l'oiseau|.",
   "text": "L'oiseau.",
   "say": "L'oiseau.",
@@ -43386,6 +46693,36 @@
   ]
  },
  {
+  "key": "l'orchestre de kiki|,",
+  "text": "L'orchestre de Kiki,",
+  "say": "L'orchestre de Kiki,",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "l'orchestre de kiki|.",
+  "text": "l'orchestre de kiki.",
+  "say": "l'orchestre de kiki.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "l'orgue|.",
+  "text": "L'orgue.",
+  "say": "L'orgue.",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "l'ukraine|.",
   "text": "l'Ukraine",
   "say": "l'Ukraine",
@@ -43414,6 +46751,16 @@
   "words": 2,
   "fams": [
    "mots",
+   "options"
+  ]
+ },
+ {
+  "key": "la batterie|.",
+  "text": "La batterie.",
+  "say": "La batterie.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "options"
   ]
  },
@@ -43533,6 +46880,16 @@
   ]
  },
  {
+  "key": "la clarinette|.",
+  "text": "La clarinette.",
+  "say": "La clarinette.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "la clé|.",
   "text": "la clé",
   "say": "la clé",
@@ -43565,6 +46922,26 @@
   ]
  },
  {
+  "key": "la contrebasse|.",
+  "text": "La contrebasse.",
+  "say": "La contrebasse.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la cornemuse|.",
+  "text": "La cornemuse.",
+  "say": "La cornemuse.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "la côte d'ivoire|.",
   "text": "la Côte d'Ivoire",
   "say": "la Côte d'Ivoire",
@@ -43573,6 +46950,16 @@
   "fams": [
    "carnet",
    "mots"
+  ]
+ },
+ {
+  "key": "la derbouka|.",
+  "text": "La derbouka.",
+  "say": "La derbouka.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -43612,6 +46999,36 @@
   "say": "La fleur.",
   "pack": "commun",
   "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la flûte à bec|.",
+  "text": "La flûte à bec.",
+  "say": "La flûte à bec.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la flûte de pan|.",
+  "text": "La flûte de Pan.",
+  "say": "La flûte de Pan.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la flûte traversière|.",
+  "text": "La flûte traversière.",
+  "say": "La flûte traversière.",
+  "pack": "commun",
+  "words": 3,
   "fams": [
    "options"
   ]
@@ -43657,6 +47074,36 @@
   "fams": [
    "carnet",
    "mots"
+  ]
+ },
+ {
+  "key": "la guitare électrique|.",
+  "text": "La guitare électrique.",
+  "say": "La guitare électrique.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la guitare|.",
+  "text": "La guitare.",
+  "say": "La guitare.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "la harpe|.",
+  "text": "La harpe.",
+  "say": "La harpe.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -44053,6 +47500,16 @@
   ]
  },
  {
+  "key": "la sanza|.",
+  "text": "La sanza.",
+  "say": "La sanza.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "la somalie|.",
   "text": "la Somalie",
   "say": "la Somalie",
@@ -44164,6 +47621,16 @@
   "words": 2,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "la trompette|.",
+  "text": "La trompette.",
+  "say": "La trompette.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -44328,6 +47795,16 @@
   ]
  },
  {
+  "key": "le balafon|.",
+  "text": "Le balafon.",
+  "say": "Le balafon.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le ballon|,",
   "text": "Le ballon :",
   "say": "Le ballon :",
@@ -44360,6 +47837,16 @@
   ]
  },
  {
+  "key": "le banjo|.",
+  "text": "Le banjo.",
+  "say": "Le banjo.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le bassin à bulles|.",
   "text": "Le bassin à bulles.",
   "say": "Le bassin à bulles.",
@@ -44375,6 +47862,16 @@
   "say": "Le bassin calme.",
   "pack": "commun",
   "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le basson|.",
+  "text": "Le basson.",
+  "say": "Le basson.",
+  "pack": "commun",
+  "words": 2,
   "fams": [
    "options"
   ]
@@ -44532,6 +48029,16 @@
   ]
  },
  {
+  "key": "le carillon|.",
+  "text": "Le carillon.",
+  "say": "Le carillon.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le cartable|.",
   "text": "le cartable",
   "say": "le cartable",
@@ -44625,6 +48132,16 @@
   ]
  },
  {
+  "key": "le clavecin|.",
+  "text": "Le clavecin.",
+  "say": "Le clavecin.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le cochon|.",
   "text": "le cochon",
   "say": "le cochon",
@@ -44662,6 +48179,16 @@
   "words": 2,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "le cor|.",
+  "text": "Le cor.",
+  "say": "Le cor.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -44734,6 +48261,16 @@
   "fams": [
    "calendrier:erreur",
    "calendrier:etape-repas",
+   "options"
+  ]
+ },
+ {
+  "key": "le didgeridoo|.",
+  "text": "Le didgeridoo.",
+  "say": "Le didgeridoo.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "options"
   ]
  },
@@ -44862,6 +48399,16 @@
   ]
  },
  {
+  "key": "le gong|.",
+  "text": "Le gong.",
+  "say": "Le gong.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le goûter|.",
   "text": "Le goûter.",
   "say": "Le goûter.",
@@ -44901,6 +48448,26 @@
   "words": 3,
   "fams": [
    "carte"
+  ]
+ },
+ {
+  "key": "le güiro|.",
+  "text": "Le güiro.",
+  "say": "Le güiro.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le hautbois|.",
+  "text": "Le hautbois.",
+  "say": "Le hautbois.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -45341,7 +48908,8 @@
   "pack": "commun",
   "words": 2,
   "fams": [
-   "mots"
+   "mots",
+   "options"
   ]
  },
  {
@@ -45498,6 +49066,16 @@
   ]
  },
  {
+  "key": "le saxophone|.",
+  "text": "Le saxophone.",
+  "say": "Le saxophone.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le sénégal|.",
   "text": "le Sénégal",
   "say": "le Sénégal",
@@ -45522,6 +49100,16 @@
   "key": "le sismomètre|.",
   "text": "Le sismomètre.",
   "say": "Le sismomètre.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le sitar|.",
+  "text": "Le sitar.",
+  "say": "Le sitar.",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -45587,6 +49175,36 @@
   "fams": [
    "espace:bulle",
    "espace:visite",
+   "options"
+  ]
+ },
+ {
+  "key": "le steel drum|.",
+  "text": "Le steel drum.",
+  "say": "Le steel drum.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le tambour|.",
+  "text": "Le tambour.",
+  "say": "Le tambour.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le tambourin|.",
+  "text": "Le tambourin.",
+  "say": "Le tambourin.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
    "options"
   ]
  },
@@ -45664,6 +49282,36 @@
   ]
  },
  {
+  "key": "le triangle|.",
+  "text": "Le triangle.",
+  "say": "Le triangle.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le trombone|.",
+  "text": "Le trombone.",
+  "say": "Le trombone.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "le tuba|.",
+  "text": "Le tuba.",
+  "say": "Le tuba.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "le vélo|.",
   "text": "le vélo",
   "say": "le vélo",
@@ -45691,7 +49339,18 @@
   "pack": "commun",
   "words": 2,
   "fams": [
-   "mots"
+   "mots",
+   "options"
+  ]
+ },
+ {
+  "key": "le violoncelle|.",
+  "text": "Le violoncelle.",
+  "say": "Le violoncelle.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -45795,6 +49454,16 @@
   ]
  },
  {
+  "key": "le xylophone|.",
+  "text": "Le xylophone.",
+  "say": "Le xylophone.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "lentement comme du miel|.",
   "text": "Lentement, comme du miel.",
   "say": "Lentement, comme du miel.",
@@ -45877,9 +49546,49 @@
   ]
  },
  {
+  "key": "les cloches|.",
+  "text": "Les cloches.",
+  "say": "Les cloches.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "les congas|.",
+  "text": "Les congas.",
+  "say": "Les congas.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "les coquillages|.",
   "text": "Les coquillages.",
   "say": "Les coquillages.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "les cordes|.",
+  "text": "Les cordes.",
+  "say": "Les cordes.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "les cymbales|.",
+  "text": "Les cymbales.",
+  "say": "Les cymbales.",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -45928,6 +49637,16 @@
   ]
  },
  {
+  "key": "les grelots|.",
+  "text": "Les grelots.",
+  "say": "Les grelots.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "les grilles|.",
   "text": "Les grilles.",
   "say": "Les grilles.",
@@ -45945,6 +49664,16 @@
   "words": 2,
   "fams": [
    "carte"
+  ]
+ },
+ {
+  "key": "les maracas|.",
+  "text": "Les maracas.",
+  "say": "Les maracas.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
   ]
  },
  {
@@ -46030,6 +49759,16 @@
   ]
  },
  {
+  "key": "les percussions|.",
+  "text": "Les percussions.",
+  "say": "Les percussions.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "les plantes|.",
   "text": "Les plantes.",
   "say": "Les plantes.",
@@ -46061,9 +49800,29 @@
   ]
  },
  {
+  "key": "les timbales|.",
+  "text": "Les timbales.",
+  "say": "Les timbales.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
   "key": "les toilettes|.",
   "text": "Les toilettes.",
   "say": "Les toilettes.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options"
+  ]
+ },
+ {
+  "key": "les vents|.",
+  "text": "Les vents.",
+  "say": "Les vents.",
   "pack": "commun",
   "words": 2,
   "fams": [
@@ -46224,6 +49983,18 @@
   "words": 1,
   "fams": [
    "mots"
+  ]
+ },
+ {
+  "key": "long comme un serpent|.",
+  "text": "Long, comme un serpent.",
+  "say": "Long, comme un serpent.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
   ]
  },
  {
@@ -47369,6 +51140,18 @@
   ]
  },
  {
+  "key": "on appuie sur des touches|.",
+  "text": "On appuie sur des touches.",
+  "say": "On appuie sur des touches.",
+  "pack": "commun",
+  "words": 5,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "on arrive à l'école|.",
   "text": "On arrive à l'école.",
   "say": "On arrive à l'école.",
@@ -47454,6 +51237,30 @@
   ]
  },
  {
+  "key": "on frotte des cordes avec un archet|.",
+  "text": "On frotte des cordes, avec un archet.",
+  "say": "On frotte des cordes, avec un archet.",
+  "pack": "commun",
+  "words": 7,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "on gratte des cordes|.",
+  "text": "On gratte des cordes.",
+  "say": "On gratte des cordes.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
   "key": "on ne la boit pas|.",
   "text": "On ne la boit pas.",
   "say": "On ne la boit pas.",
@@ -47483,6 +51290,18 @@
    "goutte:indice",
    "goutte:reussite",
    "options"
+  ]
+ },
+ {
+  "key": "on pince des cordes|.",
+  "text": "On pince des cordes.",
+  "say": "On pince des cordes.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
   ]
  },
  {
@@ -47552,6 +51371,42 @@
    "calendrier:erreur",
    "calendrier:etape-actions",
    "options"
+  ]
+ },
+ {
+  "key": "on secoue|.",
+  "text": "On secoue.",
+  "say": "On secoue.",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "on souffle dedans|.",
+  "text": "On souffle dedans.",
+  "say": "On souffle dedans.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "key": "on tape dessus|.",
+  "text": "On tape dessus.",
+  "say": "On tape dessus.",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "options",
+   "orchestre:erreur",
+   "orchestre:reussite"
   ]
  },
  {
@@ -47860,6 +51715,7 @@
    "miroir:trouver-oui",
    "mots",
    "nenuphars:reussite",
+   "orchestre:reussite",
    "partage:reussite",
    "sons:reussite",
    "syllabes:reussite",
@@ -48624,6 +52480,16 @@
   ]
  },
  {
+  "key": "pour écouter|",
+  "text": "pour écouter",
+  "say": "pour écouter",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
   "key": "pour fabriquer des syllabes|",
   "text": "pour fabriquer des syllabes",
   "say": "pour fabriquer des syllabes",
@@ -48639,6 +52505,16 @@
   "say": "pour faire sauter la grenouille sur les nombres.",
   "pack": "commun",
   "words": 8,
+  "fams": [
+   "carte"
+  ]
+ },
+ {
+  "key": "pour finir des images à moitié faites|.",
+  "text": "pour finir des images à moitié faites.",
+  "say": "pour finir des images à moitié faites.",
+  "pack": "commun",
+  "words": 7,
   "fams": [
    "carte"
   ]
@@ -48822,7 +52698,8 @@
   "fams": [
    "corps:consigne",
    "espace:consigne",
-   "horloge:consigne"
+   "horloge:consigne",
+   "orchestre:consigne"
   ]
  },
  {
@@ -49117,7 +52994,8 @@
   "fams": [
    "corps:erreur",
    "dechets:erreur",
-   "espace:erreur"
+   "espace:erreur",
+   "orchestre:erreur"
   ]
  },
  {
@@ -50278,6 +54156,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison avec un adulte fabrique des maracas une bouteille vide quelques grains de riz et on secoue|.",
+  "text": "Ton défi pour la maison : Avec un adulte, fabrique des maracas : une bouteille vide, quelques grains de riz, et on secoue !",
+  "say": "Ton défi pour la maison : Avec un adulte, fabrique des maracas : une bouteille vide, quelques grains de riz, et on secoue !",
+  "pack": "commun",
+  "words": 21,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison avec un adulte fabrique un mini château d'eau un entonnoir un tuyau de l'eau|.",
   "text": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
   "say": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
@@ -50293,6 +54181,26 @@
   "say": "Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
   "pack": "commun",
   "words": 27,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison avec un adulte tape sur une casserole puis sur un coussin est-ce le même bruit|?",
+  "text": "Ton défi pour la maison : Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?",
+  "say": "Ton défi pour la maison : Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?",
+  "pack": "commun",
+  "words": 20,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison avec un adulte verse de l'eau dans deux verres un peu et beaucoup et tape dessus avec une cuillère lequel est le plus grave|?",
+  "text": "Ton défi pour la maison : Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessus avec une cuillère : lequel est le plus grave ?",
+  "say": "Ton défi pour la maison : Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessus avec une cuillère : lequel est le plus grave ?",
+  "pack": "commun",
+  "words": 29,
   "fams": [
    "fin"
   ]
@@ -50698,6 +54606,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison écoute une musique avec un adulte et cherche quels instruments jouent|.",
+  "text": "Ton défi pour la maison : Écoute une musique avec un adulte, et cherche quels instruments jouent.",
+  "say": "Ton défi pour la maison : Écoute une musique avec un adulte, et cherche quels instruments jouent.",
+  "pack": "commun",
+  "words": 16,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison écris ton prénom en capitales sur ton prochain dessin c'est ta signature|.",
   "text": "Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
   "say": "Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
@@ -51083,6 +55001,16 @@
   "say": "Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à dix.",
   "pack": "commun",
   "words": 15,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison secoue une boîte de pâtes en écoutant une chanson|.",
+  "text": "Ton défi pour la maison : Secoue une boîte de pâtes en écoutant une chanson.",
+  "say": "Ton défi pour la maison : Secoue une boîte de pâtes en écoutant une chanson.",
+  "pack": "commun",
+  "words": 14,
   "fams": [
    "fin"
   ]
@@ -68792,26 +72720,6 @@
   "key": "ça c'est le rouleau|.",
   "text": "Ça, c'est le rouleau.",
   "say": "Ça, c'est le rouleau.",
-  "pack": "enigmes",
-  "words": 4,
-  "fams": [
-   "formes:erreur"
-  ]
- },
- {
-  "key": "ça c'est le tambour|.",
-  "text": "Ça, c'est le tambour.",
-  "say": "Ça, c'est le tambour.",
-  "pack": "enigmes",
-  "words": 4,
-  "fams": [
-   "formes:erreur"
-  ]
- },
- {
-  "key": "ça c'est le triangle|.",
-  "text": "Ça, c'est le triangle.",
-  "say": "Ça, c'est le triangle.",
   "pack": "enigmes",
   "words": 4,
   "fams": [

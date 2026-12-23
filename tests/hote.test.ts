@@ -15,6 +15,7 @@ const { applyEvidence, newSkill } = await import("../src/core");
 const { app, createProfile } = await import("../src/app");
 const { activityScreen } = await import("../src/host");
 const { defaultData, speech } = await import("../src/services");
+const vraieVoix = { say: speech.say, stop: speech.stop };
 type View = import("../src/host").View;
 type Item = import("../src/host").Item;
 type Module = import("../src/host").ActivityModule<any>;
@@ -64,7 +65,9 @@ beforeEach(() => {
   const p = createProfile({ name: "Nina", ageMonths: 50, color: "#FFC145", readingK: 0, countTo: 5, flags: 0 });
   app.data.profiles = [p]; app.data.activeId = p.id; app.startSession();
 });
-afterEach(() => { for (const f of fermer.splice(0)) f(); app.session = null; });
+// (du dernier au premier : deux parties dans un même test se remplacent la voix l'une à l'autre ; sinon, la fausse resterait pour les
+// fichiers suivants)
+afterEach(() => { for (const f of fermer.splice(0).reverse()) f(); app.session = null; });
 
 describe("un exercice en plusieurs étapes", () => {
   withDom("chaque étape réussie remet les erreurs et les aides à zéro : une erreur par étape n'appelle ni aide, ni pause", async () => {
@@ -222,3 +225,121 @@ describe("une scène juste avant un exercice, en pleine partie", () => {
     expect(!!j.el.querySelector("[data-scene]")).toBe(false);
   }, 15000);
 });
+
+// Lot 5 : l'orchestre a des scènes qui parlent plus tard (« Quand ton concert est fini, touche la coche verte. »).
+describe("l'enfant est revenu à la carte", () => {
+  withDom("une scène dont une minuterie courait encore ne parle plus ; un exercice non plus", async () => {
+    let dire!: (t: string) => Promise<void>;
+    const j = jouer({ ouverture: (_c, d) => { dire = d; return { nom: "essai", el: document.createElement("div"), fin: new Promise<void>(() => {}), texte: "Regarde.", indice: () => "" }; } });
+    await attendre();
+    await dire("Un.");
+    expect(j.dites).toEqual(["Regarde.", "Un."]);
+    j.carte(); j.bouton("Oui"); await attendre();
+    const n = j.dites.length;
+    await dire("Deux.");
+    expect([j.sorties.length, j.dites.slice(n)]).toEqual([1, []]);
+    const k = jouer(); await attendre(); k.carte(); k.bouton("Oui"); await attendre();
+    const m = k.dites.length; await k.vue().say("Trois."); k.vue().reecouter!("Quatre."); k.vue().reecouter!();
+    expect(k.dites.slice(m)).toEqual([]);
+  });
+});
+
+/** Une voix qui prend du temps (`ms`), coupée par la phrase suivante, comme la vraie. */
+const lente = (dites: string[], ms = 40) => {
+  let couper = () => {}, enCours = 0, derniere = "";
+  (speech as { say: unknown }).say = (t: string) => { couper(); dites.push(t); enCours++; derniere = t; return new Promise<void>((r) => { let dite = false; const fini = () => { if (dite) return; dite = true; enCours--; clearTimeout(fin); r(); }, fin = setTimeout(fini, ms); couper = fini; }); };
+  Object.defineProperty(speech, "parle", { get: () => enCours > 0, configurable: true });
+  Object.defineProperty(speech, "phrase", { get: () => (enCours > 0 ? derniere : ""), configurable: true });
+  // (les vrais « parle » et « phrase » sont ceux de la classe)
+  fermer.push(() => { delete (speech as { parle?: unknown }).parle; delete (speech as { phrase?: unknown }).phrase; });
+};
+describe("toucher la scène pour réécouter", () => {
+  const REPONSES = ["Réponse un.", "Réponse deux.", "Réponse trois."];
+  withDom("ce que l'enfant demande n'est pas coupé ; ce qui restait à dire est dit après", async () => {
+    const j = jouer({}, () => ({}), true); await attendre(30); lente(j.dites); j.dites.length = 0;
+    // pendant la lecture des réponses : son son, puis les réponses, toutes
+    j.oreille(); expect(await jusqua(() => j.dites.at(-1) === "Réponse deux.")).toBe(true);
+    j.dites.length = 0; j.vue().reecouter!("Écoute encore."); expect(await jusqua(() => j.dites.length === 4)).toBe(true); await attendre(120);
+    expect(j.dites).toEqual(["Écoute encore.", ...REPONSES]);
+    // pendant la question : son son, puis la question depuis le début
+    j.oreille(); await attendre(5); j.dites.length = 0; j.vue().reecouter!("Et encore."); expect(await jusqua(() => j.dites.length === 5)).toBe(true); await attendre(120);
+    expect(j.dites).toEqual(["Et encore.", "Question 1 ?", ...REPONSES]);
+    // tout a été dit : son son, et rien d'autre
+    j.dites.length = 0; j.vue().reecouter!("Une fois de plus."); await attendre(200); expect(j.dites).toEqual(["Une fois de plus."]);
+    // ce qu'il réécoute pose déjà la question : elle n'est pas redite, les réponses si
+    j.oreille(); await attendre(5); j.dites.length = 0; j.vue().reecouter!("Quel est ce son ?", true); expect(await jusqua(() => j.dites.length === 4)).toBe(true); await attendre(120); expect(j.dites).toEqual(["Quel est ce son ?", ...REPONSES]);
+  });
+  withDom("« Dis son nom tout haut » : toucher pendant la question ou pendant le silence ne rend pas les réponses muettes ; après une erreur non plus", async () => {
+    const j = jouer({}, () => ({ pause: 150 }), true); lente(j.dites); j.oreille(); j.dites.length = 0;
+    j.oreille(); await attendre(110); expect(j.dites).toEqual(["Question 1 ?"]); // le silence court encore
+    j.vue().reecouter!("La harpe joue."); expect(await jusqua(() => j.dites.length === 5)).toBe(true); expect(j.dites).toEqual(["Question 1 ?", "La harpe joue.", ...REPONSES]);
+    await attendre(80); j.dites.length = 0; j.vue().answer(false, null, "Cherche encore."); j.vue().reecouter!("La harpe joue.");
+    expect(await jusqua(() => j.dites.length === 5)).toBe(true); expect(j.dites).toEqual(["Cherche encore.", "La harpe joue.", ...REPONSES]);
+  });
+  withDom("plusieurs touchers de suite : le dernier compte, et le reste n'est dit qu'une fois", async () => {
+    const j = jouer({}, () => ({}), true); await attendre(30); lente(j.dites); j.oreille(); await attendre(5); j.dites.length = 0;
+    for (const t of ["Un.", "Deux.", "Trois."]) { j.vue().reecouter!(t); await attendre(8); }
+    expect(await jusqua(() => j.dites.length === 7)).toBe(true); await attendre(120); expect(j.dites).toEqual(["Un.", "Deux.", "Trois.", "Question 1 ?", ...REPONSES]);
+  });
+  withDom("la réponse est trouvée : la réussite n'est pas coupée", async () => {
+    const j = jouer({}, () => ({}), true); await attendre(30); j.vue().answer(true, null); const n = j.dites.length; expect(j.dites.at(-1)).toMatch(/^Trouvé\./);
+    j.vue().reecouter!("Trop tard."); j.vue().reecouter!(); await attendre(40); expect(j.dites.slice(n)).toEqual([]);
+  });
+  withDom("sans texte : toute la question, puis les réponses, comme l'oreille", async () => {
+    const j = jouer({}, () => ({}), true); await attendre(40); const n = j.dites.length;
+    j.vue().reecouter!(); await attendre(60);
+    expect(j.dites.slice(n)).toEqual(["Question 1 ?", ...REPONSES]);
+  });
+});
+
+describe("« Non, je reste » : ce que la fenêtre a coupé reprend", () => {
+  withDom("la question, ou les réponses seulement ; rien si tout avait été dit", async () => {
+    const j = jouer({}, () => ({}), true); await attendre(30); lente(j.dites);
+    j.oreille(); await attendre(5); j.dites.length = 0; j.carte(); await attendre(120); j.bouton("Non, je reste"); expect(await jusqua(() => j.dites.length === 5)).toBe(true);
+    expect(j.dites).toEqual(["Tu veux revenir à la carte ?", "Question 1 ?", "Réponse un.", "Réponse deux.", "Réponse trois."]);
+    await attendre(120); j.oreille(); expect(await jusqua(() => j.dites.at(-1) === "Réponse deux.")).toBe(true); j.dites.length = 0; j.carte(); await attendre(80); j.bouton("Non, je reste"); expect(await jusqua(() => j.dites.length === 4)).toBe(true);
+    expect(j.dites).toEqual(["Tu veux revenir à la carte ?", "Réponse un.", "Réponse deux.", "Réponse trois."]);
+    await attendre(120); j.dites.length = 0; j.carte(); await attendre(80); j.bouton("Non, je reste"); await attendre(200); expect(j.dites).toEqual(["Tu veux revenir à la carte ?"]);
+  });
+  withDom("une aide, une erreur, la présentation d'un exercice : la phrase coupée est redite, et les réponses qui la suivaient", async () => {
+    const j = jouer({}, () => ({ pause: 60 }), true); lente(j.dites); await attendre(30); j.oreille(); expect(await jusqua(() => j.dites.at(-1) === "Réponse trois.")).toBe(true); await attendre(120);
+    j.plume(); await attendre(5); j.dites.length = 0; j.carte(); await attendre(80); j.bouton("Non, je reste"); expect(await jusqua(() => j.dites.length === 4)).toBe(true); await attendre(120);
+    expect(j.dites).toEqual(["Tu veux revenir à la carte ?", "Aide 1.", "Réponse un.", "Réponse trois."]); // (l'aide a écarté la deuxième)
+    j.vue().answer(false, null, "Cherche encore."); await attendre(5); j.dites.length = 0; j.carte(); await attendre(80); j.bouton("Non, je reste"); await attendre(30); expect(j.dites).toEqual(["Tu veux revenir à la carte ?", "Cherche encore."]);
+    // la présentation d'un exercice (la goutte, le volcan) : elle attend le bouton « Continuer »
+    const el = document.createElement("div"), k = jouer({ intro: () => ({ text: "Voici Ploc, la goutte.", el }) } as Partial<Module>); lente(k.dites); await attendre(20);
+    k.carte(); await attendre(80); k.bouton("Non, je reste"); await attendre(100); expect(k.dites).toEqual(["Voici Ploc, la goutte.", "Tu veux revenir à la carte ?", "Voici Ploc, la goutte."]);
+    // dite jusqu'au bout, elle n'est pas redite ; puis la question vient quand l'enfant continue
+    k.dites.length = 0; k.carte(); await attendre(80); k.bouton("Non, je reste"); await attendre(100); k.bouton("Continuer"); await attendre(80); expect(k.dites).toEqual(["Tu veux revenir à la carte ?", k.item().prompt]);
+  }, 20000);
+  withDom("une scène : sa consigne coupée est redite ; sinon, c'est à elle de reprendre", async () => {
+    let reprises = 0, dire!: (t: string) => Promise<void>; const scene = { nom: "essai", el: document.createElement("div"), fin: new Promise<void>(() => {}), texte: "Regarde la scène.", indice: () => "Une aide.", reprendre: () => { reprises++; } };
+    const j = jouer({ ouverture: (_c, d) => { dire = d; return scene; } }); lente(j.dites); await attendre(10); j.oreille(); await attendre(5); j.dites.length = 0;
+    j.carte(); await attendre(80); j.bouton("Non, je reste"); await attendre(80); expect([j.dites, reprises]).toEqual([["Tu veux revenir à la carte ?", "Regarde la scène."], 0]);
+    // la consigne est dite jusqu'au bout, puis la scène parle : la fenêtre la coupe, la scène reprend elle-même
+    j.dites.length = 0; void dire("Le violon."); await attendre(5); j.carte(); await attendre(80); j.bouton("Non, je reste"); await attendre(80); expect([j.dites, reprises]).toEqual([["Le violon.", "Tu veux revenir à la carte ?"], 1]);
+    // une aide a pris la place de la consigne : elle non plus n'est pas redite
+    j.oreille(); await attendre(5); j.plume(); await attendre(5); j.dites.length = 0; j.carte(); await attendre(80); j.bouton("Non, je reste"); await attendre(80); expect([j.dites, reprises]).toEqual([["Tu veux revenir à la carte ?"], 2]);
+  });
+});
+
+describe("un exercice où un instrument joue", () => {
+  withDom("« Répondre après la question » : le délai de secours compte le temps des instruments", async () => {
+    app.profile!.attendreConsigne = true; const vrai = globalThis.setTimeout, delais: number[] = [];
+    (globalThis as { setTimeout: unknown }).setTimeout = ((f: () => void, ms?: number, ...r: unknown[]) => { delais.push(ms ?? 0); return vrai(f, ms, ...r); }) as never;
+    try { jouer({}, () => ({ prompt: "Écoute. Quel instrument ?" })); await attendre(); const sans = Math.max(...delais.filter((d) => d < 60000)); delais.length = 0; jouer({}, () => ({ prompt: "Écoute. ♪violon♪ Et puis ? ♪harpe♪" })); await attendre(); expect(Math.max(...delais.filter((d) => d < 60000)) - sans).toBeGreaterThan(7500); }
+    finally { globalThis.setTimeout = vrai; }
+  });
+  withDom("la dernière réussite : la grande fête attend que l'instrument ait fini de jouer", async () => {
+    const j = jouer({ items: 1, feteDiscrete: () => true, success: () => "Oui ! ♪violon♪" }); await attendre(); lente(j.dites, 700);
+    j.vue().answer(true, null); await attendre(350); expect(j.el.querySelectorAll(".fete, .party, [class*=fete]").length).toBe(0);
+    expect(await jusqua(() => j.el.querySelectorAll(".fete, .party, [class*=fete]").length > 0)).toBe(true);
+    expect(await jusqua(() => j.sorties.length > 0)).toBe(true);
+    // la fenêtre s'ouvre pendant qu'il joue : la grande fête ne se joue pas derrière elle
+    const k = jouer({ items: 1, feteDiscrete: () => true, success: () => "Oui ! ♪violon♪" }), fetes = () => k.el.querySelectorAll(".fete, .party, [class*=fete]").length; await attendre(); lente(k.dites, 400);
+    k.vue().answer(true, null); await attendre(50); k.carte(); await attendre(900); expect([fetes(), k.sorties.length]).toEqual([0, 0]);
+    k.bouton("Non, je reste"); expect(await jusqua(() => fetes() > 0)).toBe(true); expect(await jusqua(() => k.sorties.length > 0)).toBe(true);
+  }, 30000);
+});
+
+withDom("après ces tests, la vraie voix est remise : les fichiers suivants s'en servent", () => { expect([speech.say, speech.stop]).toEqual([vraieVoix.say, vraieVoix.stop]); });

@@ -518,7 +518,8 @@ function parentSpace(tab?: string) {
       h("div", { style: "height:12px" }),
       field("Débit", opts([{ label: "Lent", value: 0.8 }, { label: "Normal", value: 0.9 }, { label: "Rapide", value: 1 }], st.rate, (v) => { st.rate = v; speech.rate = v; save(); })),
       h("div", { class: "p-row", style: "margin-top:12px" }, h("button", { type: "button", class: "pbtn ghost", onclick: listen }, "Écouter Plume")),
-      diag);
+      diag,
+      h("p", { class: "muted", style: "margin-top:12px" }, "Instruments de « L'orchestre de Kiki » : enregistrements de Versilian Studios (libres de droits, CC0) et sons de FluidR3 GM, de Frank Wen (CC BY 3.0), montés en courtes phrases."));
 
     const tri = st.tri;
     const triCard = h("div", { class: "p-card" }, h("h2", {}, "Tri des déchets"),

@@ -105,6 +105,28 @@ describe("écran de l'île", () => {
     expect(ouverts).toEqual(["marche", "nenuphars"]);
     el.remove();
   });
+  // Livraison 6, lot 5 : à l'écran, la bulle part du perchoir de Plume et évite les étiquettes (les mêmes mesures que dans
+  // tests/iles.test.ts ; happy-dom ne met pas en page : on lui donne les tailles vues dans Chrome).
+  withDom("Plume conseille un lieu : à l'écran, sa bulle évite les étiquettes, et part du perchoir du lieu quand il en a un", async () => {
+    const { ecranIle } = await import("../src/screens/ile"), { ilesV2 } = await import("../src/iles"), { DECORS_ILES } = await import("../src/illustrations");
+    const taille = (e: HTMLElement, i: 0 | 1): number => (e.classList.contains("ile-ecran") ? [1194, 834] : e.classList.contains("ile-haut") ? [1194, 104] : !e.classList.contains("ile-ancre") ? [0, 0] : e.querySelector(".a-bulle") ? [85, 85] : [e.textContent!.replace("Plume conseille", "").length * 10.9 + 48, 56])[i];
+    const noms = { clientWidth: 0, clientHeight: 1, offsetWidth: 0, offsetHeight: 1 } as const, avant = Object.fromEntries(Object.keys(noms).map((n) => [n, Object.getOwnPropertyDescriptor(HTMLElement.prototype, n)]));
+    for (const [n, i] of Object.entries(noms)) Object.defineProperty(HTMLElement.prototype, n, { configurable: true, get(this: HTMLElement) { return taille(this, i as 0 | 1); } });
+    try {
+      let vus = 0, perches = 0;
+      for (const ile of Object.values(ilesV2())) for (const l of ile.quartiers[0].lieux) {
+        const id = l.ids[0], { el, ajuster } = ecranIle(ile, { conseil: id }); document.body.replaceChildren(el); ajuster();
+        const boite = (e: HTMLElement) => ({ x: parseFloat(e.style.left), y: parseFloat(e.style.top), l: e.offsetWidth, h: Math.max(82, e.offsetHeight) });
+        const ancres = Array.from(el.querySelectorAll<HTMLElement>(".ile-ancre")), bulle = boite(ancres.find((a) => a.querySelector(".a-bulle"))!);
+        let couvert = 0;
+        for (const e of ancres.filter((a) => a.querySelector(".a-pastille")).map(boite)) couvert += Math.max(0, Math.min(bulle.x + 42.5, e.x + e.l / 2) - Math.max(bulle.x - 42.5, e.x - e.l / 2)) * Math.max(0, Math.min(bulle.y + 42.5, e.y + e.h / 2) - Math.max(bulle.y - 42.5, e.y - e.h / 2));
+        expect([id, couvert / 85 ** 2 <= 0.15]).toEqual([id, true]); vus++;
+        const p = DECORS_ILES[ile.id].perchoirs?.[id];
+        if (p) { perches++; expect([id, Math.round(bulle.x - p[0]), Math.round(bulle.y - p[1])]).toEqual([id, p[2], p[3]]); }
+      }
+      expect(vus).toBe(30); expect(perches).toBeGreaterThanOrEqual(5);
+    } finally { for (const [n, d] of Object.entries(avant)) { if (d) Object.defineProperty(HTMLElement.prototype, n, d); else delete (HTMLElement.prototype as unknown as Record<string, unknown>)[n]; } document.body.replaceChildren(); }
+  });
 });
 
 describe("cadre d'activité", () => {

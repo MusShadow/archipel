@@ -17,8 +17,9 @@ DISPOSITION = {
     "pastilles": {"lis": (272, 547), "syllabes": (842, 540), "chants": (648, 758), "ecrire": (572, 455), "histoires": (952, 736), "sons": (392, 736)},
     "plume": (726, 330),
     # où Plume vole quand elle conseille ce lieu, et où se pose sa bulle à côté d'elle (x, y, puis l'écart de la bulle) :
-    # les tablettes sont petites, elle reste à gauche et sa bulle au-dessus, pour ne pas les cacher
-    "perchoirs": {"sons": (262, 616, 140, -104)},
+    # les tablettes sont petites, elle reste à gauche et sa bulle au-dessus, pour ne pas les cacher ; devant la conque et
+    # devant le livre, elle vole plus bas que d'habitude, sous l'étiquette du lieu d'au-dessus
+    "perchoirs": {"sons": (262, 616, 140, -104), "chants": (484, 582, 168, -38), "histoires": (852, 636, 190, -56)},
     "animes": ["mona"],
     # décor vivant (livraison 4) : l'hôte, et la surprise propre à l'île (Mona souffle un grand jet d'eau)
     "vivant": {"hote": "mona", "surprise": {"type": "souffle", "point": [227, 702]}},

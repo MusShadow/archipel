@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { ACTIVITIES, META } from "../src/activities/index";
 import { DOMAINS } from "../src/core";
 import { CADRE, ECRANS_A_PART, EMPLACEMENTS_PAR_QUARTIER, echelle, ilesV2, lieuDe, placer, verifier, versEcran } from "../src/iles";
+import { placeBulle, placesBulle, pointPlume } from "../src/screens/ile";
 
 const ILES_V2 = ilesV2();
 import { DECORS_ILES, PERSONNAGES } from "../src/illustrations";
@@ -102,7 +103,7 @@ const TITRES_LIEUX: Record<string, string> = {
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires", sons: "Les sons",
   formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico",
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
-  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
+  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", orchestre: "L'orchestre", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
   // sur l'île du Ciel, l'étiquette dit le nom court (« L'horloge »)
   espace: "Le voyage dans l'espace", calendrier: "Le calendrier", horloge: "L'horloge",
@@ -219,4 +220,41 @@ test("du repère des dessins à l'écran : l'iPad en paysage est couvert, les au
       }
     }
   }
+});
+
+// Lot 5 : la bulle de Plume prenait toujours la même place à côté d'elle ; l'étiquette d'un autre lieu la couvrait parfois (celle
+// de « J'écris avec Mona », toute la bulle des chants), et le doigt touchait l'étiquette.
+test("Plume conseille un lieu : sa bulle reste libre, quel que soit le lieu, sur chaque iPad", () => {
+  const restes: string[] = [];
+  let habituelle = 0, total = 0;
+  for (const ile of Object.values(ILES_V2)) {
+    const q = ile.quartiers[0], d = q.decor;
+    if (!d) continue;
+    for (const l of q.lieux) for (const ecran of [...IPAD, { l: 1133, h: 744 }, { l: 744, h: 1133 }]) {
+      const id = l.ids[0], perchoir = d.perchoirs?.[id], p = perchoir ? { x: perchoir[0], y: perchoir[1] } : pointPlume(d.lieux[id].boite, d.plume);
+      // les tailles mesurées dans Chrome suivent l'échelle de l'île : la bulle, 85 points ; une étiquette, 10,9 par lettre et 48 de
+      // marge, et 82 de haut, zone de toucher comprise
+      const k = echelle(ecran), bulle = { l: 85 * k, h: 85 * k };
+      const borne = (x: number, larg: number) => Math.min(Math.max(x, larg / 2 + 8), ecran.l - larg / 2 - 8);
+      const genes = q.lieux.map((m) => { const larg = (TITRES_LIEUX[m.ids[0]].length * 10.9 + 48) * k, e = versEcran(m.pastille, ecran); return { x: borne(e.x, larg), y: e.y, l: larg, h: 82 }; });
+      const places = placesBulle(perchoir).map((v) => { const e = versEcran({ x: p.x + v.x, y: p.y + v.y }, ecran); return { x: borne(e.x, bulle.l), y: e.y }; });
+      const r = placeBulle(places, bulle, genes, 112);
+      total++; if (r.x === places[0].x && r.y === places[0].y) habituelle++;
+      // au pire un bord : le haut-parleur, au milieu, reste sous le doigt (vu dans Chrome, chaque lieu sur quatre iPad)
+      if (r.couvert / (bulle.l * bulle.h) > 0.15) restes.push(`${id} ${ecran.l}×${ecran.h} ${Math.round((100 * r.couvert) / (bulle.l * bulle.h))} %`);
+    }
+  }
+  expect(restes).toEqual([]);
+  // la place habituelle, tout près de son bec, reste de loin la plus fréquente
+  expect(habituelle / total).toBeGreaterThan(0.7);
+});
+test("la place de la bulle : la première libre, ou presque ; à défaut, la moins couverte", () => {
+  const bulle = { l: 90, h: 80 }, a = { x: 100, y: 100 }, b = { x: 300, y: 100 };
+  expect(placeBulle([a, b], bulle, [])).toEqual({ ...a, couvert: 0 });
+  expect(placeBulle([a, b], bulle, [{ x: 100, y: 130, l: 200, h: 56 }])).toEqual({ ...b, couvert: 0 });
+  expect(placeBulle([a, b], bulle, [{ x: 100, y: 100, l: 60, h: 60 }, { x: 300, y: 100, l: 40, h: 30 }])).toEqual({ ...b, couvert: 1200 });
+  // un coin couvert ne la fait pas partir loin de Plume
+  expect(placeBulle([a, b], bulle, [{ x: 140, y: 65, l: 40, h: 30 }])).toEqual({ ...a, couvert: 500 });
+  // le bandeau de l'île compte aussi
+  expect(placeBulle([{ x: 100, y: 90 }, { x: 100, y: 200 }], bulle, [], 104).y).toBe(200);
 });

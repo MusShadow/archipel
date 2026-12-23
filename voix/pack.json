@@ -461,6 +461,96 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est l'accordéon|.": {
+"h": "7824b86468d05107",
+"say": "Ça, c'est l'accordéon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'harmonica|.": {
+"h": "3412ba7f12d6e672",
+"say": "Ça, c'est l'harmonica.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'ocarina|.": {
+"h": "dfc5c10d7010e38f",
+"say": "Ça, c'est l'ocarina.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'orgue|.": {
+"h": "e041e27d0dc8b255",
+"say": "Ça, c'est l'orgue.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la batterie|.": {
+"h": "2dd8923447c8e6cb",
+"say": "Ça, c'est la batterie.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la clarinette|.": {
+"h": "46d474fb1202e89d",
+"say": "Ça, c'est la clarinette.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la contrebasse|.": {
+"h": "8e2437775115913e",
+"say": "Ça, c'est la contrebasse.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la cornemuse|.": {
+"h": "30ace9436e71b350",
+"say": "Ça, c'est la cornemuse.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la derbouka|.": {
+"h": "bca9ed172da4deb3",
+"say": "Ça, c'est la derbouka.",
+"per": 0.077,
+"spelling": null
+},
+"ça c'est la flûte à bec|.": {
+"h": "b75e0917048d75cf",
+"say": "Ça, c'est la flûte à bec.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la flûte de pan|.": {
+"h": "53e7cbbe40d54b61",
+"say": "Ça, c'est la flûte de Pan.",
+"per": 0.071,
+"spelling": null
+},
+"ça c'est la flûte traversière|.": {
+"h": "2f788bb360072749",
+"say": "Ça, c'est la flûte traversière.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la guitare électrique|.": {
+"h": "9aec03fd6e6d7ce3",
+"say": "Ça, c'est la guitare électrique.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la guitare|.": {
+"h": "0d0043a6b46d1b0d",
+"say": "Ça, c'est la guitare.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la harpe|.": {
+"h": "a7ad93fb188a5de6",
+"say": "Ça, c'est la harpe.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est la moitié de l'aimant|.": {
 "h": "1ef79fe45435bdee",
 "say": "Ça, c'est la moitié de l'aimant.",
@@ -737,6 +827,84 @@
 "per": 0.045,
 "spelling": null
 },
+"ça c'est la sanza|.": {
+"h": "50c7daf96cc96e1d",
+"say": "Ça, c'est la sanza.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la trompette|.": {
+"h": "4c0870155c008706",
+"say": "Ça, c'est la trompette.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le balafon|.": {
+"h": "449abf24e36209bc",
+"say": "Ça, c'est le balafon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le banjo|.": {
+"h": "86616dea2fd804d7",
+"say": "Ça, c'est le bandjo.",
+"per": 0.091,
+"spelling": null
+},
+"ça c'est le basson|.": {
+"h": "d248d3ac3f9d300a",
+"say": "Ça, c'est le basson.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le carillon|.": {
+"h": "4e355b734f16b912",
+"say": "Ça, c'est le carillon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le clavecin|.": {
+"h": "d4a0f7214899eb1f",
+"say": "Ça, c'est le clavecin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le cor|.": {
+"h": "c192465fafb91996",
+"say": "Ça, c'est le cor.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le didgeridoo|.": {
+"h": "5d3aef245c6ee302",
+"say": "Ça, c'est le didjéridou.",
+"per": 0.133,
+"spelling": null
+},
+"ça c'est le gong|.": {
+"h": "4f675dd57a61d0a2",
+"say": "Ça, c'est le gongue.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le güiro|.": {
+"h": "7a24d308a53a47c5",
+"say": "Ça, c'est le gwiro.",
+"per": 0.091,
+"spelling": null
+},
+"ça c'est le hautbois|.": {
+"h": "d5716aeb7abbf26b",
+"say": "Ça, c'est le hautbois.",
+"per": 0.091,
+"spelling": null
+},
+"ça c'est le piano|.": {
+"h": "561355749a78a14e",
+"say": "Ça, c'est le piano.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est le reflet de l'arbre|.": {
 "h": "d98aa47c8df4b232",
 "say": "Ça, c'est le reflet de l'arbre.",
@@ -857,6 +1025,102 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est le saxophone|.": {
+"h": "25a859cbe50e846c",
+"say": "Ça, c'est le saxophone.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le sitar|.": {
+"h": "39b01acd05d5cd57",
+"say": "Ça, c'est le sitar.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le steel drum|.": {
+"h": "c598c2ea3d1e2ef0",
+"say": "Ça, c'est le steel drum.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le tambourin|.": {
+"h": "4fcb7e56e7839969",
+"say": "Ça, c'est le tambourin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le trombone|.": {
+"h": "e4acc6366b7e68d4",
+"say": "Ça, c'est le trombone.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le tuba|.": {
+"h": "477f116692bf08ca",
+"say": "Ça, c'est le tuba.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le violon|.": {
+"h": "3d0a99df1021a71e",
+"say": "Ça, c'est le violon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le violoncelle|.": {
+"h": "82c2f9861f9d12b1",
+"say": "Ça, c'est le violoncelle.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le xylophone|.": {
+"h": "526449a42e4951bf",
+"say": "Ça, c'est le xylophone.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les cloches|.": {
+"h": "fe92bd19ea022251",
+"say": "Ça, ce sont les cloches.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les congas|.": {
+"h": "ffea706b6da49912",
+"say": "Ça, ce sont les conga.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les cymbales|.": {
+"h": "661663314249a87d",
+"say": "Ça, ce sont les cymbales.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les grelots|.": {
+"h": "9b73ce60dc02cf33",
+"say": "Ça, ce sont les grelots.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les maracas|.": {
+"h": "388af450d56f859f",
+"say": "Ça, ce sont les maracas.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les timbales|.": {
+"h": "f9fcaf31958ccfd0",
+"say": "Ça, ce sont les timbales.",
+"per": 0.0,
+"spelling": null
+},
+"ce n'est pas cette bulle|.": {
+"h": "0ad335bffccb09bd",
+"say": "Ce n'est pas cette bulle.",
+"per": 0.0,
+"spelling": null
+},
 "ce que tu dessines apparaît quatre fois comme dans un kaléidoscope|.": {
 "h": "4babd00af5fc49ad",
 "say": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
@@ -887,10 +1151,28 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour les familles d'instruments|.": {
+"h": "4a774c053c229780",
+"say": "Celle-ci, c'est pour les familles d'instruments.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les figures que tu as finies en comptant les points|.": {
 "h": "c9959ecbddc81063",
 "say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
 "per": 0.027,
+"spelling": null
+},
+"celle-ci c'est pour les instruments que tu as reconnus les yeux fermés|.": {
+"h": "eb9940ea598b0a5b",
+"say": "Celle-ci, c'est pour les instruments que tu as reconnu les yeux fermés.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les instruments que tu as retrouvés|.": {
+"h": "5ced86026ad9c75a",
+"say": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
+"per": 0.0,
 "spelling": null
 },
 "celle-ci c'est pour les moitiés que tu as dessinées|.": {
@@ -908,6 +1190,12 @@
 "celle-ci c'est pour les reflets que tu as trouvés dans l'eau|.": {
 "h": "8684b74c492faf2e",
 "say": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les sons que tu as bien écoutés|.": {
+"h": "42b16c7d0eb133ba",
+"say": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
 "per": 0.0,
 "spelling": null
 },
@@ -1007,9 +1295,27 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le même son|.": {
+"h": "caafbb2cec3beeda",
+"say": "Cherche le même son.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le son qui va avec|.": {
+"h": "66b78e26bdca768f",
+"say": "Cherche le son qui va avec.",
+"per": 0.0,
+"spelling": null
+},
 "choisis une couleur puis touche une partie de ton dessin|.": {
 "h": "bd452f2d5d4d3065",
 "say": "Choisis une couleur, puis touche une partie de ton dessin.",
+"per": 0.0,
+"spelling": null
+},
+"comme un très grand violon on en joue assis avec un archet|.": {
+"h": "91a87f7349b860a4",
+"say": "Comme un très grand violon : on en joue assis, avec un archet.",
 "per": 0.0,
 "spelling": null
 },
@@ -1034,6 +1340,18 @@
 "commence en haut du trait|.": {
 "h": "41da75dfa527f48b",
 "say": "Commence en haut du trait.",
+"per": 0.0,
+"spelling": null
+},
+"comment en joue-t-on|?": {
+"h": "7e2d3f1a4c75e910",
+"say": "Comment en joue-t-on ?",
+"per": 0.0,
+"spelling": null
+},
+"comment s'appelle cet instrument|?": {
+"h": "297ceb39ba33cb89",
+"say": "Comment s'appelle cet instrument ?",
 "per": 0.0,
 "spelling": null
 },
@@ -1079,6 +1397,24 @@
 "per": 0.0,
 "spelling": null
 },
+"dans les autres on souffle|.": {
+"h": "2e5f93a9912cc6a0",
+"say": "Dans les autres, on souffle.",
+"per": 0.0,
+"spelling": null
+},
+"dans quel instrument est-ce qu'on souffle|?": {
+"h": "f4e000226657d7fb",
+"say": "Dans quel instrument est-ce qu'on souffle ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quelle famille faut-il ranger cet instrument|?": {
+"h": "c48941e5723f06c3",
+"say": "Dans quelle famille faut-il ranger cet instrument ?",
+"per": 0.0,
+"spelling": null
+},
 "dans un miroir elle se retourne|.": {
 "h": "5b6fb153a1c2738f",
 "say": "Dans un miroir, elle se retourne.",
@@ -1091,9 +1427,27 @@
 "per": 0.0,
 "spelling": null
 },
+"de gros tambours ronds en forme de marmite|.": {
+"h": "32784d58f1ae0eab",
+"say": "De gros tambours ronds, en forme de marmite.",
+"per": 0.0,
+"spelling": null
+},
+"de hauts tambours qu'on tape avec les mains|.": {
+"h": "e136f9d1be3dba5d",
+"say": "De hauts tambours, qu'on tape avec les mains.",
+"per": 0.0,
+"spelling": null
+},
 "des écailles comme des petites lunes|.": {
 "h": "d3f63d1699b231c3",
 "say": "Des écailles, comme des petites lunes.",
+"per": 0.0,
+"spelling": null
+},
+"des tambours et des cymbales pour un seul musicien|.": {
+"h": "65860f9ca3914d41",
+"say": "Des tambours et des cymbales, pour un seul musicien.",
 "per": 0.0,
 "spelling": null
 },
@@ -1385,6 +1739,12 @@
 "per": 0.0,
 "spelling": null
 },
+"deux grands disques de métal qu'on tape l'un contre l'autre|.": {
+"h": "54b0f3b7f8cd68f1",
+"say": "Deux grands disques de métal, qu'on tape l'un contre l'autre.",
+"per": 0.0,
+"spelling": null
+},
 "deux hublots ronds|.": {
 "h": "62b4b4c4cafb8ea8",
 "say": "Deux hublots ronds.",
@@ -1409,9 +1769,57 @@
 "per": 0.0,
 "spelling": null
 },
+"écoute celles qui restent|.": {
+"h": "754db4688ccb8984",
+"say": "Écoute celles qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"écoute ces deux sons|.": {
+"h": "17e0df40194bf9b8",
+"say": "Écoute ces deux sons.",
+"per": 0.0,
+"spelling": null
+},
+"écoute cet instrument|.": {
+"h": "df4537f071c58353",
+"say": "Écoute cet instrument.",
+"per": 0.0,
+"spelling": null
+},
+"écoute ceux qui restent|.": {
+"h": "7e1e9ebb00e0a906",
+"say": "Écoute ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"écoute l'instrument qu'on cherche|.": {
+"h": "bbb3c0688b1aa328",
+"say": "Écoute l'instrument qu'on cherche.",
+"per": 0.0,
+"spelling": null
+},
+"écoute|.": {
+"h": "bab462f353a8aa22",
+"say": "Écoute.",
+"per": 0.0,
+"spelling": null
+},
+"elle se branche un haut-parleur la fait sonner très fort|.": {
+"h": "1d0f9203c7bcd296",
+"say": "Elle se branche : un haut-parleur la fait sonner très fort.",
+"per": 0.0,
+"spelling": null
+},
 "en haut c'est déjà peint|.": {
 "h": "92ea27e2b48fa918",
 "say": "En haut, c'est déjà peint.",
+"per": 0.0,
+"spelling": null
+},
+"encore plus grande que le violoncelle elle joue les sons très graves|.": {
+"h": "dc9dc7915d0e83ae",
+"say": "Encore plus grande que le violoncelle : elle joue les sons très graves.",
 "per": 0.0,
 "spelling": null
 },
@@ -1427,9 +1835,33 @@
 "per": 0.143,
 "spelling": null
 },
+"est-ce qu'on souffle dedans est-ce qu'on tape dessus ou est-ce qu'il a des cordes|?": {
+"h": "0705f874f89fb347",
+"say": "Est-ce qu'on souffle dedans, est-ce qu'on tape dessu, ou est-ce qu'il a des cordes ?",
+"per": 0.027,
+"spelling": null
+},
 "est-ce que c'est pareil|?": {
 "h": "20bb2ebf53f5e296",
 "say": "Est-ce que c'est pareil ?",
+"per": 0.0,
+"spelling": null
+},
+"est-ce un son fort ou un son doux|?": {
+"h": "c01d56975ee57d17",
+"say": "Est-ce un son fort, ou un son doux ?",
+"per": 0.0,
+"spelling": null
+},
+"est-ce un son grave ou un son aigu|?": {
+"h": "f7d71d3650a0437b",
+"say": "Est-ce un son grave, ou un son aigu ?",
+"per": 0.0,
+"spelling": null
+},
+"est-ce un son long ou un son court|?": {
+"h": "ab4ea9bf25924bdb",
+"say": "Est-ce un son long, ou un son court ?",
 "per": 0.0,
 "spelling": null
 },
@@ -1511,6 +1943,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et voici le son à trouver|.": {
+"h": "5d31dd53f414472f",
+"say": "Et voici le son à trouver.",
+"per": 0.0,
+"spelling": null
+},
 "fais glisser ton doigt dans le rond une ligne un rond ce que tu veux|.": {
 "h": "f7d19f42ecf451da",
 "say": "Fais glisser ton doigt dans le rond, une ligne, un rond, ce que tu veux.",
@@ -1529,9 +1967,75 @@
 "per": 0.0,
 "spelling": null
 },
+"ici il n'y a pas de cordes à frotter|.": {
+"h": "27499d96848105df",
+"say": "Ici, il n'y a pas de cordes à frotter.",
+"per": 0.043,
+"spelling": null
+},
+"ici il n'y a pas de cordes à gratter|.": {
+"h": "6d33a1c90f8f788b",
+"say": "Ici, il n'y a pas de cordes à gratter.",
+"per": 0.043,
+"spelling": null
+},
+"ici il n'y a pas de cordes à pincer|.": {
+"h": "410826377e885d9f",
+"say": "Ici, il n'y a pas de cordes à pincer.",
+"per": 0.045,
+"spelling": null
+},
+"ici il n'y a pas de touches|.": {
+"h": "9cf56d5360c70461",
+"say": "Ici, il n'y a pas de touches.",
+"per": 0.0,
+"spelling": null
+},
+"ici on ne secoue pas|.": {
+"h": "dcd22a9a589a699d",
+"say": "Ici, on ne secoue pas.",
+"per": 0.0,
+"spelling": null
+},
+"ici on ne souffle pas|.": {
+"h": "d16912751b4760b1",
+"say": "Ici, on ne souffle pas.",
+"per": 0.0,
+"spelling": null
+},
+"ici on ne tape pas|.": {
+"h": "ea8b6344c01873b7",
+"say": "Ici, on ne tape pas.",
+"per": 0.0,
+"spelling": null
+},
+"il est en métal tout courbé et on souffle dedans|.": {
+"h": "82d12814b4321648",
+"say": "Il est en métal, tout courbé, et on souffle dedans.",
+"per": 0.0,
+"spelling": null
+},
+"il ressemble au piano mais il pince ses cordes|.": {
+"h": "0072710d55b4c1e3",
+"say": "Il ressemble au piano, mais il pince ses cordes.",
+"per": 0.036,
+"spelling": null
+},
 "il va disparaître et on va le dessiner ensemble étape par étape|.": {
 "h": "0b7cefef398ed356",
 "say": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+"per": 0.0,
+"spelling": null
+},
+"il vient de l'inde et son manche est très long|.": {
+"h": "dce6e88b8d351f54",
+"say": "Il vient de l'Inde, et son manche est très long.",
+"per": 0.0,
+"spelling": null
+},
+"ils jouent ensemble c'est un orchestre|.": {
+"h": "cb9f9f615a96df2a",
+"say": "Ils jouent ensemble : c'est un orchestre !",
 "per": 0.0,
 "spelling": null
 },
@@ -1655,6 +2159,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'orchestre de kiki pour écouter et reconnaître les instruments|.": {
+"h": "b91823843e20330b",
+"say": "L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+"per": 0.0,
+"spelling": null
+},
 "la carrosserie de la voiture|.": {
 "h": "87cb005eebdaa98d",
 "say": "La carrosserie de la voiture.",
@@ -1700,6 +2210,12 @@
 "la queue derrière|.": {
 "h": "a2ca99a7d18e0986",
 "say": "La queue, derrière.",
+"per": 0.0,
+"spelling": null
+},
+"la souris fait un son tout doux|.": {
+"h": "57c84a3507d4b063",
+"say": "La souri fait un son tout doux.",
 "per": 0.0,
 "spelling": null
 },
@@ -1787,6 +2303,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le lion rugit très fort|.": {
+"h": "be5bd854c27b9dc0",
+"say": "Le lion rugit très fort.",
+"per": 0.0,
+"spelling": null
+},
 "le mât tout droit vers le haut|.": {
 "h": "9c2f6c7a95bd382e",
 "say": "Le mât, tout droit vers le haut.",
@@ -1841,6 +2363,60 @@
 "per": 0.0,
 "spelling": null
 },
+"lequel dure le plus longtemps|?": {
+"h": "e848318a2a37daf4",
+"say": "Lequel dure le plus longtemps ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus aigu|?": {
+"h": "54b47a731cf4c079",
+"say": "Lequel est le plus aigu ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus court|?": {
+"h": "5952a4cf3df1f715",
+"say": "Lequel est le plus court ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus doux|?": {
+"h": "da66590cafd32966",
+"say": "Lequel est le plus doux ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus fort|?": {
+"h": "8633f59c327f568c",
+"say": "Lequel est le plus fort ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus grave|?": {
+"h": "84811eb65e4e79d7",
+"say": "Lequel est le plus grave ?",
+"per": 0.0,
+"spelling": null
+},
+"les autres on tape dessus ou on les secoue|.": {
+"h": "37cfcbc691d3ca98",
+"say": "Les autres, on tape dessu, ou on les secoue.",
+"per": 0.043,
+"spelling": null
+},
+"les autres ont des cordes|.": {
+"h": "4a4dbc1358c2c36a",
+"say": "Les autres ont des cordes.",
+"per": 0.0,
+"spelling": null
+},
+"les cordes on fait trembler une corde|.": {
+"h": "8dd0e9f709108ed3",
+"say": "Les cordes, on fait trembler une corde.",
+"per": 0.0,
+"spelling": null
+},
 "les deux moitiés doivent aller ensemble|.": {
 "h": "f021a4b03b01ffc7",
 "say": "Les deux moitiés doivent aller ensemble.",
@@ -1871,9 +2447,459 @@
 "per": 0.0,
 "spelling": null
 },
+"les percussions on tape dessus ou on les secoue|.": {
+"h": "9b3bf6c20f23337d",
+"say": "Les percussions, on tape dessu, ou on les secoue.",
+"per": 0.037,
+"spelling": null
+},
+"les vents on souffle de l'air dedans|.": {
+"h": "1d3a28a7f54856a6",
+"say": "Les vents, on souffle de l'air dedans.",
+"per": 0.0,
+"spelling": null
+},
+"maintenant à toi de jouer|.": {
+"h": "f2759ba9b3a0df27",
+"say": "Maintenant, à toi de jouer !",
+"per": 0.0,
+"spelling": null
+},
 "maintenant fais-le voler vers le haut|.": {
 "h": "19adb010e57ef061",
 "say": "Maintenant, fais-leu voler vers le haut.",
+"per": 0.0,
+"spelling": null
+},
+"on appuie sur ses touches blanches et noires|.": {
+"h": "53b10466dde91a47",
+"say": "On appuie sur ses touches blanches et noires.",
+"per": 0.0,
+"spelling": null
+},
+"on appuie sur ses touches et l'air souffle dans ses grands tuyaux|.": {
+"h": "bfa5ba1ef893a67b",
+"say": "On appuie sur ses touches, et l'air souffle dans ses grands tuyaux.",
+"per": 0.0,
+"spelling": null
+},
+"on en joue assis tellement il est grand|.": {
+"h": "8a1c19fd2fc88d1d",
+"say": "On en joue assis, tellement il est grand.",
+"per": 0.0,
+"spelling": null
+},
+"on en joue debout ou sur un grand tabouret|.": {
+"h": "0835f499cfb5a820",
+"say": "On en joue debout, ou sur un grand tabouret.",
+"per": 0.0,
+"spelling": null
+},
+"on frotte ses quatre cordes avec un archet|.": {
+"h": "e7fcfde6423c7b3a",
+"say": "On frotte ses quatre cordes avec un archet.",
+"per": 0.0,
+"spelling": null
+},
+"on frotte ses rainures avec un petit bâton|.": {
+"h": "edf0a389e940f6f9",
+"say": "On frotte ses rainures avec un petit bâton.",
+"per": 0.0,
+"spelling": null
+},
+"on gratte ses six cordes avec les doigts|.": {
+"h": "0e8362087a573168",
+"say": "On gratte ses si cordes avec les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"on la tient sur le côté et on souffle au bord d'un trou|.": {
+"h": "fea984b86c01b6bf",
+"say": "On la tient sur le côté, et on souffle au bord d'un trou.",
+"per": 0.0,
+"spelling": null
+},
+"on le tape ou on le secoue et ses petites cymbales tintent|.": {
+"h": "78f19dd727d18f4e",
+"say": "On le tape ou on le secoue, et ses petites cymbales tintent.",
+"per": 0.0,
+"spelling": null
+},
+"on le tape ou on le secoue|.": {
+"h": "a576cf62a9cacba7",
+"say": "On le tape, ou on le secoue.",
+"per": 0.0,
+"spelling": null
+},
+"on les secoue de petits grains sautent dedans|.": {
+"h": "732f13062d4e5835",
+"say": "On les secoue : de petits grains sautent dedans.",
+"per": 0.0,
+"spelling": null
+},
+"on les secoue et ils tintent|.": {
+"h": "549fc0a859bc76e3",
+"say": "On les secoue, et ils tintent.",
+"per": 0.0,
+"spelling": null
+},
+"on ouvre et on ferme son soufflet et on appuie sur ses touches|.": {
+"h": "7e6c3bc2b6649316",
+"say": "On ouvre et on ferme son soufflet, et on appuie sur ses touches.",
+"per": 0.0,
+"spelling": null
+},
+"on pince ses cordes ou on les frotte|.": {
+"h": "dc8e20d3c1fe1b90",
+"say": "On pince ses cordes, ou on les frotte.",
+"per": 0.0,
+"spelling": null
+},
+"on pince ses longues cordes avec les doigts|.": {
+"h": "05aeae421c4b563a",
+"say": "On pince ses longues cordes avec les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"on pince ses petites lames de métal avec les pouces|.": {
+"h": "dfc60dac20c2a299",
+"say": "On pince ses petites lames de métal avec les pouces.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle dans son bec et on bouche ses trous avec les doigts|.": {
+"h": "fbf7cbe26aedfdd3",
+"say": "On souffle dans son bec, et on bouche ses trous avec les doigts.",
+"per": 0.032,
+"spelling": null
+},
+"on souffle dans un grand sac et l'air ressort par ses tuyaux|.": {
+"h": "157f8003ac74d8d5",
+"say": "On souffle dans un grand sac, et l'air ressort par ses tuyaux.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle dedans et on appuie sur ses trois pistons|.": {
+"h": "8d1d59c9e9355677",
+"say": "On souffle dedans, et on appuie sur ses trois pistons.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle entre deux petites lames de roseau|.": {
+"h": "4c13b27b0f1f2828",
+"say": "On souffle entre deux petites lames de roseau.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle et on aspire dans ses petits trous|.": {
+"h": "d11c15b4afd8abbe",
+"say": "On souffle et on aspire dans ses petits trous.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle et on fait glisser un long tube la coulisse|.": {
+"h": "33d6e9f1d3aba76b",
+"say": "On souffle, et on fait glisser un long tube : la coulisse.",
+"per": 0.0,
+"spelling": null
+},
+"on tape dessus avec une petite baguette de métal|.": {
+"h": "7045f9158ae29610",
+"say": "On tape dessu avec une petite baguette de métal.",
+"per": 0.032,
+"spelling": null
+},
+"on tape sur sa peau avec deux baguettes|.": {
+"h": "d308c6e614f78695",
+"say": "On tape sur sa peau avec deux baguettes.",
+"per": 0.0,
+"spelling": null
+},
+"on tape sur ses lames avec des baguettes|.": {
+"h": "32b86678135a3d3d",
+"say": "On tape sur ses lames avec des baguettes.",
+"per": 0.0,
+"spelling": null
+},
+"on tire sur la corde et la cloche sonne|.": {
+"h": "f90a1022b834f95f",
+"say": "On tire sur la corde, et la cloche sonne.",
+"per": 0.0,
+"spelling": null
+},
+"on tire sur une corde pour les faire sonner|.": {
+"h": "4099e8e9127d0adf",
+"say": "On tire sur une corde, pour les faire sonner.",
+"per": 0.0,
+"spelling": null
+},
+"où est l'accordéon|?": {
+"h": "9be79380f6a91f04",
+"say": "Où est l'accordéon ?",
+"per": 0.0,
+"spelling": null
+},
+"où est l'harmonica|?": {
+"h": "849a8055a1ed3ba3",
+"say": "Où est l'harmonica ?",
+"per": 0.0,
+"spelling": null
+},
+"où est l'ocarina|?": {
+"h": "1f666b0cc4c5e45a",
+"say": "Où est l'ocarina ?",
+"per": 0.0,
+"spelling": null
+},
+"où est l'orgue|?": {
+"h": "5542db49a4fe0e61",
+"say": "Où est l'orgue ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la batterie|?": {
+"h": "b684c6c4f446c9ab",
+"say": "Où est la batterie ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la clarinette|?": {
+"h": "6a581eee96271d42",
+"say": "Où est la clarinette ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la contrebasse|?": {
+"h": "e055f34b05bc8e4b",
+"say": "Où est la contrebasse ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la cornemuse|?": {
+"h": "b0f383cc1dc3a2bb",
+"say": "Où est la cornemuse ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la derbouka|?": {
+"h": "0563e8ea7c4f8757",
+"say": "Où est la derbouka ?",
+"per": 0.091,
+"spelling": null
+},
+"où est la flûte à bec|?": {
+"h": "c1d28fd5c9dc8c78",
+"say": "Où est la flûte à bec ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la flûte de pan|?": {
+"h": "2eb515049d21beb5",
+"say": "Où est la flûte de Pan ?",
+"per": 0.083,
+"spelling": null
+},
+"où est la flûte traversière|?": {
+"h": "cab61c927a54f2f3",
+"say": "Où est la flûte traversière ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la guitare électrique|?": {
+"h": "4f11535fa5a8d034",
+"say": "Où est la guitare électrique ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la guitare|?": {
+"h": "bce079406ae5d16c",
+"say": "Où est la guitare ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la harpe|?": {
+"h": "aec5223bb5fe698a",
+"say": "Où est la harpe ?",
+"per": 0.0,
+"spelling": null
+},
+"où est la sanza|?": {
+"h": "97a6425a06886ea7",
+"say": "Où est la sanza ?",
+"per": 0.125,
+"spelling": null
+},
+"où est la trompette|?": {
+"h": "9fe842d54cb57949",
+"say": "Où est la trompette ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le balafon|?": {
+"h": "7ed8c259ea7e50b5",
+"say": "Où est le balafon ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le banjo|?": {
+"h": "050aaed4f2098cb2",
+"say": "Où est le bandjo ?",
+"per": 0.111,
+"spelling": null
+},
+"où est le basson|?": {
+"h": "6f7131cba4c71425",
+"say": "Où est le basson ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le carillon|?": {
+"h": "dfc405368bba379d",
+"say": "Où est le carillon ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le clavecin|?": {
+"h": "cfbd4d3f590abcb1",
+"say": "Où est le clavecin ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le cor|?": {
+"h": "1102b9093e026c1c",
+"say": "Où est le cor ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le didgeridoo|?": {
+"h": "349cec467f48ab99",
+"say": "Où est le didjéridou ?",
+"per": 0.077,
+"spelling": null
+},
+"où est le gong|?": {
+"h": "7ad7f95b83377643",
+"say": "Où est le gongue ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le güiro|?": {
+"h": "f1230c4f50cf0bb0",
+"say": "Où est le gwiro ?",
+"per": 0.111,
+"spelling": null
+},
+"où est le hautbois|?": {
+"h": "1c36ac40a1ff1338",
+"say": "Où est le hautbois ?",
+"per": 0.111,
+"spelling": null
+},
+"où est le piano|?": {
+"h": "88bae4237a95146e",
+"say": "Où est le piano ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le saxophone|?": {
+"h": "3eaaddad2349b133",
+"say": "Où est le saxophone ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le sitar|?": {
+"h": "1cc9675382a21168",
+"say": "Où est le sitar ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le steel drum|?": {
+"h": "deadb5e6910a0475",
+"say": "Où est le steel drum ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le tambour|?": {
+"h": "fa3ed7cdf66d378a",
+"say": "Où est le tambour ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le tambourin|?": {
+"h": "c880a73ab6621aca",
+"say": "Où est le tambourin ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le triangle|?": {
+"h": "1c7545ac051bc29d",
+"say": "Où est le triangle ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le trombone|?": {
+"h": "ca9950d931373ddb",
+"say": "Où est le trombone ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le tuba|?": {
+"h": "61082a1a26feabea",
+"say": "Où est le tuba ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le violon|?": {
+"h": "11e45ac078c90064",
+"say": "Où est le violon ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le violoncelle|?": {
+"h": "3ccc0bb288f3422e",
+"say": "Où est le violoncelle ?",
+"per": 0.0,
+"spelling": null
+},
+"où est le xylophone|?": {
+"h": "f91846b3f9b44b9d",
+"say": "Où est le xylophone ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les cloches|?": {
+"h": "e61a1cff3ccee223",
+"say": "Où sont les cloches ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les congas|?": {
+"h": "dcbbaeb07dbccda6",
+"say": "Où sont les conga ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les cymbales|?": {
+"h": "6678f6ffec451439",
+"say": "Où sont les cymbales ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les grelots|?": {
+"h": "dca7404750752b77",
+"say": "Où sont les grelots ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les maracas|?": {
+"h": "2389c767b19bced7",
+"say": "Où sont les maracas ?",
+"per": 0.0,
+"spelling": null
+},
+"où sont les timbales|?": {
+"h": "e6b7586a7a2a1a09",
+"say": "Où sont les timbales ?",
 "per": 0.0,
 "spelling": null
 },
@@ -1943,6 +2969,12 @@
 "per": 0.0,
 "spelling": null
 },
+"quand ton concert est fini touche la coche verte|.": {
+"h": "1ab29a45489e9f82",
+"say": "Quand ton concert est fini, touche la coche verte.",
+"per": 0.0,
+"spelling": null
+},
 "quand ton dessin te plaît touche la coche verte|.": {
 "h": "a507b3ec6a46fe48",
 "say": "Quand ton dessin te plaît, touche la coche verte.",
@@ -1952,6 +2984,42 @@
 "que vas-tu trouver|?": {
 "h": "00d441075c8f1763",
 "say": "Que vas-tu trouver ?",
+"per": 0.0,
+"spelling": null
+},
+"quel instrument a des cordes qu'on frotte|?": {
+"h": "f7e020b3b1fa7c6b",
+"say": "Quel instrument a des cordes qu'on frotte ?",
+"per": 0.0,
+"spelling": null
+},
+"quel instrument a des cordes qu'on gratte|?": {
+"h": "704e28e167c571f8",
+"say": "Quel instrument a des cordes qu'on gratte ?",
+"per": 0.0,
+"spelling": null
+},
+"quel instrument a des cordes qu'on pince|?": {
+"h": "49b8257dc89b9963",
+"say": "Quel instrument a des cordes qu'on pince ?",
+"per": 0.045,
+"spelling": null
+},
+"quel instrument a des touches|?": {
+"h": "1e07fc633f4c0231",
+"say": "Quel instrument a des touches ?",
+"per": 0.0,
+"spelling": null
+},
+"quel instrument est-ce qu'on secoue|?": {
+"h": "7080e580f54d50dc",
+"say": "Quel instrument est-ce qu'on secoue ?",
+"per": 0.0,
+"spelling": null
+},
+"quel instrument joue|?": {
+"h": "6aa4aeea5e33feb2",
+"say": "Quel instrument joue ?",
 "per": 0.0,
 "spelling": null
 },
@@ -1976,6 +3044,18 @@
 "regarde bien l'image en haut|.": {
 "h": "08d925d6c548c409",
 "say": "Regarde bien l'image en haut.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien l'instrument et essaie encore|.": {
+"h": "8fb598c4a5e9d6e4",
+"say": "Regarde bien l'instrument, et essaie encore.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien l'instrument y a-t-il des cordes des touches un endroit où souffler|?": {
+"h": "7d31bf77021d9491",
+"say": "Regarde bien l'instrument, y a-t-il des cordes, des touches, un endroit où souffler ?",
 "per": 0.0,
 "spelling": null
 },
@@ -2006,6 +3086,12 @@
 "regarde ceux qui restent|.": {
 "h": "1b14a91a17b84552",
 "say": "Regarde ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"regarde comment on joue de chacun|.": {
+"h": "143a692cc4858ca7",
+"say": "Regarde comment on joue de chacun.",
 "per": 0.0,
 "spelling": null
 },
@@ -2561,6 +3647,18 @@
 "per": 0.0,
 "spelling": null
 },
+"ses lames sont en métal il sonne comme de petites cloches|.": {
+"h": "6690d2ca9ef8043e",
+"say": "Ses lames sont en métal : il sonne comme de petites cloches.",
+"per": 0.0,
+"spelling": null
+},
+"son ventre rond est tendu d'une peau comme un tambour|.": {
+"h": "130d1c56595d90d0",
+"say": "Son ventre rond est tendu d'une peau, comme un tambour.",
+"per": 0.0,
+"spelling": null
+},
 "suis le crayon de kiki avec ton doigt|.": {
 "h": "8fb933416e545a4c",
 "say": "Suis le crayon de Kiki avec ton doigt.",
@@ -2582,6 +3680,12 @@
 "super|.": {
 "h": "96d9d38da9a59aa9",
 "say": "Super !",
+"per": 0.0,
+"spelling": null
+},
+"sur quel instrument est-ce qu'on tape|?": {
+"h": "a0c2be283d8616ef",
+"say": "Sur quel instrument est-ce qu'on tape ?",
 "per": 0.0,
 "spelling": null
 },
@@ -2681,6 +3785,48 @@
 "per": 0.0,
 "spelling": null
 },
+"touche celui qui n'en est pas|.": {
+"h": "b3b80846cafd6868",
+"say": "Touche celui qui n'en est pas.",
+"per": 0.0,
+"spelling": null
+},
+"touche chaque instrument pour l'écouter|.": {
+"h": "7a4328dc43f7fbc7",
+"say": "Touche chaque instrument, pour l'écouter.",
+"per": 0.0,
+"spelling": null
+},
+"touche un instrument il joue|.": {
+"h": "f5a733355b83076c",
+"say": "Touche un instrument, il joue.",
+"per": 0.0,
+"spelling": null
+},
+"touche un instrument pour le faire jouer avec les autres|.": {
+"h": "907c7ea7fdbc9f9e",
+"say": "Touche un instrument, pour le faire jouer avec les autres.",
+"per": 0.0,
+"spelling": null
+},
+"touche un instrument que tu n'as pas encore écouté|.": {
+"h": "3873ab6af7ea8a87",
+"say": "Touche un instrument que tu n'as pas encore écouté.",
+"per": 0.0,
+"spelling": null
+},
+"touche-le encore il se tait|.": {
+"h": "440339baca735fd1",
+"say": "Touche-leu encore : il se tait.",
+"per": 0.0,
+"spelling": null
+},
+"touche-le pour l'écouter|.": {
+"h": "189c8d0f688655ea",
+"say": "Touche-leu, pour l'écouter.",
+"per": 0.0,
+"spelling": null
+},
 "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.": {
 "h": "29d5f4abe720dc69",
 "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -2690,6 +3836,12 @@
 "très bien|.": {
 "h": "39d19b237fb345d8",
 "say": "Très bien !",
+"per": 0.0,
+"spelling": null
+},
+"trois de ces instruments sont de la même famille|.": {
+"h": "4d7abd3e8733aa77",
+"say": "Trois de ces instruments sont de la même famille.",
 "per": 0.0,
 "spelling": null
 },
@@ -2807,6 +3959,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tu les as tous écoutés|.": {
+"h": "c0d9388bec0f1366",
+"say": "Tu les as tous écoutés.",
+"per": 0.0,
+"spelling": null
+},
 "tu peux en commencer un autre|.": {
 "h": "98cacc0cf23acbe0",
 "say": "Tu peux en commencer un autre.",
@@ -2819,15 +3977,51 @@
 "per": 0.0,
 "spelling": null
 },
+"un bidon de métal devenu tambour il vient de l'île de trinité|.": {
+"h": "641bba2864a4e814",
+"say": "Un bidon de métal devenu tambour : il vient de l'ile de Trinité.",
+"per": 0.0,
+"spelling": null
+},
+"un grand disque de métal qui sonne longtemps|.": {
+"h": "50fb4eff07e4e5ee",
+"say": "Un grand disque de métal, qui sonne longtemps.",
+"per": 0.0,
+"spelling": null
+},
 "un grand ovale pour le corps|.": {
 "h": "dbf49e418d62f0a0",
 "say": "Un grand ovale pour le corps.",
 "per": 0.0,
 "spelling": null
 },
+"un gros ours fait un son grave|.": {
+"h": "a8a440b132225c36",
+"say": "Un gros ourse fait un son grave.",
+"per": 0.0,
+"spelling": null
+},
 "un gros ovale pour le corps|.": {
 "h": "7481b6b0acf8cc89",
 "say": "Un gros ovale pour le corps.",
+"per": 0.0,
+"spelling": null
+},
+"un long tube de bois qui vient d'australie|.": {
+"h": "40a0e95b000c85d7",
+"say": "Un long tube de bois qui vient d'Australie.",
+"per": 0.0,
+"spelling": null
+},
+"un long tube de métal enroulé comme un escargot|.": {
+"h": "54bc0a1a2e0b6415",
+"say": "Un long tube de métal, enroulé comme un escargot.",
+"per": 0.0,
+"spelling": null
+},
+"un long tube noir avec beaucoup de petites clés|.": {
+"h": "f9a65394ce04825b",
+"say": "Un long tube noir, avec beaucoup de petites clés.",
 "per": 0.0,
 "spelling": null
 },
@@ -2864,6 +4058,12 @@
 "un petit nez et la bouche|.": {
 "h": "9359e15b45d7fdbd",
 "say": "Un petit né, et la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"un petit oiseau fait un son aigu|.": {
+"h": "e5f0618070dc53ca",
+"say": "Un petit oiseau fait un son aigu.",
 "per": 0.0,
 "spelling": null
 },
@@ -2927,6 +4127,36 @@
 "per": 0.0,
 "spelling": null
 },
+"un son court s'arrête tout de suite|.": {
+"h": "540c701db092a007",
+"say": "Un son court s'arrête tout de suite.",
+"per": 0.0,
+"spelling": null
+},
+"un son long c'est comme un long serpent|.": {
+"h": "d7f407a7ad7c4e4a",
+"say": "Un son long, c'est comme un long serpent.",
+"per": 0.0,
+"spelling": null
+},
+"un tambour en forme de verre qu'on tape avec les doigts|.": {
+"h": "4ca5af24a5589e6d",
+"say": "Un tambour en forme de verre, qu'on tape avec les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"un très gros instrument de métal au son très grave|.": {
+"h": "541da239137734cc",
+"say": "Un très gros instrument de métal, au son très grave.",
+"per": 0.0,
+"spelling": null
+},
+"un très long tube de bois plié en deux|.": {
+"h": "226060db16d26b33",
+"say": "Un très long tube de bois, plié en deux.",
+"per": 0.0,
+"spelling": null
+},
 "un triangle pour la queue|.": {
 "h": "aaba5961d21e9f0d",
 "say": "Un triangle pour la queue.",
@@ -2936,6 +4166,18 @@
 "un triangle pour le toit|.": {
 "h": "f6a212a7c5d6fe7e",
 "say": "Un triangle pour le toit.",
+"per": 0.0,
+"spelling": null
+},
+"un tuyau pour chaque note le plus long est le plus grave|.": {
+"h": "999dab9339d95376",
+"say": "Un tuyau pour chaque note : le plus long est le plus grave.",
+"per": 0.0,
+"spelling": null
+},
+"un xylophone d'afrique avec des calebasses sous ses lames|.": {
+"h": "310c43f6ddab3987",
+"say": "Un xylophone d'Afrique, avec des calebasses sous ses lames.",
 "per": 0.0,
 "spelling": null
 },
@@ -3035,6 +4277,12 @@
 "per": 0.0,
 "spelling": null
 },
+"une petite flûte en forme d'œuf souvent en terre cuite|.": {
+"h": "65c560b7d3ff2b88",
+"say": "Une petite flûte en forme d'œuffe, souvent en terre cuite.",
+"per": 0.0,
+"spelling": null
+},
 "une petite voile de l'autre côté|.": {
 "h": "0762c9211a29d644",
 "say": "Une petite voile de l'autre côté.",
@@ -3065,9 +4313,21 @@
 "per": 0.0,
 "spelling": null
 },
+"voici de nouveaux instruments|.": {
+"h": "ac5959e1b63c2102",
+"say": "Voici de nouveaux instruments !",
+"per": 0.0,
+"spelling": null
+},
 "voici des points pour t'aider|.": {
 "h": "bf890dc71197104d",
 "say": "Voici des points pour t'aider.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'accordéon|.": {
+"h": "aca1390712aa3b6a",
+"say": "Voici l'accordéon.",
 "per": 0.0,
 "spelling": null
 },
@@ -3089,15 +4349,99 @@
 "per": 0.0,
 "spelling": null
 },
+"voici l'harmonica|.": {
+"h": "e93a7b4a68b2b6d5",
+"say": "Voici l'harmonica.",
+"per": 0.0,
+"spelling": null
+},
 "voici l'île|.": {
 "h": "76d61912d44a615e",
 "say": "Voici l'ile.",
 "per": 0.0,
 "spelling": null
 },
+"voici l'ocarina|.": {
+"h": "8bdf9c4d281612de",
+"say": "Voici l'ocarina.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'orgue|.": {
+"h": "b48c8f77e2b3fcd4",
+"say": "Voici l'orgue.",
+"per": 0.0,
+"spelling": null
+},
+"voici la batterie|.": {
+"h": "1c6d4686aeb0cef6",
+"say": "Voici la batterie.",
+"per": 0.0,
+"spelling": null
+},
 "voici la cabane|.": {
 "h": "5e887d8a031f08a5",
 "say": "Voici la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"voici la clarinette|.": {
+"h": "fc405fad1abe9f6c",
+"say": "Voici la clarinette.",
+"per": 0.0,
+"spelling": null
+},
+"voici la contrebasse|.": {
+"h": "d35a86aa2d8af89c",
+"say": "Voici la contrebasse.",
+"per": 0.0,
+"spelling": null
+},
+"voici la cornemuse|.": {
+"h": "0a74f422f9ba4152",
+"say": "Voici la cornemuse.",
+"per": 0.0,
+"spelling": null
+},
+"voici la derbouka|.": {
+"h": "4631508dc00b3710",
+"say": "Voici la derbouka.",
+"per": 0.071,
+"spelling": null
+},
+"voici la flûte à bec|.": {
+"h": "f0c7835005d570d4",
+"say": "Voici la flûte à bec.",
+"per": 0.0,
+"spelling": null
+},
+"voici la flûte de pan|.": {
+"h": "a49565537c37f92d",
+"say": "Voici la flûte de Pan.",
+"per": 0.067,
+"spelling": null
+},
+"voici la flûte traversière|.": {
+"h": "b24aebfe2d7d38c4",
+"say": "Voici la flûte traversière.",
+"per": 0.0,
+"spelling": null
+},
+"voici la guitare électrique|.": {
+"h": "9b17cdb0cb2a55a8",
+"say": "Voici la guitare électrique.",
+"per": 0.0,
+"spelling": null
+},
+"voici la guitare|.": {
+"h": "d7f2cdd9d4879257",
+"say": "Voici la guitare.",
+"per": 0.0,
+"spelling": null
+},
+"voici la harpe|.": {
+"h": "8faaff4dce9a8fd1",
+"say": "Voici la harpe.",
 "per": 0.0,
 "spelling": null
 },
@@ -3389,6 +4733,12 @@
 "per": 0.0,
 "spelling": null
 },
+"voici la sanza|.": {
+"h": "b0c01fdb6fba30b8",
+"say": "Voici la sanza.",
+"per": 0.0,
+"spelling": null
+},
 "voici la tortue|.": {
 "h": "4b6be39c239ccfce",
 "say": "Voici la tortue.",
@@ -3398,6 +4748,30 @@
 "voici la tour|.": {
 "h": "a8ba7b1255125d7c",
 "say": "Voici la tour.",
+"per": 0.0,
+"spelling": null
+},
+"voici la trompette|.": {
+"h": "6f3404bc400fdef2",
+"say": "Voici la trompette.",
+"per": 0.0,
+"spelling": null
+},
+"voici le balafon|.": {
+"h": "27c649bfa29c4f66",
+"say": "Voici le balafon.",
+"per": 0.0,
+"spelling": null
+},
+"voici le banjo|.": {
+"h": "1f4e5ec29e94a327",
+"say": "Voici le bandjo.",
+"per": 0.083,
+"spelling": null
+},
+"voici le basson|.": {
+"h": "fc6000f5b16a0b2c",
+"say": "Voici le basson.",
 "per": 0.0,
 "spelling": null
 },
@@ -3416,6 +4790,12 @@
 "voici le canard|.": {
 "h": "e5f9fbda19034355",
 "say": "Voici le canard.",
+"per": 0.0,
+"spelling": null
+},
+"voici le carillon|.": {
+"h": "78ac3ecb40144a1e",
+"say": "Voici le carillon.",
 "per": 0.0,
 "spelling": null
 },
@@ -3443,15 +4823,51 @@
 "per": 0.0,
 "spelling": null
 },
+"voici le clavecin|.": {
+"h": "64a0fcab59c43a4c",
+"say": "Voici le clavecin.",
+"per": 0.0,
+"spelling": null
+},
+"voici le cor|.": {
+"h": "e52d5a7f0e932289",
+"say": "Voici le cor.",
+"per": 0.0,
+"spelling": null
+},
 "voici le cygne|.": {
 "h": "e1c8ff91642711d1",
 "say": "Voici le signe.",
 "per": 0.0,
 "spelling": null
 },
+"voici le didgeridoo|.": {
+"h": "2e5e8e6256c43b54",
+"say": "Voici le didjéridou.",
+"per": 0.125,
+"spelling": null
+},
 "voici le flamant rose|.": {
 "h": "9a6d4d72de3ac6e1",
 "say": "Voici le flamant rose.",
+"per": 0.0,
+"spelling": null
+},
+"voici le gong|.": {
+"h": "2b1ac09b57fbd8df",
+"say": "Voici le gongue.",
+"per": 0.0,
+"spelling": null
+},
+"voici le güiro|.": {
+"h": "4695ced8e4e814a7",
+"say": "Voici le gwiro.",
+"per": 0.083,
+"spelling": null
+},
+"voici le hautbois|.": {
+"h": "091e7f98ecb5b469",
+"say": "Voici le hautbois.",
 "per": 0.0,
 "spelling": null
 },
@@ -3467,15 +4883,129 @@
 "per": 0.0,
 "spelling": null
 },
+"voici le piano|.": {
+"h": "e327e1e6c593e136",
+"say": "Voici le piano.",
+"per": 0.0,
+"spelling": null
+},
 "voici le sapin|.": {
 "h": "6b993136b8ab83a9",
 "say": "Voici le sapin.",
 "per": 0.0,
 "spelling": null
 },
+"voici le saxophone|.": {
+"h": "df931c43644bf1e1",
+"say": "Voici le saxophone.",
+"per": 0.0,
+"spelling": null
+},
+"voici le sitar|.": {
+"h": "4425b11d91dff9f9",
+"say": "Voici le sitar.",
+"per": 0.0,
+"spelling": null
+},
+"voici le steel drum|.": {
+"h": "1ed3d2dfeaf2179b",
+"say": "Voici le steel drum.",
+"per": 0.0,
+"spelling": null
+},
+"voici le tambour|.": {
+"h": "9642cc1c95995141",
+"say": "Voici le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"voici le tambourin|.": {
+"h": "0c37f94cb526caeb",
+"say": "Voici le tambourin.",
+"per": 0.0,
+"spelling": null
+},
+"voici le triangle|.": {
+"h": "c1156426015da878",
+"say": "Voici le triangle.",
+"per": 0.0,
+"spelling": null
+},
+"voici le trombone|.": {
+"h": "cd400dfd1afd5848",
+"say": "Voici le trombone.",
+"per": 0.0,
+"spelling": null
+},
+"voici le tuba|.": {
+"h": "2c4f0883470984b3",
+"say": "Voici le tuba.",
+"per": 0.0,
+"spelling": null
+},
+"voici le violon|.": {
+"h": "b4f9c2699163d3dd",
+"say": "Voici le violon.",
+"per": 0.0,
+"spelling": null
+},
+"voici le violoncelle|.": {
+"h": "f521488e626e0955",
+"say": "Voici le violoncelle.",
+"per": 0.0,
+"spelling": null
+},
 "voici le voilier|.": {
 "h": "2dd6eed05637751c",
 "say": "Voici le voilier.",
+"per": 0.0,
+"spelling": null
+},
+"voici le xylophone|.": {
+"h": "32d74f3b7e57998a",
+"say": "Voici le xylophone.",
+"per": 0.0,
+"spelling": null
+},
+"voici les cloches|.": {
+"h": "906dad94a7cbbe41",
+"say": "Voici les cloches.",
+"per": 0.0,
+"spelling": null
+},
+"voici les congas|.": {
+"h": "4de47a4e426b8bc8",
+"say": "Voici les conga.",
+"per": 0.0,
+"spelling": null
+},
+"voici les cymbales|.": {
+"h": "719a192ba06cd4b0",
+"say": "Voici les cymbales.",
+"per": 0.0,
+"spelling": null
+},
+"voici les grelots|.": {
+"h": "b7d5456ea2bd03a4",
+"say": "Voici les grelots.",
+"per": 0.0,
+"spelling": null
+},
+"voici les maracas|.": {
+"h": "c3f89526d1953d6d",
+"say": "Voici les maracas.",
+"per": 0.0,
+"spelling": null
+},
+"voici les timbales|.": {
+"h": "c2e0dc88e1c8a908",
+"say": "Voici les timbales.",
+"per": 0.0,
+"spelling": null
+},
+"voici ton orchestre|.": {
+"h": "9a718452923c5c7a",
+"say": "Voici ton orchestre !",
 "per": 0.0,
 "spelling": null
 },
@@ -3515,6 +5045,12 @@
 "per": 0.0,
 "spelling": null
 },
+"voici un nouvel instrument|.": {
+"h": "254c665f3897fa66",
+"say": "Voici un nouvel instrument !",
+"per": 0.0,
+"spelling": null
+},
 "voici un oiseau|.": {
 "h": "01d02e8ed7572033",
 "say": "Voici un oiseau !",
@@ -3545,6 +5081,42 @@
 "per": 0.0,
 "spelling": null
 },
+"voici un son aigu|.": {
+"h": "b7eff47e834ef783",
+"say": "Voici un son aigu.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son court|.": {
+"h": "148bc5de3f035b0d",
+"say": "Voici un son court.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son doux|.": {
+"h": "7df93b04de745f72",
+"say": "Voici un son doux.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son fort|.": {
+"h": "0f903b9cfdcd485a",
+"say": "Voici un son fort.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son grave|.": {
+"h": "81acc0e2e01d7eb8",
+"say": "Voici un son grave.",
+"per": 0.0,
+"spelling": null
+},
+"voici un son long|.": {
+"h": "2bf54eaf830cd4fb",
+"say": "Voici un son long.",
+"per": 0.0,
+"spelling": null
+},
 "voici une fleur|.": {
 "h": "5ec36e3ab37e8147",
 "say": "Voici une fleur !",
@@ -3560,6 +5132,12 @@
 "voici une voiture|.": {
 "h": "c44cd8a022d95559",
 "say": "Voici une voiture !",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'accordéon|.": {
+"h": "20bc99537a294dd9",
+"say": "Voilà l'accordéon.",
 "per": 0.0,
 "spelling": null
 },
@@ -3581,9 +5159,33 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà l'harmonica|.": {
+"h": "87e72c03e21c3fda",
+"say": "Voilà l'harmonica.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'ocarina|.": {
+"h": "ec8c7b36badf8de9",
+"say": "Voilà l'ocarina.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'orgue|.": {
+"h": "028e046460223a54",
+"say": "Voilà l'orgue.",
+"per": 0.0,
+"spelling": null
+},
 "voilà l'ours en entier|.": {
 "h": "0a194be419363dc1",
 "say": "Voilà l'ourse en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la batterie|.": {
+"h": "a98eda1e9a488ca8",
+"say": "Voilà la batterie.",
 "per": 0.0,
 "spelling": null
 },
@@ -3605,9 +5207,27 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà la clarinette|.": {
+"h": "6bfe13e9a8a76a72",
+"say": "Voilà la clarinette.",
+"per": 0.0,
+"spelling": null
+},
 "voilà la coccinelle en entier|.": {
 "h": "56711b28ac97ea46",
 "say": "Voilà la coccinelle en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la contrebasse|.": {
+"h": "9527b0679303996e",
+"say": "Voilà la contrebasse.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la cornemuse|.": {
+"h": "892ad4445b4b40af",
+"say": "Voilà la cornemuse.",
 "per": 0.0,
 "spelling": null
 },
@@ -3615,6 +5235,12 @@
 "h": "58299e8585dbe0fb",
 "say": "Voilà la couronne en entier.",
 "per": 0.0,
+"spelling": null
+},
+"voilà la derbouka|.": {
+"h": "318894e35b8f48ac",
+"say": "Voilà la derbouka.",
+"per": 0.071,
 "spelling": null
 },
 "voilà la feuille en entier|.": {
@@ -3626,6 +5252,24 @@
 "voilà la fleur en entier|.": {
 "h": "d4ccdef88c3e9dae",
 "say": "Voilà la fleur en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la flûte à bec|.": {
+"h": "a8d21372cd68cd01",
+"say": "Voilà la flûte à bec.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la flûte de pan|.": {
+"h": "7a6ab187882b4ee7",
+"say": "Voilà la flûte de Pan.",
+"per": 0.067,
+"spelling": null
+},
+"voilà la flûte traversière|.": {
+"h": "8835b6c001efb26c",
+"say": "Voilà la flûte traversière.",
 "per": 0.0,
 "spelling": null
 },
@@ -3641,9 +5285,39 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà la guitare électrique|.": {
+"h": "020d640cba463ffb",
+"say": "Voilà la guitare électrique.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la guitare|.": {
+"h": "67679cdcef22064e",
+"say": "Voilà la guitare.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la harpe|.": {
+"h": "c496a2ad5fb50afd",
+"say": "Voilà la harpe.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la sanza|.": {
+"h": "7011b9cc45e04758",
+"say": "Voilà la sanza.",
+"per": 0.0,
+"spelling": null
+},
 "voilà la tomate en entier|.": {
 "h": "682dcdc94fd3a4b8",
 "say": "Voilà la tomate en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la trompette|.": {
+"h": "fe028a27681a4800",
+"say": "Voilà la trompette.",
 "per": 0.0,
 "spelling": null
 },
@@ -3653,9 +5327,33 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà le balafon|.": {
+"h": "b881a678c574653c",
+"say": "Voilà le balafon.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le banjo|.": {
+"h": "7fde14f8bfcb5621",
+"say": "Voilà le bandjo.",
+"per": 0.083,
+"spelling": null
+},
+"voilà le basson|.": {
+"h": "1cbfc884907191bd",
+"say": "Voilà le basson.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le cadeau en entier|.": {
 "h": "2fa95826295d5a2c",
 "say": "Voilà le cadeau en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le carillon|.": {
+"h": "4d42a64b0c7f82fe",
+"say": "Voilà le carillon.",
 "per": 0.0,
 "spelling": null
 },
@@ -3677,6 +5375,12 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà le clavecin|.": {
+"h": "3630ff2ffa70f28f",
+"say": "Voilà le clavecin.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le cochon en entier|.": {
 "h": "2aeb6dd02eaa125d",
 "say": "Voilà le cochon en entier.",
@@ -3689,10 +5393,22 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà le cor|.": {
+"h": "f1a06c21181a1b37",
+"say": "Voilà le cor.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le crabe en entier|.": {
 "h": "f3d004d3ebb85677",
 "say": "Voilà le crabe en entier.",
 "per": 0.0,
+"spelling": null
+},
+"voilà le didgeridoo|.": {
+"h": "f294827e6c8eff29",
+"say": "Voilà le didjéridou.",
+"per": 0.125,
 "spelling": null
 },
 "voilà le fantôme en entier|.": {
@@ -3705,6 +5421,24 @@
 "h": "4583c94836fc969f",
 "say": "Voilà le flocon de neige en entier.",
 "per": 0.0,
+"spelling": null
+},
+"voilà le gong|.": {
+"h": "60cf0bd2861c01e4",
+"say": "Voilà le gongue.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le güiro|.": {
+"h": "a5b09ec304f422a1",
+"say": "Voilà le gwiro.",
+"per": 0.083,
+"spelling": null
+},
+"voilà le hautbois|.": {
+"h": "8410869ecec7f4c0",
+"say": "Voilà le hautbois.",
+"per": 0.083,
 "spelling": null
 },
 "voilà le hibou en entier|.": {
@@ -3767,6 +5501,12 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà le piano|.": {
+"h": "a94f06c0f374101f",
+"say": "Voilà le piano.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le poussin en entier|.": {
 "h": "ef208e38d48b6ace",
 "say": "Voilà le poussin en entier.",
@@ -3803,15 +5543,45 @@
 "per": 0.0,
 "spelling": null
 },
+"voilà le saxophone|.": {
+"h": "31f9f484185932dc",
+"say": "Voilà le saxophone.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le singe en entier|.": {
 "h": "3b32cc130a83cb82",
 "say": "Voilà le singe en entier.",
 "per": 0.0,
 "spelling": null
 },
+"voilà le sitar|.": {
+"h": "2d4b5e862a0e4f56",
+"say": "Voilà le sitar.",
+"per": 0.0,
+"spelling": null
+},
 "voilà le soleil en entier|.": {
 "h": "162e27b4a64a8a81",
 "say": "Voilà le soleil en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le steel drum|.": {
+"h": "5e2a890eae157551",
+"say": "Voilà le steel drum.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le tambour|.": {
+"h": "86cf7d063a6b480e",
+"say": "Voilà le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le tambourin|.": {
+"h": "f117d0fc1c30d862",
+"say": "Voilà le tambourin.",
 "per": 0.0,
 "spelling": null
 },
@@ -3833,9 +5603,81 @@
 "per": 0.048,
 "spelling": null
 },
+"voilà le triangle|.": {
+"h": "0acf12a9b333909d",
+"say": "Voilà le triangle.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le trombone|.": {
+"h": "4a475b2f729dd18e",
+"say": "Voilà le trombone.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le tuba|.": {
+"h": "8f0371ed446a64b2",
+"say": "Voilà le tuba.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le violon|.": {
+"h": "cb20d1fe96d68ad4",
+"say": "Voilà le violon.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le violoncelle|.": {
+"h": "e7de3a9f1c0cd265",
+"say": "Voilà le violoncelle.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le xylophone|.": {
+"h": "9fd0d9523abf6d57",
+"say": "Voilà le xylophone.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les cloches|.": {
+"h": "c2b2c6841ef112db",
+"say": "Voilà les cloches.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les congas|.": {
+"h": "59dad76b1410d6cf",
+"say": "Voilà les conga.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les cymbales|.": {
+"h": "9b5b3a82718668c5",
+"say": "Voilà les cymbales.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les grelots|.": {
+"h": "06aef2707902605b",
+"say": "Voilà les grelots.",
+"per": 0.0,
+"spelling": null
+},
 "voilà les lunettes en entier|.": {
 "h": "7f7efbcfe72e4f53",
 "say": "Voilà les lunettes en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les maracas|.": {
+"h": "340ff935913534b3",
+"say": "Voilà les maracas.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les timbales|.": {
+"h": "d89d7906eb8a3e98",
+"say": "Voilà les timbales.",
 "per": 0.0,
 "spelling": null
 },
@@ -7809,12 +9651,6 @@
 "h": "0bf5694c869258e4",
 "say": "Dis l'heure tout haut.",
 "per": 0.125,
-"spelling": null
-},
-"dis son nom tout haut|.": {
-"h": "a8b983c6e6390823",
-"say": "Dis son nom tout haut.",
-"per": 0.0,
 "spelling": null
 },
 "dis-la tout haut|.": {
@@ -21767,6 +23603,12 @@
 "per": 0.0,
 "spelling": null
 },
+"aigu comme un petit oiseau|.": {
+"h": "f115fe4f9131cd08",
+"say": "Aigu, comme un petit oiseau.",
+"per": 0.0,
+"spelling": null
+},
 "allemagne|.": {
 "h": "5ad6d0ef38bb98f0",
 "say": "Allemagne",
@@ -22364,6 +24206,18 @@
 "ça c'est le cœur|.": {
 "h": "3e2e9421ca276b90",
 "say": "Ça, c'est le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le tambour|.": {
+"h": "c5f6ccfe93fbd795",
+"say": "Ça, c'est le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le triangle|.": {
+"h": "9d2ce16d0d7e1fce",
+"say": "Ça, c'est le triangle.",
 "per": 0.0,
 "spelling": null
 },
@@ -23417,6 +25271,12 @@
 "per": 0.0,
 "spelling": null
 },
+"court comme une petite fourmi|.": {
+"h": "f949534676442fb2",
+"say": "Court, comme une petite fourmi.",
+"per": 0.0,
+"spelling": null
+},
 "cra|.": {
 "h": "7497cff2598b8751",
 "say": "cra.",
@@ -23735,6 +25595,12 @@
 "per": 0.0,
 "spelling": null
 },
+"dis son nom tout haut|.": {
+"h": "a8b983c6e6390823",
+"say": "Dis son nom tout haut.",
+"per": 0.0,
+"spelling": null
+},
 "dit|.": {
 "h": "0bc3fa8c5c16cc2a",
 "say": "dit !",
@@ -23864,6 +25730,12 @@
 "douche|.": {
 "h": "4e6f003e276d8a4a",
 "say": "douche.",
+"per": 0.0,
+"spelling": null
+},
+"doux comme une souris|.": {
+"h": "7232a5487e867385",
+"say": "Doux, comme une souri.",
 "per": 0.0,
 "spelling": null
 },
@@ -24125,6 +25997,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et reconnaître les instruments|.": {
+"h": "619ec0211bd02631",
+"say": "et reconnaître les instruments.",
+"per": 0.0,
+"spelling": null
+},
 "et souffle tout doucement comme pour faire danser une bougie|.": {
 "h": "b0d74b005f8e7545",
 "say": "Et souffle tout doucement, comme pour faire danser une bougie.",
@@ -24263,6 +26141,12 @@
 "per": 0.0,
 "spelling": null
 },
+"fort comme un lion|.": {
+"h": "c6f6d86e6a390980",
+"say": "Fort, comme un lion.",
+"per": 0.0,
+"spelling": null
+},
 "four|.": {
 "h": "0eb389de92a6130f",
 "say": "four.",
@@ -24344,6 +26228,12 @@
 "goût|.": {
 "h": "c9a92454b1eb9ff0",
 "say": "goût",
+"per": 0.0,
+"spelling": null
+},
+"grave comme un gros ours|.": {
+"h": "b03894cab7079d95",
+"say": "Grave, comme un gros ourse.",
 "per": 0.0,
 "spelling": null
 },
@@ -24689,6 +26579,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'accordéon|.": {
+"h": "50eaa82970746fc5",
+"say": "L'accordéon.",
+"per": 0.0,
+"spelling": null
+},
 "l'aider à le chercher|.": {
 "h": "02d235928e26e992",
 "say": "L'aider à le chercher.",
@@ -24812,6 +26708,12 @@
 "l'étoile|.": {
 "h": "c0301e1629506a73",
 "say": "l'étoile",
+"per": 0.0,
+"spelling": null
+},
+"l'harmonica|.": {
+"h": "6f1299a554207dcc",
+"say": "L'harmonica.",
 "per": 0.0,
 "spelling": null
 },
@@ -24953,6 +26855,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'ocarina|.": {
+"h": "0138b140eeda0344",
+"say": "L'ocarina.",
+"per": 0.0,
+"spelling": null
+},
 "l'oiseau|.": {
 "h": "732947a75007a486",
 "say": "L'oiseau.",
@@ -24971,6 +26879,24 @@
 "per": 0.0,
 "spelling": null
 },
+"l'orchestre de kiki|,": {
+"h": "e5f43a328901be6a",
+"say": "L'orchestre de Kiki,",
+"per": 0.0,
+"spelling": null
+},
+"l'orchestre de kiki|.": {
+"h": "4487a35b5196bd81",
+"say": "l'orchestre de kiki.",
+"per": 0.0,
+"spelling": null
+},
+"l'orgue|.": {
+"h": "7090b752a8203d40",
+"say": "L'orgue.",
+"per": 0.0,
+"spelling": null
+},
 "l'ukraine|.": {
 "h": "58b6c508d84a8132",
 "say": "l'Ukraine",
@@ -24986,6 +26912,12 @@
 "la banane|.": {
 "h": "0a999f043eaf8df3",
 "say": "la banane",
+"per": 0.0,
+"spelling": null
+},
+"la batterie|.": {
+"h": "e07a16ecf7342c93",
+"say": "La batterie.",
 "per": 0.0,
 "spelling": null
 },
@@ -25055,6 +26987,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la clarinette|.": {
+"h": "4a10a3403248cf76",
+"say": "La clarinette.",
+"per": 0.0,
+"spelling": null
+},
 "la clé|.": {
 "h": "8b04da95f82a70ad",
 "say": "la clé",
@@ -25073,10 +27011,28 @@
 "per": 0.0,
 "spelling": null
 },
+"la contrebasse|.": {
+"h": "525f6e11c8514211",
+"say": "La contrebasse.",
+"per": 0.0,
+"spelling": null
+},
+"la cornemuse|.": {
+"h": "d38ad1d98d2d477c",
+"say": "La cornemuse.",
+"per": 0.0,
+"spelling": null
+},
 "la côte d'ivoire|.": {
 "h": "5649cfc8351bdc16",
 "say": "la Côte d'Ivoire",
 "per": 0.0,
+"spelling": null
+},
+"la derbouka|.": {
+"h": "0b9069ffef44236b",
+"say": "La derbouka.",
+"per": 0.077,
 "spelling": null
 },
 "la douche|.": {
@@ -25103,6 +27059,24 @@
 "per": 0.0,
 "spelling": null
 },
+"la flûte à bec|.": {
+"h": "205c824221971991",
+"say": "La flûte à bec.",
+"per": 0.0,
+"spelling": null
+},
+"la flûte de pan|.": {
+"h": "5ded6627847629ec",
+"say": "La flûte de Pan.",
+"per": 0.1,
+"spelling": null
+},
+"la flûte traversière|.": {
+"h": "851aae9a4afa6bbe",
+"say": "La flûte traversière.",
+"per": 0.0,
+"spelling": null
+},
 "la fourmi|.": {
 "h": "eccd0bc64a300774",
 "say": "la fourmi",
@@ -25124,6 +27098,24 @@
 "la guinée|.": {
 "h": "473734e4214036c3",
 "say": "la Guinée",
+"per": 0.0,
+"spelling": null
+},
+"la guitare électrique|.": {
+"h": "7e1818da7defbe21",
+"say": "La guitare électrique.",
+"per": 0.0,
+"spelling": null
+},
+"la guitare|.": {
+"h": "9b7caed58a371d5c",
+"say": "La guitare.",
+"per": 0.0,
+"spelling": null
+},
+"la harpe|.": {
+"h": "96eb6166fb25cf4f",
+"say": "La harpe.",
 "per": 0.0,
 "spelling": null
 },
@@ -25355,6 +27347,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la sanza|.": {
+"h": "5fa31c6e6de74d69",
+"say": "La sanza.",
+"per": 0.0,
+"spelling": null
+},
 "la somalie|.": {
 "h": "d2c6de284337d24c",
 "say": "la Somalie",
@@ -25418,6 +27416,12 @@
 "la tortue|.": {
 "h": "ffd039f00c5623ab",
 "say": "la tortue",
+"per": 0.0,
+"spelling": null
+},
+"la trompette|.": {
+"h": "b3ad7ce847fde7d7",
+"say": "La trompette.",
 "per": 0.0,
 "spelling": null
 },
@@ -25499,6 +27503,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le balafon|.": {
+"h": "993f1234fee11b77",
+"say": "Le balafon.",
+"per": 0.0,
+"spelling": null
+},
 "le ballon|,": {
 "h": "c66ec7a3556da8a3",
 "say": "Le ballon :",
@@ -25517,6 +27527,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le banjo|.": {
+"h": "a871e5b745eb5ed5",
+"say": "Le bandjo.",
+"per": 0.091,
+"spelling": null
+},
 "le bassin à bulles|.": {
 "h": "f41b080d8cd9f1ab",
 "say": "Le bassin à bulles.",
@@ -25526,6 +27542,12 @@
 "le bassin calme|.": {
 "h": "7dd91c7a16523eeb",
 "say": "Le bassin calme.",
+"per": 0.0,
+"spelling": null
+},
+"le basson|.": {
+"h": "878a2541820176ee",
+"say": "Le basson.",
 "per": 0.0,
 "spelling": null
 },
@@ -25619,6 +27641,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le carillon|.": {
+"h": "1e9adb39b8f9687e",
+"say": "Le carillon.",
+"per": 0.0,
+"spelling": null
+},
 "le cartable|.": {
 "h": "c6b4a5c822b2824c",
 "say": "le cartable",
@@ -25673,6 +27701,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le clavecin|.": {
+"h": "2482c693202b2c4f",
+"say": "Le clavecin.",
+"per": 0.0,
+"spelling": null
+},
 "le cochon|.": {
 "h": "838a8e5e01aa50cb",
 "say": "le cochon",
@@ -25694,6 +27728,12 @@
 "le colis|.": {
 "h": "57bbb5a78d65b4b4",
 "say": "le colis",
+"per": 0.0,
+"spelling": null
+},
+"le cor|.": {
+"h": "abb16353d0235f57",
+"say": "Le cor.",
 "per": 0.0,
 "spelling": null
 },
@@ -25737,6 +27777,12 @@
 "h": "b8bd25c2a8670cde",
 "say": "Le déjeuner.",
 "per": 0.0,
+"spelling": null
+},
+"le didgeridoo|.": {
+"h": "4816cb50edd4afee",
+"say": "Le didjéridou.",
+"per": 0.067,
 "spelling": null
 },
 "le dîner|.": {
@@ -25811,6 +27857,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le gong|.": {
+"h": "98a692dc08cd6c6e",
+"say": "Le gongue.",
+"per": 0.0,
+"spelling": null
+},
 "le goûter|.": {
 "h": "efba524aa9f2c2d3",
 "say": "Le goûté.",
@@ -25833,6 +27885,18 @@
 "h": "085b8ac910aaee95",
 "say": "le grand tri.",
 "per": 0.0,
+"spelling": null
+},
+"le güiro|.": {
+"h": "3b459a5386d6a2bc",
+"say": "Le gwiro.",
+"per": 0.091,
+"spelling": null
+},
+"le hautbois|.": {
+"h": "a41b2324d9810c4c",
+"say": "Le hautbois.",
+"per": 0.091,
 "spelling": null
 },
 "le japon|.": {
@@ -26183,6 +28247,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le saxophone|.": {
+"h": "7fb6d0acc1c3ed27",
+"say": "Le saxophone.",
+"per": 0.0,
+"spelling": null
+},
 "le sénégal|.": {
 "h": "76af36805e424ecf",
 "say": "le Sénégal",
@@ -26198,6 +28268,12 @@
 "le sismomètre|.": {
 "h": "be5493bb46ae3b8d",
 "say": "Le sismomètre.",
+"per": 0.0,
+"spelling": null
+},
+"le sitar|.": {
+"h": "a205ab8004091286",
+"say": "Le sitar.",
 "per": 0.0,
 "spelling": null
 },
@@ -26234,6 +28310,24 @@
 "le soleil|.": {
 "h": "32aa932e24f69e08",
 "say": "Le soleil.",
+"per": 0.0,
+"spelling": null
+},
+"le steel drum|.": {
+"h": "7e174864d9cf62da",
+"say": "Le steel drum.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour|.": {
+"h": "c596e4df8f29db61",
+"say": "Le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"le tambourin|.": {
+"h": "ff2ec86b10bf1a5d",
+"say": "Le tambourin.",
 "per": 0.0,
 "spelling": null
 },
@@ -26279,6 +28373,24 @@
 "per": 0.071,
 "spelling": null
 },
+"le triangle|.": {
+"h": "2312916131ccd53e",
+"say": "Le triangle.",
+"per": 0.0,
+"spelling": null
+},
+"le trombone|.": {
+"h": "72724784d288535c",
+"say": "Le trombone.",
+"per": 0.0,
+"spelling": null
+},
+"le tuba|.": {
+"h": "1d36c76cbb0fa193",
+"say": "Le tuba.",
+"per": 0.0,
+"spelling": null
+},
 "le vélo|.": {
 "h": "3d32dabd965d3a9a",
 "say": "le vélo",
@@ -26294,6 +28406,12 @@
 "le violon|.": {
 "h": "8ee02be01fb2525e",
 "say": "le violon",
+"per": 0.0,
+"spelling": null
+},
+"le violoncelle|.": {
+"h": "61edb73e73206249",
+"say": "Le violoncelle.",
 "per": 0.0,
 "spelling": null
 },
@@ -26357,6 +28475,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le xylophone|.": {
+"h": "7950f4049f39dd35",
+"say": "Le xylophone.",
+"per": 0.0,
+"spelling": null
+},
 "lentement comme du miel|.": {
 "h": "d667b962c36c3dbf",
 "say": "Lentement, comme du miel.",
@@ -26405,9 +28529,33 @@
 "per": 0.0,
 "spelling": null
 },
+"les cloches|.": {
+"h": "a16d07a74387ce9e",
+"say": "Les cloches.",
+"per": 0.0,
+"spelling": null
+},
+"les congas|.": {
+"h": "8c78882d5082f350",
+"say": "Les conga.",
+"per": 0.0,
+"spelling": null
+},
 "les coquillages|.": {
 "h": "fcf85b035d333b6d",
 "say": "Les coquillages.",
+"per": 0.0,
+"spelling": null
+},
+"les cordes|.": {
+"h": "c54645ca7ebeaddb",
+"say": "Les cordes.",
+"per": 0.0,
+"spelling": null
+},
+"les cymbales|.": {
+"h": "d298564767b762b7",
+"say": "Les cymbales.",
 "per": 0.0,
 "spelling": null
 },
@@ -26435,6 +28583,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les grelots|.": {
+"h": "f0156c8efa267cd0",
+"say": "Les grelots.",
+"per": 0.0,
+"spelling": null
+},
 "les grilles|.": {
 "h": "df99b3c73f0145cd",
 "say": "Les grilles.",
@@ -26445,6 +28599,12 @@
 "h": "8d1213396fad9255",
 "say": "les jours,",
 "per": 0.0,
+"spelling": null
+},
+"les maracas|.": {
+"h": "904adb108d533673",
+"say": "Les maracas.",
+"per": 0.083,
 "spelling": null
 },
 "les mois|": {
@@ -26495,6 +28655,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les percussions|.": {
+"h": "054f5cb13bb0ab17",
+"say": "Les percussions.",
+"per": 0.0,
+"spelling": null
+},
 "les plantes|.": {
 "h": "094e507933829416",
 "say": "Les plantes.",
@@ -26513,9 +28679,21 @@
 "per": 0.0,
 "spelling": null
 },
+"les timbales|.": {
+"h": "05d11ba3e27491a8",
+"say": "Les timbales.",
+"per": 0.0,
+"spelling": null
+},
 "les toilettes|.": {
 "h": "24074e96803c8b01",
 "say": "Les toilettes.",
+"per": 0.0,
+"spelling": null
+},
+"les vents|.": {
+"h": "3ea4b77c761fae83",
+"say": "Les vents.",
 "per": 0.0,
 "spelling": null
 },
@@ -26590,6 +28768,12 @@
 "say": "lo",
 "per": 0.0,
 "spelling": "lo"
+},
+"long comme un serpent|.": {
+"h": "50a87926a896949d",
+"say": "Long, comme un serpent.",
+"per": 0.0,
+"spelling": null
 },
 "long|.": {
 "h": "f4e4c036ca0d57fe",
@@ -27137,6 +29321,12 @@
 "per": 0.0,
 "spelling": null
 },
+"on appuie sur des touches|.": {
+"h": "a5f364b2fb8de2af",
+"say": "On appuie sur des touches.",
+"per": 0.0,
+"spelling": null
+},
 "on arrive à l'école|.": {
 "h": "a3958c4fbfd98850",
 "say": "On arrive à l'école.",
@@ -27179,6 +29369,18 @@
 "per": 0.0,
 "spelling": null
 },
+"on frotte des cordes avec un archet|.": {
+"h": "1ebf1fef8defb709",
+"say": "On frotte des cordes, avec un archet.",
+"per": 0.0,
+"spelling": null
+},
+"on gratte des cordes|.": {
+"h": "4944dbaed33a2fd4",
+"say": "On gratte des cordes.",
+"per": 0.0,
+"spelling": null
+},
 "on ne la boit pas|.": {
 "h": "72917d1a363b4c37",
 "say": "On ne la boit pas.",
@@ -27194,6 +29396,12 @@
 "on peut la boire|.": {
 "h": "f9a8edba73952813",
 "say": "On peut la boire !",
+"per": 0.0,
+"spelling": null
+},
+"on pince des cordes|.": {
+"h": "67bbea6a0cd93596",
+"say": "On pince des cordes.",
 "per": 0.0,
 "spelling": null
 },
@@ -27231,6 +29439,24 @@
 "h": "9445146ef2659ac6",
 "say": "On se réveille.",
 "per": 0.0,
+"spelling": null
+},
+"on secoue|.": {
+"h": "ac701326501bcd5b",
+"say": "On secoue.",
+"per": 0.0,
+"spelling": null
+},
+"on souffle dedans|.": {
+"h": "79340dccfc85d69f",
+"say": "On souffle dedans.",
+"per": 0.0,
+"spelling": null
+},
+"on tape dessus|.": {
+"h": "b713b60f712b94ec",
+"say": "On tape dessu.",
+"per": 0.125,
 "spelling": null
 },
 "on|.": {
@@ -27755,6 +29981,12 @@
 "per": 0.0,
 "spelling": null
 },
+"pour écouter|": {
+"h": "4e87e3999f3b5d11",
+"say": "pour écouter",
+"per": 0.0,
+"spelling": null
+},
 "pour fabriquer des syllabes|": {
 "h": "efc2058a9809522c",
 "say": "pour fabriquer des syllabes",
@@ -27764,6 +29996,12 @@
 "pour faire sauter la grenouille sur les nombres|.": {
 "h": "b5bd42b624109fdd",
 "say": "pour faire sauter la grenouille sur les nombres.",
+"per": 0.0,
+"spelling": null
+},
+"pour finir des images à moitié faites|.": {
+"h": "7de0a42dcbc5428d",
+"say": "pour finir des images à moitié faites.",
 "per": 0.0,
 "spelling": null
 },
@@ -28595,6 +30833,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison avec un adulte fabrique des maracas une bouteille vide quelques grains de riz et on secoue|.": {
+"h": "9995c7ba8224d397",
+"say": "Ton défi pour la maison : Avec un adulte, fabrique des maracas, une bouteille vide, quelques grains de ri, et on secoue !",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison avec un adulte fabrique un mini château d'eau un entonnoir un tuyau de l'eau|.": {
 "h": "b8be3a82c07c54a1",
 "say": "Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau.",
@@ -28605,6 +30849,18 @@
 "h": "417254561b2f3f5c",
 "say": "Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
 "per": 0.03,
+"spelling": null
+},
+"ton défi pour la maison avec un adulte tape sur une casserole puis sur un coussin est-ce le même bruit|?": {
+"h": "7b31b29aa6ee8547",
+"say": "Ton défi pour la maison : Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison avec un adulte verse de l'eau dans deux verres un peu et beaucoup et tape dessus avec une cuillère lequel est le plus grave|?": {
+"h": "e57396189fa939b0",
+"say": "Ton défi pour la maison : Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessu avec une cuillère : lequel est le plus grave ?",
+"per": 0.012,
 "spelling": null
 },
 "ton défi pour la maison avec un aimant de frigo essaie colle-t-il à une boîte de conserve|?": {
@@ -28847,6 +31103,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison écoute une musique avec un adulte et cherche quels instruments jouent|.": {
+"h": "c2ffcf96abac5900",
+"say": "Ton défi pour la maison : Écoute une musique avec un adulte, et cherche quels instruments jouent.",
+"per": 0.018,
+"spelling": null
+},
 "ton défi pour la maison écris ton prénom en capitales sur ton prochain dessin c'est ta signature|.": {
 "h": "253cc33b5ef9c6b7",
 "say": "Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
@@ -29078,6 +31340,12 @@
 "ton défi pour la maison saute sur les dalles du trottoir en comptant jusqu'à 10|.": {
 "h": "956e45b231e537f4",
 "say": "Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à disse.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison secoue une boîte de pâtes en écoutant une chanson|.": {
+"h": "4f65d7703f8f982d",
+"say": "Ton défi pour la maison : Secoue une boîte de pâtes en écoutant une chanson.",
 "per": 0.0,
 "spelling": null
 },
@@ -39386,18 +41654,6 @@
 "ça c'est le rouleau|.": {
 "h": "c6696dfb9d2a95c1",
 "say": "Ça, c'est le rouleau.",
-"per": 0.0,
-"spelling": null
-},
-"ça c'est le tambour|.": {
-"h": "c5f6ccfe93fbd795",
-"say": "Ça, c'est le tambour.",
-"per": 0.0,
-"spelling": null
-},
-"ça c'est le triangle|.": {
-"h": "9d2ce16d0d7e1fce",
-"say": "Ça, c'est le triangle.",
 "per": 0.0,
 "spelling": null
 },

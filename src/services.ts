@@ -2,6 +2,9 @@
 import { attribuerCompagnons, estCompagnon } from "./compagnons";
 import { CACHE_VOIX, CLE_V1, CLES } from "./identite";
 import type { ActivityId, Form, SkillState, Staircase } from "./core";
+import { imageConnue, urlImage } from "./images";
+import { aMusique, bouts, sansMusique } from "./musique";
+import { NOIRE, type Partie } from "./orchestre";
 import type { Parcours } from "./parcours";
 import { suivisValides, type Suivis } from "./sons";
 import { planText, sansSons, stretch, type Seg, type VoixIndex } from "./voix";
@@ -188,6 +191,9 @@ class Speech {
   private enCours = 0;
   private depuis = 0;
   get parle() { return this.enCours > 0 && Date.now() - this.depuis < 20000; }
+  private derniere = "";
+  /** Ce qu'elle est en train de dire (rien : elle se tait). */
+  get phrase(): string { return this.parle ? this.derniere : ""; }
   private amorcee = false;
   /** iOS ne laisse parler la voix de l'appareil qu'après un premier « speak » pendant un geste. Lot F : la première
    *  phrase peut attendre la voix naturelle (2,5 s au plus) ; si elle ne vient pas, la voix de l'appareil parle hors du
@@ -201,12 +207,25 @@ class Speech {
   say(text: string, rate?: number): Promise<void> {
     if (!text) return Promise.resolve();
     this.enCours++;
-    this.depuis = Date.now();
+    this.depuis = Date.now(); this.derniere = text;
     return this.dire(text, rate).finally(() => { this.enCours = Math.max(0, this.enCours - 1); });
   }
   private dire(text: string, rate?: number): Promise<void> {
     const my = ++this.token;
     this.halt();
+    return aMusique(text) ? this.direEtJouer(text, rate, my) : this.direTexte(text, rate, my);
+  }
+  /** Livraison 6, lot 5 : une phrase où des instruments jouent (« Écoute. ♪violon♪ Quel instrument joue ? »). Chaque mot est
+   *  dit, chaque son est joué, dans l'ordre ; une autre phrase, ou stop(), coupe tout. */
+  private async direEtJouer(text: string, rate: number | undefined, my: number): Promise<void> {
+    const suite = bouts(text), vivant = () => my === this.token;
+    musique.precharger(suite.flatMap((b) => (b.son ? [b.son] : [])));
+    for (const b of suite) {
+      if (!vivant()) return;
+      if (b.son) await musique.jouer(b.son, vivant); else await this.direTexte(b.texte!, rate, my);
+    }
+  }
+  private direTexte(text: string, rate: number | undefined, my: number): Promise<void> {
     // Lot F : l'appli vient de s'ouvrir et la voix naturelle se charge encore (le paquet commun, depuis la copie du
     // service worker) : on l'attend un court instant plutôt que de prendre la voix de l'appareil pour la première phrase.
     if (this.mode === "naturelle" && natural.state === "chargement") {
@@ -242,7 +261,7 @@ class Speech {
     if (!this.available) return Promise.resolve();
     this.lastPath = "appareil";
     return new Promise((resolve) => {
-      const u = new SpeechSynthesisUtterance(sansSons(text));
+      const u = new SpeechSynthesisUtterance(sansSons(sansMusique(text)));
       u.lang = this.voice?.lang ?? "fr-FR";
       if (this.voice) u.voice = this.voice;
       u.rate = rate ?? this.rate;
@@ -258,6 +277,7 @@ class Speech {
   }
   private halt() {
     natural.stop();
+    musique.arreter();
     if (this.available && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel();
   }
   stop() { this.token++; this.halt(); }
@@ -494,6 +514,8 @@ class NaturalVoice {
       srcs[srcs.length - 1].onended = finish;
     });
   }
+  /** Joue un fichier son entier (un instrument) sur le lecteur de secours, déjà déverrouillé par un contact (iPad). */
+  lecteur(): HTMLAudioElement | null { return this.elReady ? this.el : null; }
   stop() {
     if (this.el && this.elClip && !this.el.paused) { try { this.el.pause(); } catch { /* rien */ } }
     for (const s of this.sources) { try { s.onended = null; s.stop(); } catch { /* déjà fini */ } }
@@ -501,6 +523,171 @@ class NaturalVoice {
     const e = this.ending; this.ending = null; e?.();
   }
 }
+
+// ---------- Les instruments (livraison 6, lot 5) : de vrais enregistrements, public/musique, gardés hors ligne ----------
+/** L'adresse d'un son (à empreinte, comme les images). */
+const urlSon = (id: string) => urlImage(`musique/${id}.mp3`);
+export const sonConnu = (id: string) => imageConnue(`musique/${id}.mp3`);
+/** Les sons passent par le même moteur que la voix (entendus en mode silencieux, une fois l'écran touché) ; s'il ne répond
+ *  pas, ou si la page est ouverte comme un fichier, par un lecteur audio. */
+class Musique {
+  private tampons = new Map<string, Promise<AudioBuffer | null>>();
+  private fin: (() => void) | null = null;
+  private coupe = false;
+  private ecouteurs = new Set<(id: string | null, entier: boolean) => void>();
+  /** Prévient quand un son commence (son nom) et quand il finit (null ; `entier` : il a joué jusqu'au bout, rien ne l'a coupé) ;
+   *  rend de quoi ne plus écouter. */
+  quandJoue(f: (id: string | null, entier: boolean) => void): () => void { this.ecouteurs.add(f); return () => { this.ecouteurs.delete(f); }; }
+  private dire(id: string | null, entier = false) { for (const f of [...this.ecouteurs]) f(id, entier); }
+  /** Le son, décodé ; gardé un moment (l'enfant le réécoute). */
+  tampon(ctx: AudioContext, id: string): Promise<AudioBuffer | null> {
+    const deja = this.tampons.get(id);
+    if (deja) { this.tampons.delete(id); this.tampons.set(id, deja); return deja; }
+    const p = fetch(urlSon(id)).then((r) => (r.ok ? r.arrayBuffer() : null)).then((b) => (b ? decodeClip(ctx, stripID3(b)) : null)).catch(() => null);
+    this.tampons.set(id, p);
+    void p.then((b) => { if (!b) this.tampons.delete(id); });
+    if (this.tampons.size > 24) this.tampons.delete(this.tampons.keys().next().value!);
+    return p;
+  }
+  private get enligne() { return typeof fetch !== "undefined" && typeof location !== "undefined" && location.protocol !== "file:"; }
+  precharger(ids: readonly string[]) { const ctx = sfx.context; if (ctx && this.enligne) for (const id of ids) void this.tampon(ctx, id); }
+  /** Joue un son jusqu'au bout (la promesse se tient à la fin, ou quand on l'arrête). */
+  async jouer(id: string, vivant: () => boolean = () => true): Promise<void> {
+    this.arreter();
+    // Tests de bout en bout : le son « dure » le temps voulu, et la page note ce qui a joué.
+    const essai = (globalThis as { __archipelTest?: { sons?: string[]; dureeSon?: number } }).__archipelTest;
+    if (essai?.dureeSon !== undefined) { (essai.sons ??= []).push(id); await this.jusqua(id, (fini) => { const t = setTimeout(fini, essai.dureeSon); return () => clearTimeout(t); }); return; }
+    const ctx = sfx.context;
+    if (ctx && ctx.state !== "closed" && this.enligne) {
+      const b = await withTimeout(this.tampon(ctx, id), 4000, null);
+      if (!vivant()) return;
+      if (b && ctx.state !== "running") await withTimeout(ctx.resume().then(() => true, () => false), 500, false);
+      if (!vivant()) return;
+      if (b && ctx.state === "running") {
+        await this.jusqua(id, (fini) => {
+          const src = ctx.createBufferSource();
+          src.buffer = b; src.connect(ctx.destination); src.onended = fini; src.start();
+          const secours = setTimeout(fini, b.duration * 1000 + 1500);
+          return () => { clearTimeout(secours); src.onended = null; try { src.stop(); } catch { /* déjà fini */ } };
+        });
+        return;
+      }
+    }
+    if (typeof Audio === "undefined") return;
+    const a = natural.lecteur() ?? new Audio();
+    await this.jusqua(id, (fini) => {
+      // (il ne part pas : le son n'est pas là, et le réseau non plus ; on n'attend pas)
+      let secours = setTimeout(fini, 2500);
+      a.onplaying = () => { clearTimeout(secours); secours = setTimeout(fini, 12000); };
+      a.onended = fini; a.onerror = fini; a.src = urlSon(id); a.defaultPlaybackRate = a.playbackRate = 1;
+      a.play().then(undefined, fini);
+      return () => { clearTimeout(secours); a.onplaying = null; a.onended = null; a.onerror = null; try { a.pause(); } catch { /* rien */ } };
+    });
+  }
+  private jusqua(id: string, lancer: (fini: () => void) => () => void): Promise<void> {
+    return new Promise<void>((res) => {
+      let done = false, couper: () => void = () => {};
+      const fini = () => { if (done) return; done = true; couper(); if (this.fin === fini) this.fin = null; this.dire(null, !this.coupe); res(); };
+      this.fin = fini;
+      this.dire(id);
+      couper = lancer(fini);
+      if (done) couper();
+    });
+  }
+  arreter() { this.coupe = true; this.fin?.(); this.coupe = false; }
+}
+export const musique = new Musique();
+
+/** Le concert de la fin : les parties de « Frère Jacques » tournent toutes ensemble, chacune ouverte ou fermée par l'enfant.
+ *  Elles repartent toutes du même instant : un instrument qui entre tombe toujours en mesure. */
+export class Concert {
+  private ctx: AudioContext | null = null;
+  private sortie: GainNode | null = null;
+  private voix = new Map<string, { gain: GainNode; tampon: AudioBuffer; periode: number; prochain: number }>();
+  private sources = new Set<AudioBufferSourceNode>();
+  private jouent = new Set<string>();
+  private depart = 0;
+  private horloge: ReturnType<typeof setInterval> | undefined;
+  private fini = false;
+  private force = 0.5;
+  /** `vivant` : la scène est encore à l'écran ; sinon (l'enfant est revenu à la carte), la musique s'arrête d'elle-même.
+   *  `couvert` : une fenêtre est ouverte par-dessus ; la musique se tait, et reprend en mesure quand elle se ferme. */
+  constructor(private parties: readonly Partie[], private vivant: () => boolean = () => true, private couvert: () => boolean = () => false) {}
+  /** Au moins une partie est là : on entend vraiment l'orchestre (faux : sons pas encore gardés et pas de réseau). */
+  get sonne(): boolean { return this.voix.size > 0 || !!(globalThis as { __archipelTest?: { concert?: string[] } }).__archipelTest?.concert; }
+  /** Décode les parties et branche la sortie (les treize ensemble dépasseraient le maximum : un compresseur veille). */
+  async charger(): Promise<void> {
+    const ctx = sfx.context;
+    if (!ctx || typeof location === "undefined" || location.protocol === "file:") return;
+    const tampons = await Promise.all(this.parties.map((p) => musique.tampon(ctx, `jeu-${p.id}`)));
+    if (this.fini) return;
+    const g = ctx.createGain(), c = ctx.createDynamicsCompressor();
+    g.gain.value = 0.5; c.threshold.value = -16; c.ratio.value = 4; c.attack.value = 0.005; c.release.value = 0.2;
+    g.connect(c).connect(ctx.destination);
+    this.ctx = ctx; this.sortie = g;
+    this.parties.forEach((p, i) => {
+      const t = tampons[i];
+      if (!t) return;
+      const gain = ctx.createGain(); gain.gain.value = 0; gain.connect(g);
+      this.voix.set(p.id, { gain, tampon: t, periode: p.mesures * 4 * NOIRE, prochain: 0 });
+    });
+    if (this.jouent.size) this.lancer();
+  }
+  private lancer() {
+    if (!this.ctx || this.horloge) return;
+    void this.ctx.resume().catch(() => { /* au prochain contact */ });
+    this.depart = this.ctx.currentTime + 0.1;
+    for (const v of this.voix.values()) v.prochain = this.depart;
+    for (const id of this.jouent) this.ouvrir(id, true);
+    this.prevoir();
+    this.horloge = setInterval(() => this.prevoir(), 250);
+  }
+  /** Prévoit chaque reprise un peu à l'avance ; une partie fermée tourne aussi, sans qu'on l'entende. Si l'appli a pris du retard
+   *  (elle était occupée ailleurs), la reprise commence plus loin dans la partie : elle retombe en mesure. */
+  private prevoir() {
+    if (!this.vivant()) { this.arreter(); return; }
+    const ctx = this.ctx!;
+    this.regler();
+    for (const v of this.voix.values()) while (v.prochain < ctx.currentTime + 1) {
+      const retard = ctx.currentTime - v.prochain;
+      if (retard < v.tampon.duration) {
+        const src = ctx.createBufferSource();
+        src.buffer = v.tampon; src.connect(v.gain);
+        if (retard > 0) src.start(0, retard); else src.start(v.prochain);
+        this.sources.add(src); src.onended = () => this.sources.delete(src);
+      }
+      v.prochain += v.periode;
+    }
+  }
+  private ouvrir(id: string, oui: boolean) {
+    const v = this.voix.get(id);
+    if (v && this.ctx) v.gain.gain.setTargetAtTime(oui ? 1 : 0, this.ctx.currentTime, 0.03);
+  }
+  basculer(id: string, joue: boolean) {
+    if (joue) this.jouent.add(id); else this.jouent.delete(id);
+    (globalThis as { __archipelTest?: { concert?: string[] } }).__archipelTest?.concert?.push(`${joue ? "+" : "-"}${id}`);
+    if (joue && !this.horloge) this.lancer(); else this.ouvrir(id, joue);
+    // plus personne ne joue : le prochain qui entre reprend la chanson au début
+    if (!this.jouent.size) this.couper();
+  }
+  /** Quelqu'un parle : la musique se fait toute petite. L'appli n'est plus à l'écran, ou une fenêtre la couvre : elle se tait. */
+  regler() {
+    const f = (typeof document !== "undefined" && document.hidden) || this.couvert() ? 0 : speech.parle ? 0.12 : 0.5;
+    if (!this.ctx || !this.sortie || f === this.force) return;
+    this.force = f; this.sortie.gain.setTargetAtTime(f, this.ctx.currentTime, 0.12);
+  }
+  private couper() {
+    clearInterval(this.horloge); this.horloge = undefined;
+    for (const s of this.sources) { try { s.onended = null; s.stop(this.ctx!.currentTime + 0.15); } catch { /* déjà fini */ } }
+    this.sources.clear();
+  }
+  arreter() {
+    this.fini = true; this.jouent.clear();
+    if (this.ctx && this.sortie) this.sortie.gain.setTargetAtTime(0, this.ctx.currentTime, 0.06);
+    this.couper();
+  }
+}
+
 export const natural = new NaturalVoice();
 export const speech = new Speech();
 export const frenchVoiceLabel = (v: SpeechSynthesisVoice) => `${v.name.replace(/\s*\(.*\)\s*/g, " ").trim()} · ${v.lang}`;

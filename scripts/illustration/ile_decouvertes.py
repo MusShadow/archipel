@@ -15,6 +15,8 @@ DISPOSITION = {
     "lieux": {"goutte": "A", "flotte": "B", "tri": "C", "volcan": "D", "dechets": "E"},
     "pastilles": {"goutte": (300, 560), "flotte": (812, 566), "tri": (560, 770), "volcan": (590, 474), "dechets": (940, 742)},
     "plume": (726, 330),
+    # devant le camion, Plume vole plus à gauche et plus bas, sous l'étiquette du bassin (x, y, puis l'écart de sa bulle)
+    "perchoirs": {"dechets": (786, 664, 186, -92)},
     "animes": ["octave"],
     # décor vivant (livraison 4) : le petit volcan fume en continu (bouffées posées par l'appli) ; sa surprise : une
     # grosse bouffée

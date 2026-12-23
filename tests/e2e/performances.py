@@ -2,7 +2,7 @@
 mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave,
 (lot E) la pluie de la goutte et le tapis du centre de tri, (lot F) les deux scènes les plus chargées du théâtre,
 (livraison 6) la Terre que l'enfant fait tourner et la fusée qui décolle, la roue de l'année et les aiguilles de l'horloge
-qui suivent son doigt, et (livraison 5) le temps de démarrage : de
+qui suivent son doigt, le miroir de Kiki, le rideau du kiosque et le concert, et (livraison 5) le temps de démarrage : de
 l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
 - Chaque animation du décor ne touche que transform et opacity : le navigateur les confie au compositeur, sans
   recalculer la page à chaque image (vérifié animation par animation).
@@ -295,6 +295,33 @@ def scene_miroir(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_orchestre(b, quoi, nom):
+    """Livraison 6, lot 5 : le rideau qui s'ouvre pendant que les notes montent, puis le concert (six instruments qui se balancent,
+    chacun sous sa lumière)."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"orchestre": {"level": 1, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("""(concert) => { Object.assign(window.__archipelTest, { orchestre: [{ kind: 'ecouter', cible: 'violon', choix: ['violon', 'piano', 'tambour'] }], exercices: 1, scenes: concert, dureeSon: 1500 }); }""", quoi == "concert")
+    page.click('[data-isl="atelier"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="orchestre"]')
+    m = None
+    try:
+        if quoi == "concert": page.wait_for_selector(".stage .or-parade", timeout=12000); page.wait_for_timeout(900); page.click(".stage .es-suite")
+        page.wait_for_selector(".stage .or-ferme", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1500)
+        if quoi == "rideau": page.click(".stage .or-kiosque"); page.wait_for_timeout(200); page.evaluate(LANCER, 1700); page.wait_for_timeout(500)
+        page.click('.stage [data-t="violon"]')
+        if quoi == "concert":
+            page.wait_for_selector(".stage .or-concert", timeout=15000); page.wait_for_timeout(1500)
+            for k in range(6): page.click(f".stage .or-musicien >> nth={k}")
+            page.wait_for_timeout(600); page.evaluate(LANCER, 2600); page.wait_for_timeout(2700)
+        else: page.wait_for_timeout(1400)
+        m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def demarrage(b):
     """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
     carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
@@ -384,6 +411,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"miroir": quoi, **m})
+    for quoi, nom in (("rideau", "le rideau du kiosque"), ("concert", "le concert")):
+        m = scene_orchestre(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"orchestre": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

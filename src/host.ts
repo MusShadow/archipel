@@ -10,6 +10,7 @@ import { DECORS_ILES, PERSONNAGES } from "./illustrations";
 import { urlImage } from "./images";
 import { dots, h, icon, sleep, wobble } from "./ui";
 import { imagerEmojis } from "./lexique";
+import { aMusique, nombreDeSons } from "./musique";
 import { exercicesPartie, niveauMax } from "./parcours";
 import { sansSons } from "./voix";
 
@@ -25,7 +26,10 @@ export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: numb
 // Une étape est réussie : les aides et les erreurs repartent de zéro pour la suivante, et l'oreille redit sa question à
 // elle. L'exercice entier garde ses comptes : une aide ou une erreur, à n'importe quelle étape, et il n'est plus « du
 // premier coup ».
-export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void; aide?: (etape: number) => void; etape?: (question: string) => void }
+// reecouter (livraison 6, lot 5) : l'enfant touche la scène pour réécouter ; la lecture en cours s'arrête d'abord, sans quoi
+// elle couperait ce qu'il vient de demander, et ce qu'elle n'avait pas fini de dire est dit après (la question, puis les
+// réponses : il ne sait pas les lire). Sans texte : toute la question, comme l'oreille. `question` : ce texte la pose déjà.
+export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void; aide?: (etape: number) => void; etape?: (question: string) => void; reecouter?: (t?: string, question?: boolean) => void }
 export interface RoundSummary { items: number; firstTry: number; helped: number; errors: number; last: Item | null; learned: string[] }
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
@@ -83,6 +87,8 @@ export interface ScenePartie {
   indice(etape: number): string | void;
   /** l'oreille vient de redire la consigne : la scène rejoue ce qu'il faut écouter (les coups de l'horloge) */
   relire?: () => void;
+  /** « Non, je reste » : la fenêtre s'est refermée, la scène reprend ce qu'elle avait coupé (sa consigne, elle, est redite) */
+  reprendre?: () => void;
 }
 export const isAvailable = (mod: ActivityModule<any>, p: Profile) => !mod.available || mod.available(p);
 
@@ -211,7 +217,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const plumeBtn = boutonRond({ icone: "", etiquette: "Demander un indice à Plume", taille: "grand", onclick: () => giveHint(), html: imgPerso("plume-vol") });
   const oreille = boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => {
     if (ecoute) { coucou(); return; } // Plume pose déjà la question : on ne la recommence pas
-    if (scene) { const sc = scene; void speech.say(sc.texte).then(() => { if (scene === sc && !speech.parle) sc.relire?.(); }); } // coupée par une autre phrase : c'est elle qui compte
+    if (scene) redireScene(scene);
     else if (current) {
       sayPrompt();
       // une scène qui raconte la question (le théâtre animé, lot F) se rejoue en même temps
@@ -235,11 +241,20 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const ouvrir = (ov: HTMLElement) => { fenetre = ov; screen.appendChild(ov); };
   const fermer = () => { fenetre?.remove(); fenetre = null; for (const suite of enAttente.splice(0)) suite(); };
   const libre = () => (fenetre ? new Promise<void>((suite) => enAttente.push(suite)) : Promise.resolve());
-  const dire = (t: string) => (fenetre ? libre().then(() => (alive ? speech.say(t) : undefined)) : speech.say(t));
+  // (l'enfant est revenu à la carte : une scène dont une minuterie courait encore ne parle plus par-dessus)
+  const dire = (t: string) => { consigneEnCours = false; return !alive ? Promise.resolve() : fenetre ? libre().then(() => (alive ? speech.say(t) : undefined)) : speech.say(t); };
 
   let finScene: Promise<unknown> | null = null;
   const view: View = { stage, rng, say: dire, answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; }, aide: (n) => giveHint(Math.min(4, Math.max(hints + 1, n))),
-    etape: (q) => { question = q; attempts = 0; hints = 0; errorsInRow = 0; } };
+    etape: (q) => { question = q; attempts = 0; hints = 0; errorsInRow = 0; },
+    reecouter: (t, question) => {
+      if (!alive || locked || !current) return;
+      if (!t) { sayPrompt(); return; }
+      const reste = question && aLire === "question" ? "reponses" : aLire;
+      stopReading(); const run = reading;
+      aLire = reste;
+      void dire(t).then(() => { if (run === reading && alive && !locked && !fenetre) reprendreLecture(reste); });
+    } };
   // Lot D : quand le personnage de l'hôte est déjà dans la scène (Octave dans le volcan, dans la présentation du tri),
   // l'hôte du coin s'efface : un seul Octave à l'écran.
   const unSeulHote = () => hote?.el.classList.toggle("efface", !!stage.querySelector("[data-sans-hote]"));
@@ -258,6 +273,14 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   // Lot D bis : les scènes du début et de la fin de la partie. Pas pendant le grand départ (une partie courte pour situer
   // l'enfant) ; dans les tests de bout en bout, seulement s'ils le demandent (__archipelTest.scenes).
   let scene: ScenePartie | null = null, indicesScene = 0, clos = false;
+  /** Plume est en train de dire la consigne de la scène (et rien d'autre). */
+  let consigneEnCours = false;
+  function direConsigne(sc: ScenePartie): Promise<boolean> {
+    consigneEnCours = true;
+    // coupée par une autre phrase : c'est elle qui compte
+    return speech.say(sc.texte).then(() => { const ok = scene === sc && !speech.parle; if (ok) consigneEnCours = false; return ok; });
+  }
+  const redireScene = (sc: ScenePartie) => { void direConsigne(sc).then((ok) => { if (ok) sc.relire?.(); }); };
   async function jouerScene(faire?: (ctx: Ctx, dire: (t: string) => Promise<void>) => ScenePartie | null) {
     const test = (globalThis as { __archipelTest?: { scenes?: boolean; onScene?: (nom: string | null) => void } }).__archipelTest;
     if (!faire || opts.fast || opts.items || (test && !test.scenes)) return;
@@ -272,7 +295,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     stage.replaceChildren(h("div", { class: "scene-partie", "data-scene": sc.nom }, sc.el));
     unSeulHote();
     test?.onScene?.(sc.nom);
-    void speech.say(sc.texte);
+    void direConsigne(sc);
     try { await sc.fin; } catch (e) { console.error(e); }
     scene = null;
     test?.onScene?.(null);
@@ -324,7 +347,9 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     imagerEmojis(stage);
     options = spokenOptions(stage);
     for (const o of options) if (o.card) addSpeaker(o);
-    if (p.attendreConsigne) endormir(item.prompt, item.pause ? item.pause + 1800 * options.length : 0); else reveiller();
+    // (un instrument qui joue dure bien plus que les lettres de son nom)
+    const sons = nombreDeSons(item.prompt) + (item.pause ? options.reduce((n, o) => n + nombreDeSons(o.text), 0) : 0);
+    if (p.attendreConsigne) endormir(item.prompt, (item.pause ? item.pause + 1800 * options.length : 0) + 4000 * sons); else reveiller();
     sayPrompt();
   }
 
@@ -388,14 +413,22 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   // Les réponses proposées, dites l'une après l'autre (on s'arrête dès que l'enfant touche l'écran ou répond).
   let options: SpokenOption[] = [];
   let reading = 0, readingOptions = false;
+  // Ce qui reste à dire : la question et les réponses, les réponses seulement, ou plus rien.
+  let aLire: "question" | "reponses" | "" = "";
+  function reprendreLecture(reste: typeof aLire) {
+    if (reste === "question") sayPrompt();
+    else if (reste === "reponses") void direReponses(reading, optionsInPrompt(options, aDire()) ? [] : options).then((ok) => { if (ok) reveiller(); });
+  }
   const stopReading = () => { reading++; readingOptions = false; stage.querySelectorAll(".saying").forEach((e) => e.classList.remove("saying")); };
   function sayPrompt() {
     if (!current) return;
     stopReading();
     const run = reading;
     const list = optionsInPrompt(options, aDire()) ? [] : options;
+    aLire = "question";
     speech.say(aDire()).then(async () => {
       if (run !== reading) return;
+      aLire = list.length ? "reponses" : "";
       // la question a été dite jusqu'au bout : les réponses s'éveillent (celles qui s'écoutent : une fois dites, plus bas)
       const aEcouter = !!current?.pause && list.length > 0;
       if (!aEcouter) reveiller();
@@ -416,13 +449,14 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       o.el.classList.remove("saying");
     }
     if (run !== reading) return false;
-    readingOptions = false;
+    readingOptions = false; aLire = "";
     return true;
   }
   // Des réponses qui s'écoutent (les coquillages de Mona) sont redites après une erreur ou une aide : « écoute encore ».
   function redireReponses(apres: Promise<void>) {
     if (!current?.pause || !options.length) return;
     const run = reading;
+    aLire = "reponses";
     void apres.then(async () => { await sleep(400); if (alive && !locked) await direReponses(run, options); });
   }
   function addSpeaker(o: SpokenOption) {
@@ -452,7 +486,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   function answer(correct: boolean, el: Element | null, retry?: string) {
     if (!alive || locked || !current) return; // écran quitté : une animation en retard ne répond plus à sa place
     if (fenetre) { enAttente.push(() => answer(correct, el, retry)); return; }
-    stopReading();
+    stopReading(); aLire = "";
     speech.stop();
     if (!recorded) { record(correct); recorded = true; }
     if (correct) {
@@ -470,7 +504,10 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       const final = !opts.fast && index + 1 >= total, discrete = !!mod.feteDiscrete?.(current);
       const sansHote = !!stage.querySelector("[data-sans-hote]");
       const feter = () => celebrate(screen, { name: p.name, firstTry, final, quick: opts.fast, hote: sansHote ? undefined : mod.hoteImages ?? mod.host, discrete });
-      const partyP = final && discrete ? fin.then(feter) : Promise.resolve(feter());
+      // Lot 5 : quand la réussite fait entendre un instrument, la grande fête (la nuit, les sifflets) attend qu'il ait fini.
+      let direFini: () => void = () => {};
+      const musiqueFinie = new Promise<void>((r) => { direFini = r; });
+      const partyP = final && discrete ? Promise.all([fin, musiqueFinie]).then(libre).then(feter) : Promise.resolve(feter());
       summary.items++; summary.last = current;
       if (firstTry) summary.firstTry++; else summary.helped++;
       errorsInRow = 0;
@@ -484,6 +521,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       const parent = voice.has(clip) && Math.random() < 0.5;
       const text = parent ? (line ?? "") : !line ? praise : firstTry && Math.random() < 0.6 ? line : `${line} ${praise}`;
       const spoken = speech.say(text).then(() => (parent ? voice.play(clip) : undefined));
+      if (aMusique(text)) void spoken.then(direFini); else direFini();
       Promise.all([spoken, fin, partyP.then((pa) => pa.done)]).then(() => partyP).then((pa) => { pa.end(); return sleep(250); }).then(() => { index++; next(); });
     } else {
       attempts++; erreurs++; summary.errors++; errorsInRow++;
@@ -503,12 +541,12 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       indicesScene = Math.min(4, target ?? indicesScene + 1);
       const t = scene.indice(indicesScene);
       hote?.expr("pensif", false, 2600);
-      if (t) void speech.say(t);
+      if (t) { consigneEnCours = false; void speech.say(t); }
       return;
     }
     if (!current || locked) return;
     if (ecoute && target === undefined) { coucou(); return; } // Plume pose encore la question
-    stopReading();
+    stopReading(); aLire = "";
     reveiller();
     hints = Math.min(4, target ?? hints + 1);
     aides = Math.max(aides, hints);
@@ -532,7 +570,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   function askExit() {
     if (fenetre) return;
     // la question et les réponses se taisent : sinon, une réponse coupait « Tu veux revenir à la carte ? »
-    const coupee = ecoute;
+    const coupee = ecoute, exercice = current, dansExercice = !scene && !locked, reste = dansExercice ? aLire : "", phrase = dansExercice && !readingOptions ? speech.phrase : "";
     stopReading();
     const ov = h("div", { class: "overlay" },
       h("div", { class: "sheet" },
@@ -540,8 +578,17 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
         h("div", { class: "row" },
           // pendant la scène de la fin, les exercices sont faits : la partie compte comme finie (la gommette arrive)
           h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); finish(!clos); } }, "Oui"),
-          // la question n'avait pas fini d'être posée (« Répondre après la question ») : Plume la reprend, les réponses s'éveillent après
-          h("button", { type: "button", class: "bigbtn alt", onclick: () => { fermer(); if (coupee && ecoute) sayPrompt(); } }, "Non, je reste"))));
+          // ce que la fenêtre a coupé se redit : la consigne d'une scène ; dans un exercice, la question, les réponses, ou la phrase
+          // que Plume disait (sa présentation, une aide, une étape). Avec « Répondre après la question », tout s'éveille après
+          h("button", { type: "button", class: "bigbtn alt", onclick: () => {
+            const sc = scene, consigne = consigneEnCours;
+            fermer();
+            if (sc) { if (consigne) redireScene(sc); else sc.reprendre?.(); }
+            else if (current !== exercice || locked) return;
+            else if (coupee && ecoute) sayPrompt();
+            else if (reste === "question" || !phrase) reprendreLecture(reste);
+            else { aLire = reste; const run = reading; void speech.say(phrase).then(() => { if (run === reading && alive && !locked && !fenetre) reprendreLecture(reste); }); }
+          } }, "Non, je reste"))));
     ouvrir(ov);
     speech.say("Tu veux revenir à la carte ?");
   }
@@ -622,7 +669,8 @@ export const PEAU_ACTIVITE_CSS = `
 
 // Ce qui répond aux appuis de l'enfant dans un exercice (le plus extérieur seulement : une carte, pas son image).
 const CIBLES = "button,[role=button],.card,.tile,.pad,[data-t],[data-c],[data-n]";
-const REPONSES = `:is(${CIBLES}):not(:is(${CIBLES}) *):not([aria-disabled="true"]):not([data-adulte])`;
+// (une scène qu'on touche pour réécouter n'est pas une réponse : elle ne pâlit pas pendant la question)
+const REPONSES = `:is(${CIBLES}):not(:is(${CIBLES}) *):not([aria-disabled="true"]):not([data-adulte]):not([data-reecouter])`;
 export const CADRE_CSS = `
 .fondu{position:absolute;inset:0;z-index:100;pointer-events:none}
 .garde-appui{position:fixed;inset:0;z-index:2147483000;background:transparent;touch-action:none;-webkit-tap-highlight-color:transparent}

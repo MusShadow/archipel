@@ -15,6 +15,8 @@
 - Aucune cible de l'enfant n'est recouverte : sur les neuf points de sa surface (trois sur trois) qui sont à l'écran,
   un au plus peut tomber ailleurs (un texte ou une planche posés par-dessus la rendraient sourde au doigt). Les îles
   de la carte (leur forme n'est pas leur boîte) et ce qu'une fenêtre ouverte recouvre exprès sont mis à part.
+- Quand Plume conseille un lieu (chacun des lieux, sur chaque île), sa bulle se touche partout, reste à côté d'elle, et ne cache
+  pas ce qu'elle conseille : au plus 15 % du dessin du lieu, compté sur ses pixels opaques.
 - Chaque bouton a un nom pour VoiceOver.
 - Avec « Réduire les animations », aucune animation ne tourne sans fin sur ces écrans.
 
@@ -33,7 +35,7 @@ now = int(time.time() * 1000)
 ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"),
              ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
-             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier"), ("atelier", "miroir")]
+             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier"), ("atelier", "miroir"), ("atelier", "orchestre")]
 A_PART = [("atelier", "dessin"), ("port", "monDrapeau"), ("mots", "histoires")]
 ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes", "ciel"]
 
@@ -104,10 +106,21 @@ CIBLES = """() => {
   }
   return { petites, sansNom, recouvertes };
 }"""
+BULLE = """(conseil) => {
+  const R = (e) => e.getBoundingClientRect(), ecran = document.querySelector('.ile-ecran'), bulle = ecran.querySelector('.a-bulle'), b = R(bulle), p = R(ecran.querySelector('.plume-vol'));
+  let vus = 0, ok = 0;
+  for (const fx of [0.2, 0.5, 0.8]) for (const fy of [0.2, 0.5, 0.8]) { const t = document.elementFromPoint(b.x + b.width * fx, b.y + b.height * fy); vus++; if (t && (t === bulle || bulle.contains(t))) ok++; }
+  const loin = Math.hypot(Math.max(0, b.left - p.right, p.left - b.right), Math.max(0, b.top - p.bottom, p.top - b.bottom));
+  const im = ecran.querySelector(`img.ile-lieu[data-lieu="${conseil}"]`), r = R(im), c = document.createElement('canvas'); c.width = Math.round(r.width); c.height = Math.round(r.height);
+  const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, c.width, c.height); const d = g.getImageData(0, 0, c.width, c.height).data; let dessous = 0, total = 0;
+  for (let y = 0; y < c.height; y += 2) for (let x = 0; x < c.width; x += 2) if (d[(y * c.width + x) * 4 + 3] > 128) { total++; const X = x + r.x, Y = y + r.y; if (X > b.left && X < b.right && Y > b.top && Y < b.bottom) dessous++; }
+  return { touches: ok, vus, loin: Math.round(loin), cache: Math.round(100 * dessous / Math.max(1, total)), dessin: total > 200, conseille: document.querySelector('.ile-ecran .a-pastille[class*=conseil]')?.dataset.act };
+}"""
 SANS_FIN = """() => document.getAnimations().filter((a) => a.playState === 'running' && a.effect && a.effect.getComputedTiming().iterations === Infinity)
   .map((a) => (a.effect.target && (a.effect.target.className && a.effect.target.className.baseVal !== undefined ? a.effect.target.className.baseVal : a.effect.target.className)) || a.animationName || '?').slice(0, 6)"""
 
 resultats = []
+bulles = []
 errors = []
 
 def check(cond, msg):
@@ -182,6 +195,14 @@ with sync_playwright() as pw:
         carte(page); auditer(page, f"{vue} carte", reduit=reduit)
         for i in ILES:
             ile(page, i); auditer(page, f"{vue} île {i}", reduit=reduit)
+        # Plume conseille chaque lieu, l'un après l'autre
+        carte(page)
+        for i, a in ACTIVITES + A_PART + [("coeur", "calme")]:
+            page.evaluate("(a) => { window.__archipelTest.conseil = a; }", a); page.click(f'[data-isl="{i}"]', force=True); page.wait_for_selector(".ile-ecran"); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(450)
+            r = page.evaluate(BULLE, a); bulles.append((vue, a, r["cache"]))
+            check(r["conseille"] == a and r["dessin"], f"{vue} {a} : Plume ne conseille pas ce lieu, ou son dessin manque {r}")
+            check(r["touches"] >= r["vus"] - 1 and r["loin"] <= 40 and r["cache"] <= 15, f"{vue} {a} : la bulle de Plume est couverte, loin d'elle, ou cache le lieu qu'elle conseille {r}")
+            page.click('.ile-haut button[aria-label="Retour à la carte"]'); page.wait_for_selector('[data-isl="atelier"]'); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(120)
         for i, a in ACTIVITES + A_PART:
             ile(page, i)
             page.click(f'[data-act="{a}"]')
@@ -227,5 +248,6 @@ with sync_playwright() as pw:
 
 if RAPPORT: RAPPORT.write_text(json.dumps(resultats, ensure_ascii=False, indent=1))
 print(f"{len(resultats)} écrans audités")
+print(f"{len(bulles)} conseils de Plume, au pire {max(b[2] for b in bulles)} % du lieu caché par sa bulle ({', '.join(f'{a} en {v}' for v, a, c in bulles if c == max(b[2] for b in bulles))})")
 print("erreurs :", errors if errors else "aucune")
 sys.exit(1 if errors else 0)

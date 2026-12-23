@@ -45,6 +45,31 @@ export function pointPlume(boite: Boite | undefined, defaut: [number, number]): 
   return { x: Math.min(CADRE.l - 160, Math.max(110, x + 30)), y: Math.min(CADRE.h - 220, Math.max(160, y + 12)) };
 }
 
+// La bulle de Plume, à côté d'elle : ses places possibles (l'écart avec Plume). La première où rien ne la couvre est la bonne :
+// quand une île se remplit, l'étiquette d'un nouveau lieu peut tomber sur la place habituelle (celle de « J'écris avec Mona »
+// cachait toute la bulle des chants ; celle du volcan, le haut de celle du tri).
+const PLACES_BULLE: readonly Point[] = [[132, -64], [140, -104], [132, -34], [110, -132], [60, -140], [150, -150], [136, 20]].map(([x, y]) => ({ x, y }));
+export const placesBulle = (perchoir?: readonly [number, number, number, number]): readonly Point[] => (perchoir ? [{ x: perchoir[2], y: perchoir[3] }, ...PLACES_BULLE] : PLACES_BULLE);
+/** Un rectangle à l'écran : son milieu et sa taille. */
+export interface Bloc extends Point { l: number; h: number }
+/** Un coin couvert ne gêne pas le doigt : jusqu'à cette part de la bulle, on garde la place d'avant, plus près de Plume. */
+const COIN_COUVERT = 0.12;
+/** Parmi ces places (des milieux, à l'écran), la première que rien ne couvre (ou presque) ; à défaut, la moins couverte. `haut` :
+ *  le bas du bandeau de l'île. */
+export function placeBulle(places: readonly Point[], bulle: { l: number; h: number }, genes: readonly Bloc[], haut = 0): Point & { couvert: number } {
+  let mieux: (Point & { couvert: number }) | null = null;
+  for (const p of places) {
+    let couvert = Math.max(0, haut - (p.y - bulle.h / 2)) * bulle.l;
+    for (const g of genes) {
+      const x = Math.min(p.x + bulle.l / 2, g.x + g.l / 2) - Math.max(p.x - bulle.l / 2, g.x - g.l / 2), y = Math.min(p.y + bulle.h / 2, g.y + g.h / 2) - Math.max(p.y - bulle.h / 2, g.y - g.h / 2);
+      if (x > 0 && y > 0) couvert += x * y;
+    }
+    if (!mieux || couvert < mieux.couvert) mieux = { ...p, couvert };
+    if (couvert <= COIN_COUVERT * bulle.l * bulle.h) return { ...p, couvert };
+  }
+  return mieux!;
+}
+
 // Ce que dit Plume en arrivant sur une île dessinée (avant de présenter les lieux et de donner son conseil).
 const BIENVENUE: Record<IleId, string> = {
   nombres: "Bienvenue sur l'île des Nombres !", mots: "Bienvenue sur l'île des Mots !", port: "Bienvenue au Port des Voyages !",
@@ -92,7 +117,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
   const dessus = h("div", { class: "ile-dessus" });
   const ancres: { el: HTMLElement; p: Point }[] = [];
   const ancrer = (el: HTMLElement, p: Point) => { const a = h("div", { class: "ile-ancre" }, el); dessus.appendChild(a); ancres.push({ el: a, p }); };
-  let pp: Point | null = null, ecartBulle: Point = { x: 132, y: -64 }, plume: HTMLElement | null = null, bulleAncre: HTMLElement | null = null;
+  let pp: Point | null = null, places = placesBulle(), plume: HTMLElement | null = null, bulleAncre: HTMLElement | null = null;
   let vivant: DecorVivant | null = null;
   const toucher = (id: string, el: HTMLElement) => { if (o.onLieu) o.onLieu(id, el); else wobble(el); };
   if (d) {
@@ -123,7 +148,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
     const conseil = o.conseil ? d.lieux[o.conseil]?.boite : undefined;
     const perchoir = o.conseil ? d.perchoirs?.[o.conseil] : undefined; // un petit lieu : elle vole à côté, sans le cacher
     pp = perchoir ? { x: perchoir[0], y: perchoir[1] } : pointPlume(conseil, d.plume);
-    if (perchoir) ecartBulle = { x: perchoir[2], y: perchoir[3] };
+    places = placesBulle(perchoir);
     plume = plumeAnime(PLUME_ECHELLE);
     plume.style.cssText = `position:absolute;left:${pp.x - PLUME_CADRE.ax * F}px;top:${pp.y - PLUME_CADRE.ay * F}px;width:${PLUME_CADRE.l * F}px;height:${PLUME_CADRE.h * F}px`;
     cadre.appendChild(plume);
@@ -167,9 +192,12 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
       const ax = PLUME_CADRE.ax * F, w = PLUME_CADRE.l * F;
       const px = Math.min(Math.max(pp.x, x0 + ax), x1 - (w - ax));
       plume.style.left = `${px - ax}px`;
-      const e = versEcran({ x: px + ecartBulle.x, y: pp.y + ecartBulle.y }, taille);
-      const demi = (bulleAncre.offsetWidth || 90) / 2 + 8;
-      bulleAncre.style.left = `${Math.min(Math.max(e.x, demi), taille.l - demi)}px`;
+      const bulle = { l: bulleAncre.offsetWidth || 90, h: bulleAncre.offsetHeight || 84 }, demi = bulle.l / 2 + 8, y0 = pp.y;
+      const libres = places.map((q) => { const e = versEcran({ x: px + q.x, y: y0 + q.y }, taille); return { x: Math.min(Math.max(e.x, demi), taille.l - demi), y: e.y }; });
+      // (une étiquette prend le doigt un peu au-delà de son bord : sa zone de toucher fait 82 points de haut)
+      const genes = ancres.map(({ el }) => ({ x: parseFloat(el.style.left), y: parseFloat(el.style.top), l: el.offsetWidth, h: Math.max(82, el.offsetHeight) }));
+      const e = placeBulle(libres, bulle, genes, ecran.querySelector<HTMLElement>(".ile-haut")?.offsetHeight ?? 0);
+      bulleAncre.style.left = `${e.x}px`;
       bulleAncre.style.top = `${e.y}px`;
     }
     // hors du dessin, le ciel et la mer continuent avec les couleurs de ses bords : aucun raccord visible

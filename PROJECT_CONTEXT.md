@@ -1,13 +1,14 @@
 # PROJECT_CONTEXT — Archipel 2
 
 Dossier de reprise du projet, pour une nouvelle session de travail (avec Claude ou un autre assistant).
-**État au 23 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
+**État au 24 décembre 2026** : branche `v2`, livraison 5 (`1d78678`), le dossier de reprise (`a8cdf6d`, `4abec45`), le
 lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entier par la voix), puis la livraison 6 en
 cours (nouveaux contenus) : lot 1 complet, 1re partie (`f1fb18c`, `807a834`, `2b9754d` : le tracé au doigt, sa page
 d'essai, la cursive) et 2e partie (`d2cf86a` : « J'écris avec Mona », « Les chiffres de Basile » ; `3dd4c85`, `0f027c5` :
 les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : les sons de Mona, « Premiers pas ») ; lot 3
 (`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (`0d6d510`, `d72e824` : « L'horloge de
-Nova » et « Le calendrier de Nova ») ; lot 5, 1re partie (le commit suivant : « Le miroir de Kiki » refait).
+Nova » et « Le calendrier de Nova ») ; lot 5, 1re partie (`3f679a3` : « Le miroir de Kiki » refait) et 2e partie
+(le commit suivant : « L'orchestre de Kiki »).
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -121,7 +122,7 @@ planètes et temps qui passe.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5, 1re partie (23 déc. : le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23 déc. : `3f679a3`, le miroir, puis le commit suivant, l'orchestre) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -140,7 +141,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
-| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3, avec le miroir libre), Le miroir de Kiki (6) |
+| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3, avec le miroir libre), Le miroir de Kiki (6), L'orchestre de Kiki (6) |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), Mon corps (6), le coin calme |
 | Île du Ciel | Nova (chouette) | Le voyage dans l'espace (6), L'horloge de Nova (6), Le calendrier de Nova (6) ; la lunette et deux autres places attendent la suite |
 
@@ -152,19 +153,24 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : dix activités sans rien
+Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : onze activités sans rien
 à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Chiffres : 114 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 10 780 clips en 10 fichiers (79,4 Mo) ;
-1 200 images embarquées (17,1 Mo) ; `dist/index.html` d'environ 1,5 Mo.
+Chiffres : 119 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 11 156 clips en 10 fichiers (81,9 Mo) ;
+1 260 images embarquées (18,4 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,5 Mo.
 
-Qualité au 23 décembre 2026 (lot 5, 1re partie) : 773 tests unitaires (50 fichiers), types vérifiés, rejoués aussi dans
-l'ordre de la CI ; les 29 parcours de bout en bout, dont `miroir`, nouveau (204 vérifications), tous passés sur la version
-finale ; `theatre` et `vitrine` ont d'abord échoué pendant qu'un autre travail chargeait la machine (8.5). Performances : de 58 à
-60 images par seconde partout. Accessibilité (104 écrans) : aucun défaut d'axe-core ; un défaut ancien, vu une fois sur six
-parce qu'il dépend du lieu conseillé ce jour-là : sur l'île des Découvertes, l'étiquette du volcan couvre le haut de la bulle de
-Plume quand elle conseille « Le grand tri » (à corriger avec la 2e partie). Couverture de la voix 100 % (26 986 phrases sur
-26 986, inventaire tiré avec la graine 42).
+Qualité au 24 décembre 2026 (lot 5, 2e partie) : 860 tests unitaires (51 fichiers), types vérifiés, rejoués aussi dans l'ordre de
+la CI ; les 30 parcours de bout en bout, dont `orchestre`, nouveau (280 vérifications), tous passés sur la version finale ;
+`retours` et `ecoute` ont d'abord échoué, une île qui ne s'ouvrait pas pendant que trois listes tournaient ensemble, et sont passés
+relancés (8.5). Performances : de 57 à 60 images par seconde. Accessibilité (106 écrans, et 60 conseils de Plume) : aucun défaut ;
+sa bulle cache au pire un dixième du lieu qu'elle conseille. Couverture de la voix 100 % (27 576 phrases sur 27 576, inventaire tiré
+avec la graine 42).
+
+Au lot 5, 1re partie (23 décembre) : 773 tests unitaires (50 fichiers), types vérifiés, rejoués aussi dans l'ordre de la CI ; les
+29 parcours de bout en bout, dont `miroir`, nouveau (204 vérifications), tous passés sur la version finale ; `theatre` et
+`vitrine` ont d'abord échoué pendant qu'un autre travail chargeait la machine (8.5). Performances : de 58 à 60 images par
+seconde. Accessibilité (104 écrans) : aucun défaut d'axe-core ; un défaut ancien de la bulle de Plume, vu une fois sur six,
+corrigé dans la 2e partie. Couverture de la voix 100 % (26 986 phrases).
 
 Au lot 4 (23 décembre) : 710 tests unitaires (49 fichiers), types vérifiés ; les 28 parcours de bout en bout,
 dont `temps`, nouveau. Après les dernières corrections (deuxième passage de la relecture), repassés sur la version finale :
@@ -213,7 +219,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
 La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre),
-sections 7 et 9 ; les lots 1 à 4 sont faits.
+sections 7 et 9 ; les lots 1 à 5 sont faits.
 
 ### 2.4 Historique des livraisons
 
@@ -244,7 +250,8 @@ sections 7 et 9 ; les lots 1 à 4 sont faits.
 | 22 déc. | Livraison 6, lot 2 | « Les sons de Mona » en vraie voix, le suivi son par son que le parent confirme, « Premiers pas » pour un enfant plus jeune, le studio voix par enfant | `7dd9343` |
 | 23 déc. | Livraison 6, lot 3 | « Mon corps », chez Pico (les parties, le visage, la main, le pantin, les cinq sens, dedans et la digestion) ; l'île du Ciel, la huitième, chez Nova la chouette, et « Le voyage dans l'espace » | `0c40e53` |
 | 23 déc. | Livraison 6, lot 4 | « L'horloge de Nova » (les aiguilles au doigt, pile, et demie, et quart, puis 14:35) et « Le calendrier de Nova » (les moments, la journée, les saisons, les jours, les mois, la date) | `0d6d510`, `d72e824` |
-| 23 déc. | Livraison 6, lot 5 (1re partie) | « Le miroir de Kiki » refait (D37) : trouver ou dessiner la moitié qui manque, le reflet dans l'eau, une figure sur des points ; la feuille qui se plie ; le miroir libre passe dans « Dessine pas à pas » | commit suivant |
+| 23 déc. | Livraison 6, lot 5 (1re partie) | « Le miroir de Kiki » refait (D37) : trouver ou dessiner la moitié qui manque, le reflet dans l'eau, une figure sur des points ; la feuille qui se plie ; le miroir libre passe dans « Dessine pas à pas » | `3f679a3` |
+| 23-24 déc. | Livraison 6, lot 5 (2e partie) | « L'orchestre de Kiki » (D33) : 45 instruments et de vrais enregistrements, à trouver, à reconnaître derrière un rideau, à ranger ; les sons graves et aigus, forts et doux ; un concert à la fin ; la bulle de Plume ne se fait plus couvrir sur les îles | le commit qui suit `3f679a3` |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -300,7 +307,9 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | « L'horloge de Nova » : l'heure en mots et en chiffres, les heures demandées, leurs leurres (sans DOM, testé) ; exercices ; horloge et réveil à régler, tour d'aiguille, découverte, coucou |
 | `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | « Le calendrier de Nova » : moments, saisons, jours, mois, page du mois (sans DOM, testé) ; exercices ; train, arbre, roue de l'année |
 | `src/miroir.ts`, `src/miroir_formes.ts` (généré), `src/activities/miroir.ts`, `miroir_scene.ts` | « Le miroir de Kiki » : moitiés, reflets, figures sur des points, l'erreur classique reconnue (sans DOM, testé) ; les bords des images ; exercices ; planche, pli de la feuille, scènes |
-| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer), communs aux trois |
+| `src/orchestre.ts`, `src/activities/orchestre.ts`, `orchestre_scene.ts` | « L'orchestre de Kiki » : les 45 instruments et leur rang, leurs gestes, leurs familles, ce qui se confond (sans DOM, testé) ; exercices ; kiosque, parade, rencontre, concert |
+| `src/musique.ts`, `public/musique/` | un son écrit dans une phrase (« ♪violon♪ »), que la voix laisse jouer à sa place (sans DOM, testé) ; les 90 sons et leur source |
+| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer), communs à ces quatre activités |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) ; Mon corps et l'espace |
 | `src/activities/voix_haute.ts` | « répondre tout haut » : le silence, les réponses qui parlent, « Dit tout seul » (sons de Mona, Mon corps, planètes, l'heure) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
@@ -311,8 +320,10 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier et du miroir imposés
-(`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`), jour et heure imposés au calendrier (`maintenant`), scènes et fêtes activées,
+du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier, du miroir et de l'orchestre
+imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`, `orchestre`), jour et heure imposés au
+calendrier (`maintenant`), lieu que Plume conseille sur une île (`conseil`), durée des sons d'instruments (`dureeSon` ; ce qui a
+joué est noté dans `sons` et `concert`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
@@ -410,7 +421,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D30 | Corps : « dedans » au palier 3, sans maladies, organes intimes ni nombre d'os, avec plus de détail sur la digestion (estomac, foie, intestins, rectum) | — | choix du propriétaire | fait au lot 3 (`src/corps.ts`) ; les faits et leurs sources sont dans le README | active |
 | D31 | Métiers : autant de femmes que d'hommes ; les numéros d'urgence 15, 17, 18 et 112 au niveau 6 | — | choix du propriétaire | lot 7 | active |
 | D32 | Un enfant plus jeune (3-4 ans) : « Premiers pas », séance de 8 minutes, ses propres enregistrements du studio voix en plus des communs | — | choix du propriétaire | fait au lot 2 (`src/parcours.ts`) | active |
-| D33 | Orchestre : 30 instruments ou plus, par niveaux, si chacun existe en enregistrement libre (à vérifier au lot 5) | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants [constaté] | lot 5 | active |
+| D33 | Orchestre : 30 instruments ou plus, par niveaux, « des plus connus aux plus difficiles à reconnaître » | 12 instruments | le propriétaire veut aller au-delà des douze instruments courants, déjà reconnus [constaté] | fait au lot 5 (`src/orchestre.ts`) : 45 instruments, chacun avec un son libre ; les sons et la liste validés à l'écoute par le propriétaire (23 déc. 2026 : « Ça va pour moi tous les sons et le choix des instruments ») | active |
 | D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
 | D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
 | D36 | Chaque activité vit sur l'île de sa matière, avec l'hôte de cette île : « J'écris » passe de l'Atelier à l'île des Mots, avec Mona à la place de Kiki ; « Les chiffres de Basile » étaient déjà sur l'île des Nombres | les deux à l'Atelier (deux exercices de chiffres sur trois font compter) ; laisser comme au lot 1 | question du propriétaire le 22 déc. 2026, puis « Oui go » ; dans `DOMAINS` (`src/core.ts`), chaque matière a son île, et 18 activités sur 19 la suivaient déjà ; l'espace parent range l'écriture dans « Lecture » ; au lot 2, Mona fait entendre et tracer les mêmes lettres | un test (`tests/iles.test.ts`) refuse une activité hors de l'île de sa matière, sauf exception écrite ; après le lot 2, l'île des Mots est pleine (6 sur 6) ; « Mon corps » est rangé dans la matière « Cœur », qui s'appelle maintenant « Cœur et corps » (lot 3) ; l'île du Ciel demande sa matière | active |
@@ -473,6 +484,26 @@ Le miroir (`src/miroir.ts`, lot 5 de la livraison 6) :
 - Sans les petits points (niveaux 3, 4 et 6), un simple demi-rond ne passe pas pour une image qui n'est pas ronde.
 - Sur les points : à moins d'un demi-carreau de la ligne, c'est juste ; un trait surtout faux ne fait rien gagner ; un
   mauvais compte est d'abord dit, et compté la deuxième fois de suite.
+
+L'orchestre (`src/orchestre.ts`, lot 5 de la livraison 6) :
+
+- Quatre rangs, du plus connu au plus rare (10, 12, 11 et 12 instruments) : une estimation [proposition], à régler avec l'enfant
+  (`rang`). Le premier se voit et s'écoute dès le niveau 1 ; les autres se voient et se nomment à un niveau, puis se
+  reconnaissent à l'oreille au suivant. Une réponse fausse n'est pas plus rare que la bonne, sauf un piège, et les trois d'une
+  famille quand on cherche l'intrus.
+- Un instrument des rangs 2 à 4 se présente avant sa première question (parade ou rencontre) ; la date en est gardée dans la
+  mémoire des objets du profil (`vus["orchestre:objets"]`, clés « +violon »). Dans la parade, il ne compte comme écouté que si son
+  son a joué jusqu'au bout, ou neuf dixièmes de seconde au moins.
+- À l'oreille, une seule réponse se défend. `timbre` dit ce qui sonne pareil : deux instruments du même timbre ne sont face à face
+  que s'ils sont dans la liste des pièges (`PIEGES`), et seulement aux niveaux 5 et 6.
+- Un son seul (« Est-ce un son grave, ou un son aigu ? ») : seulement un instrument dont les notes graves sont sous 300 Hz et les
+  aiguës au-dessus de 1 000 (`COUPLES.hauteur.seul` : piano, violon, clarinette). Deux sons côte à côte : les six.
+- Un geste n'est demandé que s'il est le seul bon (`geste`, sinon `null` : le tambourin se tape et se secoue) ; une famille, que si
+  elle ne se discute pas (`classe`) ; « a des touches », jamais à côté d'un instrument à pistons ou à clés (`AVEC_DES_CLES`).
+- Une aide ne nomme jamais une autre réponse proposée (`nomme`, `decrire`) : quand la fiche en nomme une (« comme un très grand
+  violon »), l'aide dit comment on en joue, ou la phrase `aide` de l'instrument.
+- Un son est écrit dans la phrase (« ♪violon♪ », `src/musique.ts`) : tout ce qui lit une phrase doit passer par `bouts`. La voix
+  n'enregistre que les mots ; `scripts/voix/inventaire.ts` les sépare.
 
 Séance :
 
@@ -747,6 +778,39 @@ Puis la livraison 6, lot 5, 1re partie (23 décembre 2026 ; détail et sources d
   « du même côté » dit à un enfant qui avait dessiné du bon côté ; onze casses volontaires qu'aucun test ne voyait : le
   parcours compare maintenant les pixels des deux moitiés.
 
+Puis la livraison 6, lot 5, 2e partie (23 et 24 décembre 2026 ; détail et sources dans le README, « Lot 5, 2e partie ») :
+
+- « L'orchestre de Kiki » (D33) : `src/orchestre.ts` et `src/musique.ts` (nouveaux, sans DOM), `src/activities/orchestre.ts` et
+  `orchestre_scene.ts` (nouveaux) ; cinq compétences ART.MUSIQUE.* ; dans « Premiers pas », les niveaux 1 et 2. Son lieu, le
+  kiosque, prend l'emplacement D de l'île de l'Atelier.
+- `src/services.ts` : une phrase peut contenir un son d'instrument (`Speech.direEtJouer`) ; `musique` le joue par le même moteur
+  audio que la voix, avec un lecteur de secours ; `Concert` fait tourner les parties de « Frère Jacques » toutes ensemble, baisse
+  quand quelqu'un parle, et s'arrête quand la scène quitte l'écran.
+- `src/host.ts` : `reecouter`, pour l'enfant qui touche la scène : la lecture en cours s'arrête d'abord, et ce qu'elle n'avait pas
+  fini de dire est dit après (`aLire`) ; « Répondre après la question » compte la durée des sons ; la grande fête attend la fin
+  de l'instrument qui joue. Pour toutes les activités : « Non, je reste » redit ce que la fenêtre avait coupé (la question, les
+  réponses, ou la phrase en cours, `speech.phrase`) ; une scène redit sa consigne, ou reprend elle-même (`reprendre`).
+- `public/musique/` : 90 sons, copiés dans `dist/` avec leur empreinte (`scripts/build.ts`) et gardés hors ligne avec les images
+  (`src/sw.js`). Leur source et leur licence sont dans `SOURCES.json`, dans le README et dans l'espace parent.
+- Un défaut ancien corrigé au passage : la bulle de Plume, sur une île, était parfois couverte par l'étiquette d'un autre lieu
+  (celle des chants, entièrement, depuis que « J'écris avec Mona » est sur l'île des Mots). Elle choisit maintenant la première
+  place libre à côté d'elle (`placeBulle`, `src/screens/ile.ts`) ; cinq lieux ont leur perchoir (`perchoirs`, dans les modules
+  `ile_*.py`). `tests/e2e/accessibilite.py` mesure, pour chaque lieu conseillé, que la bulle se touche et ne cache pas le lieu.
+- Voix : 376 clips nouveaux ; « didgeridoo », « güiro », « banjo », « gong » et « congas » sont corrigés (`voix/prononciation.json`).
+- Choix de ce lot, à valider [proposition] : l'ordre des instruments ; le rideau qui cache l'instrument ; le concert de la fin ; trois
+  familles seulement (les claviers n'en sont pas une : le piano a des cordes, l'orgue des tuyaux) ; « Premiers pas » jusqu'au
+  niveau 2.
+- Relecture indépendante : un défaut bloquant et dix importants, tous corrigés et testés. Bloquant : un son du xylophone (700 Hz)
+  présenté comme grave. Importants : le violon, la guitare électrique et le banjo dessinés sans cordes, alors que l'appli parle de
+  leurs cordes ; l'aide du banjo (« comme un tambour ») ; des notes au-dessus de la harpe pendant qu'une boîte joue le gong ;
+  l'oreille, Plume ou la fenêtre qui coupaient la rencontre ou la parade, et l'instrument compté comme écouté ; toucher vite, et
+  il ne jouait jamais ; toucher l'instrument pendant « Dis son nom tout haut », et les bulles restaient muettes ; une aide qui
+  nommait une réponse fausse ; la bulle de Plume posée sur le lieu qu'elle conseille ; dans « Premiers pas », la parade du
+  niveau gagné dans l'autre parcours. Il a aussi cassé le code exprès, 45 fois : 34 casses passaient inaperçues. Rejouées avec 24
+  autres (69 en tout), toutes celles qui changent quelque chose sont maintenant vues par les tests unitaires. Deuxième passage, sur
+  les corrections : les onze points confirmés, cinq défauts mineurs, corrigés eux aussi (la grande fête qui se jouait derrière la
+  fenêtre, la parade qui coupait sa consigne redite…).
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -799,6 +863,10 @@ Dette connue (rien de bloquant) :
 - Lot 5, le miroir : plier le papillon et promener le canard, l'enfant comprend-il tout seul ? ; dessiner sans modèle : la
   tolérance est-elle juste pour lui ? ; les points de la dernière planche (un carreau fait 78 points sur l'iPad de 11 pouces en
   paysage, 66 au moins sur le mini).
+- Lot 5, l'orchestre : les instruments s'entendent-ils bien sur les haut-parleurs de l'iPad, à côté de la voix de Plume (les très
+  graves : le tuba, la contrebasse, le didgeridoo ; les tout doux : le gong, le tambour ; d'après un calcul, sans l'iPad, ils
+  restent de 8 à 16 décibels sous la voix) ? ; le concert reste-t-il en mesure dans Safari (réglé et mesuré dans Chrome) ? ;
+  l'enfant pense-t-il à toucher le rideau pour réécouter ? ; l'ordre des instruments est-il le bon pour lui ?
 - [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
   Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
   (`v2` et `main`) le présentent comme acquis.
@@ -829,7 +897,8 @@ Dette connue (rien de bloquant) :
   arrive en retard sous la charge [hypothèse]. Série du 9 décembre, l'un après l'autre : les 21 parcours passés,
   ceux-là compris. Série du 17 décembre (lot G) : les 22 passés du premier coup, alors qu'une relecture faisait tourner
   d'autres Chrome à côté.
-- Constaté au lot 5 : `theatre` (la grande fête n'attend la fin de la scène que quatre secondes) et `vitrine` (une image
+- Constaté au lot 5 : trois listes ensemble sur deux cœurs, c'est trop (`retours` et `ecoute` : un appui sur une île perdu) ; deux
+  listes passent. `theatre` (la grande fête n'attend la fin de la scène que quatre secondes) et `vitrine` (une image
   passée trop vite ne se charge pas) échouaient pendant que la machine fabriquait la voix ou jouait un autre parcours ; seuls, ils
   passent. `vitrine` retourne maintenant voir les images qui manquent, et passe aussi sous la charge.
 - Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
@@ -900,12 +969,9 @@ Dette connue (rien de bloquant) :
    dans l'espace ». Reste : voir avec l'enfant les petites cibles et les gestes du ciel (8.2).
 4. **Le temps** (fait le 23 décembre), dans l'île du Ciel : « L'horloge de Nova » (D28) et « Le calendrier de Nova ». Reste :
    voir avec l'enfant les aiguilles au doigt et la page du mois (8.2).
-5. **L'Atelier de Kiki** : le miroir refait (D37, fait le 23 décembre : section 7), puis l'orchestre (D33, ci-dessous).
+5. **L'Atelier de Kiki** (fait les 23 et 24 décembre) : le miroir refait (D37), puis l'orchestre (D33). Reste : voir avec l'enfant la
+   tolérance du dessin au miroir, et l'ordre des instruments, du plus connu au plus rare (8.2).
 6. **Raisonner** : casse-têtes de Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
-
-**L'orchestre de Kiki (lot 5, 2e partie).** 45 instruments, chacun avec un vrai enregistrement libre ; les sons et la liste
-sont validés par le propriétaire à l'écoute (23 décembre 2026 : « Ça va pour moi tous les sons et le choix des
-instruments »). Sa consigne pour les niveaux : « des plus connus aux plus difficiles à reconnaître ».
 
 Autour de la livraison 6, ordre proposé [proposition] :
 
@@ -957,11 +1023,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 773 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir) | environ 3 min |
+| `bun test` | 860 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre) | environ 4 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 29 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 95 min (dont `vivant` 13 min, `temps` 14 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
-| `bash scripts/e2e.sh accessibilite` | 104 écrans, axe-core, cibles au doigt | environ 6 min |
+| `bash scripts/e2e.sh` | les 30 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 105 min (dont `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 106 écrans, axe-core, cibles au doigt ; la bulle de Plume pour chacun des 30 lieux, dans les deux sens | environ 9 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -1140,6 +1206,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Mot repère | le mot et l'image toujours associés à un son (moto pour le son de M) |
 | Coquillages, bulles | les réponses qui parlent de « Qu'est-ce que c'est ? » (Mona), de « Comment ça s'appelle ? » (Pico, Nova) et de « Quelle heure est-il ? » (Nova) : elles disent un son, un nom ou une heure, sans l'écrire |
 | Étape | un pas d'un exercice qui en a plusieurs (la pomme, d'un organe à l'autre ; les planètes à ranger) : sa question, ses aides, ses essais |
+| Rang, parade, rencontre | l'orchestre de Kiki : la notoriété d'un instrument, de 1 (le piano) à 4 (la sanza) ; trois instruments nouveaux à écouter au début d'une partie ; un seul, juste avant sa première question |
 | Bord, repères, copie | le miroir de Kiki : le contour de la moitié à dessiner ; ses points verts (niveau 3) ; l'erreur classique, la moitié recopiée sans être retournée |
 | Zone, pivot, trajet | le contour d'une partie à toucher, l'axe d'une pièce du pantin, le chemin de la pomme : relevés sur les dessins par l'atelier, au catalogue des images |
 | Explorateur, Premiers pas | les deux parcours d'un profil ; le second est pour un enfant plus jeune (3-4 ans) |

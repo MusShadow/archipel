@@ -344,7 +344,9 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
     const acts = all.filter((e) => e.island === id);
     if (!acts.length) { sfx.soft(); say(dortEncore(id)); return; }
     sfx.tap();
-    const advised = acts.find((a) => missionActs.includes(a.id)) ?? acts.find((a) => a.plan && ok(a, p!)) ?? acts.find((a) => ok(a, p!));
+    // (les tests de bout en bout peuvent choisir le lieu conseillé : __archipelTest.conseil)
+    const essai = (globalThis as { __archipelTest?: { conseil?: string } }).__archipelTest?.conseil;
+    const advised = (essai ? acts.find((a) => a.id === essai) : undefined) ?? acts.find((a) => missionActs.includes(a.id)) ?? acts.find((a) => a.plan && ok(a, p!)) ?? acts.find((a) => ok(a, p!));
     // Île dessinée : Plume s'envole vers elle, puis son écran s'ouvre (chaque lieu y ouvre son activité). Pendant le vol,
     // les autres appuis sont ignorés : la première île choisie l'emporte.
     if (dessinee(id, acts)) {

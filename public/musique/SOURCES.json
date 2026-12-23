@@ -1,0 +1,778 @@
+{
+ "_": "Les sons de « L'orchestre de Kiki » : de vrais enregistrements d'instruments, une note par fichier d'origine, assemblés en petites phrases (coupés, transposés, mis au même volume, encodés en MP3). La contrebasse, le gong doux et le tambour doux ont leurs aigus un peu relevés : ils seraient presque muets sur le petit haut-parleur d'une tablette. Pour chaque son, les fichiers d'origine.",
+ "sources": {
+  "VCSL": {
+   "nom": "Versilian Community Sample Library",
+   "auteur": "Versilian Studios et contributeurs",
+   "licence": "CC0 1.0",
+   "adresse": "https://github.com/sgossner/VCSL",
+   "version": "c1ea7bcc"
+  },
+  "VSCO-2-CE": {
+   "nom": "VSCO 2 Community Edition",
+   "auteur": "Versilian Studios et contributeurs",
+   "licence": "CC0 1.0",
+   "adresse": "https://github.com/sgossner/VSCO-2-CE",
+   "version": "44030090"
+  },
+  "midi-js-soundfonts": {
+   "nom": "FluidR3 GM, dans midi-js-soundfonts",
+   "auteur": "Frank Wen (FluidR3 GM) ; Benjamin Gleitzman (midi-js-soundfonts)",
+   "licence": "CC BY 3.0",
+   "adresse": "https://github.com/gleitz/midi-js-soundfonts",
+   "version": "044fab8e"
+  }
+ },
+ "sons": {
+  "accordeon": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/accordion-mp3/B4.mp3",
+    "FluidR3_GM/accordion-mp3/C3.mp3",
+    "FluidR3_GM/accordion-mp3/C5.mp3",
+    "FluidR3_GM/accordion-mp3/D4.mp3",
+    "FluidR3_GM/accordion-mp3/D5.mp3",
+    "FluidR3_GM/accordion-mp3/E4.mp3",
+    "FluidR3_GM/accordion-mp3/E5.mp3",
+    "FluidR3_GM/accordion-mp3/G2.mp3",
+    "FluidR3_GM/accordion-mp3/G4.mp3"
+   ]
+  },
+  "balafon": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Balafon/Hard Mallet/EthnicXylo_hardM_C4_vl3_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Balafon/Hard Mallet/EthnicXylo_hardM_F3_vl3_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Balafon/Hard Mallet/EthnicXylo_hardM_F4_vl3_rr1_Mid.wav"
+   ]
+  },
+  "banjo": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/banjo-mp3/B3.mp3",
+    "FluidR3_GM/banjo-mp3/B4.mp3",
+    "FluidR3_GM/banjo-mp3/C5.mp3",
+    "FluidR3_GM/banjo-mp3/D4.mp3",
+    "FluidR3_GM/banjo-mp3/D5.mp3",
+    "FluidR3_GM/banjo-mp3/E4.mp3",
+    "FluidR3_GM/banjo-mp3/G3.mp3",
+    "FluidR3_GM/banjo-mp3/G4.mp3"
+   ]
+  },
+  "basson": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Bassoon/vib/PSBassoon_A1_v2_1.wav",
+    "Woodwinds/Bassoon/vib/PSBassoon_C2_v2_1.wav",
+    "Woodwinds/Bassoon/vib/PSBassoon_G1_v2_1.wav",
+    "Woodwinds/Bassoon/vib/PSBassoon_G2_v2_1.wav"
+   ]
+  },
+  "batterie": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_stick_f1.wav",
+    "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav",
+    "Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr1_Mid.wav",
+    "Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v4_rr1_Mid.wav"
+   ]
+  },
+  "carillon": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C6_01.wav",
+    "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav"
+   ]
+  },
+  "clarinette": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav"
+   ]
+  },
+  "clarinette-aigu": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v2_rr1_sum.wav"
+   ]
+  },
+  "clarinette-grave": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav"
+   ]
+  },
+  "clavecin": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C3_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C4_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D3_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D4_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E3_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E4_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_F#3_rr1_Main.wav",
+    "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#3_rr1_Main.wav"
+   ]
+  },
+  "cloches": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Tubular Bells 1/chimes_E4_pp_rr3.wav"
+   ]
+  },
+  "congas": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Conga/Conga_HitFM_v2_rr1_Sum.wav",
+    "Membranophones/Struck Membranophones/Conga/Conga_HitN_v3_rr1_Sum.wav",
+    "Membranophones/Struck Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+    "Membranophones/Struck Membranophones/Conga/Tumba_HitN_v2_rr1_Sum.wav"
+   ]
+  },
+  "contrebasse": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav"
+   ]
+  },
+  "cor": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+    "Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav"
+   ]
+  },
+  "cornemuse": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/bagpipe-mp3/A3.mp3",
+    "FluidR3_GM/bagpipe-mp3/A4.mp3",
+    "FluidR3_GM/bagpipe-mp3/B4.mp3",
+    "FluidR3_GM/bagpipe-mp3/Db5.mp3",
+    "FluidR3_GM/bagpipe-mp3/E5.mp3"
+   ]
+  },
+  "cymbales": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_ff2.wav",
+    "Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_short1.wav"
+   ]
+  },
+  "cymbales-court": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_short1.wav"
+   ]
+  },
+  "cymbales-long": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_ff2.wav"
+   ]
+  },
+  "derbouka": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr1.wav",
+    "Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr1.wav",
+    "Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl2_rr1.wav"
+   ]
+  },
+  "didgeridoo": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Lip Aerophones/Didgeridoo/Didgeridoo1_Phrase3_Main.wav"
+   ]
+  },
+  "flute-a-bec": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_C4_rr1_Main.wav",
+    "Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_D4_rr1_Main.wav",
+    "Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_E4_rr1_Main.wav"
+   ]
+  },
+  "flute-de-pan": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/pan_flute-mp3/A4.mp3",
+    "FluidR3_GM/pan_flute-mp3/Ab4.mp3",
+    "FluidR3_GM/pan_flute-mp3/B4.mp3",
+    "FluidR3_GM/pan_flute-mp3/C5.mp3",
+    "FluidR3_GM/pan_flute-mp3/D5.mp3",
+    "FluidR3_GM/pan_flute-mp3/E4.mp3",
+    "FluidR3_GM/pan_flute-mp3/E5.mp3"
+   ]
+  },
+  "flute-traversiere": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+    "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav"
+   ]
+  },
+  "flute-traversiere-court": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav"
+   ]
+  },
+  "flute-traversiere-long": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav"
+   ]
+  },
+  "gong": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Gong 1/gong_f.wav"
+   ]
+  },
+  "gong-doux": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Gong 1/gong_p.wav"
+   ]
+  },
+  "gong-fort": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Gong 1/gong_f.wav"
+   ]
+  },
+  "grelots": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr2_Mid.wav"
+   ]
+  },
+  "guiro": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Guiro/Guiro_Fast_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Guiro/Guiro_Hit_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Guiro/Guiro_Slow_rr2_Mid.wav"
+   ]
+  },
+  "guitare": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/B3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/C3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/C4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/D3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/D4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/E3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/E4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/G2.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/G3.mp3"
+   ]
+  },
+  "guitare-aigu": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/B5.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/E5.mp3"
+   ]
+  },
+  "guitare-electrique": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/overdriven_guitar-mp3/A3.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/B3.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/D4.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/E3.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/E4.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/G3.mp3",
+    "FluidR3_GM/overdriven_guitar-mp3/G4.mp3"
+   ]
+  },
+  "guitare-grave": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/B2.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/E2.mp3"
+   ]
+  },
+  "harmonica": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_C4.wav",
+    "Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_E3.wav",
+    "Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_E4.wav",
+    "Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Normal/Hohner-Special20_Normal_G4.wav"
+   ]
+  },
+  "harpe": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_B3_mf1.wav",
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_B5_mf1.wav",
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_C5_mf1.wav",
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_E5_mf1.wav",
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_F4_mf1.wav",
+    "Chordophones/Composite Chordophones/Concert Harp/KSHarp_G5_mf1.wav"
+   ]
+  },
+  "hautbois": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v3_Main.wav",
+    "Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav",
+    "Woodwinds/Oboe/Vib/Oboe_Vib_F4_v3_Main.wav"
+   ]
+  },
+  "jeu-clarinette": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav",
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav"
+   ]
+  },
+  "jeu-contrebasse": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+    "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav"
+   ]
+  },
+  "jeu-flute-traversiere": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+    "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+    "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+    "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav"
+   ]
+  },
+  "jeu-guitare": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/C3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/C4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/E4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/F4.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/G3.mp3",
+    "FluidR3_GM/acoustic_guitar_nylon-mp3/G4.mp3"
+   ]
+  },
+  "jeu-maracas": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Down_rr1.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Down_rr2.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Up_rr1.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Up_rr2.wav"
+   ]
+  },
+  "jeu-piano": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#3_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#4_vl2_rr1.wav"
+   ]
+  },
+  "jeu-tambour": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl2_rr1.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl2_rr2.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl4_rr1.wav"
+   ]
+  },
+  "jeu-tambourin": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav"
+   ]
+  },
+  "jeu-triangle": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Triangles/Legacy/3/triangle3_hit_mf.wav"
+   ]
+  },
+  "jeu-trompette": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D#3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F2_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav"
+   ]
+  },
+  "jeu-violon": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav"
+   ]
+  },
+  "jeu-violoncelle": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/cello-mp3/A3.mp3",
+    "FluidR3_GM/cello-mp3/C3.mp3",
+    "FluidR3_GM/cello-mp3/D3.mp3",
+    "FluidR3_GM/cello-mp3/E3.mp3",
+    "FluidR3_GM/cello-mp3/F3.mp3",
+    "FluidR3_GM/cello-mp3/G2.mp3",
+    "FluidR3_GM/cello-mp3/G3.mp3"
+   ]
+  },
+  "jeu-xylophone": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C5_ff_01_far.wav",
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C6_ff_01_far.wav",
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_G5_ff_01_far.wav"
+   ]
+  },
+  "maracas": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Down_rr1.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Down_rr2.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Up_rr1.wav",
+    "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerDouble_Up_rr2.wav"
+   ]
+  },
+  "ocarina": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_A4.wav",
+    "Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_C#4.wav",
+    "Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_E4.wav",
+    "Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_F#4.wav"
+   ]
+  },
+  "orgue": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A3.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A4.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C3.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C4.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#3.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#4.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#3.wav",
+    "Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#4.wav"
+   ]
+  },
+  "piano": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#4_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D5_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E3_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E5_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#2_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#3_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#4_vl3_rr1.wav"
+   ]
+  },
+  "piano-aigu": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C7_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#7_vl3_rr1.wav"
+   ]
+  },
+  "piano-doux": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl2_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#4_vl2_rr1.wav"
+   ]
+  },
+  "piano-fort": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl4_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl4_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl4_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#4_vl4_rr1.wav"
+   ]
+  },
+  "piano-grave": {
+   "source": "VCSL",
+   "fichiers": [
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C2_vl3_rr1.wav",
+    "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#2_vl3_rr1.wav"
+   ]
+  },
+  "sanza": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav",
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav",
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav",
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav",
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2.wav",
+    "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav"
+   ]
+  },
+  "saxophone": {
+   "source": "VCSL",
+   "fichiers": [
+    "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl3_rr1.wav",
+    "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl3_rr1.wav",
+    "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav",
+    "Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl3_rr1.wav"
+   ]
+  },
+  "sitar": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/sitar-mp3/C3.mp3",
+    "FluidR3_GM/sitar-mp3/C4.mp3",
+    "FluidR3_GM/sitar-mp3/D4.mp3",
+    "FluidR3_GM/sitar-mp3/E4.mp3",
+    "FluidR3_GM/sitar-mp3/G3.mp3",
+    "FluidR3_GM/sitar-mp3/G4.mp3"
+   ]
+  },
+  "steel-drum": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/steel_drums-mp3/A5.mp3",
+    "FluidR3_GM/steel_drums-mp3/C5.mp3",
+    "FluidR3_GM/steel_drums-mp3/D5.mp3",
+    "FluidR3_GM/steel_drums-mp3/E5.mp3",
+    "FluidR3_GM/steel_drums-mp3/F5.mp3",
+    "FluidR3_GM/steel_drums-mp3/G5.mp3"
+   ]
+  },
+  "tambour": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl2_rr1.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl2_rr2.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl4_rr1.wav"
+   ]
+  },
+  "tambour-doux": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl1_rr1.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl1_rr2.wav"
+   ]
+  },
+  "tambour-fort": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl4_rr1.wav",
+    "Membranophones/Struck Membranophones/Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl4_rr2.wav"
+   ]
+  },
+  "tambourin": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v2_rr1_Mid.wav",
+    "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav"
+   ]
+  },
+  "timbales": {
+   "source": "VCSL",
+   "fichiers": [
+    "Membranophones/Struck Membranophones/Timpani 1/Hit/Timpani2_Hit_v4_rr1_Sum.wav",
+    "Membranophones/Struck Membranophones/Timpani 1/Hit/Timpani3_Hit_v4_rr1_Sum.wav"
+   ]
+  },
+  "triangle": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Triangles/Legacy/2/triangle2_roll.wav",
+    "Idiophones/Struck Idiophones/Triangles/Legacy/3/triangle3_hit_mf.wav"
+   ]
+  },
+  "triangle-court": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Triangles/Legacy/3/triangle3_hit_mf.wav"
+   ]
+  },
+  "triangle-long": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Triangles/Legacy/3/triangle3_hit_mf.wav"
+   ]
+  },
+  "trombone": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Tenor Trombone/vib/tenortbn_vib_C2_v1_1.wav",
+    "Brass/Tenor Trombone/vib/tenortbn_vib_C3_v1_1.wav",
+    "Brass/Tenor Trombone/vib/tenortbn_vib_F2_v1_1.wav",
+    "Brass/Tenor Trombone/vib/tenortbn_vib_G#2_v1_1.wav"
+   ]
+  },
+  "trompette": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F4_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav"
+   ]
+  },
+  "trompette-court": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav"
+   ]
+  },
+  "trompette-doux": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v1_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v1_rr1.wav"
+   ]
+  },
+  "trompette-fort": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav",
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav"
+   ]
+  },
+  "trompette-long": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav"
+   ]
+  },
+  "tuba": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Brass/Tuba/sus/Tuba3_sus_A#0_v3_rr1_Mid.wav",
+    "Brass/Tuba/sus/Tuba3_sus_D#1_v3_rr1_Mid.wav",
+    "Brass/Tuba/sus/Tuba3_sus_F1_v3_rr1_Mid.wav"
+   ]
+  },
+  "violon": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav"
+   ]
+  },
+  "violon-aigu": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav"
+   ]
+  },
+  "violon-court": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav"
+   ]
+  },
+  "violon-doux": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav"
+   ]
+  },
+  "violon-fort": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav"
+   ]
+  },
+  "violon-grave": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav",
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav"
+   ]
+  },
+  "violon-long": {
+   "source": "VSCO-2-CE",
+   "fichiers": [
+    "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav"
+   ]
+  },
+  "violoncelle": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/cello-mp3/A3.mp3",
+    "FluidR3_GM/cello-mp3/B3.mp3",
+    "FluidR3_GM/cello-mp3/D3.mp3",
+    "FluidR3_GM/cello-mp3/G2.mp3"
+   ]
+  },
+  "violoncelle-aigu": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/cello-mp3/C5.mp3",
+    "FluidR3_GM/cello-mp3/G5.mp3"
+   ]
+  },
+  "violoncelle-grave": {
+   "source": "midi-js-soundfonts",
+   "fichiers": [
+    "FluidR3_GM/cello-mp3/C2.mp3",
+    "FluidR3_GM/cello-mp3/G2.mp3"
+   ]
+  },
+  "xylophone": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C5_ff_01_far.wav",
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C6_ff_01_far.wav",
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_G5_ff_01_far.wav"
+   ]
+  },
+  "xylophone-aigu": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C7_ff_01_far.wav"
+   ]
+  },
+  "xylophone-grave": {
+   "source": "VCSL",
+   "fichiers": [
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_C5_ff_01_far.wav",
+    "Idiophones/Struck Idiophones/Xylophone/Medium Mallets/Xylo_Medium_G4_ff_01_far.wav"
+   ]
+  }
+ }
+}

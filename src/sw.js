@@ -4,7 +4,8 @@
 // seuls les fichiers nouveaux sont téléchargés. Les polices sont embarquées et gardées de même : aucun appel extérieur.
 const CACHE = "archipel2-__VERSION__";
 const VOIX = "archipel2-voix";
-// Illustrations et imagier : adresses à empreinte (?v=…), gardées à part d'une version à l'autre, comme la voix.
+// Illustrations, imagier et sons des instruments : adresses à empreinte (?v=…), gardées à part d'une version à l'autre,
+// comme la voix.
 const IMAGES = "archipel2-images";
 const IMAGES_FILES = __IMAGES_FILES__;
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
@@ -65,7 +66,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin === self.location.origin) {
     // Voix, images et polices : fichiers qui ne changent jamais (leur adresse change avec leur contenu) → copie gardée d'abord.
     const fixe = url.pathname.includes("/voix/") ? VOIX
-      : url.pathname.includes("/illustrations/") || url.pathname.includes("/imagier/") ? IMAGES
+      : /\/(illustrations|imagier|musique)\//.test(url.pathname) ? IMAGES
       : url.pathname.includes("/polices/") ? POLICES_CACHE : null;
     if (fixe) {
       event.respondWith(caches.open(fixe).then((cache) => cache.match(request).then((hit) => hit || fetch(request).then((response) => {

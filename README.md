@@ -40,7 +40,7 @@ La **livraison 6** (nouveaux contenus) est en cours : voir sa section, après ce
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
-Un archipel de huit îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin, émotions et corps, ciel, planètes et temps qui passe.
+Un archipel de huit îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin et musique, émotions et corps, ciel, planètes et temps qui passe.
 
 Principes : pas de publicité, pas d'achat, pas de compte, pas d'inconnus, pas d'accès libre à Internet.
 Les progrès restent sur l'appareil. Les séances sont courtes (12 minutes par défaut) et se terminent par un défi à faire hors écran.
@@ -785,6 +785,77 @@ sur les tracés de l'essai (page `#essai-trace`).
   scènes, la voix) ; parcours `tests/e2e/miroir.py` (au doigt, en paysage et en portrait ; il compare aussi, pixel par pixel,
   les deux moitiés de l'image finie, et le bord à suivre avec celui de l'image peinte).
 
+### Lot 5, 2e partie : l'orchestre de Kiki
+
+- **Un kiosque à musique sur l'île de l'Atelier** (D33) : quarante-cinq instruments, avec de vrais enregistrements, « des plus
+  connus aux plus difficiles à reconnaître » (`src/orchestre.ts`, `src/activities/orchestre.ts`,
+  `src/activities/orchestre_scene.ts`). Les dix premiers, presque tous les enfants les connaissent déjà : ils se voient et
+  s'écoutent dès le début. Les autres se voient d'abord, et se reconnaissent les yeux fermés au niveau suivant. Six niveaux :
+
+  | Niveau | Ce que fait l'enfant |
+  | --- | --- |
+  | 1 | trouver les plus connus (le piano, le violon, le tambour…), et les reconnaître à leur son, parmi des sons très différents |
+  | 2 | d'autres noms (la harpe, le saxophone, le gong…) ; comment on en joue : on souffle, on tape, on frotte, on pince |
+  | 3 | le son de ceux-là ; les noms de ceux qu'on connaît moins (le trombone, le banjo, la cornemuse…) ; dire le nom tout haut |
+  | 4 | leur son ; un son grave ou aigu, fort ou doux, long ou court |
+  | 5 | les plus rares (le basson, le sitar, l'ocarina…), et des sons qui se ressemblent (le violon ou le violoncelle ?) |
+  | 6 | le son des plus rares ; ranger les instruments : cordes, vents, percussions |
+
+- **Un instrument nouveau se présente avant qu'on en parle** : trois à la fois au début d'une partie, sur la scène du kiosque, que
+  l'enfant touche pour les écouter (son nom, son son tout de suite, puis comment on en joue) ; ou un seul, juste avant sa
+  première question. L'appli se souvient de ceux qu'il a vraiment entendus. Les dix plus connus sont présentés aussi, mais
+  peuvent être demandés tout de suite.
+- **Le rideau cache l'instrument qui joue** : l'oreille travaille seule. Reconnu, il apparaît et rejoue. Toucher le kiosque le
+  fait réentendre, et ce que Plume n'avait pas fini de dire est dit après. Une réponse fausse se fait entendre à son tour, puis
+  le son qu'on cherche : l'enfant compare. Des notes montent au-dessus de l'instrument qui joue, jamais d'un autre.
+- **À la fin, son orchestre.** Six instruments jouent « Frère Jacques », et l'enfant les fait entrer et sortir du doigt. Ils
+  restent toujours en mesure ; la musique se fait toute petite quand Plume parle, se tait derrière une fenêtre, et s'arrête dès
+  qu'il revient à la carte.
+- **De vrais sons, gardés hors ligne** (`public/musique/`, 90 fichiers, 2,7 Mo ; la source de chacun dans `SOURCES.json`). Des
+  enregistrements d'instruments, libres de droits, assemblés en petites phrases, puis choisis à l'écoute par le propriétaire.
+  Deux ne sont pas tout à fait l'instrument dessiné : pour les maracas, un petit shaker ; pour les cloches, des cloches
+  d'orchestre en tubes. Quatre sons presque muets sur un petit haut-parleur (la contrebasse, seule et dans le concert, le gong et
+  le tambour joués tout doux) ont leurs aigus un peu relevés.
+- Un son s'écrit dans la phrase (`src/musique.ts`) : « Écoute. ♪violon♪ Quel instrument joue ? ». La voix dit les mots, l'appli
+  joue le son à sa place : l'oreille, la lecture des réponses et « Répondre après la question » marchent comme partout. L'enfant
+  ne voit jamais cette écriture.
+- **Une seule réponse se défend.** Deux instruments au son presque pareil ne sont face à face qu'aux deux derniers niveaux, et
+  seulement des paires qu'une oreille attentive distingue ; deux gestes presque vrais, jamais (pincer et gratter). Pour « Quel
+  instrument a des touches ? », rien qui ait des pistons ou des clés. Un son seul n'est dit grave ou aigu que s'il l'est
+  nettement : jamais celui du xylophone, dont les notes graves sont déjà hautes. Le piano, l'orgue, le clavecin et l'accordéon ne
+  sont pas demandés dans les familles : ils sont à cheval sur deux.
+- **Une aide ne souffle pas une réponse fausse.** « Comme un très grand violon » ferait chercher le violon : quand ce qu'on dit d'un
+  instrument en nomme un autre parmi les réponses, Plume dit plutôt comment on en joue.
+- « Premiers pas » : les deux premiers niveaux, deux réponses pour commencer.
+- Compétences : ART.MUSIQUE.NOMMER, ART.MUSIQUE.GESTE, ART.MUSIQUE.ECOUTER, ART.MUSIQUE.SON, ART.MUSIQUE.FAMILLES.
+- L'ordre des instruments, du plus connu au plus rare, est une estimation [proposition] : il se règle dans `src/orchestre.ts`
+  (`rang`), un nombre par instrument.
+- Ce que l'activité retient, relu en décembre 2026 :
+
+  | Ce que l'activité retient | Source |
+  | --- | --- |
+  | Avant 4 ans, on tape, on secoue, on gratte, on frotte ; vers 4 ans, on associe un instrument à un personnage de *Pierre et le loup*, on distingue un son bref ou tenu, grave ou aigu ; vers 5 ans, on reconnaît les instruments, et le fort et le doux | [programme de maternelle, mai 2026](https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf) |
+  | Le violoncelle : on en joue assis ; la contrebasse : on frotte ses cordes avec l'archet, ou on les pince | Académie de Normandie : [violoncelle](https://prim50.ac-normandie.fr/IMG/pdf/violoncelle.pdf), [contrebasse](https://prim14.ac-normandie.fr/IMG/pdf/contrebasse.pdf) |
+  | La contrebasse se joue debout, ou assis sur un tabouret haut | [Thomann](https://www.thomann.fr/instruments_cordes.html) (magasin de musique) |
+  | Trois familles : cordes, vents, percussions | [Philharmonie de Paris](https://drop.philharmoniedeparis.fr/CMDP/CMDP000014600/dp-princesse-lointaine-2024.pdf) |
+  | Le hautbois, deux lames de roseau ; l'harmonica, on souffle et on aspire ; la cornemuse, une poche d'air ; la flûte de Pan, un tuyau par note | [fiches des bois](https://pedagogie.ac-orleans-tours.fr/fileadmin/user_upload/Action_culturelle_41/ID_famille_Bois.pdf) (académie d'Orléans-Tours) |
+  | Le cor, un long tube enroulé sur lui-même ; le tuba, le plus grave des cuivres ; le trombone et sa coulisse | [fiches des cuivres](https://pedagogie.ac-orleans-tours.fr/fileadmin/user_upload/Action_culturelle_41/ID_famille_cuivres.pdf) (même académie) |
+  | Les cymbales, deux disques de métal frappés l'un contre l'autre ; les timbales, un bassin de métal et une peau ; le tambourin, frappé ou secoué | [fiches des percussions](https://pedagogie.ac-orleans-tours.fr/fileadmin/user_upload/Action_culturelle_41/ID_famille_percussions.pdf) (même académie) |
+  | Le basson, un tube d'environ deux mètres et demi, replié | [Universalis](https://www.universalis.fr/encyclopedie/basson/), [Yamaha](https://www.yamaha.com/en/musical_instrument_guide/bassoon/structure) |
+  | Le clavecin pince ses cordes ; le didgeridoo vient d'Australie ; le balafon, des calebasses sous ses lames | Larousse : [clavecin](https://www.larousse.fr/dictionnaires/francais/clavecin/16449), [didjéridou](https://www.larousse.fr/dictionnaires/francais/didjeridoo/10909906), [balafon](https://www.larousse.fr/encyclopedie/musdico/balafon/166029) |
+  | L'ocarina, en forme d'œuf, souvent en terre cuite ; la sanza, des lames pincées avec les pouces ; le sitar vient de l'Inde | Universalis : [ocarina](https://www.universalis.fr/dictionnaire/ocarina/), [sanza](https://www.universalis.fr/encyclopedie/sanza/), [sitar](https://www.universalis.fr/encyclopedie/sitar/) |
+  | Le steel drum vient de Trinité ; le güiro, un bâton frotté sur des rainures | [Philharmonie de Paris](https://philharmoniedeparis.fr/fr/programmation/pratique-musicale-adulte-cycles-25-26), [Wikipédia](https://en.wikipedia.org/wiki/G%C3%BCiro) |
+
+- Images : le kiosque, son rideau, l'estrade, trois notes, trois boîtes à musique, sept gestes et 40 instruments peints
+  (`scripts/illustration/orchestre.py`), avec les cordes de ceux dont on parle des cordes ; les cinq autres viennent de l'imagier.
+- Voix : 376 clips nouveaux, dans le fichier « atelier », contrôlés comme les autres. Couverture de la voix, tout compris : 100 %.
+- Tests : `tests/orchestre.test.ts` (ce qu'on dit de chaque instrument, écrit une seconde fois à part ; les choix proposés, les
+  niveaux, les aides, les scènes, le moteur du concert, la voix) ; parcours `tests/e2e/orchestre.py` (au doigt, en paysage et en
+  portrait ; il écoute aussi ce qui sort du moteur audio, avec et sans Internet).
+- **Pour toutes les activités** : après « Revenir à la carte ? », « Non, je reste », ce que la fenêtre avait coupé est redit (la
+  question, les réponses, une aide, la présentation d'un exercice, la consigne d'une scène). Sur les îles, la bulle de Plume choisit une place où rien ne la couvre, et ne
+  cache pas le lieu qu'elle conseille (mesuré pour chaque lieu dans `tests/e2e/accessibilite.py`).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -842,6 +913,7 @@ python3 tests/e2e/corps.py        # Mon corps au doigt : chaque partie de chaque
 python3 tests/e2e/espace.py       # l'île du Ciel au doigt : la carte à huit îles, chaque astre, les exercices et leurs aides, la visite, le compte à rebours (shots-espace) ; SEUL=ciel,terre pour quelques parties
 python3 tests/e2e/temps.py        # l'horloge et le calendrier de Nova au doigt : aiguilles, réveil, roue, train, page du mois, aides, scènes, rotation (shots-temps) ; SEUL=horloge,mois pour quelques parties
 python3 tests/e2e/miroir.py       # le miroir de Kiki au doigt : moitiés, reflets, points, aides, scènes, rotation, pixels des deux moitiés (shots-miroir) ; SEUL=dessiner,points pour quelques parties
+python3 tests/e2e/orchestre.py    # l'orchestre de Kiki au doigt : questions, rideau, ce qui se redit après une coupure, scènes, aides, et les sons mesurés à la sortie, hors ligne aussi (shots-orchestre) ; SEUL=questions,vrai pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -857,7 +929,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 104 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 106 écrans, cibles de 78 px au doigt et jamais recouvertes, la bulle de Plume pour chaque lieu, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -926,12 +998,15 @@ embarquées, gardées hors ligne par le service worker).
 | `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | L'horloge de Nova : l'heure en mots et en chiffres, les heures demandées et leurs leurres (sans DOM, testé) ; les exercices ; l'horloge et le réveil à régler, le tour d'aiguille, la découverte, le coucou |
 | `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | Le calendrier de Nova : moments, saisons, jours, mois, date du jour (sans DOM, testé) ; les exercices ; le train, l'arbre et la roue, la page du mois |
 | `src/miroir.ts`, `src/miroir_formes.ts`, `src/activities/miroir.ts`, `miroir_scene.ts` | Le miroir de Kiki : moitiés, reflets, figures sur des points, l'erreur classique reconnue (sans DOM, testé) ; les bords des images, générés par l'atelier ; les exercices ; la planche, le pli de la feuille, les scènes |
-| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier et au miroir |
+| `src/orchestre.ts`, `src/activities/orchestre.ts`, `orchestre_scene.ts` | L'orchestre de Kiki : les 45 instruments, leurs gestes, leurs familles, ce qui se confond à l'œil ou à l'oreille (sans DOM, testé) ; les exercices ; le kiosque, la parade, le concert |
+| `src/musique.ts` | Un son d'instrument écrit dans une phrase (« Écoute. ♪violon♪ Quel instrument joue ? ») : la voix et le son, dans l'ordre (sans DOM, testé) |
+| `public/musique/` | Les sons des instruments, leurs parties de « Frère Jacques », et la source de chacun (`SOURCES.json`) |
+| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier, au miroir et à l'orchestre |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
 | `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps, l'espace, l'horloge) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
-| `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |
+| `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés, sons des instruments et concert |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |
 | `scripts/voix/` | Inventaire des phrases, liste des clips, génération et contrôle du pack de voix |
 | `public/voix/` | Le pack de voix publié : index et paquets audio (noms à empreinte) |
@@ -983,6 +1058,11 @@ Le mode d'emploi complet (installation d'Archipel 2 sur l'écran d'accueil, repr
   Honnet, Alexandros Lazaridis, Philip N. Garner, Junichi Yamagishi, 2017, https://datashare.ed.ac.uk/handle/10283/2353),
   sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) ; modifiés : un court extrait de chaque
   enregistrement, tenu ou coupé court, hauteur et volume ajustés. La source de chacun est dans `voix/sons/SOURCES.json`.
+- **Instruments** (« L'orchestre de Kiki ») : *Versilian Community Sample Library* et *VSCO 2 Community Edition* (Versilian
+  Studios et contributeurs, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr)) ; *FluidR3 GM* de Frank Wen,
+  dans [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts), sous licence
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.fr). Modifiés : des notes choisies, assemblées en courtes phrases,
+  volume ajusté. La source de chacun est dans `public/musique/SOURCES.json` ; l'espace parent les cite aussi.
 - Génération : [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0). Contrôle des clips, outils non
   distribués : *Parakeet TDT 0.6B v3* (NVIDIA, CC-BY-4.0) et eSpeak NG (GPL-3.0).
 - Voix écartées après essai : Kokoro v1.0 (« ff_siwis ») et Piper (« siwis », « upmc »), moins nettes en français.

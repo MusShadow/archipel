@@ -1587,6 +1587,18 @@
      616,
      140,
      -104
+    ],
+    "chants": [
+     484,
+     582,
+     168,
+     -38
+    ],
+    "histoires": [
+     852,
+     636,
+     190,
+     -56
     ]
    },
    "vivant": {
@@ -2139,6 +2151,14 @@
     726,
     330
    ],
+   "perchoirs": {
+    "dechets": [
+     786,
+     664,
+     186,
+     -92
+    ]
+   },
    "vivant": {
     "etincelles": [
      [
@@ -2225,15 +2245,6 @@
       137.5
      ]
     },
-    "D": {
-     "fichier": "iles/atelier/remplissage-D.webp",
-     "boite": [
-      488.0,
-      226.5,
-      203.0,
-      205.5
-     ]
-    },
     "E": {
      "fichier": "iles/atelier/remplissage-E.webp",
      "boite": [
@@ -2270,6 +2281,15 @@
       331.5,
       231.0,
       204.5
+     ]
+    },
+    "orchestre": {
+     "fichier": "iles/atelier/lieu-orchestre.webp",
+     "boite": [
+      456.0,
+      221.5,
+      276.0,
+      246.5
      ]
     }
    },
@@ -2387,7 +2407,8 @@
    },
    "lieuxEmplacement": {
     "dessin": "A",
-    "miroir": "B"
+    "miroir": "B",
+    "orchestre": "D"
    },
    "pastilles": {
     "dessin": [
@@ -2397,6 +2418,10 @@
     "miroir": [
      842,
      584
+    ],
+    "orchestre": [
+     590,
+     474
     ]
    },
    "plume": [
@@ -2909,6 +2934,14 @@
     726,
     330
    ],
+   "perchoirs": {
+    "monDrapeau": [
+     508,
+     366,
+     132,
+     -62
+    ]
+   },
    "vivant": {
     "etincelles": [
      [
@@ -13579,6 +13612,861 @@
     640
    ],
    "module": "miroir"
+  },
+  "orchestre/piano": {
+   "fichier": "orchestre/piano.webp",
+   "boite": [
+    20.6,
+    36.5,
+    293.5,
+    277.6
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/clavecin": {
+   "fichier": "orchestre/clavecin.webp",
+   "boite": [
+    18.2,
+    30.6,
+    292.9,
+    283.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/orgue": {
+   "fichier": "orchestre/orgue.webp",
+   "boite": [
+    20.0,
+    21.8,
+    281.8,
+    296.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/violoncelle": {
+   "fichier": "orchestre/violoncelle.webp",
+   "boite": [
+    19.4,
+    13.5,
+    272.4,
+    306.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/contrebasse": {
+   "fichier": "orchestre/contrebasse.webp",
+   "boite": [
+    29.4,
+    0.0,
+    261.8,
+    320.0
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/guitare": {
+   "fichier": "orchestre/guitare.webp",
+   "boite": [
+    40.6,
+    0.0,
+    233.5,
+    299.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/harpe": {
+   "fichier": "orchestre/harpe.webp",
+   "boite": [
+    51.2,
+    22.9,
+    218.2,
+    297.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/sitar": {
+   "fichier": "orchestre/sitar.webp",
+   "boite": [
+    52.9,
+    4.1,
+    224.1,
+    288.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/xylophone": {
+   "fichier": "orchestre/xylophone.webp",
+   "boite": [
+    11.8,
+    47.1,
+    297.6,
+    237.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/carillon": {
+   "fichier": "orchestre/carillon.webp",
+   "boite": [
+    18.2,
+    34.7,
+    287.1,
+    249.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/balafon": {
+   "fichier": "orchestre/balafon.webp",
+   "boite": [
+    11.8,
+    26.5,
+    299.4,
+    283.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/triangle": {
+   "fichier": "orchestre/triangle.webp",
+   "boite": [
+    44.7,
+    0.0,
+    268.8,
+    261.8
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/tambourin": {
+   "fichier": "orchestre/tambourin.webp",
+   "boite": [
+    26.5,
+    37.1,
+    268.8,
+    272.9
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/cymbales": {
+   "fichier": "orchestre/cymbales.webp",
+   "boite": [
+    38.8,
+    15.3,
+    247.6,
+    298.8
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/gong": {
+   "fichier": "orchestre/gong.webp",
+   "boite": [
+    14.1,
+    21.8,
+    295.9,
+    298.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/cloches": {
+   "fichier": "orchestre/cloches.webp",
+   "boite": [
+    8.2,
+    30.0,
+    305.3,
+    288.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/grelots": {
+   "fichier": "orchestre/grelots.webp",
+   "boite": [
+    25.9,
+    15.9,
+    269.4,
+    302.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/batterie": {
+   "fichier": "orchestre/batterie.webp",
+   "boite": [
+    0.0,
+    33.5,
+    320.0,
+    286.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/timbales": {
+   "fichier": "orchestre/timbales.webp",
+   "boite": [
+    8.2,
+    33.5,
+    300.6,
+    280.6
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/congas": {
+   "fichier": "orchestre/congas.webp",
+   "boite": [
+    33.5,
+    41.2,
+    254.7,
+    277.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/derbouka": {
+   "fichier": "orchestre/derbouka.webp",
+   "boite": [
+    71.2,
+    27.1,
+    178.8,
+    292.9
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/guiro": {
+   "fichier": "orchestre/guiro.webp",
+   "boite": [
+    24.1,
+    4.7,
+    285.3,
+    279.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/sanza": {
+   "fichier": "orchestre/sanza.webp",
+   "boite": [
+    62.9,
+    40.0,
+    194.1,
+    280.0
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/steel-drum": {
+   "fichier": "orchestre/steel-drum.webp",
+   "boite": [
+    30.0,
+    23.5,
+    261.2,
+    296.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/flute-a-bec": {
+   "fichier": "orchestre/flute-a-bec.webp",
+   "boite": [
+    24.1,
+    14.7,
+    263.5,
+    303.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/flute-de-pan": {
+   "fichier": "orchestre/flute-de-pan.webp",
+   "boite": [
+    28.2,
+    57.1,
+    262.9,
+    261.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/clarinette": {
+   "fichier": "orchestre/clarinette.webp",
+   "boite": [
+    28.8,
+    14.7,
+    249.4,
+    300.6
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/hautbois": {
+   "fichier": "orchestre/hautbois.webp",
+   "boite": [
+    36.5,
+    7.1,
+    248.8,
+    304.7
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/basson": {
+   "fichier": "orchestre/basson.webp",
+   "boite": [
+    77.6,
+    1.2,
+    198.2,
+    311.8
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/cor": {
+   "fichier": "orchestre/cor.webp",
+   "boite": [
+    4.7,
+    16.5,
+    292.4,
+    296.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/tuba": {
+   "fichier": "orchestre/tuba.webp",
+   "boite": [
+    39.4,
+    1.8,
+    253.5,
+    318.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/trombone": {
+   "fichier": "orchestre/trombone.webp",
+   "boite": [
+    29.4,
+    15.9,
+    290.6,
+    284.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/harmonica": {
+   "fichier": "orchestre/harmonica.webp",
+   "boite": [
+    17.6,
+    84.7,
+    288.2,
+    173.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/cornemuse": {
+   "fichier": "orchestre/cornemuse.webp",
+   "boite": [
+    45.3,
+    17.6,
+    260.6,
+    302.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/ocarina": {
+   "fichier": "orchestre/ocarina.webp",
+   "boite": [
+    30.0,
+    34.7,
+    267.1,
+    245.3
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/didgeridoo": {
+   "fichier": "orchestre/didgeridoo.webp",
+   "boite": [
+    8.8,
+    43.5,
+    297.1,
+    246.5
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-appuyer": {
+   "fichier": "orchestre/geste-appuyer.webp",
+   "boite": [
+    21.8,
+    2.4,
+    277.6,
+    298.8
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-gratter": {
+   "fichier": "orchestre/geste-gratter.webp",
+   "boite": [
+    27.6,
+    21.8,
+    292.4,
+    281.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-frotter": {
+   "fichier": "orchestre/geste-frotter.webp",
+   "boite": [
+    11.2,
+    21.8,
+    308.8,
+    281.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-pincer": {
+   "fichier": "orchestre/geste-pincer.webp",
+   "boite": [
+    0.0,
+    21.8,
+    297.1,
+    281.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-souffler": {
+   "fichier": "orchestre/geste-souffler.webp",
+   "boite": [
+    0.0,
+    7.6,
+    311.8,
+    248.2
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-taper": {
+   "fichier": "orchestre/geste-taper.webp",
+   "boite": [
+    22.9,
+    0.0,
+    297.1,
+    320.0
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/geste-secouer": {
+   "fichier": "orchestre/geste-secouer.webp",
+   "boite": [
+    78.8,
+    26.5,
+    225.3,
+    280.0
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/kiosque-fond": {
+   "fichier": "orchestre/kiosque-fond.webp",
+   "boite": [
+    0.0,
+    0.0,
+    900.0,
+    900.0
+   ],
+   "cadre": [
+    900,
+    900
+   ],
+   "module": "orchestre",
+   "rendu": 1.3
+  },
+  "orchestre/kiosque-devant": {
+   "fichier": "orchestre/kiosque-devant.webp",
+   "boite": [
+    0.0,
+    0.0,
+    900.0,
+    670.0
+   ],
+   "cadre": [
+    900,
+    900
+   ],
+   "module": "orchestre",
+   "rendu": 1.3
+  },
+  "orchestre/rideau": {
+   "fichier": "orchestre/rideau.webp",
+   "boite": [
+    0.0,
+    0.0,
+    436.2,
+    573.8
+   ],
+   "cadre": [
+    436,
+    576
+   ],
+   "module": "orchestre",
+   "rendu": 1.3
+  },
+  "orchestre/note-1": {
+   "fichier": "orchestre/note-1.webp",
+   "boite": [
+    27.1,
+    15.7,
+    85.0,
+    123.6
+   ],
+   "cadre": [
+    130,
+    150
+   ],
+   "module": "orchestre",
+   "rendu": 1.4
+  },
+  "orchestre/note-2": {
+   "fichier": "orchestre/note-2.webp",
+   "boite": [
+    1.4,
+    15.7,
+    111.4,
+    127.9
+   ],
+   "cadre": [
+    130,
+    150
+   ],
+   "module": "orchestre",
+   "rendu": 1.4
+  },
+  "orchestre/note-3": {
+   "fichier": "orchestre/note-3.webp",
+   "boite": [
+    27.1,
+    15.7,
+    55.7,
+    123.6
+   ],
+   "cadre": [
+    130,
+    150
+   ],
+   "module": "orchestre",
+   "rendu": 1.4
+  },
+  "orchestre/boite-corail": {
+   "fichier": "orchestre/boite-corail.webp",
+   "boite": [
+    21.2,
+    7.1,
+    232.9,
+    251.2
+   ],
+   "cadre": [
+    260,
+    260
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/boite-or": {
+   "fichier": "orchestre/boite-or.webp",
+   "boite": [
+    21.2,
+    7.1,
+    232.9,
+    251.2
+   ],
+   "cadre": [
+    260,
+    260
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/boite-lagon": {
+   "fichier": "orchestre/boite-lagon.webp",
+   "boite": [
+    21.2,
+    7.1,
+    232.9,
+    251.2
+   ],
+   "cadre": [
+    260,
+    260
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/flute-traversiere": {
+   "fichier": "orchestre/flute-traversiere.webp",
+   "boite": [
+    6.5,
+    65.9,
+    308.2,
+    192.9
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/gradin": {
+   "fichier": "orchestre/gradin.webp",
+   "boite": [
+    0.0,
+    3.1,
+    880.0,
+    186.9
+   ],
+   "cadre": [
+    880,
+    190
+   ],
+   "module": "orchestre",
+   "rendu": 1.3
+  },
+  "orchestre/violon": {
+   "fichier": "orchestre/violon.webp",
+   "boite": [
+    14.1,
+    27.1,
+    258.8,
+    284.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/guitare-electrique": {
+   "fichier": "orchestre/guitare-electrique.webp",
+   "boite": [
+    15.3,
+    15.9,
+    268.2,
+    304.1
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
+  },
+  "orchestre/banjo": {
+   "fichier": "orchestre/banjo.webp",
+   "boite": [
+    41.8,
+    12.9,
+    243.5,
+    282.4
+   ],
+   "cadre": [
+    320,
+    320
+   ],
+   "module": "orchestre",
+   "rendu": 1.7
   }
  }
 }

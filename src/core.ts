@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -130,6 +130,12 @@ export const SKILLS: SkillDef[] = [
   { id: "ART.MIROIR.DESSINER", domain: "atelier", label: "Dessiner l'autre moitié d'une image", palier: 2, dRef: 0.3, activity: "miroir" },
   { id: "ART.MIROIR.REFLET", domain: "atelier", label: "Le reflet dans l'eau : le haut devient le bas", palier: 3, dRef: 0.9, activity: "miroir" },
   { id: "ART.MIROIR.POINTS", domain: "atelier", label: "Finir une figure sur des points, en comptant", palier: 3, dRef: 1.3, activity: "miroir" },
+  // « L'orchestre de Kiki » (livraison 6, lot 5)
+  { id: "ART.MUSIQUE.NOMMER", domain: "atelier", label: "Nommer un instrument de musique", palier: 1, dRef: -0.4, activity: "orchestre" },
+  { id: "ART.MUSIQUE.GESTE", domain: "atelier", label: "Savoir comment on joue d'un instrument : souffler, taper, frotter…", palier: 1, dRef: -0.3, activity: "orchestre" },
+  { id: "ART.MUSIQUE.ECOUTER", domain: "atelier", label: "Reconnaître un instrument à son bruit", palier: 2, dRef: 0.4, activity: "orchestre" },
+  { id: "ART.MUSIQUE.SON", domain: "atelier", label: "Entendre un son grave ou aigu, fort ou doux, long ou court", palier: 2, dRef: 0.1, activity: "orchestre" },
+  { id: "ART.MUSIQUE.FAMILLES", domain: "atelier", label: "Ranger les instruments : cordes, vents, percussions", palier: 3, dRef: 0.7, activity: "orchestre" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },
   // Livraison 6, lot 2 : les sons des lettres (« Les sons de Mona »)
   { id: "LECT.SON.MONTRER", domain: "lecture", label: "Montrer la lettre d'un son entendu", palier: 1, dRef: -0.8, activity: "sons" },

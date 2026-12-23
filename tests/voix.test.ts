@@ -9,6 +9,7 @@ import { CRATES } from "../src/activities/dechets";
 import { binsFor } from "../src/activities/tri";
 import { optionText, type Ctx } from "../src/host";
 import { elideName, finalize, keyOf, plan, planText, stretch, textKey, tokenize, type VoixIndex } from "../src/voix";
+import { bouts } from "../src/musique";
 
 // Petit index fictif : chaque clé connue renvoie un clip.
 const lookupOf = (keys: string[]) => {
@@ -90,7 +91,8 @@ const dir = join(import.meta.dir, "../public/voix");
 const indexFile = existsSync(dir) ? readdirSync(dir).find((f) => /^index-.*\.json$/.test(f)) : undefined;
 describe.skipIf(!indexFile)("pack de voix : couverture", () => {
   const index: VoixIndex = indexFile ? JSON.parse(readFileSync(join(dir, indexFile), "utf8")) : ({} as VoixIndex);
-  const covered = (t: string, name: string | null = null) => planText(t, index, name) !== null;
+  // un instrument peut jouer au milieu d'une phrase (lot 5) : la voix dit chaque morceau à part
+  const covered = (t: string, name: string | null = null) => bouts(t).every((b) => b.son || planText(b.texte!, index, name) !== null);
 
   test("index cohérent avec ses paquets", () => {
     expect(index.paquets.length).toBeGreaterThan(1);

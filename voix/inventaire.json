@@ -10902,7 +10902,9 @@
    "sons:indice",
    "theatre:indice",
    "miroir:aide",
-   "miroir:indice"
+   "miroir:indice",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -11757,7 +11759,9 @@
    "atelierdrapeaux:indice",
    "motifs:indice",
    "miroir:aide",
-   "miroir:indice"
+   "miroir:indice",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -11812,7 +11816,9 @@
    "espace:aide",
    "espace:indice",
    "horloge:aiguilles",
-   "horloge:indice"
+   "horloge:indice",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -26825,13 +26831,15 @@
  {
   "text": "Ça, c'est le tambour. Cherche encore.",
   "src": [
-   "formes:erreur"
+   "formes:erreur",
+   "orchestre:erreur"
   ]
  },
  {
   "text": "Ça, c'est le triangle. Cherche encore.",
   "src": [
-   "formes:erreur"
+   "formes:erreur",
+   "orchestre:erreur"
   ]
  },
  {
@@ -31424,7 +31432,9 @@
   "src": [
    "ecrire:indice",
    "miroir:aide",
-   "miroir:indice"
+   "miroir:indice",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -152061,7 +152071,8 @@
   "src": [
    "dechets:erreur",
    "goutte:erreur",
-   "volcan:erreur"
+   "volcan:erreur",
+   "orchestre:aide"
   ]
  },
  {
@@ -169276,7 +169287,9 @@
   "text": "Cherche encore.",
   "src": [
    "calendrier:erreur",
-   "horloge:aiguilles"
+   "horloge:aiguilles",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -180485,7 +180498,9 @@
   "text": "Ce n'est pas celui-là. Regarde ceux qui restent.",
   "src": [
    "miroir:aide",
-   "miroir:indice"
+   "miroir:indice",
+   "orchestre:aide",
+   "orchestre:indice"
   ]
  },
  {
@@ -182023,582 +182038,6 @@
   ]
  },
  {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
-  "src": [
-   "fin"
-  ]
- },
- {
   "text": "Le tronc : deux grands traits.",
   "src": [
    "dessin"
@@ -182626,582 +182065,6 @@
   "text": "Les moustaches.",
   "src": [
    "dessin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
-  "src": [
-   "fin"
   ]
  },
  {
@@ -185588,6 +184451,5120 @@
   "text": "Voici une voiture ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
   "src": [
    "dessin"
+  ]
+ },
+ {
+  "text": "Aigu, comme un petit oiseau.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Court, comme une petite fourmi.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Doux, comme une souris.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Fort, comme un lion.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Grave, comme un gros ours.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "L'accordéon.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "L'harmonica.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "L'ocarina.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "L'orgue.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La batterie.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La clarinette.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La contrebasse.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La cornemuse.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La derbouka.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La flûte à bec.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La flûte de Pan.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La flûte traversière.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La guitare électrique.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La guitare.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La harpe.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La sanza.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "La trompette.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le balafon.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le banjo.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le basson.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le carillon.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le clavecin.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le cor.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le didgeridoo.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le gong.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le hautbois.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le piano.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le saxophone.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le sitar.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le steel drum.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le tambour.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le tambourin.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le triangle.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le trombone.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le tuba.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le violon.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le violoncelle.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Le xylophone.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les cloches.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les congas.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les cordes.",
+  "src": [
+   "options",
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les cymbales.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les grelots.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les maracas.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les percussions.",
+  "src": [
+   "options",
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les timbales.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Les vents.",
+  "src": [
+   "options",
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Long, comme un serpent.",
+  "src": [
+   "options",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "On appuie sur des touches.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On frotte des cordes, avec un archet.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On gratte des cordes.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On pince des cordes.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On secoue.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle dedans.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On tape dessus.",
+  "src": [
+   "options",
+   "orchestre:geste",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Je te conseille : l'orchestre de kiki.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île de l'Atelier ! L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île de l'Atelier ! L'orchestre de Kiki, pour écouter et reconnaître les instruments. Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île de l'Atelier ! Le miroir de Kiki, pour finir des images à moitié faites. L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "L'île de l'Atelier ! Le miroir de Kiki, pour finir des images à moitié faites. L'orchestre de Kiki, pour écouter et reconnaître les instruments. Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki.",
+  "src": [
+   "carte"
+  ]
+ },
+ {
+  "text": "Le güiro.",
+  "src": [
+   "options",
+   "orchestre:nom"
+  ]
+ },
+ {
+  "text": "Aigu, comme un petit oiseau. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'accordéon.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'accordéon. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'accordéon. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'harmonica.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'harmonica. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'harmonica. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'ocarina.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'ocarina. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'orgue.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'orgue. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'orgue. On appuie sur des touches. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est l'orgue. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la batterie.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la batterie. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la batterie. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la batterie. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la clarinette.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la clarinette. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la clarinette. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la contrebasse.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la contrebasse. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la contrebasse. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la cornemuse.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la cornemuse. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la cornemuse. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la cornemuse. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la derbouka.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la derbouka. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte à bec.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte à bec. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte à bec. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte à bec. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte de Pan.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte de Pan. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte de Pan. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte traversière.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte traversière. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte traversière. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la flûte traversière. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare électrique.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare électrique. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare électrique. On gratte des cordes. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare électrique. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare. On gratte des cordes. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la guitare. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la harpe.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la harpe. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la harpe. On pince des cordes. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la harpe. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la sanza.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la sanza. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la trompette.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est la trompette. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la trompette. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est la trompette. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le balafon.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le balafon. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le banjo.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le banjo. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le banjo. On gratte des cordes. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le banjo. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le basson.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le basson. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le carillon.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le carillon. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le carillon. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le clavecin.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le clavecin. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le cor.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le cor. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le didgeridoo.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le didgeridoo. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le gong.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le gong. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le gong. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le gong. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le güiro.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le güiro. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le hautbois.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le hautbois. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le piano.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le piano. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le piano. On appuie sur des touches. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le piano. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le saxophone.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le saxophone. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le saxophone. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le saxophone. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le sitar.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le sitar. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le steel drum.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le steel drum. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le steel drum. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambour.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambour. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambour. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambourin.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambourin. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tambourin. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le triangle.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le triangle. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le triangle. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le trombone.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le trombone. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le trombone. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le trombone. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tuba.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tuba. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tuba. On souffle dedans. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le tuba. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violon.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violon. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violon. On frotte des cordes, avec un archet. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violon. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violoncelle.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violoncelle. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violoncelle. On frotte des cordes, avec un archet. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le violoncelle. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le xylophone.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, c'est le xylophone. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le xylophone. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, c'est le xylophone. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cloches.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cloches. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cloches. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les congas.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les congas. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les congas. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cymbales.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cymbales. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cymbales. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les cymbales. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les grelots.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les grelots. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les grelots. On secoue. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les grelots. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les maracas.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les maracas. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les maracas. On secoue. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les maracas. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les timbales.",
+  "src": [
+   "orchestre:ca",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les timbales. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les timbales. On tape dessus. Cherche encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ça, ce sont les timbales. Regarde bien, et écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ce n'est pas celui-là. Écoute ceux qui restent.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ce n'est pas cette bulle. Écoute celles qui restent.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les familles d'instruments.",
+  "src": [
+   "orchestre:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les instruments que tu as reconnus les yeux fermés.",
+  "src": [
+   "orchestre:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
+  "src": [
+   "orchestre:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
+  "src": [
+   "orchestre:gommette"
+  ]
+ },
+ {
+  "text": "Cherche le même son.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Comme un très grand violon : on en joue assis, avec un archet.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Comment s'appelle cet instrument ? Dis son nom tout haut. Puis cherche la bulle qui dit pareil.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Court, comme une petite fourmi. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Dans les autres, on souffle.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Dans quel instrument est-ce qu'on souffle ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "De gros tambours ronds, en forme de marmite.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "De hauts tambours, qu'on tape avec les mains.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Des tambours et des cymbales, pour un seul musicien.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Deux grands disques de métal, qu'on tape l'un contre l'autre.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Doux, comme une souris. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons.",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel dure le plus longtemps ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel est le plus aigu ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel est le plus court ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel est le plus doux ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel est le plus fort ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute ces deux sons. Lequel est le plus grave ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Écoute cet instrument.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Écoute encore.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Écoute l'instrument qu'on cherche.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Écoute.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Elle se branche : un haut-parleur la fait sonner très fort.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Encore plus grande que le violoncelle : elle joue les sons très graves.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Est-ce qu'on souffle dedans, est-ce qu'on tape dessus, ou est-ce qu'il a des cordes ?",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Est-ce un son fort, ou un son doux ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Est-ce un son grave, ou un son aigu ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Est-ce un son long, ou un son court ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Et voici le son à trouver.",
+  "src": [
+   "orchestre:aide",
+   "orchestre:erreur",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Fort, comme un lion. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Grave, comme un gros ours. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à frotter.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à frotter. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à gratter.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à gratter. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à pincer.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de cordes à pincer. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de touches.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, il n'y a pas de touches. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, on ne secoue pas.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, on ne secoue pas. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, on ne souffle pas.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, on ne souffle pas. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Ici, on ne tape pas.",
+  "src": [
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Ici, on ne tape pas. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Il est en métal, tout courbé, et on souffle dedans.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Il ressemble au piano, mais il pince ses cordes.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Il vient de l'Inde, et son manche est très long.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Ils jouent ensemble : c'est un orchestre !",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
+  "src": [
+   "orchestre:pitch"
+  ]
+ },
+ {
+  "text": "Le lion rugit très fort. La souris fait un son tout doux.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique des maracas : une bouteille vide, quelques grains de riz, et on secoue !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessus avec une cuillère : lequel est le plus grave ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Écoute une musique avec un adulte, et cherche quels instruments jouent.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Secoue une boîte de pâtes en écoutant une chanson.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Lequel dure le plus longtemps ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Lequel est le plus aigu ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Lequel est le plus court ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Lequel est le plus doux ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Lequel est le plus fort ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Lequel est le plus grave ?",
+  "src": [
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Les autres ont des cordes.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les autres, on tape dessus, ou on les secoue.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les cordes : on fait trembler une corde.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les cordes : on fait trembler une corde. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Les percussions : on tape dessus, ou on les secoue.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les percussions : on tape dessus, ou on les secoue. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Les vents : on souffle de l'air dedans.",
+  "src": [
+   "orchestre:famille"
+  ]
+ },
+ {
+  "text": "Les vents : on souffle de l'air dedans. Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Long, comme un serpent. Écoute encore.",
+  "src": [
+   "orchestre:erreur"
+  ]
+ },
+ {
+  "text": "Maintenant, à toi de jouer !",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique des maracas : une bouteille vide, quelques grains de riz, et on secoue !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessus avec une cuillère : lequel est le plus grave ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Écoute une musique avec un adulte, et cherche quels instruments jouent.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Secoue une boîte de pâtes en écoutant une chanson.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "On appuie sur ses touches blanches et noires.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On appuie sur ses touches, et l'air souffle dans ses grands tuyaux.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On en joue assis, tellement il est grand.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On en joue debout, ou sur un grand tabouret. On pince ses cordes, ou on les frotte.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On frotte ses quatre cordes avec un archet.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On frotte ses rainures avec un petit bâton.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On gratte ses six cordes avec les doigts.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On la tient sur le côté, et on souffle au bord d'un trou.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On le tape ou on le secoue, et ses petites cymbales tintent.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On le tape, ou on le secoue.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On les secoue : de petits grains sautent dedans.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On les secoue, et ils tintent.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On ouvre et on ferme son soufflet, et on appuie sur ses touches.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On pince ses longues cordes avec les doigts.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On pince ses petites lames de métal avec les pouces.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle dans son bec, et on bouche ses trous avec les doigts.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle dans un grand sac, et l'air ressort par ses tuyaux.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle dedans, et on appuie sur ses trois pistons.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle entre deux petites lames de roseau.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle et on aspire dans ses petits trous.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On souffle, et on fait glisser un long tube : la coulisse.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On tape dessus avec une petite baguette de métal.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On tape sur sa peau avec deux baguettes.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On tape sur ses lames avec des baguettes.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "On tire sur la corde, et la cloche sonne.",
+  "src": [
+   "orchestre:fiche"
+  ]
+ },
+ {
+  "text": "On tire sur une corde, pour les faire sonner.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Où est l'accordéon ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est l'harmonica ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est l'ocarina ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est l'orgue ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la batterie ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la clarinette ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la contrebasse ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la cornemuse ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la derbouka ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la flûte à bec ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la flûte de Pan ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la flûte traversière ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la guitare ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la guitare électrique ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la harpe ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la sanza ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est la trompette ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le balafon ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le banjo ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le basson ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le carillon ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le clavecin ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le cor ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le didgeridoo ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le gong ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le güiro ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le hautbois ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le piano ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le saxophone ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le sitar ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le steel drum ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le tambour ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le tambourin ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le triangle ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le trombone ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le tuba ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le violon ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le violoncelle ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où est le xylophone ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les cloches ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les congas ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les cymbales ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les grelots ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les maracas ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Où sont les timbales ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:ou"
+  ]
+ },
+ {
+  "text": "Oui ! Aigu, comme un petit oiseau.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! Court, comme une petite fourmi.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! Doux, comme une souris.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! Fort, comme un lion.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! Grave, comme un gros ours.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! Les cordes : on fait trembler une corde.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Les percussions : on tape dessus, ou on les secoue.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Les vents : on souffle de l'air dedans.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Long, comme un serpent.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Oui ! On appuie sur des touches.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On frotte des cordes, avec un archet.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On gratte des cordes.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On pince des cordes.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On secoue.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On souffle dedans.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! On tape dessus.",
+  "src": [
+   "orchestre:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'accordéon.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'harmonica.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'ocarina.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'orgue.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la batterie.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la clarinette.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la contrebasse.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la cornemuse.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la derbouka.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la flûte à bec.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la flûte de Pan.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la flûte traversière.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la guitare électrique.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la guitare.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la harpe.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la sanza.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la trompette.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le balafon.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le banjo.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le basson.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le carillon.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le clavecin.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le cor.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le didgeridoo.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le gong.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le güiro.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le hautbois.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le piano.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le saxophone.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le sitar.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le steel drum.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tambour.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tambourin.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le triangle.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le trombone.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tuba.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le violon.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le violoncelle.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le xylophone.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les cloches.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les congas.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les cymbales.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les grelots.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les maracas.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les timbales.",
+  "src": [
+   "orchestre:reussite",
+   "orchestre:voila"
+  ]
+ },
+ {
+  "text": "Quand ton concert est fini, touche la coche verte.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Quel instrument a des cordes qu'on frotte ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Quel instrument a des cordes qu'on gratte ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Quel instrument a des cordes qu'on pince ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Quel instrument a des touches ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Quel instrument est-ce qu'on secoue ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Quel instrument joue ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Regarde bien l'instrument : y a-t-il des cordes, des touches, un endroit où souffler ?",
+  "src": [
+   "orchestre:aide",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Regarde bien l'instrument, et essaie encore.",
+  "src": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "text": "Regarde comment on joue de chacun.",
+  "src": [
+   "orchestre:aide"
+  ]
+ },
+ {
+  "text": "Ses lames sont en métal : il sonne comme de petites cloches.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Son ventre rond est tendu d'une peau, comme un tambour.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Sur quel instrument est-ce qu'on tape ?",
+  "src": [
+   "orchestre:consigne",
+   "orchestre:geste"
+  ]
+ },
+ {
+  "text": "Touche un instrument que tu n'as pas encore écouté.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Touche un instrument, pour le faire jouer avec les autres.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Trois de ces instruments sont de la même famille. Touche celui qui n'en est pas.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Tu les as tous écoutés. Maintenant, à toi de jouer !",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Un bidon de métal devenu tambour : il vient de l'île de Trinité.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un grand disque de métal, qui sonne longtemps.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un gros ours fait un son grave. Un petit oiseau fait un son aigu.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Un long tube de bois qui vient d'Australie.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un long tube de métal, enroulé comme un escargot.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un long tube noir, avec beaucoup de petites clés.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un son long, c'est comme un long serpent. Un son court s'arrête tout de suite.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Un tambour en forme de verre, qu'on tape avec les doigts.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un très gros instrument de métal, au son très grave.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un très long tube de bois, plié en deux.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un tuyau pour chaque note : le plus long est le plus grave.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Un xylophone d'Afrique, avec des calebasses sous ses lames.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Une petite flûte en forme d'œuf, souvent en terre cuite.",
+  "src": [
+   "orchestre:fiche",
+   "orchestre:indice"
+  ]
+ },
+ {
+  "text": "Voici de nouveaux instruments ! Touche chaque instrument, pour l'écouter.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Voici l'accordéon.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici l'accordéon. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici l'harmonica.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici l'harmonica. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici l'ocarina.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici l'ocarina. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici l'orgue.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici l'orgue. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la batterie.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la batterie. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la clarinette.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la clarinette. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la clarinette. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la contrebasse.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la contrebasse. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la contrebasse. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la cornemuse.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la cornemuse. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la cornemuse. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la cornemuse. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la derbouka.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la derbouka. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte à bec.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la flûte à bec. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte à bec. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte de Pan.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la flûte de Pan. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte de Pan. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte de Pan. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte traversière.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la flûte traversière. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte traversière. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la flûte traversière. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la guitare électrique.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la guitare électrique. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la guitare électrique. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la guitare électrique. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la guitare.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la guitare. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la guitare. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la harpe.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la harpe. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la harpe. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la harpe. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la sanza.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la sanza. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la trompette.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici la trompette. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici la trompette. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le balafon.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le balafon. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le banjo.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le banjo. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le banjo. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le banjo. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le basson.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le basson. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le carillon.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le carillon. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le carillon. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le carillon. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le clavecin.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le clavecin. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le cor.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le didgeridoo.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le didgeridoo. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le gong.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le gong. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le gong. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le gong. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le güiro.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le güiro. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le hautbois.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le hautbois. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le piano.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le piano. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le saxophone.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le saxophone. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le saxophone. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le saxophone. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le sitar.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le sitar. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le steel drum.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le steel drum. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le tambour.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le tambour. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le tambourin.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le tambourin. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le triangle.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le triangle. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le triangle. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le trombone.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le trombone. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le trombone. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le trombone. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le tuba.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le tuba. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le tuba. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le tuba. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le violon.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le violon. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le violon. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le violoncelle.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le violoncelle. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le violoncelle. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le violoncelle. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le xylophone.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici le xylophone. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici le xylophone. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les cloches.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les cloches. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les congas.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les congas. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les congas. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les congas. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les cymbales.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les cymbales. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les cymbales. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les cymbales. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les grelots.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les grelots. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les grelots. Comment en joue-t-on ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les grelots. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les maracas.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les maracas. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les timbales.",
+  "src": [
+   "orchestre:indice",
+   "orchestre:voici"
+  ]
+ },
+ {
+  "text": "Voici les timbales. Cherche le son qui va avec.",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici les timbales. Dans quelle famille faut-il ranger cet instrument ?",
+  "src": [
+   "orchestre:consigne"
+  ]
+ },
+ {
+  "text": "Voici ton orchestre ! Touche un instrument : il joue. Touche-le encore : il se tait.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Voici un nouvel instrument ! Touche-le, pour l'écouter.",
+  "src": [
+   "orchestre:scene"
+  ]
+ },
+ {
+  "text": "Voici un son aigu.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Voici un son court.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Voici un son doux.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Voici un son fort.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Voici un son grave.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
+  ]
+ },
+ {
+  "text": "Voici un son long.",
+  "src": [
+   "orchestre:erreur",
+   "orchestre:indice",
+   "orchestre:son"
   ]
  }
 ]

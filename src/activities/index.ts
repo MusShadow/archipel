@@ -16,6 +16,7 @@ import { ecrire, lettreStickerSVG } from "./ecrire";
 import { espace, espaceStickerSVG } from "./espace";
 import { horloge, horlogeStickerSVG } from "./horloge";
 import { miroir, miroirStickerSVG } from "./miroir";
+import { orchestre, orchestreStickerSVG } from "./orchestre";
 import { sons, sonStickerSVG } from "./sons";
 import { flotte } from "./flotte";
 import { formes } from "./formes";
@@ -33,7 +34,7 @@ import { triStickerSVG } from "./tri_art";
 import { volcan } from "./volcan";
 import { volcanStickerSVG } from "./volcan_art";
 
-export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, corps, espace, calendrier, horloge, ecrire, miroir];
+export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, corps, espace, calendrier, horloge, ecrire, miroir, orchestre];
 export const ACTIVITY_BY_ID: Record<string, ActivityModule<any>> = Object.fromEntries(ACTIVITIES.map((a) => [a.id, a]));
 export const ACTIVITIES_BY_ISLAND: Record<string, ActivityModule<any>[]> = {};
 for (const a of ACTIVITIES) (ACTIVITIES_BY_ISLAND[a.island] ??= []).push(a);
@@ -79,6 +80,7 @@ export function stickerArt(kind: string, ref?: string): string {
   if (kind === "horloge") return horlogeStickerSVG(ref);
   if (kind === "calendrier") return calendrierStickerSVG(ref);
   if (kind === "miroir") return miroirStickerSVG(ref);
+  if (kind === "orchestre") return orchestreStickerSVG(ref);
   return appleStickerSVG();
 }
 export const departStickerSVG = () => `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="38" r="33" fill="#E6DAC4"/><circle cx="35" cy="35" r="33" fill="#fff" stroke="#E4D9C5" stroke-width="1.5"/><g transform="translate(9 9) scale(0.62)">${portraitSVG("plume")}</g></svg>`;

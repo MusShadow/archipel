@@ -3,6 +3,7 @@
 // voir public/imagier/LICENCE-fluentui-emoji.txt). Les écrans les utilisent à la place des emoji, île par île.
 export interface ImageImagier { fichier: string; nom: string }
 export const IMAGIER: Record<string, ImageImagier> = {
+  "🪗": { fichier: "imagier/accordion.webp", nom: "accordion" },
   "🩹": { fichier: "imagier/adhesive-bandage.webp", nom: "adhesive bandage" },
   "✈": { fichier: "imagier/airplane.webp", nom: "airplane" },
   "⏰": { fichier: "imagier/alarm-clock.webp", nom: "alarm clock" },
@@ -211,6 +212,7 @@ export const IMAGIER: Record<string, ImageImagier> = {
   "🔎": { fichier: "imagier/magnifying-glass-tilted-right.webp", nom: "magnifying glass tilted right" },
   "👨": { fichier: "imagier/man.webp", nom: "man" },
   "🍁": { fichier: "imagier/maple-leaf.webp", nom: "maple leaf" },
+  "🪇": { fichier: "imagier/maracas.webp", nom: "maracas" },
   "🥋": { fichier: "imagier/martial-arts-uniform.webp", nom: "martial arts uniform" },
   "📣": { fichier: "imagier/megaphone.webp", nom: "megaphone" },
   "🌌": { fichier: "imagier/milky-way.webp", nom: "milky way" },
@@ -297,6 +299,7 @@ export const IMAGIER: Record<string, ImageImagier> = {
   "👟": { fichier: "imagier/running-shoe.webp", nom: "running shoe" },
   "⛵": { fichier: "imagier/sailboat.webp", nom: "sailboat" },
   "🦕": { fichier: "imagier/sauropod.webp", nom: "sauropod" },
+  "🎷": { fichier: "imagier/saxophone.webp", nom: "saxophone" },
   "🧣": { fichier: "imagier/scarf.webp", nom: "scarf" },
   "🏫": { fichier: "imagier/school.webp", nom: "school" },
   "🦭": { fichier: "imagier/seal.webp", nom: "seal" },

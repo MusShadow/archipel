@@ -170,7 +170,7 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - **béret rose** posé de travers ;
   - **taches de peinture jaune** sur la joue.
 - **Pose** : de profil sur sa branche, tournée vers la droite. Pour saluer, elle lève une patte.
-- **Lieux** : dessine pas à pas, le miroir.
+- **Lieux** : dessine pas à pas, le miroir, l'orchestre (son kiosque à musique).
 - **Caractère** : artiste rêveuse et joyeuse. Elle préfère les trains aux nounours.
 - **Elle.**
 

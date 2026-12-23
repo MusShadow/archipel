@@ -2,16 +2,16 @@
 # Lance les parcours de bout en bout (Playwright + Chrome, tests/e2e/*.py) un par un, puis donne un résumé.
 # À lancer après « bun run build » : les parcours ouvrent dist/index.html.
 #
-#   bash scripts/e2e.sh                 # les 29 parcours fonctionnels (environ 95 minutes en série)
-#   bash scripts/e2e.sh tout            # les mêmes, puis l'accessibilité (6 min) et les performances (4 min, machine au calme)
+#   bash scripts/e2e.sh                 # les 30 parcours fonctionnels (environ 100 minutes en série)
+#   bash scripts/e2e.sh tout            # les mêmes, puis l'accessibilité (9 min) et les performances (4 min, machine au calme)
 #   bash scripts/e2e.sh smoke volcan    # seulement ceux-là
 #
 # Prérequis : Python 3 avec playwright, Google Chrome (CHROME=/chemin/vers/chrome sinon /usr/bin/google-chrome).
-# Plusieurs listes peuvent tourner en parallèle (deux ou trois), mais seance, vivant et appuis mesurent des délais :
+# Plusieurs listes peuvent tourner en parallèle (deux, sur deux cœurs), mais seance, vivant et appuis mesurent des délais :
 # sous forte charge, ils peuvent échouer à tort. On les relance alors seuls.
 set -u
 cd "$(dirname "$0")/.."
-SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace ecrire sons corps espace temps miroir)
+SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace ecrire sons corps espace temps miroir orchestre)
 if [ $# -eq 0 ]; then set -- "${SUITES[@]}"; elif [ "$1" = "tout" ]; then set -- "${SUITES[@]}" accessibilite performances; fi
 LOGS="${LOGS:-/tmp/archipel-e2e}"
 mkdir -p "$LOGS"
