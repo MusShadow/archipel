@@ -204,5 +204,7 @@ button{font:inherit;color:inherit}
 .pin-dots span{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink)}
 .pin-dots span.f{background:var(--ink)}
 .vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;padding:0}
-@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}
+/* sans mouvement, la réponse qui « brille » a un cadre fixe (il vient après ceux des cartes : il doit gagner) */
+.glow{box-shadow:0 0 0 max(5px,calc(var(--u) * 8)) #C27A00!important}}
 `;

@@ -1,7 +1,8 @@
 """Performances du décor vivant (livraison 4), mesurées sur chaque île, en paysage (iPad 11 pouces), et pendant les deux
 mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave,
 (lot E) la pluie de la goutte et le tapis du centre de tri, (lot F) les deux scènes les plus chargées du théâtre,
-(livraison 6) la Terre que l'enfant fait tourner et la fusée qui décolle, et (livraison 5) le temps de démarrage : de
+(livraison 6) la Terre que l'enfant fait tourner et la fusée qui décolle, la roue de l'année et les aiguilles de l'horloge
+qui suivent son doigt, et (livraison 5) le temps de démarrage : de
 l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
 - Chaque animation du décor ne touche que transform et opacity : le navigateur les confie au compositeur, sans
   recalculer la page à chaque image (vérifié animation par animation).
@@ -237,6 +238,33 @@ def scene_espace(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_temps(b, quoi, nom):
+    """Livraison 6, lot 4 : la roue de l'année, que l'enfant tourne au doigt pendant que deux grands arbres se fondent l'un dans
+    l'autre ; les aiguilles de la grande horloge, qui suivent le doigt."""
+    act = "calendrier" if quoi == "roue" else "horloge"
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {act: {"level": 3, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("([a, v]) => { Object.assign(window.__archipelTest, { [a]: [v], exercices: 1, scenes: false }); }",
+                  [act, {"kind": "roue", "cible": "automne", "depuis": "hiver"} if quoi == "roue" else {"kind": "regler", "cible": "03:30", "depart": "02:00"}])
+    page.click('[data-isl="ciel"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click(f'[data-act="{act}"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .ca-jante, .stage .ho-petite", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1500)
+        x, y, k = page.evaluate("""() => { const j = document.querySelector('.stage .ca-jante'), e = (j || document.querySelector('.stage .ho-petite').parentNode).getScreenCTM(); return j ? [e.e, e.f, e.a] : [e.a * 300 + e.e, e.d * 300 + e.f, e.a]; }""")
+        r = 110 if quoi == "roue" else 150
+        ou = lambda a: (x + r * k * math.sin(math.radians(a)), y - r * k * math.cos(math.radians(a)))
+        page.mouse.move(*ou(0)); page.mouse.down()
+        page.evaluate(LANCER, 2600)
+        for i in range(110): page.mouse.move(*ou(60 * math.sin(i / 9))); page.wait_for_timeout(18)
+        m = page.evaluate("() => window.__mesure"); page.mouse.up()
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def demarrage(b):
     """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
     carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
@@ -314,6 +342,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"espace": quoi, **m})
+    for quoi, nom in (("roue", "la roue de l'année"), ("aiguilles", "les aiguilles au doigt")):
+        m = scene_temps(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"temps": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

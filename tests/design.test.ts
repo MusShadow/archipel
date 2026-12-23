@@ -1,9 +1,11 @@
 // Système de design : contrastes, couleurs d'îles inchangées, variables complètes, mouvements dans les repères.
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { expect, test } from "bun:test";
 import { DOMAINS } from "../src/core";
 import { ISLANDS } from "../src/carte";
 import { CSS_COMPOSANTS } from "../src/design/composants";
 import { CIBLES, ILES, MOUVEMENTS, NEUTRES, ORDRE_ILES, POLICES, RETOURS, TEXTES, contraste, pairesDeTexte, variablesCSS } from "../src/design/jetons";
+import { ELEMENTS } from "../src/illustrations";
 
 test("chaque texte atteint un contraste d'au moins 4,5 pour 1 sur son fond", () => {
   const faibles = pairesDeTexte().filter((p) => contraste(p.texte, p.fond) < 4.5).map((p) => `${p.nom} : ${contraste(p.texte, p.fond).toFixed(2)}`);
@@ -97,4 +99,13 @@ test("chaque île donne ses quatre variables CSS", () => {
   for (const id of ORDRE_ILES) for (const ton of ["clair", "vif", "fonce", "ombre"]) expect(v[`--ile-${id}-${ton}`]).toBe(ILES[id][ton as "vif"]);
   expect(v["--texte-titre"]).toContain("'Baloo 2'");
   expect(v["--esp-4"]).toBe("max(10px, calc(var(--u) * 16))");
+});
+
+// Une image absente ne se voit pas : son dessin est simplement vide (lot 4 : la fenêtre de la tour laissait voir le ciel).
+test("chaque image de l'atelier nommée dans le code existe", () => {
+  const tous = (d: string): string[] => readdirSync(d).flatMap((f) => { const p = `${d}/${f}`; return statSync(p).isDirectory() ? tous(p) : p.endsWith(".ts") ? [p] : []; });
+  const src = `${import.meta.dir}/../src`, manque: string[] = [], vues = new Set<string>();
+  for (const f of tous(src)) for (const m of readFileSync(f, "utf8").matchAll(/\b(?:calqueSVG|calque|imgHTML|vignette|rapport|image|fond|picto|pictoSVG)\(\s*"([a-z0-9-]+\/[a-z0-9/-]+)"/g)) { vues.add(m[1]); if (!ELEMENTS[m[1]]) manque.push(`${f.slice(src.length + 1)} : ${m[1]}`); }
+  expect(manque).toEqual([]);
+  expect(vues.size).toBeGreaterThan(50);
 });

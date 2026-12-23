@@ -122,9 +122,27 @@ def dist(a, b):
         prev = cur
     return prev[-1]
 
+# La reconnaissance écrit les heures en chiffres (« Il est 8h30. », « 9 heures ») : on les remet en mots, de toutes les façons de les
+# dire (« huit heures trente », « huit heures et demie »), et la plus proche compte.
+_UN = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf".split()
+def _mots(n, feminin=False):
+    un = "une" if feminin else "un"
+    if n < 20: return un if n == 1 else _UN[n]
+    if n > 59: return str(n)
+    d, u = ["vingt", "trente", "quarante", "cinquante"][n // 10 - 2], n % 10
+    return d if not u else f"{d} et {un}" if u == 1 else f"{d}-{_UN[u]}"
+HEURE = re.compile(r"\b(\d{1,2}) ?(?:heures?|h)(?: ?(\d{1,2}))?\b")
+def lectures(t):
+    m = HEURE.search(t)
+    if not m: return [t]
+    dit = lambda h: "une heure" if h == 1 else f"{_mots(h, True)} heures"
+    h, mn = int(m.group(1)), int(m.group(2) or 0)
+    lues = [dit(h) if not mn else f"{dit(h)} {_mots(mn)}"] + ([f"{dit(h)} et quart"] if mn == 15 else [f"{dit(h)} et demie"] if mn == 30 else [f"{dit(h % 24 + 1)} moins le quart"] if mn == 45 else [])
+    return [t[: m.start()] + x + y for x in lues for y in lectures(t[m.end():])]
+
 def per(expected_ph, heard_text):
-    r, h = canon(expected_ph), canon(phon(heard_text)) if heard_text else ""
-    return dist(r, h) / max(1, len(r))
+    r = canon(expected_ph)
+    return min(dist(r, canon(phon(x)) if x else "") for x in lectures(heard_text)) / max(1, len(r))
 
 _carrier = None
 def carrier():

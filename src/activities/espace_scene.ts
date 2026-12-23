@@ -18,7 +18,7 @@ import { distanceZone, rond, type Pt, type Zone } from "../zones";
 import { Maj, marquer as marquerZone, poserZones, recouverte, versDessin } from "./corps_scene";
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
-const enPortrait = () => typeof window !== "undefined" && window.innerHeight > window.innerWidth * 1.1;
+export const enPortrait = () => typeof window !== "undefined" && window.innerHeight > window.innerWidth * 1.1;
 type Vue = readonly [number, number];
 type Toucher = (id: string, bouton: SVGGElement) => void;
 
@@ -37,6 +37,8 @@ export function astreHTML(id: string, cls = ""): string {
 
 // ---------- Une scène à deux dispositions ----------
 let ids = 0;
+/** Les scènes qui suivent les tours de l'iPad ; celles qui ont quitté l'écran cessent dès qu'une autre arrive. */
+const suivies = new Set<{ el: HTMLElement; vue: boolean; cesser: () => void }>();
 export interface SceneEspace {
   el: HTMLElement;
   boutons: (id: string) => SVGGElement[];
@@ -45,13 +47,15 @@ export interface SceneEspace {
   nommer: (id: string) => void;
 }
 /** avant : un appui en (x, y), regardé avant les astres ; vrai s'il est déjà traité (le ciel étoilé) */
-interface Dessin { vue: Vue; decor: string; dessus?: string; zones?: Zone[]; apres?: (svg: SVGSVGElement) => void; avant?: (x: number, y: number, svg: SVGSVGElement) => boolean }
-function scene(nom: string, label: string, dessiner: (portrait: boolean) => Dessin, o: { cible?: string; noms?: Record<string, string>; toucher?: Toucher; tourne?: boolean } = {}): SceneEspace {
+export interface Dessin { vue: Vue; decor: string; dessus?: string; zones?: Zone[]; apres?: (svg: SVGSVGElement) => void; avant?: (x: number, y: number, svg: SVGSVGElement) => boolean }
+export function scene(nom: string, label: string, dessiner: (portrait: boolean) => Dessin, o: { cible?: string; noms?: Record<string, string>; toucher?: Toucher; tourne?: boolean } = {}): SceneEspace {
   const vifs = !!o.toucher || !!o.tourne;
   const el = h("div", { class: `es-scene es-${nom}${vifs ? " mc-touchable" : ""}${o.tourne ? " es-mobile" : ""}`, "data-espace": nom });
   const nommes = new Set<string>();
   let portrait = enPortrait();
   const poser = () => {
+    // ce que l'aide éclairait (une flèche, la cloche, un astre) reste éclairé quand l'iPad tourne
+    const eclaires = new Set(Array.from(el.querySelectorAll(".glow")).map((x) => x.getAttribute("aria-label")));
     const d = dessiner(portrait), [W, H] = d.vue, clip = `es-clip-${++ids}`;
     el.innerHTML = `<svg class="mc-svg es-svg" viewBox="0 0 ${W} ${H}" role="${vifs ? "group" : "img"}" aria-label="${label}"><defs><clipPath id="${clip}"><rect width="${W}" height="${H}" rx="38"/></clipPath></defs>`
       + `<g class="mc-dessin" aria-hidden="true"><g clip-path="url(#${clip})">${d.decor}</g><rect class="es-bord" x="2" y="2" width="${W - 4}" height="${H - 4}" rx="36"/>${d.dessus ?? ""}</g></svg>`;
@@ -59,6 +63,7 @@ function scene(nom: string, label: string, dessiner: (portrait: boolean) => Dess
     if (o.toucher && d.zones) poserZones(svg, d.zones, { cible: o.cible, noms: o.noms, toucher: (z, b) => o.toucher!(z.id, b), avant: d.avant && ((x, y) => d.avant!(x, y, svg)) });
     for (const id of nommes) montrerNom(id);
     d.apres?.(svg);
+    if (eclaires.size) el.querySelectorAll("[role=button][aria-label]").forEach((x) => { if (eclaires.has(x.getAttribute("aria-label"))) glow(x); });
   };
   const montrerNom = (id: string) => el.querySelectorAll(`.es-nom[data-nom="${id}"]`).forEach((x) => x.classList.add("vu"));
   poser();
@@ -66,14 +71,19 @@ function scene(nom: string, label: string, dessiner: (portrait: boolean) => Dess
     if (!el.isConnected) { window.removeEventListener("resize", tourner); return; }
     if (enPortrait() !== portrait) { portrait = !portrait; poser(); }
   };
-  if (typeof window !== "undefined") window.addEventListener("resize", tourner);
+  if (typeof window !== "undefined") {
+    for (const x of suivies) if (x.vue && !x.el.isConnected) { x.cesser(); suivies.delete(x); }
+    const w = window, moi = { el, vue: false, cesser: () => w.removeEventListener("resize", tourner) };
+    suivies.add(moi); w.addEventListener("resize", tourner);
+    setTimeout(() => { moi.vue = el.isConnected; }, 0);
+  }
   return {
     el, boutons: (id) => Array.from(el.querySelectorAll<SVGGElement>(`.mc-bouton[data-z="${id}"]`)), marquer: marquerZone,
     nommer: (id) => { nommes.add(id); montrerNom(id); },
   };
 }
 /** Le fond d'une scène : une image peinte carrée, recadrée (calée en bas, ou au milieu). */
-function fond(nom: string, [W, H]: Vue, cale: "bas" | "milieu", cls = "", extra = ""): string {
+export function fond(nom: string, [W, H]: Vue, cale: "bas" | "milieu", cls = "", extra = ""): string {
   const im = image(nom);
   if (!im) return "";
   const c = Math.max(W, H);
@@ -85,7 +95,7 @@ function etiquette(id: string, x: number, y: number, r: number, H: number): stri
   return `<g class="es-nom" data-nom="${id}"><rect x="${r1(x - l / 2)}" y="${r1(y0)}" width="${l}" height="40" rx="20"/><text x="${r1(x)}" y="${r1(y0 + 28)}">${nom}</text></g>`;
 }
 /** Un gros bouton rond posé dans une scène (une flèche). */
-function boutonFleche(svg: SVGSVGElement, x: number, y: number, trace: string, label: string, action: () => void): SVGGElement {
+export function boutonFleche(svg: SVGSVGElement, x: number, y: number, trace: string, label: string, action: () => void): SVGGElement {
   svg.insertAdjacentHTML("beforeend", `<g class="es-fleche" role="button" aria-label="${label}" transform="translate(${x} ${y})"><circle r="49"/><path d="${trace}"/></g>`);
   const g = svg.lastElementChild as SVGGElement;
   activable(g);
@@ -94,9 +104,9 @@ function boutonFleche(svg: SVGSVGElement, x: number, y: number, trace: string, l
   g.addEventListener("click", (e) => { e.stopPropagation(); sfx.tap(); action(); });
   return g;
 }
-const FLECHES = { bas: "M0 -22V20M-17 4L0 21L17 4", haut: "M0 22V-20M-17 -4L0 -21L17 -4", gauche: "M15 17A21 21 0 1 0 -21 4M-32 -7L-21 6L-9 -5", droite: "M-15 17A21 21 0 1 1 21 4M32 -7L21 6L9 -5" };
+export const FLECHES = { bas: "M0 -22V20M-17 4L0 21L17 4", haut: "M0 22V-20M-17 -4L0 -21L17 -4", gauche: "M15 17A21 21 0 1 0 -21 4M-32 -7L-21 6L-9 -5", droite: "M-15 17A21 21 0 1 1 21 4M32 -7L21 6L9 -5" };
 /** D'une valeur à une autre, en douceur ; tout de suite avec « Réduire les animations ». */
-function glisser(de: number, a: number, ms: number, poser: (v: number) => void, vivant: () => boolean): Promise<void> {
+export function glisser(de: number, a: number, ms: number, poser: (v: number) => void, vivant: () => boolean): Promise<void> {
   if (mouvementReduit() || typeof requestAnimationFrame !== "function" || Math.abs(a - de) < 0.001) { poser(a); return Promise.resolve(); }
   return new Promise((fini) => {
     const t0 = performance.now();
@@ -261,7 +271,7 @@ export function soleilMobile(voulu: CielId, o: { arrive: (etat: CielId) => void;
 // ---------- La Terre qui tourne, la Lune qui fait son tour ----------
 const rad = (a: number) => (a * Math.PI) / 180;
 /** L'angle d'un point autour d'un centre : 0 en haut, dans le sens des aiguilles d'une montre. */
-const angleDe = (x: number, y: number, cx: number, cy: number) => (Math.atan2(x - cx, cy - y) * 180) / Math.PI;
+export const angleDe = (x: number, y: number, cx: number, cy: number) => (Math.atan2(x - cx, cy - y) * 180) / Math.PI;
 export interface TerreMobile extends SceneEspace { cote: () => CielId | null; tourner: (degres: number) => Promise<void>; figer: () => void }
 /** La Terre vue de très haut, au-dessus du pôle Nord ; la maison tourne avec elle, la lumière du Soleil ne bouge pas.
  *  leve : le doigt s'est levé après avoir tourné la Terre (ou une flèche l'a fait) ; appui : il n'a fait que la toucher ;
@@ -386,8 +396,8 @@ export function orbiteMobile(qui: "lune" | "terre", o: { leve: () => void; tour:
 // ---------- Mettre dans l'ordre ----------
 export interface Rangement { el: HTMLElement; cartes: () => HTMLElement[]; poser: (id: string) => Promise<void> }
 /** Des cases à remplir, de gauche à droite, et des cartes à choisir l'une après l'autre. debut : l'image qui ouvre la
- *  rangée (le Soleil : on part de lui). */
-export function rangement(o: { ordre: readonly string[]; cartes: readonly string[]; html: (id: string) => string; nom: (id: string) => string; choisir: (id: string, b: HTMLElement) => void; debut?: string; genre: "planetes" | "voyage" }): Rangement {
+ *  rangée (le Soleil : on part de lui). genre : ses mesures (planetes, voyage ; et, au calendrier, journee, jours…). */
+export function rangement(o: { ordre: readonly string[]; cartes: readonly string[]; html: (id: string) => string; nom: (id: string) => string; choisir: (id: string, b: HTMLElement) => void; debut?: string; genre: string }): Rangement {
   let rang = 0;
   const cases = o.ordre.map((_, i) => h("span", { class: `es-case${i ? "" : " courante"}`, "data-case": String(i + 1) }));
   const cartes = o.cartes.map((id) => {

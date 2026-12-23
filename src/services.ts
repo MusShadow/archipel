@@ -692,6 +692,7 @@ class Sfx {
   drum() { this.tone(150, 0, 0.16, "triangle", 0.12); this.tone(95, 0.01, 0.22, "sine", 0.1); }
   hop() { this.bois(700, 0, 0.06); this.bois(1050, 0.07, 0.05); }
   cloche() { this.clochette(880, 0, 1.2, 0.05); } // le bateau qui sonne, quand on le touche
+  horloge() { this.clochette(392, 0, 1.5, 0.075); this.partiel(196, 0, 1.3, 0.05, 0.004); } // un coup de la grande horloge
 
   // ---------- Bruits des fêtes de réussite (synthétisés : aucun fichier) ----------
   private noiseBuf: AudioBuffer | null = null;

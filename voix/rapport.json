@@ -1,7 +1,7 @@
 {
- "clips": 8824,
- "octets": 64283448,
- "minutes": 250.3,
+ "clips": 10383,
+ "octets": 75950883,
+ "minutes": 295.8,
  "a_revoir": [
   {
    "key": "dos|.",
@@ -26,6 +26,30 @@
    "say": "Un phare et une poignée.",
    "heard": "",
    "per": 0.231
+  },
+  {
+   "key": "c'est le onze|.",
+   "say": "C'est le honnze.",
+   "heard": "C'est le onze.",
+   "per": 0.286
+  },
+  {
+   "key": "cherche le onze|.",
+   "say": "Cherche le honnze.",
+   "heard": "Cherche le 11.",
+   "per": 0.222
+  },
+  {
+   "key": "regarde le onze|.",
+   "say": "Regarde le honnze.",
+   "heard": "Regarde le 11.",
+   "per": 0.182
+  },
+  {
+   "key": "touche le onze|.",
+   "say": "Touche le honnze.",
+   "heard": "Touche le 11.",
+   "per": 0.25
   },
   {
    "key": "beurk surtout pas|.",
@@ -116,6 +140,18 @@
    "say": "Oui, seize poires !",
    "heard": "",
    "per": 0.222
+  },
+  {
+   "key": "oui 21 oranges|.",
+   "say": "Oui, vinté une oranges !",
+   "heard": "Oui, 21 oranges.",
+   "per": 0.167
+  },
+  {
+   "key": "oui 21 poires|.",
+   "say": "Oui, vinté une poires !",
+   "heard": "Oui, 21 poires.",
+   "per": 0.167
   },
   {
    "key": "ça se lit chili|.",

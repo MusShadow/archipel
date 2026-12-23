@@ -4,6 +4,8 @@
 # un souffle aigu qui dure (un [s] prononcé, 60 ms et plus) est suspect ; le claquement d'un [t] est bref.
 # Deuxième contrôle : ce que la reconnaissance vocale a entendu, mot à mot (« chaude » pour « chaud », « formant » pour
 # « forment ») ; à confirmer en refaisant la phrase (une erreur de la reconnaissance ne se répète pas).
+# Troisième contrôle, à l'inverse : un dernier mot dont le [s] doit s'entendre (« Vénus », « mars », « vis ») et qui finit sans
+# souffle : la voix l'a avalé, et la reconnaissance vocale, qui devine le mot, ne le dit pas.
 # Usage : python3 scripts/voix/finales.py [fichier_de_clés.txt]  (sans argument : tous les clips du pack)
 import json, os, re, subprocess, sys
 import numpy as np
@@ -36,6 +38,21 @@ def tail_hiss(mp3_path):
         if hi > 0.5 and db[i] > db.max() - 40: run += 1
         else: break
     return run * 10
+
+AVEC_S = set("vénus uranus mars os bus ours vis tennis fils sens cactus oasis cassis iris maïs index six dix hélas laos as tournevis lotus".split())
+def dernier_souffle(mp3_path):
+    """Le plus long souffle aigu des 350 dernières ms (ms) : 0 quand aucun [s] ne finit le clip."""
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", mp3_path, "-f", "f32le", "-ac", "1", "-ar", "24000", "-"], capture_output=True)
+    x = np.frombuffer(p.stdout, dtype=np.float32)
+    f = 240; n = len(x) // f
+    if n < 10: return 0
+    fr = x[: n * f].reshape(n, f); db = 20 * np.log10(np.sqrt(np.mean(fr ** 2, axis=1) + 1e-12))
+    fin = np.where(db > db.max() - 45)[0][-1]; freqs = np.fft.rfftfreq(f, 1 / 24000); best = run = 0
+    for i in range(max(0, fin - 38), fin + 1):
+        spec = np.abs(np.fft.rfft(fr[i] * np.hanning(f))) ** 2
+        hi = spec[(freqs >= 3500) & (freqs <= 11000)].sum() / (spec[(freqs >= 150) & (freqs <= 11000)].sum() + 1e-12)
+        run = run + 1 if hi > 0.4 and db[i] > db.max() - 45 else 0; best = max(best, run)
+    return best * 10
 
 def heard_suspects(subset):
     """Mots entendus avec une consonne ou une syllabe en trop (« chaude » pour « chaud », « formant » pour « forment »)."""
@@ -81,6 +98,14 @@ def main():
     sus = sorted([x for x in res if x[1] and x[0] >= lim], reverse=True)
     print(f"seuil {lim} ms : {len(sus)} clips suspects (consonne muette peut-être prononcée)")
     for r, _, say, _ in sus[:80]: print(f"{r:4d} ms | {say}")
+    avales = []
+    for c in clips:
+        w = re.findall(r"[a-zàâäéèêëîïôöùûüçœ]+", c["say"].lower())
+        if (only is not None and c["key"] not in only) or c in singles or not w or w[-1] not in AVEC_S: continue
+        m = g.cached(c, None)
+        if m and dernier_souffle(f"{g.CACHE}/{m['h']}.mp3") < 40: avales.append(c["say"])
+    print(f"s final avalé : {len(avales)} clips")
+    for say in avales[:60]: print(f"  {say}")
 
 if __name__ == "__main__":
     main()

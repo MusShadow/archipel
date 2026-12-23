@@ -6,7 +6,8 @@ lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entie
 cours (nouveaux contenus) : lot 1 complet, 1re partie (`f1fb18c`, `807a834`, `2b9754d` : le tracé au doigt, sa page
 d'essai, la cursive) et 2e partie (`d2cf86a` : « J'écris avec Mona », « Les chiffres de Basile » ; `3dd4c85`, `0f027c5` :
 les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : les sons de Mona, « Premiers pas ») ; lot 3
-(le commit suivant : « Mon corps », l'île du Ciel et « Le voyage dans l'espace »).
+(`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (le commit suivant : « L'horloge de Nova »
+et « Le calendrier de Nova »).
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -97,8 +98,8 @@ lire ; un autre assistant ne le peut pas, il faut les exporter) :
 **Archipel 2** est une application éducative adaptative, en français, pour un enfant de 4-5 ans qui apprend à lire.
 C'est une appli web installée sur l'écran d'accueil d'un iPad (iPad Pro 11), qui marche entièrement hors ligne.
 L'enfant explore un archipel de huit îles avec **Plume**, un colibri voyageur ; chaque île a son hôte et ses activités :
-nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volcan, déchets), dessin, émotions et corps, ciel
-et planètes.
+nombres, lecture, drapeaux du monde, énigmes et formes, découvertes (eau, volcan, déchets), dessin, émotions et corps, ciel,
+planètes et temps qui passe.
 
 - **Pour qui** : l'enfant joue ; le parent règle tout dans un espace protégé par un code à 4 chiffres.
 - **Principes** [décision] : pas de publicité, pas d'achat, pas de compte, pas d'inconnus, pas d'accès libre à Internet ;
@@ -120,7 +121,7 @@ et planètes.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -141,7 +142,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
 | Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3), le miroir de Kiki |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), Mon corps (6), le coin calme |
-| Île du Ciel | Nova (chouette) | Le voyage dans l'espace (6) ; l'observatoire et la lunette attendent les lots suivants |
+| Île du Ciel | Nova (chouette) | Le voyage dans l'espace (6), L'horloge de Nova (6), Le calendrier de Nova (6) ; la lunette et deux autres places attendent la suite |
 
 Écrans de l'enfant : bienvenue (premier lancement, pour le parent), accueil sur la plage avec le compagnon de voyage
 de l'enfant, le grand départ (première aventure qui règle les niveaux de départ), la carte (le soleil mesure la
@@ -151,13 +152,19 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : neuf activités sans rien
+Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : dix activités sans rien
 à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Chiffres : 99 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 8 824 clips en 10 fichiers (64,8 Mo) ;
-1 159 images embarquées (15,7 Mo) ; `dist/index.html` d'environ 1,3 Mo.
+Chiffres : 110 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 10 383 clips en 10 fichiers (76,5 Mo) ;
+1 198 images embarquées (16,9 Mo) ; `dist/index.html` d'environ 1,4 Mo.
 
-Qualité au 23 décembre 2026 (lot 3, tout repassé) : 588 tests unitaires (46 fichiers), types vérifiés ; les 27 parcours
+Qualité au 23 décembre 2026 (lot 4) : 710 tests unitaires (49 fichiers), types vérifiés ; les 28 parcours de bout en bout,
+dont `temps`, nouveau. Après les dernières corrections (deuxième passage de la relecture), repassés sur la version finale :
+`temps`, `espace`, `corps`, `ecrire`, `volcan`, `livraison3`, `dechets`, `scenes`, `essai_trace`, `smoke`, `voix`, `offline`,
+`miseajour`, l'accessibilité (102 écrans, aucun défaut) et les performances (de 58 à 60 images par seconde partout).
+Couverture de la voix 100 % (26 455 phrases sur 26 455, inventaire tiré avec la graine 42).
+
+Au lot 3 (23 décembre, tout repassé) : 588 tests unitaires (46 fichiers), types vérifiés ; les 27 parcours
 de bout en bout, dont les deux nouveaux, `corps` et `espace`. Après la dernière correction (le bois du pantin, la
 première aide de la visite), `corps`, `espace`, l'accessibilité (98 écrans, aucun défaut) et les performances ont été
 repassés sur la version finale : 60 images par seconde partout, sauf l'éruption du volcan (55, seuil 50) ; un premier
@@ -198,7 +205,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
 La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre),
-sections 7 et 9 ; les lots 1, 2 et 3 sont faits.
+sections 7 et 9 ; les lots 1 à 4 sont faits.
 
 ### 2.4 Historique des livraisons
 
@@ -227,7 +234,8 @@ sections 7 et 9 ; les lots 1, 2 et 3 sont faits.
 | 22 déc. | Correction et feuille de route | Plume disait « il » pour Kiki (elle) dans l'aide 2 du tracé ; le miroir refait inscrit au lot 5 (D37) ; la place des lettres à trancher (D36) | `3dd4c85` |
 | 22 déc. | Les lettres sur l'île des Mots | « J'écris avec Kiki » (Atelier) devient « J'écris avec Mona » (Mots) : son tableau noir, l'hôte, sept clips (D36) | `0f027c5` |
 | 22 déc. | Livraison 6, lot 2 | « Les sons de Mona » en vraie voix, le suivi son par son que le parent confirme, « Premiers pas » pour un enfant plus jeune, le studio voix par enfant | `7dd9343` |
-| 23 déc. | Livraison 6, lot 3 | « Mon corps », chez Pico (les parties, le visage, la main, le pantin, les cinq sens, dedans et la digestion) ; l'île du Ciel, la huitième, chez Nova la chouette, et « Le voyage dans l'espace » | commit suivant |
+| 23 déc. | Livraison 6, lot 3 | « Mon corps », chez Pico (les parties, le visage, la main, le pantin, les cinq sens, dedans et la digestion) ; l'île du Ciel, la huitième, chez Nova la chouette, et « Le voyage dans l'espace » | `0c40e53` |
+| 23 déc. | Livraison 6, lot 4 | « L'horloge de Nova » (les aiguilles au doigt, pile, et demie, et quart, puis 14:35) et « Le calendrier de Nova » (les moments, la journée, les saisons, les jours, les mois, la date) | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -280,8 +288,11 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/carte.ts` | les huit îles de la carte : leur place en paysage et en portrait, leur hôte, leur nom |
 | `src/corps.ts`, `src/activities/corps.ts`, `corps_scene.ts` | « Mon corps » : contenus (sans DOM, testé) ; exercices ; dessins, pantin, pomme, gym |
 | `src/espace.ts`, `src/activities/espace.ts`, `espace_scene.ts` | « Le voyage dans l'espace » : planètes, ciel, questions, places et tailles des astres (sans DOM, testé) ; exercices ; scènes, visite, compte à rebours |
+| `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | « L'horloge de Nova » : l'heure en mots et en chiffres, les heures demandées, leurs leurres (sans DOM, testé) ; exercices ; horloge et réveil à régler, tour d'aiguille, découverte, coucou |
+| `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | « Le calendrier de Nova » : moments, saisons, jours, mois, page du mois (sans DOM, testé) ; exercices ; train, arbre, roue de l'année |
+| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer), communs aux deux |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) ; Mon corps et l'espace |
-| `src/activities/voix_haute.ts` | « répondre tout haut » : le silence, les réponses qui parlent, « Dit tout seul » (sons de Mona, Mon corps, planètes) |
+| `src/activities/voix_haute.ts` | « répondre tout haut » : le silence, les réponses qui parlent, « Dit tout seul » (sons de Mona, Mon corps, planètes, l'heure) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
 | `scripts/voix/`, `voix/` | pipeline de la voix et ses listes |
 | `scripts/illustration/` | atelier d'illustration (Python) |
@@ -290,7 +301,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps et de l'espace imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`), scènes et fêtes activées,
+du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge et du calendrier imposés (`ecrire`,
+`chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`), jour et heure imposés au calendrier (`maintenant`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
@@ -377,13 +389,13 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D19 | Exceptions voulues aux règles de design : zoom à deux doigts bloqué (`user-scalable=no` ; le Zoom de l'iPad marche) ; un mot court d'une histoire garde sa largeur (moins de 78 px de large, 85 px de haut) | — | un enfant qui zoome par accident ne sait pas revenir ; espacement régulier pour un lecteur débutant | documentées dans le README (« Validation finale ») | active |
 | D20 | v1 après la livraison 5 : reste en ligne, figée ; sur l'iPad, reprendre les progrès dans Archipel 2, garder une copie de la sauvegarde, ressaisir la clé des histoires, réenregistrer le studio voix, puis retirer l'icône de la v1 après quelques semaines | — | — | rien à coder | **proposée** |
 | D21 | Lot G : dans la question de l'intrus du volcan, la zone de l'intrus (son dessin et la marge d'un doigt) passe avant les parties qu'elle recouvre ; ce qui reste à toucher du cratère sous la glace et le chocolat fait 13 à 16 points (24 à 27 avant), exception à la règle des 78 points | une marge plus petite du côté des parties ; une glace et un chocolat plus grands ou ailleurs | ces parties sont de mauvaises réponses ; la glace, au bord du cratère, doit répondre à un doigt d'enfant un peu à côté | README, « Retours de l'essai, lot G » ; au clavier, chaque partie reste un bouton | active (exception voulue, décidée par le propriétaire le 18 déc. 2026) |
-| D22 | Livraison 6 : une île du Ciel (nouvel hôte, carte redessinée, huit îles) pour l'espace et le temps ; les métiers sur l'île des Découvertes ; les autres activités nouvelles sur des places libres | tout sur des places libres ; l'espace au Port ; un deuxième quartier des Découvertes | choix du propriétaire, plan de la livraison 6 (19 déc. 2026) ; nom de l'île : « île du Ciel » | fait au lot 3 : la carte à huit îles (`src/carte.ts`), Nova la chouette ; le temps au lot 4 | active |
+| D22 | Livraison 6 : une île du Ciel (nouvel hôte, carte redessinée, huit îles) pour l'espace et le temps ; les métiers sur l'île des Découvertes ; les autres activités nouvelles sur des places libres | tout sur des places libres ; l'espace au Port ; un deuxième quartier des Découvertes | choix du propriétaire, plan de la livraison 6 (19 déc. 2026) ; nom de l'île : « île du Ciel » | fait au lot 3 : la carte à huit îles (`src/carte.ts`), Nova la chouette ; le temps au lot 4, sur la même île | active |
 | D23 | Sons des lettres en vraie voix : la comédienne du corpus SIWIS (licence CC BY 4.0), sons découpés dans de vrais mots puis tenus ; les 26 sons validés à l'écoute ; p, t, d, b, c, g avec un petit e | sons fabriqués par synthèse (refusés à l'écoute : « pas du tout au niveau des attentes ») ; la voix du parent ; une voix payante | le propriétaire a validé l'essai à l'écoute [constaté] | fait au lot 2 (`voix/sons/`, `son()` de `src/voix.ts`) ; crédit dans le README (Licences) et dans l'espace parent | active |
 | D24 | Sons connus : l'appli propose d'avancer d'un son, le parent confirme ; il décidera après l'essai si elle avance seule | avance automatique dès le début | choix du propriétaire | fait au lot 2 (`src/sons.ts`) ; la règle « semble acquis » (section 5) est une proposition, à juger sur un vrai enfant [hypothèse] | active |
 | D25 | Alphabet : les 26 sons actuels ; eu, è, au, gn plus tard, à la fin de l'ordre | les ajouter tout de suite | choix du propriétaire | le z est enregistré, pas encore enseigné | active |
 | D26 | Écriture : les capitales, puis la cursive, toutes deux au lot 1 (« J'écris avec Mona », Kiki à l'origine : capitales aux niveaux 1 à 4, cursive aux niveaux 5 et 6) ; le sens des traits est montré pour les capitales et les chiffres (un trait à l'envers passe, Kiki remontre le geste), compté pour la cursive | compter le sens partout ; la cursive au lot 7 | choix du propriétaire ; la cursive avancée au lot 1 le 19 déc. (« Lot 1 ») | `src/traces.ts` mesure le sens de chaque trait | active |
 | D27 | Chiffres : le 1 avec son petit trait de départ, le 7 sans barre ; le zéro au niveau 5 | le 7 barré | choix du propriétaire | modèles de `src/traces.ts` | active |
-| D28 | Horloge : heures pile, demi-heures, puis quarts d'heure à un niveau plus haut ; but : lire l'heure numérique hh:mm | s'arrêter aux heures pile | choix du propriétaire | lot 4 | active |
+| D28 | Horloge : heures pile, demi-heures, puis quarts d'heure à un niveau plus haut ; but : lire l'heure numérique hh:mm | s'arrêter aux heures pile | choix du propriétaire | fait au lot 4 (`src/temps.ts`) : pile aux niveaux 1 à 3, l'heure en chiffres dès le niveau 3 (08:00), et demie au 4, les quarts au 5, l'heure de l'iPad (14:35) au 6 | active |
 | D29 | Planètes : Pluton est une planète naine, dite au niveau 5 | la taire | choix du propriétaire | fait au lot 3 (`src/espace.ts`) ; jamais dite « la plus lointaine » : elle passe parfois plus près du Soleil que Neptune | active |
 | D30 | Corps : « dedans » au palier 3, sans maladies, organes intimes ni nombre d'os, avec plus de détail sur la digestion (estomac, foie, intestins, rectum) | — | choix du propriétaire | fait au lot 3 (`src/corps.ts`) ; les faits et leurs sources sont dans le README | active |
 | D31 | Métiers : autant de femmes que d'hommes ; les numéros d'urgence 15, 17, 18 et 112 au niveau 6 | — | choix du propriétaire | lot 7 | active |
@@ -429,6 +441,16 @@ Parcours (`src/parcours.ts`) :
   rien : un niveau plus haut gagné dans l'autre parcours est gardé.
 - « Premiers pas » : les activités et leurs niveaux maximum sont dans `PREMIERS_PAS` ; deux réponses, puis trois au plus
   après six réponses ; séance de 8 minutes ; « Répondre après la question » activé.
+
+Le temps (`src/temps.ts`, `src/calendrier.ts`, lot 4 de la livraison 6) :
+
+- Une heure s'écrit partout « hh:mm », avec son zéro de devant, comme sur l'iPad ; ce zéro ne se dit pas. Sur une horloge à
+  aiguilles, on dit « et quart », « et demie », « moins le quart » ; en chiffres, « quatorze heures trente-cinq ».
+- « Aujourd'hui », « hier », « demain » et la page du mois sont toujours les vrais, lus sur l'horloge de l'iPad au moment où
+  la question est posée (l'exercice garde ce jour, même si minuit passe).
+- Un mois où la saison change (mars, juin, septembre, décembre) n'est jamais demandé avec sa saison ; le grand arbre de
+  la fin de partie commence par la saison du jour (celle qui arrive, les deux ou trois jours où elle change).
+- Saisons et fêtes : France métropolitaine (l'astuce parent le dit).
 
 Séance :
 
@@ -647,6 +669,43 @@ Puis la livraison 6, lot 3 (23 décembre 2026 ; détail et sources des faits dan
   fenêtre « Revenir à la carte ? » recouverte par la voix ; seize casses volontaires du code qu'aucun test ne voyait. Tout
   est corrigé et testé.
 
+Puis la livraison 6, lot 4 (23 décembre 2026 ; détail et sources des faits dans le README, « Lot 4 ») :
+- **Deux activités au lieu d'une** [proposition, à valider] : « L'horloge de Nova » et « Le calendrier de Nova », pour que
+  chacune ait son escalier de six niveaux.
+- `src/temps.ts`, `src/calendrier.ts` (nouveaux, sans DOM) : les contenus. `src/activities/horloge.ts`, `horloge_scene.ts`,
+  `calendrier.ts`, `calendrier_scene.ts` (nouveaux) : douze et dix-huit sortes d'exercices, et quatre scènes sans note (la petite
+  aiguille qui parle, les coups de l'horloge à compter, le train de la semaine, le grand arbre).
+  `src/activities/etats.ts` (nouveau) : ce qu'elles partagent.
+- `src/core.ts` : onze compétences TEMPS.* ; `src/parcours.ts` : dans « Premiers pas », le calendrier jusqu'au niveau 3, pas
+  l'horloge.
+- `src/screens/ile.ts` : la grande horloge de la tour montre l'heure de l'iPad (relue toutes les dix
+  secondes). `src/activities/espace_scene.ts` prête à ces activités son cadre, ses flèches et son rangement.
+- Atelier d'illustration : `temps.py` (nouveau) ; `ile_ciel.py` : la tour de l'horloge (emplacement D) et le grand arbre
+  (emplacement B). Un lampion de l'île a changé de place.
+- Changé pour toutes les activités : avec « Réduire les animations », ce qui « brille » a un cadre fixe (`src/ui.ts` ; avant,
+  on ne voyait rien sur les cartes) ; une scène qui fait écouter quelque chose recommence quand l'oreille a redit son texte
+  (`ScenePartie.relire`, `src/host.ts`) ; `src/doigt.ts` peut refuser un doigt posé à côté (`actif` reçoit le geste). Dans
+  les scènes de l'île du Ciel, une aide allumée le reste quand l'iPad tourne (`src/activities/espace_scene.ts`).
+- Voix : 1 559 clips nouveaux. La reconnaissance vocale devinait juste des mots mal dits
+  (« aiguille », « vingt », « goûter », « automne »…) : corrigés, et vérifiés sur des spectrogrammes ; 165 anciens clips
+  refaits avec eux (`docs/reprise-voix.md`, « Les mots que la reconnaissance vocale devine »).
+- Choix de ce lot, à valider [proposition] : les deux activités ; les saisons avant les jours (elles se voient, les jours se
+  récitent), alors que le programme commence par la semaine ; l'horloge fermée dans « Premiers pas » ; l'heure écrite avec
+  son zéro (08:00) ; les quatre scènes, ajoutées au plan ; la tour qui montre la vraie heure.
+- Relecture indépendante, en deux passages : trois défauts bloquants et treize importants, tous corrigés [vérifié en rejouant
+  les scripts du relecteur].
+  Bloquants : un doigt sur le six, un peu à gauche, faisait passer de trois heures à deux heures et demie ; un doigt à côté de
+  la cloche, ou un pouce qui tient l'iPad, déplaçait une aiguille ; l'iPad tourné pendant le geste laissait la grande aiguille
+  entre deux crans, et plus rien n'était juste. Importants, entre autres : deux réponses qui allaient toutes les deux (le soir et
+  la nuit pour « On dîne ») ; une image de saison qui donnait la réponse ; des aides qui ne disaient pas quoi faire ; des
+  appuis perdus pendant qu'une aiguille glissait ; « aujourd'hui » lu au début de la partie ; les coups de l'horloge
+  par-dessus la voix de Nova. Au deuxième passage : la petite sur le quatre, puis la grande sur le neuf, comptaient cinq heures
+  moins le quart ; un doigt qui arrêtait la roue des saisons faisait perdre la bonne réponse ; l'histoire d'avant la sieste
+  comptait faux l'après-midi.
+- 146 casses volontaires du code : les tests en voient 143 ; les trois autres ne changent rien pour l'enfant.
+- `tests/design.test.ts` vérifie maintenant que chaque image nommée dans le code existe : une image absente ne se voyait pas,
+  son dessin était simplement vide.
+
 Dette connue (rien de bloquant) :
 
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
@@ -693,6 +752,9 @@ Dette connue (rien de bloquant) :
   pantin : onze secondes par mouvement, est-ce le bon rythme ? ; le Soleil, la Terre et la Lune qu'on fait bouger au doigt :
   l'enfant comprend-il tout seul, ou lui faut-il les flèches ? ; VoiceOver sur les dessins à toucher (le centre de chaque
   bouton tombe sur sa partie, vérifié dans Chrome).
+- Lot 4 : tirer une aiguille du doigt (laquelle des deux l'enfant prend-il ? la petite près du milieu ; sur un numéro, la
+  grande si elle peut s'y poser, sinon la petite : réglé dans Chrome seulement) ; la roue de l'année ; les cases de la page du mois (78 points, serrées) ; le
+  volume des coups de l'horloge ; l'enfant comprend-il qu'il faut faire sonner la cloche quand c'est prêt ?
 - [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
   Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
   (`v2` et `main`) le présentent comme acquis.
@@ -779,7 +841,8 @@ Dette connue (rien de bloquant) :
    un enfant plus jeune (D32). Reste : voir avec un vrai enfant si la règle « semble acquis » avance au bon rythme.
 3. **Le corps et l'espace** (fait le 23 décembre) : « Mon corps » ; l'île du Ciel (carte à huit îles, Nova) et « Le voyage
    dans l'espace ». Reste : voir avec l'enfant les petites cibles et les gestes du ciel (8.2).
-4. **Le temps**, dans l'île du Ciel : l'horloge (D28), les jours, les mois, les saisons.
+4. **Le temps** (fait le 23 décembre), dans l'île du Ciel : « L'horloge de Nova » (D28) et « Le calendrier de Nova ». Reste :
+   voir avec l'enfant les aiguilles au doigt et la page du mois (8.2).
 5. **L'Atelier de Kiki** : le miroir refait (D37, ci-dessous), puis l'orchestre (D33). 6. **Raisonner** : casse-têtes de
    Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
 
@@ -860,11 +923,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 588 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace) | environ 2 min |
+| `bun test` | 710 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps) | environ 3 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 27 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 75 min (dont `vivant` 13 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
-| `bash scripts/e2e.sh accessibilite` | 98 écrans, axe-core, cibles au doigt | environ 6 min |
+| `bash scripts/e2e.sh` | les 28 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 90 min (dont `vivant` 13 min, `temps` 14 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 102 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -1021,12 +1084,12 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Île, hôte | une des huit îles et le personnage qui y accueille (Plume, Basile, Mona, Rico, Octave, Kiki, Pico, Nova) |
 | Lieu, emplacement, quartier | sur une île : le dessin d'une activité, l'une des six places du décor, un groupe de six lieux au-delà |
 | Activité, niveau | un jeu (`ActivityModule`) et son palier dans l'escalier de difficulté |
-| Compétence, domaine, maîtrise | ce qu'on apprend (99), ses huit familles, son état (nouveau → consolidée) |
+| Compétence, domaine, maîtrise | ce qu'on apprend (110), ses huit familles, son état (nouveau → consolidée) |
 | Mission | île entourée sur la carte, proposée par le moteur |
 | Séance, soleil, repos | une session de jeu, sa durée qui s'affiche, l'heure de pause après une séance complète |
 | Indice, oreille, points | l'aide graduée, le bouton qui redit la consigne, les ronds de progression d'une partie |
 | Gommette, fête, grande fête | récompense d'une partie, scène après une bonne réponse, scène de la dernière réussite |
-| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours), ou juste avant un exercice (la visite des planètes) |
+| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours ; les coups de l'horloge ; le grand arbre), ou juste avant un exercice (la visite des planètes ; la petite aiguille qui parle ; le train de la semaine) |
 | Marionnettes, figurines | personnages peints animés par l'appli ; personnages en pied du théâtre de Pico |
 | Défi hors écran | ce que l'enfant fait après la séance, sans écran |
 | Carnet | gommettes, dessins et passeport de l'enfant |
@@ -1041,7 +1104,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Livraison, lot | une étape de la refonte (0 à 5) ou la livraison 6 (nouveaux contenus) ; un paquet de retours d'essai (A à G) ou une partie d'une livraison (lots 1 à 7 de la livraison 6) |
 | Son connu, acquis | connu : le parent l'a confirmé (`knownK`) ; « semble acquis » : l'enfant l'a montré et retrouvé deux jours |
 | Mot repère | le mot et l'image toujours associés à un son (moto pour le son de M) |
-| Coquillages, bulles | les réponses qui parlent de « Qu'est-ce que c'est ? » (Mona) et de « Comment ça s'appelle ? » (Pico, Nova) : elles disent un son ou un nom, sans l'écrire |
+| Coquillages, bulles | les réponses qui parlent de « Qu'est-ce que c'est ? » (Mona), de « Comment ça s'appelle ? » (Pico, Nova) et de « Quelle heure est-il ? » (Nova) : elles disent un son, un nom ou une heure, sans l'écrire |
 | Étape | un pas d'un exercice qui en a plusieurs (la pomme, d'un organe à l'autre ; les planètes à ranger) : sa question, ses aides, ses essais |
 | Zone, pivot, trajet | le contour d'une partie à toucher, l'axe d'une pièce du pantin, le chemin de la pomme : relevés sur les dessins par l'atelier, au catalogue des images |
 | Explorateur, Premiers pas | les deux parcours d'un profil ; le second est pour un enfant plus jeune (3-4 ans) |
@@ -1056,7 +1119,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 3 de la livraison 6 au-dessus de `7dd9343`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 4 de la livraison 6 au-dessus de `0c40e53`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et

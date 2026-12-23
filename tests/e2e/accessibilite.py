@@ -33,7 +33,7 @@ now = int(time.time() * 1000)
 ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"),
              ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
-             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace")]
+             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier")]
 A_PART = [("atelier", "dessin"), ("atelier", "miroir"), ("port", "monDrapeau"), ("mots", "histoires")]
 ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes", "ciel"]
 

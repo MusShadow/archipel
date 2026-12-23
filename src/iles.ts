@@ -56,7 +56,7 @@ export function ilesV2(): Record<IleId, Ile> {
     decouvertes: { id: "decouvertes", nom: "Île des Découvertes", hote: "octave", quartiers: [quartier("decouvertes", ["flotte", "goutte", "volcan", "tri", "dechets"])] },
     atelier: { id: "atelier", nom: "Île de l'Atelier", hote: "kiki", quartiers: [quartier("atelier", ["dessin", "miroir"])] },
     coeur: { id: "coeur", nom: "Île du Cœur", hote: "pico", quartiers: [quartier("coeur", ["theatre", "calme", "corps"])] },
-    ciel: { id: "ciel", nom: "Île du Ciel", hote: "nova", quartiers: [quartier("ciel", ["espace"])] },
+    ciel: { id: "ciel", nom: "Île du Ciel", hote: "nova", quartiers: [quartier("ciel", ["espace", "calendrier", "horloge"])] },
   };
 }
 

@@ -81,6 +81,8 @@ export interface ScenePartie {
   fin: Promise<void>;
   /** l'aide de Plume, de 1 à 4, comme pour une question (au 4e, la scène se joue d'elle-même) */
   indice(etape: number): string | void;
+  /** l'oreille vient de redire la consigne : la scène rejoue ce qu'il faut écouter (les coups de l'horloge) */
+  relire?: () => void;
 }
 export const isAvailable = (mod: ActivityModule<any>, p: Profile) => !mod.available || mod.available(p);
 
@@ -209,7 +211,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   const plumeBtn = boutonRond({ icone: "", etiquette: "Demander un indice à Plume", taille: "grand", onclick: () => giveHint(), html: imgPerso("plume-vol") });
   const oreille = boutonRond({ icone: "ear", etiquette: "Réécouter la consigne", onclick: () => {
     if (ecoute) { coucou(); return; } // Plume pose déjà la question : on ne la recommence pas
-    if (scene) void speech.say(scene.texte);
+    if (scene) { const sc = scene; void speech.say(sc.texte).then(() => { if (scene === sc && !speech.parle) sc.relire?.(); }); } // coupée par une autre phrase : c'est elle qui compte
     else if (current) {
       sayPrompt();
       // une scène qui raconte la question (le théâtre animé, lot F) se rejoue en même temps

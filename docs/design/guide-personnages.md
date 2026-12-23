@@ -201,7 +201,8 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - petite **étoile d'or** sur le ventre clair ;
   - joues roses, bec et pattes jaunes.
 - **Silhouette** : un œuf debout, la tête et le corps d'un seul tenant ; deux ailes en feuille le long du corps. Pour saluer, elle lève une aile.
-- **Lieux** : la fusée du voyage dans l'espace ; l'observatoire et la lunette attendent leurs activités.
+- **Lieux** : la fusée du voyage dans l'espace ; la tour de l'horloge, contre l'observatoire ; le grand arbre aux quatre saisons, avec sa page de calendrier. La lunette attend son activité.
+- **Dans la tour**, à la fin d'une partie d'horloge, elle sort de sa petite porte à chaque coup, comme un coucou : on ne voit que sa tête et ses ailes (`temps/nova-coucou`).
 - **Caractère** : curieuse et posée, elle vit la nuit et raconte le ciel en une phrase simple. Elle rappelle toujours qu'on ne regarde jamais le Soleil en face.
 - **Elle.**
 

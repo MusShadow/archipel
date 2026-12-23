@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -111,6 +111,18 @@ export const SKILLS: SkillDef[] = [
   { id: "CIEL.ORDRE", domain: "ciel", label: "Ranger les planètes, de la plus proche du Soleil à la plus lointaine", palier: 3, dRef: 1.1, activity: "espace" },
   { id: "CIEL.INDICES", domain: "ciel", label: "Reconnaître une planète à un indice, et Pluton, planète naine", palier: 3, dRef: 1.0, activity: "espace" },
   { id: "CIEL.FUSEE", domain: "ciel", label: "Aller dans l'espace : la fusée, l'astronaute, la Lune, les robots de Mars", palier: 3, dRef: 0.8, activity: "espace" },
+  // « L'horloge de Nova » et « Le calendrier de Nova » (livraison 6, lot 4)
+  { id: "TEMPS.MOMENTS", domain: "ciel", label: "Les moments de la journée : matin, midi, après-midi, soir, nuit", palier: 1, dRef: -0.6, activity: "calendrier" },
+  { id: "TEMPS.JOURNEE", domain: "ciel", label: "Ranger la journée : avant, après, d'abord, ensuite", palier: 1, dRef: -0.1, activity: "calendrier" },
+  { id: "TEMPS.SAISONS", domain: "ciel", label: "Les quatre saisons, leurs signes, leur ordre", palier: 2, dRef: 0.2, activity: "calendrier" },
+  { id: "TEMPS.SEMAINE", domain: "ciel", label: "Les sept jours, dans l'ordre ; hier, aujourd'hui, demain", palier: 2, dRef: 0.6, activity: "calendrier" },
+  { id: "TEMPS.MOIS", domain: "ciel", label: "Les douze mois, leur ordre, leurs fêtes", palier: 2, dRef: 1.0, activity: "calendrier" },
+  { id: "TEMPS.DATE", domain: "ciel", label: "Lire la date sur la page du mois", palier: 3, dRef: 1.4, activity: "calendrier" },
+  { id: "TEMPS.HEURE", domain: "ciel", label: "Lire et mettre l'heure pile, sur une horloge à aiguilles", palier: 3, dRef: 0.4, activity: "horloge" },
+  { id: "TEMPS.NUMERIQUE", domain: "ciel", label: "L'heure pile en chiffres (08:00), et une heure pour chaque moment", palier: 3, dRef: 0.9, activity: "horloge" },
+  { id: "TEMPS.DEMIE", domain: "ciel", label: "Les demi-heures : trois heures et demie", palier: 3, dRef: 1.2, activity: "horloge" },
+  { id: "TEMPS.QUARTS", domain: "ciel", label: "Les quarts d'heure : et quart, moins le quart", palier: 4, dRef: 1.6, activity: "horloge" },
+  { id: "TEMPS.MINUTES", domain: "ciel", label: "Lire l'heure en chiffres (14:35), et les heures de l'après-midi", palier: 4, dRef: 1.9, activity: "horloge" },
   { id: "ART.TRACE", domain: "atelier", label: "Suivre un tracé au doigt", palier: 1, dRef: -0.2, activity: "dessin" },
   { id: "ART.ETAPES", domain: "atelier", label: "Dessiner un modèle étape par étape", palier: 2, dRef: 0.6, activity: "dessin" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },

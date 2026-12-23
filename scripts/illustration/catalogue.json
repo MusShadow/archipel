@@ -2980,15 +2980,6 @@
     ]
    },
    "remplissages": {
-    "B": {
-     "fichier": "iles/ciel/remplissage-B.webp",
-     "boite": [
-      741.0,
-      369.0,
-      229.5,
-      153.5
-     ]
-    },
     "C": {
      "fichier": "iles/ciel/remplissage-C.webp",
      "boite": [
@@ -2996,15 +2987,6 @@
       612.0,
       185.5,
       97.0
-     ]
-    },
-    "D": {
-     "fichier": "iles/ciel/remplissage-D.webp",
-     "boite": [
-      531.0,
-      274.0,
-      140.0,
-      149.0
      ]
     },
     "E": {
@@ -3034,6 +3016,24 @@
       236.5,
       236.0,
       277.5
+     ]
+    },
+    "calendrier": {
+     "fichier": "iles/ciel/lieu-calendrier.webp",
+     "boite": [
+      734.5,
+      302.5,
+      286.0,
+      228.5
+     ]
+    },
+    "horloge": {
+     "fichier": "iles/ciel/lieu-horloge.webp",
+     "boite": [
+      503.0,
+      214.5,
+      208.0,
+      208.5
      ]
     }
    },
@@ -3140,12 +3140,22 @@
     ]
    },
    "lieuxEmplacement": {
-    "espace": "A"
+    "espace": "A",
+    "calendrier": "B",
+    "horloge": "D"
    },
    "pastilles": {
     "espace": [
      318,
      548
+    ],
+    "calendrier": [
+     842,
+     574
+    ],
+    "horloge": [
+     590,
+     462
     ]
    },
    "plume": [
@@ -3197,8 +3207,8 @@
       665
      ],
      [
-      493,
-      361
+      352,
+      675
      ]
     ],
     "fumees": [],
@@ -3210,7 +3220,12 @@
      ]
     },
     "nuit": true
-   }
+   },
+   "horloge": [
+    654,
+    306,
+    25
+   ]
   }
  },
  "elements": {
@@ -13004,6 +13019,538 @@
     220
    ],
    "module": "espace"
+  },
+  "temps/cadran": {
+   "fichier": "temps/cadran.webp",
+   "boite": [
+    2.5,
+    3.5,
+    597.5,
+    596.5
+   ],
+   "cadre": [
+    600,
+    600
+   ],
+   "module": "temps"
+  },
+  "temps/petite": {
+   "fichier": "temps/petite.webp",
+   "boite": [
+    19.0,
+    23.0,
+    42.3,
+    124.3
+   ],
+   "cadre": [
+    80,
+    170
+   ],
+   "module": "temps",
+   "rendu": 3
+  },
+  "temps/grande": {
+   "fichier": "temps/grande.webp",
+   "boite": [
+    17.7,
+    29.0,
+    24.7,
+    194.3
+   ],
+   "cadre": [
+    60,
+    240
+   ],
+   "module": "temps",
+   "rendu": 3
+  },
+  "temps/pivot": {
+   "fichier": "temps/pivot.webp",
+   "boite": [
+    6.0,
+    7.7,
+    49.3,
+    49.3
+   ],
+   "cadre": [
+    60,
+    60
+   ],
+   "module": "temps",
+   "rendu": 3
+  },
+  "temps/reveil": {
+   "fichier": "temps/reveil.webp",
+   "boite": [
+    28.5,
+    11.5,
+    505.0,
+    367.5
+   ],
+   "cadre": [
+    560,
+    380
+   ],
+   "module": "temps"
+  },
+  "temps/cloche": {
+   "fichier": "temps/cloche.webp",
+   "boite": [
+    20.0,
+    7.5,
+    162.0,
+    211.0
+   ],
+   "cadre": [
+    200,
+    224
+   ],
+   "module": "temps"
+  },
+  "temps/mur": {
+   "fichier": "temps/mur.webp",
+   "boite": [
+    0.0,
+    0.0,
+    1100.0,
+    1100.0
+   ],
+   "cadre": [
+    1100,
+    1100
+   ],
+   "module": "temps",
+   "rendu": 1.2
+  },
+  "temps/tour": {
+   "fichier": "temps/tour.webp",
+   "boite": [
+    61.1,
+    0.0,
+    433.9,
+    720.0
+   ],
+   "cadre": [
+    520,
+    720
+   ],
+   "module": "temps",
+   "rendu": 1.8
+  },
+  "temps/nova-coucou": {
+   "fichier": "temps/nova-coucou.webp",
+   "boite": [
+    23.5,
+    88.0,
+    134.5,
+    102.0
+   ],
+   "cadre": [
+    180,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/ciel-matin": {
+   "fichier": "temps/ciel-matin.webp",
+   "boite": [
+    0.0,
+    0.0,
+    400.0,
+    300.0
+   ],
+   "cadre": [
+    400,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/ciel-midi": {
+   "fichier": "temps/ciel-midi.webp",
+   "boite": [
+    0.0,
+    0.0,
+    400.0,
+    300.0
+   ],
+   "cadre": [
+    400,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/ciel-apresmidi": {
+   "fichier": "temps/ciel-apresmidi.webp",
+   "boite": [
+    0.0,
+    0.0,
+    400.0,
+    300.0
+   ],
+   "cadre": [
+    400,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/ciel-soir": {
+   "fichier": "temps/ciel-soir.webp",
+   "boite": [
+    0.0,
+    0.0,
+    400.0,
+    300.0
+   ],
+   "cadre": [
+    400,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/ciel-nuit": {
+   "fichier": "temps/ciel-nuit.webp",
+   "boite": [
+    0.0,
+    0.0,
+    400.0,
+    300.0
+   ],
+   "cadre": [
+    400,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/saison-hiver": {
+   "fichier": "temps/saison-hiver.webp",
+   "boite": [
+    0.0,
+    0.0,
+    320.0,
+    300.0
+   ],
+   "cadre": [
+    320,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/saison-printemps": {
+   "fichier": "temps/saison-printemps.webp",
+   "boite": [
+    0.0,
+    0.0,
+    320.0,
+    300.0
+   ],
+   "cadre": [
+    320,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/saison-ete": {
+   "fichier": "temps/saison-ete.webp",
+   "boite": [
+    0.0,
+    0.0,
+    320.0,
+    300.0
+   ],
+   "cadre": [
+    320,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/saison-automne": {
+   "fichier": "temps/saison-automne.webp",
+   "boite": [
+    0.0,
+    0.0,
+    320.0,
+    300.0
+   ],
+   "cadre": [
+    320,
+    300
+   ],
+   "module": "temps"
+  },
+  "temps/arbre-hiver": {
+   "fichier": "temps/arbre-hiver.webp",
+   "boite": [
+    78.9,
+    40.6,
+    369.4,
+    459.4
+   ],
+   "cadre": [
+    520,
+    500
+   ],
+   "module": "temps",
+   "rendu": 1.8
+  },
+  "temps/arbre-printemps": {
+   "fichier": "temps/arbre-printemps.webp",
+   "boite": [
+    47.8,
+    8.3,
+    426.1,
+    491.7
+   ],
+   "cadre": [
+    520,
+    500
+   ],
+   "module": "temps",
+   "rendu": 1.8
+  },
+  "temps/arbre-ete": {
+   "fichier": "temps/arbre-ete.webp",
+   "boite": [
+    50.6,
+    8.9,
+    423.3,
+    491.1
+   ],
+   "cadre": [
+    520,
+    500
+   ],
+   "module": "temps",
+   "rendu": 1.8
+  },
+  "temps/arbre-automne": {
+   "fichier": "temps/arbre-automne.webp",
+   "boite": [
+    41.1,
+    9.4,
+    448.9,
+    490.6
+   ],
+   "cadre": [
+    520,
+    500
+   ],
+   "module": "temps",
+   "rendu": 1.8
+  },
+  "temps/sol-hiver": {
+   "fichier": "temps/sol-hiver.webp",
+   "boite": [
+    0.0,
+    13.1,
+    1100.0,
+    386.9
+   ],
+   "cadre": [
+    1100,
+    400
+   ],
+   "module": "temps",
+   "rendu": 1.6
+  },
+  "temps/sol-printemps": {
+   "fichier": "temps/sol-printemps.webp",
+   "boite": [
+    0.0,
+    23.8,
+    1100.0,
+    376.2
+   ],
+   "cadre": [
+    1100,
+    400
+   ],
+   "module": "temps",
+   "rendu": 1.6
+  },
+  "temps/sol-ete": {
+   "fichier": "temps/sol-ete.webp",
+   "boite": [
+    0.0,
+    23.8,
+    1100.0,
+    376.2
+   ],
+   "cadre": [
+    1100,
+    400
+   ],
+   "module": "temps",
+   "rendu": 1.6
+  },
+  "temps/sol-automne": {
+   "fichier": "temps/sol-automne.webp",
+   "boite": [
+    0.0,
+    23.8,
+    1100.0,
+    376.2
+   ],
+   "cadre": [
+    1100,
+    400
+   ],
+   "module": "temps",
+   "rendu": 1.6
+  },
+  "temps/wagon": {
+   "fichier": "temps/wagon.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-lundi": {
+   "fichier": "temps/wagon-lundi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-mardi": {
+   "fichier": "temps/wagon-mardi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-mercredi": {
+   "fichier": "temps/wagon-mercredi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-jeudi": {
+   "fichier": "temps/wagon-jeudi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-vendredi": {
+   "fichier": "temps/wagon-vendredi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-samedi": {
+   "fichier": "temps/wagon-samedi.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/wagon-dimanche": {
+   "fichier": "temps/wagon-dimanche.webp",
+   "boite": [
+    0.0,
+    1.5,
+    200.0,
+    188.5
+   ],
+   "cadre": [
+    200,
+    190
+   ],
+   "module": "temps"
+  },
+  "temps/loco": {
+   "fichier": "temps/loco.webp",
+   "boite": [
+    0.0,
+    1.5,
+    220.0,
+    202.5
+   ],
+   "cadre": [
+    220,
+    204
+   ],
+   "module": "temps"
+  },
+  "temps/muguet": {
+   "fichier": "temps/muguet.webp",
+   "boite": [
+    37.7,
+    27.7,
+    141.7,
+    172.3
+   ],
+   "cadre": [
+    200,
+    200
+   ],
+   "module": "temps",
+   "rendu": 3
+  },
+  "temps/tour-dedans": {
+   "fichier": "temps/tour-dedans.webp",
+   "boite": [
+    167.5,
+    85.5,
+    185.5,
+    161.5
+   ],
+   "cadre": [
+    520,
+    720
+   ],
+   "module": "temps"
   }
  }
 }

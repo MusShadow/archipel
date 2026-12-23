@@ -85,7 +85,7 @@ message (avec le prénom) est seulement affiché.
 « six », « dix » et « soixante » se disaient avec [ks], comme en anglais : l'oreille de la reconnaissance vocale ne le
 voit pas (elle écrit « six » dans les deux cas), mais le spectrogramme si (un silence de [k] avant le [s] final). Les
 écritures pour la voix sont dans `voix/prononciation.json` (« sisse », « si pommes », « siz ans », « disse », « diz-huit »,
-« soissante »). Pour vérifier un son de ce genre : dessiner le spectrogramme du clip (scipy + matplotlib).
+« soissante »). Pour vérifier un son de ce genre : dessiner le spectrogramme (`scripts/voix/spectro.py`).
 
 Pièges connus de la voix (novembre 2026) : devant deux-points, une consonne finale muette est prononcée (« qui choisis :
 » devenait « choisisses ») : ces deux-points deviennent une virgule pour la voix ; « chaud » et « froid » se disaient
@@ -126,6 +126,39 @@ et dans l'espace parent, carte « Les sons des lettres »).
 - Une activité dont `voiceLines()` donne toutes les phrases a sa famille dans `COMPLETE` (`clips.ts`) : ses anciens
   clips partent. Après plusieurs essais de textes, repartir de la liste du dernier commit
   (`git show HEAD:voix/clips.json > voix/clips.json`) avant `clips.ts`, pour ne pas garder les clips des essais.
+
+## Les mots que la reconnaissance vocale devine (décembre 2026, livraison 6, lot 4)
+
+La reconnaissance vocale écrit le mot juste même quand il est mal dit : elle devine. « Aiguille », dit comme « béquille »,
+revient « aiguille ». Trois contrôles de plus, à faire pour les mots nouveaux :
+
+- **Comparer avec une autre écriture.** Dire la phrase telle quelle, puis réécrite comme elle se prononce, et regarder les deux :
+  `python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille." "Une béguille."`. L'en-tête du script dit
+  comment lire l'image.
+- **Le [s] final avalé** : `finales.py` liste les clips dont le dernier mot (« Vénus », « mars », « vis ») finit sans souffle.
+- **Un mot qui revient souvent faux dans un autre sens** : « vingt heures » entendu « vainqueur », « sept heures » entendu
+  « scepteur », ce n'est pas une erreur de la reconnaissance, c'est ce que dit la voix.
+
+Trouvé ainsi, et corrigé dans `voix/prononciation.json` :
+
+| Mot | Ce que disait la voix | Écrit pour la voix |
+| --- | --- | --- |
+| aiguille | comme « béquille » | aigu-ille |
+| vingt | avec un g à la fin | vinte-deux, vinté un, vinte heures, vin |
+| sept heures, neuf heures | le p de « sept », un f à la place du v | sète, neuve |
+| goûter | avec son r | goûté |
+| automne | avec son m | autonne |
+| nid | avec son d | ni |
+| Vénus, mars, vis, tennis (en fin de phrase) | sans leur s | Vénusse, marse, visse, tennisse |
+| août | « où » | oûte |
+| (elles) se cueillent | « cuaillent » | cueille |
+| après mai, le onze | « après-midi », « l'once » | maie, le honnze |
+
+Ces mots étaient aussi dans d'anciens clips, refaits en même temps. Les autres mots des anciens clips n'ont pas été comparés
+un à un : c'est à faire, avec `spectro.py`, si l'un d'eux sonne faux.
+
+Les heures : la reconnaissance les écrit en chiffres (« Il est 8h30. ») ; `generer.py` les remet en mots, de toutes les façons
+de les dire, avant de comparer (`lectures`).
 
 ## Habitudes du projet
 

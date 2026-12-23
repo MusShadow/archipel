@@ -40,7 +40,7 @@ La **livraison 6** (nouveaux contenus) est en cours : voir sa section, après ce
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
-Un archipel de huit îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin, émotions et corps, ciel et planètes.
+Un archipel de huit îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin, émotions et corps, ciel, planètes et temps qui passe.
 
 Principes : pas de publicité, pas d'achat, pas de compte, pas d'inconnus, pas d'accès libre à Internet.
 Les progrès restent sur l'appareil. Les séances sont courtes (12 minutes par défaut) et se terminent par un défi à faire hors écran.
@@ -650,6 +650,83 @@ sur les tracés de l'essai (page `#essai-trace`).
   tourne en plein exercice, les quatre aides sur l'iPad mini, la visite, le compte à rebours, « Répondre après la
   question », « Premiers pas », animations réduites, axe-core).
 
+### Lot 4 : L'horloge et le calendrier de Nova
+
+- **Deux nouveaux lieux sur l'île du Ciel** : la tour de l'horloge, contre l'observatoire, et le grand arbre aux quatre
+  saisons, avec sa page de calendrier. Le temps est fait de deux activités, chacune avec son escalier : un enfant qui bute sur
+  les mois peut quand même avancer sur l'horloge. La grande horloge de la tour montre l'heure qu'il est vraiment.
+- **L'horloge de Nova** (`src/temps.ts`, `src/activities/horloge.ts`, `src/activities/horloge_scene.ts`). Six niveaux (D28) :
+  1, la petite aiguille toute seule ; 2, les deux aiguilles, l'heure pile ; 3, la même heure en chiffres (08:00), et une
+  heure pour chaque moment ; 4, et demie ; 5, et quart, moins le quart ; 6, l'heure comme sur l'iPad (14:35), et les heures
+  de l'après-midi (15:00, c'est trois heures). Une question sur six vient d'un niveau d'avant.
+- **L'enfant met l'horloge à l'heure avec son doigt.** Il tire une aiguille, touche un numéro, ou se sert des flèches ; rien
+  n'est jugé avant qu'il fasse sonner la cloche. Un numéro touché est pour la petite aiguille ; mais là où la grande peut se
+  poser (le douze et le six, puis le trois et le neuf), il est pour elle, sauf quand Plume vient de dire où mettre la petite.
+  La petite aiguille change l'heure et garde les minutes ; la grande change les minutes et emmène la petite, comme une vraie
+  horloge. Dans un ordre ou dans l'autre : la petite sur le quatre, puis la grande sur le neuf, c'est quatre heures moins le
+  quart. Une erreur dit l'heure qu'il a mise :
+  « Ça, c'est quatre heures. » (Au niveau 6, sur le réveil, elle dit ce qui reste à changer.) Au premier niveau, la petite
+  aiguille dit aussi l'heure où elle se pose. Un doigt à côté du cadran ne bouge rien. Un exercice à part montre l'engrenage :
+  la grande aiguille fait un tour, un demi-tour, un quart de tour, et la petite avance.
+- Les autres exercices : trouver l'horloge qui montre trois heures ; dire l'heure tout haut, puis reconnaître la bulle qui
+  dit pareil ; montrer la petite ou la grande aiguille ; passer du réveil aux aiguilles, et des aiguilles au réveil ; régler
+  le réveil ; un rendez-vous sur l'archipel (« Basile ouvre son marché à neuf heures. ») ; « Il est midi. C'est l'heure de
+  quoi ? ». Les réponses fausses sont celles qu'on confond vraiment : l'heure d'à côté, l'autre quart, la demie de l'heure
+  suivante, les deux aiguilles échangées, et cinq heures pour 15:00.
+- **Le calendrier de Nova** (`src/calendrier.ts`, `src/activities/calendrier.ts`, `src/activities/calendrier_scene.ts`). Six
+  niveaux : 1, les moments de la journée ; 2, la journée dans l'ordre ; 3, les quatre saisons ; 4, les sept jours ; 5, les
+  douze mois ; 6, la date. Les saisons passent avant les jours : elles se voient, alors qu'une liste de noms s'apprend.
+- **Le grand arbre et la roue de l'année.** L'enfant tourne la roue au doigt, et l'arbre fleurit, verdit, roussit et perd
+  ses feuilles en même temps. C'est toujours le même arbre : même tronc, mêmes branches.
+- **Le train de la semaine** : une locomotive et sept wagons, lundi en premier, chacun avec l'astre de son nom (lundi la
+  Lune, mardi Mars…), le même que dans « Le voyage dans l'espace ». « Aujourd'hui » est toujours le vrai jour, lu sur
+  l'horloge de l'iPad quand la question est posée ; « demain » est le wagon juste après.
+- **La vraie page du mois** : toucher le quatorze, la case d'aujourd'hui, celle de demain, le premier samedi ; dire quel jour
+  tombe le dix-sept.
+- **L'image ne donne jamais la réponse** : quand Nova demande le mois de Noël, les pages n'ont pas de dessin ; quand elle
+  demande le jour de la planète Mars, les wagons n'ont pas de planète ; quand elle demande ce qu'on met en hiver, on ne voit
+  que l'arbre, sans la neige des autres images. Et deux réponses qui iraient toutes les deux ne sont jamais face à face (le
+  soir et la nuit pour « On dort », la sieste et l'histoire du soir l'après-midi).
+- **Les scènes, où rien n'est noté.** Avant la première question sur l'heure, l'enfant fait parler la petite aiguille ;
+  avant la première sur les jours, le train passe et chaque wagon dit son jour ; toutes deux reviennent à la partie suivante
+  tant qu'il a répondu à moins de quatre questions. À la fin, l'horloge de la tour sonne, Nova sort à chaque coup, et
+  l'enfant compte (une étoile s'allume à chaque coup : on peut compter sans le son) ; ou bien il touche le grand arbre, et
+  une année passe. Si personne ne touche l'écran, ces deux scènes continuent, puis finissent toutes seules.
+- « Premiers pas » : le calendrier, jusqu'au niveau 3 (le matin, le soir et la nuit ; trois images à ranger ; l'hiver et
+  l'été), deux réponses pour commencer. L'horloge attend l'autre parcours.
+- Compétences : TEMPS.MOMENTS, TEMPS.JOURNEE, TEMPS.SAISONS, TEMPS.SEMAINE, TEMPS.MOIS, TEMPS.DATE ; TEMPS.HEURE,
+  TEMPS.NUMERIQUE, TEMPS.DEMIE, TEMPS.QUARTS, TEMPS.MINUTES.
+- **Ce que l'appli apprend du temps**, vérifié en décembre 2026. Les saisons et les fêtes sont celles de la France
+  métropolitaine ; l'astuce parent le dit, et propose d'ajouter les dates de la famille. Un mois qui change de saison (mars,
+  juin, septembre, décembre) n'est jamais demandé avec elle. En français, samedi vient du mot « sabbat » et dimanche de
+  « jour du Seigneur » : pour ces deux jours, Nova dit que c'était, « il y a très longtemps », le jour de Saturne et du Soleil.
+  Les rendez-vous qu'on cherche sur un réveil sont tous le matin ou à midi : l'après-midi, il montrerait 14:00.
+
+  | Ce que dit Nova | Source |
+  | --- | --- |
+  | À partir de 4 ans : les moments de la journée, les sept jours, hier et demain ; à partir de 5 ans : les mois, les saisons, la date | [programme de maternelle, mai 2026](https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf) |
+  | L'heure entière au CP ; la demi-heure, le quart d'heure, les heures après douze et l'affichage « 14 : 15 » au CE1 | [programme de mathématiques, cycle 2](https://www.education.gouv.fr/sites/default/files/ensel135_annexe4.pdf) |
+  | « trois heures et demie », « quatre heures moins le quart », « midi et quart » | [Académie française](https://dictionnaire-academie.fr/article/A9H0629) |
+  | Lundi, le jour de la Lune ; mardi, de Mars ; mercredi, de Mercure ; jeudi, de Jupiter ; vendredi, de Vénus ; samedi, du sabbat | [Espace des sciences](https://www.espace-sciences.org/archives/le-nom-des-jours-de-la-semaine), [La main à la pâte](https://fondation-lamap.org/sites/default/files/sequence_pdf/qu-est-ce-qu-un-mois-qu-est-ce-qu-une-semaine.pdf) |
+  | Les dates où changent les saisons, à un jour près selon l'année | [calculs de l'IMCCE](https://icalendrier.fr/outils/equinoxes-solstices) |
+  | En automne, les feuilles deviennent jaunes et orange, puis tombent ; on ramasse des châtaignes | [ONF, les couleurs](https://www.ffrandonnee.fr/s-informer/actualites/les-couleurs-de-l-automne-en-foret), [ONF, la châtaigne](https://www.ffrandonnee.fr/s-informer/actualites/vive-la-chataigne-ce-delicieux-fruit-de-l-automne) |
+  | Les cerises, à la fin du printemps et au début de l'été ; les fruits et les légumes de chaque mois | [jours de marché](https://www.jours-de-marche.fr/produits/cerise.html), [calendrier de l'ADEME](https://agirpourlatransition.ademe.fr/acteurs-education/enseigner/calendrier-fruits-legumes-saison) |
+  | La rentrée en septembre, aucune école en août | [calendrier scolaire](https://www.service-public.gouv.fr/particuliers/actualites/a15047) |
+  | La Chandeleur et ses crêpes, le 2 février | [Institut catholique de Paris](https://www.icp.fr/a-propos-de-licp/actualites/la-chandeleur-origines-traditions-et-crepes) |
+  | La fête de la musique, le 21 juin | [ministère de la Culture](https://www.culture.gouv.fr/evenements-nationaux/Fete-de-la-musique) |
+
+- Images : la tour de l'horloge et le grand arbre de l'île (`ile_ciel.py`), et 37 dessins du temps
+  (`scripts/illustration/temps.py`) : le cadran, ses deux aiguilles, le réveil-hibou, la cloche, la tour et Nova qui en sort ;
+  les cinq moments au-dessus de la même maison ; l'arbre et le sol des quatre saisons ; la locomotive et les wagons ; un brin
+  de muguet. Deux images de plus dans l'imagier (la châtaigne, le feu d'artifice).
+- Voix : 1 559 clips nouveaux, dans le fichier « ciel », contrôlés comme les autres. Couverture de la voix, tout compris : 100 %.
+  La reconnaissance vocale devinait juste des mots pourtant mal dits (« aiguille », « vingt », « goûter », « automne »…) : ils
+  sont corrigés, aussi dans les 165 anciens clips où ils se trouvaient (`docs/reprise-voix.md`).
+- Tests : `tests/temps.test.ts` (l'heure en mots, les aiguilles, les leurres, les saisons et leurs dates, les mois, la page du
+  mois), `tests/horloge.test.ts` et `tests/calendrier.test.ts` (les niveaux, les gestes au doigt, les aides, les scènes, la
+  voix, et ce qui se dit de la date pour chaque jour de l'année) ; parcours `tests/e2e/temps.py` (au doigt, en paysage et en
+  portrait, sur l'iPad Pro 11 et l'iPad mini).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -705,6 +782,7 @@ python3 tests/e2e/ecrire.py       # J'écris avec Mona et les chiffres de Basile
 python3 tests/e2e/sons.py         # les sons de Mona au doigt (leçon, exercices, suivi, parent) et « Premiers pas » (shots-sons)
 python3 tests/e2e/corps.py        # Mon corps au doigt : chaque partie de chaque dessin, les exercices et leurs aides, la pomme, la gym (shots-corps)
 python3 tests/e2e/espace.py       # l'île du Ciel au doigt : la carte à huit îles, chaque astre, les exercices et leurs aides, la visite, le compte à rebours (shots-espace) ; SEUL=ciel,terre pour quelques parties
+python3 tests/e2e/temps.py        # l'horloge et le calendrier de Nova au doigt : aiguilles, réveil, roue, train, page du mois, aides, scènes, rotation (shots-temps) ; SEUL=horloge,mois pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -732,12 +810,13 @@ bun scripts/voix/inventaire.ts    # tout ce que dit Plume → voix/inventaire.js
 bun scripts/voix/clips.ts         # clips à enregistrer, par paquet → voix/clips.json
 python3 scripts/voix/generer.py   # synthèse, contrôle, paquets → public/voix/ (puis bun run build)
 bun scripts/voix/couverture.ts /tmp/inv.json   # part des phrases dites en entier, sur un inventaire tiré avec SEED=42
-python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par erreur (souffle aigu en fin de clip)
+python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par erreur (souffle aigu en fin de clip), [s] final avalé
+python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille."   # voir ce que dit la voix, comparer deux écritures
 ```
 
 L'inventaire tire les exercices au hasard : `clips.ts` garde donc les clips de la liste précédente qui ne sont pas
 ressortis cette fois (`KEEP=0` pour repartir de zéro). Une activité peut aussi donner la liste complète de ses phrases
-(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona, Mon corps…), reprise telle quelle par
+(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona, Mon corps, l'horloge…), reprise telle quelle par
 l'inventaire.
 
 `generer.py` reprend tels quels les clips du pack publié (voir `voix/pack.json`) et ne fabrique que les nouveaux.
@@ -785,8 +864,11 @@ embarquées, gardées hors ligne par le service worker).
 | `src/carte.ts` | la carte à huit îles : la place de chaque île en paysage et en portrait, son hôte, son nom |
 | `src/corps.ts`, `src/activities/corps.ts`, `corps_scene.ts` | Mon corps : parties, sens, organes (sans DOM, testé) ; les exercices ; les dessins, le pantin, la pomme, la gym |
 | `src/espace.ts`, `src/activities/espace.ts`, `espace_scene.ts` | Le voyage dans l'espace : planètes, ciel, questions, places et tailles des astres (sans DOM, testé) ; les exercices ; les scènes, la visite, le compte à rebours |
+| `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | L'horloge de Nova : l'heure en mots et en chiffres, les heures demandées et leurs leurres (sans DOM, testé) ; les exercices ; l'horloge et le réveil à régler, le tour d'aiguille, la découverte, le coucou |
+| `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | Le calendrier de Nova : moments, saisons, jours, mois, date du jour (sans DOM, testé) ; les exercices ; le train, l'arbre et la roue, la page du mois |
+| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge et au calendrier |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
-| `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps) |
+| `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps, l'espace, l'horloge) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |

@@ -151,7 +151,7 @@ with sync_playwright() as p:
             check(page.locator(".ile-carte").count() == 8 and not caches, f"la carte ({vue}) : huit îles, et tous les noms se lisent{(' ; ' + str(caches[:3])) if caches else ''}")
             if "mini" not in vue: page.screenshot(path=str(OUT / f"carte-{vue}.png"))
             page.click('[data-isl="ciel"]', force=True); page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(1200)
-            check(page.evaluate("() => Array.from(document.querySelectorAll('.a-pastille[data-act]')).map((x) => x.dataset.act).join()") == "espace", f"l'île du Ciel ({vue}) : un lieu, « L'espace »")
+            check(page.evaluate("() => Array.from(document.querySelectorAll('.a-pastille[data-act]')).map((x) => x.dataset.act)").count("espace") == 1, f"l'île du Ciel ({vue}) : le lieu « L'espace »")
             page.screenshot(path=str(OUT / f"ile-{vue.replace(', ', '-')}.png"))
             if "mini" not in vue: auditer(page, f"l'île du Ciel ({vue})")
             ctx.close()

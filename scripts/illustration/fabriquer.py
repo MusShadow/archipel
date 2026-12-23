@@ -20,7 +20,7 @@ import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
 MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_mots", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
-                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene", "corps", "espace"]
+                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene", "corps", "espace", "temps"]
 def tous_elements(quoi=None):
     out = {}
     for m in MODULES_ELEMENTS:
@@ -150,7 +150,7 @@ def iles(cat, seules=None):
         cat["iles"][ile] = {
             "cadre": [I.W, I.H], "base": base, "remplissages": remplissages, "lieux": lieux, "animes": animes,
             "emplacements": {k: list(v) for k, v in disp["emplacements"].items()}, "lieuxEmplacement": dict(disp["lieux"]),
-            "pastilles": {k: list(v) for k, v in disp["pastilles"].items()}, "plume": list(disp["plume"]), **({"perchoirs": {k: list(v) for k, v in disp["perchoirs"].items()}} if disp.get("perchoirs") else {}), "vivant": vivant,
+            "pastilles": {k: list(v) for k, v in disp["pastilles"].items()}, "plume": list(disp["plume"]), **({"perchoirs": {k: list(v) for k, v in disp["perchoirs"].items()}} if disp.get("perchoirs") else {}), "vivant": vivant, **({"horloge": list(disp["horloge"])} if disp.get("horloge") else {}),
         }
 
 def calques_vivants(ile, disp, d, A, note, lieux):
@@ -258,7 +258,7 @@ def nettoyer(cat, quoi):
     for d in cat["iles"].values():
         gardes |= {d["base"]["fichier"]} | {x["fichier"] for k in ("remplissages", "lieux", "animes") for x in d[k].values()}
     parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines",
-                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri", "theatre", "corps", "espace"]
+                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri", "theatre", "corps", "espace", "temps"]
     for partie in parties:
         if not (SORTIE / partie).exists() or (partie == "personnages" and partie not in quoi) or (partie == "iles" and "iles" not in quoi and not ({q for q in quoi if q in I.DISPOSITIONS})):
             continue
@@ -288,6 +288,8 @@ def ecrire_ts(cat):
         "}",
         "export interface DecorIle {",
         "  cadre: [number, number]; base: ImageCadree; remplissages: Record<string, ImageCadree>; lieux: Record<string, ImageCadree>; animes: Record<string, ImageCadree>;",
+        "  /** le cadran de la grande horloge de l'île : son milieu et son rayon (l'appli y pose les aiguilles) */",
+        "  horloge?: [number, number, number];",
         "  emplacements: Record<string, [number, number]>; lieuxEmplacement: Record<string, string>; pastilles: Record<string, [number, number]>; plume: [number, number]; perchoirs?: Record<string, [number, number, number, number]>;",
         "  vivant?: VivantIle;",
         "}",

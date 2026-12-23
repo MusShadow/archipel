@@ -1,7 +1,7 @@
-"""Île du Ciel (livraison 6, lot 3), la huitième : l'espace, et bientôt le temps qui passe. Le jour y tombe : un ciel de
+"""Île du Ciel (livraison 6, lots 3 et 4), la huitième : l'espace et le temps qui passe. Le jour y tombe : un ciel de
 crépuscule, les premières étoiles, un croissant de lune, une mer bleu nuit, des lampions allumés le long du chemin. La
-fusée de Nova sur son pas de tir (« Le voyage dans l'espace »), son observatoire à coupole, une longue-vue sur son
-trépied, des champignons et des cristaux qui luisent. Nova, la chouette, accueille à l'entrée du chemin. Couleur de
+fusée de Nova sur son pas de tir (« Le voyage dans l'espace »), son observatoire et la tour de l'horloge (« L'horloge de
+Nova »), le grand arbre aux quatre saisons et sa page de calendrier (« Le calendrier de Nova »), des champignons et des cristaux qui luisent. Nova, la chouette, accueille à l'entrée du chemin. Couleur de
 l'île : bleu nuit."""
 import math
 import numpy as np
@@ -15,8 +15,10 @@ W, H = D.W, D.H
 NUIT, NUIT_F, NUIT_O, OR, CREME = "#4457B8", "#33439A", "#222D6E", "#FFC145", "#FFF7E6"
 DISPOSITION = {
     "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"espace": "A"},
-    "pastilles": {"espace": (318, 548)},
+    "lieux": {"espace": "A", "calendrier": "B", "horloge": "D"},
+    "pastilles": {"espace": (318, 548), "calendrier": (842, 574), "horloge": (590, 462)},
+    # le cadran de la tour : son milieu et son rayon ; l'appli y pose deux aiguilles, à l'heure de l'iPad
+    "horloge": (654, 306, 25),
     "plume": (726, 330),
     "animes": ["nova"],
     # décor vivant : les étincelles sont ici des étoiles qui scintillent ; la surprise, une étoile filante
@@ -89,7 +91,7 @@ def base(R):
     for (x, y, rx, ry, sd) in ((100, 532, 19, 13, 81), (120, 548, 11, 8, 82), (1118, 566, 17, 12, 83), (742, 700, 13, 9, 84)):
         D.rock(R, x, y, rx, ry, c="#A9A9C4", seed=sd)
     D.palm(R, 1086, 504, 1.0, lean=-14, seed=19)
-    for (x, y) in ((404, 700), (498, 612), (700, 560), (664, 456)):
+    for (x, y) in ((404, 700), (498, 612), (700, 560), (716, 446)):
         lampion(R, x, y)
     for (fx, fy, c) in ((452, 706, "#F3EFFF"), (760, 662, OR), (512, 560, "#F3EFFF"), (930, 560, "#C9B8F6")):
         D.flower_stem(R, fx, fy, c, h=13)
@@ -210,6 +212,61 @@ def espace(R):
     fusee(R, x + 8, y - 20, 1.0)
     lampion(R, x + 88, y + 2)
 
+def horloge(R):
+    """« L'horloge de Nova » : l'observatoire et, contre lui, la tour de l'horloge. Le cadran n'a pas d'aiguilles : l'appli
+    les pose, à l'heure qu'il est vraiment."""
+    x, y = 654, 404
+    observatoire(R, 562, 402)
+    D.ground_shadow(R, x + 5, y + 1, 40, 7, 0.24, dx=4, blur=4)
+    part(R, R.mask(catmull([(x - 35, y, "c"), (x - 31, y - 132, "c"), (x + 31, y - 132, "c"), (x + 35, y, "c")], n=4)), "#F3E3C4", Mat(puff=11, line_w=1.6, tex=0.9),
+         decal=[(m_union(*[R.mask(rrect(x - 36, y - 54 + k * 18, 72, 1.5, 0)) for k in range(3)]), "#D9C39A", 0.4)])
+    part(R, R.mask(catmull([(x - 45, y - 128, "c"), (x - 22, y - 146), (x, y - 176, "c"), (x + 22, y - 146), (x + 45, y - 128, "c"), (x, y - 123)], n=8)), NUIT, Mat(puff=10, line_w=1.6, tex=0.9))
+    part(R, m_fuse(R.mask(HT.etoile(x, y - 180, 9)), 0.8 * R.k), OR, Mat(puff=3, line_w=1.0, spec=0.4), shadow=False)
+    cx, cy, r = DISPOSITION["horloge"]
+    part(R, R.mask(circle(cx, cy, r + 5)), "#D9A85B", Mat(puff=5, line_w=1.4, spec=0.3))
+    part(R, R.mask(circle(cx, cy, r)), "#FFF9EC", Mat(puff=3, profile="pillow", line_w=1.1, tex=0.3), shadow=False)
+    flat(R, m_union(*[R.line_mask([(cx + a * math.sin(math.radians(k * 30)), cy - a * math.cos(math.radians(k * 30))) for a in ((r - 6.5 if k % 3 == 0 else r - 4.5), r - 1.8)], 2.2 if k % 3 == 0 else 1.2) for k in range(12)]), "#6E5F4C")
+    part(R, R.mask(catmull([(x - 10, y, "c"), (x - 10, y - 24), (x, y - 33), (x + 10, y - 24), (x + 10, y, "c")], n=6)), "#8E5F37", Mat(puff=4, line_w=1.2, tex=0.9), shadow=False)
+
+def calendrier(R):
+    """« Le calendrier de Nova » : le grand arbre, un quart de feuillage par saison (dans l'ordre des aiguilles : l'hiver, le
+    printemps, l'été, l'automne), et une page de calendrier sur son chevalet."""
+    import temps as T  # pas en tête : temps importe espace, qui importe cette île
+    x, y, s = 872, 512, 0.44
+    D.ground_shadow(R, x + 8, y + 1, 62, 8, 0.28, dx=5, blur=4)
+    T.tronc(R, x, y, s)
+    m = m_union(*[m_wobble(R.mask(circle(x + bx * s, y + by * s, br * s * 1.04, n=50)), 2.4 * R.S, 8 * R.S, 60 + i) for i, (bx, by, br) in enumerate(T.TOUFFES)])
+    cx, cy, L_ = x, y - 296 * s, 200
+    quart = lambda dx, dy: m_clip(m, R.mask(np.array([(cx, cy), (cx + dx * L_, cy), (cx + dx * L_, cy + dy * L_), (cx, cy + dy * L_)], float)))
+    r = np.random.default_rng(23)
+    dans = lambda dx, dy: (cx + dx * (6 + r.random() * 62), cy + dy * (4 + r.random() * 46))
+    couverte = lambda px, py: any(math.hypot(px - x - bx * s, py - y - by * s) < br * s * 0.84 for bx, by, br in T.TOUFFES)
+    for (dx, dy, c, clair) in ((-1, 1, "#E6EEF8", "#FFFFFF"), (-1, -1, "#F6BBD0", "#FDE6EE"), (1, -1, "#57AE4D", "#8BCF74"), (1, 1, "#E88B3A", "#F7C55C")):
+        q = quart(dx, dy)
+        part(R, q, c, Mat(puff=11, line_w=1.5, tex=1.0, spec=0.04), shadow=False, decal=[(R.mask(ellipse(cx + dx * 30 - 8, cy + dy * 24 - 8, 15, 9, -20)), clair, 4)])
+        for k in range(26):
+            px, py = dans(dx, dy)
+            if not couverte(px, py):
+                continue
+            if c == "#E6EEF8":
+                flat(R, R.mask(circle(px, py, 1.5)), "#B9CBE2")
+            elif c == "#F6BBD0":
+                T.fleur5(R, px, py, 4.6, "#FFFFFF")
+            elif c == "#E88B3A":
+                T.feuille_morte(R, px, py, 9, r.random() * 6, T.ROUX[k % 4])
+    for (px, py, k) in ((x + 74, y - 34, 0), (x + 58, y - 12, 1), (x + 92, y - 6, 2), (x + 40, y - 2, 3)):
+        T.feuille_morte(R, px, py, 10, 0.5 + k, T.ROUX[k])
+    # la page de calendrier, sur deux pieds
+    px, py, l, h_ = x - 128, y - 86, 70, 66
+    for dx in (12, l - 12):
+        part(R, R.mask(rrect(px + dx - 2.5, py + h_ - 6, 5, 30, 2)), "#8E5F37", Mat(puff=2, line_w=0.9, tex=1.0))
+    part(R, R.mask(rrect(px - 4, py - 5, l + 8, h_ + 10, 6)), "#C98B55", Mat(puff=4, line_w=1.4, tex=1.0))
+    part(R, R.mask(rrect(px, py, l, h_, 4)), "#FFFDF8", Mat(puff=2, profile="pillow", line_w=1.1, tex=0.3), shadow=False)
+    part(R, R.mask(rrect(px, py, l, 15, 4)), NUIT, Mat(puff=2, line_w=1.0, tex=0.4), shadow=False)
+    flat(R, m_union(*[R.mask(rrect(px + 6 + c * 12.2, py + 20 + g * 11.4, 9.4, 8.4, 2)) for g in range(4) for c in range(5)]), "#DCE3FA")
+    flat(R, R.mask(etoile4(px + 6 + 3 * 12.2 + 4.7, py + 20 + 11.4 * 2 + 4.2, 8)), "#F0803C")
+    lampion(R, x + 104, y + 2)
+
 def anime(R, nom):
     if nom == "nova":
         # Nova accueille à l'entrée du chemin
@@ -219,6 +276,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"espace": espace}[activite](R)
+    {"espace": espace, "calendrier": calendrier, "horloge": horloge}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

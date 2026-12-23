@@ -7,6 +7,7 @@ import type { IleId } from "../design/jetons";
 import { CADRE, echelle, versEcran, type Ile, type Point } from "../iles";
 import { urlImage } from "../images";
 import { PERSONNAGES, type Boite, type ImageCadree } from "../illustrations";
+import { angles, ecrite } from "../temps";
 import { h, wobble } from "../ui";
 import { decorVivant, type DecorVivant } from "./vivant";
 
@@ -64,6 +65,26 @@ export interface OptionsIle {
   onPlume?: () => void;
 }
 
+/** Les aiguilles de la grande horloge de l'île du Ciel (livraison 6, lot 4) : elles donnent l'heure qu'il est vraiment, celle
+ *  de l'iPad. Les mêmes couleurs que dans « L'horloge de Nova » : la petite orange, la grande bleue. */
+export function aiguillesDeLile([cx, cy, r]: readonly [number, number, number], toutes = 10000): SVGSVGElement {
+  const main = h("div", { html: `<svg class="ile-heure" viewBox="${-r} ${-r} ${2 * r} ${2 * r}" aria-hidden="true" style="left:${cx - r}px;top:${cy - r}px;width:${2 * r}px;height:${2 * r}px">`
+    + `<path class="petite" d="M0 ${r * 0.12}V${-r * 0.48}" stroke="#D9661F" stroke-width="${r * 0.2}"/><path class="grande" d="M0 ${r * 0.14}V${-r * 0.74}" stroke="#2F6FB8" stroke-width="${r * 0.12}"/><circle r="${r * 0.12}" fill="#FFC145" stroke="#7A5A2A" stroke-width="1"/></svg>` });
+  const svg = main.firstElementChild as SVGSVGElement;
+  let minuteur: ReturnType<typeof setInterval> | undefined, pose = false, essais = 0;
+  const mettre = () => {
+    // l'écran est parti (ou il n'est jamais venu) : l'horloge s'arrête
+    if (!svg.isConnected && (pose || essais++ > 2)) { clearInterval(minuteur); return; }
+    pose ||= svg.isConnected;
+    const t = new Date(), a = angles(ecrite(t.getHours(), t.getMinutes()));
+    svg.querySelector(".petite")!.setAttribute("transform", `rotate(${a.petite})`);
+    svg.querySelector(".grande")!.setAttribute("transform", `rotate(${a.grande})`);
+  };
+  mettre();
+  minuteur = setInterval(mettre, toutes);
+  return svg;
+}
+
 export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajuster: () => void; vivant: DecorVivant | null } {
   const q = ile.quartiers[0];
   const d = q.decor;
@@ -97,6 +118,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
       lieu.addEventListener("click", () => toucher(id, lieu));
       cadre.appendChild(lieu);
     }
+    if (d.horloge && d.lieux.horloge) cadre.appendChild(aiguillesDeLile(d.horloge));
     cadre.append(...vivant.haut);
     const conseil = o.conseil ? d.lieux[o.conseil]?.boite : undefined;
     const perchoir = o.conseil ? d.perchoirs?.[o.conseil] : undefined; // un petit lieu : elle vole à côté, sans le cacher
@@ -163,6 +185,8 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
 }
 
 export const ILE_CSS = `
+.ile-heure{position:absolute;overflow:visible;pointer-events:none}
+.ile-heure path{fill:none;stroke-linecap:round}
 .ile-ecran{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(to bottom,#A9DFEC 0,#BBE9EF var(--haut,0px),#31A6B5 var(--bas,100%),#2A9AAD 100%)}
 .ile-ecran.nuit{background:linear-gradient(to bottom,#2F3C7C 0,#3A488E var(--haut,0px),#3F61A4 var(--bas,100%),#355394 100%)}
 .ile-cadre img.ile-base{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%)}

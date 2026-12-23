@@ -15,8 +15,8 @@ export interface TraitDoigt { pts: Pt[]; /** temps de chaque point (ms, depuis l
 export interface OptionsDoigt {
   /** Le point du repère de la surface sous le doigt. */
   vers(e: PointerEvent): Pt;
-  /** La surface accepte-t-elle un trait maintenant ? */
-  actif(): boolean;
+  /** La surface accepte-t-elle un trait maintenant, là où ce doigt se pose ? */
+  actif(e: PointerEvent): boolean;
   /** Un deuxième doigt se pose pendant un trait : faut-il le suivre à sa place ? (le trait en cours est alors annulé)
    *  `quand` : l'heure de l'événement, à comparer à `actuel.debut`. */
   preferer?(nouveau: Pt, info: InfoDoigt, actuel: TraitDoigt, quand: number): boolean;
@@ -33,6 +33,9 @@ export const infoDe = (e: PointerEvent): InfoDoigt => ({
   type: e.pointerType || "mouse", largeur: Math.round(e.width || 0), hauteur: Math.round(e.height || 0),
   pression: Math.round((e.pressure || 0) * 100) / 100, primaire: e.isPrimary !== false,
 });
+
+/** Une main posée qui ne bouge pas (la paume, un pouce) : le doigt qui arrive ensuite est le bon (voir OptionsDoigt.preferer). */
+export const mainPosee = (t: TraitDoigt, quand: number) => quand - t.debut > 250 && Math.hypot(t.pts[t.pts.length - 1][0] - t.pts[0][0], t.pts[t.pts.length - 1][1] - t.pts[0][1]) < 14;
 
 export class Doigt {
   private pid: number | null = null;
@@ -78,7 +81,7 @@ export class Doigt {
       }
       return;
     }
-    if (!this.o.actif()) return;
+    if (!this.o.actif(e)) return;
     e.preventDefault();
     this.commencer(e);
   }

@@ -104,7 +104,8 @@ const TITRES_LIEUX: Record<string, string> = {
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
   dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
-  espace: "Le voyage dans l'espace",
+  // sur l'île du Ciel, l'étiquette dit le nom court (« L'horloge »)
+  espace: "Le voyage dans l'espace", calendrier: "Le calendrier", horloge: "L'horloge",
 };
 const IPAD = [{ l: 1194, h: 834 }, { l: 1180, h: 820 }, { l: 1210, h: 834 }, { l: 834, h: 1194 }, { l: 820, h: 1180 }, { l: 1366, h: 1024 }, { l: 1024, h: 1366 }];
 
