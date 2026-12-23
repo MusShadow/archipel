@@ -17,17 +17,19 @@ export const PREMIERS_PAS: Partial<Record<ActivityId, number>> = {
   corps: 3,     // les grandes parties du corps, le visage, la main et le pied
   espace: 1,    // le ciel du jour et de la nuit
   calendrier: 3, // les moments de la journée, la journée dans l'ordre, l'hiver et l'été
+  miroir: 2,    // trouver l'autre moitié, la dessiner sur des petits points
 };
 /** Les compétences que ces niveaux travaillent (l'espace parent ne montre qu'elles ; vérifié par tests/premiers_pas.test.ts). */
 export const COMPETENCES_PREMIERS_PAS = [
   "LECT.SON.MONTRER", "LECT.SON.DIRE", "LECT.SON.TRACER", "LECT.PHONO.PHONEME", "LECT.PHONO.SYLLABES", "LECT.PHONO.RIME",
   "NUM.CHIFFRE.TRACER", "NUM.CHIFFRE.QUANTITE", "NUM.VOIR.4", "GEO.FORMES2D.NOM", "COEUR.EMOTIONS",
   "CORPS.PARTIES", "CORPS.VISAGE", "CORPS.MAIN", "CIEL.JOUR", "TEMPS.MOMENTS", "TEMPS.JOURNEE", "TEMPS.SAISONS",
+  "ART.MIROIR.TROUVER", "ART.MIROIR.DESSINER",
 ];
 /** Moins d'exercices par partie là où le premier niveau n'a que quatre questions différentes : pas deux fois la même. */
 const EXERCICES_PREMIERS_PAS: Partial<Record<ActivityId, number>> = { marche: 4, formes: 4, theatre: 4 };
 export const exercicesPartie = (mod: { id: ActivityId; items: number }, p: Enfant) => (premiersPas(p) ? EXERCICES_PREMIERS_PAS[mod.id] ?? mod.items : mod.items);
-/** Dessine pas à pas : les dessins du premier niveau ; le miroir et le coin calme restent ouverts. */
+/** Dessine pas à pas : les dessins du premier niveau, et le miroir libre ; le coin calme reste ouvert. */
 export const DESSIN_PREMIERS_PAS = 1;
 export const MINUTES_PREMIERS_PAS = 8;
 /** Avant cet âge (en mois), « Premiers pas » est proposé à la création ; le parent décide. */

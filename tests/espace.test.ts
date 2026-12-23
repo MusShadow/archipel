@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 3 : l'île du Ciel et « Le voyage dans l'espace ». Les contenus (planètes, ciel du jour et de la nuit,
 // questions, voyage), la place des astres, les six niveaux, et ce que l'enfant voit et entend. Le parcours

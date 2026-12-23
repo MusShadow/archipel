@@ -81,6 +81,16 @@ with sync_playwright() as pw:
     check(page.locator(".v-imagier img").count() == n_imagier, f"imagier complet ({n_imagier} images)")
     # toutes les images de la page (l'imagier se charge en défilant)
     page.evaluate("async () => { const p = document.querySelector('.v-page'); for (let y = 0; y < p.scrollHeight; y += 600) { p.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } }")
+    # une image passée trop vite (machine chargée) n'a pas commencé à se charger : on retourne la voir, comme un parent qui remonte
+    page.evaluate("""async () => {
+      const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+      for (let t = 0; t < 5; t++) {
+        const l = [...document.querySelectorAll('.v-page img')].filter((i) => !(i.complete && i.naturalWidth));
+        if (!l.length) return;
+        for (const i of l) { i.scrollIntoView({ block: 'center' }); await pause(40); }
+        await pause(500);
+      }
+    }""")
     try:  # l'imagier compte plus de 370 images : on attend qu'elles aient toutes fini de charger (10 s au plus)
         page.wait_for_function("() => [...document.querySelectorAll('.v-page img')].every((i) => i.complete && i.naturalWidth > 0)", timeout=10000)
     except Exception:

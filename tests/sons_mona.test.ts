@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 2 : « Les sons de Mona ». Les contenus (mots repères, premiers sons, mots à composer), le suivi son
 // par son (D24 : l'appli propose, le parent confirme), les six niveaux, la leçon « C'est… », et ce que l'enfant voit et

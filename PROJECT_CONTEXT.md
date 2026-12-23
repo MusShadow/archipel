@@ -6,8 +6,8 @@ lot G (`2f207e4`, `25087eb` : la glace du volcan au doigt, « le » dit en entie
 cours (nouveaux contenus) : lot 1 complet, 1re partie (`f1fb18c`, `807a834`, `2b9754d` : le tracé au doigt, sa page
 d'essai, la cursive) et 2e partie (`d2cf86a` : « J'écris avec Mona », « Les chiffres de Basile » ; `3dd4c85`, `0f027c5` :
 les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : les sons de Mona, « Premiers pas ») ; lot 3
-(`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (le commit suivant : « L'horloge de Nova »
-et « Le calendrier de Nova »).
+(`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (`0d6d510`, `d72e824` : « L'horloge de
+Nova » et « Le calendrier de Nova ») ; lot 5, 1re partie (le commit suivant : « Le miroir de Kiki » refait).
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -121,7 +121,7 @@ planètes et temps qui passe.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : le commit suivant) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5, 1re partie (23 déc. : le commit suivant) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -140,7 +140,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5) |
 | Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
-| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3), le miroir de Kiki |
+| Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3, avec le miroir libre), Le miroir de Kiki (6) |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), Mon corps (6), le coin calme |
 | Île du Ciel | Nova (chouette) | Le voyage dans l'espace (6), L'horloge de Nova (6), Le calendrier de Nova (6) ; la lunette et deux autres places attendent la suite |
 
@@ -155,10 +155,18 @@ Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studi
 Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : dix activités sans rien
 à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Chiffres : 110 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 10 383 clips en 10 fichiers (76,5 Mo) ;
-1 198 images embarquées (16,9 Mo) ; `dist/index.html` d'environ 1,4 Mo.
+Chiffres : 114 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 10 780 clips en 10 fichiers (79,4 Mo) ;
+1 200 images embarquées (17,1 Mo) ; `dist/index.html` d'environ 1,5 Mo.
 
-Qualité au 23 décembre 2026 (lot 4) : 710 tests unitaires (49 fichiers), types vérifiés ; les 28 parcours de bout en bout,
+Qualité au 23 décembre 2026 (lot 5, 1re partie) : 773 tests unitaires (50 fichiers), types vérifiés, rejoués aussi dans
+l'ordre de la CI ; les 29 parcours de bout en bout, dont `miroir`, nouveau (204 vérifications), tous passés sur la version
+finale ; `theatre` et `vitrine` ont d'abord échoué pendant qu'un autre travail chargeait la machine (8.5). Performances : de 58 à
+60 images par seconde partout. Accessibilité (104 écrans) : aucun défaut d'axe-core ; un défaut ancien, vu une fois sur six
+parce qu'il dépend du lieu conseillé ce jour-là : sur l'île des Découvertes, l'étiquette du volcan couvre le haut de la bulle de
+Plume quand elle conseille « Le grand tri » (à corriger avec la 2e partie). Couverture de la voix 100 % (26 986 phrases sur
+26 986, inventaire tiré avec la graine 42).
+
+Au lot 4 (23 décembre) : 710 tests unitaires (49 fichiers), types vérifiés ; les 28 parcours de bout en bout,
 dont `temps`, nouveau. Après les dernières corrections (deuxième passage de la relecture), repassés sur la version finale :
 `temps`, `espace`, `corps`, `ecrire`, `volcan`, `livraison3`, `dechets`, `scenes`, `essai_trace`, `smoke`, `voix`, `offline`,
 `miseajour`, l'accessibilité (102 écrans, aucun défaut) et les performances (de 58 à 60 images par seconde partout).
@@ -235,7 +243,8 @@ sections 7 et 9 ; les lots 1 à 4 sont faits.
 | 22 déc. | Les lettres sur l'île des Mots | « J'écris avec Kiki » (Atelier) devient « J'écris avec Mona » (Mots) : son tableau noir, l'hôte, sept clips (D36) | `0f027c5` |
 | 22 déc. | Livraison 6, lot 2 | « Les sons de Mona » en vraie voix, le suivi son par son que le parent confirme, « Premiers pas » pour un enfant plus jeune, le studio voix par enfant | `7dd9343` |
 | 23 déc. | Livraison 6, lot 3 | « Mon corps », chez Pico (les parties, le visage, la main, le pantin, les cinq sens, dedans et la digestion) ; l'île du Ciel, la huitième, chez Nova la chouette, et « Le voyage dans l'espace » | `0c40e53` |
-| 23 déc. | Livraison 6, lot 4 | « L'horloge de Nova » (les aiguilles au doigt, pile, et demie, et quart, puis 14:35) et « Le calendrier de Nova » (les moments, la journée, les saisons, les jours, les mois, la date) | commit suivant |
+| 23 déc. | Livraison 6, lot 4 | « L'horloge de Nova » (les aiguilles au doigt, pile, et demie, et quart, puis 14:35) et « Le calendrier de Nova » (les moments, la journée, les saisons, les jours, les mois, la date) | `0d6d510`, `d72e824` |
+| 23 déc. | Livraison 6, lot 5 (1re partie) | « Le miroir de Kiki » refait (D37) : trouver ou dessiner la moitié qui manque, le reflet dans l'eau, une figure sur des points ; la feuille qui se plie ; le miroir libre passe dans « Dessine pas à pas » | commit suivant |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -290,7 +299,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/espace.ts`, `src/activities/espace.ts`, `espace_scene.ts` | « Le voyage dans l'espace » : planètes, ciel, questions, places et tailles des astres (sans DOM, testé) ; exercices ; scènes, visite, compte à rebours |
 | `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | « L'horloge de Nova » : l'heure en mots et en chiffres, les heures demandées, leurs leurres (sans DOM, testé) ; exercices ; horloge et réveil à régler, tour d'aiguille, découverte, coucou |
 | `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | « Le calendrier de Nova » : moments, saisons, jours, mois, page du mois (sans DOM, testé) ; exercices ; train, arbre, roue de l'année |
-| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer), communs aux deux |
+| `src/miroir.ts`, `src/miroir_formes.ts` (généré), `src/activities/miroir.ts`, `miroir_scene.ts` | « Le miroir de Kiki » : moitiés, reflets, figures sur des points, l'erreur classique reconnue (sans DOM, testé) ; les bords des images ; exercices ; planche, pli de la feuille, scènes |
+| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer), communs aux trois |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) ; Mon corps et l'espace |
 | `src/activities/voix_haute.ts` | « répondre tout haut » : le silence, les réponses qui parlent, « Dit tout seul » (sons de Mona, Mon corps, planètes, l'heure) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
@@ -301,8 +311,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge et du calendrier imposés (`ecrire`,
-`chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`), jour et heure imposés au calendrier (`maintenant`), scènes et fêtes activées,
+du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier et du miroir imposés
+(`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`), jour et heure imposés au calendrier (`maintenant`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
 Ils font partie du contrat : ne pas les retirer.
 
@@ -404,7 +414,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D34 | « Les réponses suivent le doigt » (lot G) reste à la glace du volcan : les anciennes activités ne changent pas, les nouvelles répondent comme elles (le tracé, lui, suit le doigt par nature) | un lot H qui l'étend à toutes les activités | réponse du propriétaire le 19 déc. 2026 : « change rien finalement » | — | active |
 | D35 | Ordre des lots de la livraison 6 : 1 le tracé (capitales, chiffres, cursive), 2 les sons, 3 le corps et l'espace (île du Ciel), 4 le temps, 5 l'orchestre, 6 raisonner, 7 les métiers, puis la validation finale | la cursive au lot 7 | le tracé sert aux deux enfants et aux sons de Mona ; la cursive avancée par le propriétaire le 19 déc. | chaque lot utilisable seul | active |
 | D36 | Chaque activité vit sur l'île de sa matière, avec l'hôte de cette île : « J'écris » passe de l'Atelier à l'île des Mots, avec Mona à la place de Kiki ; « Les chiffres de Basile » étaient déjà sur l'île des Nombres | les deux à l'Atelier (deux exercices de chiffres sur trois font compter) ; laisser comme au lot 1 | question du propriétaire le 22 déc. 2026, puis « Oui go » ; dans `DOMAINS` (`src/core.ts`), chaque matière a son île, et 18 activités sur 19 la suivaient déjà ; l'espace parent range l'écriture dans « Lecture » ; au lot 2, Mona fait entendre et tracer les mêmes lettres | un test (`tests/iles.test.ts`) refuse une activité hors de l'île de sa matière, sauf exception écrite ; après le lot 2, l'île des Mots est pleine (6 sur 6) ; « Mon corps » est rangé dans la matière « Cœur », qui s'appelle maintenant « Cœur et corps » (lot 3) ; l'île du Ciel demande sa matière | active |
-| D37 | Le miroir de Kiki refait : l'appli montre la moitié d'une image, l'enfant dessine l'autre moitié, par niveaux ; le miroir libre d'aujourd'hui reste, sans note | garder seulement le dessin libre | demande du propriétaire le 22 déc. 2026 (rendre l'exercice plus instructif) ; il a laissé à Claude le choix du lot et l'amélioration de l'idée | lot 5, avec l'orchestre : même île, même hôte, et les seuils du tracé seront réglés (8.7) ; niveaux et retours proposés en section 9 | active |
+| D37 | Le miroir de Kiki refait : l'appli montre la moitié d'une image, l'enfant dessine l'autre moitié, par niveaux ; le miroir libre d'aujourd'hui reste, sans note | garder seulement le dessin libre | demande du propriétaire le 22 déc. 2026 (rendre l'exercice plus instructif) ; il a laissé à Claude le choix du lot et l'amélioration de l'idée | fait au lot 5 (`src/miroir.ts`) : six niveaux (section 5) ; le miroir libre est la première carte de « Dessine pas à pas » | active |
 | D38 | Le mot repère du son de J est « jambe » | « jus » (la voix dit « jeu ») ; « judo » | proposé au lot 2, validé par le propriétaire le 22 déc. 2026 (« Oui ok pour jambe ») | `REPERES` de `src/sons.ts` | active |
 
 ---
@@ -451,6 +461,18 @@ Le temps (`src/temps.ts`, `src/calendrier.ts`, lot 4 de la livraison 6) :
 - Un mois où la saison change (mars, juin, septembre, décembre) n'est jamais demandé avec sa saison ; le grand arbre de
   la fin de partie commence par la saison du jour (celle qui arrive, les deux ou trois jours où elle change).
 - Saisons et fêtes : France métropolitaine (l'astuce parent le dit).
+
+Le miroir (`src/miroir.ts`, lot 5 de la livraison 6) :
+
+- La bonne moitié est toujours la moitié donnée, retournée, même si l'image d'origine a un petit détail d'un seul côté.
+  Jamais de lettre ni de chiffre retourné. L'image, le modèle, les repères et l'encre ont le même cadre (`cadreDe`).
+- Une erreur n'est nommée (« dans le même sens », « à l'endroit », « de l'autre côté ») que si elle se voit : le bord faux
+  s'écarte du bon d'au moins 3,8 unités en moyenne, et le dessin lui ressemble nettement plus qu'au bon.
+- Ne comptent jamais comme une erreur : l'encre sur la moitié peinte, celle qui longe le miroir, un petit rond sur place,
+  un trait en plusieurs morceaux. Un trait loin du bord s'efface ; trois de suite font un essai.
+- Sans les petits points (niveaux 3, 4 et 6), un simple demi-rond ne passe pas pour une image qui n'est pas ronde.
+- Sur les points : à moins d'un demi-carreau de la ligne, c'est juste ; un trait surtout faux ne fait rien gagner ; un
+  mauvais compte est d'abord dit, et compté la deuxième fois de suite.
 
 Séance :
 
@@ -670,7 +692,7 @@ Puis la livraison 6, lot 3 (23 décembre 2026 ; détail et sources des faits dan
   est corrigé et testé.
 
 Puis la livraison 6, lot 4 (23 décembre 2026 ; détail et sources des faits dans le README, « Lot 4 ») :
-- **Deux activités au lieu d'une** [proposition, à valider] : « L'horloge de Nova » et « Le calendrier de Nova », pour que
+- **Deux activités au lieu d'une** [validé] : « L'horloge de Nova » et « Le calendrier de Nova », pour que
   chacune ait son escalier de six niveaux.
 - `src/temps.ts`, `src/calendrier.ts` (nouveaux, sans DOM) : les contenus. `src/activities/horloge.ts`, `horloge_scene.ts`,
   `calendrier.ts`, `calendrier_scene.ts` (nouveaux) : douze et dix-huit sortes d'exercices, et quatre scènes sans note (la petite
@@ -689,7 +711,8 @@ Puis la livraison 6, lot 4 (23 décembre 2026 ; détail et sources des faits dan
 - Voix : 1 559 clips nouveaux. La reconnaissance vocale devinait juste des mots mal dits
   (« aiguille », « vingt », « goûter », « automne »…) : corrigés, et vérifiés sur des spectrogrammes ; 165 anciens clips
   refaits avec eux (`docs/reprise-voix.md`, « Les mots que la reconnaissance vocale devine »).
-- Choix de ce lot, à valider [proposition] : les deux activités ; les saisons avant les jours (elles se voient, les jours se
+- Choix de ce lot, annoncés dans son compte rendu, acceptés par le propriétaire le 23 décembre (« Oui go lot 5 ») : les deux
+  activités ; les saisons avant les jours (elles se voient, les jours se
   récitent), alors que le programme commence par la semaine ; l'horloge fermée dans « Premiers pas » ; l'heure écrite avec
   son zéro (08:00) ; les quatre scènes, ajoutées au plan ; la tour qui montre la vraie heure.
 - Relecture indépendante, en deux passages : trois défauts bloquants et treize importants, tous corrigés [vérifié en rejouant
@@ -705,6 +728,24 @@ Puis la livraison 6, lot 4 (23 décembre 2026 ; détail et sources des faits dan
 - 146 casses volontaires du code : les tests en voient 143 ; les trois autres ne changent rien pour l'enfant.
 - `tests/design.test.ts` vérifie maintenant que chaque image nommée dans le code existe : une image absente ne se voyait pas,
   son dessin était simplement vide.
+
+Puis la livraison 6, lot 5, 1re partie (23 décembre 2026 ; détail et sources dans le README, « Lot 5 ») :
+
+- « Le miroir de Kiki » devient une activité du moteur (D37) : `src/miroir.ts` (nouveau, sans DOM), `src/miroir_formes.ts`
+  (généré par `scripts/illustration/miroir_formes.py` : le bord de chaque image), `src/activities/miroir.ts` et
+  `miroir_scene.ts` (nouveaux) ; quatre compétences ART.MIROIR.* ; dans « Premiers pas », les niveaux 1 et 2.
+- `src/screens/draw.ts` : le miroir libre est la première carte de « Dessine pas à pas » ; `src/screens/planche.ts` : ce qui
+  se juge d'un trait (`utile`), le passage du doigt (`onPoint`), l'épaisseur de l'encre (`trait`).
+- Atelier d'illustration : `miroir.py` (le lac, le cadre du miroir rond), `miroir_formes.py` (les bords).
+- Voix : 397 clips nouveaux ; « tee-shirt », « le hibou », « manchot » et « cygne », mal dits, sont corrigés (`voix/prononciation.json`).
+- Choix de ce lot, à valider [proposition] : la question « Laquelle a deux moitiés pareilles ? » ; une quatrième compétence, pour
+  la figure sur des points ; « Premiers pas » jusqu'au niveau 2 ; les trois scènes (le papillon, le canard, le miroir rond).
+- Relecture indépendante : deux défauts bloquants et huit importants, tous corrigés et testés. Bloquants : la figure sur des
+  points finie sans que rien ne se passe, quand le dernier trait dépassait le miroir ; un cœur fait en cinq petits traits
+  jamais compté comme fini. Importants, entre autres : le pointillé 7 % trop petit par rapport à l'image ; l'encre posée le
+  long du miroir comptée fausse ; un gribouillis qui remplissait la figure ; un même demi-rond accepté pour une étoile ;
+  « du même côté » dit à un enfant qui avait dessiné du bon côté ; onze casses volontaires qu'aucun test ne voyait : le
+  parcours compare maintenant les pixels des deux moitiés.
 
 Dette connue (rien de bloquant) :
 
@@ -755,6 +796,9 @@ Dette connue (rien de bloquant) :
 - Lot 4 : tirer une aiguille du doigt (laquelle des deux l'enfant prend-il ? la petite près du milieu ; sur un numéro, la
   grande si elle peut s'y poser, sinon la petite : réglé dans Chrome seulement) ; la roue de l'année ; les cases de la page du mois (78 points, serrées) ; le
   volume des coups de l'horloge ; l'enfant comprend-il qu'il faut faire sonner la cloche quand c'est prêt ?
+- Lot 5, le miroir : plier le papillon et promener le canard, l'enfant comprend-il tout seul ? ; dessiner sans modèle : la
+  tolérance est-elle juste pour lui ? ; les points de la dernière planche (un carreau fait 78 points sur l'iPad de 11 pouces en
+  paysage, 66 au moins sur le mini).
 - [hypothèse] Chaque icône de l'écran d'accueil a son propre stockage, et supprimer une icône efface ses données.
   Toute la procédure de passage de la v1 à la v2 (sauvegarde copiée puis recollée) repose là-dessus, et les README
   (`v2` et `main`) le présentent comme acquis.
@@ -785,12 +829,17 @@ Dette connue (rien de bloquant) :
   arrive en retard sous la charge [hypothèse]. Série du 9 décembre, l'un après l'autre : les 21 parcours passés,
   ceux-là compris. Série du 17 décembre (lot G) : les 22 passés du premier coup, alors qu'une relecture faisait tourner
   d'autres Chrome à côté.
+- Constaté au lot 5 : `theatre` (la grande fête n'attend la fin de la scène que quatre secondes) et `vitrine` (une image
+  passée trop vite ne se charge pas) échouaient pendant que la machine fabriquait la voix ou jouait un autre parcours ; seuls, ils
+  passent. `vitrine` retourne maintenant voir les images qui manquent, et passe aussi sous la charge.
 - Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
   de conclure à un bug.
 - Tests unitaires : la CI n'ouvre pas les fichiers dans le même ordre que la machine de travail, et l'appli (`app.data`) est
   partagée entre eux. Constaté au lot 4 : un test qui laissait des données incomplètes passait ici et faisait échouer 24
   autres tests dans la CI. Un test garde les données entières, ou les remet. Pour rejouer l'ordre de la CI : copier le dépôt dans
   `/dev/shm` (un dossier y est lu du dernier fichier créé au premier), avec les tests créés dans l'ordre inverse du journal.
+- Un test qui tire des milliers d'exercices peut passer cinq secondes, le délai de Bun, sur une machine lente (constaté au lot 5) :
+  ces fichiers commencent par `setDefaultTimeout(20000)`.
 
 ### 8.6 Limites connues, acceptées jusqu'ici
 
@@ -799,6 +848,10 @@ Dette connue (rien de bloquant) :
 
 ### 8.7 Tolérances du tracé à régler sur de vrais tracés [hypothèse]
 
+- Le miroir (lot 5) : tolérance 12 à 14 unités (11 pour un reflet, 1,5 de plus dans « Premiers pas »), 44 px au moins ;
+  réglée sur des dessins simulés qui tremblent, se décalent et changent de taille (`tests/miroir.test.ts`), jamais sur ceux d'un
+  enfant. Elle est large exprès : le bord d'une image voisine peut passer. Pour la régler : `TOL` dans
+  `src/activities/miroir.ts`.
 - Constaté : les seuils de la correction (tolérance 9 unités sur 100, couverture à 0,8 × la tolérance, trait fait à
   75 % couvert et 85 % pour un trait fermé, chaque morceau entre deux coins à 75 %, morceau oublié au plus 15 %, suivi
   sur 40 %, toucher sous 4 unités, point du tréma à 0,7 × la tolérance, la moitié de l'encre à moins de 1,35 × la
@@ -847,35 +900,12 @@ Dette connue (rien de bloquant) :
    dans l'espace ». Reste : voir avec l'enfant les petites cibles et les gestes du ciel (8.2).
 4. **Le temps** (fait le 23 décembre), dans l'île du Ciel : « L'horloge de Nova » (D28) et « Le calendrier de Nova ». Reste :
    voir avec l'enfant les aiguilles au doigt et la page du mois (8.2).
-5. **L'Atelier de Kiki** : le miroir refait (D37, ci-dessous), puis l'orchestre (D33). 6. **Raisonner** : casse-têtes de
-   Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
+5. **L'Atelier de Kiki** : le miroir refait (D37, fait le 23 décembre : section 7), puis l'orchestre (D33, ci-dessous).
+6. **Raisonner** : casse-têtes de Rico, défis de Basile. 7. **Les métiers**. Puis une validation finale.
 
-**Le miroir de Kiki, refait (lot 5).** Aujourd'hui, c'est un écran à part (`mirrorScreen`, `src/screens/draw.ts`) : du
-dessin libre en symétrie, sans niveau ni compétence. Il devient une activité du moteur, au même endroit de l'île.
-
-- L'idée du propriétaire : une moitié d'image est donnée, l'enfant dessine l'autre, avec des niveaux de difficulté.
-- Niveaux [proposition] : 1, trouver la moitié qui manque (la bonne ; la même moitié recopiée sans être retournée ; la
-  moitié d'une autre image) ; 2, la dessiner sur des pointillés ; 3, avec les coins pour seuls repères ; 4, sans aide ;
-  5, le reflet dans l'eau (le miroir est couché) ; 6, une figure sur un quadrillage de points, en comptant.
-- Retours [proposition] : l'erreur classique est de recopier la moitié sans la retourner ; l'appli la reconnaît et le
-  dit. Dessin réussi : l'image se peint sous le trait, puis la feuille se plie pour comparer les deux moitiés (sans
-  mouvement si « Réduire les animations » est demandé).
-- Compétences [proposition] : ART.MIROIR.TROUVER (palier 1), ART.MIROIR.DESSINER (2), ART.MIROIR.REFLET (3). Trouver et
-  dessiner font deux formes d'exercice, ce qu'il faut pour « consolidée ».
-- Le miroir libre reste, derrière un bouton. Jamais de lettre ni de chiffre qui s'inverse (b et d, E, 3), par prudence ;
-  les capitales aux deux moitiés pareilles (A, M, T…) sont possibles.
-- Faisable, essayé le 22 décembre hors de l'appli : 80 des 375 images de l'imagier ont deux moitiés pareilles et un
-  contour simple (12 coins au plus), calculé depuis l'image ; `noter` (`src/traces.ts`), sans changement et avec une
-  tolérance de 12, accepte 93 à 100 % des dessins simulés et refuse 97 à 99 % des copies non retournées ; comparer le
-  tracé au reflet et à la copie reconnaît la copie 99 fois sur 100. Jamais essayé avec de vrais dessins d'enfant
-  [hypothèse] ; le lieu existe déjà, aucune image nouvelle à peindre pour les niveaux 1 à 4.
-- Sources : compléter une figure symétrique, sur papier quadrillé ou pointé, est un attendu de fin de CE1
-  ([Éduscol](https://eduscol.education.fr/document/13948/download)) ; le mot « symétrie » n'a pas été trouvé dans le
-  [programme de maternelle](https://www.education.gouv.fr/sites/default/files/ensel135_annexe2.pdf) : c'est au-dessus de
-  l'âge, d'où des aides qui s'effacent lentement et le quadrillage en dernier. La copie par glissement est relevée chez des élèves de CE2, de CM2
-  et de 6e ([IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/medias/fichier/79n4_1554797279085-pdf)). La symétrie
-  gauche-droite se perçoit plus facilement que haut-bas
-  ([étude](https://escholarship.org/content/qt4bb316x7/qt4bb316x7.pdf)) : le reflet vient après.
+**L'orchestre de Kiki (lot 5, 2e partie).** 45 instruments, chacun avec un vrai enregistrement libre ; les sons et la liste
+sont validés par le propriétaire à l'écoute (23 décembre 2026 : « Ça va pour moi tous les sons et le choix des
+instruments »). Sa consigne pour les niveaux : « des plus connus aux plus difficiles à reconnaître ».
 
 Autour de la livraison 6, ordre proposé [proposition] :
 
@@ -927,11 +957,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 710 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps) | environ 3 min |
+| `bun test` | 773 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir) | environ 3 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 28 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 90 min (dont `vivant` 13 min, `temps` 14 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
-| `bash scripts/e2e.sh accessibilite` | 102 écrans, axe-core, cibles au doigt | environ 6 min |
+| `bash scripts/e2e.sh` | les 29 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 95 min (dont `vivant` 13 min, `temps` 14 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 104 écrans, axe-core, cibles au doigt | environ 6 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -1093,7 +1123,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Séance, soleil, repos | une session de jeu, sa durée qui s'affiche, l'heure de pause après une séance complète |
 | Indice, oreille, points | l'aide graduée, le bouton qui redit la consigne, les ronds de progression d'une partie |
 | Gommette, fête, grande fête | récompense d'une partie, scène après une bonne réponse, scène de la dernière réussite |
-| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours ; les coups de l'horloge ; le grand arbre), ou juste avant un exercice (la visite des planètes ; la petite aiguille qui parle ; le train de la semaine) |
+| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours ; les coups de l'horloge ; le grand arbre ; le miroir rond), ou juste avant un exercice (la visite des planètes ; la petite aiguille qui parle ; le train de la semaine ; le papillon qu'on plie ; le canard et son reflet) |
 | Marionnettes, figurines | personnages peints animés par l'appli ; personnages en pied du théâtre de Pico |
 | Défi hors écran | ce que l'enfant fait après la séance, sans écran |
 | Carnet | gommettes, dessins et passeport de l'enfant |
@@ -1110,6 +1140,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Mot repère | le mot et l'image toujours associés à un son (moto pour le son de M) |
 | Coquillages, bulles | les réponses qui parlent de « Qu'est-ce que c'est ? » (Mona), de « Comment ça s'appelle ? » (Pico, Nova) et de « Quelle heure est-il ? » (Nova) : elles disent un son, un nom ou une heure, sans l'écrire |
 | Étape | un pas d'un exercice qui en a plusieurs (la pomme, d'un organe à l'autre ; les planètes à ranger) : sa question, ses aides, ses essais |
+| Bord, repères, copie | le miroir de Kiki : le contour de la moitié à dessiner ; ses points verts (niveau 3) ; l'erreur classique, la moitié recopiée sans être retournée |
 | Zone, pivot, trajet | le contour d'une partie à toucher, l'axe d'une pièce du pantin, le chemin de la pomme : relevés sur les dessins par l'atelier, au catalogue des images |
 | Explorateur, Premiers pas | les deux parcours d'un profil ; le second est pour un enfant plus jeune (3-4 ans) |
 | Tracé, planche, brique « doigt » | l'écriture au doigt sur un modèle ; la surface où l'on trace ; le code commun qui suit un seul doigt |
@@ -1123,7 +1154,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 4 de la livraison 6 au-dessus de `0c40e53`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (la 1re partie du lot 5 de la livraison 6 au-dessus de `d72e824`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et

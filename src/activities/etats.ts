@@ -19,7 +19,7 @@ export function etats<E extends Etat>() {
     poser(view: View, etat: E, ...els: (Node | null)[]) { tous.set(view.stage, etat); view.stage.append(...els.filter((x): x is Node => !!x)); },
     /** Une réponse qui n'est pas la bonne : « encore » la nomme et relance. À partir de la deuxième, l'hôte donne une aide à
      *  la place ; elle commence alors par « rate » : l'enfant entend toujours ce qu'il vient de toucher. */
-    rater(view: View, el: Element, encore: string, rate = encore) {
+    rater(view: View, el: Element | null, encore: string, rate = encore) {
       const etat = tous.get(view.stage)!;
       etat.rate = rate;
       view.answer(false, el, encore);

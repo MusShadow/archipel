@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 1 : « J'écris avec Mona » (Mots) et « Les chiffres de Basile » (Nombres). Les niveaux et leurs
 // contenus, la lecture d'un chiffre écrit sans modèle, les nombres de 10 à 20, le prénom (jamais dit, jamais gardé),

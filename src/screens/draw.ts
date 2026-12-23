@@ -1,4 +1,5 @@
-// Île de l'Atelier — « Dessine pas à pas » avec Kiki, « Le miroir de Kiki », et la galerie des dessins.
+// Île de l'Atelier — « Dessine pas à pas » avec Kiki, le miroir libre, et la galerie des dessins. (« Le miroir de Kiki »,
+// où l'on finit des images, est une activité : src/activities/miroir.ts.)
 // Le dessin terminé est montré d'abord, puis il disparaît ; on le refait ensemble, un trait après l'autre.
 import { CLES } from "../identite";
 import { app } from "../app";
@@ -9,6 +10,7 @@ import { Doigt } from "../doigt";
 import { habillerEcran, type StickerSpec } from "../host";
 import { boutonRond, ruban } from "../design/composants";
 import { imgHTML } from "../design/dessins";
+import { urlImage } from "../images";
 import { sfx, speech } from "../services";
 import { celebrate } from "../fete";
 import { burst, dots, h, icon, medallion, roundBtn, sleep, wobble } from "../ui";
@@ -41,7 +43,7 @@ export const gallery = {
 // ---------- Planche à dessin : deux toiles (couleurs dessous, traits dessus) et un calque de guides ----------
 interface Stroke { pts: Pt[]; color: string; width: number; mirror: 0 | 2 | 4 }
 interface Fill { x: number; y: number; color: string }
-class Board {
+export class Board {
   el: HTMLElement;
   ov: SVGSVGElement;
   private color: HTMLCanvasElement;
@@ -220,6 +222,12 @@ export function drawPicker(back: (sticker?: StickerSpec) => void) {
   const fits = DRAWINGS.filter((d) => d.stars === Math.min(3, level));
   const advised = fits.find((d) => !done.has(d.id)) ?? pick(fits);
   const grid = h("div", { class: "drawpick" });
+  // Livraison 6, lot 5 (D37) : le miroir libre, sans modèle ni note ; il était sur l'île, à la place de l'activité
+  const miroir = h("button", { type: "button", class: "actcard", "data-draw": "miroir", "aria-label": "Le miroir libre" },
+    h("span", { class: "thumb pick-miroir", html: `<img src="${urlImage("imagier/butterfly.webp")}" alt="" draggable="false"><i></i>` }),
+    h("span", { class: "acttitle" }, "Miroir libre"));
+  miroir.addEventListener("click", () => { sfx.tap(); mirrorScreen(() => drawPicker(back)); });
+  grid.appendChild(miroir);
   for (const d of DRAWINGS.filter((x) => x.stars <= plafond)) {
     const b = h("button", { type: "button", class: `actcard${d === advised ? " advised" : ""}`, "data-draw": d.id, "aria-label": `${d.nom}${d === advised ? ", Kiki conseille" : ""}` },
       h("span", { class: "thumb", html: drawingSVG(d) }),
@@ -473,8 +481,8 @@ function firstPoint(x: Prim): Pt {
   return m ? [Number(m[1]), Number(m[2])] : [50, 50];
 }
 
-// ---------- Le miroir de Kiki : dessin libre symétrique ----------
-export function mirrorScreen(back: () => void) {
+// ---------- Le miroir libre : tout ce qu'on dessine se répète de l'autre côté ----------
+function mirrorScreen(back: () => void) {
   const p = app.profile!;
   const t0 = Date.now();
   const board = new Board();
@@ -515,8 +523,8 @@ export function mirrorScreen(back: () => void) {
   });
   const screen = habillerEcran(h("div", { class: "screen" },
     h("div", { class: "top" },
-      roundBtn({ icon: "home", label: "Retour à la carte", onclick: () => leave() }),
-      ruban({ texte: "Le miroir de Kiki", ile: "atelier" }),
+      roundBtn({ icon: "back", label: "Retour aux dessins", onclick: () => leave() }),
+      ruban({ texte: "Miroir libre", ile: "atelier" }),
       h("span", { style: "width:var(--btn);height:var(--btn);display:block", html: medallion("kiki") })),
     h("div", { class: "stage drawstage" }, h("div", { class: "drawwrap" }, board.el, h("div", { class: "drawtools" }, pens, h("div", { class: "row" }, sizeBtn, undoBtn, clearBtn), modeBtn, keepBtn)))), "atelier");
   let alive = true;
@@ -528,7 +536,7 @@ export function mirrorScreen(back: () => void) {
     back();
   }
   app.show(screen, () => { if (alive) { alive = false; app.addMinutes("atelier", Date.now() - t0, "dessin"); } board.destroy(); });
-  speech.say("Bienvenue dans le miroir de Kiki ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !");
+  speech.say("Voici le miroir libre ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !");
 }
 
 // ---------- Voir un dessin de la galerie ----------

@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -125,6 +125,11 @@ export const SKILLS: SkillDef[] = [
   { id: "TEMPS.MINUTES", domain: "ciel", label: "Lire l'heure en chiffres (14:35), et les heures de l'après-midi", palier: 4, dRef: 1.9, activity: "horloge" },
   { id: "ART.TRACE", domain: "atelier", label: "Suivre un tracé au doigt", palier: 1, dRef: -0.2, activity: "dessin" },
   { id: "ART.ETAPES", domain: "atelier", label: "Dessiner un modèle étape par étape", palier: 2, dRef: 0.6, activity: "dessin" },
+  // « Le miroir de Kiki » (livraison 6, lot 5)
+  { id: "ART.MIROIR.TROUVER", domain: "atelier", label: "Trouver la moitié qui manque, dans le miroir", palier: 1, dRef: -0.4, activity: "miroir" },
+  { id: "ART.MIROIR.DESSINER", domain: "atelier", label: "Dessiner l'autre moitié d'une image", palier: 2, dRef: 0.3, activity: "miroir" },
+  { id: "ART.MIROIR.REFLET", domain: "atelier", label: "Le reflet dans l'eau : le haut devient le bas", palier: 3, dRef: 0.9, activity: "miroir" },
+  { id: "ART.MIROIR.POINTS", domain: "atelier", label: "Finir une figure sur des points, en comptant", palier: 3, dRef: 1.3, activity: "miroir" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },
   // Livraison 6, lot 2 : les sons des lettres (« Les sons de Mona »)
   { id: "LECT.SON.MONTRER", domain: "lecture", label: "Montrer la lettre d'un son entendu", palier: 1, dRef: -0.8, activity: "sons" },

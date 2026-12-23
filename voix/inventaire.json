@@ -9129,12 +9129,6 @@
   ]
  },
  {
-  "text": "Bien !",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Bien vu, on ne la boit pas ! Elle est assez propre pour la rivière et ses poissons, mais pas pour boire.",
   "src": [
    "goutte:reussite"
@@ -9174,12 +9168,6 @@
   "text": "Bienvenue dans le labo d'Octave ! L'eau peut être dure comme un glaçon, couler comme de l'eau, ou s'envoler en vapeur. Tout dépend du chaud et du froid.",
   "src": [
    "goutte:intro"
-  ]
- },
- {
-  "text": "Bienvenue dans le miroir de Kiki ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -9832,12 +9820,6 @@
   "src": [
    "dechets:option",
    "options"
-  ]
- },
- {
-  "text": "Bravo !",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -10918,7 +10900,9 @@
    "formes:indice",
    "sons:aide",
    "sons:indice",
-   "theatre:indice"
+   "theatre:indice",
+   "miroir:aide",
+   "miroir:indice"
   ]
  },
  {
@@ -11771,7 +11755,9 @@
   "text": "C'est celui qui brille.",
   "src": [
    "atelierdrapeaux:indice",
-   "motifs:indice"
+   "motifs:indice",
+   "miroir:aide",
+   "miroir:indice"
   ]
  },
  {
@@ -31436,7 +31422,9 @@
  {
   "text": "Ce n'est pas celle-là. Regarde celles qui restent.",
   "src": [
-   "ecrire:indice"
+   "ecrire:indice",
+   "miroir:aide",
+   "miroir:indice"
   ]
  },
  {
@@ -37992,150 +37980,6 @@
   "text": "Celle-ci, c'est pour toutes tes expériences dans le bassin d'Octave. Touche-la pour la ranger dans ton carnet.",
   "src": [
    "carte:gommette"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un arbre que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un arbre que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un bateau que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un bateau que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un chat que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un chat que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un escargot que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un escargot que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un lapin que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un lapin que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un oiseau que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un oiseau que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un papillon que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un papillon que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un poisson que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un poisson que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un soleil que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour un soleil que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une fleur que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une fleur que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une maison que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une maison que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une voiture que tu as dessiné, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Celle-ci, c'est pour une voiture que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -66033,7 +65877,9 @@
    "ecrire:indice",
    "ecrire:trace",
    "sons:indice",
-   "sons:trace"
+   "sons:trace",
+   "miroir:aide",
+   "miroir:indice"
   ]
  },
  {
@@ -66311,12 +66157,6 @@
   ]
  },
  {
-  "text": "Continue, il manque encore un morceau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Continue, il manque encore un trait.",
   "src": [
    "chiffres:trace",
@@ -66483,18 +66323,6 @@
   "src": [
    "espace:aide",
    "espace:indice"
-  ]
- },
- {
-  "text": "D'abord, un grand rectangle pour les murs.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "D'abord, un grand rond pour le soleil.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -66876,12 +66704,6 @@
   ]
  },
  {
-  "text": "Des écailles, comme des petites lunes.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Des feuilles mortes.",
   "src": [
    "options",
@@ -66945,27 +66767,9 @@
   ]
  },
  {
-  "text": "Dessine d'abord quelque chose !",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Deux !",
   "src": [
    "espace:scene"
-  ]
- },
- {
-  "text": "Deux antennes qui frisent.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Deux antennes.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -67000,36 +66804,6 @@
   "src": [
    "options",
    "horloge:bulle-pile"
-  ]
- },
- {
-  "text": "Deux hublots ronds.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Deux miroirs ! Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Deux pattes toutes fines.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Deux petits rayons en biais, en haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Deux points pour les yeux.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -86188,9 +85962,10 @@
   "text": "Essaie de passer sur les petits points.",
   "src": [
    "chiffres:trace",
-   "dessin",
    "ecrire:trace",
-   "sons:trace"
+   "sons:trace",
+   "dessin",
+   "miroir:erreur"
   ]
  },
  {
@@ -86225,66 +86000,6 @@
   "text": "Est-ce que l'eau de la rivière est déjà passée par l'usine ?",
   "src": [
    "goutte:indice"
-  ]
- },
- {
-  "text": "Et de la fumée qui sort de la cheminée.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et des bulles !",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et deux en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et deux pattes devant.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et l'herbe, en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et la branche où il est posé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et la même en bas à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et la route.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et le sol.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et les vagues.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -86339,24 +86054,6 @@
   "text": "Et toi, si ça t'arrivait, tu te sentirais comment ?",
   "src": [
    "theatre:indice"
-  ]
- },
- {
-  "text": "Et un grand sourire !",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et un point sur chaque petite aile.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Et une petite queue toute ronde.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -95180,9 +94877,9 @@
   "text": "Je te remontre. Regarde bien où passe le crayon.",
   "src": [
    "chiffres:trace",
-   "dessin",
    "ecrire:trace",
-   "sons:trace"
+   "sons:trace",
+   "dessin"
   ]
  },
  {
@@ -95203,12 +94900,6 @@
   "text": "ji",
   "src": [
    "mots"
-  ]
- },
- {
-  "text": "Joli !",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -95948,30 +95639,6 @@
   "src": [
    "options",
    "calendrier:carte"
-  ]
- },
- {
-  "text": "L'autre fenêtre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "L'autre grande oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "L'autre oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "L'autre roue.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -97838,12 +97505,6 @@
   ]
  },
  {
-  "text": "La carrosserie de la voiture.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "la carte",
   "src": [
    "mots"
@@ -97965,18 +97626,6 @@
   "text": "La combinaison argentée.",
   "src": [
    "options"
-  ]
- },
- {
-  "text": "La coque du bateau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "La coquille : une spirale qui tourne, tourne, tourne…",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -99043,12 +98692,6 @@
   ]
  },
  {
-  "text": "La même aile, de l'autre côté. C'est comme un miroir !",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "La mer.",
   "src": [
    "options"
@@ -100046,12 +99689,6 @@
   ]
  },
  {
-  "text": "La queue, derrière.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "la radio",
   "src": [
    "mots"
@@ -100361,12 +99998,6 @@
   "src": [
    "corps:bulle",
    "options"
-  ]
- },
- {
-  "text": "La tige, tout droit vers le bas.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -103689,12 +103320,6 @@
   ]
  },
  {
-  "text": "Le bec : un petit triangle.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "le blé",
   "src": [
    "mots"
@@ -104493,30 +104118,6 @@
   "text": "Le coquillage est dur et lourd pour sa taille : il coule.",
   "src": [
    "flotte:indice"
-  ]
- },
- {
-  "text": "Le corps : un ovale tout fin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Le corps de l'escargot, tout allongé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Le corps, comme une grosse poire.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Le corps, un ovale sous la tête.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -105388,12 +104989,6 @@
   ]
  },
  {
-  "text": "Le feuillage, comme un gros nuage tout bosselé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Le film en plastique est un emballage : il se recycle !",
   "src": [
    "tri:indice"
@@ -106005,12 +105600,6 @@
   ]
  },
  {
-  "text": "Le mât, tout droit vers le haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Le matin.",
   "src": [
    "options",
@@ -106292,12 +105881,6 @@
   "text": "Le nectar des fleurs.",
   "src": [
    "options"
-  ]
- },
- {
-  "text": "Le nez, et la bouche en forme de vague.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -109648,12 +109231,6 @@
   ]
  },
  {
-  "text": "Le tronc : deux grands traits.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Le tube de dentifrice est un emballage : il se recycle !",
   "src": [
    "tri:indice"
@@ -110422,24 +109999,6 @@
   "text": "Les motifs de Rico, pour trouver ce qui vient après.",
   "src": [
    "motifs:pitch"
-  ]
- },
- {
-  "text": "Les moustaches d'un côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Les moustaches de l'autre côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Les moustaches.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -142675,78 +142234,6 @@
   ]
  },
  {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'arbre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'escargot.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'oiseau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la fleur.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la maison.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la voiture.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le bateau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le chat.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le lapin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le papillon.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le poisson.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le soleil.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Qu'est-ce qui a une bonne odeur ?",
   "src": [
    "corps:consigne",
@@ -152252,183 +151739,9 @@
   ]
  },
  {
-  "text": "Regarde : d'abord, un grand rectangle pour les murs.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : d'abord, un grand rond pour le soleil.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : des écailles, comme des petites lunes.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux antennes qui frisent.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux antennes.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux hublots ronds.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux pattes toutes fines.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux petits rayons en biais, en haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : deux points pour les yeux.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et de la fumée qui sort de la cheminée.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et des bulles !",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et deux en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et deux pattes devant.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et l'herbe, en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et la branche où il est posé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et la même en bas à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et la route.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et le sol.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et les vagues.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et un grand sourire !",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et un point sur chaque petite aile.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : et une petite queue toute ronde.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Regarde : je te montre le chemin.",
   "src": [
    "dechets:indice"
-  ]
- },
- {
-  "text": "Regarde : l'autre fenêtre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : l'autre grande oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : l'autre oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : l'autre roue.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : la carrosserie de la voiture.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : la coque du bateau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : la coquille : une spirale qui tourne, tourne, tourne…",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -152438,333 +151751,15 @@
   ]
  },
  {
-  "text": "Regarde : la même aile, de l'autre côté. C'est comme un miroir !",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : la queue, derrière.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : la tige, tout droit vers le bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le bec : un petit triangle.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le corps : un ovale tout fin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le corps de l'escargot, tout allongé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le corps, comme une grosse poire.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le corps, un ovale sous la tête.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le feuillage, comme un gros nuage tout bosselé.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le mât, tout droit vers le haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le nez, et la bouche en forme de vague.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : le tronc : deux grands traits.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : les moustaches d'un côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : les moustaches de l'autre côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : les moustaches.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Regarde : pas de fumée, pas de lave… il est tout calme.",
   "src": [
    "volcan:erreur"
   ]
  },
  {
-  "text": "Regarde : trois petits ronds pour les pommes.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Regarde : un grand nuage gris monte dans le ciel, et la lave ne coule pas.",
   "src": [
    "volcan:erreur"
-  ]
- },
- {
-  "text": "Regarde : un grand ovale pour le corps.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un gros ovale pour le corps.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un œil et un sourire.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un pétale à gauche, et un à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un pétale rond en haut, et un en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un petit drapeau en haut du mât.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un petit nez, et la bouche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un petit rond, pour le cœur de la fleur.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un phare et une poignée.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un point pour l'œil.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un point pour la poignée de la porte.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un rayon à gauche, et un rayon à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un rayon tout droit vers le haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un rayon vers le bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un rond pour la tête.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un rond sur chaque grande aile.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un triangle pour la queue.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : un triangle pour le toit.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une aile sur le corps.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une autre fenêtre à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une cheminée sur le toit.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une fenêtre carrée à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une fenêtre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une feuille d'un côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une feuille de l'autre côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une grande aile, en haut à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une grande oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une grande voile en triangle.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une longue queue qui remonte.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une nageoire sur le dos.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une oreille pointue.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une petite aile, en bas à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une petite bouche qui sourit.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une petite boule au bout de chaque antenne.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une petite voile de l'autre côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une porte, en bas au milieu.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Regarde : une roue bien ronde.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -153041,12 +152036,6 @@
    "chiffres:trace",
    "ecrire:trace",
    "sons:trace"
-  ]
- },
- {
-  "text": "Regarde bien où Kiki a dessiné, et essaie encore.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -155025,12 +154014,6 @@
   ]
  },
  {
-  "text": "Super !",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Super, tu as pris ton temps.",
   "src": [
    "hote"
@@ -155375,78 +154358,6 @@
   ]
  },
  {
-  "text": "Tadaa ! Tu as dessiné un arbre ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un bateau ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un chat ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un escargot ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un lapin ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un oiseau ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un papillon ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un poisson ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné un soleil ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné une fleur ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné une maison ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Tadaa ! Tu as dessiné une voiture ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "tare",
   "src": [
    "mots"
@@ -155709,90 +154620,6 @@
   "text": "Ton carnet attend ses premières gommettes !",
   "src": [
    "carnet"
-  ]
- },
- {
-  "text": "Ton dessin : l'arbre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : l'escargot.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : l'oiseau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : la fleur.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : la maison.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : la voiture.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le bateau.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le chat.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le lapin.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le papillon.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le poisson.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin : le soleil.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin au miroir.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Ton dessin est rangé dans ton carnet ! Tu peux en commencer un autre.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -157488,12 +156315,6 @@
   ]
  },
  {
-  "text": "Très bien !",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Très chaude.",
   "src": [
    "options"
@@ -157573,12 +156394,6 @@
   "src": [
    "options",
    "horloge:bulle-pile"
-  ]
- },
- {
-  "text": "Trois petits ronds pour les pommes.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -162618,12 +161433,6 @@
   ]
  },
  {
-  "text": "Un grand ovale pour le corps.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Un grand réservoir, tout en haut de la colline.",
   "src": [
    "goutte:indice"
@@ -162633,12 +161442,6 @@
   "text": "Un gros chien qui aboie, ça peut faire peur.",
   "src": [
    "theatre:indice"
-  ]
- },
- {
-  "text": "Un gros ovale pour le corps.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -162744,12 +161547,6 @@
   ]
  },
  {
-  "text": "Un œil et un sourire.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Un œuf frais coule au fond de l'eau.",
   "src": [
    "flotte:indice"
@@ -162760,42 +161557,6 @@
   "src": [
    "corps:bulle",
    "options"
-  ]
- },
- {
-  "text": "Un pétale à gauche, et un à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un pétale rond en haut, et un en bas.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un petit drapeau en haut du mât.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un petit nez, et la bouche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un petit rond, pour le cœur de la fleur.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un phare et une poignée.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -162813,39 +161574,9 @@
   ]
  },
  {
-  "text": "Un point pour l'œil.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un point pour la poignée de la porte.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "un poisson",
   "src": [
    "mon-drapeau"
-  ]
- },
- {
-  "text": "Un rayon à gauche, et un rayon à droite.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un rayon tout droit vers le haut.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un rayon vers le bas.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -162859,24 +161590,6 @@
   "text": "un rond",
   "src": [
    "mon-drapeau"
-  ]
- },
- {
-  "text": "Un rond pour la tête.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un rond sur chaque grande aile.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un seul miroir : ton dessin apparaît deux fois.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -162933,18 +161646,6 @@
   ]
  },
  {
-  "text": "Un triangle pour la queue.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Un triangle pour le toit.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Un vélo.",
   "src": [
    "espace:bulle",
@@ -162970,12 +161671,6 @@
   ]
  },
  {
-  "text": "Une aile sur le corps.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une ampoule éclaire une pièce, pas la Lune. Cherche encore.",
   "src": [
    "espace:erreur"
@@ -162986,12 +161681,6 @@
   "src": [
    "espace:bulle",
    "options"
-  ]
- },
- {
-  "text": "Une autre fenêtre à droite.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -163017,12 +161706,6 @@
   "src": [
    "options",
    "calendrier:carte"
-  ]
- },
- {
-  "text": "Une cheminée sur le toit.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -163129,33 +161812,9 @@
   ]
  },
  {
-  "text": "Une fenêtre carrée à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une fenêtre.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une fête avec ses amis, ça rend content.",
   "src": [
    "theatre:indice"
-  ]
- },
- {
-  "text": "Une feuille d'un côté.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une feuille de l'autre côté.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -163179,27 +161838,9 @@
   ]
  },
  {
-  "text": "Une grande aile, en haut à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une grande oreille.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une grande tour, avec un gros réservoir tout en haut.",
   "src": [
    "goutte:indice"
-  ]
- },
- {
-  "text": "Une grande voile en triangle.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -163277,12 +161918,6 @@
   ]
  },
  {
-  "text": "Une longue queue qui remonte.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une loupe sert à voir de tout petits objets, tout près. Cherche encore.",
   "src": [
    "espace:erreur"
@@ -163309,12 +161944,6 @@
   ]
  },
  {
-  "text": "Une nageoire sur le dos.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une nouvelle histoire t'attend ! Choisis une histoire.",
   "src": [
    "histoires"
@@ -163327,40 +161956,10 @@
   ]
  },
  {
-  "text": "Une oreille pointue.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une oreille.",
   "src": [
    "corps:bulle",
    "options"
-  ]
- },
- {
-  "text": "Une petite aile, en bas à gauche.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une petite bouche qui sourit.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une petite boule au bout de chaque antenne.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Une petite voile de l'autre côté.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -163445,12 +162044,6 @@
   ]
  },
  {
-  "text": "Une porte, en bas au milieu.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Une rose, ça ne fait pas de bruit. Cherche encore.",
   "src": [
    "corps:erreur"
@@ -163461,12 +162054,6 @@
   "src": [
    "corps:bulle",
    "options"
-  ]
- },
- {
-  "text": "Une roue bien ronde.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -164401,12 +162988,6 @@
   ]
  },
  {
-  "text": "Voici un arbre ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Voici un autre son. C'est : ⟨a⟩. Écoute encore : ⟨a⟩. Suis la lettre avec ton doigt.",
   "src": [
    "sons:lecon"
@@ -164524,54 +163105,6 @@
   "text": "Voici un autre son. C'est : ⟨v⟩. Écoute encore : ⟨v⟩. Suis la lettre avec ton doigt.",
   "src": [
    "sons:lecon"
-  ]
- },
- {
-  "text": "Voici un bateau ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un chat ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un escargot ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un lapin ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un oiseau ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un papillon ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un poisson ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
-  "text": "Voici un soleil ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -164829,12 +163362,6 @@
   ]
  },
  {
-  "text": "Voici une fleur ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Voici une île en forme de croissant, fabriquée par un volcan. Elle est en Grèce : touche le drapeau de la Grèce.",
   "src": [
    "volcan:consigne",
@@ -164856,12 +163383,6 @@
   ]
  },
  {
-  "text": "Voici une maison ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
-  ]
- },
- {
   "text": "Voici une phrase pour s'en souvenir. Me voici tout mouillé, j'ai suivi un nuage. Chaque mot commence par la même lettre qu'une planète.",
   "src": [
    "espace:aide",
@@ -164873,12 +163394,6 @@
   "src": [
    "volcan:consigne",
    "volcan:indice"
-  ]
- },
- {
-  "text": "Voici une voiture ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
-  "src": [
-   "dessin"
   ]
  },
  {
@@ -173186,558 +171701,6 @@
   ]
  },
  {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
-  "src": [
-   "fin"
-  ]
- },
- {
   "text": "Les arbres perdent leurs dernières feuilles.",
   "src": [
    "calendrier:indice"
@@ -173884,558 +171847,6 @@
   "src": [
    "calendrier:etape-jours",
    "calendrier:rendu"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
-  "src": [
-   "fin"
-  ]
- },
- {
-  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
-  "src": [
-   "fin"
   ]
  },
  {
@@ -182171,6 +179582,6012 @@
   "text": "Voici le train de la semaine. Touche les wagons : chacun dit son jour.",
   "src": [
    "calendrier:scene"
+  ]
+ },
+ {
+  "text": "Bien !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Bravo !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'aimant !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'aimant ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'étoile !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'étoile ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'ours !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini l'ours ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la cabane !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la cabane ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la couronne !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la couronne ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la fleur !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la fleur ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la goutte d'eau !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la goutte d'eau ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la grenouille !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la grenouille ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la tomate !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la tomate ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la tulipe !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini la tulipe ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cadeau !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cadeau ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le chapeau !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le chapeau ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cochon !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cochon ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cœur !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le cœur ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le fantôme !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le fantôme ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le hibou !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le hibou ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le koala !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le koala ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le manchot !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le manchot ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le nounours !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le nounours ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le panda !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le panda ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le papillon !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le papillon ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le petit gâteau !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le petit gâteau ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le poussin !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le poussin ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le renard !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le renard ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le robot !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le robot ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le sac à dos !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le sac à dos ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le sapin !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le sapin ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le singe !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le singe ! Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le soleil !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le soleil ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le tee-shirt !",
+  "src": [
+   "miroir:dessiner-oui"
+  ]
+ },
+ {
+  "text": "Bravo, tu as fini le tee-shirt ! Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de l'école !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de la cabane !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de la maison !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de la montagne !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de la tortue !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet de la tour !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet du bateau !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet du canard !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet du chapiteau !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet du cygne !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Bravo, voilà le reflet du voilier !",
+  "src": [
+   "miroir:reflet-dessin-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de l'aimant. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de l'ancre. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de l'étoile. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de l'ours. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la bouée. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la cabane. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la chaise. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la coccinelle. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la couronne. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la feuille. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la fleur. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la goutte d'eau. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la grenouille. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la tomate. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié de la tulipe. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié des lunettes. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du cadeau. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du chapeau. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du chat. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du château. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du cochon. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du cœur. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du crabe. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du fantôme. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du flocon de neige. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du hibou. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du koala. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du lapin. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du lion. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du loup. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du manchot. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du nounours. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du panda. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du papillon. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du petit gâteau. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du poussin. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du renard. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du réveil. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du robot. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du sac à dos. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du sapin. Cherche encore.",
+  "src": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du singe. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du soleil. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du tee-shirt. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du tigre. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est la moitié du tournesol. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de l'arbre. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de l'école. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de l'éléphant. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de l'île. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de la cabane. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de la maison. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de la montagne. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de la tortue. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet de la tour. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du bateau. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du bonhomme de neige. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du canard. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du champignon. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du chapiteau. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du château. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du cygne. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du flamant rose. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du manchot. Cherche encore.",
+  "src": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du sapin. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ça, c'est le reflet du voilier. Cherche encore.",
+  "src": [
+   "miroir:erreur",
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "text": "Ce n'est pas celui-là. Regarde ceux qui restent.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Ce qui touche l'eau reste près de l'eau. Ce qui est tout en haut se retrouve tout en bas.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Celle-ci est dans le même sens. Dans un miroir, elle se retourne.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
+  "src": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
+  "src": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
+  "src": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+  "src": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un arbre que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un arbre que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un bateau que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un bateau que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un chat que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un chat que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un escargot que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un escargot que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un lapin que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un lapin que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un oiseau que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un oiseau que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un papillon que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un papillon que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un poisson que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un poisson que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un soleil que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour un soleil que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une fleur que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une fleur que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une maison que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une maison que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une voiture que tu as dessiné, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celle-ci, c'est pour une voiture que tu as dessiné, étape par étape. Touche-la pour la ranger dans ton carnet.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Celui-ci est à l'endroit. Dans l'eau, le haut devient le bas.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Celui-ci est tourné de l'autre côté. Dans l'eau, seul le haut devient le bas.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Cette moitié est déjà peinte. Dessine de l'autre côté du trait.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Commence au bord de l'eau, et va d'un point vert à l'autre.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Commence au bord de l'eau. Ce qui monte en haut descend dans l'eau.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Commence en haut du trait, et va d'un point vert à l'autre.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Commence en haut du trait. Fais le même chemin que la moitié peinte, mais retourné.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Compte les points depuis le trait, puis compte pareil de l'autre côté.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Continue si tu veux. Quand ton dessin te plaît, touche la coche verte.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Continue, il manque encore un morceau.",
+  "src": [
+   "dessin",
+   "miroir:aide"
+  ]
+ },
+ {
+  "text": "D'abord, un grand rectangle pour les murs.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "D'abord, un grand rond pour le soleil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Dans l'eau, le haut devient le bas.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Dans un miroir, tout se retourne. Ce qui est près du trait reste près du trait.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Des écailles, comme des petites lunes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Dessine d'abord quelque chose !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'aimant.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'aimant. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'aimant. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'aimant. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'étoile.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'étoile. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'étoile. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'étoile. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'ours.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'ours. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'ours. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de l'ours. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la cabane.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la cabane. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la cabane. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la cabane. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la couronne.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la couronne. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la couronne. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la couronne. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la fleur.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la fleur. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la fleur. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la fleur. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la goutte d'eau.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la goutte d'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la goutte d'eau. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la goutte d'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la grenouille.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la grenouille. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la grenouille. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la grenouille. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tomate.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tomate. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tomate. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tomate. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tulipe.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tulipe. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tulipe. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié de la tulipe. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cadeau.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cadeau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cadeau. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cadeau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du chapeau.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du chapeau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du chapeau. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du chapeau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cochon.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cochon. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cochon. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cochon. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cœur.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cœur. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cœur. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du cœur. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du fantôme.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du fantôme. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du fantôme. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du fantôme. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du hibou.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du hibou. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du hibou. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du hibou. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du koala.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du koala. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du koala. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du koala. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du manchot.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du manchot. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du manchot. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du manchot. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du nounours.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du nounours. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du nounours. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du nounours. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du panda.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du panda. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du panda. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du panda. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du papillon.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du papillon. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du papillon. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du papillon. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du petit gâteau.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du petit gâteau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du petit gâteau. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du petit gâteau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du poussin.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du poussin. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du poussin. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du poussin. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du renard.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du renard. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du renard. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du renard. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du robot.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du robot. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du robot. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sac à dos.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sac à dos. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sac à dos. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sac à dos. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sapin.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sapin. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sapin. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du sapin. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du singe.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du singe. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du singe. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du singe. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du soleil.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du soleil. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du soleil. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du soleil. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du tee-shirt.",
+  "src": [
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du tee-shirt. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du tee-shirt. Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine l'autre moitié du tee-shirt. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de l'école dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de l'école dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de l'école dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de l'école dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la cabane dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la cabane dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la cabane dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la cabane dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la maison dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la maison dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la maison dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la maison dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la montagne dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la montagne dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la montagne dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la montagne dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tortue dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tortue dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tortue dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tour dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tour dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet de la tour dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du bateau dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du bateau dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du bateau dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du bateau dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du canard dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du canard dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du canard dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du canard dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du chapiteau dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du chapiteau dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du chapiteau dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du chapiteau dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du cygne dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du cygne dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du cygne dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du cygne dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du voilier dans l'eau.",
+  "src": [
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du voilier dans l'eau. Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du voilier dans l'eau. Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine le reflet du voilier dans l'eau. Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Dessine seulement le bord, sans remplir.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Deux antennes qui frisent.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux antennes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux hublots ronds.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux miroirs ! Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux pattes toutes fines.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux petits rayons en biais, en haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Deux points pour les yeux.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "En haut, c'est déjà peint. Dessine dans l'eau, sous la ligne.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Essaie de passer par les points verts.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Et de la fumée qui sort de la cheminée.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et des bulles !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et deux en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et deux pattes devant.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et l'herbe, en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et la branche où il est posé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et la même en bas à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et la route.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et le sol.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et les vagues.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et un grand sourire !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et un point sur chaque petite aile.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Et une petite queue toute ronde.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Fais glisser ton doigt dans le rond : une ligne, un rond, ce que tu veux.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Finis la figure de l'autre côté du trait, de point en point. Que vas-tu trouver ?",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "J'ai écrit les nombres. Va jusqu'au point qui brille.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Je plie chaque image. Les deux moitiés doivent aller ensemble.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Joli !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "L'autre fenêtre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "L'autre grande oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "L'autre oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "L'autre roue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La carrosserie de la voiture.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La coque du bateau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La coquille : une spirale qui tourne, tourne, tourne…",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La même aile, de l'autre côté. C'est comme un miroir !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La queue, derrière.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "La tige, tout droit vers le bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le bec : un petit triangle.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le corps : un ovale tout fin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le corps de l'escargot, tout allongé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le corps, comme une grosse poire.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le corps, un ovale sous la tête.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le feuillage, comme un gros nuage tout bosselé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le mât, tout droit vers le haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le miroir de Kiki, pour finir des images à moitié faites.",
+  "src": [
+   "miroir:pitch"
+  ]
+ },
+ {
+  "text": "Le nez, et la bouche en forme de vague.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le soleil se couche. Bravo pour ce beau voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Le tronc : deux grands traits.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Les deux moitiés vont ensemble, comme dans un miroir !",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Les moustaches d'un côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Les moustaches de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Les moustaches.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : À la prochaine heure pile, préviens un adulte : la grande aiguille sera tout en haut.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Au supermarché, lis un mot sur une boîte avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec des feutres, colorie le drapeau de la France sans regarder le modèle.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace un chiffre dans le dos d'un adulte : il doit le deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec ton doigt, trace une lettre dans le dos d'un adulte : il doit la deviner !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, cherche dans la maison des choses qui commencent comme moto.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un mini château d'eau : un entonnoir, un tuyau, de l'eau. Plus tu montes l'entonnoir, plus l'eau gicle loin !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec un aimant de frigo, essaie : colle-t-il à une boîte de conserve ? Et à une canette ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner : les emballages au bac jaune, le verre à part !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Chante une chanson en tapant dans tes mains.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la cuisine trois emballages qui vont dans le bac jaune.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet dont le nom commence par « ma ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison un objet qui commence comme « ballon ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche dans la maison une lettre de ton prénom, écrite sur une boîte ou dans un livre.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche des chiffres dans la maison : sur le téléphone, la télécommande, le calendrier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche le petit mot « la » dans ton livre préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche trois objets ronds dans la cuisine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche un drapeau dans un livre ou sur un emballage.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une fenêtre ou une porte : de quelle forme est-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Compte les marches de l'escalier avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, devine avant : une cuillère, une pomme, un bouchon… flotte ou coule ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Demande à trois personnes le mois de leur anniversaire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine le héros de ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine les poubelles de chez toi, avec leurs couleurs.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine ta maison, étape par étape : les murs, le toit, la porte, les fenêtres.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, et compte-les avec ton doigt.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine trois ronds sur une feuille, puis écris le chiffre trois à côté.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un animal en commençant par de grands ronds.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un chemin avec des flèches pour aller de ton lit à la porte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine un volcan coupé en deux : la poche de magma, la cheminée, le cratère, et la lave qui coule.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dessine une marelle à la craie, de 0 à 10, et saute dessus.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Distribue les cartes d'un jeu, une par une, à chaque joueur.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Écris ton prénom en capitales sur ton prochain dessin : c'est ta signature !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : En promenade, cherche le château d'eau le plus proche de chez toi.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fabrique un petit drapeau avec une paille et du papier.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le compte à rebours de 10 à 0 avant de partir : décollage !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais un collier de perles qui se répète : rouge, bleu, rouge, bleu…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Fais une boule de pâte à modeler, puis aplatis-la en barque : flotte-t-elle ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Frappe dans tes mains les syllabes des prénoms de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une autre fin pour ton histoire.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Invente une suite de gestes : tape, saute, tape, saute… et fais-la deviner.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Joue au robot : un adulte te dit « 2 pas en avant, 1 pas à droite », et tu avances.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets 10 cuillères sur la table, puis enlèves-en 3. Combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre deux doigts, puis trois doigts. Un adulte fait pareil !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Montre sur un globe ou une carte le pays de ton drapeau préféré.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Partage 7 raisins entre 2 doudous : combien en reste-t-il ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pendant le bain, trouve un mot qui rime avec « chapeau ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pose une orange dans l'eau, puis épluche-la et réessaie !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Quand le camion poubelle passe, reste sur le trottoir et fais un grand coucou aux éboueurs !",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte l'histoire que tu as lue à quelqu'un de la famille.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte ta journée à un adulte, dans l'ordre : le matin, midi, l'après-midi, le soir.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment où tu as été très content aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Raconte un moment qui t'a fait rire aujourd'hui.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Range tes petites voitures par paquets de 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Redessine sur une feuille le dessin que tu as fait avec Kiki.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde l'heure sur la tablette, et lis-la à un adulte.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Saute sur les dalles du trottoir en comptant jusqu'à 10.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Tape dans tes mains les syllabes de ton prénom.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trempe un gobelet dans la peinture et regarde la trace qu'il laisse.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve dans la maison un objet qui a la forme d'un cube.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Trouve un mot qui rime avec « moto ».",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Merci pour ce voyage, Zéphyrine ! Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+  "src": [
+   "fin"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de l'arbre.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de l'école.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de l'éléphant.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de l'île.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de la cabane.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de la maison.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de la montagne.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de la tortue.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet de la tour.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du bateau.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du bonhomme de neige.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du canard.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du champignon.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du chapiteau.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du château.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du cygne.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du flamant rose.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du manchot.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du sapin.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est le reflet du voilier.",
+  "src": [
+   "miroir:reflet-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un avion !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un cerf-volant !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un champignon !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un cœur !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un papillon !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un robot !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un sablier !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un sapin !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est un vase !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est une couronne !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est une étoile !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est une flèche !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est une fusée !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! C'est une maison !",
+  "src": [
+   "miroir:points",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! L'étoile a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La coccinelle a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La couronne a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La grenouille a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! La tulipe a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le cadeau a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le cœur a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le crabe a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le hibou a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le koala a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le lapin a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le panda a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le papillon a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le robot a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le sapin a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Le soleil a deux moitiés pareilles.",
+  "src": [
+   "miroir:pareilles",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'aimant en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'ancre en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'étoile en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà l'ours en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la bouée en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la cabane en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la chaise en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la coccinelle en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la couronne en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la feuille en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la fleur en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la goutte d'eau en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la grenouille en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la tomate en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà la tulipe en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le cadeau en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le chapeau en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le chat en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le château en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le cochon en entier.",
+  "src": [
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le cœur en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le crabe en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le fantôme en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le flocon de neige en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le hibou en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le koala en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le lapin en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le lion en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le loup en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le manchot en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le nounours en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le panda en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le papillon en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le petit gâteau en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le poussin en entier.",
+  "src": [
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le renard en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le réveil en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le robot en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le sac à dos en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le sapin en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le singe en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le soleil en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tee-shirt en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tigre en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà le tournesol en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Oui ! Voilà les lunettes en entier.",
+  "src": [
+   "miroir:reussite",
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "text": "Pars du point vert. Regarde où va le premier trait, et compte les points.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Passe par tous les points verts.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Pose ton doigt sur le canard, et fais-le voler vers le haut.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Pose ton doigt sur une aile, et glisse jusqu'à l'autre aile.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'arbre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'escargot.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille l'oiseau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la fleur.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la maison.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille la voiture.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le bateau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le chat.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le lapin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le papillon.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le poisson.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille le soleil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Quand il avance, son reflet avance avec lui. Maintenant, fais-le voler vers le haut.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Quand il monte, son reflet descend : l'eau est un miroir couché !",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Regarde : d'abord, un grand rectangle pour les murs.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : d'abord, un grand rond pour le soleil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : des écailles, comme des petites lunes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux antennes qui frisent.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux antennes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux hublots ronds.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux pattes toutes fines.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux petits rayons en biais, en haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : deux points pour les yeux.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et de la fumée qui sort de la cheminée.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et des bulles !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et deux en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et deux pattes devant.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et l'herbe, en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et la branche où il est posé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et la même en bas à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et la route.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et le sol.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et les vagues.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et un grand sourire !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et un point sur chaque petite aile.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : et une petite queue toute ronde.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : l'autre fenêtre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : l'autre grande oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : l'autre oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : l'autre roue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la carrosserie de la voiture.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la coque du bateau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la coquille : une spirale qui tourne, tourne, tourne…",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la même aile, de l'autre côté. C'est comme un miroir !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la queue, derrière.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : la tige, tout droit vers le bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le bec : un petit triangle.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le corps : un ovale tout fin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le corps de l'escargot, tout allongé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le corps, comme une grosse poire.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le corps, un ovale sous la tête.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le feuillage, comme un gros nuage tout bosselé.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le mât, tout droit vers le haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le nez, et la bouche en forme de vague.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : le tronc : deux grands traits.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : les deux moitiés vont ensemble.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Regarde : les moustaches d'un côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : les moustaches de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : les moustaches.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : quand on la plie, les deux moitiés ne vont pas ensemble.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Regarde : quand tu plies et déplies, il bat des ailes !",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Regarde : trois petits ronds pour les pommes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un grand ovale pour le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un gros ovale pour le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un œil et un sourire.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un pétale à gauche, et un à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un pétale rond en haut, et un en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un petit drapeau en haut du mât.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un petit nez, et la bouche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un petit rond, pour le cœur de la fleur.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un phare et une poignée.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un point pour l'œil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un point pour la poignée de la porte.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un rayon à gauche, et un rayon à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un rayon tout droit vers le haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un rayon vers le bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un rond pour la tête.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un rond sur chaque grande aile.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un triangle pour la queue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : un triangle pour le toit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une aile sur le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une autre fenêtre à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une cheminée sur le toit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une fenêtre carrée à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une fenêtre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une feuille d'un côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une feuille de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une grande aile, en haut à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une grande oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une grande voile en triangle.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une longue queue qui remonte.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une nageoire sur le dos.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une oreille pointue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une petite aile, en bas à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une petite bouche qui sourit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une petite boule au bout de chaque antenne.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une petite voile de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une porte, en bas au milieu.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde : une roue bien ronde.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde bien Kiki, puis fais pareil.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Regarde bien l'image en haut, et essaie encore.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Regarde bien l'image en haut.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Regarde bien la moitié peinte, et essaie encore.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Regarde bien la moitié peinte.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Regarde bien où Kiki a dessiné, et essaie encore.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Regarde de chaque côté du trait. Est-ce que c'est pareil ?",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Regarde Kiki faire le début, puis continue.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Regarde le bord qui touche le trait : les deux moitiés doivent aller ensemble.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Reviens sur le trait, jusqu'au point qui brille.",
+  "src": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "text": "Suis le crayon de Kiki avec ton doigt.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Suis les petits points.",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Super !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un arbre ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un bateau ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un chat ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un escargot ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un lapin ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un oiseau ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un papillon ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un poisson ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné un soleil ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné une fleur ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné une maison ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tadaa ! Tu as dessiné une voiture ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : l'arbre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : l'escargot.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : l'oiseau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : la fleur.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : la maison.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : la voiture.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le bateau.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le chat.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le lapin.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le papillon.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le poisson.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin : le soleil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin au miroir.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton dessin est rangé dans ton carnet ! Tu peux en commencer un autre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Ton trait s'est posé juste au bon endroit.",
+  "src": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "text": "Ton trait va un peu trop loin. Regarde bien l'image en haut, et recommence.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Ton trait va un peu trop loin. Regarde bien la moitié peinte, et recommence.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Très bien !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Trois petits ronds pour les pommes.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Tu as fait la même moitié, sans la retourner. Pars du trait, et compte les points.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Tu l'as dessiné à l'endroit. Dans l'eau, le haut devient le bas.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Tu l'as dessinée dans le même sens. Dans un miroir, elle se retourne.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Tu l'as tourné de l'autre côté. Dans l'eau, seul le haut devient le bas.",
+  "src": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "text": "Un grand ovale pour le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un gros ovale pour le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un miroir magique ! Dessine avec ton doigt : il recopie ton trait tout autour.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Un œil et un sourire.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un pétale à gauche, et un à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un pétale rond en haut, et un en bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un petit drapeau en haut du mât.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un petit nez, et la bouche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un petit rond, pour le cœur de la fleur.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un phare et une poignée.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un point pour l'œil.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un point pour la poignée de la porte.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un rayon à gauche, et un rayon à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un rayon tout droit vers le haut.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un rayon vers le bas.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un rond pour la tête.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un rond sur chaque grande aile.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un seul miroir : ton dessin apparaît deux fois.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un triangle pour la queue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Un triangle pour le toit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une aile sur le corps.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une autre fenêtre à droite.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une cheminée sur le toit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une fenêtre carrée à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une fenêtre.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une feuille d'un côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une feuille de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une grande aile, en haut à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une grande oreille.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une grande voile en triangle.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une longue queue qui remonte.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une nageoire sur le dos.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une oreille pointue.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une petite aile, en bas à gauche.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une petite bouche qui sourit.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une petite boule au bout de chaque antenne.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une petite voile de l'autre côté.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une porte, en bas au milieu.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une roue bien ronde.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Une seule image a deux moitiés pareilles. Laquelle ?",
+  "src": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "text": "Voici des points pour t'aider. Passe par chaque point.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Voici l'arbre. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici l'école. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici l'éléphant. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici l'île. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici la cabane. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici la maison. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici la moitié de l'aimant. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de l'ancre. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié de l'étoile. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de l'ours. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la bouée. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la cabane. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la chaise. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la coccinelle. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la couronne. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la feuille. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la fleur. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la goutte d'eau. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la grenouille. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la tomate. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié de la tulipe. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié des lunettes. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du cadeau. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du chapeau. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du chat. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du château. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du cochon. Trouve l'autre moitié.",
+  "src": [
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du cœur. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du crabe. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du fantôme. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du flocon de neige. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du hibou. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du koala. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du lapin. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du lion. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du loup. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du manchot. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du nounours. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du panda. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du papillon. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du petit gâteau. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du poussin. Trouve l'autre moitié.",
+  "src": [
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du renard. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du réveil. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du robot. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du sac à dos. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du sapin. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du singe. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du soleil. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du tee-shirt. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "text": "Voici la moitié du tigre. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la moitié du tournesol. Trouve l'autre moitié.",
+  "src": [
+   "miroir:consigne",
+   "miroir:trouver-2"
+  ]
+ },
+ {
+  "text": "Voici la montagne. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici la tortue. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici la tour. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le bateau. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le bonhomme de neige. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le canard. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le champignon. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le chapiteau. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le château. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le chemin, en petits points. Suis-le avec ton doigt.",
+  "src": [
+   "miroir:aide",
+   "miroir:indice"
+  ]
+ },
+ {
+  "text": "Voici le cygne. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le flamant rose. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le manchot. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le miroir libre ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici le sapin. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici le voilier. Trouve son reflet dans l'eau.",
+  "src": [
+   "miroir:consigne",
+   "miroir:reflet"
+  ]
+ },
+ {
+  "text": "Voici un arbre ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un bateau ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un canard sur l'eau. Promène-le avec ton doigt, et regarde son reflet.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Voici un chat ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un escargot ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un lapin ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un oiseau ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un papillon ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un papillon sur une feuille. Plie la feuille sur le trait, avec ton doigt.",
+  "src": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "text": "Voici un poisson ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici un soleil ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici une fleur ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici une maison ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
+  ]
+ },
+ {
+  "text": "Voici une voiture ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+  "src": [
+   "dessin"
   ]
  }
 ]

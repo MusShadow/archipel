@@ -13551,6 +13551,34 @@
     720
    ],
    "module": "temps"
+  },
+  "miroir/lac": {
+   "fichier": "miroir/lac.webp",
+   "boite": [
+    0.0,
+    0.0,
+    780.0,
+    600.0
+   ],
+   "cadre": [
+    780,
+    600
+   ],
+   "module": "miroir"
+  },
+  "miroir/cadre-rond": {
+   "fichier": "miroir/cadre-rond.webp",
+   "boite": [
+    6.5,
+    10.5,
+    633.0,
+    629.5
+   ],
+   "cadre": [
+    640,
+    640
+   ],
+   "module": "miroir"
   }
  }
 }

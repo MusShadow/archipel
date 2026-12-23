@@ -359,6 +359,9 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .pensize{display:block;border-radius:50%;background:var(--ink)}
 .drawpick{display:flex;flex-wrap:wrap;gap:max(10px,calc(var(--u) * 18));justify-content:center;padding:10px 0 24px}
 .thumb{display:block;width:max(80px,calc(var(--u) * 120));height:max(80px,calc(var(--u) * 120))}
+.pick-miroir{position:relative}
+.pick-miroir img{display:block;width:100%;height:100%;object-fit:contain}
+.pick-miroir i{position:absolute;left:50%;top:0;bottom:0;border-left:max(2px,calc(var(--u) * 3)) dashed #5B6475}
 .stars{color:#E0A400;font-size:16px;letter-spacing:2px;line-height:1}
 .doneic{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center}
 @media (orientation:portrait){

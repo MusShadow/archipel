@@ -19,7 +19,7 @@ export interface Quartier { emplacements: Emplacement[]; lieux: Lieu[]; decor?: 
 export interface Ile { id: IleId; nom: string; hote: string; quartiers: Quartier[] }
 
 // Écrans à part qui ont aussi leur lieu sur une île (en plus des activités suivies par le moteur).
-export const ECRANS_A_PART: Record<string, IleId> = { miroir: "atelier", monDrapeau: "port", calme: "coeur" };
+export const ECRANS_A_PART: Record<string, IleId> = { monDrapeau: "port", calme: "coeur" };
 
 // Disposition générique, en attendant le dessin d'une île : six emplacements répartis sur une île ovale,
 // l'étiquette sous chaque lieu.

@@ -727,6 +727,64 @@ sur les tracés de l'essai (page `#essai-trace`).
   voix, et ce qui se dit de la date pour chaque jour de l'année) ; parcours `tests/e2e/temps.py` (au doigt, en paysage et en
   portrait, sur l'iPad Pro 11 et l'iPad mini).
 
+### Lot 5, 1re partie : le miroir de Kiki
+
+- **Le miroir de Kiki devient une vraie activité** (D37), au même endroit de l'île de l'Atelier. L'appli montre la moitié d'une
+  image, l'enfant trouve ou dessine l'autre (`src/miroir.ts`, `src/activities/miroir.ts`, `src/activities/miroir_scene.ts`).
+  Six niveaux :
+
+  | Niveau | Ce que fait l'enfant |
+  | --- | --- |
+  | 1 | trouver la moitié qui manque ; dire quelle image a deux moitiés pareilles |
+  | 2 | dessiner l'autre moitié, sur des petits points |
+  | 3 | la dessiner avec quelques points verts pour seuls repères, à droite ou à gauche |
+  | 4 | la dessiner sans aide |
+  | 5 | le miroir couché : le reflet dans l'eau, à trouver, puis à dessiner |
+  | 6 | finir une figure sur des points, en comptant (« Que vas-tu trouver ? » Une fusée !) |
+
+- **L'erreur classique a son mot juste.** Beaucoup d'enfants recopient la moitié sans la retourner. L'appli la reconnaît et
+  le dit : « Dans un miroir, elle se retourne. » Quand l'enfant choisit cette moitié parmi les cartes, elle se pose à côté de
+  l'image, le temps de voir qu'elle ne va pas. Dans l'eau, elle reconnaît aussi un reflet à l'endroit, ou tourné de l'autre
+  côté. Si l'erreur revient, l'aide de Plume commence par la nommer.
+- **Réussi, la feuille se plie.** L'image se peint sous le trait, puis la moitié dessinée se rabat sur l'autre : l'enfant
+  voit son propre trait se poser au bon endroit. Avec « Réduire les animations », les deux états se montrent, sans mouvement.
+- **Ce qui ne compte pas comme une erreur** : lever le doigt quand on veut (le bord peut se faire en dix petits traits),
+  trembler, repasser sur le trait, faire le tour de l'image entière, la refermer le long du miroir, tourner un peu sur le
+  point vert avant de partir. Un trait loin du bord s'efface ; au troisième de suite, c'est un essai.
+- **Ce qui ne passe pas** : noircir la moitié au lieu d'en faire le bord ; et, sans les petits points, faire un simple
+  demi-rond à la place d'une étoile ou d'une maison.
+- **La figure sur des points** se fait au doigt, d'un trait ou de plusieurs, ou en touchant les points l'un après l'autre,
+  dans un sens ou dans l'autre. Un trait mal compté reste un instant en gris, puis s'efface ; ce qui est juste reste. L'aide
+  de Plume écrit les nombres des deux côtés du trait.
+- **Les scènes, où rien n'est noté** : au début, l'enfant plie un papillon avec son doigt ; avant le premier reflet, il
+  promène un canard, et son reflet le suit à l'envers ; à la fin, il dessine ce qu'il veut dans un miroir rond, qui répète son
+  trait quatre fois.
+- **Le miroir libre** d'avant reste, sans modèle ni note : c'est la première carte de « Dessine pas à pas ».
+- « Premiers pas » : les deux premiers niveaux, deux moitiés à choisir pour commencer, et des bords simples.
+- Compétences : ART.MIROIR.TROUVER, ART.MIROIR.DESSINER, ART.MIROIR.REFLET, ART.MIROIR.POINTS.
+- **La bonne moitié est toujours la moitié donnée, retournée** : les images viennent de l'imagier, et leurs bords sont
+  calculés depuis les images (`scripts/illustration/miroir_formes.py`) : 30 moitiés à dessiner, 16 autres à trouver, 11
+  reflets à dessiner, 9 autres à trouver, 14 figures sur des points. Jamais de lettre ni de chiffre : retourné, un b devient
+  un d.
+- **Les réglages sont essayés sur des dessins simulés, jamais sur de vrais dessins d'enfant** [hypothèse] : un dessin qui
+  tremble (d'environ 5 % de la planche) passe plus de 95 fois sur 100, une copie non retournée ne passe jamais, et elle est
+  reconnue plus de 94 fois sur 100. La tolérance reste large : le bord d'une image voisine peut encore passer, et un coin
+  de figure arrondi de moins d'un demi-carreau aussi (`tests/miroir.test.ts`).
+- D'où vient l'ordre des niveaux, relu en décembre 2026 :
+
+  | Ce que l'activité retient | Source |
+  | --- | --- |
+  | Compléter une figure symétrique, sur papier quadrillé ou pointé, est attendu à la fin du CE1 : c'est donc le dernier niveau | [Éduscol, attendus de fin d'année de CE1](https://eduscol.education.fr/document/13948/download) |
+  | Recopier la figure sans la retourner est une erreur relevée du CE2 à la 6e | [IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/medias/fichier/79n4_1554797279085-pdf) |
+  | On perçoit mieux la symétrie gauche-droite que haut-bas : le reflet dans l'eau vient après | [étude](https://escholarship.org/content/qt4bb316x7/qt4bb316x7.pdf) |
+
+- Images : le lac et le cadre du miroir rond (`scripts/illustration/miroir.py`) ; tout le reste vient de l'imagier.
+- Voix : 397 clips nouveaux, dans le fichier « atelier », contrôlés comme les autres. Couverture de la voix, tout compris : 100 %.
+  Quatre mots mal dits sont corrigés, aussi dans les anciens clips (« tee-shirt », « le hibou », « manchot », « cygne »).
+- Tests : `tests/miroir.test.ts` (les bords, les dessins simulés, l'erreur classique, les gestes au doigt, les aides, les
+  scènes, la voix) ; parcours `tests/e2e/miroir.py` (au doigt, en paysage et en portrait ; il compare aussi, pixel par pixel,
+  les deux moitiés de l'image finie, et le bord à suivre avec celui de l'image peinte).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -783,6 +841,7 @@ python3 tests/e2e/sons.py         # les sons de Mona au doigt (leçon, exercices
 python3 tests/e2e/corps.py        # Mon corps au doigt : chaque partie de chaque dessin, les exercices et leurs aides, la pomme, la gym (shots-corps)
 python3 tests/e2e/espace.py       # l'île du Ciel au doigt : la carte à huit îles, chaque astre, les exercices et leurs aides, la visite, le compte à rebours (shots-espace) ; SEUL=ciel,terre pour quelques parties
 python3 tests/e2e/temps.py        # l'horloge et le calendrier de Nova au doigt : aiguilles, réveil, roue, train, page du mois, aides, scènes, rotation (shots-temps) ; SEUL=horloge,mois pour quelques parties
+python3 tests/e2e/miroir.py       # le miroir de Kiki au doigt : moitiés, reflets, points, aides, scènes, rotation, pixels des deux moitiés (shots-miroir) ; SEUL=dessiner,points pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -798,7 +857,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 98 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 104 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -866,7 +925,8 @@ embarquées, gardées hors ligne par le service worker).
 | `src/espace.ts`, `src/activities/espace.ts`, `espace_scene.ts` | Le voyage dans l'espace : planètes, ciel, questions, places et tailles des astres (sans DOM, testé) ; les exercices ; les scènes, la visite, le compte à rebours |
 | `src/temps.ts`, `src/activities/horloge.ts`, `horloge_scene.ts` | L'horloge de Nova : l'heure en mots et en chiffres, les heures demandées et leurs leurres (sans DOM, testé) ; les exercices ; l'horloge et le réveil à régler, le tour d'aiguille, la découverte, le coucou |
 | `src/calendrier.ts`, `src/activities/calendrier.ts`, `calendrier_scene.ts` | Le calendrier de Nova : moments, saisons, jours, mois, date du jour (sans DOM, testé) ; les exercices ; le train, l'arbre et la roue, la page du mois |
-| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge et au calendrier |
+| `src/miroir.ts`, `src/miroir_formes.ts`, `src/activities/miroir.ts`, `miroir_scene.ts` | Le miroir de Kiki : moitiés, reflets, figures sur des points, l'erreur classique reconnue (sans DOM, testé) ; les bords des images, générés par l'atelier ; les exercices ; la planche, le pli de la feuille, les scènes |
+| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier et au miroir |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
 | `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps, l'espace, l'horloge) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |

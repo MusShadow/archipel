@@ -243,7 +243,7 @@ with sync_playwright() as pw:
     page.click("[data-save]")
     page.wait_for_timeout(1500)
 
-    # Atelier : dessin pas à pas, puis miroir
+    # Atelier : dessin pas à pas, puis le miroir libre (sa carte est la première du choix des dessins)
     open_island(page, "atelier", "dessin", "41-ile-atelier")
     shot(page, "42-choix-dessin")
     page.click('[data-draw="soleil"]')
@@ -262,7 +262,8 @@ with sync_playwright() as pw:
     page.click("[data-done]")
     page.wait_for_timeout(800)
     store_sticker(page)
-    open_island(page, "atelier", "miroir")
+    open_island(page, "atelier", "dessin")
+    page.click('[data-draw="miroir"]')
     page.wait_for_timeout(300)
     stroke(page, [(30, 30), (40, 20), (45, 40), (30, 60)])
     stroke(page, [(20, 70), (40, 80), (48, 70)])
@@ -272,6 +273,8 @@ with sync_playwright() as pw:
     shot(page, "47-miroir")
     page.click("[data-keep]")
     page.wait_for_timeout(500)
+    page.click('[aria-label="Retour aux dessins"]')
+    page.wait_for_timeout(700)
     page.click('[aria-label="Retour à la carte"]')
     page.wait_for_timeout(500)
 

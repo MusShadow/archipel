@@ -92,6 +92,7 @@ export const DEFIS_PREMIERS_PAS: Record<string, string[]> = {
   theatre: ["Joue à « devine mon émotion » : fais une grimace, l'adulte devine.", "Raconte un moment qui t'a fait rire aujourd'hui."],
   corps: ["Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.", "Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom."],
   espace: ["Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?", "Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger."],
+  miroir: ["Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?", "Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la."],
   calendrier: ["Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.", "Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?"],
 };
 export const DEFIS: Record<string, string[]> = {
@@ -220,6 +221,11 @@ export const DEFIS: Record<string, string[]> = {
     "Cherche un calendrier à la maison, et montre la case d'aujourd'hui.",
     "Regarde un arbre près de chez toi : en quelle saison sommes-nous ?",
     "Demande à trois personnes le mois de leur anniversaire.",
+  ],
+  miroir: [
+    "Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+    "Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+    "Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
   ],
   horloge: [
     "Cherche toutes les horloges de la maison. Lesquelles ont des aiguilles ?",

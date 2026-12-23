@@ -1,6 +1,6 @@
 """Test de bout en bout (livraison 5, validation finale) : l'accessibilité, écran par écran.
 - Audit axe-core (outil de test seulement, jamais dans l'appli) sur chaque écran : premier lancement, accueil, carte,
-  les huit îles, toutes les activités, les écrans à part (dessin pas à pas et son coloriage, miroir, mon drapeau, une
+  les huit îles, toutes les activités, les écrans à part (dessin pas à pas et son coloriage, miroir libre, mon drapeau, une
   histoire), carnet, coin calme, fin de séance, code parent et les six onglets de l'espace parent ; règles WCAG 2.1 A
   et AA. Aucun défaut grave ou critique.
   Une exception, voulue : le zoom à deux doigts reste bloqué (meta viewport « user-scalable=no ») ; un enfant de
@@ -33,8 +33,8 @@ now = int(time.time() * 1000)
 ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"),
              ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
-             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier")]
-A_PART = [("atelier", "dessin"), ("atelier", "miroir"), ("port", "monDrapeau"), ("mots", "histoires")]
+             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier"), ("atelier", "miroir")]
+A_PART = [("atelier", "dessin"), ("port", "monDrapeau"), ("mots", "histoires")]
 ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes", "ciel"]
 
 def donnees(profils=True):
@@ -194,7 +194,10 @@ with sync_playwright() as pw:
                 auditer(page, f"{vue} une histoire", reduit=reduit)
             if a == "dessin":
                 # le coloriage, à la fin d'un dessin pas à pas (le soleil : on passe les étapes du test)
-                page.click('.drawpick button >> nth=0'); page.wait_for_timeout(1200)
+                # avant lui, le miroir libre : la première carte (livraison 6, lot 5)
+                page.click('[data-draw="miroir"]'); page.wait_for_timeout(1200); auditer(page, f"{vue} miroir libre", reduit=reduit)
+                page.click('[aria-label="Retour aux dessins"]'); page.wait_for_selector(".drawpick"); page.wait_for_timeout(700)
+                page.click('[data-draw="soleil"]'); page.wait_for_timeout(1200)
                 if dessiner(page):
                     page.wait_for_selector(".palette .swatch", timeout=8000); page.wait_for_timeout(600)
                     auditer(page, f"{vue} coloriage", reduit=reduit)

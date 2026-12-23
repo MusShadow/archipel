@@ -42,12 +42,12 @@ describe("le parcours", () => {
     const p = createProfile({ name: "Nina", ageMonths: 40, color: "#FFC145", readingK: 0, countTo: 5, flags: 0, parcours: "premiers" });
     expect(p.parcours).toBe("premiers"); expect(p.minutes).toBe(8); expect(p.attendreConsigne).toBe(true);
   });
-  test("les activités ouvertes : dix lieux de jeu, le miroir et le coin calme, sans rien à lire ; Port et Découvertes dorment", () => {
+  test("les activités ouvertes : onze lieux de jeu et le coin calme, sans rien à lire ; Port et Découvertes dorment", () => {
     const l = lieuxDe(petit());
     expect(l.map((e) => e.id).sort()).toEqual(["calendrier", "calme", "chants", "chiffres", "corps", "dessin", "espace", "formes", "marche", "miroir", "sons", "theatre"]);
     expect(new Set(l.map((e) => e.island))).toEqual(new Set(["mots", "nombres", "enigmes", "atelier", "coeur", "ciel"]));
     // l'autre parcours ne change pas
-    expect(lieuxDe(enfant()).length).toBe(ACTIVITIES.length + 5);
+    expect(lieuxDe(enfant()).length).toBe(ACTIVITIES.length + 4);
   });
   test("les missions du jour restent dans le parcours", () => {
     for (let i = 0; i < 60; i++) for (const id of missionsPour(petit())) expect([...Object.keys(P.PREMIERS_PAS), "dessin"]).toContain(id);

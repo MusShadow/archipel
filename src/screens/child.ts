@@ -21,7 +21,7 @@ import { PLUME_CADRE, bienvenueIle, ecranIle, plumeAnime } from "./ile";
 import { compagnonHTML, imgEl, imgHTML, srcDe } from "../design/dessins";
 import { boutonRond, bullePlume, ruban } from "../design/composants";
 import { ELEMENTS, PERSONNAGES } from "../illustrations";
-import { drawPicker, mirrorScreen } from "./draw";
+import { drawPicker } from "./draw";
 import { storyShelf } from "./histoires";
 import { myFlagSVG, myFlagScreen } from "./myflag";
 import { carnetScreen } from "./carnet";
@@ -145,7 +145,7 @@ function ileCarte(isl: IleCarte, [cx, cy]: [number, number], o: { mission: boole
     h("span", { class: "ile-nom", style: `left:${ox}px;top:${oy + isl.ry + 16}px` }, h("i", { style: `background:${isl.color}` }), isl.label));
 }
 
-// Ce qu'on trouve sur chaque île : les activités d'exercices, et quelques écrans à part (dessin, miroir,
+// Ce qu'on trouve sur chaque île : les activités d'exercices, et quelques écrans à part (dessin,
 // histoires, drapeau de son île, coin calme).
 interface Entry {
   id: string; island: string; title: string; card: string; pitch: string;
@@ -153,17 +153,15 @@ interface Entry {
   available?: (p: Profile) => boolean; lockedReason?: string;
   plan?: { id: ActivityId; domain: DomainId; skills: string[] };
 }
-const MIRROR_CARD = `<svg viewBox="0 0 60 44" aria-hidden="true" style="display:block;width:1.3em;height:.95em"><path d="M30 4 V40" stroke="#5B6475" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><path d="M28 22 C20 6 6 8 6 18 C6 28 18 30 28 26" fill="#8C6BE0" stroke="#273043" stroke-width="2"/><path d="M32 22 C40 6 54 8 54 18 C54 28 42 30 32 26" fill="#8C6BE0" stroke="#273043" stroke-width="2"/></svg>`;
-// « Premiers pas » (D32) : seulement les activités de ce parcours ; les écrans à part gardés sont le dessin, le miroir et
-// le coin calme. Une île sans activité dort sur la carte.
-const A_PART_PREMIERS_PAS = ["dessin", "miroir", "calme"];
+// « Premiers pas » (D32) : seulement les activités de ce parcours ; les écrans à part gardés sont le dessin et le coin
+// calme. Une île sans activité dort sur la carte.
+const A_PART_PREMIERS_PAS = ["dessin", "calme"];
 function entries(p: Profile): Entry[] {
   const mods: Entry[] = ACTIVITIES.filter((a) => activiteOuverte(a.id, p)).map((a) => ({ id: a.id, island: a.island, title: a.title, card: a.card, pitch: a.pitch, mod: a, available: a.available ? (q: Profile) => a.available!(q) : undefined, lockedReason: a.lockedReason, plan: { id: a.id, domain: a.domain, skills: a.skills } }));
   const aPart = (e: Entry) => !premiersPas(p) || A_PART_PREMIERS_PAS.includes(e.id);
   const flag = p.myFlag ?? { layout: "v3", colors: ["bleu", "jaune", "vert"], symbol: "etoile", symbolColor: "blanc" };
   return [...mods, ...([
     { id: "dessin", island: "atelier", title: "Dessine pas à pas", card: `<span style="display:block;width:1.1em;height:1.1em">${drawingSVG(DRAWING_BY_ID.chat, { stroke: 3 })}</span>`, pitch: "Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki.", open: (back) => drawPicker(back), plan: { id: "dessin", domain: "atelier", skills: META_BY_ID.dessin.skills } },
-    { id: "miroir", island: "atelier", title: "Le miroir de Kiki", card: MIRROR_CARD, pitch: "Le miroir de Kiki, pour dessiner des deux côtés à la fois.", open: (back) => mirrorScreen(() => back()) },
     { id: "histoires", island: "mots", title: "Mes histoires", card: emoji("📖"), pitch: "Mes histoires, pour lire les histoires écrites rien que pour toi.", available: (q) => q.stories.length > 0, lockedReason: "Demande à un adulte de t'écrire une histoire, dans l'espace parent.", open: (back) => storyShelf(back), plan: { id: "histoires", domain: "lecture", skills: META_BY_ID.histoires.skills } },
     { id: "monDrapeau", island: "port", title: "Le drapeau de mon île", card: `<span style="display:block;width:1.3em;height:.9em">${myFlagSVG(flag)}</span>`, pitch: "Le drapeau de ton île, pour inventer ton propre drapeau.", open: (back) => myFlagScreen(() => back()) },
     { id: "calme", island: "coeur", title: "Le coin calme", card: `<span style="display:block;width:1em;height:1em">${PICO}</span>`, pitch: "Le coin calme, pour respirer avec Pico.", open: (back) => calmScreen(() => back()) },

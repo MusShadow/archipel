@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 4 : « Le calendrier de Nova ». Les six niveaux, « Premiers pas », ce que l'enfant voit, touche et entend, les
 // scènes du début et de la fin. (Ce que l'appli sait des jours et des mois : tests/temps.test.ts.) Le parcours

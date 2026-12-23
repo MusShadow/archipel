@@ -73,10 +73,17 @@ export class PlancheTrace {
   }
   actif = false;
   couleurFait = "#B86E00";
+  /** l'épaisseur de l'encre, en unités du dessin (sinon, à la mesure de la lettre) */
+  trait?: number;
   private jeton = 0;
   private actifAvantDemo: boolean | null = null;
   onTrait?: (ev: EvenementTrait) => void;
   onDebut?: () => void;
+  /** ce qui compte d'un trait, en morceaux (le miroir ne juge pas l'encre posée le long de son trait) ; sinon, tout. Aucun
+   *  morceau : l'encre reste, sans être jugée ; null : elle s'efface (posée sur la moitié déjà peinte) */
+  utile?: (pts: Pt[]) => Pt[][] | null;
+  /** le doigt avance (les repères du miroir s'allument à son passage) */
+  onPoint?: (p: Pt) => void;
 
   constructor(opts: { label?: string } = {}) {
     this.svg = document.createElementNS(NS, "svg") as SVGSVGElement;
@@ -94,7 +101,7 @@ export class PlancheTrace {
       actif: () => this.actif && !!this.glyphe,
       preferer: (p, info, actuel, quand) => this.preferer(p, info, actuel, quand),
       debut: (t) => { this.enCours = t; this.onDebut?.(); this.peindre(t, true); },
-      point: (t, a, b) => this.segment(t, a, b),
+      point: (t, a, b) => { this.segment(t, a, b); this.onPoint?.(b); },
       fin: (t) => { this.enCours = null; this.leve(t); },
       // un trait annulé (paume remplacée par le doigt, ou trait coupé par le système) : gardé pour l'essai, sans encre
       annule: (t) => { this.enCours = null; if (this.glyphe) this.tous.push({ trait: t, loin: false, annule: true }); this.repeindre(); },
@@ -285,7 +292,8 @@ export class PlancheTrace {
       this.onTrait?.({ trait: t, loin: false, note: null, nouveaux: [], fini: false });
       return;
     }
-    const loin = precisionTrait(g, t.pts, this.tolEff) < SEUIL_LOIN;
+    const morceaux = this.utile ? this.utile(t.pts) : [t.pts], poids = (morceaux ?? []).reduce((n, m) => n + m.length, 0);
+    const loin = !morceaux || (poids > 0 && morceaux.reduce((n, m) => n + precisionTrait(g, m, this.tolEff) * m.length, 0) / poids < SEUIL_LOIN);
     this.tous.push({ trait: t, loin });
     if (loin) {
       // trop loin du modèle : il s'efface doucement
@@ -294,7 +302,7 @@ export class PlancheTrace {
       return;
     }
     this.encre.push(t);
-    const note = noter(g, this.encre.map((x) => x.pts), this.tolEff, this.need);
+    const note = noter(g, this.encre.flatMap((x) => (this.utile ? this.utile(x.pts) ?? [] : [x.pts])), this.tolEff, this.need);
     this.note = note;
     const nouveaux: number[] = [];
     note.faits.forEach((f, i) => { if (f && !this.faits[i]) { this.faits[i] = true; this.ordre.push(i); nouveaux.push(i); } });
@@ -322,7 +330,7 @@ export class PlancheTrace {
     return c;
   }
   /** l'épaisseur de l'encre : 5,2 unités ; pour la cursive, à la mesure de la lettre (3,6 pour un corps de 40) */
-  private largeurEncre(): number { return this.glyphe?.cursive ? Math.max(2.4, Math.min(4.2, (this.glyphe.corps ?? 40) * 0.09)) : 5.2; }
+  private largeurEncre(): number { return this.trait ?? (this.glyphe?.cursive ? Math.max(2.4, Math.min(4.2, (this.glyphe.corps ?? 40) * 0.09)) : 5.2); }
   private xy(p: Pt): [number, number] { const k = this.px / this.cadre.l; return [(p[0] - this.cadre.x) * k, (p[1] - this.cadre.y) * k]; }
   private peindre(t: TraitDoigt, seulDebut = false) {
     const c = this.ctx();

@@ -22,6 +22,8 @@ La direction artistique (lumière, matières, couleurs, mouvement) est décrite 
 | `ile_commun.py` | Livraison 3 : les briques des îles (côte ondulée de chaque île, crique où nage l'hôte de l'eau, herbe, chemins, ciel et mer) et les petits objets des lieux (table, cube à lettre, note, panneau, fanions, livre, cabane, cœur, tulipe). |
 | `ile_mots.py`, `ile_enigmes.py`, `ile_decouvertes.py`, `ile_atelier.py`, `ile_coeur.py`, `ile_port.py` | Livraison 3 : une île chacun (`DISPOSITION` et `DESSINS` : décor de base, remplissages, lieux, hôte qui salue). |
 | `temps.py` | Livraison 6, lot 4 : l'horloge et le calendrier de Nova. Le cadran (sans ses numéros, écrits par l'appli), les deux aiguilles et le pivot, le réveil-hibou, la cloche, la tour (son mur, sa petite porte, et Nova qui en sort) ; la même maison aux cinq moments de la journée ; le même arbre et son pré aux quatre saisons ; la locomotive et les wagons (un par astre, et un sans) ; le brin de muguet. |
+| `miroir.py` | Livraison 6, lot 5 : « Le miroir de Kiki ». Le lac, son horizon juste au milieu (c'est la ligne du miroir couché), et le cadre rond du miroir qui répète. |
+| `miroir_formes.py` | Livraison 6, lot 5 : ne peint rien. Cherche l'axe de chaque image de l'imagier qui a deux moitiés pareilles, relève le bord de sa moitié et de son reflet, le simplifie, y place les repères et les coins ; écrit `src/miroir_formes.ts`. À relancer seulement si une image change. |
 | `ile_ciel.py` | Livraison 6, lot 3 : l'île du Ciel, la nuit (ciel étoilé, croissant de lune, mer sombre, lampions, champignons qui luisent), la fusée, la lunette, et Nova qui salue. Lot 4 : la tour de l'horloge contre l'observatoire (sans aiguilles : l'appli les pose à l'heure qu'il est), et le grand arbre aux quatre saisons. |
 | `visages.py` | Livraison 3 : les portraits des sept personnages (médaillons), contents et avec les six émotions du théâtre de Pico ; Nova, contente seulement. |
 | `fin.py` | Livraison 3 : le coucher de soleil de la fin de séance (fond peint) et le soleil, à part, qui descend derrière l'horizon. |
@@ -58,7 +60,7 @@ mais quelques octets peuvent changer.
 
 ```sh
 python3 scripts/illustration/fabriquer.py              # personnages et îles (environ 1 minute)
-python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, jeux_mots, corps, espace, temps, vivant, pictos, figurines, volcan_vivant, marionnettes, goutte_vivante, centre_tri
+python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, jeux_mots, corps, espace, temps, miroir, vivant, pictos, figurines, volcan_vivant, marionnettes, goutte_vivante, centre_tri
 python3 scripts/illustration/imagier.py                # imagier (environ 2 minutes)
 bun run build                                          # puis construire l'appli
 ```

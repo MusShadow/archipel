@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, setSystemTime, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, setSystemTime, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 4 : « L'horloge de Nova ». Les six niveaux, ce que l'enfant voit, tourne et entend, les scènes du début et
 // de la fin. (Ce que l'appli sait de l'heure : tests/temps.test.ts.) Le parcours tests/e2e/temps.py la joue au doigt.

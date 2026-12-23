@@ -12,7 +12,7 @@ l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
 Chrome sans écran dessine sans carte graphique : les chiffres sont plus bas que sur l'iPad. Échec si moins de 50 images
 par seconde, si une image sur vingt met plus de 34 ms (deux images à 60 Hz), ou si une tâche dure plus de 200 ms.
 Usage : python3 tests/e2e/performances.py [fichier.json]"""
-import math, os, json, sys, time
+import math, os, json, re, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -265,6 +265,36 @@ def scene_temps(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_miroir(b, quoi, nom):
+    """Livraison 6, lot 5 : le trait de l'enfant sur la planche du miroir (l'encre suit le doigt, les points s'allument), puis la
+    feuille qui se plie et se rouvre sur l'autre moitié."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"miroir": {"level": 3, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("() => { Object.assign(window.__archipelTest, { miroir: [{ kind: 'dessiner', cible: 'papillon', guide: 'coins', cote: 'droite' }], exercices: 1, scenes: false }); }")
+    page.click('[data-isl="atelier"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="miroir"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .mi-planche", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1500)
+        t = (ROOT / "src" / "miroir_formes.ts").read_text().split("export const MOITIES_FORMES")[1]
+        c = json.loads(re.search(r"\n  papillon: \{[^\n]*contour: (\[\[.*?\]\])", t)[1]); pts = []
+        for (ax, ay), (bx, by) in zip(c, c[1:]): n = max(1, int(math.hypot(bx - ax, by - ay) / 1.4)); pts += [(ax + (bx - ax) * i / n, ay + (by - ay) * i / n) for i in range(n)]
+        r = page.evaluate("() => { const e = document.querySelector('.stage .planche'), q = e.getBoundingClientRect(); return [q.left + e.clientLeft, q.top + e.clientTop, e.clientWidth]; }")
+        ou = lambda q: (r[0] + (q[0] + 4) / 108 * r[2], r[1] + (q[1] + 4) / 108 * r[2])
+        page.mouse.move(*ou(pts[0])); page.mouse.down()
+        if quoi == "encre": page.evaluate(LANCER, 1800)
+        for q in pts + [c[-1]]: page.mouse.move(*ou(q)); page.wait_for_timeout(14)
+        if quoi == "encre": m = page.evaluate("() => window.__mesure")
+        page.mouse.up()
+        if quoi == "pli":
+            page.wait_for_selector(".stage .mi-plie", timeout=6000); page.evaluate(LANCER, 1700); page.wait_for_timeout(1800); m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def demarrage(b):
     """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
     carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
@@ -348,6 +378,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"temps": quoi, **m})
+    for quoi, nom in (("encre", "l'encre du miroir"), ("pli", "la feuille qui se plie")):
+        m = scene_miroir(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"miroir": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

@@ -1,4 +1,5 @@
-import { afterAll, describe, expect, test } from "bun:test";
+import { afterAll, describe, expect, setDefaultTimeout, test } from "bun:test";
+setDefaultTimeout(20000); // des milliers d'exercices tirés : plus de cinq secondes sur une machine lente
 
 // Livraison 6, lot 3 : « Mon corps ». Les contenus (parties, sens, organes, voyage de la pomme), les zones à toucher
 // relevées sur les dessins, les six niveaux, et ce que l'enfant voit et entend. Le parcours tests/e2e/corps.py joue

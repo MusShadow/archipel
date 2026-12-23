@@ -157,7 +157,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
 // Lot 2 : « Les sons de Mona » (les 26 sons, leurs mots repères, les premiers sons et les mots à composer).
-for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier"]) {
+for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier", "miroir"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }
@@ -188,7 +188,6 @@ add("Le soleil commence à descendre : encore une petite mission, et on rentre !
 add("Où va-t-on maintenant ?"); add("Quelle île veux-tu visiter ?");
 const extra = [
   { island: "atelier", title: "Dessine pas à pas", pitch: "Dessine pas à pas, pour apprendre à faire de vrais dessins avec Kiki." },
-  { island: "atelier", title: "Le miroir de Kiki", pitch: "Le miroir de Kiki, pour dessiner des deux côtés à la fois." },
   { island: "mots", title: "Mes histoires", pitch: "Mes histoires, pour lire les histoires écrites rien que pour toi." },
   { island: "port", title: "Le drapeau de mon île", pitch: "Le drapeau de ton île, pour inventer ton propre drapeau." },
   { island: "coeur", title: "Le coin calme", pitch: "Le coin calme, pour respirer avec Pico." },
@@ -260,7 +259,7 @@ for (const x of ["Essaie de passer sur les petits points.", "Regarde bien où Ki
   "Bien !", "Super !", "Joli !", "Bravo !", "Très bien !", "Je te remontre. Regarde bien où passe le crayon.",
   "Deux miroirs ! Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.", "Un seul miroir : ton dessin apparaît deux fois.",
   "Dessine d'abord quelque chose !", "Ton dessin est rangé dans ton carnet ! Tu peux en commencer un autre.",
-  "Bienvenue dans le miroir de Kiki ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !", "Ton dessin au miroir."]) add(x);
+  "Voici le miroir libre ! Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté. Essaie !", "Ton dessin au miroir."]) add(x);
 where = "histoires";
 for (const x of ["Une nouvelle histoire t'attend ! Choisis une histoire.", "Choisis une histoire à lire.", "Oui, bravo ! Tu as bien compris l'histoire.",
   "C'est celle qui brille. Tu veux relire l'histoire une autre fois ?", "Pas tout à fait. Repense à l'histoire, et essaie encore."]) add(x);

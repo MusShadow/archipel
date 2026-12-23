@@ -20,6 +20,446 @@
   ]
  },
  {
+  "key": "bravo tu as fini l'aimant|.",
+  "text": "Bravo, tu as fini l'aimant !",
+  "say": "Bravo, tu as fini l'aimant !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini l'étoile|.",
+  "text": "Bravo, tu as fini l'étoile !",
+  "say": "Bravo, tu as fini l'étoile !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini l'ours|.",
+  "text": "Bravo, tu as fini l'ours !",
+  "say": "Bravo, tu as fini l'ours !",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la cabane|.",
+  "text": "Bravo, tu as fini la cabane !",
+  "say": "Bravo, tu as fini la cabane !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la couronne|.",
+  "text": "Bravo, tu as fini la couronne !",
+  "say": "Bravo, tu as fini la couronne !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la fleur|.",
+  "text": "Bravo, tu as fini la fleur !",
+  "say": "Bravo, tu as fini la fleur !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la goutte d'eau|.",
+  "text": "Bravo, tu as fini la goutte d'eau !",
+  "say": "Bravo, tu as fini la goutte d'eau !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la grenouille|.",
+  "text": "Bravo, tu as fini la grenouille !",
+  "say": "Bravo, tu as fini la grenouille !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la tomate|.",
+  "text": "Bravo, tu as fini la tomate !",
+  "say": "Bravo, tu as fini la tomate !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini la tulipe|.",
+  "text": "Bravo, tu as fini la tulipe !",
+  "say": "Bravo, tu as fini la tulipe !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le cadeau|.",
+  "text": "Bravo, tu as fini le cadeau !",
+  "say": "Bravo, tu as fini le cadeau !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le chapeau|.",
+  "text": "Bravo, tu as fini le chapeau !",
+  "say": "Bravo, tu as fini le chapeau !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le cochon|.",
+  "text": "Bravo, tu as fini le cochon !",
+  "say": "Bravo, tu as fini le cochon !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le cœur|.",
+  "text": "Bravo, tu as fini le cœur !",
+  "say": "Bravo, tu as fini le cœur !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le fantôme|.",
+  "text": "Bravo, tu as fini le fantôme !",
+  "say": "Bravo, tu as fini le fantôme !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le hibou|.",
+  "text": "Bravo, tu as fini le hibou !",
+  "say": "Bravo, tu as fini le hibou !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le koala|.",
+  "text": "Bravo, tu as fini le koala !",
+  "say": "Bravo, tu as fini le koala !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le manchot|.",
+  "text": "Bravo, tu as fini le manchot !",
+  "say": "Bravo, tu as fini le manchot !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le nounours|.",
+  "text": "Bravo, tu as fini le nounours !",
+  "say": "Bravo, tu as fini le nounours !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le panda|.",
+  "text": "Bravo, tu as fini le panda !",
+  "say": "Bravo, tu as fini le panda !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le papillon|.",
+  "text": "Bravo, tu as fini le papillon !",
+  "say": "Bravo, tu as fini le papillon !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le petit gâteau|.",
+  "text": "Bravo, tu as fini le petit gâteau !",
+  "say": "Bravo, tu as fini le petit gâteau !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le poussin|.",
+  "text": "Bravo, tu as fini le poussin !",
+  "say": "Bravo, tu as fini le poussin !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le renard|.",
+  "text": "Bravo, tu as fini le renard !",
+  "say": "Bravo, tu as fini le renard !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le robot|.",
+  "text": "Bravo, tu as fini le robot !",
+  "say": "Bravo, tu as fini le robot !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le sac à dos|.",
+  "text": "Bravo, tu as fini le sac à dos !",
+  "say": "Bravo, tu as fini le sac à dos !",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le sapin|.",
+  "text": "Bravo, tu as fini le sapin !",
+  "say": "Bravo, tu as fini le sapin !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le singe|.",
+  "text": "Bravo, tu as fini le singe !",
+  "say": "Bravo, tu as fini le singe !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le soleil|.",
+  "text": "Bravo, tu as fini le soleil !",
+  "say": "Bravo, tu as fini le soleil !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo tu as fini le tee-shirt|.",
+  "text": "Bravo, tu as fini le tee-shirt !",
+  "say": "Bravo, tu as fini le tee-shirt !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:dessiner-oui",
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de l'école|.",
+  "text": "Bravo, voilà le reflet de l'école !",
+  "say": "Bravo, voilà le reflet de l'école !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de la cabane|.",
+  "text": "Bravo, voilà le reflet de la cabane !",
+  "say": "Bravo, voilà le reflet de la cabane !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de la maison|.",
+  "text": "Bravo, voilà le reflet de la maison !",
+  "say": "Bravo, voilà le reflet de la maison !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de la montagne|.",
+  "text": "Bravo, voilà le reflet de la montagne !",
+  "say": "Bravo, voilà le reflet de la montagne !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de la tortue|.",
+  "text": "Bravo, voilà le reflet de la tortue !",
+  "say": "Bravo, voilà le reflet de la tortue !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet de la tour|.",
+  "text": "Bravo, voilà le reflet de la tour !",
+  "say": "Bravo, voilà le reflet de la tour !",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet du bateau|.",
+  "text": "Bravo, voilà le reflet du bateau !",
+  "say": "Bravo, voilà le reflet du bateau !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet du canard|.",
+  "text": "Bravo, voilà le reflet du canard !",
+  "say": "Bravo, voilà le reflet du canard !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet du chapiteau|.",
+  "text": "Bravo, voilà le reflet du chapiteau !",
+  "say": "Bravo, voilà le reflet du chapiteau !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet du cygne|.",
+  "text": "Bravo, voilà le reflet du cygne !",
+  "say": "Bravo, voilà le reflet du cygne !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
+  "key": "bravo voilà le reflet du voilier|.",
+  "text": "Bravo, voilà le reflet du voilier !",
+  "say": "Bravo, voilà le reflet du voilier !",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-dessin-oui"
+  ]
+ },
+ {
   "key": "c'est comme un miroir|.",
   "text": "C'est comme un miroir !",
   "say": "C'est comme un miroir !",
@@ -30,6 +470,996 @@
   ]
  },
  {
+  "key": "c'est le reflet de l'arbre|.",
+  "text": "C'est le reflet de l'arbre.",
+  "say": "C'est le reflet de l'arbre.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de l'école|.",
+  "text": "C'est le reflet de l'école.",
+  "say": "C'est le reflet de l'école.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de l'éléphant|.",
+  "text": "C'est le reflet de l'éléphant.",
+  "say": "C'est le reflet de l'éléphant.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de l'île|.",
+  "text": "C'est le reflet de l'île.",
+  "say": "C'est le reflet de l'île.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de la cabane|.",
+  "text": "C'est le reflet de la cabane.",
+  "say": "C'est le reflet de la cabane.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de la maison|.",
+  "text": "C'est le reflet de la maison.",
+  "say": "C'est le reflet de la maison.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de la montagne|.",
+  "text": "C'est le reflet de la montagne.",
+  "say": "C'est le reflet de la montagne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de la tortue|.",
+  "text": "C'est le reflet de la tortue.",
+  "say": "C'est le reflet de la tortue.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet de la tour|.",
+  "text": "C'est le reflet de la tour.",
+  "say": "C'est le reflet de la tour.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du bateau|.",
+  "text": "C'est le reflet du bateau.",
+  "say": "C'est le reflet du bateau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du bonhomme de neige|.",
+  "text": "C'est le reflet du bonhomme de neige.",
+  "say": "C'est le reflet du bonhomme de neige.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du canard|.",
+  "text": "C'est le reflet du canard.",
+  "say": "C'est le reflet du canard.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du champignon|.",
+  "text": "C'est le reflet du champignon.",
+  "say": "C'est le reflet du champignon.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du chapiteau|.",
+  "text": "C'est le reflet du chapiteau.",
+  "say": "C'est le reflet du chapiteau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du château|.",
+  "text": "C'est le reflet du château.",
+  "say": "C'est le reflet du château.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du cygne|.",
+  "text": "C'est le reflet du cygne.",
+  "say": "C'est le reflet du cygne.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du flamant rose|.",
+  "text": "C'est le reflet du flamant rose.",
+  "say": "C'est le reflet du flamant rose.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du manchot|.",
+  "text": "C'est le reflet du manchot.",
+  "say": "C'est le reflet du manchot.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du sapin|.",
+  "text": "C'est le reflet du sapin.",
+  "say": "C'est le reflet du sapin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est le reflet du voilier|.",
+  "text": "C'est le reflet du voilier.",
+  "say": "C'est le reflet du voilier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reflet-oui"
+  ]
+ },
+ {
+  "key": "c'est un avion|.",
+  "text": "C'est un avion !",
+  "say": "C'est un avion !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un cerf-volant|.",
+  "text": "C'est un cerf-volant !",
+  "say": "C'est un cerf-volant !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un champignon|.",
+  "text": "C'est un champignon !",
+  "say": "C'est un champignon !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un cœur|.",
+  "text": "C'est un cœur !",
+  "say": "C'est un cœur !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un papillon|.",
+  "text": "C'est un papillon !",
+  "say": "C'est un papillon !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un robot|.",
+  "text": "C'est un robot !",
+  "say": "C'est un robot !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un sablier|.",
+  "text": "C'est un sablier !",
+  "say": "C'est un sablier !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un sapin|.",
+  "text": "C'est un sapin !",
+  "say": "C'est un sapin !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est un vase|.",
+  "text": "C'est un vase !",
+  "say": "C'est un vase !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est une couronne|.",
+  "text": "C'est une couronne !",
+  "say": "C'est une couronne !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est une flèche|.",
+  "text": "C'est une flèche !",
+  "say": "C'est une flèche !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est une fusée|.",
+  "text": "C'est une fusée !",
+  "say": "C'est une fusée !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "c'est une maison|.",
+  "text": "C'est une maison !",
+  "say": "C'est une maison !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:points"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de l'aimant|.",
+  "text": "Ça, c'est la moitié de l'aimant.",
+  "say": "Ça, c'est la moitié de l'aimant.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de l'ancre|.",
+  "text": "Ça, c'est la moitié de l'ancre.",
+  "say": "Ça, c'est la moitié de l'ancre.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de l'étoile|.",
+  "text": "Ça, c'est la moitié de l'étoile.",
+  "say": "Ça, c'est la moitié de l'étoile.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de l'ours|.",
+  "text": "Ça, c'est la moitié de l'ours.",
+  "say": "Ça, c'est la moitié de l'ours.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la bouée|.",
+  "text": "Ça, c'est la moitié de la bouée.",
+  "say": "Ça, c'est la moitié de la bouée.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la cabane|.",
+  "text": "Ça, c'est la moitié de la cabane.",
+  "say": "Ça, c'est la moitié de la cabane.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la chaise|.",
+  "text": "Ça, c'est la moitié de la chaise.",
+  "say": "Ça, c'est la moitié de la chaise.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la coccinelle|.",
+  "text": "Ça, c'est la moitié de la coccinelle.",
+  "say": "Ça, c'est la moitié de la coccinelle.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la couronne|.",
+  "text": "Ça, c'est la moitié de la couronne.",
+  "say": "Ça, c'est la moitié de la couronne.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la feuille|.",
+  "text": "Ça, c'est la moitié de la feuille.",
+  "say": "Ça, c'est la moitié de la feuille.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la fleur|.",
+  "text": "Ça, c'est la moitié de la fleur.",
+  "say": "Ça, c'est la moitié de la fleur.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la goutte d'eau|.",
+  "text": "Ça, c'est la moitié de la goutte d'eau.",
+  "say": "Ça, c'est la moitié de la goutte d'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la grenouille|.",
+  "text": "Ça, c'est la moitié de la grenouille.",
+  "say": "Ça, c'est la moitié de la grenouille.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la tomate|.",
+  "text": "Ça, c'est la moitié de la tomate.",
+  "say": "Ça, c'est la moitié de la tomate.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié de la tulipe|.",
+  "text": "Ça, c'est la moitié de la tulipe.",
+  "say": "Ça, c'est la moitié de la tulipe.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié des lunettes|.",
+  "text": "Ça, c'est la moitié des lunettes.",
+  "say": "Ça, c'est la moitié des lunettes.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du cadeau|.",
+  "text": "Ça, c'est la moitié du cadeau.",
+  "say": "Ça, c'est la moitié du cadeau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du chapeau|.",
+  "text": "Ça, c'est la moitié du chapeau.",
+  "say": "Ça, c'est la moitié du chapeau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du chat|.",
+  "text": "Ça, c'est la moitié du chat.",
+  "say": "Ça, c'est la moitié du chat.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du château|.",
+  "text": "Ça, c'est la moitié du château.",
+  "say": "Ça, c'est la moitié du château.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du cochon|.",
+  "text": "Ça, c'est la moitié du cochon.",
+  "say": "Ça, c'est la moitié du cochon.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du cœur|.",
+  "text": "Ça, c'est la moitié du cœur.",
+  "say": "Ça, c'est la moitié du cœur.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du crabe|.",
+  "text": "Ça, c'est la moitié du crabe.",
+  "say": "Ça, c'est la moitié du crabe.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du fantôme|.",
+  "text": "Ça, c'est la moitié du fantôme.",
+  "say": "Ça, c'est la moitié du fantôme.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du flocon de neige|.",
+  "text": "Ça, c'est la moitié du flocon de neige.",
+  "say": "Ça, c'est la moitié du flocon de neige.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du hibou|.",
+  "text": "Ça, c'est la moitié du hibou.",
+  "say": "Ça, c'est la moitié du hibou.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du koala|.",
+  "text": "Ça, c'est la moitié du koala.",
+  "say": "Ça, c'est la moitié du koala.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du lapin|.",
+  "text": "Ça, c'est la moitié du lapin.",
+  "say": "Ça, c'est la moitié du lapin.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du lion|.",
+  "text": "Ça, c'est la moitié du lion.",
+  "say": "Ça, c'est la moitié du lion.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du loup|.",
+  "text": "Ça, c'est la moitié du loup.",
+  "say": "Ça, c'est la moitié du loup.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du manchot|.",
+  "text": "Ça, c'est la moitié du manchot.",
+  "say": "Ça, c'est la moitié du manchot.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du nounours|.",
+  "text": "Ça, c'est la moitié du nounours.",
+  "say": "Ça, c'est la moitié du nounours.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du panda|.",
+  "text": "Ça, c'est la moitié du panda.",
+  "say": "Ça, c'est la moitié du panda.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du papillon|.",
+  "text": "Ça, c'est la moitié du papillon.",
+  "say": "Ça, c'est la moitié du papillon.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du petit gâteau|.",
+  "text": "Ça, c'est la moitié du petit gâteau.",
+  "say": "Ça, c'est la moitié du petit gâteau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du poussin|.",
+  "text": "Ça, c'est la moitié du poussin.",
+  "say": "Ça, c'est la moitié du poussin.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du renard|.",
+  "text": "Ça, c'est la moitié du renard.",
+  "say": "Ça, c'est la moitié du renard.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du réveil|.",
+  "text": "Ça, c'est la moitié du réveil.",
+  "say": "Ça, c'est la moitié du réveil.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-2"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du robot|.",
+  "text": "Ça, c'est la moitié du robot.",
+  "say": "Ça, c'est la moitié du robot.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du sac à dos|.",
+  "text": "Ça, c'est la moitié du sac à dos.",
+  "say": "Ça, c'est la moitié du sac à dos.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du sapin|.",
+  "text": "Ça, c'est la moitié du sapin.",
+  "say": "Ça, c'est la moitié du sapin.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:trouver-non-1"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du singe|.",
+  "text": "Ça, c'est la moitié du singe.",
+  "say": "Ça, c'est la moitié du singe.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du soleil|.",
+  "text": "Ça, c'est la moitié du soleil.",
+  "say": "Ça, c'est la moitié du soleil.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du tee-shirt|.",
+  "text": "Ça, c'est la moitié du tee-shirt.",
+  "say": "Ça, c'est la moitié du tee-shirt.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du tigre|.",
+  "text": "Ça, c'est la moitié du tigre.",
+  "say": "Ça, c'est la moitié du tigre.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est la moitié du tournesol|.",
+  "text": "Ça, c'est la moitié du tournesol.",
+  "say": "Ça, c'est la moitié du tournesol.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de l'arbre|.",
+  "text": "Ça, c'est le reflet de l'arbre.",
+  "say": "Ça, c'est le reflet de l'arbre.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de l'école|.",
+  "text": "Ça, c'est le reflet de l'école.",
+  "say": "Ça, c'est le reflet de l'école.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de l'éléphant|.",
+  "text": "Ça, c'est le reflet de l'éléphant.",
+  "say": "Ça, c'est le reflet de l'éléphant.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de l'île|.",
+  "text": "Ça, c'est le reflet de l'île.",
+  "say": "Ça, c'est le reflet de l'île.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de la cabane|.",
+  "text": "Ça, c'est le reflet de la cabane.",
+  "say": "Ça, c'est le reflet de la cabane.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de la maison|.",
+  "text": "Ça, c'est le reflet de la maison.",
+  "say": "Ça, c'est le reflet de la maison.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de la montagne|.",
+  "text": "Ça, c'est le reflet de la montagne.",
+  "say": "Ça, c'est le reflet de la montagne.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de la tortue|.",
+  "text": "Ça, c'est le reflet de la tortue.",
+  "say": "Ça, c'est le reflet de la tortue.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet de la tour|.",
+  "text": "Ça, c'est le reflet de la tour.",
+  "say": "Ça, c'est le reflet de la tour.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du bateau|.",
+  "text": "Ça, c'est le reflet du bateau.",
+  "say": "Ça, c'est le reflet du bateau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du bonhomme de neige|.",
+  "text": "Ça, c'est le reflet du bonhomme de neige.",
+  "say": "Ça, c'est le reflet du bonhomme de neige.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du canard|.",
+  "text": "Ça, c'est le reflet du canard.",
+  "say": "Ça, c'est le reflet du canard.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du champignon|.",
+  "text": "Ça, c'est le reflet du champignon.",
+  "say": "Ça, c'est le reflet du champignon.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du chapiteau|.",
+  "text": "Ça, c'est le reflet du chapiteau.",
+  "say": "Ça, c'est le reflet du chapiteau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du château|.",
+  "text": "Ça, c'est le reflet du château.",
+  "say": "Ça, c'est le reflet du château.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du cygne|.",
+  "text": "Ça, c'est le reflet du cygne.",
+  "say": "Ça, c'est le reflet du cygne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du flamant rose|.",
+  "text": "Ça, c'est le reflet du flamant rose.",
+  "say": "Ça, c'est le reflet du flamant rose.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du manchot|.",
+  "text": "Ça, c'est le reflet du manchot.",
+  "say": "Ça, c'est le reflet du manchot.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reflet-non"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du sapin|.",
+  "text": "Ça, c'est le reflet du sapin.",
+  "say": "Ça, c'est le reflet du sapin.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "ça c'est le reflet du voilier|.",
+  "text": "Ça, c'est le reflet du voilier.",
+  "say": "Ça, c'est le reflet du voilier.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
   "key": "ce que tu dessines apparaît quatre fois comme dans un kaléidoscope|.",
   "text": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
   "say": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
@@ -37,6 +1467,86 @@
   "words": 11,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "ce qui est près du trait reste près du trait|.",
+  "text": "Ce qui est près du trait reste près du trait.",
+  "say": "Ce qui est près du trait reste près du trait.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "ce qui est tout en haut se retrouve tout en bas|.",
+  "text": "Ce qui est tout en haut se retrouve tout en bas.",
+  "say": "Ce qui est tout en haut se retrouve tout en bas.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "ce qui monte en haut descend dans l'eau|.",
+  "text": "Ce qui monte en haut descend dans l'eau.",
+  "say": "Ce qui monte en haut descend dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "ce qui touche l'eau reste près de l'eau|.",
+  "text": "Ce qui touche l'eau reste près de l'eau.",
+  "say": "Ce qui touche l'eau reste près de l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les figures que tu as finies en comptant les points|.",
+  "text": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
+  "say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les moitiés que tu as dessinées|.",
+  "text": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
+  "say": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les moitiés que tu as retrouvées|.",
+  "text": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
+  "say": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:gommette"
+  ]
+ },
+ {
+  "key": "celle-ci c'est pour les reflets que tu as trouvés dans l'eau|.",
+  "text": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+  "say": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "miroir:gommette"
   ]
  },
  {
@@ -160,6 +1670,46 @@
   ]
  },
  {
+  "key": "celle-ci est dans le même sens|.",
+  "text": "Celle-ci est dans le même sens.",
+  "say": "Celle-ci est dans le même sens.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "celui-ci est à l'endroit|.",
+  "text": "Celui-ci est à l'endroit.",
+  "say": "Celui-ci est à l'endroit.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "celui-ci est tourné de l'autre côté|.",
+  "text": "Celui-ci est tourné de l'autre côté.",
+  "say": "Celui-ci est tourné de l'autre côté.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "cette moitié est déjà peinte|.",
+  "text": "Cette moitié est déjà peinte.",
+  "say": "Cette moitié est déjà peinte.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
   "key": "choisis une couleur puis touche une partie de ton dessin|.",
   "text": "Choisis une couleur, puis touche une partie de ton dessin.",
   "say": "Choisis une couleur, puis touche une partie de ton dessin.",
@@ -170,6 +1720,56 @@
   ]
  },
  {
+  "key": "commence au bord de l'eau et va d'un point vert à l'autre|.",
+  "text": "Commence au bord de l'eau, et va d'un point vert à l'autre.",
+  "say": "Commence au bord de l'eau, et va d'un point vert à l'autre.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "commence au bord de l'eau|.",
+  "text": "Commence au bord de l'eau.",
+  "say": "Commence au bord de l'eau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "commence en haut du trait et va d'un point vert à l'autre|.",
+  "text": "Commence en haut du trait, et va d'un point vert à l'autre.",
+  "say": "Commence en haut du trait, et va d'un point vert à l'autre.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "commence en haut du trait|.",
+  "text": "Commence en haut du trait.",
+  "say": "Commence en haut du trait.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "compte les points depuis le trait puis compte pareil de l'autre côté|.",
+  "text": "Compte les points depuis le trait, puis compte pareil de l'autre côté.",
+  "say": "Compte les points depuis le trait, puis compte pareil de l'autre côté.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
   "key": "continue il manque encore un morceau|.",
   "text": "Continue, il manque encore un morceau.",
   "say": "Continue, il manque encore un morceau.",
@@ -177,6 +1777,16 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "continue si tu veux|.",
+  "text": "Continue si tu veux.",
+  "say": "Continue si tu veux.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -200,6 +1810,47 @@
   ]
  },
  {
+  "key": "dans l'eau le haut devient le bas|.",
+  "text": "Dans l'eau, le haut devient le bas.",
+  "say": "Dans l'eau, le haut devient le bas.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:aide",
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "dans l'eau seul le haut devient le bas|.",
+  "text": "Dans l'eau, seul le haut devient le bas.",
+  "say": "Dans l'eau, seul le haut devient le bas.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "dans un miroir elle se retourne|.",
+  "text": "Dans un miroir, elle se retourne.",
+  "say": "Dans un miroir, elle se retourne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "dans un miroir tout se retourne|.",
+  "text": "Dans un miroir, tout se retourne.",
+  "say": "Dans un miroir, tout se retourne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
   "key": "des écailles comme des petites lunes|.",
   "text": "Des écailles, comme des petites lunes.",
   "say": "Des écailles, comme des petites lunes.",
@@ -210,6 +1861,16 @@
   ]
  },
  {
+  "key": "dessine avec ton doigt il recopie ton trait tout autour|.",
+  "text": "Dessine avec ton doigt : il recopie ton trait tout autour.",
+  "say": "Dessine avec ton doigt : il recopie ton trait tout autour.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
   "key": "dessine d'abord quelque chose|.",
   "text": "Dessine d'abord quelque chose !",
   "say": "Dessine d'abord quelque chose !",
@@ -217,6 +1878,487 @@
   "words": 4,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "dessine dans l'eau sous la ligne|.",
+  "text": "Dessine dans l'eau, sous la ligne.",
+  "say": "Dessine dans l'eau, sous la ligne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "dessine de l'autre côté du trait|.",
+  "text": "Dessine de l'autre côté du trait.",
+  "say": "Dessine de l'autre côté du trait.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de l'aimant|.",
+  "text": "Dessine l'autre moitié de l'aimant.",
+  "say": "Dessine l'autre moitié de l'aimant.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de l'étoile|.",
+  "text": "Dessine l'autre moitié de l'étoile.",
+  "say": "Dessine l'autre moitié de l'étoile.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de l'ours|.",
+  "text": "Dessine l'autre moitié de l'ours.",
+  "say": "Dessine l'autre moitié de l'ours.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la cabane|.",
+  "text": "Dessine l'autre moitié de la cabane.",
+  "say": "Dessine l'autre moitié de la cabane.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la couronne|.",
+  "text": "Dessine l'autre moitié de la couronne.",
+  "say": "Dessine l'autre moitié de la couronne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la fleur|.",
+  "text": "Dessine l'autre moitié de la fleur.",
+  "say": "Dessine l'autre moitié de la fleur.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la goutte d'eau|.",
+  "text": "Dessine l'autre moitié de la goutte d'eau.",
+  "say": "Dessine l'autre moitié de la goutte d'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la grenouille|.",
+  "text": "Dessine l'autre moitié de la grenouille.",
+  "say": "Dessine l'autre moitié de la grenouille.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la tomate|.",
+  "text": "Dessine l'autre moitié de la tomate.",
+  "say": "Dessine l'autre moitié de la tomate.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié de la tulipe|.",
+  "text": "Dessine l'autre moitié de la tulipe.",
+  "say": "Dessine l'autre moitié de la tulipe.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du cadeau|.",
+  "text": "Dessine l'autre moitié du cadeau.",
+  "say": "Dessine l'autre moitié du cadeau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du chapeau|.",
+  "text": "Dessine l'autre moitié du chapeau.",
+  "say": "Dessine l'autre moitié du chapeau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du cochon|.",
+  "text": "Dessine l'autre moitié du cochon.",
+  "say": "Dessine l'autre moitié du cochon.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du cœur|.",
+  "text": "Dessine l'autre moitié du cœur.",
+  "say": "Dessine l'autre moitié du cœur.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du fantôme|.",
+  "text": "Dessine l'autre moitié du fantôme.",
+  "say": "Dessine l'autre moitié du fantôme.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du hibou|.",
+  "text": "Dessine l'autre moitié du hibou.",
+  "say": "Dessine l'autre moitié du hibou.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du koala|.",
+  "text": "Dessine l'autre moitié du koala.",
+  "say": "Dessine l'autre moitié du koala.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du manchot|.",
+  "text": "Dessine l'autre moitié du manchot.",
+  "say": "Dessine l'autre moitié du manchot.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du nounours|.",
+  "text": "Dessine l'autre moitié du nounours.",
+  "say": "Dessine l'autre moitié du nounours.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du panda|.",
+  "text": "Dessine l'autre moitié du panda.",
+  "say": "Dessine l'autre moitié du panda.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du papillon|.",
+  "text": "Dessine l'autre moitié du papillon.",
+  "say": "Dessine l'autre moitié du papillon.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du petit gâteau|.",
+  "text": "Dessine l'autre moitié du petit gâteau.",
+  "say": "Dessine l'autre moitié du petit gâteau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du poussin|.",
+  "text": "Dessine l'autre moitié du poussin.",
+  "say": "Dessine l'autre moitié du poussin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du renard|.",
+  "text": "Dessine l'autre moitié du renard.",
+  "say": "Dessine l'autre moitié du renard.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du robot|.",
+  "text": "Dessine l'autre moitié du robot.",
+  "say": "Dessine l'autre moitié du robot.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du sac à dos|.",
+  "text": "Dessine l'autre moitié du sac à dos.",
+  "say": "Dessine l'autre moitié du sac à dos.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du sapin|.",
+  "text": "Dessine l'autre moitié du sapin.",
+  "say": "Dessine l'autre moitié du sapin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du singe|.",
+  "text": "Dessine l'autre moitié du singe.",
+  "say": "Dessine l'autre moitié du singe.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du soleil|.",
+  "text": "Dessine l'autre moitié du soleil.",
+  "say": "Dessine l'autre moitié du soleil.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine l'autre moitié du tee-shirt|.",
+  "text": "Dessine l'autre moitié du tee-shirt.",
+  "say": "Dessine l'autre moitié du tee-shirt.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne",
+   "miroir:dessiner"
+  ]
+ },
+ {
+  "key": "dessine le reflet de l'école dans l'eau|.",
+  "text": "Dessine le reflet de l'école dans l'eau.",
+  "say": "Dessine le reflet de l'école dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet de la cabane dans l'eau|.",
+  "text": "Dessine le reflet de la cabane dans l'eau.",
+  "say": "Dessine le reflet de la cabane dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet de la maison dans l'eau|.",
+  "text": "Dessine le reflet de la maison dans l'eau.",
+  "say": "Dessine le reflet de la maison dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet de la montagne dans l'eau|.",
+  "text": "Dessine le reflet de la montagne dans l'eau.",
+  "say": "Dessine le reflet de la montagne dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet de la tortue dans l'eau|.",
+  "text": "Dessine le reflet de la tortue dans l'eau.",
+  "say": "Dessine le reflet de la tortue dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet de la tour dans l'eau|.",
+  "text": "Dessine le reflet de la tour dans l'eau.",
+  "say": "Dessine le reflet de la tour dans l'eau.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet du bateau dans l'eau|.",
+  "text": "Dessine le reflet du bateau dans l'eau.",
+  "say": "Dessine le reflet du bateau dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet du canard dans l'eau|.",
+  "text": "Dessine le reflet du canard dans l'eau.",
+  "say": "Dessine le reflet du canard dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet du chapiteau dans l'eau|.",
+  "text": "Dessine le reflet du chapiteau dans l'eau.",
+  "say": "Dessine le reflet du chapiteau dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet du cygne dans l'eau|.",
+  "text": "Dessine le reflet du cygne dans l'eau.",
+  "say": "Dessine le reflet du cygne dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine le reflet du voilier dans l'eau|.",
+  "text": "Dessine le reflet du voilier dans l'eau.",
+  "say": "Dessine le reflet du voilier dans l'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne",
+   "miroir:reflet-dessin"
+  ]
+ },
+ {
+  "key": "dessine seulement le bord sans remplir|.",
+  "text": "Dessine seulement le bord, sans remplir.",
+  "say": "Dessine seulement le bord, sans remplir.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
   ]
  },
  {
@@ -280,6 +2422,26 @@
   ]
  },
  {
+  "key": "en haut c'est déjà peint|.",
+  "text": "En haut, c'est déjà peint.",
+  "say": "En haut, c'est déjà peint.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "essaie de passer par les points verts|.",
+  "text": "Essaie de passer par les points verts.",
+  "say": "Essaie de passer par les points verts.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
   "key": "essaie|.",
   "text": "Essaie !",
   "say": "Essaie !",
@@ -287,6 +2449,16 @@
   "words": 1,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "est-ce que c'est pareil|?",
+  "text": "Est-ce que c'est pareil ?",
+  "say": "Est-ce que c'est pareil ?",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
   ]
  },
  {
@@ -420,6 +2592,36 @@
   ]
  },
  {
+  "key": "fais glisser ton doigt dans le rond une ligne un rond ce que tu veux|.",
+  "text": "Fais glisser ton doigt dans le rond : une ligne, un rond, ce que tu veux.",
+  "say": "Fais glisser ton doigt dans le rond : une ligne, un rond, ce que tu veux.",
+  "pack": "atelier",
+  "words": 15,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "fais le même chemin que la moitié peinte mais retourné|.",
+  "text": "Fais le même chemin que la moitié peinte, mais retourné.",
+  "say": "Fais le même chemin que la moitié peinte, mais retourné.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "finis la figure de l'autre côté du trait de point en point|.",
+  "text": "Finis la figure de l'autre côté du trait, de point en point.",
+  "say": "Finis la figure de l'autre côté du trait, de point en point.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
   "key": "il va disparaître et on va le dessiner ensemble étape par étape|.",
   "text": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
   "say": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
@@ -427,6 +2629,26 @@
   "words": 12,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "j'ai écrit les nombres|.",
+  "text": "J'ai écrit les nombres.",
+  "say": "J'ai écrit les nombres.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "je plie chaque image|.",
+  "text": "Je plie chaque image.",
+  "say": "Je plie chaque image.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
   ]
  },
  {
@@ -600,6 +2822,16 @@
   ]
  },
  {
+  "key": "l'étoile a deux moitiés pareilles|.",
+  "text": "L'étoile a deux moitiés pareilles.",
+  "say": "L'étoile a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
   "key": "la carrosserie de la voiture|.",
   "text": "La carrosserie de la voiture.",
   "say": "La carrosserie de la voiture.",
@@ -607,6 +2839,16 @@
   "words": 5,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "la coccinelle a deux moitiés pareilles|.",
+  "text": "La coccinelle a deux moitiés pareilles.",
+  "say": "La coccinelle a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
   ]
  },
  {
@@ -627,6 +2869,26 @@
   "words": 8,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "la couronne a deux moitiés pareilles|.",
+  "text": "La couronne a deux moitiés pareilles.",
+  "say": "La couronne a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "la grenouille a deux moitiés pareilles|.",
+  "text": "La grenouille a deux moitiés pareilles.",
+  "say": "La grenouille a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
   ]
  },
  {
@@ -660,6 +2922,16 @@
   ]
  },
  {
+  "key": "la tulipe a deux moitiés pareilles|.",
+  "text": "La tulipe a deux moitiés pareilles.",
+  "say": "La tulipe a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
   "key": "le bec un petit triangle|.",
   "text": "Le bec : un petit triangle.",
   "say": "Le bec : un petit triangle.",
@@ -667,6 +2939,26 @@
   "words": 5,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "le cadeau a deux moitiés pareilles|.",
+  "text": "Le cadeau a deux moitiés pareilles.",
+  "say": "Le cadeau a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le cœur a deux moitiés pareilles|.",
+  "text": "Le cœur a deux moitiés pareilles.",
+  "say": "Le cœur a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
   ]
  },
  {
@@ -710,6 +3002,16 @@
   ]
  },
  {
+  "key": "le crabe a deux moitiés pareilles|.",
+  "text": "Le crabe a deux moitiés pareilles.",
+  "say": "Le crabe a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
   "key": "le feuillage comme un gros nuage tout bosselé|.",
   "text": "Le feuillage, comme un gros nuage tout bosselé.",
   "say": "Le feuillage, comme un gros nuage tout bosselé.",
@@ -717,6 +3019,36 @@
   "words": 8,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "le hibou a deux moitiés pareilles|.",
+  "text": "Le hibou a deux moitiés pareilles.",
+  "say": "Le hibou a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le koala a deux moitiés pareilles|.",
+  "text": "Le koala a deux moitiés pareilles.",
+  "say": "Le koala a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le lapin a deux moitiés pareilles|.",
+  "text": "Le lapin a deux moitiés pareilles.",
+  "say": "Le lapin a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
   ]
  },
  {
@@ -730,6 +3062,16 @@
   ]
  },
  {
+  "key": "le miroir de kiki pour finir des images à moitié faites|.",
+  "text": "Le miroir de Kiki, pour finir des images à moitié faites.",
+  "say": "Le miroir de Kiki, pour finir des images à moitié faites.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "miroir:pitch"
+  ]
+ },
+ {
   "key": "le nez et la bouche en forme de vague|.",
   "text": "Le nez, et la bouche en forme de vague.",
   "say": "Le nez, et la bouche en forme de vague.",
@@ -740,6 +3082,56 @@
   ]
  },
  {
+  "key": "le panda a deux moitiés pareilles|.",
+  "text": "Le panda a deux moitiés pareilles.",
+  "say": "Le panda a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le papillon a deux moitiés pareilles|.",
+  "text": "Le papillon a deux moitiés pareilles.",
+  "say": "Le papillon a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le robot a deux moitiés pareilles|.",
+  "text": "Le robot a deux moitiés pareilles.",
+  "say": "Le robot a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le sapin a deux moitiés pareilles|.",
+  "text": "Le sapin a deux moitiés pareilles.",
+  "say": "Le sapin a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
+  "key": "le soleil a deux moitiés pareilles|.",
+  "text": "Le soleil a deux moitiés pareilles.",
+  "say": "Le soleil a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:pareilles"
+  ]
+ },
+ {
   "key": "le tronc deux grands traits|.",
   "text": "Le tronc : deux grands traits.",
   "say": "Le tronc : deux grands traits.",
@@ -747,6 +3139,26 @@
   "words": 5,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "les deux moitiés doivent aller ensemble|.",
+  "text": "Les deux moitiés doivent aller ensemble.",
+  "say": "Les deux moitiés doivent aller ensemble.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "les deux moitiés vont ensemble comme dans un miroir|.",
+  "text": "Les deux moitiés vont ensemble, comme dans un miroir !",
+  "say": "Les deux moitiés vont ensemble, comme dans un miroir !",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -780,6 +3192,96 @@
   ]
  },
  {
+  "key": "maintenant fais-le voler vers le haut|.",
+  "text": "Maintenant, fais-le voler vers le haut.",
+  "say": "Maintenant, fais-le voler vers le haut.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "pars du point vert|.",
+  "text": "Pars du point vert.",
+  "say": "Pars du point vert.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "pars du trait et compte les points|.",
+  "text": "Pars du trait, et compte les points.",
+  "say": "Pars du trait, et compte les points.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "passe par chaque point|.",
+  "text": "Passe par chaque point.",
+  "say": "Passe par chaque point.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "passe par tous les points verts|.",
+  "text": "Passe par tous les points verts.",
+  "say": "Passe par tous les points verts.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "plie la feuille sur le trait avec ton doigt|.",
+  "text": "Plie la feuille sur le trait, avec ton doigt.",
+  "say": "Plie la feuille sur le trait, avec ton doigt.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "pose ton doigt sur le canard et fais-le voler vers le haut|.",
+  "text": "Pose ton doigt sur le canard, et fais-le voler vers le haut.",
+  "say": "Pose ton doigt sur le canard, et fais-le voler vers le haut.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "pose ton doigt sur une aile et glisse jusqu'à l'autre aile|.",
+  "text": "Pose ton doigt sur une aile, et glisse jusqu'à l'autre aile.",
+  "say": "Pose ton doigt sur une aile, et glisse jusqu'à l'autre aile.",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "promène-le avec ton doigt et regarde son reflet|.",
+  "text": "Promène-le avec ton doigt, et regarde son reflet.",
+  "say": "Promène-le avec ton doigt, et regarde son reflet.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
   "key": "qu'est-ce que tu veux dessiner avec kiki|?",
   "text": "Qu'est-ce que tu veux dessiner avec Kiki ?",
   "say": "Qu'est-ce que tu veux dessiner avec Kiki ?",
@@ -790,6 +3292,116 @@
   ]
  },
  {
+  "key": "quand il avance son reflet avance avec lui|.",
+  "text": "Quand il avance, son reflet avance avec lui.",
+  "say": "Quand il avance, son reflet avance avec lui.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "quand il monte son reflet descend l'eau est un miroir couché|.",
+  "text": "Quand il monte, son reflet descend : l'eau est un miroir couché !",
+  "say": "Quand il monte, son reflet descend : l'eau est un miroir couché !",
+  "pack": "atelier",
+  "words": 11,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "quand ton dessin te plaît touche la coche verte|.",
+  "text": "Quand ton dessin te plaît, touche la coche verte.",
+  "say": "Quand ton dessin te plaît, touche la coche verte.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:scene"
+  ]
+ },
+ {
+  "key": "que vas-tu trouver|?",
+  "text": "Que vas-tu trouver ?",
+  "say": "Que vas-tu trouver ?",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "regarde bien kiki puis fais pareil|.",
+  "text": "Regarde bien Kiki, puis fais pareil.",
+  "say": "Regarde bien Kiki, puis fais pareil.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "regarde bien l'image en haut et essaie encore|.",
+  "text": "Regarde bien l'image en haut, et essaie encore.",
+  "say": "Regarde bien l'image en haut, et essaie encore.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien l'image en haut et recommence|.",
+  "text": "Regarde bien l'image en haut, et recommence.",
+  "say": "Regarde bien l'image en haut, et recommence.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien l'image en haut|.",
+  "text": "Regarde bien l'image en haut.",
+  "say": "Regarde bien l'image en haut.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "regarde bien la moitié peinte et essaie encore|.",
+  "text": "Regarde bien la moitié peinte, et essaie encore.",
+  "say": "Regarde bien la moitié peinte, et essaie encore.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien la moitié peinte et recommence|.",
+  "text": "Regarde bien la moitié peinte, et recommence.",
+  "say": "Regarde bien la moitié peinte, et recommence.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "regarde bien la moitié peinte|.",
+  "text": "Regarde bien la moitié peinte.",
+  "say": "Regarde bien la moitié peinte.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
   "key": "regarde bien où kiki a dessiné et essaie encore|.",
   "text": "Regarde bien où Kiki a dessiné, et essaie encore.",
   "say": "Regarde bien où Kiki a dessiné, et essaie encore.",
@@ -797,6 +3409,16 @@
   "words": 9,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "regarde ceux qui restent|.",
+  "text": "Regarde ceux qui restent.",
+  "say": "Regarde ceux qui restent.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
   ]
  },
  {
@@ -817,6 +3439,16 @@
   "words": 8,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "regarde de chaque côté du trait|.",
+  "text": "Regarde de chaque côté du trait.",
+  "say": "Regarde de chaque côté du trait.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:aide"
   ]
  },
  {
@@ -1030,6 +3662,16 @@
   ]
  },
  {
+  "key": "regarde kiki faire le début puis continue|.",
+  "text": "Regarde Kiki faire le début, puis continue.",
+  "say": "Regarde Kiki faire le début, puis continue.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
   "key": "regarde l'autre fenêtre|.",
   "text": "Regarde : l'autre fenêtre.",
   "say": "Regarde : l'autre fenêtre.",
@@ -1140,6 +3782,16 @@
   ]
  },
  {
+  "key": "regarde le bord qui touche le trait les deux moitiés doivent aller ensemble|.",
+  "text": "Regarde le bord qui touche le trait : les deux moitiés doivent aller ensemble.",
+  "say": "Regarde le bord qui touche le trait : les deux moitiés doivent aller ensemble.",
+  "pack": "atelier",
+  "words": 13,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
   "key": "regarde le corps comme une grosse poire|.",
   "text": "Regarde : le corps, comme une grosse poire.",
   "say": "Regarde : le corps, comme une grosse poire.",
@@ -1220,6 +3872,16 @@
   ]
  },
  {
+  "key": "regarde les deux moitiés vont ensemble|.",
+  "text": "Regarde : les deux moitiés vont ensemble.",
+  "say": "Regarde : les deux moitiés vont ensemble.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
   "key": "regarde les moustaches d'un côté|.",
   "text": "Regarde : les moustaches d'un côté.",
   "say": "Regarde : les moustaches d'un côté.",
@@ -1247,6 +3909,36 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "regarde où va le premier trait et compte les points|.",
+  "text": "Regarde où va le premier trait, et compte les points.",
+  "say": "Regarde où va le premier trait, et compte les points.",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "regarde quand on la plie les deux moitiés ne vont pas ensemble|.",
+  "text": "Regarde : quand on la plie, les deux moitiés ne vont pas ensemble.",
+  "say": "Regarde : quand on la plie, les deux moitiés ne vont pas ensemble.",
+  "pack": "atelier",
+  "words": 12,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "regarde quand tu plies et déplies il bat des ailes|.",
+  "text": "Regarde : quand tu plies et déplies, il bat des ailes !",
+  "say": "Regarde : quand tu plies et déplies, il bat des ailes !",
+  "pack": "atelier",
+  "words": 10,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -1640,6 +4332,46 @@
   ]
  },
  {
+  "key": "reviens sur le trait jusqu'au point qui brille|.",
+  "text": "Reviens sur le trait, jusqu'au point qui brille.",
+  "say": "Reviens sur le trait, jusqu'au point qui brille.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "suis le crayon de kiki avec ton doigt|.",
+  "text": "Suis le crayon de Kiki avec ton doigt.",
+  "say": "Suis le crayon de Kiki avec ton doigt.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "suis les petits points|.",
+  "text": "Suis les petits points.",
+  "say": "Suis les petits points.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "suis-le avec ton doigt|.",
+  "text": "Suis-le avec ton doigt.",
+  "say": "Suis-le avec ton doigt.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
   "key": "super|.",
   "text": "Super !",
   "say": "Super !",
@@ -1800,6 +4532,16 @@
   ]
  },
  {
+  "key": "ton trait s'est posé juste au bon endroit|.",
+  "text": "Ton trait s'est posé juste au bon endroit.",
+  "say": "Ton trait s'est posé juste au bon endroit.",
+  "pack": "atelier",
+  "words": 8,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
   "key": "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.",
   "text": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
   "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -1827,6 +4569,27 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "trouve l'autre moitié|.",
+  "text": "Trouve l'autre moitié.",
+  "say": "Trouve l'autre moitié.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne",
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "key": "trouve son reflet dans l'eau|.",
+  "text": "Trouve son reflet dans l'eau.",
+  "say": "Trouve son reflet dans l'eau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
   ]
  },
  {
@@ -1950,6 +4713,46 @@
   ]
  },
  {
+  "key": "tu as fait la même moitié sans la retourner|.",
+  "text": "Tu as fait la même moitié, sans la retourner.",
+  "say": "Tu as fait la même moitié, sans la retourner.",
+  "pack": "atelier",
+  "words": 9,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "tu l'as dessiné à l'endroit|.",
+  "text": "Tu l'as dessiné à l'endroit.",
+  "say": "Tu l'as dessiné à l'endroit.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "tu l'as dessinée dans le même sens|.",
+  "text": "Tu l'as dessinée dans le même sens.",
+  "say": "Tu l'as dessinée dans le même sens.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
+  "key": "tu l'as tourné de l'autre côté|.",
+  "text": "Tu l'as tourné de l'autre côté.",
+  "say": "Tu l'as tourné de l'autre côté.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:erreur"
+  ]
+ },
+ {
   "key": "tu peux en commencer un autre|.",
   "text": "Tu peux en commencer un autre.",
   "say": "Tu peux en commencer un autre.",
@@ -1987,6 +4790,16 @@
   "words": 6,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "un miroir magique|.",
+  "text": "Un miroir magique !",
+  "say": "Un miroir magique !",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -2350,6 +5163,716 @@
   ]
  },
  {
+  "key": "une seule image a deux moitiés pareilles|.",
+  "text": "Une seule image a deux moitiés pareilles.",
+  "say": "Une seule image a deux moitiés pareilles.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "va jusqu'au point qui brille|.",
+  "text": "Va jusqu'au point qui brille.",
+  "say": "Va jusqu'au point qui brille.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "voici des points pour t'aider|.",
+  "text": "Voici des points pour t'aider.",
+  "say": "Voici des points pour t'aider.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "voici l'arbre|.",
+  "text": "Voici l'arbre.",
+  "say": "Voici l'arbre.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici l'école|.",
+  "text": "Voici l'école.",
+  "say": "Voici l'école.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici l'éléphant|.",
+  "text": "Voici l'éléphant.",
+  "say": "Voici l'éléphant.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici l'île|.",
+  "text": "Voici l'île.",
+  "say": "Voici l'île.",
+  "pack": "atelier",
+  "words": 2,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la cabane|.",
+  "text": "Voici la cabane.",
+  "say": "Voici la cabane.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la maison|.",
+  "text": "Voici la maison.",
+  "say": "Voici la maison.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de l'aimant|.",
+  "text": "Voici la moitié de l'aimant.",
+  "say": "Voici la moitié de l'aimant.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de l'ancre|.",
+  "text": "Voici la moitié de l'ancre.",
+  "say": "Voici la moitié de l'ancre.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de l'étoile|.",
+  "text": "Voici la moitié de l'étoile.",
+  "say": "Voici la moitié de l'étoile.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de l'ours|.",
+  "text": "Voici la moitié de l'ours.",
+  "say": "Voici la moitié de l'ours.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la bouée|.",
+  "text": "Voici la moitié de la bouée.",
+  "say": "Voici la moitié de la bouée.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la cabane|.",
+  "text": "Voici la moitié de la cabane.",
+  "say": "Voici la moitié de la cabane.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la chaise|.",
+  "text": "Voici la moitié de la chaise.",
+  "say": "Voici la moitié de la chaise.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la coccinelle|.",
+  "text": "Voici la moitié de la coccinelle.",
+  "say": "Voici la moitié de la coccinelle.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la couronne|.",
+  "text": "Voici la moitié de la couronne.",
+  "say": "Voici la moitié de la couronne.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la feuille|.",
+  "text": "Voici la moitié de la feuille.",
+  "say": "Voici la moitié de la feuille.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la fleur|.",
+  "text": "Voici la moitié de la fleur.",
+  "say": "Voici la moitié de la fleur.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la goutte d'eau|.",
+  "text": "Voici la moitié de la goutte d'eau.",
+  "say": "Voici la moitié de la goutte d'eau.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la grenouille|.",
+  "text": "Voici la moitié de la grenouille.",
+  "say": "Voici la moitié de la grenouille.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la tomate|.",
+  "text": "Voici la moitié de la tomate.",
+  "say": "Voici la moitié de la tomate.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié de la tulipe|.",
+  "text": "Voici la moitié de la tulipe.",
+  "say": "Voici la moitié de la tulipe.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié des lunettes|.",
+  "text": "Voici la moitié des lunettes.",
+  "say": "Voici la moitié des lunettes.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du cadeau|.",
+  "text": "Voici la moitié du cadeau.",
+  "say": "Voici la moitié du cadeau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du chapeau|.",
+  "text": "Voici la moitié du chapeau.",
+  "say": "Voici la moitié du chapeau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du chat|.",
+  "text": "Voici la moitié du chat.",
+  "say": "Voici la moitié du chat.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du château|.",
+  "text": "Voici la moitié du château.",
+  "say": "Voici la moitié du château.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du cochon|.",
+  "text": "Voici la moitié du cochon.",
+  "say": "Voici la moitié du cochon.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "key": "voici la moitié du cœur|.",
+  "text": "Voici la moitié du cœur.",
+  "say": "Voici la moitié du cœur.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du crabe|.",
+  "text": "Voici la moitié du crabe.",
+  "say": "Voici la moitié du crabe.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du fantôme|.",
+  "text": "Voici la moitié du fantôme.",
+  "say": "Voici la moitié du fantôme.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du flocon de neige|.",
+  "text": "Voici la moitié du flocon de neige.",
+  "say": "Voici la moitié du flocon de neige.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du hibou|.",
+  "text": "Voici la moitié du hibou.",
+  "say": "Voici la moitié du hibou.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du koala|.",
+  "text": "Voici la moitié du koala.",
+  "say": "Voici la moitié du koala.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du lapin|.",
+  "text": "Voici la moitié du lapin.",
+  "say": "Voici la moitié du lapin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du lion|.",
+  "text": "Voici la moitié du lion.",
+  "say": "Voici la moitié du lion.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du loup|.",
+  "text": "Voici la moitié du loup.",
+  "say": "Voici la moitié du loup.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du manchot|.",
+  "text": "Voici la moitié du manchot.",
+  "say": "Voici la moitié du manchot.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du nounours|.",
+  "text": "Voici la moitié du nounours.",
+  "say": "Voici la moitié du nounours.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du panda|.",
+  "text": "Voici la moitié du panda.",
+  "say": "Voici la moitié du panda.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du papillon|.",
+  "text": "Voici la moitié du papillon.",
+  "say": "Voici la moitié du papillon.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du petit gâteau|.",
+  "text": "Voici la moitié du petit gâteau.",
+  "say": "Voici la moitié du petit gâteau.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du poussin|.",
+  "text": "Voici la moitié du poussin.",
+  "say": "Voici la moitié du poussin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:trouver-1"
+  ]
+ },
+ {
+  "key": "voici la moitié du renard|.",
+  "text": "Voici la moitié du renard.",
+  "say": "Voici la moitié du renard.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du réveil|.",
+  "text": "Voici la moitié du réveil.",
+  "say": "Voici la moitié du réveil.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du robot|.",
+  "text": "Voici la moitié du robot.",
+  "say": "Voici la moitié du robot.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du sac à dos|.",
+  "text": "Voici la moitié du sac à dos.",
+  "say": "Voici la moitié du sac à dos.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du sapin|.",
+  "text": "Voici la moitié du sapin.",
+  "say": "Voici la moitié du sapin.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du singe|.",
+  "text": "Voici la moitié du singe.",
+  "say": "Voici la moitié du singe.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du soleil|.",
+  "text": "Voici la moitié du soleil.",
+  "say": "Voici la moitié du soleil.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du tee-shirt|.",
+  "text": "Voici la moitié du tee-shirt.",
+  "say": "Voici la moitié du tee-shirt.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du tigre|.",
+  "text": "Voici la moitié du tigre.",
+  "say": "Voici la moitié du tigre.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la moitié du tournesol|.",
+  "text": "Voici la moitié du tournesol.",
+  "say": "Voici la moitié du tournesol.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la montagne|.",
+  "text": "Voici la montagne.",
+  "say": "Voici la montagne.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la tortue|.",
+  "text": "Voici la tortue.",
+  "say": "Voici la tortue.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici la tour|.",
+  "text": "Voici la tour.",
+  "say": "Voici la tour.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le bateau|.",
+  "text": "Voici le bateau.",
+  "say": "Voici le bateau.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le bonhomme de neige|.",
+  "text": "Voici le bonhomme de neige.",
+  "say": "Voici le bonhomme de neige.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le canard|.",
+  "text": "Voici le canard.",
+  "say": "Voici le canard.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le champignon|.",
+  "text": "Voici le champignon.",
+  "say": "Voici le champignon.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le chapiteau|.",
+  "text": "Voici le chapiteau.",
+  "say": "Voici le chapiteau.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le château|.",
+  "text": "Voici le château.",
+  "say": "Voici le château.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le chemin en petits points|.",
+  "text": "Voici le chemin, en petits points.",
+  "say": "Voici le chemin, en petits points.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:aide"
+  ]
+ },
+ {
+  "key": "voici le cygne|.",
+  "text": "Voici le cygne.",
+  "say": "Voici le cygne.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le flamant rose|.",
+  "text": "Voici le flamant rose.",
+  "say": "Voici le flamant rose.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le manchot|.",
+  "text": "Voici le manchot.",
+  "say": "Voici le manchot.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le miroir libre|.",
+  "text": "Voici le miroir libre !",
+  "say": "Voici le miroir libre !",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "dessin"
+  ]
+ },
+ {
+  "key": "voici le sapin|.",
+  "text": "Voici le sapin.",
+  "say": "Voici le sapin.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
+  "key": "voici le voilier|.",
+  "text": "Voici le voilier.",
+  "say": "Voici le voilier.",
+  "pack": "atelier",
+  "words": 3,
+  "fams": [
+   "miroir:consigne"
+  ]
+ },
+ {
   "key": "voici un arbre|.",
   "text": "Voici un arbre !",
   "say": "Voici un arbre !",
@@ -2367,6 +5890,16 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "voici un canard sur l'eau|.",
+  "text": "Voici un canard sur l'eau.",
+  "say": "Voici un canard sur l'eau.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -2407,6 +5940,16 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "voici un papillon sur une feuille|.",
+  "text": "Voici un papillon sur une feuille.",
+  "say": "Voici un papillon sur une feuille.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:scene"
   ]
  },
  {
@@ -2467,6 +6010,466 @@
   "words": 3,
   "fams": [
    "dessin"
+  ]
+ },
+ {
+  "key": "voilà l'aimant en entier|.",
+  "text": "Voilà l'aimant en entier.",
+  "say": "Voilà l'aimant en entier.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà l'ancre en entier|.",
+  "text": "Voilà l'ancre en entier.",
+  "say": "Voilà l'ancre en entier.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà l'étoile en entier|.",
+  "text": "Voilà l'étoile en entier.",
+  "say": "Voilà l'étoile en entier.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà l'ours en entier|.",
+  "text": "Voilà l'ours en entier.",
+  "say": "Voilà l'ours en entier.",
+  "pack": "atelier",
+  "words": 4,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la bouée en entier|.",
+  "text": "Voilà la bouée en entier.",
+  "say": "Voilà la bouée en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la cabane en entier|.",
+  "text": "Voilà la cabane en entier.",
+  "say": "Voilà la cabane en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la chaise en entier|.",
+  "text": "Voilà la chaise en entier.",
+  "say": "Voilà la chaise en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la coccinelle en entier|.",
+  "text": "Voilà la coccinelle en entier.",
+  "say": "Voilà la coccinelle en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la couronne en entier|.",
+  "text": "Voilà la couronne en entier.",
+  "say": "Voilà la couronne en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la feuille en entier|.",
+  "text": "Voilà la feuille en entier.",
+  "say": "Voilà la feuille en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la fleur en entier|.",
+  "text": "Voilà la fleur en entier.",
+  "say": "Voilà la fleur en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la goutte d'eau en entier|.",
+  "text": "Voilà la goutte d'eau en entier.",
+  "say": "Voilà la goutte d'eau en entier.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la grenouille en entier|.",
+  "text": "Voilà la grenouille en entier.",
+  "say": "Voilà la grenouille en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la tomate en entier|.",
+  "text": "Voilà la tomate en entier.",
+  "say": "Voilà la tomate en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà la tulipe en entier|.",
+  "text": "Voilà la tulipe en entier.",
+  "say": "Voilà la tulipe en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le cadeau en entier|.",
+  "text": "Voilà le cadeau en entier.",
+  "say": "Voilà le cadeau en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le chapeau en entier|.",
+  "text": "Voilà le chapeau en entier.",
+  "say": "Voilà le chapeau en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le chat en entier|.",
+  "text": "Voilà le chat en entier.",
+  "say": "Voilà le chat en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le château en entier|.",
+  "text": "Voilà le château en entier.",
+  "say": "Voilà le château en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le cochon en entier|.",
+  "text": "Voilà le cochon en entier.",
+  "say": "Voilà le cochon en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "key": "voilà le cœur en entier|.",
+  "text": "Voilà le cœur en entier.",
+  "say": "Voilà le cœur en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le crabe en entier|.",
+  "text": "Voilà le crabe en entier.",
+  "say": "Voilà le crabe en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le fantôme en entier|.",
+  "text": "Voilà le fantôme en entier.",
+  "say": "Voilà le fantôme en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le flocon de neige en entier|.",
+  "text": "Voilà le flocon de neige en entier.",
+  "say": "Voilà le flocon de neige en entier.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le hibou en entier|.",
+  "text": "Voilà le hibou en entier.",
+  "say": "Voilà le hibou en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le koala en entier|.",
+  "text": "Voilà le koala en entier.",
+  "say": "Voilà le koala en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le lapin en entier|.",
+  "text": "Voilà le lapin en entier.",
+  "say": "Voilà le lapin en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le lion en entier|.",
+  "text": "Voilà le lion en entier.",
+  "say": "Voilà le lion en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le loup en entier|.",
+  "text": "Voilà le loup en entier.",
+  "say": "Voilà le loup en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le manchot en entier|.",
+  "text": "Voilà le manchot en entier.",
+  "say": "Voilà le manchot en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le nounours en entier|.",
+  "text": "Voilà le nounours en entier.",
+  "say": "Voilà le nounours en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le panda en entier|.",
+  "text": "Voilà le panda en entier.",
+  "say": "Voilà le panda en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le papillon en entier|.",
+  "text": "Voilà le papillon en entier.",
+  "say": "Voilà le papillon en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le petit gâteau en entier|.",
+  "text": "Voilà le petit gâteau en entier.",
+  "say": "Voilà le petit gâteau en entier.",
+  "pack": "atelier",
+  "words": 6,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le poussin en entier|.",
+  "text": "Voilà le poussin en entier.",
+  "say": "Voilà le poussin en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:trouver-oui"
+  ]
+ },
+ {
+  "key": "voilà le renard en entier|.",
+  "text": "Voilà le renard en entier.",
+  "say": "Voilà le renard en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le réveil en entier|.",
+  "text": "Voilà le réveil en entier.",
+  "say": "Voilà le réveil en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le robot en entier|.",
+  "text": "Voilà le robot en entier.",
+  "say": "Voilà le robot en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le sac à dos en entier|.",
+  "text": "Voilà le sac à dos en entier.",
+  "say": "Voilà le sac à dos en entier.",
+  "pack": "atelier",
+  "words": 7,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le sapin en entier|.",
+  "text": "Voilà le sapin en entier.",
+  "say": "Voilà le sapin en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le singe en entier|.",
+  "text": "Voilà le singe en entier.",
+  "say": "Voilà le singe en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le soleil en entier|.",
+  "text": "Voilà le soleil en entier.",
+  "say": "Voilà le soleil en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tee-shirt en entier|.",
+  "text": "Voilà le tee-shirt en entier.",
+  "say": "Voilà le tee-shirt en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tigre en entier|.",
+  "text": "Voilà le tigre en entier.",
+  "say": "Voilà le tigre en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà le tournesol en entier|.",
+  "text": "Voilà le tournesol en entier.",
+  "say": "Voilà le tournesol en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
+  ]
+ },
+ {
+  "key": "voilà les lunettes en entier|.",
+  "text": "Voilà les lunettes en entier.",
+  "say": "Voilà les lunettes en entier.",
+  "pack": "atelier",
+  "words": 5,
+  "fams": [
+   "miroir:reussite"
   ]
  },
  {
@@ -5268,16 +9271,6 @@
   "say": "C'est une étoile filante.",
   "pack": "ciel",
   "words": 4,
-  "fams": [
-   "espace:reussite"
-  ]
- },
- {
-  "key": "c'est une étoile|.",
-  "text": "C'est une étoile.",
-  "say": "C'est une étoile.",
-  "pack": "ciel",
-  "words": 3,
   "fams": [
    "espace:reussite"
   ]
@@ -34531,6 +38524,17 @@
   ]
  },
  {
+  "key": "c'est une étoile|.",
+  "text": "C'est une étoile !",
+  "say": "C'est une étoile !",
+  "pack": "commun",
+  "words": 3,
+  "fams": [
+   "espace:reussite",
+   "miroir:points"
+  ]
+ },
+ {
   "key": "c'est|,",
   "text": "c'est :",
   "say": "c'est :",
@@ -34821,6 +38825,7 @@
    "atelierdrapeaux:indice",
    "chiffres:indice",
    "drapeau:indice",
+   "miroir:aide",
    "volcan:indice"
   ]
  },
@@ -36257,6 +40262,10 @@
    "espace:erreur",
    "formes:erreur",
    "horloge:erreur",
+   "miroir:erreur",
+   "miroir:reflet-non",
+   "miroir:trouver-non-1",
+   "miroir:trouver-non-2",
    "volcan:erreur"
   ]
  },
@@ -40287,6 +44296,18 @@
   ]
  },
  {
+  "key": "laquelle|?",
+  "text": "Laquelle ?",
+  "say": "Laquelle ?",
+  "pack": "commun",
+  "words": 1,
+  "fams": [
+   "goutte:consigne",
+   "miroir:consigne",
+   "volcan:consigne"
+  ]
+ },
+ {
   "key": "le bac jaune|.",
   "text": "Le bac jaune.",
   "say": "Le bac jaune.",
@@ -43832,6 +47853,11 @@
    "hote",
    "lis:reussite",
    "marche:reussite",
+   "miroir:pareilles",
+   "miroir:points",
+   "miroir:reflet-oui",
+   "miroir:reussite",
+   "miroir:trouver-oui",
    "mots",
    "nenuphars:reussite",
    "partage:reussite",
@@ -46182,6 +50208,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison au bord d'une flaque cherche ton reflet où est ta tête|?",
+  "text": "Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "say": "Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  "pack": "commun",
+  "words": 16,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison au goûter partage les biscuits de la famille chacun la même part|.",
   "text": "Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
   "say": "Ton défi pour la maison : Au goûter, partage les biscuits de la famille : chacun la même part.",
@@ -46347,6 +50383,16 @@
   "say": "Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
   "pack": "commun",
   "words": 17,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison cherche dans la maison trois choses qui ont deux moitiés pareilles|.",
+  "text": "Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "say": "Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
+  "pack": "commun",
+  "words": 16,
   "fams": [
    "fin"
   ]
@@ -46602,6 +50648,16 @@
   ]
  },
  {
+  "key": "ton défi pour la maison devant le miroir lève un bras puis tire la langue que fait ton reflet|?",
+  "text": "Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "say": "Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+  "pack": "commun",
+  "words": 19,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
   "key": "ton défi pour la maison devant le miroir touche ton nez ta bouche tes oreilles et dis leur nom|.",
   "text": "Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
   "say": "Ton défi pour la maison : Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom.",
@@ -46797,6 +50853,16 @@
   "say": "Ton défi pour la maison : Mets dix cuillères sur la table, puis enlèves-en trois.",
   "pack": "commun",
   "words": 14,
+  "fams": [
+   "fin"
+  ]
+ },
+ {
+  "key": "ton défi pour la maison mets de la peinture sur une moitié de feuille plie-la puis ouvre-la|.",
+  "text": "Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "say": "Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+  "pack": "commun",
+  "words": 17,
   "fams": [
    "fin"
   ]
@@ -47110,6 +51176,17 @@
   "fams": [
    "chiffres:trace",
    "ecrire:trace"
+  ]
+ },
+ {
+  "key": "ton trait va un peu trop loin|.",
+  "text": "Ton trait va un peu trop loin.",
+  "say": "Ton trait va un peu trop loin.",
+  "pack": "commun",
+  "words": 7,
+  "fams": [
+   "chiffres:trace",
+   "miroir:erreur"
   ]
  },
  {
@@ -56415,17 +60492,6 @@
   "words": 4,
   "fams": [
    "goutte:consigne"
-  ]
- },
- {
-  "key": "laquelle|?",
-  "text": "Laquelle ?",
-  "say": "Laquelle ?",
-  "pack": "decouvertes",
-  "words": 1,
-  "fams": [
-   "goutte:consigne",
-   "volcan:consigne"
   ]
  },
  {
@@ -100583,16 +104649,6 @@
   "words": 8,
   "fams": [
    "chiffres:indice"
-  ]
- },
- {
-  "key": "ton trait va un peu trop loin|.",
-  "text": "Ton trait va un peu trop loin.",
-  "say": "Ton trait va un peu trop loin.",
-  "pack": "nombres",
-  "words": 7,
-  "fams": [
-   "chiffres:trace"
   ]
  },
  {

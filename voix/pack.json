@@ -11,9 +11,849 @@
 "per": 0.0,
 "spelling": null
 },
+"bravo tu as fini l'aimant|.": {
+"h": "024fc774a0d7aae4",
+"say": "Bravo, tu as fini l'aimant !",
+"per": 0.062,
+"spelling": null
+},
+"bravo tu as fini l'étoile|.": {
+"h": "39a0f72160b3d3a0",
+"say": "Bravo, tu as fini l'étoile !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini l'ours|.": {
+"h": "c9dae8425067fb70",
+"say": "Bravo, tu as fini l'ourse !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la cabane|.": {
+"h": "b645b4d4ec18c076",
+"say": "Bravo, tu as fini la cabane !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la couronne|.": {
+"h": "6e2a4e106648e374",
+"say": "Bravo, tu as fini la couronne !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la fleur|.": {
+"h": "f0954417109e5bd7",
+"say": "Bravo, tu as fini la fleur !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la goutte d'eau|.": {
+"h": "aaefae2ab4519832",
+"say": "Bravo, tu as fini la goutte d'eau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la grenouille|.": {
+"h": "f2526b66567c2887",
+"say": "Bravo, tu as fini la grenouille !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la tomate|.": {
+"h": "329354a57434f91f",
+"say": "Bravo, tu as fini la tomate !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini la tulipe|.": {
+"h": "a02790f7323cbef8",
+"say": "Bravo, tu as fini la tulipe !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le cadeau|.": {
+"h": "78f37b09cbae6243",
+"say": "Bravo, tu as fini le cadeau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le chapeau|.": {
+"h": "8e4cb9bb9e349f4c",
+"say": "Bravo, tu as fini le chapeau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le cochon|.": {
+"h": "ffb3c3278ddbc8a0",
+"say": "Bravo, tu as fini le cochon !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le cœur|.": {
+"h": "4ddbe7a49c3c400e",
+"say": "Bravo, tu as fini le cœur !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le fantôme|.": {
+"h": "54d727f5861080ba",
+"say": "Bravo, tu as fini le fantôme !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le hibou|.": {
+"h": "0aa800e8ac468126",
+"say": "Bravo, tu as fini leu hibou !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le koala|.": {
+"h": "a6ef42ea9a616fc2",
+"say": "Bravo, tu as fini le koala !",
+"per": 0.053,
+"spelling": null
+},
+"bravo tu as fini le manchot|.": {
+"h": "d5c654ac8172b9fc",
+"say": "Bravo, tu as fini le manchô !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le nounours|.": {
+"h": "c746d16d7422133a",
+"say": "Bravo, tu as fini le nounourse !",
+"per": 0.05,
+"spelling": null
+},
+"bravo tu as fini le panda|.": {
+"h": "f4654f2fcb77ec62",
+"say": "Bravo, tu as fini le panda !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le papillon|.": {
+"h": "eb5422b438a95b95",
+"say": "Bravo, tu as fini le papillon !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le petit gâteau|.": {
+"h": "ed8e6e6a9d2f22a7",
+"say": "Bravo, tu as fini le petit gâteau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le poussin|.": {
+"h": "9b796e1081087d31",
+"say": "Bravo, tu as fini le poussin !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le renard|.": {
+"h": "6ad35fb32c57fa48",
+"say": "Bravo, tu as fini le renard !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le robot|.": {
+"h": "0098a1b72e448968",
+"say": "Bravo, tu as fini le robot !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le sac à dos|.": {
+"h": "9b47b647d48a8c17",
+"say": "Bravo, tu as fini le sac à dos !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le sapin|.": {
+"h": "b5b22a84affb0a36",
+"say": "Bravo, tu as fini le sapin !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le singe|.": {
+"h": "c24af78c9594630b",
+"say": "Bravo, tu as fini le singe !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le soleil|.": {
+"h": "cb113d0d4598bb54",
+"say": "Bravo, tu as fini le soleil !",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as fini le tee-shirt|.": {
+"h": "1c414dd0cff229dc",
+"say": "Bravo, tu as fini le ticheurte !",
+"per": 0.1,
+"spelling": null
+},
+"bravo voilà le reflet de l'école|.": {
+"h": "31263e0f8cc53a90",
+"say": "Bravo, voilà le reflet de l'école !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet de la cabane|.": {
+"h": "763ca45bfff4a89a",
+"say": "Bravo, voilà le reflet de la cabane !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet de la maison|.": {
+"h": "449384a85cec2cfc",
+"say": "Bravo, voilà le reflet de la maison !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet de la montagne|.": {
+"h": "c419b800519c916e",
+"say": "Bravo, voilà le reflet de la montagne !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet de la tortue|.": {
+"h": "e2334ddd9c17c441",
+"say": "Bravo, voilà le reflet de la tortue !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet de la tour|.": {
+"h": "04109b5404949475",
+"say": "Bravo, voilà le reflet de la tour !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet du bateau|.": {
+"h": "2b063197c2a64a11",
+"say": "Bravo, voilà le reflet du bateau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet du canard|.": {
+"h": "12f601e8fb7510aa",
+"say": "Bravo, voilà le reflet du canard !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet du chapiteau|.": {
+"h": "b814675a7328dfb2",
+"say": "Bravo, voilà le reflet du chapiteau !",
+"per": 0.0,
+"spelling": null
+},
+"bravo voilà le reflet du cygne|.": {
+"h": "e3927effdc0215b9",
+"say": "Bravo, voilà le reflet du signe !",
+"per": 0.045,
+"spelling": null
+},
+"bravo voilà le reflet du voilier|.": {
+"h": "91418e48c491ba8a",
+"say": "Bravo, voilà le reflet du voilier !",
+"per": 0.0,
+"spelling": null
+},
 "c'est comme un miroir|.": {
 "h": "57092c3e2271e01b",
 "say": "C'est comme un miroir !",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de l'arbre|.": {
+"h": "e8517d63f6f8bac1",
+"say": "C'est le reflet de l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de l'école|.": {
+"h": "285cea9de9f920eb",
+"say": "C'est le reflet de l'école.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de l'éléphant|.": {
+"h": "6ff0500ed7adabd5",
+"say": "C'est le reflet de l'éléphant.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de l'île|.": {
+"h": "7175f5b0da3e6ee9",
+"say": "C'est le reflet de l'ile.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de la cabane|.": {
+"h": "8d48c032e890e2d6",
+"say": "C'est le reflet de la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de la maison|.": {
+"h": "b0a96f20833a72eb",
+"say": "C'est le reflet de la maison.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de la montagne|.": {
+"h": "eb35e31f962945a3",
+"say": "C'est le reflet de la montagne.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de la tortue|.": {
+"h": "2716909976473481",
+"say": "C'est le reflet de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet de la tour|.": {
+"h": "c95332ef692eddde",
+"say": "C'est le reflet de la tour.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du bateau|.": {
+"h": "c699fa4f2672c048",
+"say": "C'est le reflet du bateau.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du bonhomme de neige|.": {
+"h": "3cf0e251e723c5eb",
+"say": "C'est le reflet du bonhomme de neige.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du canard|.": {
+"h": "d9b635295b37a983",
+"say": "C'est le reflet du canard.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du champignon|.": {
+"h": "1331a866a2e8d889",
+"say": "C'est le reflet du champignon.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du chapiteau|.": {
+"h": "9d802e3bb5e2765f",
+"say": "C'est le reflet du chapiteau.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du château|.": {
+"h": "83515a5c19e9c987",
+"say": "C'est le reflet du château.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du cygne|.": {
+"h": "afbedff27468f358",
+"say": "C'est le reflet du signe.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du flamant rose|.": {
+"h": "a25eab31a1b59401",
+"say": "C'est le reflet du flamant rose.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du manchot|.": {
+"h": "7a94ceec6181ecdd",
+"say": "C'est le reflet du manchô.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du sapin|.": {
+"h": "42bcfedc625d6380",
+"say": "C'est le reflet du sapin.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le reflet du voilier|.": {
+"h": "93fcf14884ce85ec",
+"say": "C'est le reflet du voilier.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un avion|.": {
+"h": "e5d0fb69d0d0b31a",
+"say": "C'est un avion !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un cerf-volant|.": {
+"h": "4ca5929a4824f7c2",
+"say": "C'est un cerf-volant !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un champignon|.": {
+"h": "a46ab620f24d1e6a",
+"say": "C'est un champignon !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un cœur|.": {
+"h": "6ceef32bbbc2c1b7",
+"say": "C'est un cœur !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un papillon|.": {
+"h": "bed8b3883be7691e",
+"say": "C'est un papillon !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un robot|.": {
+"h": "22beda3d867ad429",
+"say": "C'est un robot !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un sablier|.": {
+"h": "11f77e5308b658b9",
+"say": "C'est un sablier !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un sapin|.": {
+"h": "66190fd7fdf50ef8",
+"say": "C'est un sapin !",
+"per": 0.0,
+"spelling": null
+},
+"c'est un vase|.": {
+"h": "42eccf402f0c87a7",
+"say": "C'est un vase !",
+"per": 0.0,
+"spelling": null
+},
+"c'est une couronne|.": {
+"h": "8e15d47b7ac582e6",
+"say": "C'est une couronne !",
+"per": 0.0,
+"spelling": null
+},
+"c'est une flèche|.": {
+"h": "8a88837435cc4b0d",
+"say": "C'est une flèche !",
+"per": 0.0,
+"spelling": null
+},
+"c'est une fusée|.": {
+"h": "7cc54876bdf87af1",
+"say": "C'est une fusée !",
+"per": 0.0,
+"spelling": null
+},
+"c'est une maison|.": {
+"h": "d8b5d3eda0ad0465",
+"say": "C'est une maison !",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de l'aimant|.": {
+"h": "1ef79fe45435bdee",
+"say": "Ça, c'est la moitié de l'aimant.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de l'ancre|.": {
+"h": "3b7f5c77565c1cc1",
+"say": "Ça, c'est la moitié de l'ancre.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de l'étoile|.": {
+"h": "2ab4ca2318017814",
+"say": "Ça, c'est la moitié de l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de l'ours|.": {
+"h": "aac9d687d352a62d",
+"say": "Ça, c'est la moitié de l'ourse.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la bouée|.": {
+"h": "a88a1d5c32b76628",
+"say": "Ça, c'est la moitié de la bouée.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la cabane|.": {
+"h": "36a38b6636ab4f1f",
+"say": "Ça, c'est la moitié de la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la chaise|.": {
+"h": "fcfac5aff859f286",
+"say": "Ça, c'est la moitié de la chaise.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la coccinelle|.": {
+"h": "47c2b2acb235366a",
+"say": "Ça, c'est la moitié de la coccinelle.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la couronne|.": {
+"h": "4209510e76fb80ca",
+"say": "Ça, c'est la moitié de la couronne.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la feuille|.": {
+"h": "a28822f674b47d93",
+"say": "Ça, c'est la moitié de la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la fleur|.": {
+"h": "43b73c08f825d55e",
+"say": "Ça, c'est la moitié de la fleur.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la goutte d'eau|.": {
+"h": "bfa6499409078c8e",
+"say": "Ça, c'est la moitié de la goutte d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la grenouille|.": {
+"h": "cace18d44ca2f92d",
+"say": "Ça, c'est la moitié de la grenouille.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la tomate|.": {
+"h": "99f63b996d814889",
+"say": "Ça, c'est la moitié de la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié de la tulipe|.": {
+"h": "d044d41af4112558",
+"say": "Ça, c'est la moitié de la tulipe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié des lunettes|.": {
+"h": "f6e322b1f5f66060",
+"say": "Ça, c'est la moitié des lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du cadeau|.": {
+"h": "99964f93273d76e9",
+"say": "Ça, c'est la moitié du cadeau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du chapeau|.": {
+"h": "470a52eb3e618924",
+"say": "Ça, c'est la moitié du chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du chat|.": {
+"h": "625270d51d0a67a2",
+"say": "Ça, c'est la moitié du cha.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du château|.": {
+"h": "2218e0b93a168b9b",
+"say": "Ça, c'est la moitié du château.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du cochon|.": {
+"h": "3ce7fc0da592c850",
+"say": "Ça, c'est la moitié du cochon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du cœur|.": {
+"h": "4dced9a9aff46333",
+"say": "Ça, c'est la moitié du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du crabe|.": {
+"h": "313f59d4ec530410",
+"say": "Ça, c'est la moitié du crabe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du fantôme|.": {
+"h": "98307bdc44948e84",
+"say": "Ça, c'est la moitié du fantôme.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du flocon de neige|.": {
+"h": "68d177e83d96b858",
+"say": "Ça, c'est la moitié du flocon de neige.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du hibou|.": {
+"h": "f1d11d259851acfc",
+"say": "Ça, c'est la moitié du hibou.",
+"per": 0.059,
+"spelling": null
+},
+"ça c'est la moitié du koala|.": {
+"h": "7bd6299134a7d12c",
+"say": "Ça, c'est la moitié du koala.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du lapin|.": {
+"h": "77f1ee63df0e16af",
+"say": "Ça, c'est la moitié du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du lion|.": {
+"h": "98230c0c9972a98b",
+"say": "Ça, c'est la moitié du lion.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du loup|.": {
+"h": "6e803a441fd7a87c",
+"say": "Ça, c'est la moitié du lou.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du manchot|.": {
+"h": "84a9c83080e167f0",
+"say": "Ça, c'est la moitié du manchô.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du nounours|.": {
+"h": "a5cea8d1d619f3b8",
+"say": "Ça, c'est la moitié du nounourse.",
+"per": 0.05,
+"spelling": null
+},
+"ça c'est la moitié du panda|.": {
+"h": "c3dfaee1b3d2c780",
+"say": "Ça, c'est la moitié du panda.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du papillon|.": {
+"h": "be9baf4cefcaca20",
+"say": "Ça, c'est la moitié du papillon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du petit gâteau|.": {
+"h": "a12fc7649dfd422f",
+"say": "Ça, c'est la moitié du petit gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du poussin|.": {
+"h": "2c6c9466f90857e0",
+"say": "Ça, c'est la moitié du poussin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du renard|.": {
+"h": "58947ae86e395f2f",
+"say": "Ça, c'est la moitié du renard.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du réveil|.": {
+"h": "4b90a9174df65730",
+"say": "Ça, c'est la moitié du réveil.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du robot|.": {
+"h": "83f2f55cecd9484f",
+"say": "Ça, c'est la moitié du robot.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du sac à dos|.": {
+"h": "b98f42535017e3af",
+"say": "Ça, c'est la moitié du sac à dos.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du sapin|.": {
+"h": "107a9482a6d20fad",
+"say": "Ça, c'est la moitié du sapin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du singe|.": {
+"h": "20cc6edd50fa30e4",
+"say": "Ça, c'est la moitié du singe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du soleil|.": {
+"h": "77a779929509347a",
+"say": "Ça, c'est la moitié du soleil.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du tee-shirt|.": {
+"h": "15fe82b4c091560b",
+"say": "Ça, c'est la moitié du ticheurte.",
+"per": 0.1,
+"spelling": null
+},
+"ça c'est la moitié du tigre|.": {
+"h": "afd369a275cc8023",
+"say": "Ça, c'est la moitié du tigre.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la moitié du tournesol|.": {
+"h": "6dbd4a338fac7591",
+"say": "Ça, c'est la moitié du tournesol.",
+"per": 0.045,
+"spelling": null
+},
+"ça c'est le reflet de l'arbre|.": {
+"h": "d98aa47c8df4b232",
+"say": "Ça, c'est le reflet de l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de l'école|.": {
+"h": "2c90354fa9ec0cb6",
+"say": "Ça, c'est le reflet de l'école.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de l'éléphant|.": {
+"h": "4dcb1cf7a3dbdb75",
+"say": "Ça, c'est le reflet de l'éléphant.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de l'île|.": {
+"h": "421df0ab14da74a9",
+"say": "Ça, c'est le reflet de l'ile.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de la cabane|.": {
+"h": "84d80641fbc6c363",
+"say": "Ça, c'est le reflet de la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de la maison|.": {
+"h": "f533f94b993f670c",
+"say": "Ça, c'est le reflet de la maison.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de la montagne|.": {
+"h": "4726ef4a2868fc5d",
+"say": "Ça, c'est le reflet de la montagne.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de la tortue|.": {
+"h": "11b46663b0a1ceb1",
+"say": "Ça, c'est le reflet de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet de la tour|.": {
+"h": "a53a3061dfd4338a",
+"say": "Ça, c'est le reflet de la tour.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du bateau|.": {
+"h": "a8259ac8b84f1349",
+"say": "Ça, c'est le reflet du bateau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du bonhomme de neige|.": {
+"h": "f1df1d588460eef9",
+"say": "Ça, c'est le reflet du bonhomme de neige.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du canard|.": {
+"h": "da3810af7c095eb5",
+"say": "Ça, c'est le reflet du canard.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du champignon|.": {
+"h": "7049db1669822438",
+"say": "Ça, c'est le reflet du champignon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du chapiteau|.": {
+"h": "1517376bfca7b577",
+"say": "Ça, c'est le reflet du chapiteau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du château|.": {
+"h": "62858f21d4bba5f1",
+"say": "Ça, c'est le reflet du château.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du cygne|.": {
+"h": "ff938c09a4630ca9",
+"say": "Ça, c'est le reflet du signe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du flamant rose|.": {
+"h": "6b6cbf59484e2499",
+"say": "Ça, c'est le reflet du flamant rose.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du manchot|.": {
+"h": "271e772ac3819f77",
+"say": "Ça, c'est le reflet du manchô.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du sapin|.": {
+"h": "dc3b6fe2cd1d181d",
+"say": "Ça, c'est le reflet du sapin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le reflet du voilier|.": {
+"h": "eb6c5658c2fe6f5d",
+"say": "Ça, c'est le reflet du voilier.",
 "per": 0.0,
 "spelling": null
 },
@@ -21,6 +861,54 @@
 "h": "4babd00af5fc49ad",
 "say": "Ce que tu dessines apparaît quatre fois, comme dans un kaléidoscope.",
 "per": 0.024,
+"spelling": null
+},
+"ce qui est près du trait reste près du trait|.": {
+"h": "1ae0eae8cd722f80",
+"say": "Ce qui est près du trait reste près du trait.",
+"per": 0.08,
+"spelling": null
+},
+"ce qui est tout en haut se retrouve tout en bas|.": {
+"h": "6b1fbddc675cfc94",
+"say": "Ce qui est tout en haut se retrouve tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"ce qui monte en haut descend dans l'eau|.": {
+"h": "c9c2396abc022521",
+"say": "Ce qui monte en haut descend dans l'eau.",
+"per": 0.059,
+"spelling": null
+},
+"ce qui touche l'eau reste près de l'eau|.": {
+"h": "68cd5fb5968bf29e",
+"say": "Ce qui touche l'eau reste près de l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les figures que tu as finies en comptant les points|.": {
+"h": "c9959ecbddc81063",
+"say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
+"per": 0.027,
+"spelling": null
+},
+"celle-ci c'est pour les moitiés que tu as dessinées|.": {
+"h": "e451603401ddea34",
+"say": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les moitiés que tu as retrouvées|.": {
+"h": "43396915dddb2b2d",
+"say": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les reflets que tu as trouvés dans l'eau|.": {
+"h": "8684b74c492faf2e",
+"say": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+"per": 0.0,
 "spelling": null
 },
 "celle-ci c'est pour un arbre que tu as dessiné étape par étape|.": {
@@ -95,15 +983,75 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci est dans le même sens|.": {
+"h": "fcccd6cd2907970c",
+"say": "Celle-ci est dans le même sens.",
+"per": 0.0,
+"spelling": null
+},
+"celui-ci est à l'endroit|.": {
+"h": "13bacd2ca352ce82",
+"say": "Celui-ci est à l'endroit.",
+"per": 0.0,
+"spelling": null
+},
+"celui-ci est tourné de l'autre côté|.": {
+"h": "2758b3282f1cb0f3",
+"say": "Celui-ci est tourné de l'autre côté.",
+"per": 0.0,
+"spelling": null
+},
+"cette moitié est déjà peinte|.": {
+"h": "0b3dc4fe447d1402",
+"say": "Cette moitié est déjà peinte.",
+"per": 0.0,
+"spelling": null
+},
 "choisis une couleur puis touche une partie de ton dessin|.": {
 "h": "bd452f2d5d4d3065",
 "say": "Choisis une couleur, puis touche une partie de ton dessin.",
 "per": 0.0,
 "spelling": null
 },
+"commence au bord de l'eau et va d'un point vert à l'autre|.": {
+"h": "973f8400b9534d16",
+"say": "Commence au bord de l'eau, et va d'un point vert à l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"commence au bord de l'eau|.": {
+"h": "ffc59dd6c7841101",
+"say": "Commence au bord de l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"commence en haut du trait et va d'un point vert à l'autre|.": {
+"h": "429bde4edc0eb4c3",
+"say": "Commence en haut du trait, et va d'un point vert à l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"commence en haut du trait|.": {
+"h": "41da75dfa527f48b",
+"say": "Commence en haut du trait.",
+"per": 0.0,
+"spelling": null
+},
+"compte les points depuis le trait puis compte pareil de l'autre côté|.": {
+"h": "0e9d96adc6149180",
+"say": "Compte les points depuis le trait, puis compte pareil de l'autre côté.",
+"per": 0.0,
+"spelling": null
+},
 "continue il manque encore un morceau|.": {
 "h": "971a8b8f2562dc83",
 "say": "Continue, il manque encore un morceau.",
+"per": 0.0,
+"spelling": null
+},
+"continue si tu veux|.": {
+"h": "b4c7e4a2a8341dec",
+"say": "Continue si tu veux.",
 "per": 0.0,
 "spelling": null
 },
@@ -119,15 +1067,309 @@
 "per": 0.0,
 "spelling": null
 },
+"dans l'eau le haut devient le bas|.": {
+"h": "fb8c0b390247e352",
+"say": "Dans l'eau, le haut devient le bas.",
+"per": 0.0,
+"spelling": null
+},
+"dans l'eau seul le haut devient le bas|.": {
+"h": "e1b8c7379408ee60",
+"say": "Dans l'eau, seul le haut devient le bas.",
+"per": 0.0,
+"spelling": null
+},
+"dans un miroir elle se retourne|.": {
+"h": "5b6fb153a1c2738f",
+"say": "Dans un miroir, elle se retourne.",
+"per": 0.0,
+"spelling": null
+},
+"dans un miroir tout se retourne|.": {
+"h": "7edd9279465b9ec1",
+"say": "Dans un miroir, tout se retourne.",
+"per": 0.0,
+"spelling": null
+},
 "des écailles comme des petites lunes|.": {
 "h": "d3f63d1699b231c3",
 "say": "Des écailles, comme des petites lunes.",
 "per": 0.0,
 "spelling": null
 },
+"dessine avec ton doigt il recopie ton trait tout autour|.": {
+"h": "53c18e0459df2050",
+"say": "Dessine avec ton doigt, il recopie ton trait tout autour.",
+"per": 0.0,
+"spelling": null
+},
 "dessine d'abord quelque chose|.": {
 "h": "6192410d920ee1b5",
 "say": "Dessine d'abord quelque chose !",
+"per": 0.0,
+"spelling": null
+},
+"dessine dans l'eau sous la ligne|.": {
+"h": "f8c0d3df5a6806ec",
+"say": "Dessine dans l'eau, sous la ligne.",
+"per": 0.0,
+"spelling": null
+},
+"dessine de l'autre côté du trait|.": {
+"h": "d6f704d0bd673d03",
+"say": "Dessine de l'autre côté du trait.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de l'aimant|.": {
+"h": "97542b2ec43accad",
+"say": "Dessine l'autre moitié de l'aimant.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de l'étoile|.": {
+"h": "34ddb2b72cedc119",
+"say": "Dessine l'autre moitié de l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de l'ours|.": {
+"h": "8c759f08b3064dd8",
+"say": "Dessine l'autre moitié de l'ourse.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la cabane|.": {
+"h": "1664bcfd4104a465",
+"say": "Dessine l'autre moitié de la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la couronne|.": {
+"h": "842461f74cf39f1f",
+"say": "Dessine l'autre moitié de la couronne.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la fleur|.": {
+"h": "fe8b6b8c717f4812",
+"say": "Dessine l'autre moitié de la fleur.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la goutte d'eau|.": {
+"h": "89dff01e3629f589",
+"say": "Dessine l'autre moitié de la goutte d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la grenouille|.": {
+"h": "847d5a13608d7220",
+"say": "Dessine l'autre moitié de la grenouille.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la tomate|.": {
+"h": "6513907c06b99a90",
+"say": "Dessine l'autre moitié de la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié de la tulipe|.": {
+"h": "8f02b64c765bd477",
+"say": "Dessine l'autre moitié de la tulipe.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du cadeau|.": {
+"h": "60f75403bcbd74e5",
+"say": "Dessine l'autre moitié du cadeau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du chapeau|.": {
+"h": "2316305ba43917bc",
+"say": "Dessine l'autre moitié du chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du cochon|.": {
+"h": "7c12e199be08b648",
+"say": "Dessine l'autre moitié du cochon.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du cœur|.": {
+"h": "f0602b34cd055a06",
+"say": "Dessine l'autre moitié du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du fantôme|.": {
+"h": "dc4ab9ff5307d988",
+"say": "Dessine l'autre moitié du fantôme.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du hibou|.": {
+"h": "834f080803feb690",
+"say": "Dessine l'autre moitié du hibou.",
+"per": 0.05,
+"spelling": null
+},
+"dessine l'autre moitié du koala|.": {
+"h": "120dfa39f690eebe",
+"say": "Dessine l'autre moitié du koala.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du manchot|.": {
+"h": "b3741e7cee050967",
+"say": "Dessine l'autre moitié du manchô.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du nounours|.": {
+"h": "f4fd60614d2a6bac",
+"say": "Dessine l'autre moitié du nounourse.",
+"per": 0.043,
+"spelling": null
+},
+"dessine l'autre moitié du panda|.": {
+"h": "e5dec8d0d768c632",
+"say": "Dessine l'autre moitié du panda.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du papillon|.": {
+"h": "c380c289306af646",
+"say": "Dessine l'autre moitié du papillon.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du petit gâteau|.": {
+"h": "f5e6f11da506e4da",
+"say": "Dessine l'autre moitié du petit gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du poussin|.": {
+"h": "4054d5ebe800c6a0",
+"say": "Dessine l'autre moitié du poussin.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du renard|.": {
+"h": "440d244267754848",
+"say": "Dessine l'autre moitié du renard.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du robot|.": {
+"h": "168b1267c7f22707",
+"say": "Dessine l'autre moitié du robot.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du sac à dos|.": {
+"h": "a3c067eb9fc6dd28",
+"say": "Dessine l'autre moitié du sac à dos.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du sapin|.": {
+"h": "a5b97cbf9695ddb9",
+"say": "Dessine l'autre moitié du sapin.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du singe|.": {
+"h": "f1f612946b35290a",
+"say": "Dessine l'autre moitié du singe.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du soleil|.": {
+"h": "2e1fb2948c43a518",
+"say": "Dessine l'autre moitié du soleil.",
+"per": 0.0,
+"spelling": null
+},
+"dessine l'autre moitié du tee-shirt|.": {
+"h": "dff45b6ce833c7cf",
+"say": "Dessine l'autre moitié du ticheurte.",
+"per": 0.087,
+"spelling": null
+},
+"dessine le reflet de l'école dans l'eau|.": {
+"h": "d55906b567a86f5e",
+"say": "Dessine le reflet de l'école dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet de la cabane dans l'eau|.": {
+"h": "bd4da355066a5556",
+"say": "Dessine le reflet de la cabane dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet de la maison dans l'eau|.": {
+"h": "b3e6ac204134680d",
+"say": "Dessine le reflet de la maison dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet de la montagne dans l'eau|.": {
+"h": "bb491ae5bd8226db",
+"say": "Dessine le reflet de la montagne dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet de la tortue dans l'eau|.": {
+"h": "20969f780d212021",
+"say": "Dessine le reflet de la tortue dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet de la tour dans l'eau|.": {
+"h": "f4a0d9069c2c912c",
+"say": "Dessine le reflet de la tour dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet du bateau dans l'eau|.": {
+"h": "6b70c972c41350f2",
+"say": "Dessine le reflet du bateau dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet du canard dans l'eau|.": {
+"h": "5f0bea928aff7547",
+"say": "Dessine le reflet du canard dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet du chapiteau dans l'eau|.": {
+"h": "15c3e8b1b2ccbcbb",
+"say": "Dessine le reflet du chapiteau dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet du cygne dans l'eau|.": {
+"h": "ba550360c357b848",
+"say": "Dessine le reflet du signe dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine le reflet du voilier dans l'eau|.": {
+"h": "7824c7d46ef98643",
+"say": "Dessine le reflet du voilier dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
+"dessine seulement le bord sans remplir|.": {
+"h": "868d1c1ca9ed49b3",
+"say": "Dessine seulement le bord, sans remplir.",
 "per": 0.0,
 "spelling": null
 },
@@ -167,10 +1409,28 @@
 "per": 0.0,
 "spelling": null
 },
+"en haut c'est déjà peint|.": {
+"h": "92ea27e2b48fa918",
+"say": "En haut, c'est déjà peint.",
+"per": 0.0,
+"spelling": null
+},
+"essaie de passer par les points verts|.": {
+"h": "8866790523c63368",
+"say": "Essaie de passer par les points verts.",
+"per": 0.05,
+"spelling": null
+},
 "essaie|.": {
 "h": "396ace20f762d34d",
 "say": "Essaie !",
 "per": 0.143,
+"spelling": null
+},
+"est-ce que c'est pareil|?": {
+"h": "20bb2ebf53f5e296",
+"say": "Est-ce que c'est pareil ?",
+"per": 0.0,
 "spelling": null
 },
 "et de la fumée qui sort de la cheminée|.": {
@@ -251,9 +1511,39 @@
 "per": 0.0,
 "spelling": null
 },
+"fais glisser ton doigt dans le rond une ligne un rond ce que tu veux|.": {
+"h": "f7d19f42ecf451da",
+"say": "Fais glisser ton doigt dans le rond, une ligne, un rond, ce que tu veux.",
+"per": 0.0,
+"spelling": null
+},
+"fais le même chemin que la moitié peinte mais retourné|.": {
+"h": "ef3068fb2ac7cc3c",
+"say": "Fais le même chemin que la moitié peinte, mais retourné.",
+"per": 0.0,
+"spelling": null
+},
+"finis la figure de l'autre côté du trait de point en point|.": {
+"h": "390691973a8c1c9a",
+"say": "Finis la figure de l'autre côté du trait, de point en point.",
+"per": 0.0,
+"spelling": null
+},
 "il va disparaître et on va le dessiner ensemble étape par étape|.": {
 "h": "0b7cefef398ed356",
 "say": "Il va disparaître, et on va le dessiner ensemble, étape par étape.",
+"per": 0.0,
+"spelling": null
+},
+"j'ai écrit les nombres|.": {
+"h": "359d97c23323813a",
+"say": "J'ai écrit les nombres.",
+"per": 0.0,
+"spelling": null
+},
+"je plie chaque image|.": {
+"h": "b6ce8ae2376f34ba",
+"say": "Je plie chaque image.",
 "per": 0.0,
 "spelling": null
 },
@@ -359,9 +1649,21 @@
 "per": 0.0,
 "spelling": null
 },
+"l'étoile a deux moitiés pareilles|.": {
+"h": "8d58e6a381bcd039",
+"say": "L'étoile a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
 "la carrosserie de la voiture|.": {
 "h": "87cb005eebdaa98d",
 "say": "La carrosserie de la voiture.",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle a deux moitiés pareilles|.": {
+"h": "e1c690cf5e4583ad",
+"say": "La coccinelle a deux moitiés pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -374,6 +1676,18 @@
 "la coquille une spirale qui tourne tourne tourne|.": {
 "h": "572be03b84bc5cf4",
 "say": "La coquille : une spirale qui tourne, tourne, tourne…",
+"per": 0.0,
+"spelling": null
+},
+"la couronne a deux moitiés pareilles|.": {
+"h": "b56f54d21c78902a",
+"say": "La couronne a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille a deux moitiés pareilles|.": {
+"h": "b6f9fd74473a5069",
+"say": "La grenouille a deux moitiés pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -395,9 +1709,27 @@
 "per": 0.0,
 "spelling": null
 },
+"la tulipe a deux moitiés pareilles|.": {
+"h": "c3a2fdc0087f7329",
+"say": "La tulipe a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
 "le bec un petit triangle|.": {
 "h": "076b1f99ed967a88",
 "say": "Le bec : un petit triangle.",
+"per": 0.0,
+"spelling": null
+},
+"le cadeau a deux moitiés pareilles|.": {
+"h": "57fb0a9892089d77",
+"say": "Le cadeau a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le cœur a deux moitiés pareilles|.": {
+"h": "e537b3f4b9f562b0",
+"say": "Le cœur a deux moitiés pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -425,9 +1757,33 @@
 "per": 0.0,
 "spelling": null
 },
+"le crabe a deux moitiés pareilles|.": {
+"h": "5771adf25d0db21d",
+"say": "Le crabe a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
 "le feuillage comme un gros nuage tout bosselé|.": {
 "h": "ab86adf8bf66b3c5",
 "say": "Le feuillage, comme un gros nuage tout bosselé.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou a deux moitiés pareilles|.": {
+"h": "e0091da4e54f2142",
+"say": "Leu hibou a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le koala a deux moitiés pareilles|.": {
+"h": "974313bc951e2a7f",
+"say": "Le koala a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin a deux moitiés pareilles|.": {
+"h": "f15f4b302a8a61fe",
+"say": "Le lapin a deux moitiés pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -437,15 +1793,63 @@
 "per": 0.0,
 "spelling": null
 },
+"le miroir de kiki pour finir des images à moitié faites|.": {
+"h": "509dcdab4bd86d48",
+"say": "Le miroir de Kiki, pour finir des images à moitié faites.",
+"per": 0.0,
+"spelling": null
+},
 "le nez et la bouche en forme de vague|.": {
 "h": "568ace3d68198f4d",
 "say": "Le né, et la bouche en forme de vague.",
 "per": 0.0,
 "spelling": null
 },
+"le panda a deux moitiés pareilles|.": {
+"h": "be46817b783c2447",
+"say": "Le panda a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le papillon a deux moitiés pareilles|.": {
+"h": "27d6e3def088f0d0",
+"say": "Le papillon a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le robot a deux moitiés pareilles|.": {
+"h": "9a3d0acceb66b255",
+"say": "Le robot a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le sapin a deux moitiés pareilles|.": {
+"h": "aab6063f982f1381",
+"say": "Le sapin a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil a deux moitiés pareilles|.": {
+"h": "d9206d0f3e058f92",
+"say": "Le soleil a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
 "le tronc deux grands traits|.": {
 "h": "342d21ea935ed59a",
 "say": "Le tron : deux grands traits.",
+"per": 0.0,
+"spelling": null
+},
+"les deux moitiés doivent aller ensemble|.": {
+"h": "f021a4b03b01ffc7",
+"say": "Les deux moitiés doivent aller ensemble.",
+"per": 0.0,
+"spelling": null
+},
+"les deux moitiés vont ensemble comme dans un miroir|.": {
+"h": "2d34b8bc39e03939",
+"say": "Les deux moitiés vont ensemble, comme dans un miroir !",
 "per": 0.0,
 "spelling": null
 },
@@ -467,15 +1871,141 @@
 "per": 0.0,
 "spelling": null
 },
+"maintenant fais-le voler vers le haut|.": {
+"h": "19adb010e57ef061",
+"say": "Maintenant, fais-leu voler vers le haut.",
+"per": 0.0,
+"spelling": null
+},
+"pars du point vert|.": {
+"h": "4b3207bf07ad90d1",
+"say": "Pars du point vert.",
+"per": 0.0,
+"spelling": null
+},
+"pars du trait et compte les points|.": {
+"h": "5ff5dcba33b71eec",
+"say": "Pars du trait, et compte les points.",
+"per": 0.0,
+"spelling": null
+},
+"passe par chaque point|.": {
+"h": "bc8643d9f852fa47",
+"say": "Passe par chaque point.",
+"per": 0.0,
+"spelling": null
+},
+"passe par tous les points verts|.": {
+"h": "e2f85194cc2bbe48",
+"say": "Passe par tous les points verts.",
+"per": 0.0,
+"spelling": null
+},
+"plie la feuille sur le trait avec ton doigt|.": {
+"h": "d75b2f68fb623ca7",
+"say": "Plie la feuille sur le trait, avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur le canard et fais-le voler vers le haut|.": {
+"h": "68750cf6c2215a9a",
+"say": "Pose ton doigt sur le canard, et fais-leu voler vers le haut.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur une aile et glisse jusqu'à l'autre aile|.": {
+"h": "8c526bd60f52b0aa",
+"say": "Pose ton doigt sur une aile, et glisse jusqu'à l'autre aile.",
+"per": 0.0,
+"spelling": null
+},
+"promène-le avec ton doigt et regarde son reflet|.": {
+"h": "234ba6d6993bc70b",
+"say": "Promène-leu avec ton doigt, et regarde son reflet.",
+"per": 0.0,
+"spelling": null
+},
 "qu'est-ce que tu veux dessiner avec kiki|?": {
 "h": "f12c9958d1cfe49b",
 "say": "Qu'est-ce que tu veux dessiner avec Kiki ?",
 "per": 0.0,
 "spelling": null
 },
+"quand il avance son reflet avance avec lui|.": {
+"h": "28e082c86d694127",
+"say": "Quand il avance, son reflet avance avec lui.",
+"per": 0.0,
+"spelling": null
+},
+"quand il monte son reflet descend l'eau est un miroir couché|.": {
+"h": "c5e3dfdf29cd2589",
+"say": "Quand il monte, son reflet descend, l'eau est un miroir couché !",
+"per": 0.0,
+"spelling": null
+},
+"quand ton dessin te plaît touche la coche verte|.": {
+"h": "a507b3ec6a46fe48",
+"say": "Quand ton dessin te plaît, touche la coche verte.",
+"per": 0.0,
+"spelling": null
+},
+"que vas-tu trouver|?": {
+"h": "00d441075c8f1763",
+"say": "Que vas-tu trouver ?",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien kiki puis fais pareil|.": {
+"h": "36ae952d2405829e",
+"say": "Regarde bien Kiki, puis fais pareil.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien l'image en haut et essaie encore|.": {
+"h": "39357d60742144c2",
+"say": "Regarde bien l'image en haut, et essaie encore.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien l'image en haut et recommence|.": {
+"h": "4fb2a7bf40a4b1f6",
+"say": "Regarde bien l'image en haut, et recommence.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien l'image en haut|.": {
+"h": "08d925d6c548c409",
+"say": "Regarde bien l'image en haut.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien la moitié peinte et essaie encore|.": {
+"h": "70ab29081604e3b9",
+"say": "Regarde bien la moitié peinte, et essaie encore.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien la moitié peinte et recommence|.": {
+"h": "39b9c38840bbed57",
+"say": "Regarde bien la moitié peinte, et recommence.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien la moitié peinte|.": {
+"h": "17870fe3800c0922",
+"say": "Regarde bien la moitié peinte.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien où kiki a dessiné et essaie encore|.": {
 "h": "d65b04a65d14dbec",
 "say": "Regarde bien où Kiki a dessiné, et essaie encore.",
+"per": 0.0,
+"spelling": null
+},
+"regarde ceux qui restent|.": {
+"h": "1b14a91a17b84552",
+"say": "Regarde ceux qui restent.",
 "per": 0.0,
 "spelling": null
 },
@@ -488,6 +2018,12 @@
 "regarde d'abord un grand rond pour le soleil|.": {
 "h": "4707491bd8dd3e79",
 "say": "Regarde : d'abord, un grand rond pour le soleil.",
+"per": 0.0,
+"spelling": null
+},
+"regarde de chaque côté du trait|.": {
+"h": "cd27988699fc09e7",
+"say": "Regarde de chaque côté du trait.",
 "per": 0.0,
 "spelling": null
 },
@@ -617,6 +2153,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde kiki faire le début puis continue|.": {
+"h": "0bbd65c3718c3313",
+"say": "Regarde Kiki faire le début, puis continue.",
+"per": 0.0,
+"spelling": null
+},
 "regarde l'autre fenêtre|.": {
 "h": "ec1d36a536eed9ff",
 "say": "Regarde : l'autre fenêtre.",
@@ -683,6 +2225,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde le bord qui touche le trait les deux moitiés doivent aller ensemble|.": {
+"h": "a622cce4f4bf532d",
+"say": "Regarde le bord qui touche le trait, les deux moitiés doivent aller ensemble.",
+"per": 0.0,
+"spelling": null
+},
 "regarde le corps comme une grosse poire|.": {
 "h": "468d766e015a07d1",
 "say": "Regarde : le corps, comme une grosse poire.",
@@ -731,6 +2279,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde les deux moitiés vont ensemble|.": {
+"h": "1a0395a7a3e52a0e",
+"say": "Regarde : les deux moitiés vont ensemble.",
+"per": 0.0,
+"spelling": null
+},
 "regarde les moustaches d'un côté|.": {
 "h": "9a4a4720264da85a",
 "say": "Regarde : les moustaches d'un côté.",
@@ -747,6 +2301,24 @@
 "h": "148ecd798963d8d5",
 "say": "Regarde : les moustaches.",
 "per": 0.0,
+"spelling": null
+},
+"regarde où va le premier trait et compte les points|.": {
+"h": "2806fa0c6b1b0d1e",
+"say": "Regarde où va le premier trait, et compte les points.",
+"per": 0.0,
+"spelling": null
+},
+"regarde quand on la plie les deux moitiés ne vont pas ensemble|.": {
+"h": "ddf050fff591b2c2",
+"say": "Regarde : quand on la plie, les deux moitiés ne vont pas ensemble.",
+"per": 0.0,
+"spelling": null
+},
+"regarde quand tu plies et déplies il bat des ailes|.": {
+"h": "2279883f518511ae",
+"say": "Regarde : quand tu plies et déplies, il bat des ailes !",
+"per": 0.033,
 "spelling": null
 },
 "regarde trois petits ronds pour les pommes|.": {
@@ -983,6 +2555,30 @@
 "per": 0.0,
 "spelling": null
 },
+"reviens sur le trait jusqu'au point qui brille|.": {
+"h": "22e86ed29361bd44",
+"say": "Reviens sur le trait, jusqu'au point qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"suis le crayon de kiki avec ton doigt|.": {
+"h": "8fb933416e545a4c",
+"say": "Suis le crayon de Kiki avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"suis les petits points|.": {
+"h": "baafdae780697138",
+"say": "Suis les petits points.",
+"per": 0.0,
+"spelling": null
+},
+"suis-le avec ton doigt|.": {
+"h": "9beffd1940701a39",
+"say": "Suis-leu avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
 "super|.": {
 "h": "96d9d38da9a59aa9",
 "say": "Super !",
@@ -1079,6 +2675,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton trait s'est posé juste au bon endroit|.": {
+"h": "955202e1bd8c07a4",
+"say": "Ton trait s'est posé juste au bon endroit.",
+"per": 0.0,
+"spelling": null
+},
 "tout ce que tu dessines d'un côté apparaît aussi de l'autre côté|.": {
 "h": "29d5f4abe720dc69",
 "say": "Tout ce que tu dessines d'un côté apparaît aussi de l'autre côté.",
@@ -1094,6 +2696,18 @@
 "trois petits ronds pour les pommes|.": {
 "h": "0d51665f4a5095f9",
 "say": "Trois petits ronds pour les pommes.",
+"per": 0.0,
+"spelling": null
+},
+"trouve l'autre moitié|.": {
+"h": "4b6303cf13d09787",
+"say": "Trouve l'autre moitié.",
+"per": 0.0,
+"spelling": null
+},
+"trouve son reflet dans l'eau|.": {
+"h": "ab2854d89f84a4a6",
+"say": "Trouve son reflet dans l'eau.",
 "per": 0.0,
 "spelling": null
 },
@@ -1169,6 +2783,30 @@
 "per": 0.0,
 "spelling": null
 },
+"tu as fait la même moitié sans la retourner|.": {
+"h": "0e3c04c22347f703",
+"say": "Tu as fait la même moitié, sans la retourner.",
+"per": 0.0,
+"spelling": null
+},
+"tu l'as dessiné à l'endroit|.": {
+"h": "79128ee7d0f7262a",
+"say": "Tu l'as dessiné à l'endroit.",
+"per": 0.0,
+"spelling": null
+},
+"tu l'as dessinée dans le même sens|.": {
+"h": "0b110d83a2e9919c",
+"say": "Tu l'as dessinée dans le même sens.",
+"per": 0.0,
+"spelling": null
+},
+"tu l'as tourné de l'autre côté|.": {
+"h": "961acb164ac07ae9",
+"say": "Tu l'as tourné de l'autre côté.",
+"per": 0.0,
+"spelling": null
+},
 "tu peux en commencer un autre|.": {
 "h": "98cacc0cf23acbe0",
 "say": "Tu peux en commencer un autre.",
@@ -1190,6 +2828,12 @@
 "un gros ovale pour le corps|.": {
 "h": "7481b6b0acf8cc89",
 "say": "Un gros ovale pour le corps.",
+"per": 0.0,
+"spelling": null
+},
+"un miroir magique|.": {
+"h": "8303d91c1169707d",
+"say": "Un miroir magique !",
 "per": 0.0,
 "spelling": null
 },
@@ -1409,6 +3053,432 @@
 "per": 0.0,
 "spelling": null
 },
+"une seule image a deux moitiés pareilles|.": {
+"h": "2992b700624e34b0",
+"say": "Une seule image a deux moitiés pareilles.",
+"per": 0.0,
+"spelling": null
+},
+"va jusqu'au point qui brille|.": {
+"h": "8b044e51b881a5a8",
+"say": "Va jusqu'au point qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"voici des points pour t'aider|.": {
+"h": "bf890dc71197104d",
+"say": "Voici des points pour t'aider.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'arbre|.": {
+"h": "820cd6ded706cee0",
+"say": "Voici l'arbre.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'école|.": {
+"h": "a2a40e03ae2c53fc",
+"say": "Voici l'école.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'éléphant|.": {
+"h": "f3f7183d7cbfecbd",
+"say": "Voici l'éléphant.",
+"per": 0.0,
+"spelling": null
+},
+"voici l'île|.": {
+"h": "76d61912d44a615e",
+"say": "Voici l'ile.",
+"per": 0.0,
+"spelling": null
+},
+"voici la cabane|.": {
+"h": "5e887d8a031f08a5",
+"say": "Voici la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison|.": {
+"h": "8d0e1eb492e3eaca",
+"say": "Voici la maison.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de l'aimant|.": {
+"h": "72df70e36a0f0794",
+"say": "Voici la moitié de l'aimant.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de l'ancre|.": {
+"h": "7845cbdd9d83f1b9",
+"say": "Voici la moitié de l'ancre.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de l'étoile|.": {
+"h": "80ac61ee67d615cc",
+"say": "Voici la moitié de l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de l'ours|.": {
+"h": "969b49651c940ca0",
+"say": "Voici la moitié de l'ourse.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la bouée|.": {
+"h": "b2431c3eb8f64bb5",
+"say": "Voici la moitié de la bouée.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la cabane|.": {
+"h": "baa1e64468194ac0",
+"say": "Voici la moitié de la cabane.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la chaise|.": {
+"h": "9e4cdf4931ff0fe3",
+"say": "Voici la moitié de la chaise.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la coccinelle|.": {
+"h": "8abb4f622f6c7a25",
+"say": "Voici la moitié de la coccinelle.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la couronne|.": {
+"h": "0c174dd4c45c2680",
+"say": "Voici la moitié de la couronne.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la feuille|.": {
+"h": "3c8482f58e185ae5",
+"say": "Voici la moitié de la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la fleur|.": {
+"h": "57dc651838b87a6c",
+"say": "Voici la moitié de la fleur.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la goutte d'eau|.": {
+"h": "100856a8c48c937a",
+"say": "Voici la moitié de la goutte d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la grenouille|.": {
+"h": "5164e7c70c7fe284",
+"say": "Voici la moitié de la grenouille.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la tomate|.": {
+"h": "838224a0f04668a3",
+"say": "Voici la moitié de la tomate.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié de la tulipe|.": {
+"h": "a8f3d8ea995cabe8",
+"say": "Voici la moitié de la tulipe.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié des lunettes|.": {
+"h": "fba77825cff1ffdc",
+"say": "Voici la moitié des lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du cadeau|.": {
+"h": "565e0bd7e0a0f600",
+"say": "Voici la moitié du cadeau.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du chapeau|.": {
+"h": "0115d9791f19300e",
+"say": "Voici la moitié du chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du chat|.": {
+"h": "237bac19c6e07f26",
+"say": "Voici la moitié du cha.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du château|.": {
+"h": "543cfa4d546a7685",
+"say": "Voici la moitié du château.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du cochon|.": {
+"h": "8cbb4be080646689",
+"say": "Voici la moitié du cochon.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du cœur|.": {
+"h": "32475ab0af80c8fd",
+"say": "Voici la moitié du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du crabe|.": {
+"h": "2513653a2d1fc2a3",
+"say": "Voici la moitié du crabe.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du fantôme|.": {
+"h": "0bd97bbb8f558139",
+"say": "Voici la moitié du fantôme.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du flocon de neige|.": {
+"h": "198de4121b950df0",
+"say": "Voici la moitié du flocon de neige.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du hibou|.": {
+"h": "7005a5179c6982aa",
+"say": "Voici la moitié du hibou.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du koala|.": {
+"h": "8ff27b131cbd5051",
+"say": "Voici la moitié du koala.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du lapin|.": {
+"h": "082d8fe2e2b086f1",
+"say": "Voici la moitié du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du lion|.": {
+"h": "fc12912af3302b25",
+"say": "Voici la moitié du lion.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du loup|.": {
+"h": "88f029a16f43788e",
+"say": "Voici la moitié du lou.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du manchot|.": {
+"h": "73778466a0ac6fba",
+"say": "Voici la moitié du manchô.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du nounours|.": {
+"h": "77e10c1af3146c43",
+"say": "Voici la moitié du nounourse.",
+"per": 0.048,
+"spelling": null
+},
+"voici la moitié du panda|.": {
+"h": "5d7cd4e52323f9bc",
+"say": "Voici la moitié du panda.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du papillon|.": {
+"h": "3c7fffaa51514d3d",
+"say": "Voici la moitié du papillon.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du petit gâteau|.": {
+"h": "2d3de5d972538e1c",
+"say": "Voici la moitié du petit gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du poussin|.": {
+"h": "9479f28fc38db055",
+"say": "Voici la moitié du poussin.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du renard|.": {
+"h": "b1294dab56061c3f",
+"say": "Voici la moitié du renard.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du réveil|.": {
+"h": "97ec69a9ea9e8d4e",
+"say": "Voici la moitié du réveil.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du robot|.": {
+"h": "fb63e273d61f3e1c",
+"say": "Voici la moitié du robot.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du sac à dos|.": {
+"h": "cbebc546e713640e",
+"say": "Voici la moitié du sac à dos.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du sapin|.": {
+"h": "191a8ce1a9534dad",
+"say": "Voici la moitié du sapin.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du singe|.": {
+"h": "c6a87cc935144878",
+"say": "Voici la moitié du singe.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du soleil|.": {
+"h": "af509446f0f25b7d",
+"say": "Voici la moitié du soleil.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du tee-shirt|.": {
+"h": "4d5af41389fd0e65",
+"say": "Voici la moitié du ticheurte.",
+"per": 0.095,
+"spelling": null
+},
+"voici la moitié du tigre|.": {
+"h": "7d6d3e1492690762",
+"say": "Voici la moitié du tigre.",
+"per": 0.0,
+"spelling": null
+},
+"voici la moitié du tournesol|.": {
+"h": "2aed57f121a0f7bb",
+"say": "Voici la moitié du tournesol.",
+"per": 0.043,
+"spelling": null
+},
+"voici la montagne|.": {
+"h": "f97144ca5f95746b",
+"say": "Voici la montagne.",
+"per": 0.0,
+"spelling": null
+},
+"voici la tortue|.": {
+"h": "4b6be39c239ccfce",
+"say": "Voici la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"voici la tour|.": {
+"h": "a8ba7b1255125d7c",
+"say": "Voici la tour.",
+"per": 0.0,
+"spelling": null
+},
+"voici le bateau|.": {
+"h": "d82d95851b0d433c",
+"say": "Voici le bateau.",
+"per": 0.0,
+"spelling": null
+},
+"voici le bonhomme de neige|.": {
+"h": "d92a01efda8216d0",
+"say": "Voici le bonhomme de neige.",
+"per": 0.0,
+"spelling": null
+},
+"voici le canard|.": {
+"h": "e5f9fbda19034355",
+"say": "Voici le canard.",
+"per": 0.0,
+"spelling": null
+},
+"voici le champignon|.": {
+"h": "9d154290c03ac559",
+"say": "Voici le champignon.",
+"per": 0.0,
+"spelling": null
+},
+"voici le chapiteau|.": {
+"h": "77f16a2342b67217",
+"say": "Voici le chapiteau.",
+"per": 0.0,
+"spelling": null
+},
+"voici le château|.": {
+"h": "3d54d50eb18b3dd6",
+"say": "Voici le château.",
+"per": 0.0,
+"spelling": null
+},
+"voici le chemin en petits points|.": {
+"h": "abf6c7476aaea92c",
+"say": "Voici le chemin, en petits points.",
+"per": 0.0,
+"spelling": null
+},
+"voici le cygne|.": {
+"h": "e1c8ff91642711d1",
+"say": "Voici le signe.",
+"per": 0.0,
+"spelling": null
+},
+"voici le flamant rose|.": {
+"h": "9a6d4d72de3ac6e1",
+"say": "Voici le flamant rose.",
+"per": 0.0,
+"spelling": null
+},
+"voici le manchot|.": {
+"h": "200aba0504814c5a",
+"say": "Voici le manchô.",
+"per": 0.0,
+"spelling": null
+},
+"voici le miroir libre|.": {
+"h": "da6b674860ddb881",
+"say": "Voici le miroir libre !",
+"per": 0.0,
+"spelling": null
+},
+"voici le sapin|.": {
+"h": "6b993136b8ab83a9",
+"say": "Voici le sapin.",
+"per": 0.0,
+"spelling": null
+},
+"voici le voilier|.": {
+"h": "2dd6eed05637751c",
+"say": "Voici le voilier.",
+"per": 0.0,
+"spelling": null
+},
 "voici un arbre|.": {
 "h": "aad6935c8c64b345",
 "say": "Voici un arbre !",
@@ -1418,6 +3488,12 @@
 "voici un bateau|.": {
 "h": "c5203d4e2017a27e",
 "say": "Voici un bateau !",
+"per": 0.0,
+"spelling": null
+},
+"voici un canard sur l'eau|.": {
+"h": "a112f0e165e2cb90",
+"say": "Voici un canard sur l'eau.",
 "per": 0.0,
 "spelling": null
 },
@@ -1442,6 +3518,12 @@
 "voici un oiseau|.": {
 "h": "01d02e8ed7572033",
 "say": "Voici un oiseau !",
+"per": 0.0,
+"spelling": null
+},
+"voici un papillon sur une feuille|.": {
+"h": "aa91bcab484982f9",
+"say": "Voici un papillon sur une feuille.",
 "per": 0.0,
 "spelling": null
 },
@@ -1478,6 +3560,282 @@
 "voici une voiture|.": {
 "h": "c44cd8a022d95559",
 "say": "Voici une voiture !",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'aimant en entier|.": {
+"h": "96dab2323f247097",
+"say": "Voilà l'aimant en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'ancre en entier|.": {
+"h": "4c40e55110d81895",
+"say": "Voilà l'ancre en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'étoile en entier|.": {
+"h": "962ac59cd7abd6db",
+"say": "Voilà l'étoile en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'ours en entier|.": {
+"h": "0a194be419363dc1",
+"say": "Voilà l'ourse en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la bouée en entier|.": {
+"h": "10f422edbbd96dcf",
+"say": "Voilà la bouée en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la cabane en entier|.": {
+"h": "da4bff821d1099e4",
+"say": "Voilà la cabane en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la chaise en entier|.": {
+"h": "90d0104ee2484bad",
+"say": "Voilà la chaise en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la coccinelle en entier|.": {
+"h": "56711b28ac97ea46",
+"say": "Voilà la coccinelle en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la couronne en entier|.": {
+"h": "58299e8585dbe0fb",
+"say": "Voilà la couronne en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la feuille en entier|.": {
+"h": "b8ce3c7e1433c93c",
+"say": "Voilà la feuille en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la fleur en entier|.": {
+"h": "d4ccdef88c3e9dae",
+"say": "Voilà la fleur en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la goutte d'eau en entier|.": {
+"h": "9687285c8a103979",
+"say": "Voilà la goutte d'eau en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la grenouille en entier|.": {
+"h": "f6be4067db98542a",
+"say": "Voilà la grenouille en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la tomate en entier|.": {
+"h": "682dcdc94fd3a4b8",
+"say": "Voilà la tomate en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la tulipe en entier|.": {
+"h": "bc8305687fae4218",
+"say": "Voilà la tulipe en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le cadeau en entier|.": {
+"h": "2fa95826295d5a2c",
+"say": "Voilà le cadeau en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le chapeau en entier|.": {
+"h": "ab1bb18a90ed5444",
+"say": "Voilà le chapeau en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le chat en entier|.": {
+"h": "d9461ecd309fa015",
+"say": "Voilà le cha en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le château en entier|.": {
+"h": "ad4ee58875cd44dd",
+"say": "Voilà le château en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le cochon en entier|.": {
+"h": "2aeb6dd02eaa125d",
+"say": "Voilà le cochon en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le cœur en entier|.": {
+"h": "90cbb08558c99dea",
+"say": "Voilà le cœur en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le crabe en entier|.": {
+"h": "f3d004d3ebb85677",
+"say": "Voilà le crabe en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le fantôme en entier|.": {
+"h": "4ebcf62e02e9b1e6",
+"say": "Voilà le fantôme en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le flocon de neige en entier|.": {
+"h": "4583c94836fc969f",
+"say": "Voilà le flocon de neige en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le hibou en entier|.": {
+"h": "0a7b78de266bb6e4",
+"say": "Voilà leu hibou en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le koala en entier|.": {
+"h": "abbf53fc2a2b6b06",
+"say": "Voilà le koala en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le lapin en entier|.": {
+"h": "b3c3202f61120d84",
+"say": "Voilà le lapin en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le lion en entier|.": {
+"h": "426a978be8a7535e",
+"say": "Voilà le lion en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le loup en entier|.": {
+"h": "c642976c8be6b607",
+"say": "Voilà le lou en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le manchot en entier|.": {
+"h": "9ad3399cf12fe85f",
+"say": "Voilà le manchô en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le nounours en entier|.": {
+"h": "8f369fb695c9147a",
+"say": "Voilà le nounourse en entier.",
+"per": 0.053,
+"spelling": null
+},
+"voilà le panda en entier|.": {
+"h": "243ecca7ec1b3830",
+"say": "Voilà le panda en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le papillon en entier|.": {
+"h": "1120e28b0d8cfc84",
+"say": "Voilà le papillon en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le petit gâteau en entier|.": {
+"h": "dc0f8856e673662a",
+"say": "Voilà le petit gâteau en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le poussin en entier|.": {
+"h": "ef208e38d48b6ace",
+"say": "Voilà le poussin en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le renard en entier|.": {
+"h": "fb1074ce84526c6e",
+"say": "Voilà le renard en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le réveil en entier|.": {
+"h": "aefa2c480dd0b12f",
+"say": "Voilà le réveil en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le robot en entier|.": {
+"h": "219dfc687e012a6e",
+"say": "Voilà le robot en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le sac à dos en entier|.": {
+"h": "d89bf2d2b27d1235",
+"say": "Voilà le sac à dos en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le sapin en entier|.": {
+"h": "7900608c5e182736",
+"say": "Voilà le sapin en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le singe en entier|.": {
+"h": "3b32cc130a83cb82",
+"say": "Voilà le singe en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le soleil en entier|.": {
+"h": "162e27b4a64a8a81",
+"say": "Voilà le soleil en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le tee-shirt en entier|.": {
+"h": "1a55ea5d9c486c37",
+"say": "Voilà le ticheurte en entier.",
+"per": 0.105,
+"spelling": null
+},
+"voilà le tigre en entier|.": {
+"h": "f196c6a65b99a43e",
+"say": "Voilà le tigre en entier.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le tournesol en entier|.": {
+"h": "029341eafeaef6e4",
+"say": "Voilà le tournesol en entier.",
+"per": 0.048,
+"spelling": null
+},
+"voilà les lunettes en entier|.": {
+"h": "7f7efbcfe72e4f53",
+"say": "Voilà les lunettes en entier.",
 "per": 0.0,
 "spelling": null
 },
@@ -3104,12 +5462,6 @@
 "c'est une étoile filante|.": {
 "h": "47d7633360b8aa8c",
 "say": "C'est une étoile filante.",
-"per": 0.0,
-"spelling": null
-},
-"c'est une étoile|.": {
-"h": "fadfc53c25ba92fe",
-"say": "C'est une étoile.",
 "per": 0.0,
 "spelling": null
 },
@@ -19997,6 +22349,12 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est une étoile|.": {
+"h": "498e2976ccb0c7e5",
+"say": "C'est une étoile !",
+"per": 0.0,
+"spelling": null
+},
 "c'est|,": {
 "h": "15e44b4b76152085",
 "say": "c'est :",
@@ -23123,6 +25481,12 @@
 "per": 0.0,
 "spelling": null
 },
+"laquelle|?": {
+"h": "31bd988026b2f1c2",
+"say": "Laquelle ?",
+"per": 0.0,
+"spelling": null
+},
 "le bac jaune|.": {
 "h": "71cf94794827753c",
 "say": "Le bac jaune.",
@@ -23562,8 +25926,8 @@
 "spelling": null
 },
 "le manchot|.": {
-"h": "ffde8b635bc5e35b",
-"say": "le manchot",
+"h": "dcd5808fc244af58",
+"say": "le manchô",
 "per": 0.0,
 "spelling": null
 },
@@ -24360,9 +26724,9 @@
 "spelling": null
 },
 "manchot|.": {
-"h": "8caf2f6e9ecdb52a",
-"say": "manchot.",
-"per": 0.0,
+"h": "bc673f82969a35b5",
+"say": "manchô.",
+"per": 0.125,
 "spelling": null
 },
 "mandarine|.": {
@@ -26189,6 +28553,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison au bord d'une flaque cherche ton reflet où est ta tête|?": {
+"h": "22e8191492356e6d",
+"say": "Ton défi pour la maison : Au bord d'une flaque, cherche ton reflet, où est ta tête ?",
+"per": 0.045,
+"spelling": null
+},
 "ton défi pour la maison au goûter partage les biscuits de la famille chacun la même part|.": {
 "h": "55add080327b4941",
 "say": "Ton défi pour la maison : Au goûté, partage les biscuits de la famille : chacun la même part.",
@@ -26288,6 +28658,12 @@
 "ton défi pour la maison cherche dans la maison trois choses qui commencent par le même son|.": {
 "h": "ac2a4f297e6a8f91",
 "say": "Ton défi pour la maison : Cherche dans la maison trois choses qui commencent par le même son.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison cherche dans la maison trois choses qui ont deux moitiés pareilles|.": {
+"h": "abef85bf83f637c4",
+"say": "Ton défi pour la maison : Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -26441,6 +28817,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison devant le miroir lève un bras puis tire la langue que fait ton reflet|?": {
+"h": "1fac78bc2357389b",
+"say": "Ton défi pour la maison : Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison devant le miroir touche ton nez ta bouche tes oreilles et dis leur nom|.": {
 "h": "079d332b871e0a39",
 "say": "Ton défi pour la maison : Devant le miroir, touche ton né, ta bouche, tes oreilles, et dis leur nom.",
@@ -26559,6 +28941,12 @@
 "h": "fc28c5a9bc83853f",
 "say": "Ton défi pour la maison : Mets di cuillères sur la table, puis enlèves-en trois.",
 "per": 0.021,
+"spelling": null
+},
+"ton défi pour la maison mets de la peinture sur une moitié de feuille plie-la puis ouvre-la|.": {
+"h": "961085c6a7cf228d",
+"say": "Ton défi pour la maison : Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
+"per": 0.018,
 "spelling": null
 },
 "ton défi pour la maison mets une cuillère devant chaque assiette une par une|.": {
@@ -26744,6 +29132,12 @@
 "ton rond tourne dans l'autre sens|.": {
 "h": "dab89e85cc75d923",
 "say": "Ton rond tourne dans l'autre sens.",
+"per": 0.0,
+"spelling": null
+},
+"ton trait va un peu trop loin|.": {
+"h": "80116e7f57b1d274",
+"say": "Ton trait va un peu trop loin.",
 "per": 0.0,
 "spelling": null
 },
@@ -32117,12 +34511,6 @@
 "per": 0.0,
 "spelling": null
 },
-"laquelle|?": {
-"h": "31bd988026b2f1c2",
-"say": "Laquelle ?",
-"per": 0.0,
-"spelling": null
-},
 "le bac blanc c'est pour le verre les bouteilles les pots et les bocaux|.": {
 "h": "41fffb83de079228",
 "say": "Le bac blanc, c'est pour le verre : les bouteilles, les pots et les bocaux.",
@@ -36300,8 +38688,8 @@
 "spelling": null
 },
 "un manchot sur la lave|?": {
-"h": "e5dc6c6cb44e1f6e",
-"say": "Un manchot sur la lave ?",
+"h": "bf753d6da88afec4",
+"say": "Un manchô sur la lave ?",
 "per": 0.0,
 "spelling": null
 },
@@ -40464,8 +42852,8 @@
 "spelling": null
 },
 "deux manchots|.": {
-"h": "63228a572296e4b8",
-"say": "deux manchots.",
+"h": "526862fa99647a0e",
+"say": "deux manchô.",
 "per": 0.1,
 "spelling": null
 },
@@ -41532,8 +43920,8 @@
 "spelling": null
 },
 "est sous le manchot|.": {
-"h": "1d54eafd058704e0",
-"say": "est sous le manchot.",
+"h": "9e78d447f54959dc",
+"say": "est sous le manchô.",
 "per": 0.0,
 "spelling": null
 },
@@ -42120,8 +44508,8 @@
 "spelling": null
 },
 "est sur le manchot|.": {
-"h": "413ea46418e28261",
-"say": "est sur le manchot.",
+"h": "780ad8c6258ddaa6",
+"say": "est sur le manchô.",
 "per": 0.0,
 "spelling": null
 },
@@ -42924,8 +45312,8 @@
 "spelling": null
 },
 "et le manchot|.": {
-"h": "abfc0c5565b50ab4",
-"say": "et le manchot.",
+"h": "6572d8c1fe95ff43",
+"say": "et le manchô.",
 "per": 0.0,
 "spelling": null
 },
@@ -44490,8 +46878,8 @@
 "spelling": null
 },
 "le manchot|": {
-"h": "ffde8b635bc5e35b",
-"say": "le manchot",
+"h": "dcd5808fc244af58",
+"say": "le manchô",
 "per": 0.0,
 "spelling": null
 },
@@ -44910,8 +47298,8 @@
 "spelling": null
 },
 "manchot commence par|,": {
-"h": "432d629bf6ef6fb4",
-"say": "Manchot commence par :",
+"h": "b05e34416201302d",
+"say": "Manchô commence par :",
 "per": 0.0,
 "spelling": null
 },
@@ -48096,9 +50484,9 @@
 "spelling": null
 },
 "trois manchots|.": {
-"h": "622a2f8002e93237",
-"say": "trois manchots.",
-"per": 0.083,
+"h": "780502fb4fb2a3a1",
+"say": "trois manchô.",
+"per": 0.0,
 "spelling": null
 },
 "trois mandarines|.": {
@@ -57680,12 +60068,6 @@
 "suis le crayon de basile avec ton doigt|.": {
 "h": "87c59abd9247924c",
 "say": "Suis le crayon de Basile avec ton doigt.",
-"per": 0.0,
-"spelling": null
-},
-"ton trait va un peu trop loin|.": {
-"h": "80116e7f57b1d274",
-"say": "Ton trait va un peu trop loin.",
 "per": 0.0,
 "spelling": null
 },
