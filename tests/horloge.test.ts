@@ -142,7 +142,8 @@ function jouer(it: Item, accompagne = false) {
   const reps: Rep = [], dits: string[] = [];
   const stage = document.createElement("div");
   document.body.replaceChildren(stage);
-  app.data = { settings: { accompanied: accompagne } } as never;
+  // les données restent entières : les fichiers de tests se suivent dans n'importe quel ordre, avec la même appli
+  app.data = { ...app.data, settings: { ...app.data.settings, accompanied: accompagne } };
   const view = { stage, rng: makeRng(3), say: async (t: string) => { dits.push(t); }, answer: (juste: boolean, _el: unknown, dit?: string) => { reps.push({ juste, dit }); }, hintStep: () => 0, finJouee: () => {}, etape: () => {} } as never;
   horloge.render(it, view);
   const toucher = (sel: string) => { const e = stage.querySelector(sel); if (!e) throw new Error(`rien ne répond à ${sel}`); e.dispatchEvent(new MouseEvent("click", { bubbles: true })); };

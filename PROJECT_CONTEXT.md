@@ -787,6 +787,10 @@ Dette connue (rien de bloquant) :
   d'autres Chrome à côté.
 - Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
   de conclure à un bug.
+- Tests unitaires : la CI n'ouvre pas les fichiers dans le même ordre que la machine de travail, et l'appli (`app.data`) est
+  partagée entre eux. Constaté au lot 4 : un test qui laissait des données incomplètes passait ici et faisait échouer 24
+  autres tests dans la CI. Un test garde les données entières, ou les remet. Pour rejouer l'ordre de la CI : copier le dépôt dans
+  `/dev/shm` (un dossier y est lu du dernier fichier créé au premier), avec les tests créés dans l'ordre inverse du journal.
 
 ### 8.6 Limites connues, acceptées jusqu'ici
 
