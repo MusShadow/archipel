@@ -90,6 +90,8 @@ export const DEFIS_PREMIERS_PAS: Record<string, string[]> = {
   chants: ["Frappe dans tes mains les syllabes des prénoms de la famille.", "Chante une chanson en tapant dans tes mains."],
   sons: ["Trace une lettre dans la farine ou le sable, en disant le son qu'elle fait.", "Avec un adulte, cherche dans la maison des choses qui commencent comme moto."],
   theatre: ["Joue à « devine mon émotion » : fais une grimace, l'adulte devine.", "Raconte un moment qui t'a fait rire aujourd'hui."],
+  corps: ["Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.", "Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom."],
+  espace: ["Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?", "Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger."],
 };
 export const DEFIS: Record<string, string[]> = {
   marche: [
@@ -176,6 +178,16 @@ export const DEFIS: Record<string, string[]> = {
     "Joue à « devine mon émotion » : fais une grimace, l'adulte devine.",
     "Raconte un moment où tu as été très content aujourd'hui.",
     "Cache un jouet sous une tasse quand ton doudou « ne regarde pas » : où va-t-il chercher ?",
+  ],
+  corps: [
+    "Joue à « Pico a dit » : Pico a dit, touche ton coude ! Pico a dit, plie les genoux !",
+    "Pose ta main sur ton cœur, cours un peu, puis recommence. Il bat plus vite ?",
+    "Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+  ],
+  espace: [
+    "Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde, ou en croissant ?",
+    "Avec une lampe et un ballon, fais le jour et la nuit : la lampe, c'est le Soleil, et le ballon tourne.",
+    "Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
   ],
   dessin: [
     "Redessine sur une feuille le dessin que tu as fait avec Kiki.",

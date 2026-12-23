@@ -7,10 +7,12 @@ import { atelierdrapeaux } from "./atelierdrapeaux";
 import { bip, bipStickerSVG } from "./bip";
 import { chants, emojiStickerSVG } from "./chants";
 import { chiffres, chiffreStickerSVG } from "./chiffres";
+import { corps, corpsStickerSVG } from "./corps";
 import { dechets } from "./dechets";
 import { dechetsStickerSVG } from "./dechets_art";
 import { drapeau, flagStickerSVG } from "./drapeau";
 import { ecrire, lettreStickerSVG } from "./ecrire";
+import { espace, espaceStickerSVG } from "./espace";
 import { sons, sonStickerSVG } from "./sons";
 import { flotte } from "./flotte";
 import { formes } from "./formes";
@@ -28,7 +30,7 @@ import { triStickerSVG } from "./tri_art";
 import { volcan } from "./volcan";
 import { volcanStickerSVG } from "./volcan_art";
 
-export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, ecrire];
+export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, corps, espace, ecrire];
 export const ACTIVITY_BY_ID: Record<string, ActivityModule<any>> = Object.fromEntries(ACTIVITIES.map((a) => [a.id, a]));
 export const ACTIVITIES_BY_ISLAND: Record<string, ActivityModule<any>[]> = {};
 for (const a of ACTIVITIES) (ACTIVITIES_BY_ISLAND[a.island] ??= []).push(a);
@@ -46,7 +48,7 @@ export const META_BY_ID: Record<string, ActivityMeta> = Object.fromEntries(META.
 export const dortEncore = (id: string) => { const nom = ISLAND_SPOKEN[id]; return `${nom.charAt(0).toUpperCase()}${nom.slice(1)} dort encore. ${id === "port" ? "Il" : "Elle"} se réveillera bientôt !`; };
 export const ISLAND_SPOKEN: Record<string, string> = {
   nombres: "l'île des Nombres", mots: "l'île des Mots", port: "le Port des Voyages", enigmes: "l'île des Énigmes",
-  decouvertes: "l'île des Découvertes", atelier: "l'île de l'Atelier", coeur: "l'île du Cœur",
+  decouvertes: "l'île des Découvertes", atelier: "l'île de l'Atelier", coeur: "l'île du Cœur", ciel: "l'île du Ciel",
 };
 
 // Les gommettes sont stockées sans dessin (type + référence) et redessinées à l'affichage.
@@ -69,6 +71,8 @@ export function stickerArt(kind: string, ref?: string): string {
   if (kind === "lettre") return lettreStickerSVG(ref);
   if (kind === "son") return sonStickerSVG(ref);
   if (kind === "chiffre") return chiffreStickerSVG(ref);
+  if (kind === "corps") return corpsStickerSVG(ref);
+  if (kind === "espace") return espaceStickerSVG(ref);
   return appleStickerSVG();
 }
 export const departStickerSVG = () => `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="38" r="33" fill="#E6DAC4"/><circle cx="35" cy="35" r="33" fill="#fff" stroke="#E4D9C5" stroke-width="1.5"/><g transform="translate(9 9) scale(0.62)">${portraitSVG("plume")}</g></svg>`;

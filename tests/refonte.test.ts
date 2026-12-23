@@ -61,9 +61,9 @@ describe("compagnons de voyage", () => {
 });
 
 describe("dessins de la livraison 2", () => {
-  test("la carte : la mer, les sept îles avec leur centre, le soleil et la lune", () => {
+  test("la carte : la mer, les huit îles avec leur centre, le soleil et la lune", () => {
     expect(ELEMENTS["carte/mer"]).toBeDefined();
-    for (const id of ["nombres", "mots", "port", "enigmes", "decouvertes", "atelier", "coeur"]) expect(ELEMENTS[`carte/ile-${id}`]?.points?.centre).toBeDefined();
+    for (const id of ["nombres", "mots", "port", "enigmes", "decouvertes", "atelier", "coeur", "ciel"]) expect(ELEMENTS[`carte/ile-${id}`]?.points?.centre).toBeDefined();
     expect(ELEMENTS["carte/soleil"]).toBeDefined();
     expect(ELEMENTS["carte/lune"]).toBeDefined();
   });

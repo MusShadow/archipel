@@ -13,14 +13,13 @@ import type { Rng } from "../core";
 import { app } from "../app";
 import { emoji } from "../lexique";
 import { nombreDeChoix, premiersPas } from "../parcours";
-import { longPress } from "../screens/common";
 import { sfx } from "../services";
 import { MOTS_SONS, PREMIERS_MOTS, REPERES, aApprendre, aReviser, capitale, defendable, estDigramme, jourDe, noterSon, presentes, resteDuJour, type MotSons } from "../sons";
 import { groupeATracer, type Glyphe } from "../traces";
-import { glow, h, icon, sleep } from "../ui";
-import { imgHTML } from "../design/dessins";
+import { glow, h, sleep } from "../ui";
 import { son } from "../voix";
 import { phrasesTrace, seanceDe, svgModele, tracer, zoneTrace, type SeanceTrace } from "./trace_commun";
+import { TEMPS_DE_DIRE, ditToutSeul, reponsesDites } from "./voix_haute";
 
 export type Kind = "montrer" | "chasse" | "dire" | "tracer" | "premier" | "composer" | "lire";
 export interface SonItem extends Item {
@@ -86,8 +85,6 @@ export const PHRASES_SONS = {
   lireDebut: (g: string) => `Le mot commence par : ${son(g)}. Continue, un son après l'autre.`,
 };
 const PART_SONS_NEUFS = 0.6;
-const APPUI_ADULTE = 1200; // comme le cadenas de l'espace parent : un doigt d'enfant qui traîne ne valide rien
-const TEMPS_DE_DIRE = 2600; // le temps de répondre tout haut, avant que les coquillages parlent
 
 // ---------- Dessins ----------
 export const glypheSon = (g: string): Glyphe => groupeATracer(capitale(g), 26)!;
@@ -313,22 +310,11 @@ function rendreChasse(item: SonItem, view: View) {
 function rendreDire(item: SonItem, view: View) {
   const modele = h("div", { class: "card sn-lettre sn-modele", role: "img", "aria-label": nomLettre(item.cible), html: lettre(item.cible, item.script) });
   const question = h("div", { class: "sn-question" }, modele, h("div", { class: "sn-repere petit", "aria-hidden": "true" }));
-  const row = h("div", { class: "sn-coquilles" });
-  item.choix!.forEach((g, i) => {
-    const teinte = COQUILLES[i];
-    const b = h("button", { type: "button", class: "card sn-coquille", "data-t": g, "data-say": son(g), "aria-label": `Coquillage ${teinte.nom}`, html: imgHTML(`activites/coquille-${teinte.id}`) });
-    b.addEventListener("click", () => view.answer(g === item.cible, b, g === item.cible ? undefined : PHRASES_SONS.erreurCoquillage(g, item.cible)));
-    // réécouter est ici la moitié du jeu : un vrai bouton sous le coquillage, pas un petit haut-parleur dans son coin
-    row.appendChild(h("div", { class: "sn-coq" }, b, h("button", { type: "button", class: "sn-ecouter", "data-ecouter": "", "aria-label": `Écouter le coquillage ${teinte.nom}`, html: icon("sound", "#12737B", 2.4) })));
-  });
-  const scene = h("div", { class: "sn-dire" }, question, row);
-  // Mode accompagné : l'adulte a entendu le bon son. Un appui long, pour que ce bouton ne soit pas une réponse au hasard.
-  if (app.data?.settings.accompanied) {
-    const b = h("button", { type: "button", class: "sn-adulte", "data-adulte": "", "aria-label": "Pour l'adulte : l'enfant a dit le son tout seul (maintenir appuyé)" }, h("span", { class: "sn-jauge", "aria-hidden": "true" }), h("span", {}, "Dit tout seul"));
-    longPress(b, APPUI_ADULTE, () => { item.guess = 0; item.form = "recit"; view.answer(true, modele); });
-    question.appendChild(b);
-  }
-  view.stage.appendChild(scene);
+  const adulte = ditToutSeul(item, view, modele, "le son");
+  if (adulte) question.appendChild(adulte);
+  const coquilles = item.choix!.map((g, i) => ({ id: g, dit: son(g), image: `activites/coquille-${COQUILLES[i].id}`, nom: `le coquillage ${COQUILLES[i].nom}` }));
+  const rang = reponsesDites(coquilles, ({ id: g }, b) => view.answer(g === item.cible, b, g === item.cible ? undefined : PHRASES_SONS.erreurCoquillage(g, item.cible)));
+  view.stage.appendChild(h("div", { class: "sn-dire" }, question, rang));
 }
 interface Atelier { nettoyer(): void; poser(i: number, g: string): void; prochaine(): number; tuile(g: string): HTMLElement | undefined }
 const ATELIERS = new WeakMap<HTMLElement, Atelier>();
@@ -606,12 +592,6 @@ export const SONS_CSS = `
 .sn-modele:has(.sn-cap.deux + .sn-min) .sn-cap{width:74%}
 .sn-dire{display:flex;align-items:center;justify-content:center;gap:max(20px,calc(var(--u) * 48));width:100%}
 .sn-question{flex:none;display:flex;flex-direction:column;align-items:center;gap:max(8px,calc(var(--u) * 14))}
-.sn-coquilles{display:flex;justify-content:center;gap:max(12px,calc(var(--u) * 20))}
-.sn-coq{display:flex;flex-direction:column;align-items:center;gap:max(8px,calc(var(--u) * 12))}
-.sn-coquille{width:max(120px,calc(var(--u) * 200));aspect-ratio:1;display:flex;align-items:center;justify-content:center}
-.sn-coquille img{width:80%;height:80%;object-fit:contain}
-.sn-ecouter{width:max(78px,calc(var(--u) * 84));aspect-ratio:1;border-radius:50%;background:#fff;border:2.5px solid #A9DFE3;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:var(--ombre-douce)}
-.sn-ecouter svg{width:52%!important;height:52%!important}
 .sn-chasse{display:grid;grid-template-columns:repeat(3,auto);gap:max(12px,calc(var(--u) * 22));justify-content:center}
 .sn-chasse .sn-lettre{width:max(104px,calc(var(--u) * 168));aspect-ratio:1}
 .sn-chasse .trouve{border-color:var(--juste);box-shadow:0 0 0 max(4px,calc(var(--u) * 6)) var(--juste-halo),var(--ombre-douce)}
@@ -632,7 +612,6 @@ export const SONS_CSS = `
 .sn-panneau{flex:none}
 @media (orientation:portrait){
 .sn-dire{flex-direction:column}
-.sn-coquille{width:max(150px,calc(var(--u) * 260))}
 .sn-haut{flex-direction:column}
 .sn-tuiles.deux{max-width:calc(var(--n) * (max(80px,calc(var(--u) * 128)) + max(8px,calc(var(--u) * 14))))}
 .sn-lecon-jeu{flex-direction:column}
@@ -647,8 +626,5 @@ export const SONS_CSS = `
 .sn-tuile.used{visibility:hidden}
 .sn-image{flex:none}
 .sn-mot{letter-spacing:.06em}
-.sn-adulte{position:relative;flex:none;min-height:48px;padding:6px 14px;border-radius:14px;border:2px solid var(--bord,#D9CBB0);background:rgba(255,253,248,.92);font:600 15px/1.2 Inter,system-ui,sans-serif;color:#4A5468;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
-.sn-adulte span{position:relative}
-.sn-adulte .sn-jauge{position:absolute;inset:0;background:#CFEBDD;transform-origin:left;transform:scaleX(var(--p,0))}
 @media (prefers-reduced-motion:reduce){.sn-repere{transition:none;transform:none}.sn-case{transition:none}}
 `;

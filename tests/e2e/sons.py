@@ -122,7 +122,7 @@ MESURES_JS = """() => {
     const r = el.getBoundingClientRect();
     if (!r.width || getComputedStyle(el).visibility === 'hidden') continue;
     if (r.left < -1 || r.top < -1 || r.right > vw + 1 || r.bottom > vh + 1) out.push('hors écran : ' + el.className);
-    if (el.matches('button:not(.sn-adulte)') && (r.width < 78 || r.height < 78)) out.push('cible trop petite : ' + el.className + ' ' + Math.round(r.width) + '×' + Math.round(r.height));
+    if (el.matches('button:not(.vh-adulte)') && (r.width < 78 || r.height < 78)) out.push('cible trop petite : ' + el.className + ' ' + Math.round(r.width) + '×' + Math.round(r.height));
     // l'hôte (sans sa marge transparente) ne couvre pas une cible
     if (hote && el.matches('button') && r.left < hote.right - hote.width * .12 && r.bottom > hote.top + hote.height * .22 && r.top < hote.bottom) out.push('sous Mona : ' + el.className);
   }
@@ -195,12 +195,12 @@ with sync_playwright() as p:
     check(any(t.startswith("Ce coquillage dit…") for t in dits(page)), "un autre coquillage : Mona dit ce qu'on entend")
     page.wait_for_timeout(1100)
     check(len(set(dits(page)[-3:])) == 3 and all(len(t) <= 4 for t in dits(page)[-3:]), "puis les coquillages sont redits, sans rien toucher")
-    n = len(dits(page)); page.locator(".sn-ecouter").nth(1).click(); page.wait_for_timeout(250)
+    n = len(dits(page)); page.locator(".vh-ecouter").nth(1).click(); page.wait_for_timeout(250)
     check(dits(page)[n:] == [dits(page)[-1]] and page.evaluate("() => window.__archipelTest.n") == 2, "le haut-parleur sous un coquillage le fait réentendre, sans répondre")
     page.wait_for_timeout(300); page.click('.stage [data-t="s"]'); check(suivant(page, 2, "dire"), "puis le bon coquillage")
     # l'adulte : un appui court ne fait rien, un appui long valide
     attendre(page, 3)
-    b = page.locator(".sn-adulte").bounding_box()
+    b = page.locator(".vh-adulte").bounding_box()
     check(bool(b) and b["height"] >= 48, "le bouton de l'adulte « Dit tout seul » est là (mode accompagné)")
     page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2); page.wait_for_timeout(400)
     check(page.evaluate("() => window.__archipelTest.n") == 3, "un appui court sur « Dit tout seul » ne fait rien")

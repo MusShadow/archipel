@@ -96,18 +96,19 @@ test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous prés
   for (const b of boites) { expect(b.x0).toBeGreaterThan(0); expect(b.x1).toBeLessThan(CADRE.l); expect(b.y1).toBeLessThan(CADRE.h); }
 });
 
-// Livraison 3 : les sept îles ont leur écran dessiné ; la fenêtre d'activités de la v1 ne sert plus.
+// Livraison 3 : les îles ont leur écran dessiné (huit depuis la livraison 6, lot 3) ; la fenêtre d'activités de la v1 ne sert plus.
 const TITRES_LIEUX: Record<string, string> = {
   marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter", chiffres: "Les chiffres de Basile",
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires", sons: "Les sons",
   formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico",
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
-  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme",
+  dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
+  espace: "Le voyage dans l'espace",
 };
 const IPAD = [{ l: 1194, h: 834 }, { l: 1180, h: 820 }, { l: 1210, h: 834 }, { l: 834, h: 1194 }, { l: 820, h: 1180 }, { l: 1366, h: 1024 }, { l: 1024, h: 1366 }];
 
-test("les sept îles sont dessinées : décor, lieux, remplissages, étiquettes, et l'hôte qui salue reste à l'écran, même en portrait", () => {
+test("les huit îles sont dessinées : décor, lieux, remplissages, étiquettes, et l'hôte qui salue reste à l'écran, même en portrait", () => {
   for (const ile of Object.values(ILES_V2)) {
     const q = ile.quartiers[0];
     const d = DECORS_ILES[ile.id];

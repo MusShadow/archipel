@@ -154,7 +154,7 @@ def face_pico():
 FACES = {"plume": face_plume, "basile": face_basile, "mona": face_mona, "octave": face_octave,
          "rico": face_rico, "kiki": face_kiki, "pico": face_pico}
 TINTS = {"plume": "#D5F1F3", "basile": "#DCE9FB", "mona": "#FFE2D6", "octave": "#D9F2E5",
-         "rico": "#E7E0FA", "kiki": "#FFF0C9", "pico": "#FADCE9"}
+         "rico": "#E7E0FA", "kiki": "#FFF0C9", "pico": "#FADCE9", "nova": "#DCE1F7"}
 
 def medallion(name, size, ring=None):
     ring_svg = circle(42, 42, 40.5, fill="none", stroke=ring, stroke_width=3) if ring else ""

@@ -87,8 +87,8 @@ def butterfly(R, x, y, c="#FFC145", s=1.0, flip=False, open_=1.0):
     flat(R, R.line_mask([(x, y - 6 * s), (x - 3 * s, y - 12 * s)], 0.9, smooth_it=False), "#4A3A2E")
     flat(R, R.line_mask([(x, y - 6 * s), (x + 3 * s, y - 12 * s)], 0.9, smooth_it=False), "#4A3A2E")
 
-def cloud(R, x, y, s=1.0, seed=1):
-    if noter("nuages", (x, y, s, seed)):
+def cloud(R, x, y, s=1.0, seed=1, c="#FFFFFF"):
+    if noter("nuages", (x, y, s, seed) if c == "#FFFFFF" else (x, y, s, seed, c)):
         return
     r = rng(seed)
     blobs = [(0, 0, 34), (36, -12, 40), (78, -2, 32), (104, 10, 22), (-30, 10, 22), (50, 14, 30)]
@@ -104,7 +104,7 @@ def cloud(R, x, y, s=1.0, seed=1):
         R.paint(m, "#FFFFFF", Mat(puff=18 * s, spec=0.0, rim=0.1),
                 decal=[(R.mask(ellipse(x + 40 * s, y + 22 * s, 90 * s, 12 * s)), "#DCE8F4", 6)])
     else:
-        R.paint(m, "#FFFFFF", Mat(puff=16 * s, line=False, tex=0.5))
+        R.paint(m, c, Mat(puff=16 * s, line=False, tex=0.5))
 
 FUMEE_LOIN = ((962, 160, 9), (970, 146, 11), (982, 132, 13))  # le panache du volcan, sur l'île au loin
 

@@ -105,7 +105,7 @@ Les trois sont embarquées dans l'appli (licence SIL OFL).
 
 ## Personnages
 
-Plume et les sept hôtes sont dessinés **en entier**, avec la même lumière et la même matière que le décor. Chacun garde les signes de la v1 et a cinq expressions. Voir `guide-personnages.md`.
+Plume et les huit hôtes sont dessinés **en entier**, avec la même lumière et la même matière que le décor. Chacun garde les signes de la v1 (Nova, arrivée avec l'île du Ciel, a les siens) et a cinq expressions. Voir `guide-personnages.md`.
 
 ## Mouvement
 

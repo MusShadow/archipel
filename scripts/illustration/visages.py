@@ -20,6 +20,8 @@ PERSOS = {
     "pico": (lambda R, x, y, s, e: H.pico(R, x, y, s, expr=e), (110, 160), (110, 126), 70),
     "plume": (lambda R, x, y, s, e: P.plume(R, x, y, s, pose="vol", expr=e), (160, 150), (218, 112), 58),
 }
+# Nova (livraison 6, lot 3) ne joue pas au théâtre : seulement son médaillon
+MEDAILLONS = {"nova": (lambda R, x, y, s, e: H.nova(R, x, y, s, expr=e), (110, 160), (110, 98), 72)}
 # émotion du théâtre → expression de l'atelier
 EMOTIONS = {"content": "content", "joie": "rieur", "triste": "triste", "colere": "colere", "peur": "peur", "surprise": "surpris", "decu": "decu"}
 
@@ -32,7 +34,7 @@ SERRE = {
 }
 
 def portrait(R, nom, expr):
-    fn, (ax, ay), (hx, hy), r = PERSOS[nom]
+    fn, (ax, ay), (hx, hy), r = {**PERSOS, **MEDAILLONS}[nom]
     s = RAYON / r
     if expr != "content":
         (hx, hy), z = SERRE[nom]
@@ -75,6 +77,7 @@ def signes(R, nom, expr):
 
 ELEMENTS = {f"visages/{nom}-{emo}": dict(cadre=CADRE, dessin=(lambda R, nom=nom, e=e: portrait(R, nom, e)), qualite=88)
             for nom in PERSOS for emo, e in EMOTIONS.items()}
+ELEMENTS.update({f"visages/{nom}-content": dict(cadre=CADRE, dessin=(lambda R, nom=nom: portrait(R, nom, "content")), qualite=88) for nom in MEDAILLONS})
 
 
 # ---------------------------------------------------------------------------- lisibilité

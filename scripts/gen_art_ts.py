@@ -16,6 +16,7 @@ faces = {k: fn() for k, fn in FACES.items()}
 faces["plume"] = face_plume_b()
 
 # ---- static map base (same layout as the mockup), Plume and dynamic parts excluded
+# (la carte de la v1 ; celle de la v2, à huit îles, est dans src/carte.ts et scripts/illustration/carte.py)
 SEA, SEA_D, SAND = "#BFE8EE", "#A6DCE5", "#F6E7C8"
 islands = [
     ("nombres", 250, 340, 120, 82, 3, "#3D8BEA", "#D3E5FB", "basile", "Île des Nombres"),
@@ -97,7 +98,5 @@ out += "export const LANDMARKS: Record<string, string> = " + json.dumps(landmark
 out += "export const MEDALS: Record<string, string> = " + json.dumps(medals, ensure_ascii=False) + ";\n"
 out += "export const PICO_SPIKES = " + json.dumps(pico_spikes) + ";\n"
 out += "export const PICO_FACE = " + json.dumps(pico_face, ensure_ascii=False) + ";\n"
-out += "export const ISLANDS = " + json.dumps([dict(id=k, cx=cx, cy=cy, rx=rx, ry=ry, color=col, tint=tint, host=ch, label=label)
-                                             for k, cx, cy, rx, ry, seed, col, tint, ch, label in islands], ensure_ascii=False) + " as const;\n"
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "art_static.ts"), "w").write(out)
 print(len(out))

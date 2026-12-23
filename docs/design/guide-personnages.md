@@ -1,6 +1,6 @@
 # Guide des personnages d'Archipel 2
 
-Plume et les hôtes des sept îles, redessinés pour la v2 dans la finition album (voir `identite-visuelle.md`). Ce sont les mêmes personnages que dans la v1, avec les mêmes noms et les mêmes signes : on les améliore, on ne les remplace pas. Ce guide sert de cahier des charges pour toute nouvelle pose, toute nouvelle expression, ou un illustrateur de métier un jour.
+Plume et les hôtes des îles, redessinés pour la v2 dans la finition album (voir `identite-visuelle.md`). Ce sont les mêmes personnages que dans la v1, avec les mêmes noms et les mêmes signes : on les améliore, on ne les remplace pas. Une seule est nouvelle : Nova la chouette, arrivée avec l'île du Ciel (livraison 6, lot 3). Ce guide sert de cahier des charges pour toute nouvelle pose, toute nouvelle expression, ou un illustrateur de métier un jour.
 
 Les dessins sont fabriqués par l'atelier : `scripts/illustration/personnages.py` pour Plume et Basile, `scripts/illustration/hotes.py` pour les autres. Ils sont rendus dans `public/illustrations/personnages/` et catalogués dans `src/illustrations.ts`.
 
@@ -32,7 +32,7 @@ Chaque hôte existe aussi en **salut** (content, un bras, une nageoire ou une pa
 
 ### Respirer et cligner des yeux (livraison 4)
 
-Une expression de plus, **cligne** : le visage de « content », les yeux fermés (le trait des yeux fermés du coin calme), le sourire habituel. Elle n'est jamais montrée seule : l'appli la pose par-dessus l'image du personnage le temps d'un clignement (environ 140 ms toutes les 5,6 s), sur son île comme dans les activités. L'atelier ne la rend que pour les cinq hôtes qui accueillent l'enfant dans une activité (Basile, Mona, Rico, Octave, Pico : `HOTES_ACTIVITE`) ; Bip et Kiki n'en ont pas besoin. Pour l'hôte déjà posé dans le décor d'une île, `fabriquer.py` rend la même image avec l'expression forcée (`FORCER_EXPR`) : les deux se superposent exactement. Basile, dans son étal, a seulement son visage aux yeux fermés.
+Une expression de plus, **cligne** : le visage de « content », les yeux fermés (le trait des yeux fermés du coin calme), le sourire habituel. Elle n'est jamais montrée seule : l'appli la pose par-dessus l'image du personnage le temps d'un clignement (environ 140 ms toutes les 5,6 s), sur son île comme dans les activités. L'atelier ne la rend que pour les six hôtes qui accueillent l'enfant dans une activité (Basile, Mona, Rico, Octave, Pico, Nova : `HOTES_ACTIVITE`) ; Bip et Kiki n'en ont pas besoin. Pour l'hôte déjà posé dans le décor d'une île, `fabriquer.py` rend la même image avec l'expression forcée (`FORCER_EXPR`) : les deux se superposent exactement. Basile, dans son étal, a seulement son visage aux yeux fermés.
 
 Les hôtes respirent : une très légère montée, lente (3,2 s), qui part des pieds. Après une réussite, l'hôte fait **un** petit saut (plus deux), et se penche à peine après un essai. Sur son île, on peut le toucher : il sautille, sans rien ouvrir. Plume reste l'élément le plus calme de l'écran : tout ce qui bouge en continu va moins vite que son aile ; Basile salue une seule fois, à l'arrivée sur son île.
 
@@ -184,10 +184,26 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - visage et ventre crème ;
   - **joues roses** ;
   - truffe sombre, petites oreilles rondes.
-- **Lieux** : le théâtre de Pico, le coin calme (respirer avec lui).
+- **Lieux** : le théâtre de Pico, mon corps, le coin calme (respirer avec lui).
 - **Caractère** : sensible et rassurant. Il parle des émotions et aide à se calmer. Il adore les vers de terre, et il a parfois peur du noir.
 - **Il.**
 - **Dans le coin calme**, il doit apparaître en entier, avec une respiration lente : jamais réduit à sa tête.
+
+## Nova, la chouette aviatrice : île du Ciel
+
+![Nova](../../public/illustrations/personnages/nova-salut.webp)
+
+- **Couleur de l'île** : bleu nuit `#4457B8`.
+- **Signes à garder** :
+  - plumage bleu nuit **semé de petits points clairs**, comme un ciel étoilé ;
+  - **lunettes d'aviateur** en cuivre, relevées sur le front, sangle de cuir ;
+  - grand masque crème en forme de cœur, **yeux cerclés d'or** ;
+  - petite **étoile d'or** sur le ventre clair ;
+  - joues roses, bec et pattes jaunes.
+- **Silhouette** : un œuf debout, la tête et le corps d'un seul tenant ; deux ailes en feuille le long du corps. Pour saluer, elle lève une aile.
+- **Lieux** : la fusée du voyage dans l'espace ; l'observatoire et la lunette attendent leurs activités.
+- **Caractère** : curieuse et posée, elle vit la nuit et raconte le ciel en une phrase simple. Elle rappelle toujours qu'on ne regarde jamais le Soleil en face.
+- **Elle.**
 
 ## La grenouille des nénuphars
 

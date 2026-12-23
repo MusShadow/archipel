@@ -81,7 +81,7 @@ function enContinu(css: string): { nom: string; degParS: number; pxParS: number 
 const surDisque = (f: string) => existsSync(join(root, "public/illustrations", f));
 const VISIBLE = [143, 1051]; // en portrait, le dessin est rogné de 12 % de chaque côté
 const SUJETS: Record<string, string[]> = {
-  poisson: ["poisson"], souffle: ["souffle"], ballon: ["ballon"], volcan: ["bouffee"], "arc-en-ciel": ["arc-en-ciel"], coeurs: ["coeur"], voilier: ["voilier"],
+  poisson: ["poisson"], souffle: ["souffle"], ballon: ["ballon"], volcan: ["bouffee"], "arc-en-ciel": ["arc-en-ciel"], coeurs: ["coeur"], voilier: ["voilier"], "etoile-filante": ["etoile-filante"],
 };
 
 describe("les calques du décor vivant, dans le catalogue", () => {
@@ -113,8 +113,11 @@ describe("les calques du décor vivant, dans le catalogue", () => {
   test("les petits sujets sont placés dans la partie visible en portrait, et chaque surprise a ses dessins", () => {
     for (const ile of ILES) {
       const v = DECORS_ILES[ile].vivant!;
-      expect(v.etincelles!.length).toBe(5);
-      for (const [x, y] of [...v.etincelles!, v.dauphin!, v.baleine!, ...v.papillons!]) {
+      // cinq reflets sur la mer ; sur l'île du Ciel, la nuit (livraison 6, lot 3), sept étoiles, au-dessus de l'horizon
+      const nuit = ile === "ciel";
+      expect(`${ile} ${!!v.nuit} ${v.etincelles!.length}`).toBe(`${ile} ${nuit} ${nuit ? 7 : 5}`);
+      if (nuit) for (const [x, y] of v.etincelles!) expect(x >= VISIBLE[0] && x <= VISIBLE[1] && y >= 40 && y < 236).toBe(true);
+      for (const [x, y] of [...(nuit ? [] : v.etincelles!), v.dauphin!, v.baleine!, ...v.papillons!]) {
         expect(x).toBeGreaterThanOrEqual(VISIBLE[0]);
         expect(x).toBeLessThanOrEqual(VISIBLE[1]);
         expect(y).toBeGreaterThan(236); // sous l'horizon : sur la mer ou sur l'île
@@ -125,7 +128,7 @@ describe("les calques du décor vivant, dans le catalogue", () => {
       expect(Object.keys(SUJETS)).toContain(s.type);
       for (const n of SUJETS[s.type]) expect(ELEMENTS[`vivant/${n}`]).toBeDefined();
     }
-    for (const n of ["dauphin", "gerbe", "baleine", "souffle", "oiseau-0", "oiseau-1", "etincelle", "bouffee", "papillon-jaune", "papillon-rose"]) {
+    for (const n of ["dauphin", "gerbe", "baleine", "souffle", "oiseau-0", "oiseau-1", "etincelle", "bouffee", "papillon-jaune", "papillon-rose", "luciole", "etoile-filante"]) {
       expect(surDisque(ELEMENTS[`vivant/${n}`].fichier)).toBe(true);
     }
   });

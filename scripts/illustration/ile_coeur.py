@@ -1,6 +1,7 @@
 """Île du Cœur (livraison 3) : le théâtre de Pico (un castelet à rideaux, deux marionnettes, une qui rit, une qui
-est triste) et le coin calme (un hamac, un tapis rond, des coussins, une lanterne douce). L'arbre aux cœurs, le banc
-des copains, les tulipes. Pico accueille à l'entrée du chemin. Couleur de l'île : rose."""
+est triste), le coin calme (un hamac, un tapis rond, des coussins, une lanterne douce) et, depuis le lot 3 de la
+livraison 6, « Mon corps » (une grande planche où un enfant est dessiné, une toise, un pantin assis). L'arbre aux
+cœurs, les tulipes. Pico accueille à l'entrée du chemin. Couleur de l'île : rose."""
 import math
 import numpy as np
 from moteur import *
@@ -12,8 +13,8 @@ import ile_commun as C
 ROSE, ROSE_F, PRUNE = "#E85D9A", "#C2477F", "#8C6BE0"
 DISPOSITION = {
     "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"theatre": "A", "calme": "B"},
-    "pastilles": {"theatre": (300, 548), "calme": (842, 596)},
+    "lieux": {"theatre": "A", "calme": "B", "corps": "C"},
+    "pastilles": {"theatre": (300, 548), "calme": (842, 596), "corps": (560, 758)},
     "plume": (726, 330),
     "animes": ["pico"],
     # décor vivant (livraison 4) : de petits cœurs montent au-dessus de Pico
@@ -151,6 +152,68 @@ def calme(R):
          decal=[(R.mask(circle(lx, ly - 21, 7)), "#FFC145", 3.0)])
     part(R, R.mask(rrect(lx - 15, ly - 46, 30, 8, 3)), "#8E5F37", Mat(puff=2, line_w=1.0))
 
+def corps(R):
+    """« Mon corps » : une grande planche sur son pied de bois, où un enfant est dessiné, une toise jaune, un pantin."""
+    x, y = 556, 672
+    D.ground_shadow(R, x + 6, y + 1, 92, 10, 0.26, dx=6, blur=5)
+    # le pied : deux montants et une barre
+    for px in (x - 58, x + 40):
+        part(R, R.mask(rrect(px, y - 192, 10, 192, 4)), "#A9703F", Mat(puff=4, profile="pillow", line_w=1.2, tex=1.0))
+    part(R, R.mask(rrect(x - 56, y - 22, 104, 8, 3)), "#A9703F", Mat(puff=3, profile="pillow", line_w=1.1, tex=1.0))
+    # la planche, roulée sur deux baguettes
+    feuille = R.mask(rrect(x - 54, y - 184, 100, 156, 3))
+    part(R, feuille, "#FFFBEF", Mat(puff=5, profile="pillow", line_w=1.3, tex=0.7))
+    for by in (y - 190, y - 34):
+        part(R, R.mask(rrect(x - 66, by, 124, 11, 5.5)), "#C98B55", Mat(puff=4, profile="pillow", line_w=1.2, tex=1.0))
+        for cx in (x - 66, x + 58):
+            part(R, R.mask(circle(cx, by + 5.5, 7)), ROSE, Mat(puff=3, line_w=1.0, spec=0.3))
+    # l'enfant de la planche
+    cx, cy = x - 4, y - 108
+    peau = "#E6B088"
+    f = lambda pts, r: R.mask(ribbon(np.array(pts, float), np.full(len(pts), r)))
+    for s in (-1, 1):
+        part(R, f([(cx + s * 13, cy - 12), (cx + s * 22, cy + 6), (cx + s * 31, cy + 22)], 4.6), peau, Mat(puff=2.4, line_w=0.9), shadow=False)
+        part(R, R.mask(circle(cx + s * 32, cy + 25, 5.4)), peau, Mat(puff=2.4, line_w=0.9), shadow=False)
+        part(R, f([(cx + s * 8, cy + 28), (cx + s * 9.5, cy + 44), (cx + s * 10, cy + 60)], 5.6), peau, Mat(puff=2.6, line_w=0.9), shadow=False)
+        part(R, R.mask(ellipse(cx + s * 12.5, cy + 63, 8, 4.6)), peau, Mat(puff=2.4, line_w=0.9), shadow=False)
+    part(R, R.mask(catmull([(cx - 16, cy + 20), (cx + 16, cy + 20), (cx + 16.5, cy + 42), (cx + 2, cy + 42), (cx, cy + 36), (cx - 2, cy + 42), (cx - 16.5, cy + 42)], n=5)), "#4C8FD3", Mat(puff=3, line_w=0.9), shadow=False)
+    part(R, R.mask(catmull([(cx - 9, cy - 21), (cx + 9, cy - 21), (cx + 18, cy - 14), (cx + 15, cy + 2), (cx + 16, cy + 24), (cx - 16, cy + 24), (cx - 15, cy + 2), (cx - 18, cy - 14)], n=6)), "#FFCB57", Mat(puff=3, line_w=0.9), shadow=False,
+         decal=[(R.mask(C.coeur(cx + 4, cy - 3, 5)), ROSE, 0.6)])
+    cheveux = m_union(*[R.mask(circle(cx + 17 * math.cos(a), cy - 42 + 15 * math.sin(a), 6.4)) for a in np.linspace(math.radians(170), math.radians(370), 10)])
+    part(R, cheveux, "#4B3129", Mat(puff=3, line_w=0.9), shadow=False)
+    part(R, R.mask(ellipse(cx, cy - 38, 17.5, 17)), peau, Mat(puff=5, line_w=0.9), shadow=False)
+    for s in (-1, 1):
+        flat(R, R.mask(ellipse(cx + s * 6.4, cy - 39, 2.0, 2.7)), "#33241D")
+        R.paint(R.mask(ellipse(cx + s * 11, cy - 32, 3.4, 2.2)), "#EE8F86", Mat(flat=True))
+    flat(R, R.line_mask([(cx - 5, cy - 31.5), (cx, cy - 28.6), (cx + 5, cy - 31.5)], 1.7), "#7A3B34")
+    # les traits de la planche : un point sur chaque partie, une ligne vers le bord
+    for (a, b, c, d) in ((cx - 17, cy - 40, x - 46, cy - 54), (cx + 16, cy - 2, x + 38, cy - 12), (cx - 15, cy + 50, x - 46, cy + 50), (cx + 33, cy + 25, x + 39, cy + 40)):
+        flat(R, R.line_mask([(a, b), (c, d)], 1.1, smooth_it=False), "#8A7A66")
+        flat(R, R.mask(circle(c, d, 2.4)), ROSE)
+    # la toise : une règle jaune, ses traits, son curseur en cœur
+    tx = x + 80
+    D.ground_shadow(R, tx + 4, y + 1, 18, 5, 0.22, dx=3, blur=3)
+    regle = R.mask(rrect(tx - 11, y - 176, 22, 176, 5))
+    traits = m_union(*[R.line_mask([(tx + 11, y - 12 - k * 13), (tx + 11 - (11 if k % 3 == 0 else 6), y - 12 - k * 13)], 1.7, smooth_it=False) for k in range(13)])
+    part(R, regle, "#FFD166", Mat(puff=5, profile="pillow", line_w=1.3, tex=0.8), decal=[(m_clip(traits, regle), "#8A6A2E", 0.5)])
+    part(R, R.mask(rrect(tx - 20, y - 134, 30, 8, 4)), "#8E5F37", Mat(puff=2.4, line_w=1.0, tex=0.8))
+    part(R, R.mask(C.coeur(tx, y - 130, 9)), ROSE, Mat(puff=4, line_w=1.0, spec=0.3))
+    # le pantin de bois, assis contre le pied
+    px, py = x - 92, y - 2
+    bois, bois_f = "#E3AF7C", "#B07F4E"
+    D.ground_shadow(R, px + 2, y + 1, 30, 6, 0.22, dx=3, blur=3)
+    for s in (-1, 1):
+        part(R, f([(px + s * 7, py - 10), (px + s * 17, py - 13), (px + s * 25, py - 3)], 5.0), bois, Mat(puff=2.6, line_w=0.9, tex=1.0), shadow=False)
+        part(R, R.mask(ellipse(px + s * 27, py - 3, 7, 5)), bois, Mat(puff=2.4, line_w=0.9), shadow=False)
+        part(R, f([(px + s * 11, py - 38), (px + s * 21, py - 28), (px + s * 22, py - 17)], 4.4), bois, Mat(puff=2.4, line_w=0.9, tex=1.0), shadow=False)
+    part(R, R.mask(catmull([(px - 11, py - 44), (px + 11, py - 44), (px + 13, py - 28), (px + 11, py - 5), (px - 11, py - 5), (px - 13, py - 28)], n=6)), "#7CC1D8", Mat(puff=4, line_w=1.0, tex=0.8), shadow=False)
+    part(R, R.mask(circle(px, py - 58, 15)), bois, Mat(puff=5, line_w=1.1, tex=1.0))
+    for s in (-1, 1):
+        flat(R, R.mask(ellipse(px + s * 5.4, py - 59, 1.9, 2.6)), "#33241D")
+        for (qx, qy) in ((px + s * 11, py - 38), (px + s * 17, py - 13)):
+            part(R, R.mask(circle(qx, qy, 2.6)), "#E8B84B", Mat(puff=1.4, line_w=0.7, spec=0.5), shadow=False)
+    flat(R, R.line_mask([(px - 5, py - 52), (px, py - 49), (px + 5, py - 52)], 1.7), "#7A3B34")
+
 def anime(R, nom):
     if nom == "pico":
         # Pico accueille à l'entrée du chemin
@@ -160,6 +223,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"theatre": theatre, "calme": calme}[activite](R)
+    {"theatre": theatre, "calme": calme, "corps": corps}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

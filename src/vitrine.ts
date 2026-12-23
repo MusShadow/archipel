@@ -42,7 +42,7 @@ function couleurs() {
       const sombre = contraste("#FFFFFF", c) > 4.5;
       return h("div", { class: "v-nuance", style: `background:${c};color:${sombre ? "#FFFFFF" : NEUTRES.encre}` }, h("b", null, k), h("span", null, c));
     }));
-  return section("Couleurs", "Les sept couleurs d'îles, celles que votre enfant connaît, en quatre tons : clair pour les fonds, vif pour reconnaître l'île, foncé pour un texte ou un fond de texte blanc, ombre pour les bords. Chaque texte de l'appli atteint au moins 4,5 pour 1 ; le vif sert de repère et ne porte jamais de texte. Le chiffre indique le contraste du meilleur texte posé sur la couleur.", ...lignes, neutres);
+  return section("Couleurs", "Les huit couleurs d'îles, celles que votre enfant connaît, en quatre tons : clair pour les fonds, vif pour reconnaître l'île, foncé pour un texte ou un fond de texte blanc, ombre pour les bords. Chaque texte de l'appli atteint au moins 4,5 pour 1 ; le vif sert de repère et ne porte jamais de texte. Le chiffre indique le contraste du meilleur texte posé sur la couleur.", ...lignes, neutres);
 }
 
 function textes() {
@@ -77,7 +77,7 @@ function composants() {
 }
 
 function personnages() {
-  const hotes = ["basile", "mona", "rico", "bip", "octave", "kiki", "pico"];
+  const hotes = ["basile", "mona", "rico", "bip", "octave", "kiki", "pico", "nova"];
   const variantes = ["salut", "content", "rieur", "surpris", "pensif", "doux"];
   const grille = h("div", { class: "v-persos" });
   for (const n of hotes) {

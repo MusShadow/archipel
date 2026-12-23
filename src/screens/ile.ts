@@ -48,9 +48,9 @@ export function pointPlume(boite: Boite | undefined, defaut: [number, number]): 
 const BIENVENUE: Record<IleId, string> = {
   nombres: "Bienvenue sur l'île des Nombres !", mots: "Bienvenue sur l'île des Mots !", port: "Bienvenue au Port des Voyages !",
   enigmes: "Bienvenue sur l'île des Énigmes !", decouvertes: "Bienvenue sur l'île des Découvertes !", atelier: "Bienvenue sur l'île de l'Atelier !",
-  coeur: "Bienvenue sur l'île du Cœur !",
+  coeur: "Bienvenue sur l'île du Cœur !", ciel: "Bienvenue sur l'île du Ciel !",
 };
-const HOTE_PARLE: Partial<Record<IleId, string>> = { nombres: "Basile", mots: "Mona", enigmes: "Rico", decouvertes: "Octave", atelier: "Kiki", coeur: "Pico" };
+const HOTE_PARLE: Partial<Record<IleId, string>> = { nombres: "Basile", mots: "Mona", enigmes: "Rico", decouvertes: "Octave", atelier: "Kiki", coeur: "Pico", ciel: "Nova" };
 export const bienvenueIle = (id: IleId): string[] => [BIENVENUE[id], ...(HOTE_PARLE[id] ? [`${HOTE_PARLE[id]} te fait coucou !`] : [])];
 
 export interface OptionsIle {
@@ -121,7 +121,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
     if (!ouvert) { p.classList.add("fermee"); p.setAttribute("aria-label", `${titre}, pas encore ouverte`); }
     ancrer(p, l.pastille);
   }
-  const ecran = h("section", { class: "ile-ecran", "aria-label": ile.nom }, cadre, dessus,
+  const ecran = h("section", { class: `ile-ecran${d?.vivant?.nuit ? " nuit" : ""}`, "aria-label": ile.nom }, cadre, dessus,
     h("div", { class: "ile-haut" },
       boutonRond({ icone: "map", etiquette: "Retour à la carte", onclick: o.onRetour }),
       ruban({ texte: ile.nom, ile: ile.id }),
@@ -164,6 +164,7 @@ export function ecranIle(ile: Ile, o: OptionsIle = {}): { el: HTMLElement; ajust
 
 export const ILE_CSS = `
 .ile-ecran{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(to bottom,#A9DFEC 0,#BBE9EF var(--haut,0px),#31A6B5 var(--bas,100%),#2A9AAD 100%)}
+.ile-ecran.nuit{background:linear-gradient(to bottom,#2F3C7C 0,#3A488E var(--haut,0px),#3F61A4 var(--bas,100%),#355394 100%)}
 .ile-cadre img.ile-base{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%)}
 .ile-cadre{position:absolute;left:50%;top:50%;transform-origin:center}
 .ile-cadre img{display:block;user-select:none;-webkit-user-select:none;pointer-events:none}

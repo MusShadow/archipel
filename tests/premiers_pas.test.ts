@@ -42,10 +42,10 @@ describe("le parcours", () => {
     const p = createProfile({ name: "Nina", ageMonths: 40, color: "#FFC145", readingK: 0, countTo: 5, flags: 0, parcours: "premiers" });
     expect(p.parcours).toBe("premiers"); expect(p.minutes).toBe(8); expect(p.attendreConsigne).toBe(true);
   });
-  test("les activités ouvertes : sept lieux de jeu et le coin calme, sans rien à lire ; Port et Découvertes dorment", () => {
+  test("les activités ouvertes : neuf lieux de jeu, le miroir et le coin calme, sans rien à lire ; Port et Découvertes dorment", () => {
     const l = lieuxDe(petit());
-    expect(l.map((e) => e.id).sort()).toEqual(["calme", "chants", "chiffres", "dessin", "formes", "marche", "miroir", "sons", "theatre"]);
-    expect(new Set(l.map((e) => e.island))).toEqual(new Set(["mots", "nombres", "enigmes", "atelier", "coeur"]));
+    expect(l.map((e) => e.id).sort()).toEqual(["calme", "chants", "chiffres", "corps", "dessin", "espace", "formes", "marche", "miroir", "sons", "theatre"]);
+    expect(new Set(l.map((e) => e.island))).toEqual(new Set(["mots", "nombres", "enigmes", "atelier", "coeur", "ciel"]));
     // l'autre parcours ne change pas
     expect(lieuxDe(enfant()).length).toBe(ACTIVITIES.length + 5);
   });

@@ -371,10 +371,10 @@ function parentSpace(tab?: string) {
       h("p", {}, `${flagsSeen.length} découvert${flagsSeen.length > 1 ? "s" : ""} sur ${FLAGS.length}, dont ${solid.length} bien reconnu${solid.length > 1 ? "s" : ""}.`),
       toReview.length ? h("p", { class: "muted", style: "margin-top:6px" }, `À revoir : ${toReview.map(([c]) => FLAG_BY_CODE[c].name).join(", ")}.`) : null);
 
-    const ideas: string[] = [];
+    const ideas: string[] = [], minuscule = (t: string) => t.charAt(0).toLowerCase() + t.slice(1); // « Pico a dit » garde sa majuscule
     for (const a of META.filter((x) => activiteOuverte(x.id, p) || x.id === "dessin")) {
       const states = a.skills.map((id) => masteryOf(SKILLS.find((s) => s.id === id)!, p.skills[id]));
-      if (states.includes("en-cours")) ideas.push(`${a.title} : en bonne voie. À la maison : ${(DEFIS[a.id] ?? [])[0]?.toLowerCase() ?? ""}`);
+      if (states.includes("en-cours")) ideas.push(`${a.title} : en bonne voie. À la maison : ${minuscule((DEFIS[a.id] ?? [])[0] ?? "")}`);
     }
     if (!sessions.length) ideas.push("Pas encore de séance cette semaine : une séance courte suffit pour garder le fil.");
     const ideasCard = h("div", { class: "p-card" }, h("h2", {}, "Pistes pour la semaine"),

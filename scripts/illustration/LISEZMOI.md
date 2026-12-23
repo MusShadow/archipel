@@ -8,23 +8,26 @@ La direction artistique (lumière, matières, couleurs, mouvement) est décrite 
 
 | Fichier | Rôle |
 |---|---|
-| `moteur.py` | Le moteur : formes souples (splines, fusions), lumière d'en haut à gauche, volume, finition « album » (deux tons, trait coloré, texture gouache), ombres posées. |
+| `moteur.py` | Le moteur : formes souples (splines, fusions), lumière d'en haut à gauche, volume, finition « album » (deux tons, trait coloré, texture gouache), ombres posées. `R.teinte` (livraison 6, lot 3) repeint tout un dessin à la lumière du soir ou de la nuit. |
 | `personnages.py` | Plume (cinq poses, pièces pour l'animer), Basile, la grenouille ; yeux, bouches, sourcils, les cinq expressions communes, les quatre émotions du théâtre (triste, colère, peur, déçu) et l'expression calme. |
-| `hotes.py` | Mona, Rico et Bip, Octave, Kiki, Pico. Depuis le lot D, Octave peut aussi porter sa tenue de volcanologue (combinaison argentée, casque à visière dorée, masque à gaz). |
+| `hotes.py` | Mona, Rico et Bip, Octave, Kiki, Pico, Nova (livraison 6, lot 3). Depuis le lot D, Octave peut aussi porter sa tenue de volcanologue (combinaison argentée, casque à visière dorée, masque à gaz). |
 | `decors.py` | Ciel, mer, île, chemin, végétation, et les lieux de l'île des Nombres (marché, étang, goûter). |
 | `creatures.py` | Animaux et effets du décor vivant (dauphin, baleine, oiseaux, fumée…). |
-| `vivant.py` | Livraison 4 : le décor vivant des îles. Les petits sujets que l'appli anime (étincelle, bouffée de fumée, papillons, et ceux des surprises : dauphin, gerbe, baleine, souffle, oiseaux, poisson, cœur, voilier, arc-en-ciel, ballon de Rico), les reflets de la mer, et le choix des places (sur la mer libre ou l'herbe libre, loin des lieux, des étiquettes et de Plume, visibles en portrait). |
+| `vivant.py` | Livraison 4 : le décor vivant des îles. Les petits sujets que l'appli anime (étincelle, bouffée de fumée, papillons, et ceux des surprises : dauphin, gerbe, baleine, souffle, oiseaux, poisson, cœur, voilier, arc-en-ciel, ballon de Rico, étoile filante), les lucioles de l'île du Ciel, les reflets de la mer, et le choix des places (sur la mer libre ou l'herbe libre, loin des lieux, des étiquettes et de Plume, visibles en portrait). |
 | `jeux.py`, `jeux_decouvertes.py`, `jeux_enigmes.py` | Livraison 4 : les objets des jeux, dessinés comme les nénuphars. Le marché de Basile et le goûter ; le bassin de verre (en deux calques), les poubelles (corps et couvercle), le volcan coupé (fond et calques posés par-dessus, dans le repère du volcan de l'appli, trois fois plus grand) ; les perles en bois de Rico, leur plateau, le potager de Bip. |
 | `jeux_mots.py` | Livraison 6, lot 2 : les trois coquillages des sons de Mona (corail, or, lagon) ; la même forme, seule la couleur change. |
-| `iles.py` | Disposition des îles dessinées : six emplacements, le lieu de chaque activité, les étiquettes (l'île des Nombres y est dessinée ; les six autres sont dans leurs modules `ile_*.py`). |
+| `corps.py` | Livraison 6, lot 3 : « Mon corps ». L'enfant de face et de dos, le visage, la bouche et l'œil vus de près, la main (paume et dos), le pied ; le pantin de bois en quatorze pièces ; l'intérieur du corps et ses neuf organes ; le squelette ; trois bulles. Chaque dessin donne aussi au catalogue ses `zones` (le contour de chaque partie à toucher, relevé sur les masques du dessin ; elles ne se recouvrent pas), les `pivots` du pantin et le `trajet` de la pomme. |
+| `espace.py` | Livraison 6, lot 3 : « Le voyage dans l'espace ». Les huit planètes, Pluton, la Lune et le Soleil, enroulés sur une boule à partir d'une carte à plat (longitude, latitude), puis éclairés ; les continents de la Terre viennent du planisphère de `src/flags.ts` ; la Terre vue du pôle Nord ; la maison, le sol et le ciel, le jour, le soir et la nuit ; la fusée et son pas de tir, l'astronaute, le robot de Mars, les quatre images du voyage vers la Lune. |
+| `iles.py` | Disposition des îles dessinées : six emplacements, le lieu de chaque activité, les étiquettes (l'île des Nombres y est dessinée ; les autres sont dans leurs modules `ile_*.py`). |
 | `ile_commun.py` | Livraison 3 : les briques des îles (côte ondulée de chaque île, crique où nage l'hôte de l'eau, herbe, chemins, ciel et mer) et les petits objets des lieux (table, cube à lettre, note, panneau, fanions, livre, cabane, cœur, tulipe). |
 | `ile_mots.py`, `ile_enigmes.py`, `ile_decouvertes.py`, `ile_atelier.py`, `ile_coeur.py`, `ile_port.py` | Livraison 3 : une île chacun (`DISPOSITION` et `DESSINS` : décor de base, remplissages, lieux, hôte qui salue). |
-| `visages.py` | Livraison 3 : les portraits des sept personnages (médaillons), contents et avec les six émotions du théâtre de Pico. |
+| `ile_ciel.py` | Livraison 6, lot 3 : l'île du Ciel, la nuit (ciel étoilé, croissant de lune, mer sombre, lampions, champignons qui luisent), la fusée, l'observatoire, la lunette, et Nova qui salue. |
+| `visages.py` | Livraison 3 : les portraits des sept personnages (médaillons), contents et avec les six émotions du théâtre de Pico ; Nova, contente seulement. |
 | `fin.py` | Livraison 3 : le coucher de soleil de la fin de séance (fond peint) et le soleil, à part, qui descend derrière l'horizon. |
 | `calme.py` | Livraison 3 : le décor du coin calme, et Pico assis, les yeux fermés puis content. |
 | `activites.py` | Livraison 2 : les nénuphars (étang, nénuphars sans nombre, grenouille assise et en plein saut) et la gommette de la grenouille. |
 | `fetes.py` | Livraison 2 : les objets des fêtes (ballons, voiture, camion de pompiers, roues, gyrophare, fusée, flamme, volcan, guirlande). |
-| `carte.py` | Livraison 2 : la mer de la carte, les sept îles (chacune son dessin et son repère), le soleil et la lune. |
+| `carte.py` | Livraison 2 : la mer de la carte, les huit îles (chacune son dessin et son repère), le soleil et la lune. Leurs places sur la carte sont dans `src/carte.ts`. |
 | `accueil.py` | Livraison 2 : la plage d'accueil, les huit compagnons de voyage et un chapeau d'explorateur par couleur de profil. |
 | `couches.py` | Rendu en couches transparentes (fond noir, fond blanc, la différence donne la transparence) et écriture en WebP. |
 | `fabriquer.py` | Fabrique les personnages, les îles et les éléments isolés (une image chacun, avec ses points repères : roues, chapeau, centre d'une île…) ; écrit `catalogue.json` et `src/illustrations.ts`. |
@@ -54,7 +57,7 @@ mais quelques octets peuvent changer.
 
 ```sh
 python3 scripts/illustration/fabriquer.py              # personnages et îles (environ 1 minute)
-python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, jeux_mots, vivant, pictos, figurines, volcan_vivant, marionnettes, goutte_vivante, centre_tri
+python3 scripts/illustration/fabriquer.py personnages  # ou seulement : iles, une île (mots, coeur…), activites, fetes, carte, accueil, visages, fin, calme, jeux, jeux_decouvertes, jeux_enigmes, jeux_mots, corps, espace, vivant, pictos, figurines, volcan_vivant, marionnettes, goutte_vivante, centre_tri
 python3 scripts/illustration/imagier.py                # imagier (environ 2 minutes)
 bun run build                                          # puis construire l'appli
 ```
@@ -77,6 +80,7 @@ Les autres images gardent leur fichier et leur place au catalogue (utile pour `p
 - `public/illustrations/goutte/`, `dechets/`, `tri/`, `volcan/`, `mots/`, `monde/` : les dessins au trait repeints (livraison 4 bis), rendus à l'échelle 3 (la rue à 5), notée `rendu` au catalogue.
 - `public/illustrations/figurines/` : les figurines du théâtre (lot C), et sans signes (`-nu`, lot D).
 - `public/illustrations/volcan-vivant/` : la coupe vivante du volcan (lot D) ; ses boîtes sont dans le cadre de 840 × 480, trois fois le repère de l'appli (`infos.echelle`).
+- `public/illustrations/corps/` : les dessins de « Mon corps » (livraison 6, lot 3). Un dessin coupé (un cou, un poignet, une cheville) s'efface en douceur au bord : option `fondu=("haut"|"bas", hauteur)` de l'élément.
 - `public/illustrations/marionnettes/` : les pièces des marionnettes (lot D) ; le camion est rendu à l'échelle 5, comme la rue.
 - `public/illustrations/goutte-vivante/` et `public/illustrations/centre-tri/` : les scènes du lot E (la goutte, le centre de tri), dans le cadre de 840 × 480 comme le volcan.
 - `public/imagier/` : une image par emoji, 320 × 320, et la licence de la base.

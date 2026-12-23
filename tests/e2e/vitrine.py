@@ -76,7 +76,7 @@ with sync_playwright() as pw:
     check(page.locator(".v-ile .a-ruban").inner_text().strip() == "Île des Nombres", "ruban de titre")
     ailes = page.evaluate("() => [...document.querySelectorAll('.v-ile .plume-aile')].map((a) => getComputedStyle(a).animationDuration)")
     check(ailes == ["1.1s", "1.1s"], f"Plume bat des ailes lentement : {ailes}")
-    check(page.locator(".v-persos img").count() == 42, "sept hôtes, six dessins chacun")
+    check(page.locator(".v-persos img").count() == 48, "huit hôtes, six dessins chacun")
     n_imagier = len(list((DIST / "imagier").glob("*.webp")))
     check(page.locator(".v-imagier img").count() == n_imagier, f"imagier complet ({n_imagier} images)")
     # toutes les images de la page (l'imagier se charge en défilant)

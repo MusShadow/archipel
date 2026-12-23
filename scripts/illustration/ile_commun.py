@@ -40,17 +40,17 @@ def crique(pts, centre=(246, 700), profondeur=78, rayon=104):
         out.append((x + nx * profondeur * f, y + ny * profondeur * f))
     return out[::2]
 
-def ile(R, pts, herbe=("#9BD27A", "#7CC062"), seed=11):
+def ile(R, pts, herbe=("#9BD27A", "#7CC062"), seed=11, lagon="#8FDCD9", ecume="#F2FBF8"):
     D.noter("iles", [tuple(p) for p in pts])
     top = catmull(pts, n=16)
     top_m = R.mask(top)
     side_m = m_union(*[m_shift(top_m, 0, dy * R.S) for dy in (10, 20, 30, 38)])
     halo = m_grow(side_m, 34 * R.S).padded(int(56 * R.S))
     halo.a = cv2.GaussianBlur(halo.a, (0, 0), 16 * R.S)
-    R.paint(halo, "#8FDCD9", Mat(flat=True))
+    R.paint(halo, lagon, Mat(flat=True))
     foam = m_wobble(m_grow(side_m, 7 * R.S), 2.0 * R.S, 18 * R.S, seed=seed + 59).padded(int(6 * R.S))
     foam.a = cv2.GaussianBlur(foam.a, (0, 0), 1.2 * R.S)
-    R.paint(foam, "#F2FBF8", Mat(flat=True))
+    R.paint(foam, ecume, Mat(flat=True))
     def side_alb(x, y, base):
         t = np.clip((y - 520) / 260, 0, 1)[..., None]
         return mix(L("#E2B47C"), L("#B97F4C"), t)

@@ -1481,9 +1481,2235 @@
 "per": 0.0,
 "spelling": null
 },
+"à chaque anniversaire la terre a fait un tour de plus|.": {
+"h": "25ec486427ca4950",
+"say": "À chaque anniversaire, la Terre a fait un tour de plus.",
+"per": 0.0,
+"spelling": null
+},
+"à la fin il faut rentrer sur la terre|.": {
+"h": "bd007fb053959b5b",
+"say": "À la fin, il faut rentrer sur la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"après le départ il y a un long voyage dans l'espace|.": {
+"h": "b39753e7a9ad35c0",
+"say": "Après le départ, il y a un long voyage dans l'espace.",
+"per": 0.0,
+"spelling": null
+},
+"au bout du voyage il y a la lune|.": {
+"h": "706502d3524cc89a",
+"say": "Au bout du voyage, il y a la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"aucune voiture n'a roulé sur mars|.": {
+"h": "4bcf6d963aabec3f",
+"say": "Aucune voiture n'a roulé sur Mars.",
+"per": 0.0,
+"spelling": null
+},
+"autour de quoi la terre tourne-t-elle|?": {
+"h": "0f2a02b40d33ced1",
+"say": "Autour de quoi la Terre tourne-t-elle ?",
+"per": 0.0,
+"spelling": null
+},
+"avant on la comptait avec les autres planètes|.": {
+"h": "8a498924df0d1825",
+"say": "Avant, on la comptait avec les autres planètes.",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi voit-on mieux les planètes|?": {
+"h": "857d618dc7b895c7",
+"say": "Avec quoi voit-on mieux les planètes ?",
+"per": 0.0,
+"spelling": null
+},
+"bravo tu as visité les huit planètes|.": {
+"h": "ec767e8cb08470b7",
+"say": "Bravo, tu as visité les huit planètes !",
+"per": 0.0,
+"spelling": null
+},
+"c'est jupiter la plus grosse de toutes|.": {
+"h": "cce7ee31d15e0680",
+"say": "C'est Jupiter, la plus grosse de toutes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est jupiter|.": {
+"h": "d245aaa22d8f9dd4",
+"say": "C'est Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la lune|.": {
+"h": "ba8efd696e4c03e0",
+"say": "C'est la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la nuit et les étoiles apparaissent|.": {
+"h": "8bbfecba939831a3",
+"say": "C'est la nuit, et les étoiles apparaissent.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la nuit|.": {
+"h": "8f2147b7d9692608",
+"say": "C'est la nuit.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plus chaude des huit planètes|.": {
+"h": "df4da41b3ce96cf0",
+"say": "C'est la plus chaude des huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plus grosse avec des bandes de nuages|.": {
+"h": "ad1e1a6fe024d88e",
+"say": "C'est la plus grosse, avec des bandes de nuages.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plus grosse des huit planètes|.": {
+"h": "23750ac2d6c4e344",
+"say": "C'est la plus grosse des huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plus lointaine des huit planètes et c'est là que le vent souffle le plus fort|.": {
+"h": "c4bd15629657dbe0",
+"say": "C'est la plus lointaine des huit planètes, et c'est là que le vent souffle le plus fort.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plus petite des huit planètes|.": {
+"h": "fd7910f82dd130b3",
+"say": "C'est la plus petite des huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que nous vivons tous|.": {
+"h": "cccf5f0d118de7dc",
+"say": "C'est là que nous vivons tous.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la terre toute petite à côté de jupiter|.": {
+"h": "43aff7df803e2862",
+"say": "C'est la Terre, toute petite à côté de Jupiter.",
+"per": 0.071,
+"spelling": null
+},
+"c'est la terre|.": {
+"h": "0416dc85731b0b9e",
+"say": "C'est la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le contraire la lune tourne autour de la terre|.": {
+"h": "bcb656ab861a8424",
+"say": "C'est le contraire : la Lune tourne autour de la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le jour|.": {
+"h": "cf5bf096d7547494",
+"say": "C'est le jour.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le soleil|.": {
+"h": "6b5d1eca4c2596ce",
+"say": "C'est le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"c'est lui qui brille le plus|.": {
+"h": "e381e13400395c8b",
+"say": "C'est lui qui brille le plus.",
+"per": 0.0,
+"spelling": null
+},
+"c'est mars|.": {
+"h": "6cc501343a3a55d8",
+"say": "C'est Mars.",
+"per": 0.0,
+"spelling": null
+},
+"c'est mercure la plus petite|.": {
+"h": "d4f4276a47548525",
+"say": "C'est Mercure, la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"c'est mercure|.": {
+"h": "61a9781f459f8908",
+"say": "C'est Mercure.",
+"per": 0.0,
+"spelling": null
+},
+"c'est neptune|.": {
+"h": "09a166d3c285f696",
+"say": "C'est Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"c'est pluton|.": {
+"h": "cd6a065a0571de8a",
+"say": "C'est Pluton.",
+"per": 0.0,
+"spelling": null
+},
+"c'est presque ça|.": {
+"h": "46ab8eb066f3e0b7",
+"say": "C'est presque ça.",
+"per": 0.0,
+"spelling": null
+},
+"c'est saturne|.": {
+"h": "c6944db51c248272",
+"say": "C'est Saturne.",
+"per": 0.0,
+"spelling": null
+},
+"c'est sur moi que tu vis avec les animaux et les plantes|.": {
+"h": "a3189b7782ffaad5",
+"say": "C'est sur moi que tu vis, avec les animaux et les plantes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un nuage|.": {
+"h": "4648a4ed08f6979c",
+"say": "C'est un nuage.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un petit point qui brille|.": {
+"h": "d79d4037abc7fe42",
+"say": "C'est un petit point qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un trait de lumière|.": {
+"h": "2ec039932b71ace0",
+"say": "C'est un trait de lumière.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une étoile et les huit planètes tournent autour de lui|.": {
+"h": "8a569bcc1d71fe65",
+"say": "C'est une étoile, et les huit planètes tournent autour de lui.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une étoile filante|.": {
+"h": "47d7633360b8aa8c",
+"say": "C'est une étoile filante.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une étoile|.": {
+"h": "fadfc53c25ba92fe",
+"say": "C'est une étoile.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une petite planète grise tout près du soleil|.": {
+"h": "b5e00d718318b8a4",
+"say": "C'est une petite planète grise, tout près du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une planète naine|.": {
+"h": "b9480e9d0cc9d1dc",
+"say": "C'est une planète naine.",
+"per": 0.0,
+"spelling": null
+},
+"c'est uranus|.": {
+"h": "705c8c60bacd9e65",
+"say": "C'est Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"c'est vénus|.": {
+"h": "b7b5a1f6af18d31a",
+"say": "C'est Vénus.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est jupiter|.": {
+"h": "b733d7a8d6baeb5c",
+"say": "Ça, c'est Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la lune|.": {
+"h": "d1cf7d0391c04c8a",
+"say": "Ça, c'est la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la terre|.": {
+"h": "781b233156f87e81",
+"say": "Ça, c'est la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le soleil|.": {
+"h": "3f54d5804a02a50f",
+"say": "Ça, c'est le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est mars|.": {
+"h": "7ea8b5221b765022",
+"say": "Ça, c'est Mars.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est mercure|.": {
+"h": "3026c23ab7a638cc",
+"say": "Ça, c'est Mercure.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est neptune|.": {
+"h": "71298bac64b3b851",
+"say": "Ça, c'est Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est pluton|.": {
+"h": "1452e2e962fdfec9",
+"say": "Ça, c'est Pluton.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est pour plus tard|.": {
+"h": "9992419ce1b13d0b",
+"say": "Ça, c'est pour plus tard.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est saturne|.": {
+"h": "1d0f2ba7aa778f24",
+"say": "Ça, c'est Saturne.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un nuage|.": {
+"h": "2a23b290ee6984c6",
+"say": "Ça, c'est un nuage.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un oiseau|.": {
+"h": "aeb7f0aa1a1b291c",
+"say": "Ça, c'est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une étoile filante ce n'est pas une vraie étoile|.": {
+"h": "e7c0d9cee63255ec",
+"say": "Ça, c'est une étoile filante : ce n'est pas une vraie étoile.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une étoile filante|.": {
+"h": "e9ff15810957d8b5",
+"say": "Ça, c'est une étoile filante.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une étoile|.": {
+"h": "214976bb16830dae",
+"say": "Ça, c'est une étoile.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est uranus|.": {
+"h": "502ebdd81df7b798",
+"say": "Ça, c'est Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est vénus|.": {
+"h": "0ca2805ae55ce21c",
+"say": "Ça, c'est Vénusse.",
+"per": 0.0,
+"spelling": null
+},
+"ce n'est pas une étoile c'est un petit caillou qui brûle en traversant l'air|.": {
+"h": "71d30dda18f4bab8",
+"say": "Ce n'est pas une étoile : c'est un petit caillou qui brûle en traversant l'air.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la terre|.": {
+"h": "d20cdc890ddac334",
+"say": "Cette bulle dit… la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit|.": {
+"h": "d114c0fbebd3f3f4",
+"say": "Cette bulle dit…",
+"per": 0.0,
+"spelling": null
+},
+"chaque mot commence par la même lettre qu'une planète|.": {
+"h": "27f11de783f70d24",
+"say": "Chaque mot commence par la même lettre qu'une planète.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qu'il y a dans l'observatoire de nova|.": {
+"h": "d80f5b231209af98",
+"say": "Cherche ce qu'il y a dans l'observatoire de Nova.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce que tu vois souvent le soir tout rond ou en croissant|.": {
+"h": "24ed753d37be1d92",
+"say": "Cherche ce que tu vois souvent le soir, tout rond, ou en croissant.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui brille le plus|.": {
+"h": "91793403003c6fe8",
+"say": "Cherche ce qui brille le plus.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui crache du feu au décollage|.": {
+"h": "4d49c80efbdc4bc4",
+"say": "Cherche ce qui crache du feu au décollage.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui éclaire aussi la terre|.": {
+"h": "4f88ef9d46ae7de1",
+"say": "Cherche ce qui éclaire aussi la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui est bien plus près de nous que les planètes|.": {
+"h": "faa3a1b82c188bcd",
+"say": "Cherche ce qui est bien plus près de nous que les planètes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui nous donne la lumière et la chaleur|.": {
+"h": "5c5c6231ae50b8b2",
+"say": "Cherche ce qui nous donne la lumière et la chaleur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui se passe avant|.": {
+"h": "ef65b88734ce5444",
+"say": "Cherche ce qui se passe avant.",
+"per": 0.0,
+"spelling": null
+},
+"cherche deux yeux tout en haut d'un mât|.": {
+"h": "2e4bd10eaf94c1d6",
+"say": "Cherche deux yeux, tout en haut d'un mât.",
+"per": 0.056,
+"spelling": null
+},
+"cherche jupiter|.": {
+"h": "2c8cb7933b05011d",
+"say": "Cherche Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'endroit où tu vis toi aussi|.": {
+"h": "1d38868dfe742b4c",
+"say": "Cherche l'endroit où tu vis, toi aussi.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la lune|.": {
+"h": "c5291adc1c424bf7",
+"say": "Cherche la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la terre|.": {
+"h": "f64827cafed33edc",
+"say": "Cherche la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cinq|.": {
+"h": "6490e3e460f12dc2",
+"say": "Cherche le cinq.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le deux|.": {
+"h": "e6f6973fb6b96eb1",
+"say": "Cherche le deux.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le quatre|.": {
+"h": "b847d3660d3dd2c0",
+"say": "Cherche le quatre.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le soleil|.": {
+"h": "a3b8a51a8394e096",
+"say": "Cherche le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le trois|.": {
+"h": "3a5df3814b6afab2",
+"say": "Cherche le trois.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le un|.": {
+"h": "5f2d197c69bfce88",
+"say": "Cherche le un.",
+"per": 0.0,
+"spelling": null
+},
+"cherche mars|.": {
+"h": "47779319e759386b",
+"say": "Cherche Mars.",
+"per": 0.0,
+"spelling": null
+},
+"cherche mercure|.": {
+"h": "8405b0d1d2cf6ac4",
+"say": "Cherche Mercure.",
+"per": 0.0,
+"spelling": null
+},
+"cherche neptune|.": {
+"h": "e5fe96eb3a7591ee",
+"say": "Cherche Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"cherche pluton|.": {
+"h": "4038ba9767ed26b0",
+"say": "Cherche Pluton.",
+"per": 0.0,
+"spelling": null
+},
+"cherche saturne|.": {
+"h": "6edba87ea41d6b68",
+"say": "Cherche Saturne.",
+"per": 0.071,
+"spelling": null
+},
+"cherche un nuage|.": {
+"h": "8bd88e195c1078c4",
+"say": "Cherche un nuage.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une étoile filante|.": {
+"h": "aaf55c2fee0f7aa2",
+"say": "Cherche une étoile filante.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une étoile|.": {
+"h": "823a4998f6fd6139",
+"say": "Cherche une étoile.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une planète plus grosse|.": {
+"h": "db2210a006aee860",
+"say": "Cherche une planète plus grosse.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une planète plus petite|.": {
+"h": "9c172309220ae6cd",
+"say": "Cherche une planète plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"cherche uranus|.": {
+"h": "785df9330534e838",
+"say": "Cherche Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"cherche vénus|.": {
+"h": "b15f55a768aa1d30",
+"say": "Cherche Vénus.",
+"per": 0.0,
+"spelling": null
+},
+"cinq|.": {
+"h": "ea3078938b9d0328",
+"say": "Cinq !",
+"per": 0.0,
+"spelling": null
+},
+"comment s'appelle cette planète|?": {
+"h": "c22794f48326baa1",
+"say": "Comment s'appelle cette planète ?",
+"per": 0.0,
+"spelling": null
+},
+"compte à rebours|.": {
+"h": "61a74657df02c3c1",
+"say": "Compte à rebours !",
+"per": 0.0,
+"spelling": null
+},
+"continue jusqu'au bout du tour|.": {
+"h": "4403c6fa18fbf45b",
+"say": "Continue, jusqu'au bout du tour.",
+"per": 0.0,
+"spelling": null
+},
+"d'abord il faut quitter la terre|.": {
+"h": "99be9f1d4c9122c0",
+"say": "D'abord, il faut quitter la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"dans l'espace il n'y a pas d'air la combinaison en donne à l'astronaute|.": {
+"h": "e4cd6d1e9b52b039",
+"say": "Dans l'espace, il n'y a pas d'air : la combinaison en donne à l'astronaute.",
+"per": 0.0,
+"spelling": null
+},
+"dans l'espace il n'y a pas d'air|.": {
+"h": "f52674217bbba9d7",
+"say": "Dans l'espace, il n'y a pas d'air.",
+"per": 0.0,
+"spelling": null
+},
+"décollage|.": {
+"h": "714ee45ff99ddf9d",
+"say": "Décollage !",
+"per": 0.0,
+"spelling": null
+},
+"des astronautes ont marché sur la lune|.": {
+"h": "1eb8afe06b5e5b5a",
+"say": "Des astronautes ont marché sur la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"des robots à six roues ont roulé sur mars et ils nous ont envoyé des photos|.": {
+"h": "0c9bd8380af3d4fd",
+"say": "Des robots à si roues ont roulé sur Mars, et ils nous ont envoyé des photos.",
+"per": 0.0,
+"spelling": null
+},
+"dis son nom tout haut|.": {
+"h": "a8b983c6e6390823",
+"say": "Dis son nom tout haut.",
+"per": 0.0,
+"spelling": null
+},
+"elle a de grands anneaux|.": {
+"h": "087e0d2f8720087b",
+"say": "Elle a de grands anneaux.",
+"per": 0.0,
+"spelling": null
+},
+"elle a déjà sa place dans la rangée|.": {
+"h": "1c0dd25e2d0bb542",
+"say": "Elle a déjà sa place dans la rangée.",
+"per": 0.0,
+"spelling": null
+},
+"elle elle ne fait pas de lumière|.": {
+"h": "558b2fd30845079d",
+"say": "Elle, elle ne fait pas de lumière.",
+"per": 0.0,
+"spelling": null
+},
+"elle est bleu-vert entre saturne et neptune|.": {
+"h": "ff3ca9c8f491d555",
+"say": "Elle est bleu-vert, entre Saturne et Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"elle est bleue avec des nuages blancs|.": {
+"h": "981c03eb44537246",
+"say": "Elle est bleue, avec des nuages blancs.",
+"per": 0.0,
+"spelling": null
+},
+"elle est bleue et c'est la plus loin du soleil|.": {
+"h": "37464d859064fcda",
+"say": "Elle est bleue, et c'est la plus loin du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"elle est énorme avec des bandes de nuages et une tache rouge|.": {
+"h": "7671b0412f8c5bb2",
+"say": "Elle est énorme, avec des bandes de nuages et une tache rouge.",
+"per": 0.0,
+"spelling": null
+},
+"elle est jaune pâle entre mercure et la terre|.": {
+"h": "c2735eb77d99187e",
+"say": "Elle est jaune pâle, entre Mercure et la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"elle est plus loin du soleil|.": {
+"h": "bcf92e2a24e856cf",
+"say": "Elle est plus loin du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"elle est rouge juste après la terre|.": {
+"h": "63a9c807a776d32e",
+"say": "Elle est rouge, juste après la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"elle est toute grise|.": {
+"h": "acb0e377f0782199",
+"say": "Elle est toute grise.",
+"per": 0.0,
+"spelling": null
+},
+"elle est toute pâle|.": {
+"h": "00dc232aac73b2c6",
+"say": "Elle est toute pâle.",
+"per": 0.0,
+"spelling": null
+},
+"elle est toute petite avec une tache claire en forme de cœur|.": {
+"h": "f26860089c99cf6f",
+"say": "Elle est toute petite, avec une tache claire en forme de cœur.",
+"per": 0.0,
+"spelling": null
+},
+"elle est toute ronde avec des taches grises|.": {
+"h": "a48d43a01e50caec",
+"say": "Elle est toute ronde, avec des taches grises.",
+"per": 0.0,
+"spelling": null
+},
+"elle ne fait pas de lumière c'est le soleil qui l'éclaire|.": {
+"h": "ef3bd9e4eaa3206e",
+"say": "Elle ne fait pas de lumière : c'est le Soleil qui l'éclaire.",
+"per": 0.0,
+"spelling": null
+},
+"elle tourne couchée comme une balle qui roule|.": {
+"h": "9dd40c3d4825fae3",
+"say": "Elle tourne couchée, comme une balle qui roule.",
+"per": 0.0,
+"spelling": null
+},
+"encore un peu|.": {
+"h": "929d0213b8d278e4",
+"say": "Encore un peu !",
+"per": 0.0,
+"spelling": null
+},
+"fais encore tourner la terre|.": {
+"h": "836a8eec3169c599",
+"say": "Fais encore tourner la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"fais venir la nuit fais descendre le soleil avec ton doigt|.": {
+"h": "fa533b136f06f479",
+"say": "Fais venir la nuit, fais descendre le Soleil avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"fais venir le jour fais monter le soleil avec ton doigt|.": {
+"h": "d9643b40496b3b0a",
+"say": "Fais venir le jour : fais monter le Soleil avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"fais-la tourner avec ton doigt jusqu'à ce qu'il fasse jour sur la maison|.": {
+"h": "e908c8370653ffc8",
+"say": "Fais-la tourner avec ton doigt, jusqu'à ce qu'il fasse jour sur la maison.",
+"per": 0.0,
+"spelling": null
+},
+"fais-la tourner avec ton doigt jusqu'à ce qu'il fasse nuit sur la maison|.": {
+"h": "07430e9896315252",
+"say": "Fais-la tourner avec ton doigt, jusqu'à ce qu'il fasse nuit sur la maison.",
+"per": 0.0,
+"spelling": null
+},
+"fais-lui faire tout le tour avec ton doigt|.": {
+"h": "36dba9644dda3286",
+"say": "Fais-lui faire tout le tour, avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"il a l'air plus grand que les autres parce qu'il est bien plus près de nous|.": {
+"h": "af5c845cfe4f682f",
+"say": "Il a l'air plus grand que les autres, parce qu'il est bien plus près de nous.",
+"per": 0.0,
+"spelling": null
+},
+"il est blanc et il a l'air tout doux|.": {
+"h": "435c87ba7bdedb4e",
+"say": "Il est blanc, et il a l'air tout doux.",
+"per": 0.0,
+"spelling": null
+},
+"il est fait de toutes petites gouttes d'eau|.": {
+"h": "d7fa41e4ec887407",
+"say": "Il est fait de toutes petites gouttes d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"il est jaune et il brille très fort|.": {
+"h": "e65a8abe56cc099e",
+"say": "Il est jaune, et il brille très fort.",
+"per": 0.0,
+"spelling": null
+},
+"il fait encore jour sur la maison|.": {
+"h": "76a4b6c6a5dc4cf9",
+"say": "Il fait encore jour sur la maison.",
+"per": 0.0,
+"spelling": null
+},
+"il fait encore nuit sur la maison|.": {
+"h": "bef94307461d0757",
+"say": "Il fait encore nuit sur la maison.",
+"per": 0.0,
+"spelling": null
+},
+"il faut de l'air pour respirer et un casque|.": {
+"h": "02a39cebe23d3c0a",
+"say": "Il faut de l'air pour respirer, et un casque.",
+"per": 0.0,
+"spelling": null
+},
+"il y a une image de moins|.": {
+"h": "8f8716bc541ad2c2",
+"say": "Il y a une image de moins.",
+"per": 0.0,
+"spelling": null
+},
+"je suis couverte de poussière rouillée et des robots roulent sur moi|.": {
+"h": "8ea22f2ccb550bd4",
+"say": "Je suis couverte de poussière rouillée, et des robots roulent sur moi.",
+"per": 0.0,
+"spelling": null
+},
+"je suis la plus chaude des huit planètes mon air très épais garde la chaleur|.": {
+"h": "c2393e45a920432e",
+"say": "Je suis la plus chaude des huit planètes, mon air très épais garde la chaleur.",
+"per": 0.0,
+"spelling": null
+},
+"je suis la plus grosse des huit planètes|.": {
+"h": "00c1f119fd9c8114",
+"say": "Je suis la plus grosse des huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"je suis la plus lointaine des huit planètes et c'est chez moi que le vent souffle le plus fort|.": {
+"h": "e5da2a0507e442ee",
+"say": "Je suis la plus lointaine des huit planètes, et c'est chez moi que le vent souffle le plus fort.",
+"per": 0.0,
+"spelling": null
+},
+"je suis la plus petite des huit planètes et la plus proche du soleil|.": {
+"h": "d84d537fe4a8d9b8",
+"say": "Je suis la plus petite des huit planètes, et la plus proche du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"je suis toute petite j'ai une tache en forme de cœur et on m'appelle une planète naine|.": {
+"h": "a6ae754209b5e1b6",
+"say": "Je suis toute petite, j'ai une tache en forme de cœur, et on m'appelle une planète naine.",
+"per": 0.0,
+"spelling": null
+},
+"je suis une étoile et les huit planètes tournent autour de moi|.": {
+"h": "48918b15ca2ef0c3",
+"say": "Je suis une étoile, et les huit planètes tournent autour de moi.",
+"per": 0.0,
+"spelling": null
+},
+"je tourne couchée comme une balle qui roule|.": {
+"h": "aa94e4e36f042e74",
+"say": "Je tourne couchée, comme une balle qui roule.",
+"per": 0.0,
+"spelling": null
+},
+"jupiter est entre mars et saturne|.": {
+"h": "a513c2a6d3e2edb3",
+"say": "Jupiter est entre Mars et Saturne.",
+"per": 0.045,
+"spelling": null
+},
+"jupiter saturne uranus neptune ce sont les quatre géantes loin du soleil|.": {
+"h": "e84c1e2c0f30b338",
+"say": "Jupiter, Saturne, Uranus, Neptune : ce sont les quatre géantes, loin du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"jupiter|.": {
+"h": "6ff65f9786ac73b9",
+"say": "Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"la fusée décolle|.": {
+"h": "bfcd215ac33d8ce5",
+"say": "La fusée décolle.",
+"per": 0.0,
+"spelling": null
+},
+"là il fait jour|.": {
+"h": "af8667041c933f16",
+"say": "Là, il fait jour.",
+"per": 0.0,
+"spelling": null
+},
+"là il fait nuit|.": {
+"h": "315456269baa73b5",
+"say": "Là, il fait nuit.",
+"per": 0.0,
+"spelling": null
+},
+"la lune met à peu près un mois pour le faire|.": {
+"h": "f16e18f40ebbd707",
+"say": "La Lune met à peu près un mois pour le faire.",
+"per": 0.0,
+"spelling": null
+},
+"la lune n'est pas une étoile elle ne fait pas de lumière|.": {
+"h": "9781b0d541f98828",
+"say": "La Lune n'est pas une étoile : elle ne fait pas de lumière.",
+"per": 0.0,
+"spelling": null
+},
+"la lune tourne autour de la terre|.": {
+"h": "06506746cddf5a53",
+"say": "La Lune tourne autour de la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"la maison est du côté du soleil c'est le jour|.": {
+"h": "e09ae5015c3f8e1d",
+"say": "La maison est du côté du Soleil : c'est le jour.",
+"per": 0.0,
+"spelling": null
+},
+"la maison tourne le dos au soleil c'est la nuit|.": {
+"h": "13b0c5ce8773ac5d",
+"say": "La maison tourne le dos au Soleil : c'est la nuit.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit c'est du côté tout sombre|.": {
+"h": "4f866c872d5e7d50",
+"say": "La nuit, c'est du côté tout sombre.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit elles éclairent notre chemin|.": {
+"h": "efb515f483a2883e",
+"say": "La nuit, elles éclairent notre chemin.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit il fait noir|.": {
+"h": "2ebc42c0d24610ae",
+"say": "La nuit, il fait noir.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit le ciel est tout noir et on voit les étoiles|.": {
+"h": "e427ff5db0342d61",
+"say": "La nuit, le ciel est tout noir, et on voit les étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit le soleil est caché tout en bas|.": {
+"h": "cfda9ea2273ac2cd",
+"say": "La nuit, le Soleil est caché, tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit le soleil n'est pas là pour faire ton ombre|.": {
+"h": "c7e14ff2efd93ab6",
+"say": "La nuit, le Soleil n'est pas là pour faire ton ombre.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit le soleil ne nous éclaire plus|.": {
+"h": "26fb017d72ebf01d",
+"say": "La nuit, le Soleil ne nous éclaire plus.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit on ne voit pas le soleil|.": {
+"h": "3e9397fb04363151",
+"say": "La nuit, on ne voit pas le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit on voit la lune et les étoiles|.": {
+"h": "e13ec54d9d2ce4ed",
+"say": "La nuit, on voit la Lune et les étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit tout ton corps se repose|.": {
+"h": "a00822e0abc7cbbe",
+"say": "La nuit, tout ton corps se repose.",
+"per": 0.0,
+"spelling": null
+},
+"la nuit|.": {
+"h": "9e00b3c11cb0f13b",
+"say": "La nuit.",
+"per": 0.0,
+"spelling": null
+},
+"la planète naine que tu cherches est toute petite avec une tache claire en forme de cœur|.": {
+"h": "e8cb51e312a3697d",
+"say": "La planète naine que tu cherches est toute petite, avec une tache claire en forme de cœur.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches a de grands anneaux|.": {
+"h": "4d4c38f22c874a4d",
+"say": "La planète que tu cherches a de grands anneaux.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est bleu-vert entre saturne et neptune|.": {
+"h": "ef6147c29339ba6b",
+"say": "La planète que tu cherches est bleu-vert, entre Saturne et Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est bleue avec des nuages blancs|.": {
+"h": "c59e0d75a013f86a",
+"say": "La planète que tu cherches est bleue, avec des nuages blancs.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est bleue et c'est la plus loin du soleil|.": {
+"h": "25eedbf787eefb14",
+"say": "La planète que tu cherches est bleue, et c'est la plus loin du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est jaune pâle entre mercure et la terre|.": {
+"h": "521fd6b728b4a83e",
+"say": "La planète que tu cherches est jaune pâle, entre Mercure et la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est la plus grosse avec des bandes de nuages|.": {
+"h": "e5f26c9df4a01407",
+"say": "La planète que tu cherches est la plus grosse, avec des bandes de nuages.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est petite et grise tout près du soleil|.": {
+"h": "77e199971a9efaa2",
+"say": "La planète que tu cherches est petite et grise, tout près du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu cherches est rouge juste après la terre|.": {
+"h": "1f022baa3c772766",
+"say": "La planète que tu cherches est rouge, juste après la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois a de grands anneaux|.": {
+"h": "e82b014e36c6cc6c",
+"say": "La planète que tu vois a de grands anneaux.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est bleu-vert entre saturne et neptune|.": {
+"h": "d098ef43528fa4bb",
+"say": "La planète que tu vois est bleu-vert, entre Saturne et Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est bleue avec des nuages blancs|.": {
+"h": "0a3c4b32c9636716",
+"say": "La planète que tu vois est bleue, avec des nuages blancs.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est bleue et c'est la plus loin du soleil|.": {
+"h": "7892986b95b82034",
+"say": "La planète que tu vois est bleue, et c'est la plus loin du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est jaune pâle entre mercure et la terre|.": {
+"h": "7ceb89df41718a35",
+"say": "La planète que tu vois est jaune pâle, entre Mercure et la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est la plus grosse avec des bandes de nuages|.": {
+"h": "88e4b1576d385e9e",
+"say": "La planète que tu vois est la plus grosse, avec des bandes de nuages.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est petite et grise tout près du soleil|.": {
+"h": "7da0d035bef0754d",
+"say": "La planète que tu vois est petite et grise, tout près du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la planète que tu vois est rouge juste après la terre|.": {
+"h": "66e5e7d57de90065",
+"say": "La planète que tu vois est rouge, juste après la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"la terre est entre vénus et mars|.": {
+"h": "abf837e3d3736bfe",
+"say": "La Terre est entre Vénus et Mars.",
+"per": 0.0,
+"spelling": null
+},
+"la terre est la seule planète où l'on connaît des êtres vivants|.": {
+"h": "152fa2d0b95d2a88",
+"say": "La Terre est la seule planète où l'on connaît des êtres vivants.",
+"per": 0.0,
+"spelling": null
+},
+"la terre est une planète|.": {
+"h": "336f0087c81aa241",
+"say": "La Terre est une planète.",
+"per": 0.0,
+"spelling": null
+},
+"la terre tourne autour du soleil comme les sept autres planètes|.": {
+"h": "5a76b89861daa172",
+"say": "La Terre tourne autour du Soleil, comme les sept autres planètes.",
+"per": 0.0,
+"spelling": null
+},
+"la terre tourne autour du soleil|.": {
+"h": "f306a78f35de64a0",
+"say": "La Terre tourne autour du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"la terre|.": {
+"h": "64cb6c1452dffa25",
+"say": "La Terre.",
+"per": 0.0,
+"spelling": null
+},
+"laquelle est la plus proche|?": {
+"h": "b2380e73d2deb61b",
+"say": "Laquelle est la plus proche ?",
+"per": 0.0,
+"spelling": null
+},
+"laquelle est-ce|?": {
+"h": "d956464e7c7b309b",
+"say": "Laquelle est-ce ?",
+"per": 0.0,
+"spelling": null
+},
+"le jour c'est du côté du soleil|.": {
+"h": "51d410ad9825e5b7",
+"say": "Le jour, c'est du côté du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"le jour c'est le soleil qui donne la lumière|.": {
+"h": "137221cdd5f9de36",
+"say": "Le jour, c'est le Soleil qui donne la lumière.",
+"per": 0.0,
+"spelling": null
+},
+"le jour est là|.": {
+"h": "a9afbb8796c2a7d2",
+"say": "Le jour est là.",
+"per": 0.0,
+"spelling": null
+},
+"le jour il fait clair|.": {
+"h": "5f657a43211a77c4",
+"say": "Le jour, il fait clair.",
+"per": 0.077,
+"spelling": null
+},
+"le jour la lumière du soleil suffit|.": {
+"h": "2443a4a596bb26d1",
+"say": "Le jour, la lumière du Soleil suffit.",
+"per": 0.0,
+"spelling": null
+},
+"le jour le ciel est trop clair pour voir les étoiles|.": {
+"h": "a429dd5c08cace1b",
+"say": "Le jour, le ciel est trop clair pour voir les étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"le jour le soleil brille|.": {
+"h": "fa555a9d1c555444",
+"say": "Le jour, le Soleil brille.",
+"per": 0.0,
+"spelling": null
+},
+"le jour le soleil est haut dans le ciel|.": {
+"h": "f6604a2e333d0525",
+"say": "Le jour, le Soleil est haut dans le ciel.",
+"per": 0.0,
+"spelling": null
+},
+"le jour le soleil nous éclaire|.": {
+"h": "d75877b6b3423a74",
+"say": "Le jour, le Soleil nous éclaire.",
+"per": 0.0,
+"spelling": null
+},
+"le jour les étoiles sont toujours là mais le ciel est trop clair pour les voir|.": {
+"h": "0052a6748abbdfe3",
+"say": "Le jour, les étoiles sont toujours là, mais le ciel est trop clair pour les voir.",
+"per": 0.0,
+"spelling": null
+},
+"le jour on joue et on fait parfois une petite sieste|.": {
+"h": "8a98edd8c4dd4e8e",
+"say": "Le jour, on joue, et on fait parfois une petite sieste.",
+"per": 0.0,
+"spelling": null
+},
+"le jour ou la nuit|?": {
+"h": "45c577f7e659c33f",
+"say": "Le jour, ou la nuit ?",
+"per": 0.0,
+"spelling": null
+},
+"le jour ton corps arrête la lumière du soleil de l'autre côté c'est ton ombre|.": {
+"h": "dc386898ca245152",
+"say": "Le jour, ton corps arrête la lumière du Soleil : de l'autre côté, c'est ton ombre.",
+"per": 0.0,
+"spelling": null
+},
+"le jour|.": {
+"h": "5b9521cc5625699c",
+"say": "Le jour.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil éclaire la lune|.": {
+"h": "07e90fa9b3e1be35",
+"say": "Le Soleil éclaire la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil éclaire un seul côté de la terre|.": {
+"h": "5612c18cfbd60eb7",
+"say": "Le Soleil éclaire un seul côté de la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil est bien trop chaud pour qu'on s'en approche|.": {
+"h": "8fe7ad6f3120f5c1",
+"say": "Le Soleil est bien trop chô pour qu'on s'en approche.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil est une étoile|.": {
+"h": "bb8d3f9afe2df7cb",
+"say": "Le Soleil est une étoile.",
+"per": 0.0,
+"spelling": null
+},
+"le soleil ne tourne pas autour de la terre c'est la terre qui tourne autour de lui|.": {
+"h": "e1494ee7b55c4077",
+"say": "Le Soleil ne tourne pas autour de la Terre : c'est la Terre qui tourne autour de lui.",
+"per": 0.0,
+"spelling": null
+},
+"le vaisseau file vers la lune|.": {
+"h": "ccd9dcfb485a0d5c",
+"say": "Le vaisseau file vers la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"le voyage dans l'espace avec nova pour découvrir le soleil la lune et les planètes|.": {
+"h": "a72eb0ddbb4d8fb1",
+"say": "Le voyage dans l'espace, avec Nova, pour découvrir le Soleil, la Lune et les planètes.",
+"per": 0.0,
+"spelling": null
+},
+"lequel des trois est une étoile|?": {
+"h": "0baa42f63d17a0e3",
+"say": "Lequel des trois est une étoile ?",
+"per": 0.0,
+"spelling": null
+},
+"les astronautes marchent sur la lune|.": {
+"h": "6483002a9069e879",
+"say": "Les astronautes marchent sur la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"les huit planètes sont rangées de la plus proche du soleil à la plus lointaine|.": {
+"h": "f2bc952e608ceabd",
+"say": "Les huit planètes sont rangées, de la plus proche du Soleil à la plus lointaine.",
+"per": 0.0,
+"spelling": null
+},
+"ma tache rouge est une tempête géante|.": {
+"h": "08703b3c7bfe17ec",
+"say": "Ma tache rouge est une tempête géante.",
+"per": 0.0,
+"spelling": null
+},
+"mars aussi tourne autour du soleil|.": {
+"h": "b64a275a56d6db71",
+"say": "Mars aussi tourne autour du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"mars est entre la terre et jupiter|.": {
+"h": "53a913194e4a8161",
+"say": "Mars est entre la Terre et Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"mars|.": {
+"h": "13ef3c9a7721df58",
+"say": "Mars.",
+"per": 0.0,
+"spelling": null
+},
+"me voici tout mouillé j'ai suivi un nuage|.": {
+"h": "4fa8ce3a2af6ed01",
+"say": "Me voici tout mouillé, j'ai suivi un nuage.",
+"per": 0.0,
+"spelling": null
+},
+"mercure est la plus proche du soleil|.": {
+"h": "6df6e9b01b8bfc25",
+"say": "Mercure est la plus proche du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"mercure vénus la terre mars ce sont les quatre plus proches du soleil|.": {
+"h": "5a9d0e87e9c1dfb7",
+"say": "Mercure, Vénus, la Terre, Mars, ce sont les quatre plus proches du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"mercure|.": {
+"h": "63182c8507b7107e",
+"say": "Mercure.",
+"per": 0.0,
+"spelling": null
+},
+"mes grands anneaux sont faits de morceaux de glace et de roche|.": {
+"h": "241f99c00635cde7",
+"say": "Mes grands anneaux sont faits de morceaux de glace et de roche.",
+"per": 0.0,
+"spelling": null
+},
+"neptune est la plus lointaine|.": {
+"h": "6b56c1e77668e7eb",
+"say": "Neptune est la plus lointaine.",
+"per": 0.0,
+"spelling": null
+},
+"neptune|.": {
+"h": "ed4e414b78ec0c44",
+"say": "Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"on dirait que le soleil bouge mais c'est la terre qui tourne|.": {
+"h": "06475cf4a6a5ded2",
+"say": "On dirait que le Soleil bouge, mais c'est la Terre qui tourne.",
+"per": 0.0,
+"spelling": null
+},
+"on l'appelle la planète rouge elle est couverte de poussière rouillée|.": {
+"h": "18e381940c1001e9",
+"say": "On l'appelle la planète rouge : elle est couverte de poussière rouillée.",
+"per": 0.0,
+"spelling": null
+},
+"on la voit parfois en plein jour toute pâle|.": {
+"h": "1f9aa760e5d2b235",
+"say": "On la voit parfois en plein jour, toute pâle.",
+"per": 0.0,
+"spelling": null
+},
+"on n'en voit que la moitié|.": {
+"h": "cb87b8bba29eb7c6",
+"say": "On n'en voit que la moitié.",
+"per": 0.0,
+"spelling": null
+},
+"on ne le regarde jamais en face sa lumière abîme les yeux|.": {
+"h": "9c05705b3549025e",
+"say": "On ne le regarde jamais en face : sa lumière abîme les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"où des astronautes ont-ils déjà marché|?": {
+"h": "47ec74349037a2e0",
+"say": "Où des astronautes ont-ils déjà marché ?",
+"per": 0.0,
+"spelling": null
+},
+"où vivent les animaux et les plantes|?": {
+"h": "c87de4ff615eb392",
+"say": "Où vivent les animaux et les plantes ?",
+"per": 0.0,
+"spelling": null
+},
+"personne n'a fait de vélo sur mars|.": {
+"h": "d326d9a105dc0497",
+"say": "Personne n'a fait de vélo sur Mars.",
+"per": 0.0,
+"spelling": null
+},
+"pluton|.": {
+"h": "4e9f676fb2ab6fe6",
+"say": "Pluton.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur la lune et fais-la glisser|.": {
+"h": "710824e4e500c72e",
+"say": "Pose ton doigt sur la Lune, et fais-la glisser.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur la terre et fais-la glisser|.": {
+"h": "30428f20ef53aaaf",
+"say": "Pose ton doigt sur la Terre, et fais-la glisser.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur la terre et fais-la tourner|.": {
+"h": "3525312480078f62",
+"say": "Pose ton doigt sur la Terre, et fais-la tourner.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur le soleil et fais-le glisser vers le bas|.": {
+"h": "8f886f22d70e2c81",
+"say": "Pose ton doigt sur le Soleil, et fais-leu glisser vers le bas.",
+"per": 0.0,
+"spelling": null
+},
+"pose ton doigt sur le soleil et fais-le glisser vers le haut|.": {
+"h": "7fc6792a327a459b",
+"say": "Pose ton doigt sur le Soleil, et fais-leu glisser vers le haut.",
+"per": 0.0,
+"spelling": null
+},
+"pour que la nuit vienne fais descendre le soleil|.": {
+"h": "092f4a10ee396df1",
+"say": "Pour que la nuit vienne, fais descendre le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"pour que le jour vienne fais monter le soleil|.": {
+"h": "106e4101635adc80",
+"say": "Pour que le jour vienne, fais monter le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"puis ils reviennent et leur capsule descend doucement sur la mer avec ses parachutes|.": {
+"h": "283150b7a33a03c9",
+"say": "Puis ils reviennent, et leur capsule descend doucement sur la mer, avec ses parachutes.",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui emporte les astronautes dans l'espace|?": {
+"h": "df3945f74e745eca",
+"say": "Qu'est-ce qui emporte les astronautes dans l'espace ?",
+"per": 0.0,
+"spelling": null
+},
+"quand allume-t-on les lumières de la rue|?": {
+"h": "3887a2a08e2ffbdd",
+"say": "Quand allume-t-on les lumières de la rue ?",
+"per": 0.0,
+"spelling": null
+},
+"quand dors-tu le plus longtemps|?": {
+"h": "c5ecc7c640595956",
+"say": "Quand dors-tu le plus longtemps ?",
+"per": 0.0,
+"spelling": null
+},
+"quand fait-il clair dehors|?": {
+"h": "6cf32c0de188a601",
+"say": "Quand fait-il clair dehors ?",
+"per": 0.0,
+"spelling": null
+},
+"quand fait-il noir dehors|?": {
+"h": "01f3996f962996f4",
+"say": "Quand fait-il noir dehors ?",
+"per": 0.0,
+"spelling": null
+},
+"quand le soleil dessine-t-il ton ombre par terre|?": {
+"h": "abf81124e13671db",
+"say": "Quand le Soleil dessine-t-il ton ombre par terre ?",
+"per": 0.0,
+"spelling": null
+},
+"quand voit-on beaucoup d'étoiles|?": {
+"h": "d10acf5df9e38ee8",
+"say": "Quand voit-on beaucoup d'étoiles ?",
+"per": 0.0,
+"spelling": null
+},
+"quand voit-on le soleil|?": {
+"h": "7469b8a31e1d4aca",
+"say": "Quand voit-on le Soleil ?",
+"per": 0.0,
+"spelling": null
+},
+"quatre|.": {
+"h": "33e1ed53faee1317",
+"say": "Quatre !",
+"per": 0.0,
+"spelling": null
+},
+"que met-on pour sortir dans l'espace|?": {
+"h": "933479f09d8c49ab",
+"say": "Que met-on pour sortir dans l'espace ?",
+"per": 0.0,
+"spelling": null
+},
+"que se passe-t-il d'abord|?": {
+"h": "148d0017ff5dfbe5",
+"say": "Que se passe-t-il d'abord ?",
+"per": 0.0,
+"spelling": null
+},
+"que se passe-t-il ensuite|?": {
+"h": "4f8267ba475afb63",
+"say": "Que se passe-t-il ensuite ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après jupiter|?": {
+"h": "8ece3c46f2f3e419",
+"say": "Quelle planète vient après Jupiter ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après la terre|?": {
+"h": "e7b6541cf9b93f61",
+"say": "Quelle planète vient après la Terre ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après mars|?": {
+"h": "e456a042e068d294",
+"say": "Quelle planète vient après Mars ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après mercure|?": {
+"h": "4181b179558ce918",
+"say": "Quelle planète vient après Mercure ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après neptune|?": {
+"h": "d085ade8cb2d2919",
+"say": "Quelle planète vient après Neptune ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après saturne|?": {
+"h": "c8b8167e6225309c",
+"say": "Quelle planète vient après Saturne ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après uranus|?": {
+"h": "adbcd255f6dc79d7",
+"say": "Quelle planète vient après Uranus ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle planète vient après vénus|?": {
+"h": "40a3d43ebb8298c1",
+"say": "Quelle planète vient après Vénus ?",
+"per": 0.0,
+"spelling": null
+},
+"qui a roulé sur mars|?": {
+"h": "9629fea2cea40502",
+"say": "Qui a roulé sur Mars ?",
+"per": 0.0,
+"spelling": null
+},
+"qui éclaire la lune|?": {
+"h": "d17a48e7243e525b",
+"say": "Qui éclaire la Lune ?",
+"per": 0.0,
+"spelling": null
+},
+"qui tourne autour de la terre|?": {
+"h": "a03b848c1552da44",
+"say": "Qui tourne autour de la Terre ?",
+"per": 0.0,
+"spelling": null
+},
+"range les huit planètes en partant du soleil|.": {
+"h": "6de9d6fe15c8941a",
+"say": "Range les huit planètes, en partant du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"range les images|.": {
+"h": "93e1bf71d5a8f814",
+"say": "Range les images.",
+"per": 0.0,
+"spelling": null
+},
+"range-les en partant du soleil|.": {
+"h": "9d73c896320fc83f",
+"say": "Range-les, en partant du Soleil.",
+"per": 0.105,
+"spelling": null
+},
+"regarde bien dans les petits ronds|.": {
+"h": "c11416b9db384d36",
+"say": "Regarde bien dans les petits ronds.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien les deux autres|.": {
+"h": "ffefcab58e0b321f",
+"say": "Regarde bien les deux autres.",
+"per": 0.0,
+"spelling": null
+},
+"regarde seulement les boules sans les anneaux|.": {
+"h": "e23b6f8637506cf1",
+"say": "Regarde seulement les boules, sans les anneaux.",
+"per": 0.0,
+"spelling": null
+},
+"saturne est entre jupiter et uranus|.": {
+"h": "0a340e608f4599aa",
+"say": "Saturne est entre Jupiter et Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"saturne est très loin d'ici et elle tourne autour du soleil|.": {
+"h": "9c60d8478ff65bd2",
+"say": "Saturne est très loin d'ici, et elle tourne autour du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"saturne|.": {
+"h": "80ff70bd829d2046",
+"say": "Saturne.",
+"per": 0.0,
+"spelling": null
+},
+"ses grands anneaux sont faits de morceaux de glace et de roche|.": {
+"h": "63703553013c8047",
+"say": "Ses grands anneaux sont faits de morceaux de glace et de roche.",
+"per": 0.0,
+"spelling": null
+},
+"suis le grand rond tout autour|.": {
+"h": "1b4c1d29132fc28a",
+"say": "Suis le grand rond, tout autour.",
+"per": 0.0,
+"spelling": null
+},
+"sur la lune il n'y a pas d'air et rien ne pousse|.": {
+"h": "302a7593174dc7ca",
+"say": "Sur la Lune, il n'y a pas d'air, et rien ne pousse.",
+"per": 0.0,
+"spelling": null
+},
+"sur mars on n'a trouvé aucun animal aucune plante|.": {
+"h": "b310e8b9bed7be0d",
+"say": "Sur Mars, on n'a trouvé aucun animal, aucune plante.",
+"per": 0.0,
+"spelling": null
+},
+"sur mars seuls des robots ont roulé|.": {
+"h": "0f3b7880ffb14a90",
+"say": "Sur Mars, seuls des robots ont roulé.",
+"per": 0.0,
+"spelling": null
+},
+"touche jupiter|.": {
+"h": "ae579e18c7a91015",
+"say": "Touche Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"touche la flèche qui brille|.": {
+"h": "b69180b391494bb3",
+"say": "Touche la flèche qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"touche la lune|.": {
+"h": "0867a2fde716d6c1",
+"say": "Touche la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"touche la plus grosse|.": {
+"h": "0c91781c7c31399c",
+"say": "Touche la plus grosse.",
+"per": 0.0,
+"spelling": null
+},
+"touche la plus petite|.": {
+"h": "5c83583053170efa",
+"say": "Touche la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"touche la terre|.": {
+"h": "f69404b56060df0d",
+"say": "Touche la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"touche le soleil|.": {
+"h": "221eb1337a3e5f90",
+"say": "Touche le Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"touche les nombres du plus grand au plus petit cinq puis quatre|.": {
+"h": "2a3b6ee728c12e7c",
+"say": "Touche les nombres, du plus grand au plus petit, cinq, puis quatre…",
+"per": 0.0,
+"spelling": null
+},
+"touche les nombres du plus grand au plus petit trois puis deux|.": {
+"h": "3e9d3254afcb30f0",
+"say": "Touche les nombres, du plus grand au plus petit, trois, puis deux…",
+"per": 0.0,
+"spelling": null
+},
+"touche mars|.": {
+"h": "6d4f12a892668e3a",
+"say": "Touche Mars.",
+"per": 0.0,
+"spelling": null
+},
+"touche mercure|.": {
+"h": "5df1174b53e054df",
+"say": "Touche Mercure.",
+"per": 0.0,
+"spelling": null
+},
+"touche neptune|.": {
+"h": "480b7cb1f0566d51",
+"say": "Touche Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"touche pluton|.": {
+"h": "9664c19d35fa87ca",
+"say": "Touche Pluton.",
+"per": 0.0,
+"spelling": null
+},
+"touche saturne|.": {
+"h": "af01f002f4d6619b",
+"say": "Touche Saturne.",
+"per": 0.0,
+"spelling": null
+},
+"touche un nuage|.": {
+"h": "5a50d02ea492c464",
+"say": "Touche un nuage.",
+"per": 0.0,
+"spelling": null
+},
+"touche une autre planète|.": {
+"h": "95aa38484b48f2d9",
+"say": "Touche une autre planète.",
+"per": 0.0,
+"spelling": null
+},
+"touche une étoile filante|.": {
+"h": "cb0f4e1d234ab270",
+"say": "Touche une étoile filante.",
+"per": 0.0,
+"spelling": null
+},
+"touche une étoile|.": {
+"h": "ba02900b8ab1b425",
+"say": "Touche une étoile.",
+"per": 0.0,
+"spelling": null
+},
+"touche une planète|.": {
+"h": "9dc824e6a5ae72cd",
+"say": "Touche une planète.",
+"per": 0.0,
+"spelling": null
+},
+"touche uranus|.": {
+"h": "ff7d200234ceae5b",
+"say": "Touche Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"touche vénus|.": {
+"h": "d3c7626f00bc6e4e",
+"say": "Touche Vénus.",
+"per": 0.0,
+"spelling": null
+},
+"touche-les tu vas entendre leur nom|.": {
+"h": "ab51f98853197a07",
+"say": "Touche-les, tu vas entendre leur nom.",
+"per": 0.05,
+"spelling": null
+},
+"un ballon monte mais jamais jusque dans l'espace|.": {
+"h": "e114ced0db7b4287",
+"say": "Un ballon monte, mais jamais jusque dans l'espace.",
+"per": 0.0,
+"spelling": null
+},
+"un chapeau ne donne pas d'air pour respirer|.": {
+"h": "e705512e4ecbea99",
+"say": "Un chapeau ne donne pas d'air pour respirer.",
+"per": 0.0,
+"spelling": null
+},
+"un chapeau|.": {
+"h": "b38d7ef13a36ee39",
+"say": "Un chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"un hélicoptère s'appuie sur l'air pour voler|.": {
+"h": "17ce4fa258b2e641",
+"say": "Un hélicoptère s'appuie sur l'air pour voler.",
+"per": 0.0,
+"spelling": null
+},
+"un hélicoptère|.": {
+"h": "0dd699d71a1b600e",
+"say": "Un hélicoptère.",
+"per": 0.0,
+"spelling": null
+},
+"un maillot de bain c'est pour nager|.": {
+"h": "2f92bdceb5d1d8a3",
+"say": "Un maillot de bain, c'est pour nager.",
+"per": 0.0,
+"spelling": null
+},
+"un maillot de bain|.": {
+"h": "eb8a88e4e4fbe9a4",
+"say": "Un maillot de bain.",
+"per": 0.0,
+"spelling": null
+},
+"un robot à six roues|.": {
+"h": "5cdaf16a99436bd7",
+"say": "Un robot à si roues.",
+"per": 0.0,
+"spelling": null
+},
+"un télescope montre de plus près ce qui est très loin|.": {
+"h": "fc09805a5c9c3426",
+"say": "Un télescope montre de plus près ce qui est très loin.",
+"per": 0.031,
+"spelling": null
+},
+"un télescope|.": {
+"h": "73d75ef8d64b4e7a",
+"say": "Un télescope.",
+"per": 0.0,
+"spelling": null
+},
+"un tour complet une année est passée|.": {
+"h": "9ee54fcc96ea70e6",
+"say": "Un tour complet, une année est passée.",
+"per": 0.0,
+"spelling": null
+},
+"un tour complet|.": {
+"h": "be7a0a0a5f4a8527",
+"say": "Un tour complet.",
+"per": 0.0,
+"spelling": null
+},
+"un vélo|.": {
+"h": "e047df3103e6a9cf",
+"say": "Un vélo.",
+"per": 0.0,
+"spelling": null
+},
+"un|.": {
+"h": "1628158c90329cae",
+"say": "Un…",
+"per": 0.0,
+"spelling": null
+},
+"une ampoule éclaire une pièce pas la lune|.": {
+"h": "af59d8d74b465449",
+"say": "Une ampoule éclaire une pièce, pas la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"une ampoule|.": {
+"h": "66e742b6b2d5a187",
+"say": "Une ampoule.",
+"per": 0.0,
+"spelling": null
+},
+"une combinaison d'astronaute|.": {
+"h": "9ac5b259a213b467",
+"say": "Une combinaison d'astronaute.",
+"per": 0.0,
+"spelling": null
+},
+"une étoile fait sa propre lumière|.": {
+"h": "4660387c504d07fb",
+"say": "Une étoile fait sa propre lumière.",
+"per": 0.045,
+"spelling": null
+},
+"une fusée très puissante emporte les astronautes dans l'espace|.": {
+"h": "7af8b356f6683c07",
+"say": "Une fusée, très puissante, emporte les astronautes dans l'espace.",
+"per": 0.0,
+"spelling": null
+},
+"une fusée|.": {
+"h": "102285bd053e1005",
+"say": "Une fusée.",
+"per": 0.0,
+"spelling": null
+},
+"une lampe de poche n'éclaire pas si loin|.": {
+"h": "c4eabc0e179b8bbb",
+"say": "Une lampe de poche n'éclaire pas si loin.",
+"per": 0.0,
+"spelling": null
+},
+"une lampe de poche|.": {
+"h": "39c419fa914905c1",
+"say": "Une lampe de poche.",
+"per": 0.0,
+"spelling": null
+},
+"une lampe éclaire mais elle ne rapproche pas|.": {
+"h": "08929b91051d9e97",
+"say": "Une lampe éclaire, mais elle ne rapproche pas.",
+"per": 0.0,
+"spelling": null
+},
+"une loupe sert à voir de tout petits objets tout près|.": {
+"h": "2e3c8eeeea10a402",
+"say": "Une loupe sert à voir de tout petits objets, tout près.",
+"per": 0.032,
+"spelling": null
+},
+"une loupe|.": {
+"h": "2b2c52b395902298",
+"say": "Une loupe.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque entre jupiter et uranus|.": {
+"h": "5b3e0ccb15bcbc72",
+"say": "Une planète manque, entre Jupiter et Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque entre la terre et jupiter|.": {
+"h": "9b73f8bad8fe8091",
+"say": "Une planète manque, entre la Terre et Jupiter.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque entre mars et saturne|.": {
+"h": "996300d6dd597686",
+"say": "Une planète manque, entre Mars et Saturne.",
+"per": 0.04,
+"spelling": null
+},
+"une planète manque entre mercure et la terre|.": {
+"h": "98235d735d5d126a",
+"say": "Une planète manque, entre Mercure et la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque entre saturne et neptune|.": {
+"h": "ad7857b816093d4e",
+"say": "Une planète manque, entre Saturne et Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque entre vénus et mars|.": {
+"h": "ac59e97d957f785b",
+"say": "Une planète manque, entre Vénus et Mars.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque la plus lointaine|.": {
+"h": "dfdf29f48a800cb2",
+"say": "Une planète manque : la plus lointaine.",
+"per": 0.0,
+"spelling": null
+},
+"une planète manque la plus proche du soleil|.": {
+"h": "ec86522c0a701bc4",
+"say": "Une planète manque : la plus proche du Soleil.",
+"per": 0.0,
+"spelling": null
+},
+"une voiture|.": {
+"h": "50f7d097effe5b1d",
+"say": "Une voiture.",
+"per": 0.0,
+"spelling": null
+},
+"uranus est entre saturne et neptune|.": {
+"h": "28195eab1ea26c12",
+"say": "Uranus est entre Saturne et Neptune.",
+"per": 0.0,
+"spelling": null
+},
+"uranus|.": {
+"h": "68f50208410bd52d",
+"say": "Uranus.",
+"per": 0.0,
+"spelling": null
+},
+"vénus est entre mercure et la terre|.": {
+"h": "a1ebf95325f3975e",
+"say": "Vénus est entre Mercure et la Terre.",
+"per": 0.0,
+"spelling": null
+},
+"vénus|.": {
+"h": "317cf91bfa5fe9d3",
+"say": "Vénus.",
+"per": 0.0,
+"spelling": null
+},
+"voici la terre vue de très haut|.": {
+"h": "e4f5acc0e5cd5e9a",
+"say": "Voici la Terre, vue de très haut.",
+"per": 0.0,
+"spelling": null
+},
+"voici le soleil et ses huit planètes|.": {
+"h": "7f2c224573224b7f",
+"say": "Voici le Soleil, et ses huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"voici les planètes posées côte à côte|.": {
+"h": "363d81afab46a4bb",
+"say": "Voici les planètes, posées côte à côte.",
+"per": 0.0,
+"spelling": null
+},
+"voici les quatre petites planètes|.": {
+"h": "81d0ace247cd7993",
+"say": "Voici les quatre petites planètes.",
+"per": 0.0,
+"spelling": null
+},
+"voici les quatre planètes géantes|.": {
+"h": "4f4a903768267cdc",
+"say": "Voici les quatre planètes géantes.",
+"per": 0.0,
+"spelling": null
+},
+"voici un voyage vers la lune|.": {
+"h": "4f8e3c2009583d38",
+"say": "Voici un voyage vers la Lune.",
+"per": 0.0,
+"spelling": null
+},
+"voici une phrase pour s'en souvenir|.": {
+"h": "ce527f214f11e5a1",
+"say": "Voici une phrase pour s'en souvenir.",
+"per": 0.0,
+"spelling": null
+},
 "avec de la lumière on a moins peur|.": {
 "h": "a43df0f8bf8e40a9",
 "say": "Avec de la lumière, on a moins peur.",
+"per": 0.0,
+"spelling": null
+},
+"avec le nez on sent les odeurs|.": {
+"h": "d878be6047dddc97",
+"say": "Avec le né, on sent les odeurs.",
+"per": 0.056,
+"spelling": null
+},
+"avec les mains on touche|.": {
+"h": "1d26181d73783020",
+"say": "Avec les mains, on touche.",
+"per": 0.0,
+"spelling": null
+},
+"avec les oreilles on entend|.": {
+"h": "7ba401fbf9c00e00",
+"say": "Avec les oreilles, on entend.",
+"per": 0.0,
+"spelling": null
+},
+"avec les yeux on voit|.": {
+"h": "678f203b9ff74190",
+"say": "Avec les yeux, on voit.",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi entends-tu la trompette|?": {
+"h": "f0393c390d432944",
+"say": "Avec quoi entends-tu la trompette ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi entends-tu le coq qui chante|?": {
+"h": "0fbf3240ece6d78a",
+"say": "Avec quoi entends-tu le coq qui chante ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi entends-tu le tambour|?": {
+"h": "62d12e9028c27508",
+"say": "Avec quoi entends-tu le tambour ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu l'odeur de la rose|?": {
+"h": "a93d6b45055348fa",
+"say": "Avec quoi sens-tu l'odeur de la rose ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu l'odeur du fromage|?": {
+"h": "5c5df5c07a6db3f2",
+"say": "Avec quoi sens-tu l'odeur du fromage ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu l'odeur du pain chaud|?": {
+"h": "a090400ac2e448bc",
+"say": "Avec quoi sens-tu l'odeur du pain chô ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu le goût de la fraise|?": {
+"h": "10f31509ee810f34",
+"say": "Avec quoi sens-tu le goût de la fraise ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu le goût du chocolat|?": {
+"h": "5ed6289656883fad",
+"say": "Avec quoi sens-tu le goût du chocolat ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi sens-tu le goût du citron|?": {
+"h": "956de63821b6e2bc",
+"say": "Avec quoi sens-tu le goût du citron ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi touches-tu la plume toute légère|?": {
+"h": "aaaa40ddd58a7f96",
+"say": "Avec quoi touches-tu la plume toute légère ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi touches-tu le glaçon tout froid|?": {
+"h": "de93ce4216d45bb8",
+"say": "Avec quoi touches-tu le glaçon tout froi ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi touches-tu le nounours tout doux|?": {
+"h": "d930ee623df1919e",
+"say": "Avec quoi touches-tu le nounourse tout doux ?",
+"per": 0.042,
+"spelling": null
+},
+"avec quoi vois-tu l'arc-en-ciel|?": {
+"h": "8f9e115f47f3b779",
+"say": "Avec quoi vois-tu l'arc-en-ciel ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi vois-tu l'étoile|?": {
+"h": "c769ba87ef923267",
+"say": "Avec quoi vois-tu l'étoile ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi vois-tu la lune|?": {
+"h": "98b3a9a208a3e9f5",
+"say": "Avec quoi vois-tu la lune ?",
+"per": 0.0,
+"spelling": null
+},
+"avec tes deux bras tu peux faire un câlin|.": {
+"h": "9229fed3265d518d",
+"say": "Avec tes deux bras, tu peux faire un câlin.",
+"per": 0.0,
+"spelling": null
+},
+"avec tes jambes tu marches tu cours tu sautes|.": {
+"h": "9a4c77d128a13627",
+"say": "Avec tes jambes, tu marches, tu cours, tu sautes.",
+"per": 0.0,
+"spelling": null
+},
+"avec tout ton squelette elle te tient debout|.": {
+"h": "517621a708b7eecf",
+"say": "Avec tout ton squelette, elle te tient debout.",
 "per": 0.0,
 "spelling": null
 },
@@ -1661,9 +3887,51 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est au milieu de la jambe|.": {
+"h": "291514fd52adea15",
+"say": "C'est au milieu de la jambe.",
+"per": 0.0,
+"spelling": null
+},
+"c'est au milieu du bras|.": {
+"h": "4af3d102dc7a3c12",
+"say": "C'est au milieu du bras.",
+"per": 0.0,
+"spelling": null
+},
+"c'est avec lui que tu montres les choses|.": {
+"h": "e641aae0a956e366",
+"say": "C'est avec lui que tu montres les choses.",
+"per": 0.0,
+"spelling": null
+},
+"c'est avec lui que tu penses et que tu te souviens|.": {
+"h": "156a3361a189aa68",
+"say": "C'est avec lui que tu penses, et que tu te souviens.",
+"per": 0.0,
+"spelling": null
+},
+"c'est avec moi que tu montres les choses|.": {
+"h": "4d82b4130de4d48b",
+"say": "C'est avec moi que tu montres les choses.",
+"per": 0.0,
+"spelling": null
+},
 "c'est ce qu'il y a vraiment|.": {
 "h": "b0d32a9e8a8eb92d",
 "say": "C'est ce qu'il y a vraiment.",
+"per": 0.0,
+"spelling": null
+},
+"c'est entre la jambe et le pied|.": {
+"h": "9c1defd7d1a2bf92",
+"say": "C'est entre la jambe et le pied.",
+"per": 0.0,
+"spelling": null
+},
+"c'est entre le bras et la main|.": {
+"h": "b35bc748bafd815b",
+"say": "C'est entre le bras et la main.",
 "per": 0.0,
 "spelling": null
 },
@@ -1673,15 +3941,795 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est l'annulaire|.": {
+"h": "761ad4651dc4cfab",
+"say": "C'est l'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'auriculaire|.": {
+"h": "9170627f49a772c9",
+"say": "C'est l'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'estomac|.": {
+"h": "00a2e512ef18b21b",
+"say": "C'est l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'image qui brille|.": {
+"h": "8d8dc30a046bcfb4",
+"say": "C'est l'image qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'index|.": {
+"h": "5cdb2ded61c5b91a",
+"say": "C'est l'index.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'intérieur de la main|.": {
+"h": "fc88e9b6d8c0c1d4",
+"say": "C'est l'intérieur de la main.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'intestin grêle|.": {
+"h": "6e2484be39cff4de",
+"say": "C'est l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'œsophage|.": {
+"h": "fa1f1f35e61dd840",
+"say": "C'est l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la bouche|.": {
+"h": "85ef2adb02f39eec",
+"say": "C'est la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la bulle qui brille|.": {
+"h": "3dc64e0777015e37",
+"say": "C'est la bulle qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la cheville|.": {
+"h": "c6f2b47b2e0ab642",
+"say": "C'est la cheville.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la colonne vertébrale|.": {
+"h": "843a17318d24d21d",
+"say": "C'est la colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la langue|.": {
+"h": "52dc5410277ab311",
+"say": "C'est la langue.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la ligne de poils au-dessus de l'œil|.": {
+"h": "b97e5802abcb91b2",
+"say": "C'est la ligne de poils au-dessu de l'œil.",
+"per": 0.083,
+"spelling": null
+},
+"c'est la paume|.": {
+"h": "ac72304c5d865175",
+"say": "C'est la paume.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la poitrine|.": {
+"h": "c35c1d25ed6d6451",
+"say": "C'est la poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là qu'on met une montre|.": {
+"h": "ad5e7d4c5e748c43",
+"say": "C'est là qu'on met une montre.",
+"per": 0.0,
+"spelling": null
+},
 "c'est là que c'est vraiment|.": {
 "h": "b008805b79aac9cb",
 "say": "C'est là que c'est vraiment.",
 "per": 0.0,
 "spelling": null
 },
+"c'est là que ça brille|.": {
+"h": "78ade7392ac5d12e",
+"say": "C'est là que ça brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ce qui te nourrit passe dans ton sang|.": {
+"h": "b8325606035baa54",
+"say": "C'est là que ce qui te nourrit passe dans ton sang.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que le bras commence|.": {
+"h": "c69a349e50e5699a",
+"say": "C'est là que le bras commence.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ta jambe plie|.": {
+"h": "c422665aec2f250c",
+"say": "C'est là que ta jambe plie.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ta jambe se lève|.": {
+"h": "e1d2b139892ae74b",
+"say": "C'est là que ta jambe se lève.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ta main plie|.": {
+"h": "38410c6fc96146e7",
+"say": "C'est là que ta main plie.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ton bras plie|.": {
+"h": "4fc7d39d7666230c",
+"say": "C'est là que ton bras plie.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ton pied bouge|.": {
+"h": "74086668f44eccb4",
+"say": "C'est là que ton pied bouge.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la tête|.": {
+"h": "c9927b5f7abe4b2a",
+"say": "C'est la tête.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le cerveau|.": {
+"h": "7ebef9ec9e437984",
+"say": "C'est le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le cœur|.": {
+"h": "c6391627a59477e2",
+"say": "C'est le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le cou|.": {
+"h": "9718ea1e93944633",
+"say": "C'est le cou.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le crâne|.": {
+"h": "093bca5e3f90768a",
+"say": "C'est le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le dos de la main|.": {
+"h": "cc8078cb6011fd0e",
+"say": "C'est le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le dos|.": {
+"h": "8f0f16ecd3e72ffb",
+"say": "C'est le dos.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le foie|.": {
+"h": "7d6a8ea33e0c70c6",
+"say": "C'est le foie.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le front|.": {
+"h": "a1b18a5d41baa666",
+"say": "C'est le front.",
+"per": 0.143,
+"spelling": null
+},
+"c'est le gros intestin|.": {
+"h": "53dded0b8a11ab16",
+"say": "C'est le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le majeur|.": {
+"h": "706de11d33e216d5",
+"say": "C'est le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le menton|.": {
+"h": "6a7cbc56bdbb66ff",
+"say": "C'est le menton.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le nez|.": {
+"h": "e321af026f558b2d",
+"say": "C'est le né.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le plus long des doigts|.": {
+"h": "005a781d7e027305",
+"say": "C'est le plus long des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le plus petit des doigts|.": {
+"h": "c0b1488a4ed71d5c",
+"say": "C'est le plus petit des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le poignet|.": {
+"h": "65162dc3c96cf119",
+"say": "C'est le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le pouce|.": {
+"h": "1dbeb45bdfa6837a",
+"say": "C'est le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le rectum|.": {
+"h": "159a96b43ff67001",
+"say": "C'est le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le talon|.": {
+"h": "fed84125cef940f3",
+"say": "C'est le talon.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le ventre|.": {
+"h": "eb9c70c41b00af14",
+"say": "C'est le ventre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est lui qui porte ta tête|.": {
+"h": "dd11108166806643",
+"say": "C'est lui qui porte ta tête.",
+"per": 0.0,
+"spelling": null
+},
 "c'est peut-être ce que toi tu choisirais|.": {
 "h": "619eda426a5912d1",
 "say": "C'est peut-être ce que toi, tu choisirais.",
+"per": 0.0,
+"spelling": null
+},
+"c'est sous la tête|.": {
+"h": "ee62fafb5dbf6418",
+"say": "C'est sous la tête.",
+"per": 0.0,
+"spelling": null
+},
+"c'est ta langue qui te le dit|.": {
+"h": "e7c055623dd35962",
+"say": "C'est ta langue qui te le dit.",
+"per": 0.0,
+"spelling": null
+},
+"c'est ta peau qui te le dit|.": {
+"h": "8435106481bd4bda",
+"say": "C'est ta peau qui te le dit.",
+"per": 0.0,
+"spelling": null
+},
+"c'est ton nez qui te le dit|.": {
+"h": "544c28892c42d6a2",
+"say": "C'est ton né qui te le dit.",
+"per": 0.0,
+"spelling": null
+},
+"c'est tout en haut de la jambe|.": {
+"h": "e4f2244c114f4337",
+"say": "C'est tout en haut de la jambe.",
+"per": 0.0,
+"spelling": null
+},
+"c'est tout en haut du bras|.": {
+"h": "3147ee9e36837744",
+"say": "C'est tout en haut du bras.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un bras|.": {
+"h": "8ae199fdb9110e3c",
+"say": "C'est un bras.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un coude|.": {
+"h": "0abd342398f37b8b",
+"say": "C'est un coude.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un genou|.": {
+"h": "5de89a189998915c",
+"say": "C'est un genou.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un long tube entre la gorge et l'estomac|.": {
+"h": "7724ed0e78ad6088",
+"say": "C'est un long tube, entre la gorge et l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un ongle|.": {
+"h": "43447bf38fb248f7",
+"say": "C'est un ongle.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un pied|.": {
+"h": "3c8ab5444260c8d6",
+"say": "C'est un pied.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un poignet|.": {
+"h": "fdd892d74711e2ba",
+"say": "C'est un poignet.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un sourcil|.": {
+"h": "fa410892e63b5341",
+"say": "C'est un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un très long tube|.": {
+"h": "078c9d860da92fa4",
+"say": "C'est un très long tube.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un tube enroulé au milieu du ventre|.": {
+"h": "55f9adb1c0958003",
+"say": "C'est un tube enroulé, au milieu du ventre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une cheville|.": {
+"h": "20cb400a5610c0ae",
+"say": "C'est une cheville.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une épaule|.": {
+"h": "3503754b88d07f0d",
+"say": "C'est une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une hanche|.": {
+"h": "eec727ca592eb822",
+"say": "C'est une hanche.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une jambe|.": {
+"h": "c654995cfb25d91a",
+"say": "C'est une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une joue|.": {
+"h": "b639d8b0f42c24dc",
+"say": "C'est une joue.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une main|.": {
+"h": "3d598858dd382b37",
+"say": "C'est une main.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une oreille|.": {
+"h": "1e2188a00e7f1a80",
+"say": "C'est une oreille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est une poche au bout de l'œsophage|.": {
+"h": "4ee469d77d1309d2",
+"say": "C'est une poche, au bout de l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'annulaire|.": {
+"h": "b80f6e61c6be6027",
+"say": "Ça, c'est l'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'auriculaire|.": {
+"h": "548ed8cabd3d0856",
+"say": "Ça, c'est l'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'estomac|.": {
+"h": "86dc754de257e301",
+"say": "Ça, c'est l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'index|.": {
+"h": "63bec0e582632731",
+"say": "Ça, c'est l'index.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'intestin grêle|.": {
+"h": "6688bc4df20f93b6",
+"say": "Ça, c'est l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'œsophage|.": {
+"h": "0953036d85bad560",
+"say": "Ça, c'est l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la bouche|.": {
+"h": "05d29de42bb72f55",
+"say": "Ça, c'est la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la cheville|.": {
+"h": "cb6b0b0312f01336",
+"say": "Ça, c'est la cheville.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la colonne vertébrale|.": {
+"h": "5b2ec2ec433c0db8",
+"say": "Ça, c'est la colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la langue|.": {
+"h": "fc61f42f3611e45d",
+"say": "Ça, c'est la langue.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la main|.": {
+"h": "fdbce1e6d7f29b9e",
+"say": "Ça, c'est la main.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la paume|.": {
+"h": "9f430a222c808922",
+"say": "Ça, c'est la paume.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la poitrine|.": {
+"h": "1d77edc1af2c1dae",
+"say": "Ça, c'est la poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la tête|.": {
+"h": "251fa1abf84291e8",
+"say": "Ça, c'est la tête.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le cerveau|.": {
+"h": "fb547bab04608d86",
+"say": "Ça, c'est le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le cou|.": {
+"h": "9a9107e829fb4005",
+"say": "Ça, c'est le cou.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le crâne|.": {
+"h": "6454d064b1caacf3",
+"say": "Ça, c'est le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le dos de la main|.": {
+"h": "8662e573c2457e6f",
+"say": "Ça, c'est le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le dos|.": {
+"h": "3f969fb0ee6c39b0",
+"say": "Ça, c'est le dos.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le foie|.": {
+"h": "d039eaa58af7c9e4",
+"say": "Ça, c'est le foie.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le front|.": {
+"h": "9a552b3b03f4c977",
+"say": "Ça, c'est le front.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le gros intestin|.": {
+"h": "1c8a277d475bbc21",
+"say": "Ça, c'est le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le majeur|.": {
+"h": "18a3bc2f35f9e3fa",
+"say": "Ça, c'est le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le menton|.": {
+"h": "d6a234852493f6f3",
+"say": "Ça, c'est le menton.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le milieu du pied|.": {
+"h": "658fe07293400ec5",
+"say": "Ça, c'est le milieu du pied.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nez|.": {
+"h": "3cf3e5e84626fc18",
+"say": "Ça, c'est le né.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le poignet|.": {
+"h": "5e5c08851cc16fda",
+"say": "Ça, c'est le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le pouce|.": {
+"h": "cdc6bec0954ee4a6",
+"say": "Ça, c'est le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le rectum|.": {
+"h": "5ef53988b9acb7d2",
+"say": "Ça, c'est le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le talon|.": {
+"h": "2ee5620e340d677d",
+"say": "Ça, c'est le talon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le ventre|.": {
+"h": "c08f27dcf14b78ae",
+"say": "Ça, c'est le ventre.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un bras|.": {
+"h": "120235f39d89927c",
+"say": "Ça, c'est un bras.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un coude|.": {
+"h": "a3c4bf12ac2e0853",
+"say": "Ça, c'est un coude.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un genou|.": {
+"h": "a5afb9252e91334f",
+"say": "Ça, c'est un genou.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un œil|.": {
+"h": "e6ba521e94dca848",
+"say": "Ça, c'est un œil.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un ongle|.": {
+"h": "9730780981ac143b",
+"say": "Ça, c'est un ongle.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un pied|.": {
+"h": "2967d687392aa676",
+"say": "Ça, c'est un pied.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un poignet|.": {
+"h": "5ae4b39044de54fc",
+"say": "Ça, c'est un poignet.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est un sourcil|.": {
+"h": "49ae39ccef98f015",
+"say": "Ça, c'est un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une cheville|.": {
+"h": "cfb550cbfa495d61",
+"say": "Ça, c'est une cheville.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une épaule|.": {
+"h": "04d7b64c7272276e",
+"say": "Ça, c'est une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une hanche|.": {
+"h": "c580368b912713ce",
+"say": "Ça, c'est une hanche.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une jambe|.": {
+"h": "0c1eef1ffd043f89",
+"say": "Ça, c'est une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une joue|.": {
+"h": "19734040060da4e2",
+"say": "Ça, c'est une joue.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une main|.": {
+"h": "38da8c2f5710aae7",
+"say": "Ça, c'est une main.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est une oreille|.": {
+"h": "bc87bba1800855c6",
+"say": "Ça, c'est une oreille.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les cheveux|.": {
+"h": "e452a48366de8d98",
+"say": "Ça, ce sont les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les cils|.": {
+"h": "964572135cd38ba4",
+"say": "Ça, ce sont les cil.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les côtes|.": {
+"h": "dcf58dc3be87fb33",
+"say": "Ça, ce sont les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les dents|.": {
+"h": "8d02bf50822ed95e",
+"say": "Ça, ce sont les dents.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les lèvres|.": {
+"h": "7405de129712a5a1",
+"say": "Ça, ce sont les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les oreilles|.": {
+"h": "a79e1b43920afe40",
+"say": "Ça, ce sont les oreilles.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les orteils|.": {
+"h": "fbaf736c3e4ec395",
+"say": "Ça, ce sont les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les os de la jambe|.": {
+"h": "67c931afc03b8c52",
+"say": "Ça, ce sont les osse de la jambe.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les os de la main|.": {
+"h": "b7893ace47027ef1",
+"say": "Ça, ce sont les osse de la main.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les os du bassin|.": {
+"h": "9088f1a7d28bfb75",
+"say": "Ça, ce sont les osse du bassin.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les os du bras|.": {
+"h": "6f6a910e8be01119",
+"say": "Ça, ce sont les osse du bras.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les os du pied|.": {
+"h": "fb5b2426b7ea6505",
+"say": "Ça, ce sont les osse du pied.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les poumons|.": {
+"h": "f7d9aa69cb866272",
+"say": "Ça, ce sont les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les yeux|.": {
+"h": "df3303417404bb33",
+"say": "Ça, ce sont les yeux.",
 "per": 0.0,
 "spelling": null
 },
@@ -1739,6 +4787,396 @@
 "per": 0.0,
 "spelling": null
 },
+"ce qui reste arrive dans le rectum|.": {
+"h": "1e6678ae3ba091d4",
+"say": "Ce qui reste arrive dans le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les cheveux|.": {
+"h": "811cc183bf73fd01",
+"say": "Ce sont les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les cils|.": {
+"h": "98c2f695d5e17e7e",
+"say": "Ce sont les cil.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les côtes|.": {
+"h": "59ad5aa13ce60449",
+"say": "Ce sont les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les dents|.": {
+"h": "d201f9989f1e6761",
+"say": "Ce sont les dents.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les doigts de pied|.": {
+"h": "3f99535b95b6b7e1",
+"say": "Ce sont les doigts de pied.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les lèvres|.": {
+"h": "8e8a202abd5af2f5",
+"say": "Ce sont les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les orteils|.": {
+"h": "c9f5b15956418ba4",
+"say": "Ce sont les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les petits poils au bord de l'œil|.": {
+"h": "3c10ef4afc1e45cf",
+"say": "Ce sont les petits poils au bord de l'œil.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les poumons|.": {
+"h": "35503ac1a2e6a17c",
+"say": "Ce sont les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les yeux|.": {
+"h": "01164c1824c5dfef",
+"say": "Ce sont les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont tes oreilles qui te le disent|.": {
+"h": "838cdb7b4e96378d",
+"say": "Ce sont tes oreilles qui te le disent.",
+"per": 0.0,
+"spelling": null
+},
+"ce tube pousse ce que tu manges jusqu'à l'estomac|.": {
+"h": "4c361af7f7e778c3",
+"say": "Ce tube pousse ce que tu manges jusqu'à l'estomac.",
+"per": 0.069,
+"spelling": null
+},
+"cette bulle dit l'annulaire|.": {
+"h": "2cfde8351da92524",
+"say": "Cette bulle dit… l'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit l'auriculaire|.": {
+"h": "f4ec5042c19223ed",
+"say": "Cette bulle dit… l'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit l'estomac|.": {
+"h": "a28298ee50f7d9ce",
+"say": "Cette bulle dit… l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit l'index|.": {
+"h": "0f39121df64a53c2",
+"say": "Cette bulle dit… l'index.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit l'intestin grêle|.": {
+"h": "49c01efc258ba3ba",
+"say": "Cette bulle dit… l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit l'œsophage|.": {
+"h": "7b92656c40ce77f2",
+"say": "Cette bulle dit… l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la bouche|.": {
+"h": "4b4e2c53685c5cf7",
+"say": "Cette bulle dit… la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la cheville|.": {
+"h": "bc3229c89988f66b",
+"say": "Cette bulle dit… la cheville.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la colonne vertébrale|.": {
+"h": "2d83a9cc7fd8d1f4",
+"say": "Cette bulle dit… la colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la langue|.": {
+"h": "e84f57e7d2f468a2",
+"say": "Cette bulle dit… la langue.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la paume|.": {
+"h": "69bc55868b986eee",
+"say": "Cette bulle dit… la paume.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la poitrine|.": {
+"h": "b6993b86e96aaaac",
+"say": "Cette bulle dit… la poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit la tête|.": {
+"h": "ff971caa338f6527",
+"say": "Cette bulle dit… la tête.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le cerveau|.": {
+"h": "81cdbebc020ba2b3",
+"say": "Cette bulle dit… le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le cœur|.": {
+"h": "c7bae34be1869b97",
+"say": "Cette bulle dit… le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le cou|.": {
+"h": "c0def88f95db9fe7",
+"say": "Cette bulle dit… le cou.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le crâne|.": {
+"h": "3e23bef5358170cd",
+"say": "Cette bulle dit… le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le dos de la main|.": {
+"h": "833f1ca433b71c68",
+"say": "Cette bulle dit… le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le dos|.": {
+"h": "4f0c3caf7fc8ea89",
+"say": "Cette bulle dit… le dos.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le foie|.": {
+"h": "e3d00e10426ad3b7",
+"say": "Cette bulle dit… le foie.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le front|.": {
+"h": "25523c0b0745d438",
+"say": "Cette bulle dit… le front.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le gros intestin|.": {
+"h": "f1934beec2211366",
+"say": "Cette bulle dit… le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le majeur|.": {
+"h": "0d9a138a9133c3ad",
+"say": "Cette bulle dit… le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le menton|.": {
+"h": "d55a1b8fadc438d1",
+"say": "Cette bulle dit… le menton.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le nez|.": {
+"h": "9a2b18ad52831b61",
+"say": "Cette bulle dit… le né.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le poignet|.": {
+"h": "afb67937b64a7883",
+"say": "Cette bulle dit… le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le pouce|.": {
+"h": "dbbf63588f3aebec",
+"say": "Cette bulle dit… le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le rectum|.": {
+"h": "e5825e1626c18bbf",
+"say": "Cette bulle dit… le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le talon|.": {
+"h": "bc15d5c4d2e451f8",
+"say": "Cette bulle dit… le talon.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit le ventre|.": {
+"h": "ee72307e8768ed0b",
+"say": "Cette bulle dit… le ventre.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les cheveux|.": {
+"h": "147dc676a810b746",
+"say": "Cette bulle dit… les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les cils|.": {
+"h": "acac53ebce1d3b6b",
+"say": "Cette bulle dit… les cil.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les côtes|.": {
+"h": "856cd491133b3585",
+"say": "Cette bulle dit… les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les dents|.": {
+"h": "751b2fbc9250b497",
+"say": "Cette bulle dit… les dents.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les lèvres|.": {
+"h": "f1b5ce44507d112a",
+"say": "Cette bulle dit… les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les orteils|.": {
+"h": "02245f069c4ff595",
+"say": "Cette bulle dit… les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les poumons|.": {
+"h": "389e82d5abafc9ec",
+"say": "Cette bulle dit… les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit les yeux|.": {
+"h": "691cc47a24f83560",
+"say": "Cette bulle dit… les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un bras|.": {
+"h": "cb90e2e45529f03f",
+"say": "Cette bulle dit… un bras.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un coude|.": {
+"h": "52d26ad5b86bb2d2",
+"say": "Cette bulle dit… un coude.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un genou|.": {
+"h": "c7f7c3701fe482b2",
+"say": "Cette bulle dit… un genou.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un ongle|.": {
+"h": "f405210ee11da526",
+"say": "Cette bulle dit… un ongle.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un pied|.": {
+"h": "50c6f3eabb91e00f",
+"say": "Cette bulle dit… un pied.",
+"per": 0.083,
+"spelling": null
+},
+"cette bulle dit un poignet|.": {
+"h": "da8ea72a00378c05",
+"say": "Cette bulle dit… un poignet.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit un sourcil|.": {
+"h": "aa7f96eb6d6c6d85",
+"say": "Cette bulle dit… un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une cheville|.": {
+"h": "2e0a2f8792f01a9f",
+"say": "Cette bulle dit… une cheville.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une épaule|.": {
+"h": "a1866ac3d13b73f9",
+"say": "Cette bulle dit… une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une hanche|.": {
+"h": "4f4ec1baa0a82c1b",
+"say": "Cette bulle dit… une hanche.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une jambe|.": {
+"h": "037827f0fe832e3c",
+"say": "Cette bulle dit… une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une joue|.": {
+"h": "412c451cead71748",
+"say": "Cette bulle dit… une joue.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une main|.": {
+"h": "3eaad217077b51bf",
+"say": "Cette bulle dit… une main.",
+"per": 0.0,
+"spelling": null
+},
+"cette bulle dit une oreille|.": {
+"h": "86a16c17d35eb3cf",
+"say": "Cette bulle dit… une oreille.",
+"per": 0.0,
+"spelling": null
+},
 "cherche basile quand il a peur|.": {
 "h": "ee17e639de4fb789",
 "say": "Cherche Basile quand il a peur.",
@@ -1769,9 +5207,309 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche ce que tu aimerais approcher de ton nez|.": {
+"h": "7fbf735fad094f61",
+"say": "Cherche ce que tu aimerais approcher de ton né.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce que tu aimerais caresser|.": {
+"h": "fbca57e431fc2183",
+"say": "Cherche ce que tu aimerais caresser.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce que tu bouches quand ça sent mauvais|.": {
+"h": "8fa7e3c0c2b094d8",
+"say": "Cherche ce que tu bouches quand ça sent mauvais.",
+"per": 0.043,
+"spelling": null
+},
+"cherche ce que tu bouches quand il y a trop de bruit|.": {
+"h": "7c0a84aa0aeab01e",
+"say": "Cherche ce que tu bouches quand il y a trop de bruit.",
+"per": 0.034,
+"spelling": null
+},
+"cherche ce que tu fermes pour dormir|.": {
+"h": "ce52591082ea97ea",
+"say": "Cherche ce que tu fermes pour dormir.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce que tu ouvres pour manger|.": {
+"h": "1cfeb9ac5810a2a8",
+"say": "Cherche ce que tu ouvres pour manger.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui a cinq doigts|.": {
+"h": "7a4495ed93249d8d",
+"say": "Cherche ce qui a cinq doigts.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui a des épines|.": {
+"h": "2b6ce523f52acd37",
+"say": "Cherche ce qui a des épines.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui est fait d'eau gelée|.": {
+"h": "b328cf4ad93af6d8",
+"say": "Cherche ce qui est fait d'eau gelée.",
+"per": 0.059,
+"spelling": null
+},
+"cherche ce qui est très loin dans le ciel|.": {
+"h": "22bf039086bf1720",
+"say": "Cherche ce qui est très loin, dans le ciel.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui fait du bruit|.": {
+"h": "ca889f630b31d6c2",
+"say": "Cherche ce qui fait du bruit.",
+"per": 0.0,
+"spelling": null
+},
 "cherche ce qui lui ferait du bien|.": {
 "h": "b08aef4200c01130",
 "say": "Cherche ce qui lui ferait du bien.",
+"per": 0.0,
+"spelling": null
+},
+"cherche ce qui se mange|.": {
+"h": "34c14b19f6cb2950",
+"say": "Cherche ce qui se mange.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'annulaire|.": {
+"h": "89402ea48a13eeb6",
+"say": "Cherche l'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'auriculaire|.": {
+"h": "105d26297f006962",
+"say": "Cherche l'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'estomac|.": {
+"h": "920190dd264c069e",
+"say": "Cherche l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'index|.": {
+"h": "61e7745847b8baf9",
+"say": "Cherche l'index.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'intestin grêle|.": {
+"h": "03b5b4e00d6ec15b",
+"say": "Cherche l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'œsophage|.": {
+"h": "3dc338d732b276bf",
+"say": "Cherche l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la bouche|.": {
+"h": "2683d223f23a2020",
+"say": "Cherche la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la cheville|.": {
+"h": "6a51cdedc635ca08",
+"say": "Cherche la cheville.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la colonne vertébrale|.": {
+"h": "d63afd246dbb0288",
+"say": "Cherche la colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la langue|.": {
+"h": "a248c1640b06d3c1",
+"say": "Cherche la langue.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la paume|.": {
+"h": "f6a041fc745fc9f1",
+"say": "Cherche la paume.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la poitrine|.": {
+"h": "8134487d7441156b",
+"say": "Cherche la poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"cherche la tête|.": {
+"h": "2ca6ca7960bb8a39",
+"say": "Cherche la tête.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cerveau|.": {
+"h": "54c1a36d2d46f510",
+"say": "Cherche le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cœur|.": {
+"h": "a3d8b55534170db1",
+"say": "Cherche le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cou|.": {
+"h": "cb8707de622a6960",
+"say": "Cherche le cou.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le crâne|.": {
+"h": "06526f117b75eb81",
+"say": "Cherche le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le dos de la main|.": {
+"h": "28f27df1f8792d19",
+"say": "Cherche le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le dos|.": {
+"h": "e525f3b811c34e4a",
+"say": "Cherche le dos.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le foie|.": {
+"h": "3760004b8190d59b",
+"say": "Cherche le foie.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le front|.": {
+"h": "87360c3a7cd04d71",
+"say": "Cherche le front.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le gros intestin|.": {
+"h": "f9ae8e8e67b31884",
+"say": "Cherche le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le majeur|.": {
+"h": "af9aa675320e55fc",
+"say": "Cherche le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le menton|.": {
+"h": "a54bd3dab1a46d13",
+"say": "Cherche le menton.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le nez|.": {
+"h": "f3745951f159b7a7",
+"say": "Cherche le né.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le poignet|.": {
+"h": "87339c8195cbe552",
+"say": "Cherche le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le pouce|.": {
+"h": "c132f6d489d5c84d",
+"say": "Cherche le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le rectum|.": {
+"h": "3f86db9b8a5a2355",
+"say": "Cherche le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le talon|.": {
+"h": "cfa375d7b7418eec",
+"say": "Cherche le talon.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le ventre|.": {
+"h": "cb7addbd543e333c",
+"say": "Cherche le ventre.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les cheveux|.": {
+"h": "fb4165afa9891c0c",
+"say": "Cherche les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les cils|.": {
+"h": "584bb038ba41cbae",
+"say": "Cherche les cil.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les côtes|.": {
+"h": "cd87b29c4dfee545",
+"say": "Cherche les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les dents|.": {
+"h": "8577130ab50009af",
+"say": "Cherche les dents.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les lèvres|.": {
+"h": "692e899f15d37a07",
+"say": "Cherche les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les orteils|.": {
+"h": "4b6e855b08386e82",
+"say": "Cherche les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les poumons|.": {
+"h": "643c3cb60c8f9aa1",
+"say": "Cherche les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"cherche les yeux|.": {
+"h": "ff69f4c5355dfb1b",
+"say": "Cherche les yeux.",
 "per": 0.0,
 "spelling": null
 },
@@ -1865,9 +5603,117 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche un bras|.": {
+"h": "edbb7bfbd3dd35e9",
+"say": "Cherche un bras.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un coude|.": {
+"h": "02942d4942eed831",
+"say": "Cherche un coude.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un genou|.": {
+"h": "869f5dd149900be4",
+"say": "Cherche un genou.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un œil|.": {
+"h": "c07912049670f7a9",
+"say": "Cherche un œil.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un ongle|.": {
+"h": "1b14ea90f34fab29",
+"say": "Cherche un ongle.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un pied|.": {
+"h": "a8cf0ddc557d04f2",
+"say": "Cherche un pied.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un poignet|.": {
+"h": "c92ded03961cc4cf",
+"say": "Cherche un poignet.",
+"per": 0.0,
+"spelling": null
+},
+"cherche un sourcil|.": {
+"h": "0801c37da97f6e44",
+"say": "Cherche un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une cheville|.": {
+"h": "e2338697b4ebe5ce",
+"say": "Cherche une cheville.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une épaule|.": {
+"h": "3c138ae7773c147d",
+"say": "Cherche une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une hanche|.": {
+"h": "509d73631c7b2a61",
+"say": "Cherche une hanche.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une jambe|.": {
+"h": "2b78213721e76939",
+"say": "Cherche une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une joue|.": {
+"h": "25c74420f8f59fa2",
+"say": "Cherche une joue.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une main|.": {
+"h": "86dfb3a607931519",
+"say": "Cherche une main.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une oreille|.": {
+"h": "bdc4604917bcdbf8",
+"say": "Cherche une oreille.",
+"per": 0.0,
+"spelling": null
+},
 "chercher avec lui ça le console|.": {
 "h": "998bee15b56fae11",
 "say": "Chercher avec lui, ça le console.",
+"per": 0.0,
+"spelling": null
+},
+"chez moi ce qui te nourrit passe dans ton sang|.": {
+"h": "39a370f0795ca0fa",
+"say": "Chez moi, ce qui te nourrit passe dans ton sang.",
+"per": 0.0,
+"spelling": null
+},
+"comment ça s'appelle ici|?": {
+"h": "42bafc26e5d314c8",
+"say": "Comment ça s'appelle, ici ?",
+"per": 0.0,
+"spelling": null
+},
+"comment ça s'appelle|?": {
+"h": "bc15df8e86f1cca4",
+"say": "Comment ça s'appelle ?",
 "per": 0.0,
 "spelling": null
 },
@@ -1913,9 +5759,39 @@
 "per": 0.0,
 "spelling": null
 },
+"dans l'intestin grêle ce qui te nourrit passe dans ton sang|.": {
+"h": "6b97f22e9c473a2e",
+"say": "Dans l'intestin grêle, ce qui te nourrit passe dans ton sang.",
+"per": 0.0,
+"spelling": null
+},
+"dans la bouche la langue sent le goût|.": {
+"h": "a948e565a6d37e95",
+"say": "Dans la bouche, la langue sent le goût.",
+"per": 0.0,
+"spelling": null
+},
+"dedans il y a ton cerveau|.": {
+"h": "418ee092c781ad85",
+"say": "Dedans, il y a ton cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"dedans ton cœur bat|.": {
+"h": "b62a83964ae7da79",
+"say": "Dedans, ton cœur bat.",
+"per": 0.0,
+"spelling": null
+},
 "devant ses copains il fait le courageux|.": {
 "h": "90c5a06a9430d413",
 "say": "Devant ses copains, il fait le courageux.",
+"per": 0.0,
+"spelling": null
+},
+"dis-le tout haut|.": {
+"h": "83061d5408546598",
+"say": "Dis-leu tout haut.",
 "per": 0.0,
 "spelling": null
 },
@@ -1937,9 +5813,51 @@
 "per": 0.053,
 "spelling": null
 },
+"du chocolat ça se goûte|.": {
+"h": "44fc270d493a41f8",
+"say": "Du chocolat, ça se goûte.",
+"per": 0.0,
+"spelling": null
+},
+"du chocolat|.": {
+"h": "69dfd07eae4921df",
+"say": "Du chocolat.",
+"per": 0.0,
+"spelling": null
+},
+"du pain chaud ça sent bon|.": {
+"h": "2bc7c378c95893f1",
+"say": "Du pain chô, ça sent bon.",
+"per": 0.0,
+"spelling": null
+},
+"du pain chaud|.": {
+"h": "6241d0e1337c8b42",
+"say": "Du pain chô.",
+"per": 0.0,
+"spelling": null
+},
+"écarte les bras comme un oiseau|.": {
+"h": "d4c24408f44f84f3",
+"say": "Écarte les bras, comme un oiseau !",
+"per": 0.0,
+"spelling": null
+},
+"elle a cinq doigts|.": {
+"h": "1efa7a4511098835",
+"say": "Elle a cinq doigts.",
+"per": 0.0,
+"spelling": null
+},
 "elle a l'air triste|.": {
 "h": "2791cbca7453c793",
 "say": "Elle a l'air triste.",
+"per": 0.0,
+"spelling": null
+},
+"elle arrive dans l'estomac qui la transforme en bouillie|.": {
+"h": "5a16603b2d8bc577",
+"say": "Elle arrive dans l'estomac, qui la transforme en bouillie.",
 "per": 0.0,
 "spelling": null
 },
@@ -1961,9 +5879,93 @@
 "per": 0.0,
 "spelling": null
 },
+"elle descend au milieu du dos|.": {
+"h": "ffd96a2946c9f8f7",
+"say": "Elle descend au milieu du dos.",
+"per": 0.0,
+"spelling": null
+},
+"elle descend dans l'œsophage un long tube|.": {
+"h": "1e33e8276eb89d39",
+"say": "Elle descend dans l'œsophage, un long tube.",
+"per": 0.0,
+"spelling": null
+},
 "elle dit bravo à son amie avec un sourire|.": {
 "h": "84c1bbe512c8def9",
 "say": "Elle dit bravo à son amie avec un sourire.",
+"per": 0.0,
+"spelling": null
+},
+"elle entend les sons|.": {
+"h": "d00ce7c22ba66090",
+"say": "Elle entend les sons.",
+"per": 0.0,
+"spelling": null
+},
+"elle est à côté de la bouche toute ronde|.": {
+"h": "8a51c49d8f563c28",
+"say": "Elle est à côté de la bouche, toute ronde.",
+"per": 0.0,
+"spelling": null
+},
+"elle est au bout du bras|.": {
+"h": "ab71619defc28a40",
+"say": "Elle est au bout du bras.",
+"per": 0.0,
+"spelling": null
+},
+"elle est au milieu de la main sous les doigts|.": {
+"h": "2d059a5131cacbb6",
+"say": "Elle est au milieu de la main, sous les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"elle est juste au-dessus du pied|.": {
+"h": "465e3cb145e93a94",
+"say": "Elle est juste au-dessu du pied.",
+"per": 0.059,
+"spelling": null
+},
+"elle est juste au-dessus du ventre|.": {
+"h": "9d586430dd78008f",
+"say": "Elle est juste au-dessu du ventre.",
+"per": 0.056,
+"spelling": null
+},
+"elle est rose au milieu de la bouche|.": {
+"h": "551cb8fd587c11e1",
+"say": "Elle est rose, au milieu de la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"elle est sous le nez|.": {
+"h": "e5f1fb164c9a9e09",
+"say": "Elle est sous le né.",
+"per": 0.0,
+"spelling": null
+},
+"elle est sous le ventre et elle va jusqu'au pied|.": {
+"h": "d3485d6fe6507bbd",
+"say": "Elle est sous le ventre, et elle va jusqu'au pied.",
+"per": 0.125,
+"spelling": null
+},
+"elle est sur le côté de la tête|.": {
+"h": "fcb9c86006df6564",
+"say": "Elle est sur le côté de la tête.",
+"per": 0.0,
+"spelling": null
+},
+"elle est tout en haut du bras|.": {
+"h": "81f81cf10316ac2b",
+"say": "Elle est tout en haut du bras.",
+"per": 0.0,
+"spelling": null
+},
+"elle est tout en haut|.": {
+"h": "bda172e7b5084c6f",
+"say": "Elle est tout en haut.",
 "per": 0.0,
 "spelling": null
 },
@@ -1973,9 +5975,27 @@
 "per": 0.0,
 "spelling": null
 },
+"elle relie la jambe et le pied|.": {
+"h": "70bbdbd139c22a24",
+"say": "Elle relie la jambe et le pied.",
+"per": 0.059,
+"spelling": null
+},
 "elle s'est fait mal au genou|.": {
 "h": "37778a2dee9eb4e4",
 "say": "Elle s'est fait mal au genou.",
+"per": 0.0,
+"spelling": null
+},
+"elle sent le goût de ce que tu manges|.": {
+"h": "1fb8a4abc252b79e",
+"say": "Elle sent le goût de ce que tu manges.",
+"per": 0.0,
+"spelling": null
+},
+"elle sert à manger à boire et à parler|.": {
+"h": "b196a666edcaab74",
+"say": "Elle sert à manger, à boire et à parler.",
 "per": 0.0,
 "spelling": null
 },
@@ -1991,9 +6011,87 @@
 "per": 0.0,
 "spelling": null
 },
+"elle va dans l'estomac|.": {
+"h": "d52092c5c48346d3",
+"say": "Elle va dans l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"elle va dans l'intestin grêle|.": {
+"h": "df0c2dc658e6d244",
+"say": "Elle va dans l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"elle va dans l'œsophage|.": {
+"h": "82b25dc892328a6b",
+"say": "Elle va dans l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"elle va dans le gros intestin|.": {
+"h": "b4edc7f606c24b34",
+"say": "Elle va dans le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"elle va dans le rectum|.": {
+"h": "19909bf8cc50a94b",
+"say": "Elle va dans le rectum.",
+"per": 0.071,
+"spelling": null
+},
 "elle voulait un jouet|.": {
 "h": "3c783078f7faa658",
 "say": "Elle voulait un jouet.",
+"per": 0.0,
+"spelling": null
+},
+"elles coupent et elles écrasent ce que tu manges|.": {
+"h": "1c42b3792ce45827",
+"say": "Elles coupent et elles écrasent ce que tu manges.",
+"per": 0.083,
+"spelling": null
+},
+"elles font comme une cage autour du cœur|.": {
+"h": "09c45d04f82f540f",
+"say": "Elles font comme une cage, autour du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"elles font le tour de la bouche|.": {
+"h": "e7cd4d31a0b7e8f9",
+"say": "Elles font le tour de la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"elles protègent ton cœur et tes poumons|.": {
+"h": "b2e04eb55108b130",
+"say": "Elles protègent ton cœur et tes poumons.",
+"per": 0.0,
+"spelling": null
+},
+"elles se posent sur la joue pour faire un bisou|.": {
+"h": "f3ade4fb3df963ab",
+"say": "Elles se posent sur la joue pour faire un bisou.",
+"per": 0.0,
+"spelling": null
+},
+"elles sont blanches et très dures|.": {
+"h": "53e6a49e5013061a",
+"say": "Elles sont blanches, et très dures.",
+"per": 0.0,
+"spelling": null
+},
+"et ça sort quand tu vas aux toilettes|.": {
+"h": "4dd931c506cfc35b",
+"say": "Et ça sort, quand tu vas aux toilettes !",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant fais comme le pantin|.": {
+"h": "0b604640403dd5a0",
+"say": "Et maintenant, fais comme le pantin !",
 "per": 0.0,
 "spelling": null
 },
@@ -2057,6 +6155,12 @@
 "per": 0.0,
 "spelling": null
 },
+"fais coucou avec la main|.": {
+"h": "3a3499eda2b67ccd",
+"say": "Fais coucou avec la main !",
+"per": 0.0,
+"spelling": null
+},
 "fermer la porte et partir ou faire bouh pour lui faire peur ou lui prêter une lampe de poche|?": {
 "h": "5c58862b160d9568",
 "say": "Fermer la porte et partir, ou faire bouh pour lui faire peur, ou lui prêter une lampe de poche ?",
@@ -2075,9 +6179,33 @@
 "per": 0.0,
 "spelling": null
 },
+"il a cinq orteils|.": {
+"h": "fe8425ea4c950ed8",
+"say": "Il a cinq orteils.",
+"per": 0.0,
+"spelling": null
+},
 "il a le choix entre une banane et une pomme|.": {
 "h": "1220ce0dbfe39d86",
 "say": "Il a le choix entre une banane et une pomme.",
+"per": 0.0,
+"spelling": null
+},
+"il aide les autres doigts à attraper|.": {
+"h": "27b505ed1cbb544e",
+"say": "Il aide les autres doigts à attraper.",
+"per": 0.0,
+"spelling": null
+},
+"il bat plus vite quand tu cours|.": {
+"h": "104e7b3687cc0aa8",
+"say": "Il bat plus vite quand tu cours.",
+"per": 0.0,
+"spelling": null
+},
+"il bouge quand tu mâches|.": {
+"h": "2cdb5626c7017b36",
+"say": "Il bouge quand tu mâches.",
 "per": 0.0,
 "spelling": null
 },
@@ -2103,6 +6231,162 @@
 "h": "7ad2fc4fc8b88e86",
 "say": "Il dit pas grave.",
 "per": 0.0,
+"spelling": null
+},
+"il envoie le sang partout dans ton corps|.": {
+"h": "0cd7ec8679af0d4f",
+"say": "Il envoie le sang partout dans ton corps.",
+"per": 0.0,
+"spelling": null
+},
+"il est à l'arrière du pied|.": {
+"h": "e9439685a12db1b5",
+"say": "Il est à l'arrière du pied.",
+"per": 0.0,
+"spelling": null
+},
+"il est au milieu de la main sous les doigts|.": {
+"h": "f982b4eca7ce20eb",
+"say": "Il est au milieu de la main, sous les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"il est au milieu des doigts|.": {
+"h": "d41b36415f4a1f0d",
+"say": "Il est au milieu des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"il est au milieu du corps au-dessus des jambes|.": {
+"h": "48f9e081cd8ddb8b",
+"say": "Il est au milieu du corps, au-dessu des jambes.",
+"per": 0.04,
+"spelling": null
+},
+"il est au milieu du visage|.": {
+"h": "ea9e1f290e8cce05",
+"say": "Il est au milieu du visage.",
+"per": 0.0,
+"spelling": null
+},
+"il est dans la tête|.": {
+"h": "0345067b90e0a706",
+"say": "Il est dans la tête.",
+"per": 0.0,
+"spelling": null
+},
+"il est de l'autre côté de la paume|.": {
+"h": "f2fa5a196dacfca5",
+"say": "Il est de l'autre côté de la paume.",
+"per": 0.0,
+"spelling": null
+},
+"il est de l'autre côté du ventre|.": {
+"h": "98b77b605aa06970",
+"say": "Il est de l'autre côté du ventre.",
+"per": 0.0,
+"spelling": null
+},
+"il est dur tout au bout du doigt|.": {
+"h": "6ff113b0bd890f82",
+"say": "Il est dur, tout au bout du doigt.",
+"per": 0.0,
+"spelling": null
+},
+"il est entre la main et le bras|.": {
+"h": "b17d263f04f146fd",
+"say": "Il est entre la main et le bras.",
+"per": 0.0,
+"spelling": null
+},
+"il est entre la tête et les épaules|.": {
+"h": "183a8dd588958a1a",
+"say": "Il est entre la tête et les épaules.",
+"per": 0.0,
+"spelling": null
+},
+"il est entre le plus long et le plus petit|.": {
+"h": "5336ba5eb0911646",
+"say": "Il est entre le plus long et le plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"il est entre les cheveux et les yeux|.": {
+"h": "6a7cc18b254901e0",
+"say": "Il est entre les cheveux et les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"il est entre les deux poumons|.": {
+"h": "07876dcabd455982",
+"say": "Il est entre les deux poumons.",
+"per": 0.0,
+"spelling": null
+},
+"il est gros et brun à côté de l'estomac|.": {
+"h": "9fb3a69436d50a77",
+"say": "Il est gros et brun, à côté de l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"il est juste à côté du pouce|.": {
+"h": "a909d479c4a7cb38",
+"say": "Il est juste à côté du pouce.",
+"per": 0.0,
+"spelling": null
+},
+"il est tout en bas à la fin du chemin|.": {
+"h": "3fd2c7e7bb5199f1",
+"say": "Il est tout en bas, à la fin du chemin.",
+"per": 0.0,
+"spelling": null
+},
+"il est tout en bas du visage|.": {
+"h": "ae29c7d55e628ac7",
+"say": "Il est tout en bas du visage.",
+"per": 0.0,
+"spelling": null
+},
+"il est tout en bas|.": {
+"h": "7d0049613b6e3d4b",
+"say": "Il est tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"il est tout en haut du squelette|.": {
+"h": "e61ad22b3e2f0bba",
+"say": "Il est tout en haut du squelette.",
+"per": 0.0,
+"spelling": null
+},
+"il est tout seul sur le côté|.": {
+"h": "94bb170d1c3b4514",
+"say": "Il est tout seul, sur le côté.",
+"per": 0.0,
+"spelling": null
+},
+"il fabrique la bile un liquide qui aide à digérer|.": {
+"h": "1333fabeff7f3133",
+"say": "Il fabrique la bile, un liquide qui aide à digérer.",
+"per": 0.0,
+"spelling": null
+},
+"il fait le tour de l'intestin grêle|.": {
+"h": "15f4a6a3a0a5c0e3",
+"say": "Il fait le tour de l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"il gargouille quand tu as faim|.": {
+"h": "22d56e41b7717f71",
+"say": "Il gargouille quand tu as faim.",
+"per": 0.0,
+"spelling": null
+},
+"il monte quand tu es surpris|.": {
+"h": "00d1067106b6ff32",
+"say": "Il monte quand tu es surpris.",
+"per": 0.062,
 "spelling": null
 },
 "il n'a pas regardé dedans|.": {
@@ -2135,6 +6419,30 @@
 "per": 0.0,
 "spelling": null
 },
+"il pousse alors on le coupe|.": {
+"h": "cdde95ef42d3a4d2",
+"say": "Il pousse, alors on le coupe.",
+"per": 0.0,
+"spelling": null
+},
+"il protège ton cerveau comme un casque|.": {
+"h": "d6395083f52ca293",
+"say": "Il protège ton cerveau, comme un casque.",
+"per": 0.0,
+"spelling": null
+},
+"il reprend l'eau de ce qui reste|.": {
+"h": "b4534ae99906086e",
+"say": "Il reprend l'eau de ce qui reste.",
+"per": 0.0,
+"spelling": null
+},
+"il sent les odeurs|.": {
+"h": "013c35731c7b873b",
+"say": "Il sent les odeurs.",
+"per": 0.0,
+"spelling": null
+},
 "il sourit mais dans son cœur il a peur|.": {
 "h": "8df3572b44416a06",
 "say": "Il sourit, mais dans son cœur, il a peur.",
@@ -2144,6 +6452,120 @@
 "il sourit mais dans son cœur il est triste|.": {
 "h": "f788d2acbb2ff2c0",
 "say": "Il sourit, mais dans son cœur, il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"il transforme ce que tu manges en bouillie|.": {
+"h": "3138ec270d43ef05",
+"say": "Il transforme ce que tu manges en bouillie.",
+"per": 0.0,
+"spelling": null
+},
+"il va de l'épaule jusqu'à la main|.": {
+"h": "99dc0a98f9c3cf1a",
+"say": "Il va de l'épaule jusqu'à la main.",
+"per": 0.0,
+"spelling": null
+},
+"ils poussent alors on les coupe|.": {
+"h": "1987a522fafea719",
+"say": "Ils poussent, alors on les coupe.",
+"per": 0.0,
+"spelling": null
+},
+"ils protègent l'œil comme une petite barrière|.": {
+"h": "cb0b3fdf4a40bb2e",
+"say": "Ils protègent l'œil, comme une petite barrière.",
+"per": 0.0,
+"spelling": null
+},
+"ils sont au bout du pied|.": {
+"h": "e985a1d1698652b2",
+"say": "Ils sont au bout du pied.",
+"per": 0.0,
+"spelling": null
+},
+"ils sont deux de chaque côté du cœur|.": {
+"h": "1d253ee3e438857f",
+"say": "Ils sont deux, de chaque côté du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"ils sont sous les sourcils|.": {
+"h": "080b830a78c3558c",
+"say": "Ils sont sous les sourcils.",
+"per": 0.0,
+"spelling": null
+},
+"ils sont tout en haut de la tête|.": {
+"h": "61965b63c1302b1e",
+"say": "Ils sont tout en haut de la tête.",
+"per": 0.0,
+"spelling": null
+},
+"je bats et j'envoie le sang partout dans ton corps|.": {
+"h": "9ac75d733343e086",
+"say": "Je bats, et j'envoie le sang partout dans ton corps.",
+"per": 0.037,
+"spelling": null
+},
+"je descends au milieu de ton dos et je te tiens debout|.": {
+"h": "8d78d5a0a2cb7c3d",
+"say": "Je descends au milieu de ton dos, et je te tiens debout.",
+"per": 0.031,
+"spelling": null
+},
+"je fabrique la bile un liquide qui aide à digérer|.": {
+"h": "3bc89f02abfd8e72",
+"say": "Je fabrique la bile, un liquide qui aide à digérer.",
+"per": 0.0,
+"spelling": null
+},
+"je fais le tour de l'intestin grêle et je reprends l'eau de ce qui reste|.": {
+"h": "2d7b258a5eba7b59",
+"say": "Je fais le tour de l'intestin grêle, et je reprends l'eau de ce qui reste.",
+"per": 0.0,
+"spelling": null
+},
+"je pense et je me souviens|.": {
+"h": "70969b77f2701c08",
+"say": "Je pense, et je me souviens.",
+"per": 0.0,
+"spelling": null
+},
+"je protège ton cerveau comme un casque|.": {
+"h": "f860de6fe4980b3d",
+"say": "Je protège ton cerveau, comme un casque.",
+"per": 0.0,
+"spelling": null
+},
+"je suis le plus long des doigts|.": {
+"h": "2e42f9aa9bd37ac6",
+"say": "Je suis le plus long des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"je suis tout seul sur le côté de la main et j'aide les autres doigts à attraper|.": {
+"h": "76a6546907a19d7a",
+"say": "Je suis tout seul, sur le côté de la main, et j'aide les autres doigts à attraper.",
+"per": 0.0,
+"spelling": null
+},
+"je suis un très long tube enroulé|.": {
+"h": "6559a30be49ae632",
+"say": "Je suis un très long tube enroulé.",
+"per": 0.0,
+"spelling": null
+},
+"je suis un tube et je pousse ce que tu manges jusqu'à l'estomac|.": {
+"h": "9f8704868b39e1bd",
+"say": "Je suis un tube, et je pousse ce que tu manges jusqu'à l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"je suis une poche et je transforme ce que tu manges en bouillie|.": {
+"h": "351b53263662483a",
+"say": "Je suis une poche, et je transforme ce que tu manges en bouillie.",
 "per": 0.0,
 "spelling": null
 },
@@ -2297,6 +6719,36 @@
 "per": 0.0,
 "spelling": null
 },
+"l'annulaire|.": {
+"h": "662b3d194043d080",
+"say": "L'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"l'auriculaire|.": {
+"h": "0337a010d0b4b7c2",
+"say": "L'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"l'estomac|.": {
+"h": "eb83be7af36a4c49",
+"say": "L'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"l'index|.": {
+"h": "156d879a49faaf0a",
+"say": "L'index.",
+"per": 0.0,
+"spelling": null
+},
+"l'intestin grêle|.": {
+"h": "5359d7f8fff70567",
+"say": "L'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
 "l'inviter à jouer c'est gentil elle ne sera plus seule|.": {
 "h": "e33811cbc95c15db",
 "say": "L'inviter à jouer, c'est gentil : elle ne sera plus seule.",
@@ -2312,6 +6764,12 @@
 "l'inviter à jouer ou lui dire qu'elle ne peut pas jouer ou faire comme si on ne la voyait pas|?": {
 "h": "01b2be6d3e392592",
 "say": "L'inviter à jouer, ou lui dire qu'elle ne peut pas jouer, ou faire comme si on ne la voyait pas ?",
+"per": 0.0,
+"spelling": null
+},
+"l'œsophage|.": {
+"h": "f4eba4a618b1a7a9",
+"say": "L'œsophage.",
 "per": 0.0,
 "spelling": null
 },
@@ -2345,6 +6803,42 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouche|.": {
+"h": "123c22afaf5bdb5b",
+"say": "La bouche.",
+"per": 0.0,
+"spelling": null
+},
+"la cheville|.": {
+"h": "fed844566918fa09",
+"say": "La cheville.",
+"per": 0.0,
+"spelling": null
+},
+"la colonne vertébrale|.": {
+"h": "dda2027cbb0571a3",
+"say": "La colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"la langue|.": {
+"h": "83e7fb42ff72b999",
+"say": "La langue.",
+"per": 0.0,
+"spelling": null
+},
+"la lune ça n'a pas d'odeur|.": {
+"h": "72bc6f9c8283ff76",
+"say": "La lune, ça n'a pas d'odeur.",
+"per": 0.0,
+"spelling": null
+},
+"la lune ça ne se mange pas|.": {
+"h": "d639a27709aca012",
+"say": "La lune, ça ne se mange pas.",
+"per": 0.0,
+"spelling": null
+},
 "là octave a peur|.": {
 "h": "37cce49f52d2277c",
 "say": "Là, Octave a peur.",
@@ -2372,6 +6866,390 @@
 "là octave est triste|.": {
 "h": "08010abcc9dcff5e",
 "say": "Là, Octave est triste.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée descend au milieu du dos|.": {
+"h": "6a3cbbbe5b773090",
+"say": "La partie entourée descend au milieu du dos.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est à côté de la bouche toute ronde|.": {
+"h": "b9abe37eb35b0d1b",
+"say": "La partie entourée est à côté de la bouche, toute ronde.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est à l'arrière du pied|.": {
+"h": "54f0cc2426562ccd",
+"say": "La partie entourée est à l'arrière du pied.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est au bout du bras|.": {
+"h": "f964f18f19b1ec5b",
+"say": "La partie entourée est au bout du bras.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est au bout du pied|.": {
+"h": "db6bc8d47a629bcd",
+"say": "La partie entourée est au bout du pied.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est au milieu de la main sous les doigts|.": {
+"h": "ad365d6a0070c330",
+"say": "La partie entourée est au milieu de la main, sous les doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est au milieu des doigts|.": {
+"h": "e64e40eb8acdc61f",
+"say": "La partie entourée est au milieu des doigts.",
+"per": 0.08,
+"spelling": null
+},
+"la partie entourée est au milieu du corps au-dessus des jambes|.": {
+"h": "4318addaaa971fe8",
+"say": "La partie entourée est au milieu du corps, au-dessu des jambes.",
+"per": 0.029,
+"spelling": null
+},
+"la partie entourée est au milieu du visage|.": {
+"h": "5fbfffcfd9db37bf",
+"say": "La partie entourée est au milieu du visage.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est blanche et très dure|.": {
+"h": "26d3115b52165a80",
+"say": "La partie entourée est blanche, et très dure.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est dans la tête|.": {
+"h": "798a7de0324103ae",
+"say": "La partie entourée est dans la tête.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est de l'autre côté du ventre|.": {
+"h": "af9baeb28bb566de",
+"say": "La partie entourée est de l'autre côté du ventre.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est dure tout au bout du doigt|.": {
+"h": "1d1cf0c25b43faba",
+"say": "La partie entourée est dure, tout au bout du doigt.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est en deux morceaux de chaque côté du cœur|.": {
+"h": "9573c8ce1afa4632",
+"say": "La partie entourée est en deux morceaux, de chaque côté du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est entre la main et le bras|.": {
+"h": "3aa3ab1f1e21ce0c",
+"say": "La partie entourée est entre la main et le bras.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est entre la tête et les épaules|.": {
+"h": "bff4496ee61c642d",
+"say": "La partie entourée est entre la tête et les épaules.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est entre le plus long et le plus petit des doigts|.": {
+"h": "655007f86d7ac0a4",
+"say": "La partie entourée est entre le plus long et le plus petit des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est entre les cheveux et les yeux|.": {
+"h": "7c43abeb3e94fc67",
+"say": "La partie entourée est entre les cheveux et les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est entre les deux poumons|.": {
+"h": "037405fd95a651a1",
+"say": "La partie entourée est entre les deux poumons.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est faite de petits poils au bord de l'œil|.": {
+"h": "36cde5dbe78a3755",
+"say": "La partie entourée est faite de petits poils, au bord de l'œil.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est grosse et brune à côté de l'estomac|.": {
+"h": "c92f2e14bd1fb11a",
+"say": "La partie entourée est grosse et brune, à côté de l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est juste à côté du pouce|.": {
+"h": "7e644272673dd72c",
+"say": "La partie entourée est juste à côté du pouce.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est juste au-dessus du pied|.": {
+"h": "66d8da712db2efb7",
+"say": "La partie entourée est juste au-dessu du pied.",
+"per": 0.037,
+"spelling": null
+},
+"la partie entourée est juste au-dessus du ventre|.": {
+"h": "05fccf8fa30862f8",
+"say": "La partie entourée est juste au-dessu du ventre.",
+"per": 0.036,
+"spelling": null
+},
+"la partie entourée est le plus petit des doigts|.": {
+"h": "7ba1770a54547580",
+"say": "La partie entourée est le plus petit des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est rose au milieu de la bouche|.": {
+"h": "e4c6d2dfe7d67da0",
+"say": "La partie entourée est rose, au milieu de la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est sous le nez|.": {
+"h": "cef8343cbef7d4d2",
+"say": "La partie entourée est sous le né.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est sous le ventre et va jusqu'au pied|.": {
+"h": "6ddf427ef408b1dd",
+"say": "La partie entourée est sous le ventre, et va jusqu'au pied.",
+"per": 0.062,
+"spelling": null
+},
+"la partie entourée est sous les sourcils|.": {
+"h": "d0967929025d5964",
+"say": "La partie entourée est sous les sourcils.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est sur le côté de la tête|.": {
+"h": "57f7281cf854ae76",
+"say": "La partie entourée est sur le côté de la tête.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en bas à la fin du chemin|.": {
+"h": "01820a321e750933",
+"say": "La partie entourée est tout en bas, à la fin du chemin.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en bas du visage|.": {
+"h": "35ccfd6e9f4a0400",
+"say": "La partie entourée est tout en bas du visage.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en bas|.": {
+"h": "7e5be7a7aa456ff5",
+"say": "La partie entourée est tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en haut de la tête|.": {
+"h": "46686bdc09a4858c",
+"say": "La partie entourée est tout en haut de la tête.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en haut du bras|.": {
+"h": "0958cac84c2d06f1",
+"say": "La partie entourée est tout en haut du bras.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en haut du squelette|.": {
+"h": "900bf06b2ac72898",
+"say": "La partie entourée est tout en haut du squelette.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est tout en haut|.": {
+"h": "41e1a49795c39aa7",
+"say": "La partie entourée est tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est toute seule sur le côté|.": {
+"h": "970d1d41ab966fe4",
+"say": "La partie entourée est toute seule, sur le côté.",
+"per": 0.071,
+"spelling": null
+},
+"la partie entourée est un long tube entre la gorge et l'estomac|.": {
+"h": "d81880dcec9dccd2",
+"say": "La partie entourée est un long tube, entre la gorge et l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est un tube enroulé au milieu du ventre|.": {
+"h": "8715746c208467ec",
+"say": "La partie entourée est un tube enroulé, au milieu du ventre.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée est une ligne de poils au-dessus de l'œil|.": {
+"h": "925230553a5126c5",
+"say": "La partie entourée est une ligne de poils, au-dessu de l'œil.",
+"per": 0.028,
+"spelling": null
+},
+"la partie entourée est une poche au bout de l'œsophage|.": {
+"h": "b650e7e7d0ec8f18",
+"say": "La partie entourée est une poche, au bout de l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée fait comme une cage autour du cœur|.": {
+"h": "49fa4138e09bb11d",
+"say": "La partie entourée fait comme une cage, autour du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée fait le tour de l'intestin grêle|.": {
+"h": "417c91c81eeed979",
+"say": "La partie entourée fait le tour de l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée fait le tour de la bouche|.": {
+"h": "07290a5cfbe5e537",
+"say": "La partie entourée fait le tour de la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"la partie entourée va de l'épaule jusqu'à la main|.": {
+"h": "0017048eedf44a66",
+"say": "La partie entourée va de l'épaule jusqu'à la main.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches descend au milieu du dos|.": {
+"h": "8bd3c53da2ca4ce3",
+"say": "La partie que tu cherches descend au milieu du dos.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est au milieu des doigts|.": {
+"h": "07d70c1f4f86b25d",
+"say": "La partie que tu cherches est au milieu des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est dans la tête|.": {
+"h": "92dac6e8871be2b0",
+"say": "La partie que tu cherches est dans la tête.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est en deux morceaux de chaque côté du cœur|.": {
+"h": "5750329e72bba94b",
+"say": "La partie que tu cherches est en deux morceaux, de chaque côté du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est entre le plus long et le plus petit des doigts|.": {
+"h": "48fbedd98d25cbd9",
+"say": "La partie que tu cherches est entre le plus long et le plus petit des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est entre les deux poumons|.": {
+"h": "3ae02699c522752b",
+"say": "La partie que tu cherches est entre les deux poumons.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est grosse et brune à côté de l'estomac|.": {
+"h": "abfbd0faab1990b5",
+"say": "La partie que tu cherches est grosse et brune, à côté de l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est juste à côté du pouce|.": {
+"h": "0855453cd9ef1fea",
+"say": "La partie que tu cherches est juste à côté du pouce.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est le plus petit des doigts|.": {
+"h": "f24d87e258839e95",
+"say": "La partie que tu cherches est le plus petit des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est tout en bas à la fin du chemin|.": {
+"h": "397944171350cf53",
+"say": "La partie que tu cherches est tout en bas, à la fin du chemin.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est tout en haut du squelette|.": {
+"h": "ac91ae49504e57d9",
+"say": "La partie que tu cherches est tout en haut du squelette.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est toute seule sur le côté|.": {
+"h": "6be723995ebb14e3",
+"say": "La partie que tu cherches est toute seule, sur le côté.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est un long tube entre la gorge et l'estomac|.": {
+"h": "5ee08e94aa32f54b",
+"say": "La partie que tu cherches est un long tube, entre la gorge et l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est un tube enroulé au milieu du ventre|.": {
+"h": "68660a9d5cc813b9",
+"say": "La partie que tu cherches est un tube enroulé, au milieu du ventre.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches est une poche au bout de l'œsophage|.": {
+"h": "da62c86b75cee317",
+"say": "La partie que tu cherches est une poche, au bout de l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches fait comme une cage autour du cœur|.": {
+"h": "8a52d872843d7322",
+"say": "La partie que tu cherches fait comme une cage, autour du cœur.",
+"per": 0.0,
+"spelling": null
+},
+"la partie que tu cherches fait le tour de l'intestin grêle|.": {
+"h": "d9136b21c35b0147",
+"say": "La partie que tu cherches fait le tour de l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"la paume|.": {
+"h": "625d2318e5e13896",
+"say": "La paume.",
 "per": 0.0,
 "spelling": null
 },
@@ -2405,6 +7283,60 @@
 "per": 0.0,
 "spelling": null
 },
+"la poitrine|.": {
+"h": "5fbb165db3731906",
+"say": "La poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est dans l'estomac|.": {
+"h": "70d848d98ab07615",
+"say": "La pomme est dans l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est dans l'intestin grêle|.": {
+"h": "8646c8436bc99c14",
+"say": "La pomme est dans l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est dans l'œsophage|.": {
+"h": "97450a4fa8832b86",
+"say": "La pomme est dans l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est dans la bouche|.": {
+"h": "3bba065d1f52bb67",
+"say": "La pomme est dans la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est dans le gros intestin|.": {
+"h": "d0cf7d73611ec90b",
+"say": "La pomme est dans le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est déjà passée par là|.": {
+"h": "392533d94810e59f",
+"say": "La pomme est déjà passée par là.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme n'y passe pas|.": {
+"h": "8b8b3dcf31f3118e",
+"say": "La pomme n'y passe pas.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme y passe plus tard|.": {
+"h": "d7d6c3e269316b66",
+"say": "La pomme y passe plus tard.",
+"per": 0.0,
+"spelling": null
+},
 "là rico a peur|.": {
 "h": "8b05e477da49d5c9",
 "say": "Là, Rico a peur.",
@@ -2435,9 +7367,159 @@
 "per": 0.0,
 "spelling": null
 },
+"la tête|.": {
+"h": "2c778ff6f71f2e97",
+"say": "La tête.",
+"per": 0.0,
+"spelling": null
+},
+"le cerveau|.": {
+"h": "b31ca6bd7917fa6e",
+"say": "Le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"le cœur|.": {
+"h": "34e5f82e7c22bd5e",
+"say": "Le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"le cou|.": {
+"h": "15b693c5175ab19f",
+"say": "Le cou.",
+"per": 0.0,
+"spelling": null
+},
+"le crâne|.": {
+"h": "8c8bd2ccaa26d88b",
+"say": "Le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"le dos de la main|.": {
+"h": "f16c00e0a4314c6a",
+"say": "Le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"le dos|.": {
+"h": "dc2895e9042b0bd1",
+"say": "Le dos.",
+"per": 0.0,
+"spelling": null
+},
+"le foie|.": {
+"h": "db86d580343a05c3",
+"say": "Le foie.",
+"per": 0.0,
+"spelling": null
+},
+"le front|.": {
+"h": "4656ea47d392ca2b",
+"say": "Le front.",
+"per": 0.0,
+"spelling": null
+},
+"le gros intestin reprend l'eau de ce qui reste|.": {
+"h": "f5d3b5f2dc724cdd",
+"say": "Le gros intestin reprend l'eau de ce qui reste.",
+"per": 0.0,
+"spelling": null
+},
+"le gros intestin|.": {
+"h": "ae9a831aaa3b943b",
+"say": "Le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"le majeur|.": {
+"h": "d81ca9b5bde04e6a",
+"say": "Le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"le menton|.": {
+"h": "c52ff851e743d0a7",
+"say": "Le menton.",
+"per": 0.0,
+"spelling": null
+},
+"le nez|.": {
+"h": "3ee25c4409b08603",
+"say": "Le né.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie au milieu de la jambe|.": {
+"h": "8724099b3c6891c7",
+"say": "Le pantin plie au milieu de la jambe.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie au milieu du bras|.": {
+"h": "4ff758fc9d7eafc5",
+"say": "Le pantin plie au milieu du bras.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie entre la jambe et le pied|.": {
+"h": "ac1494a4606e72a2",
+"say": "Le pantin plie entre la jambe et le pied.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie entre le bras et la main|.": {
+"h": "76f9fc5c75c6e3b6",
+"say": "Le pantin plie entre le bras et la main.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie sous la tête|.": {
+"h": "5a65db11a81231b2",
+"say": "Le pantin plie sous la tête.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie tout en haut de la jambe|.": {
+"h": "e0f01e9af85a0e16",
+"say": "Le pantin plie tout en haut de la jambe.",
+"per": 0.0,
+"spelling": null
+},
+"le pantin plie tout en haut du bras|.": {
+"h": "99a5eccb0469d830",
+"say": "Le pantin plie tout en haut du bras.",
+"per": 0.0,
+"spelling": null
+},
+"le poignet|.": {
+"h": "34903622a9f90ddc",
+"say": "Le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"le pouce|.": {
+"h": "8676f5e2e6b2714c",
+"say": "Le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"le rectum|.": {
+"h": "536115d092719dbc",
+"say": "Le rectum.",
+"per": 0.0,
+"spelling": null
+},
 "le sourire c'est pour les autres|.": {
 "h": "5bb3c0f19254678b",
 "say": "Le sourire, c'est pour les autres.",
+"per": 0.0,
+"spelling": null
+},
+"le talon|.": {
+"h": "210a8fe492cc33aa",
+"say": "Le talon.",
 "per": 0.0,
 "spelling": null
 },
@@ -2453,9 +7535,75 @@
 "per": 0.0,
 "spelling": null
 },
+"le ventre|.": {
+"h": "935003fdd4a17c02",
+"say": "Le ventre.",
+"per": 0.0,
+"spelling": null
+},
 "lequel va-t-il choisir|?": {
 "h": "7462b348de29edba",
 "say": "Lequel va-t-il choisir ?",
+"per": 0.0,
+"spelling": null
+},
+"les cheveux|.": {
+"h": "8dfff3e87ba37dc2",
+"say": "Les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"les cils|.": {
+"h": "864fb6aa3f08554c",
+"say": "Les cil.",
+"per": 0.0,
+"spelling": null
+},
+"les côtes|.": {
+"h": "3b8d1a3e03e5800d",
+"say": "Les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"les dents|.": {
+"h": "dd1688b8a046be18",
+"say": "Les dents.",
+"per": 0.0,
+"spelling": null
+},
+"les lèvres|.": {
+"h": "57573c5b48816654",
+"say": "Les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"les orteils|.": {
+"h": "927535396e5146d0",
+"say": "Les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"les poumons|.": {
+"h": "3ce370bb6d96bd8f",
+"say": "Les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"les yeux|.": {
+"h": "98d07f002fe829a3",
+"say": "Les yeux.",
+"per": 0.0,
+"spelling": null
+},
+"lève les bras bien haut|.": {
+"h": "e0b8588a8ef0d739",
+"say": "Lève les bras, bien haut !",
+"per": 0.0,
+"spelling": null
+},
+"lève une jambe et tiens bon|.": {
+"h": "9a49a046b8702715",
+"say": "Lève une jambe, et tiens bon !",
 "per": 0.0,
 "spelling": null
 },
@@ -2633,6 +7781,12 @@
 "per": 0.0,
 "spelling": null
 },
+"mon corps avec pico pour apprendre le nom de tout ce qui te fait bouger|.": {
+"h": "581b383154273a42",
+"say": "Mon corps, avec Pico, pour apprendre le nom de tout ce qui te fait bouger.",
+"per": 0.0,
+"spelling": null
+},
 "mona a fait un beau dessin et tout le monde l'applaudit|.": {
 "h": "9ee0a2c7b9c67533",
 "say": "Mona a fait un beau dessin, et tout le monde l'applaudit.",
@@ -2768,6 +7922,30 @@
 "mona revient|.": {
 "h": "faf6361ba5764aaa",
 "say": "Mona revient.",
+"per": 0.0,
+"spelling": null
+},
+"montre avec quoi sur le visage ou sur la main|.": {
+"h": "044b6077f09522f3",
+"say": "Montre avec quoi, sur le visage ou sur la main.",
+"per": 0.0,
+"spelling": null
+},
+"montre son chemin étape par étape|.": {
+"h": "e016aefcecd5a692",
+"say": "Montre son chemin, étape par étape.",
+"per": 0.0,
+"spelling": null
+},
+"nous nous remplissons d'air quand tu respires|.": {
+"h": "f3763baa6d2bcd34",
+"say": "Nous nous remplissons d'air quand tu respires.",
+"per": 0.0,
+"spelling": null
+},
+"nous protégeons ton cœur et tes poumons comme une cage|.": {
+"h": "997288031278393e",
+"say": "Nous protégeons ton cœur et tes poumons, comme une cage.",
 "per": 0.0,
 "spelling": null
 },
@@ -2951,6 +8129,24 @@
 "per": 0.0,
 "spelling": null
 },
+"on l'appelle aussi le petit doigt|.": {
+"h": "e107baef23d1a35c",
+"say": "On l'appelle aussi le petit doigt.",
+"per": 0.0,
+"spelling": null
+},
+"on m'appelle aussi le petit doigt|.": {
+"h": "3112007702dd52aa",
+"say": "On m'appelle aussi le petit doigt.",
+"per": 0.0,
+"spelling": null
+},
+"on me met souvent une bague|.": {
+"h": "866603653e3b6d6d",
+"say": "On me met souvent une bague.",
+"per": 0.0,
+"spelling": null
+},
 "on regarde dedans surprise ce sont des bonbons|.": {
 "h": "79160166a7ca13f3",
 "say": "On regarde dedans… surprise : ce sont des bonbons !",
@@ -2969,6 +8165,24 @@
 "per": 0.0,
 "spelling": null
 },
+"on y fait des bisous|.": {
+"h": "9052cabac028af41",
+"say": "On y fait des bisous.",
+"per": 0.0,
+"spelling": null
+},
+"on y met souvent une bague|.": {
+"h": "c4e15ae9a3476645",
+"say": "On y met souvent une bague.",
+"per": 0.0,
+"spelling": null
+},
+"on y pose la main pour sentir si tu as chaud|.": {
+"h": "e660361aaa94f42b",
+"say": "On y pose la main, pour sentir si tu as chô.",
+"per": 0.0,
+"spelling": null
+},
 "où croit-elle que c'est|?": {
 "h": "28cbedf0341d9d97",
 "say": "Où croit-elle que c'est ?",
@@ -2978,6 +8192,12 @@
 "où croit-il que c'est|?": {
 "h": "6c3f5d76f83d470e",
 "say": "Où croit-il que c'est ?",
+"per": 0.0,
+"spelling": null
+},
+"où va-t-elle après|?": {
+"h": "0f2e351a0d606223",
+"say": "Où va-t-elle après ?",
 "per": 0.0,
 "spelling": null
 },
@@ -3122,6 +8342,12 @@
 "partir jouer sans lui|?": {
 "h": "9d19e3de116b380c",
 "say": "Partir jouer sans lui ?",
+"per": 0.0,
+"spelling": null
+},
+"penche la tête d'un côté puis de l'autre|.": {
+"h": "7ecbaa6b3598c17a",
+"say": "Penche la tête d'un côté, puis de l'autre !",
 "per": 0.0,
 "spelling": null
 },
@@ -3563,6 +8789,12 @@
 "per": 0.0,
 "spelling": null
 },
+"plie les genoux puis relève-toi|.": {
+"h": "b237e2fdc3d47514",
+"say": "Plie les genoux, puis relève-toi !",
+"per": 0.0,
+"spelling": null
+},
 "plume a faim que va-t-elle choisir|?": {
 "h": "c27a34f2b69ade1d",
 "say": "Plume a faim : que va-t-elle choisir ?",
@@ -3611,6 +8843,24 @@
 "per": 0.0,
 "spelling": null
 },
+"qu'est-ce qu'on peut entendre|?": {
+"h": "bf7ee83ced4418c0",
+"say": "Qu'est-ce qu'on peut entendre ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qu'on peut goûter|?": {
+"h": "a9439e4b4be9f637",
+"say": "Qu'est-ce qu'on peut goûter ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qu'on peut voir mais pas toucher|?": {
+"h": "66e524b3049e6b17",
+"say": "Qu'est-ce qu'on peut voir, mais pas toucher ?",
+"per": 0.0,
+"spelling": null
+},
 "qu'est-ce que basile croit qu'il y a dans la boîte|?": {
 "h": "9155617813910bad",
 "say": "Qu'est-ce que Basile croit qu'il y a dans la boîte ?",
@@ -3629,9 +8879,45 @@
 "per": 0.0,
 "spelling": null
 },
+"qu'est-ce qui a une bonne odeur|?": {
+"h": "ee838a312ea042bb",
+"say": "Qu'est-ce qui a une bonne odeur ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est doux quand on le touche|?": {
+"h": "f5c278b9d18d619f",
+"say": "Qu'est-ce qui est doux quand on le touche ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est froid quand on le touche|?": {
+"h": "3dc97d5236d58955",
+"say": "Qu'est-ce qui est froi quand on le touche ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui pique quand on le touche|?": {
+"h": "a71ff2bf3da1e29d",
+"say": "Qu'est-ce qui pique quand on le touche ?",
+"per": 0.0,
+"spelling": null
+},
 "quand ce qu'on espérait n'arrive pas on est déçu|.": {
 "h": "80932618e93f6af0",
 "say": "Quand ce qu'on espérait n'arrive pas, on est déçu.",
+"per": 0.0,
+"spelling": null
+},
+"quand il se remplit tu as envie d'aller aux toilettes|.": {
+"h": "5e7a0ef13c30d739",
+"say": "Quand il se remplit, tu as envie d'aller aux toilettes.",
+"per": 0.0,
+"spelling": null
+},
+"quand je me remplis tu as envie d'aller aux toilettes|.": {
+"h": "00b3e76ac10012ce",
+"say": "Quand je me remplis, tu as envie d'aller aux toilettes.",
 "per": 0.0,
 "spelling": null
 },
@@ -3725,6 +9011,12 @@
 "per": 0.0,
 "spelling": null
 },
+"quand tu respires l'air entre dedans puis il ressort|.": {
+"h": "72b589a6172d55a1",
+"say": "Quand tu respires, l'air entre dedans, puis il ressort.",
+"per": 0.0,
+"spelling": null
+},
 "que peux-tu faire pour l'aider|?": {
 "h": "255a73b8c2fef010",
 "say": "Que peux-tu faire pour l'aider ?",
@@ -3761,6 +9053,12 @@
 "per": 0.0,
 "spelling": null
 },
+"qui sommes-nous|?": {
+"h": "1a5acb2a7d76d139",
+"say": "Qui sommes-nous ?",
+"per": 0.0,
+"spelling": null
+},
 "reconstruire ensemble ça calme la colère|.": {
 "h": "26ab63b1a690963d",
 "say": "Reconstruire ensemble, ça calme la colère.",
@@ -3777,6 +9075,12 @@
 "h": "5d23212df080570b",
 "say": "Regarde : il a un petit nuage de pluie au-dessu de la tête.",
 "per": 0.028,
+"spelling": null
+},
+"regarde où le pantin plie|.": {
+"h": "72853aacacfb1991",
+"say": "Regarde où le pantin plie.",
+"per": 0.0,
 "spelling": null
 },
 "rico a construit une tour|.": {
@@ -4019,6 +9323,18 @@
 "per": 0.0,
 "spelling": null
 },
+"sur la pointe des pieds il ne touche plus le sol|.": {
+"h": "cfe212f2f49cadf1",
+"say": "Sur la pointe des pieds, il ne touche plus le sol.",
+"per": 0.0,
+"spelling": null
+},
+"ta tête tourne et se penche|.": {
+"h": "403e23276d954f6e",
+"say": "Ta tête tourne et se penche.",
+"per": 0.0,
+"spelling": null
+},
 "toi tu préfères peut-être la pizza|.": {
 "h": "4fa30565c0fe91cc",
 "say": "Toi, tu préfères peut-être la pizza.",
@@ -4028,6 +9344,12 @@
 "toi tu préfères sûrement le gâteau|.": {
 "h": "24e7dcca6ed606f7",
 "say": "Toi, tu préfères sûrement le gâteau…",
+"per": 0.0,
+"spelling": null
+},
+"ton bras peut tourner tout autour|.": {
+"h": "96fcba5347b58a1f",
+"say": "Ton bras peut tourner tout autour.",
 "per": 0.0,
 "spelling": null
 },
@@ -4058,6 +9380,240 @@
 "touche basile quand il est triste|.": {
 "h": "756ca5a038cfa008",
 "say": "Touche Basile quand il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'annulaire|.": {
+"h": "97e0d356cf491bcc",
+"say": "Touche l'annulaire.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'auriculaire|.": {
+"h": "217cb3bf62446d33",
+"say": "Touche l'auriculaire.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'estomac|.": {
+"h": "db55688d12e611a7",
+"say": "Touche l'estomac.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'index|.": {
+"h": "e387c58e7deaeec8",
+"say": "Touche l'index.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'intestin grêle|.": {
+"h": "518454a5f9f7834e",
+"say": "Touche l'intestin grêle.",
+"per": 0.0,
+"spelling": null
+},
+"touche l'œsophage|.": {
+"h": "cb135c98aff7f6ff",
+"say": "Touche l'œsophage.",
+"per": 0.0,
+"spelling": null
+},
+"touche la bouche|.": {
+"h": "0e5f81f6d47443e5",
+"say": "Touche la bouche.",
+"per": 0.0,
+"spelling": null
+},
+"touche la cheville|.": {
+"h": "59529199696735ac",
+"say": "Touche la cheville.",
+"per": 0.0,
+"spelling": null
+},
+"touche la colonne vertébrale|.": {
+"h": "a816a505bc051828",
+"say": "Touche la colonne vertébrale.",
+"per": 0.0,
+"spelling": null
+},
+"touche la langue|.": {
+"h": "a22b56c7c8e7df11",
+"say": "Touche la langue.",
+"per": 0.0,
+"spelling": null
+},
+"touche la paume|.": {
+"h": "f002fed8780b6e16",
+"say": "Touche la paume.",
+"per": 0.0,
+"spelling": null
+},
+"touche la poitrine|.": {
+"h": "0d35e5b0aab6d161",
+"say": "Touche la poitrine.",
+"per": 0.0,
+"spelling": null
+},
+"touche la tête|.": {
+"h": "ff42151098a5ac17",
+"say": "Touche la tête.",
+"per": 0.0,
+"spelling": null
+},
+"touche le cerveau|.": {
+"h": "c8253c254ac4819d",
+"say": "Touche le cerveau.",
+"per": 0.0,
+"spelling": null
+},
+"touche le cœur|.": {
+"h": "51fc55e2af8deafe",
+"say": "Touche le cœur.",
+"per": 0.0,
+"spelling": null
+},
+"touche le cou du pantin|.": {
+"h": "f7063f70e3264aa1",
+"say": "Touche le cou du pantin.",
+"per": 0.0,
+"spelling": null
+},
+"touche le cou|.": {
+"h": "63ed4fb52c044db2",
+"say": "Touche le cou.",
+"per": 0.0,
+"spelling": null
+},
+"touche le crâne|.": {
+"h": "14db2e67d6f01626",
+"say": "Touche le crâne.",
+"per": 0.0,
+"spelling": null
+},
+"touche le dos de la main|.": {
+"h": "feef25489c91e514",
+"say": "Touche le dos de la main.",
+"per": 0.0,
+"spelling": null
+},
+"touche le dos|.": {
+"h": "bf50eb638cfd5cba",
+"say": "Touche le dos.",
+"per": 0.0,
+"spelling": null
+},
+"touche le foie|.": {
+"h": "71a7fb20c7901587",
+"say": "Touche le foie.",
+"per": 0.0,
+"spelling": null
+},
+"touche le front|.": {
+"h": "d84fb3895d0c21c5",
+"say": "Touche le front.",
+"per": 0.0,
+"spelling": null
+},
+"touche le gros intestin|.": {
+"h": "af1d93da975acec2",
+"say": "Touche le gros intestin.",
+"per": 0.0,
+"spelling": null
+},
+"touche le majeur|.": {
+"h": "f179fc32c5730d93",
+"say": "Touche le majeur.",
+"per": 0.0,
+"spelling": null
+},
+"touche le menton|.": {
+"h": "8b53c4fd3d555dfa",
+"say": "Touche le menton.",
+"per": 0.0,
+"spelling": null
+},
+"touche le nez|.": {
+"h": "a665a33d919580b9",
+"say": "Touche le né.",
+"per": 0.0,
+"spelling": null
+},
+"touche le poignet|.": {
+"h": "dc58be478971cb38",
+"say": "Touche le poignet.",
+"per": 0.0,
+"spelling": null
+},
+"touche le pouce|.": {
+"h": "9d6efa17caa80cd2",
+"say": "Touche le pouce.",
+"per": 0.0,
+"spelling": null
+},
+"touche le rectum|.": {
+"h": "27ddbe766e6eafd0",
+"say": "Touche le rectum.",
+"per": 0.0,
+"spelling": null
+},
+"touche le talon|.": {
+"h": "70da33575a837c63",
+"say": "Touche le talon.",
+"per": 0.0,
+"spelling": null
+},
+"touche le ventre|.": {
+"h": "01d0478de16cc6a7",
+"say": "Touche le ventre.",
+"per": 0.0,
+"spelling": null
+},
+"touche les cheveux|.": {
+"h": "abf5b73fbe6fb997",
+"say": "Touche les cheveux.",
+"per": 0.0,
+"spelling": null
+},
+"touche les cils|.": {
+"h": "9bd6b462ae66f4b9",
+"say": "Touche les cil.",
+"per": 0.0,
+"spelling": null
+},
+"touche les côtes|.": {
+"h": "ca9d4005d42dbb3e",
+"say": "Touche les côtes.",
+"per": 0.0,
+"spelling": null
+},
+"touche les dents|.": {
+"h": "25d460813a7196f2",
+"say": "Touche les dents.",
+"per": 0.0,
+"spelling": null
+},
+"touche les lèvres|.": {
+"h": "c747910615167886",
+"say": "Touche les lèvres.",
+"per": 0.0,
+"spelling": null
+},
+"touche les orteils|.": {
+"h": "88b0c9747fecc548",
+"say": "Touche les orteils.",
+"per": 0.0,
+"spelling": null
+},
+"touche les poumons|.": {
+"h": "ffa168bc0f03a187",
+"say": "Touche les poumons.",
+"per": 0.0,
+"spelling": null
+},
+"touche les yeux|.": {
+"h": "312a63a3e00230b3",
+"say": "Touche les yeux.",
 "per": 0.0,
 "spelling": null
 },
@@ -4151,9 +9707,219 @@
 "per": 0.0,
 "spelling": null
 },
+"touche tes épaules avec tes mains|.": {
+"h": "d443e529a08da377",
+"say": "Touche tes épaules avec tes mains !",
+"per": 0.0,
+"spelling": null
+},
+"touche un bras|.": {
+"h": "21370bec6458512b",
+"say": "Touche un bras.",
+"per": 0.0,
+"spelling": null
+},
+"touche un coude du pantin|.": {
+"h": "0877e502fb6209aa",
+"say": "Touche un coude du pantin.",
+"per": 0.077,
+"spelling": null
+},
+"touche un genou du pantin|.": {
+"h": "ff1773ea4e92d457",
+"say": "Touche un genou du pantin.",
+"per": 0.0,
+"spelling": null
+},
+"touche un ongle|.": {
+"h": "ae30b2613756237c",
+"say": "Touche un ongle.",
+"per": 0.0,
+"spelling": null
+},
+"touche un pied|.": {
+"h": "5f6b115c9aabf95b",
+"say": "Touche un pied.",
+"per": 0.0,
+"spelling": null
+},
+"touche un poignet du pantin|.": {
+"h": "a94492657fd6320e",
+"say": "Touche un poignet du pantin.",
+"per": 0.0,
+"spelling": null
+},
+"touche un sourcil|.": {
+"h": "fb9e5e659582a2a5",
+"say": "Touche un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"touche une cheville du pantin|.": {
+"h": "6223219300f5bb89",
+"say": "Touche une cheville du pantin.",
+"per": 0.0,
+"spelling": null
+},
+"touche une épaule du pantin|.": {
+"h": "9addeb53d31dc077",
+"say": "Touche une épaule du pantin.",
+"per": 0.0,
+"spelling": null
+},
+"touche une épaule|.": {
+"h": "6bee701d862b30f4",
+"say": "Touche une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"touche une hanche du pantin|.": {
+"h": "12ab616fde1868cd",
+"say": "Touche une hanche du pantin.",
+"per": 0.077,
+"spelling": null
+},
+"touche une jambe|.": {
+"h": "d675f2fe14cbcc72",
+"say": "Touche une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"touche une joue|.": {
+"h": "b8dcc6a33e13686a",
+"say": "Touche une joue.",
+"per": 0.0,
+"spelling": null
+},
+"touche une main|.": {
+"h": "8478a9fd45cb175d",
+"say": "Touche une main.",
+"per": 0.0,
+"spelling": null
+},
+"touche une oreille|.": {
+"h": "51e7204304317c3e",
+"say": "Touche une oreille.",
+"per": 0.0,
+"spelling": null
+},
+"touche-nous|.": {
+"h": "66c78fda86d99896",
+"say": "Touche-nous.",
+"per": 0.0,
+"spelling": null
+},
 "tous ses amis chantent pour elle|.": {
 "h": "9c9eed224ada1ccf",
 "say": "Tous ses amis chantent pour elle.",
+"per": 0.0,
+"spelling": null
+},
+"toute la peau sent aussi le chaud le froid et ce qui pique|.": {
+"h": "ba13729a23b3beed",
+"say": "Toute la peau sent aussi le chô, le froi et ce qui pique.",
+"per": 0.0,
+"spelling": null
+},
+"tu croques une pomme et tu l'avales|.": {
+"h": "660ea645eba76208",
+"say": "Tu croques une pomme, et tu l'avales.",
+"per": 0.0,
+"spelling": null
+},
+"tu en as deux pour bien voir|.": {
+"h": "6eb0efbefdc4f54f",
+"say": "Tu en as deux, pour bien voir.",
+"per": 0.0,
+"spelling": null
+},
+"tu ne peux pas le voir sauf avec un miroir|.": {
+"h": "bf11e59de555ae5e",
+"say": "Tu ne peux pas le voir, sauf avec un miroir.",
+"per": 0.0,
+"spelling": null
+},
+"un arc-en-ciel ça n'a pas d'odeur|.": {
+"h": "c641d2e1ecd423d0",
+"say": "Un arc-en-ciel, ça n'a pas d'odeur.",
+"per": 0.0,
+"spelling": null
+},
+"un arc-en-ciel ça ne fait pas de bruit|.": {
+"h": "a395c255bdfa3cd8",
+"say": "Un arc-en-ciel, ça ne fait pas de bruit.",
+"per": 0.0,
+"spelling": null
+},
+"un arc-en-ciel ça ne se mange pas|.": {
+"h": "20735f0f86d25dfb",
+"say": "Un arc-en-ciel, ça ne se mange pas.",
+"per": 0.0,
+"spelling": null
+},
+"un arc-en-ciel ça se regarde mais ça ne se touche pas|.": {
+"h": "1715a8e88855f2c5",
+"say": "Un arc-en-ciel, ça se regarde, mais ça ne se touche pas.",
+"per": 0.0,
+"spelling": null
+},
+"un arc-en-ciel|.": {
+"h": "29f69aaa1b0ea963",
+"say": "Un arc-en-ciel.",
+"per": 0.0,
+"spelling": null
+},
+"un ballon ça ne pique pas|.": {
+"h": "a3036867cd182f4e",
+"say": "Un ballon, ça ne pique pas.",
+"per": 0.0,
+"spelling": null
+},
+"un ballon|.": {
+"h": "9a298665208c1c97",
+"say": "Un ballon.",
+"per": 0.0,
+"spelling": null
+},
+"un bonhomme de neige c'est tout froid|.": {
+"h": "015ec05ee5653d84",
+"say": "Un bonhomme de neige, c'est tout froi.",
+"per": 0.0,
+"spelling": null
+},
+"un bonhomme de neige|.": {
+"h": "137b0ed2b376cf5a",
+"say": "Un bonhomme de neige.",
+"per": 0.0,
+"spelling": null
+},
+"un bras|.": {
+"h": "3e6b229a9c0547fc",
+"say": "Un bras.",
+"per": 0.0,
+"spelling": null
+},
+"un cactus ça pique|.": {
+"h": "023c52dce8ea3b27",
+"say": "Un cactus, ça pique.",
+"per": 0.0,
+"spelling": null
+},
+"un cactus ce n'est pas doux|.": {
+"h": "859f38e0633a80b5",
+"say": "Un cactus, ce n'est pas doux.",
+"per": 0.0,
+"spelling": null
+},
+"un cactus ce n'est pas froid|.": {
+"h": "690d9bc0970bfb89",
+"say": "Un cactus, ce n'est pas froi.",
+"per": 0.0,
+"spelling": null
+},
+"un cactus|.": {
+"h": "5d185eb887938e2d",
+"say": "Un cactus.",
 "per": 0.0,
 "spelling": null
 },
@@ -4163,9 +9929,99 @@
 "per": 0.0,
 "spelling": null
 },
+"un citron ça ne fait pas de bruit|.": {
+"h": "45bf608c34dfe234",
+"say": "Un citron, ça ne fait pas de bruit.",
+"per": 0.0,
+"spelling": null
+},
+"un citron ça se goûte|.": {
+"h": "9f1cf897fa634d8c",
+"say": "Un citron, ça se goûte.",
+"per": 0.0,
+"spelling": null
+},
+"un citron ça se touche|.": {
+"h": "7b54aa5b0b641eee",
+"say": "Un citron, ça se touche.",
+"per": 0.0,
+"spelling": null
+},
+"un citron|.": {
+"h": "3cfb2d5b8d1d2d47",
+"say": "Un citron.",
+"per": 0.0,
+"spelling": null
+},
 "un copain le lui arrache des mains|.": {
 "h": "a5fc7a606ee03a02",
 "say": "Un copain le lui arrache des mains.",
+"per": 0.0,
+"spelling": null
+},
+"un coq qui chante ça s'entend|.": {
+"h": "1d4880b91e49fd08",
+"say": "Un coq qui chante, ça s'entend.",
+"per": 0.0,
+"spelling": null
+},
+"un coq qui chante|.": {
+"h": "c34701a6a00f2111",
+"say": "Un coq qui chante.",
+"per": 0.0,
+"spelling": null
+},
+"un coude|.": {
+"h": "f0bd69ccd5c88456",
+"say": "Un coude.",
+"per": 0.0,
+"spelling": null
+},
+"un crabe ce n'est pas doux|.": {
+"h": "07425b04c8f1212e",
+"say": "Un crabe, ce n'est pas doux.",
+"per": 0.0,
+"spelling": null
+},
+"un crabe|.": {
+"h": "2f1d4b36bfb267fa",
+"say": "Un crabe.",
+"per": 0.0,
+"spelling": null
+},
+"un crocodile ce n'est pas doux|.": {
+"h": "7ccf95ab80c83dc2",
+"say": "Un crocodile, ce n'est pas doux.",
+"per": 0.0,
+"spelling": null
+},
+"un crocodile|.": {
+"h": "8529d9072fb6e436",
+"say": "Un crocodile.",
+"per": 0.0,
+"spelling": null
+},
+"un genou|.": {
+"h": "f99245305b9bf0e7",
+"say": "Un genou.",
+"per": 0.0,
+"spelling": null
+},
+"un glaçon c'est tout froid|.": {
+"h": "8ce7a0748589dd50",
+"say": "Un glaçon, c'est tout froi.",
+"per": 0.071,
+"spelling": null
+},
+"un glaçon ça n'a pas d'odeur|.": {
+"h": "ee316403b7fb67b8",
+"say": "Un glaçon, ça n'a pas d'odeur.",
+"per": 0.059,
+"spelling": null
+},
+"un glaçon|.": {
+"h": "85fe9f9be355b12b",
+"say": "Un glaçon.",
 "per": 0.0,
 "spelling": null
 },
@@ -4175,10 +10031,106 @@
 "per": 0.0,
 "spelling": null
 },
+"un hérisson ça pique|.": {
+"h": "07584d63824bd1c8",
+"say": "Un hérisson, ça pique.",
+"per": 0.091,
+"spelling": null
+},
+"un hérisson|.": {
+"h": "76049d22fe896f41",
+"say": "Un hérisson.",
+"per": 0.0,
+"spelling": null
+},
+"un nounours c'est tout doux|.": {
+"h": "78f5944d19cf8add",
+"say": "Un nounourse, c'est tout doux.",
+"per": 0.077,
+"spelling": null
+},
+"un nounours ça ne pique pas|.": {
+"h": "7bc55be2560c04bd",
+"say": "Un nounourse, ça ne pique pas.",
+"per": 0.062,
+"spelling": null
+},
+"un nounours ça ne se mange pas|.": {
+"h": "4d225271036f2519",
+"say": "Un nounourse, ça ne se mange pas.",
+"per": 0.056,
+"spelling": null
+},
+"un nounours ça se touche|.": {
+"h": "1fe2a822daf50b40",
+"say": "Un nounourse, ça se touche.",
+"per": 0.071,
+"spelling": null
+},
+"un nounours ce n'est pas froid|.": {
+"h": "6db341898c686805",
+"say": "Un nounourse, ce n'est pas froi.",
+"per": 0.059,
+"spelling": null
+},
+"un nounours|.": {
+"h": "262cfaab0ef51d27",
+"say": "Un nounourse.",
+"per": 0.091,
+"spelling": null
+},
+"un ongle|.": {
+"h": "7c87d8e7a2ccb63e",
+"say": "Un ongle.",
+"per": 0.0,
+"spelling": null
+},
 "un petit nuage de pluie arrive au-dessus de la tête|.": {
 "h": "052dbf166d4b398f",
 "say": "Un petit nuage de pluie arrive au-dessu de la tête.",
 "per": 0.032,
+"spelling": null
+},
+"un pied|.": {
+"h": "72a299445a697709",
+"say": "Un pied.",
+"per": 0.0,
+"spelling": null
+},
+"un poignet|.": {
+"h": "25425be3005d76df",
+"say": "Un poignet.",
+"per": 0.0,
+"spelling": null
+},
+"un sourcil|.": {
+"h": "9a463a48448a8246",
+"say": "Un sourcil.",
+"per": 0.0,
+"spelling": null
+},
+"un tambour ça ne se mange pas|.": {
+"h": "64747bf2e1075b10",
+"say": "Un tambour, ça ne se mange pas.",
+"per": 0.0,
+"spelling": null
+},
+"un tambour ça s'entend|.": {
+"h": "d2ce965a48877ee9",
+"say": "Un tambour, ça s'entend.",
+"per": 0.0,
+"spelling": null
+},
+"un tambour ça se touche|.": {
+"h": "885c7376fa9f03c2",
+"say": "Un tambour, ça se touche.",
+"per": 0.0,
+"spelling": null
+},
+"un tambour|.": {
+"h": "97a2ce9292aff4a9",
+"say": "Un tambour.",
+"per": 0.0,
 "spelling": null
 },
 "un très gros chien aboie fort devant pico|.": {
@@ -4187,10 +10139,136 @@
 "per": 0.0,
 "spelling": null
 },
+"une cheville|.": {
+"h": "a66d28f4d8093d1c",
+"say": "Une cheville.",
+"per": 0.0,
+"spelling": null
+},
+"une épaule|.": {
+"h": "294ca7611b6451e1",
+"say": "Une épaule.",
+"per": 0.0,
+"spelling": null
+},
+"une étoile ça n'a pas d'odeur|.": {
+"h": "ac690103eed41a90",
+"say": "Une étoile, ça n'a pas d'odeur.",
+"per": 0.0,
+"spelling": null
+},
+"une étoile ça ne fait pas de bruit|.": {
+"h": "66356052af8438b0",
+"say": "Une étoile, ça ne fait pas de bruit.",
+"per": 0.0,
+"spelling": null
+},
+"une étoile ça se regarde mais ça ne se touche pas|.": {
+"h": "b1a4f3671873c5ab",
+"say": "Une étoile, ça se regarde, mais ça ne se touche pas.",
+"per": 0.0,
+"spelling": null
+},
 "une fête avec ses amis ça rend content|.": {
 "h": "2aaa38dff72a4fc2",
 "say": "Une fête avec ses amis, ça rend content.",
 "per": 0.043,
+"spelling": null
+},
+"une fraise ça se goûte|.": {
+"h": "8cd8e4977257d1b7",
+"say": "Une fraise, ça se goûte.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise|.": {
+"h": "d6c7de0effab7557",
+"say": "Une fraise.",
+"per": 0.0,
+"spelling": null
+},
+"une hanche|.": {
+"h": "77c6d229c7524c97",
+"say": "Une hanche.",
+"per": 0.0,
+"spelling": null
+},
+"une jambe|.": {
+"h": "034eda8a9a4c9d62",
+"say": "Une jambe.",
+"per": 0.0,
+"spelling": null
+},
+"une joue|.": {
+"h": "c9b782e5a0465aad",
+"say": "Une joue.",
+"per": 0.125,
+"spelling": null
+},
+"une main|.": {
+"h": "a73489bd4f0a241d",
+"say": "Une main.",
+"per": 0.0,
+"spelling": null
+},
+"une oreille|.": {
+"h": "7afe96d9b48d4b34",
+"say": "Une oreille.",
+"per": 0.0,
+"spelling": null
+},
+"une plume c'est tout doux|.": {
+"h": "1cfbe0dc560552ea",
+"say": "Une plume, c'est tout doux.",
+"per": 0.0,
+"spelling": null
+},
+"une plume ça ne pique pas|.": {
+"h": "03c968d2f69e4196",
+"say": "Une plume, ça ne pique pas.",
+"per": 0.0,
+"spelling": null
+},
+"une plume ce n'est pas froid|.": {
+"h": "dce375c88dfccfcc",
+"say": "Une plume, ce n'est pas froi.",
+"per": 0.0,
+"spelling": null
+},
+"une plume|.": {
+"h": "2d269a9582cfcccc",
+"say": "Une plume.",
+"per": 0.0,
+"spelling": null
+},
+"une rose ça ne fait pas de bruit|.": {
+"h": "b2c9256cc544466a",
+"say": "Une rose, ça ne fait pas de bruit.",
+"per": 0.0,
+"spelling": null
+},
+"une rose ça sent bon|.": {
+"h": "f6d25440aca83fd9",
+"say": "Une rose, ça sent bon.",
+"per": 0.0,
+"spelling": null
+},
+"une rose|.": {
+"h": "2489425c44fc83d8",
+"say": "Une rose.",
+"per": 0.0,
+"spelling": null
+},
+"une trompette ça s'entend|.": {
+"h": "b0ffb52a1649e2f8",
+"say": "Une trompette, ça s'entend.",
+"per": 0.0,
+"spelling": null
+},
+"une trompette|.": {
+"h": "22e8172f9612cd3c",
+"say": "Une trompette.",
+"per": 0.0,
 "spelling": null
 },
 "voici une boîte d'œufs|.": {
@@ -5057,6 +11135,18 @@
 "per": 0.0,
 "spelling": null
 },
+"avec nova|,": {
+"h": "f033b3e37d0cb727",
+"say": "avec Nova,",
+"per": 0.083,
+"spelling": null
+},
+"avec pico|,": {
+"h": "d99ed189820f210b",
+"say": "avec Pico,",
+"per": 0.0,
+"spelling": null
+},
 "avec un drone|.": {
 "h": "9f8e2662423c3d83",
 "say": "Avec un drone.",
@@ -5216,6 +11306,12 @@
 "bienvenue sur l'île des nombres|.": {
 "h": "3b89a56977ff534c",
 "say": "Bienvenue sur l'ile des Nombres !",
+"per": 0.0,
+"spelling": null
+},
+"bienvenue sur l'île du ciel|.": {
+"h": "d7ede88d48fe5d44",
+"say": "Bienvenue sur l'ile du Ciel !",
 "per": 0.0,
 "spelling": null
 },
@@ -5543,6 +11639,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est le cœur|.": {
+"h": "3e2e9421ca276b90",
+"say": "Ça, c'est le cœur.",
+"per": 0.0,
+"spelling": null
+},
 "ça commence par|,": {
 "h": "8486b684f9546fd9",
 "say": "Ça commence par :",
@@ -5729,6 +11831,54 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est parce que tu connais le ciel du jour et le ciel de la nuit|.": {
+"h": "4ecde3b98c2cb282",
+"say": "Celle-ci, c'est parce que tu connais le ciel du jour et le ciel de la nuit.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu connais le nom des planètes|.": {
+"h": "93b2674d217b1986",
+"say": "Celle-ci, c'est parce que tu connais le nom des planètes.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu connais les grandes parties de ton corps|.": {
+"h": "c319517afb85b211",
+"say": "Celle-ci, c'est parce que tu connais les grandes parties de ton corps.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu connais tes mains et tes pieds jusqu'au bout des doigts|.": {
+"h": "0602ffd49d5ec499",
+"say": "Celle-ci, c'est parce que tu connais tes mains et tes pieds, jusqu'au bout des doigts.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu connais tout le voyage de la pomme|.": {
+"h": "609b5af802b866b9",
+"say": "Celle-ci, c'est parce que tu connais tout le voyage de la pomme.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu connais tout ton visage|.": {
+"h": "1883b054e4a83674",
+"say": "Celle-ci, c'est parce que tu connais tout ton visage.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu reconnais une planète à ses secrets|.": {
+"h": "3bb6c7a6cb426536",
+"say": "Celle-ci, c'est parce que tu reconnais une planète à ses secrets.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu sais ce qu'il y a dans ton corps|.": {
+"h": "e68e6bcac270cdbb",
+"say": "Celle-ci, c'est parce que tu sais ce qu'il y a dans ton corps.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est parce que tu sais ce que deviennent nos déchets|.": {
 "h": "f3a208e6aa7ffafc",
 "say": "Celle-ci, c'est parce que tu sais ce que deviennent nos déchets.",
@@ -5738,6 +11888,12 @@
 "celle-ci c'est parce que tu sais ce qui se passe dans un volcan de la poche de magma jusqu'au cratère|.": {
 "h": "b5d911b56d517cac",
 "say": "Celle-ci, c'est parce que tu sais ce qui se passe dans un volcan, de la poche de magma jusqu'au cratère.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu sais ce qui tourne la terre et la lune autour d'elle|.": {
+"h": "37ee9ae23d2c9f9b",
+"say": "Celle-ci, c'est parce que tu sais ce qui tourne : la Terre, et la Lune autour d'elle.",
 "per": 0.0,
 "spelling": null
 },
@@ -5756,6 +11912,18 @@
 "celle-ci c'est parce que tu sais faire moins de déchets|.": {
 "h": "dd628c221012648e",
 "say": "Celle-ci, c'est parce que tu sais faire moins de déchets !",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est parce que tu sais où ton corps plie|.": {
+"h": "f885bd75a63511e8",
+"say": "Celle-ci, c'est parce que tu sais où ton corps plie.",
+"per": 0.074,
+"spelling": null
+},
+"celle-ci c'est parce que tu sais ranger les planètes en partant du soleil|.": {
+"h": "5b7d4bfbadaf4121",
+"say": "Celle-ci, c'est parce que tu sais ranger les planètes, en partant du Soleil.",
 "per": 0.0,
 "spelling": null
 },
@@ -6173,6 +12341,12 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour tes cinq sens|.": {
+"h": "23710fbcd0a11901",
+"say": "Celle-ci, c'est pour tes cinq sens.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour tes partages bien justes|.": {
 "h": "0c68414280f08b3d",
 "say": "Celle-ci, c'est pour tes partages bien justes.",
@@ -6194,6 +12368,12 @@
 "celle-ci c'est pour ton voyage avec le camion poubelle|.": {
 "h": "161ff8eba6ba91a9",
 "say": "Celle-ci, c'est pour ton voyage avec le camion poubelle.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour ton voyage jusqu'à la lune|.": {
+"h": "a6d8a5b8530f6b45",
+"say": "Celle-ci, c'est pour ton voyage jusqu'à la Lune.",
 "per": 0.0,
 "spelling": null
 },
@@ -6665,6 +12845,12 @@
 "per": 0.0,
 "spelling": null
 },
+"deux|.": {
+"h": "24f4f81d670604a4",
+"say": "Deux !",
+"per": 0.0,
+"spelling": null
+},
 "di|.": {
 "h": "d005069836343c1c",
 "say": "di",
@@ -6785,6 +12971,12 @@
 "per": 0.0,
 "spelling": null
 },
+"écoute encore|.": {
+"h": "feecfa5b8b2a4e63",
+"say": "Écoute encore.",
+"per": 0.0,
+"spelling": null
+},
 "elle a des piles|.": {
 "h": "b7c6cab4808c113b",
 "say": "Elle a des piles.",
@@ -6887,9 +13079,27 @@
 "per": 0.0,
 "spelling": null
 },
+"est-elle toute ronde ou en croissant|?": {
+"h": "460c2297c27dcee8",
+"say": "Est-elle toute ronde, ou en croissant ?",
+"per": 0.0,
+"spelling": null
+},
+"est-elle toute ronde|?": {
+"h": "1b606a0870288c45",
+"say": "Est-elle toute ronde ?",
+"per": 0.0,
+"spelling": null
+},
 "et à une canette|?": {
 "h": "9a1aa27deac079a3",
 "say": "Et à une canette ?",
+"per": 0.0,
+"spelling": null
+},
+"et après|?": {
+"h": "9112a1f0957fa6a3",
+"say": "Et après ?",
 "per": 0.0,
 "spelling": null
 },
@@ -6914,6 +13124,12 @@
 "et des petites phrases|.": {
 "h": "1e71d63dbaf0d34a",
 "say": "et des petites phrases.",
+"per": 0.0,
+"spelling": null
+},
+"et les planètes|.": {
+"h": "0cf79387f7397ca6",
+"say": "et les planètes.",
 "per": 0.0,
 "spelling": null
 },
@@ -7187,6 +13403,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il bat plus vite|?": {
+"h": "515debfe93d11cc5",
+"say": "Il bat plus vite ?",
+"per": 0.0,
+"spelling": null
+},
 "il se réveillera bientôt|.": {
 "h": "390de34936485ec9",
 "say": "Il se réveillera bientôt !",
@@ -7346,6 +13568,18 @@
 "je te propose l'île des nombres|.": {
 "h": "ae437d75492fbc91",
 "say": "je te propose l'ile des Nombres.",
+"per": 0.0,
+"spelling": null
+},
+"je te propose l'île du ciel|": {
+"h": "59ec7e3b4ef79d8c",
+"say": "je te propose l'ile du Ciel",
+"per": 0.0,
+"spelling": null
+},
+"je te propose l'île du ciel|.": {
+"h": "ac967bd246591e16",
+"say": "je te propose l'ile du Ciel.",
 "per": 0.0,
 "spelling": null
 },
@@ -7574,6 +13808,18 @@
 "l'île des nombres|.": {
 "h": "8304c9307bff49dc",
 "say": "L'ile des Nombres !",
+"per": 0.0,
+"spelling": null
+},
+"l'île du ciel dort encore|.": {
+"h": "b5d4a244cd1ad2cd",
+"say": "L'ile du Ciel dort encore.",
+"per": 0.0,
+"spelling": null
+},
+"l'île du ciel|.": {
+"h": "388eca06fc450e66",
+"say": "L'ile du Ciel !",
 "per": 0.0,
 "spelling": null
 },
@@ -7838,6 +14084,12 @@
 "la loutre|.": {
 "h": "c4700b77a7284f4a",
 "say": "la loutre",
+"per": 0.0,
+"spelling": null
+},
+"la lune|": {
+"h": "b8fbcd63d47802bb",
+"say": "la lune",
 "per": 0.0,
 "spelling": null
 },
@@ -8921,6 +15173,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le voyage dans l'espace|,": {
+"h": "3401336554796324",
+"say": "Le voyage dans l'espace,",
+"per": 0.0,
+"spelling": null
+},
+"le voyage dans l'espace|.": {
+"h": "834128a561e42c5b",
+"say": "le voyage dans l'espace.",
+"per": 0.0,
+"spelling": null
+},
 "le voyage de la goutte|,": {
 "h": "bf74374cec61f5c5",
 "say": "Le voyage de la goutte,",
@@ -9401,6 +15665,18 @@
 "per": 0.0,
 "spelling": "mo"
 },
+"mon corps|,": {
+"h": "84e7e86b29d367c5",
+"say": "Mon corps,",
+"per": 0.0,
+"spelling": null
+},
+"mon corps|.": {
+"h": "9c7de395ac3d33b0",
+"say": "mon corps.",
+"per": 0.0,
+"spelling": null
+},
 "mona te fait coucou|.": {
 "h": "8770914fb359ddc5",
 "say": "Mona te fait coucou !",
@@ -9557,6 +15833,12 @@
 "per": 0.1,
 "spelling": null
 },
+"nova te fait coucou|.": {
+"h": "324d3e399b78c1ec",
+"say": "Novah te fait coucou !",
+"per": 0.0,
+"spelling": null
+},
 "nu|.": {
 "h": "f6dd27792b652e3f",
 "say": "nu !",
@@ -9701,6 +15983,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ou l'île du ciel|.": {
+"h": "1e879795d293eff2",
+"say": "ou l'ile du Ciel.",
+"per": 0.0,
+"spelling": null
+},
 "ou l'île du cœur|.": {
 "h": "bc66d695a8a9b025",
 "say": "ou l'ile du Cœur.",
@@ -9716,6 +16004,12 @@
 "ou un vrai informaticien|.": {
 "h": "7daff491d50ede29",
 "say": "ou un vrai informaticien.",
+"per": 0.0,
+"spelling": null
+},
+"où va-t-elle|?": {
+"h": "0bc57825c1f0d9c5",
+"say": "Où va-t-elle ?",
 "per": 0.0,
 "spelling": null
 },
@@ -9866,6 +16160,12 @@
 "piano|.": {
 "h": "8c1c041bc6242708",
 "say": "piano !",
+"per": 0.0,
+"spelling": null
+},
+"pico a dit plie les genoux|.": {
+"h": "56d126083bbe6055",
+"say": "Pico a dit, plie les genoux !",
 "per": 0.0,
 "spelling": null
 },
@@ -10031,6 +16331,12 @@
 "per": 0.0,
 "spelling": null
 },
+"pour apprendre le nom de tout ce qui te fait bouger|.": {
+"h": "205c05207c2708f0",
+"say": "pour apprendre le nom de tout ce qui te fait bouger.",
+"per": 0.0,
+"spelling": null
+},
 "pour apprendre le son des lettres|.": {
 "h": "92f78cba936ebdd5",
 "say": "pour apprendre le son des lettres.",
@@ -10058,6 +16364,12 @@
 "pour compter les pommes|.": {
 "h": "d82d0ec31d9dfe08",
 "say": "pour compter les pommes.",
+"per": 0.0,
+"spelling": null
+},
+"pour découvrir le soleil|,": {
+"h": "d1cb049261bcafc0",
+"say": "pour découvrir le Soleil,",
 "per": 0.0,
 "spelling": null
 },
@@ -10193,6 +16505,12 @@
 "per": 0.0,
 "spelling": "pu"
 },
+"puis cherche la bulle qui dit pareil|.": {
+"h": "808f4739d6e22952",
+"say": "Puis cherche la bulle qui dit pareil.",
+"per": 0.0,
+"spelling": null
+},
 "puis touche la coche|.": {
 "h": "009329e70cd827d3",
 "say": "puis touche la coche.",
@@ -10220,6 +16538,12 @@
 "quelle île veux-tu visiter|?": {
 "h": "e3f2c05a79ca7b5c",
 "say": "Quelle ile veux-tu visiter ?",
+"per": 0.0,
+"spelling": null
+},
+"qui suis-je|?": {
+"h": "3970ec4252bc3ed6",
+"say": "Qui suis-je ?",
 "per": 0.0,
 "spelling": null
 },
@@ -10276,6 +16600,12 @@
 "say": "ré !",
 "per": 0.0,
 "spelling": "ré"
+},
+"regarde bien et écoute encore|.": {
+"h": "bcd7cf4e7a80cda0",
+"say": "Regarde bien, et écoute encore.",
+"per": 0.0,
+"spelling": null
 },
 "regarde les deux qui restent|.": {
 "h": "2a94bba265f44bd6",
@@ -10751,6 +17081,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison avec une lampe et un ballon fais le jour et la nuit la lampe c'est le soleil et le ballon tourne|.": {
+"h": "c370b8d4e3ef1758",
+"say": "Ton défi pour la maison : Avec une lampe et un ballon, fais le jour et la nuit, la lampe, c'est le Soleil, et le ballon tourne.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison cache un jouet et guide un adulte jusqu'à lui avec des flèches|.": {
 "h": "c648a695b0f299c9",
 "say": "Ton défi pour la maison : Cache un jouet, et guide un adulte jusqu'à lui avec des flèches.",
@@ -10766,6 +17102,12 @@
 "ton défi pour la maison ce soir aide à trier les déchets du dîner les emballages au bac jaune le verre à part|.": {
 "h": "3d0c9ad08b94879e",
 "say": "Ton défi pour la maison : Ce soir, aide à trier les déchets du dîner, les emballages au bac jaune, le verre à part !",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison ce soir avec un adulte cherche la lune dans le ciel|.": {
+"h": "42e7362154d34dd5",
+"say": "Ton défi pour la maison : Ce soir, avec un adulte, cherche la Lune dans le ciel.",
 "per": 0.0,
 "spelling": null
 },
@@ -10853,6 +17195,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison dans le bain montre et nomme ton ventre tes bras tes pieds|.": {
+"h": "3e26f0139480c459",
+"say": "Ton défi pour la maison : Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison dessine le drapeau de ta famille sur une grande feuille|.": {
 "h": "911ee5a512464703",
 "say": "Ton défi pour la maison : Dessine le drapeau de ta famille sur une grande feuille.",
@@ -10913,6 +17261,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison devant le miroir touche ton nez ta bouche tes oreilles et dis leur nom|.": {
+"h": "079d332b871e0a39",
+"say": "Ton défi pour la maison : Devant le miroir, touche ton né, ta bouche, tes oreilles, et dis leur nom.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison dicte une phrase sur ton animal préféré puis relis-la avec un adulte|.": {
 "h": "2637da1aba2ac6e2",
 "say": "Ton défi pour la maison : Dicte une phrase sur ton animal préféré, puis relis-la avec un adulte.",
@@ -10947,6 +17301,18 @@
 "h": "dc2e8f03a3cc26c0",
 "say": "Ton défi pour la maison : Fais le compte à rebours de disse à zéro avant de partir : décollage !",
 "per": 0.071,
+"spelling": null
+},
+"ton défi pour la maison fais le tour de ta main sur une feuille et nomme tes cinq doigts avec un adulte|.": {
+"h": "ecd57e934cb787d6",
+"say": "Ton défi pour la maison : Fais le tour de ta main sur une feuille, et nomme tes cinq doigts avec un adulte.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison fais les huit planètes en pâte à modeler et range-les en partant du soleil|.": {
+"h": "3733b893ce40a0e5",
+"say": "Ton défi pour la maison : Fais les huit planètes en pâte à modeler, et range-les, en partant du Soleil.",
+"per": 0.052,
 "spelling": null
 },
 "ton défi pour la maison fais un collier de perles qui se répète rouge bleu rouge bleu|.": {
@@ -10988,6 +17354,12 @@
 "ton défi pour la maison joue à la devinette dis le premier son d'un objet un adulte doit le trouver|.": {
 "h": "529db59743ae8819",
 "say": "Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison joue à pico a dit pico a dit touche ton coude|.": {
+"h": "f92592be4cb3e77d",
+"say": "Ton défi pour la maison : Joue à Pico a dit, Pico a dit, touche ton coude !",
 "per": 0.0,
 "spelling": null
 },
@@ -11036,6 +17408,12 @@
 "ton défi pour la maison plie une feuille en trois et colorie un drapeau à trois bandes|.": {
 "h": "045def6bb5477aa7",
 "say": "Ton défi pour la maison : Plie une feuille en trois et colorie un drapeau à trois bandes.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison pose ta main sur ton cœur cours un peu puis recommence|.": {
+"h": "f5f750ad096da322",
+"say": "Ton défi pour la maison : Pose ta main sur ton cœur, cours un peu, puis recommence.",
 "per": 0.0,
 "spelling": null
 },
@@ -11135,6 +17513,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison un jour de beau temps cherche ton ombre par terre et fais-la bouger|.": {
+"h": "8050feb056eb00b4",
+"say": "Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+"per": 0.0,
+"spelling": null
+},
 "ton passeport attend ses drapeaux|.": {
 "h": "65ef685316632d64",
 "say": "Ton passeport attend ses drapeaux.",
@@ -11213,6 +17597,12 @@
 "per": 0.0,
 "spelling": null
 },
+"touche-moi|.": {
+"h": "ad7ce5566facdf25",
+"say": "Touche-moi.",
+"per": 0.0,
+"spelling": null
+},
 "tour|.": {
 "h": "3a7cd1aec6e7a84d",
 "say": "tour !",
@@ -11252,6 +17642,12 @@
 "très vite comme une fusée|.": {
 "h": "6d62e23e9b050a5e",
 "say": "Très vite, comme une fusée.",
+"per": 0.0,
+"spelling": null
+},
+"trois|.": {
+"h": "cef39f5f1e87e00a",
+"say": "Trois !",
 "per": 0.0,
 "spelling": null
 },
@@ -11411,15 +17807,15 @@
 "per": 0.0,
 "spelling": null
 },
-"une nouvelle terre|.": {
-"h": "89a365a1dc5fff4c",
-"say": "Une nouvelle terre.",
+"une étoile|.": {
+"h": "b3873e162e453c3e",
+"say": "une étoile",
 "per": 0.0,
 "spelling": null
 },
-"une plume|.": {
-"h": "2d269a9582cfcccc",
-"say": "Une plume.",
+"une nouvelle terre|.": {
+"h": "89a365a1dc5fff4c",
+"say": "Une nouvelle terre.",
 "per": 0.0,
 "spelling": null
 },
@@ -19265,12 +25661,6 @@
 "per": 0.0,
 "spelling": null
 },
-"où va-t-elle|?": {
-"h": "0bc57825c1f0d9c5",
-"say": "Où va-t-elle ?",
-"per": 0.0,
-"spelling": null
-},
 "où va-t-il|?": {
 "h": "1624c5b0c11811a1",
 "say": "Où va-t-il ?",
@@ -20006,12 +26396,6 @@
 "regarde bien dans le ciel dans le nuage de cendres|.": {
 "h": "2827565fd62987aa",
 "say": "Regarde bien dans le ciel, dans le nuage de cendres.",
-"per": 0.0,
-"spelling": null
-},
-"regarde bien et écoute encore|.": {
-"h": "bcd7cf4e7a80cda0",
-"say": "Regarde bien, et écoute encore.",
 "per": 0.0,
 "spelling": null
 },
@@ -21188,12 +27572,6 @@
 "ça c'est le cercle|.": {
 "h": "3e47ee067d2a0ec5",
 "say": "Ça, c'est le cercle.",
-"per": 0.0,
-"spelling": null
-},
-"ça c'est le cœur|.": {
-"h": "3e2e9421ca276b90",
-"say": "Ça, c'est le cœur.",
 "per": 0.0,
 "spelling": null
 },
@@ -23345,12 +29723,6 @@
 "per": 0.0,
 "spelling": null
 },
-"c'est l'image qui brille|.": {
-"h": "8d8dc30a046bcfb4",
-"say": "C'est l'image qui brille.",
-"per": 0.0,
-"spelling": null
-},
 "c'est le coquillage qui brille|.": {
 "h": "baa05dc6678537b4",
 "say": "C'est le coquillage qui brille.",
@@ -24986,12 +31358,6 @@
 "deux volcans|.": {
 "h": "891cc9a6a03e5f90",
 "say": "deux volcans.",
-"per": 0.0,
-"spelling": null
-},
-"deux|.": {
-"h": "47d5acd59505cbc6",
-"say": "deux.",
 "per": 0.0,
 "spelling": null
 },
@@ -28400,12 +34766,6 @@
 "la loutre|": {
 "h": "c4700b77a7284f4a",
 "say": "la loutre",
-"per": 0.0,
-"spelling": null
-},
-"la lune|": {
-"h": "b8fbcd63d47802bb",
-"say": "la lune",
 "per": 0.0,
 "spelling": null
 },
@@ -32636,12 +38996,6 @@
 "trois volcans|.": {
 "h": "79229906fdbeedd6",
 "say": "trois volcans.",
-"per": 0.0,
-"spelling": null
-},
-"trois|.": {
-"h": "4581392238f24764",
-"say": "trois.",
 "per": 0.0,
 "spelling": null
 },
@@ -46220,12 +52574,6 @@
 "une étoile verte dessinée sur un fond rouge|.": {
 "h": "9674640bd7d5a2e9",
 "say": "Une étoile verte dessinée sur un fond rouge.",
-"per": 0.0,
-"spelling": null
-},
-"une étoile|.": {
-"h": "b3873e162e453c3e",
-"say": "une étoile",
 "per": 0.0,
 "spelling": null
 },

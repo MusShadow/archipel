@@ -1,7 +1,8 @@
 // Écrans de l'enfant : accueil, carte de l'archipel, gommettes, coin calme, carnet, coucher du soleil.
 import { ACTIVITIES, ISLAND_SPOKEN, META_BY_ID, dortEncore, stickerArt } from "../activities";
 import { app } from "../app";
-import { FACES, ISLANDS } from "../art_static";
+import { FACES } from "../art_static";
+import { ISLANDS, colonneGauche, perchoir, type IleCarte } from "../carte";
 import { DEFIS, DEFIS_PREMIERS_PAS, knownSet } from "../content";
 import { makeRng, suggestMissions, type ActivityId, type DomainId } from "../core";
 import { DRAWING_BY_ID, drawingSVG } from "../drawings";
@@ -97,8 +98,7 @@ export function startScreen() {
 }
 
 // ---------- Carte de l'archipel ----------
-// En portrait, les îles sont redistribuées sur deux colonnes (même dessin, autre position).
-const PORTRAIT: Record<string, [number, number]> = { mots: [410, 285], nombres: [215, 510], enigmes: [612, 500], coeur: [228, 740], atelier: [602, 750], port: [200, 975], decouvertes: [608, 965] };
+// En portrait, les îles sont redistribuées sur deux colonnes (même dessin, autre position : src/carte.ts).
 const isPortrait = () => window.innerHeight > window.innerWidth * 1.1;
 // Le soleil de la séance glisse sur son arc ; la lune attend au bout (livraison 2 : soleil et lune de l'atelier).
 function sunSVG(f: number, portrait = false) {
@@ -124,7 +124,7 @@ const CHECK = '<svg viewBox="0 0 34 34" aria-hidden="true" style="display:block;
 const icone = (nom: string) => `<svg viewBox="0 0 24 24" aria-hidden="true" class="a-ico">${ICON_PATHS[nom] ?? ""}</svg>`;
 
 // Une île de la carte : son dessin (atelier), son nom, l'anneau de la mission, la coche d'une île visitée.
-function ileCarte(isl: (typeof ISLANDS)[number], [cx, cy]: [number, number], o: { mission: boolean; sleeping: boolean; done: boolean }): HTMLElement {
+function ileCarte(isl: IleCarte, [cx, cy]: [number, number], o: { mission: boolean; sleeping: boolean; done: boolean }): HTMLElement {
   const im = ELEMENTS[`carte/ile-${isl.id}`];
   const [bx, by, bw, bh] = im.boite;
   const [fx, fy] = im.points!.centre;
@@ -204,7 +204,7 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
   const missionActs = missionsFor(p);
   const missions = missionActs.map(islandOf);
   const visited = s.activities.map(islandOf);
-  // La carte (livraison 2) : la mer, les sept îles dessinées à leur place, Plume qui vole vers la mission proposée.
+  // La carte (livraison 2) : la mer, les îles dessinées à leur place (huit), Plume qui vole vers la mission proposée.
   const wrap = h("div", { class: "mapwrap carte" });
   const mer = imgEl("carte/mer", "carte-mer");
   const cadre = h("div", { class: "carte-cadre" });
@@ -216,19 +216,16 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
   const draw = () => {
     const [L, H] = portrait ? [820, 1180] : [1180, 820];
     cadre.style.width = `${L}px`; cadre.style.height = `${H}px`;
-    const pos = (isl: (typeof ISLANDS)[number]): [number, number] => (portrait ? PORTRAIT[isl.id] : [isl.cx, isl.cy]);
+    const pos = (isl: IleCarte): [number, number] => (portrait ? isl.portrait : [isl.cx, isl.cy]);
     const iles = ISLANDS.map((isl) => ileCarte(isl, pos(isl), { mission: missions.includes(isl.id), sleeping: !active.has(isl.id), done: visited.includes(isl.id) }));
     const ciel = h("div", { class: "carte-ciel", "aria-hidden": "true",
       html: `<svg viewBox="0 0 ${L} ${H}" width="${L}" height="${H}"><g id="sun">${sunSVG(app.sessionFraction(), portrait)}</g></svg>` });
-    // Plume part de son perchoir (en haut à gauche) et vole vers la première mission ; sa bulle la suit.
-    // Elle se pose au-dessus de l'île (en haut à droite, sous le soleil pour l'île des Mots) : le nom reste lisible.
+    // Plume part de son perchoir (en haut à gauche) et vole vers la première mission ; sa bulle la suit. En portrait, posée
+    // entre les deux colonnes, elle se tourne vers l'île.
     const cible = ISLANDS.find((i) => i.id === missions[0]);
     const depart: [number, number] = portrait ? [150, 170] : [330, 150];
-    const perche = (i: (typeof ISLANDS)[number]): [number, number] => {
-      const [x, y] = pos(i);
-      return i.id === "mots" && !portrait ? [x - i.rx * 0.9, y - i.ry] : [x + i.rx * 0.35, y - i.ry - 20];
-    };
-    const arrivee: [number, number] = cible ? perche(cible) : depart;
+    const versGauche = !!cible && portrait && colonneGauche(cible);
+    const arrivee: [number, number] = cible ? perchoir(cible, portrait) : depart;
     const e = 0.42, f = e / (PERSONNAGES["plume-piece-corps"].echelle ?? 0.9);
     const vol = plumeAnime(e);
     vol.style.cssText = `position:absolute;left:${-PLUME_CADRE.ax * f}px;top:${-PLUME_CADRE.ay * f}px;width:${PLUME_CADRE.l * f}px;height:${PLUME_CADRE.h * f}px`;
@@ -238,7 +235,7 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
     const coins = [{ x: 0, y: 0, w: 130, h: 120 }, { x: L - 250, y: 0, w: 250, h: 120 }];
     // de préférence, elle ne couvre aucune île, pas même celle de la mission (on la toucherait en voulant toucher l'île) ;
     // sinon, au moins aucune autre île
-    const corps = (i: (typeof ISLANDS)[number]) => { const [x, y] = pos(i); return { x: x - i.rx, y: y - i.ry - 30, w: 2 * i.rx, h: 2 * i.ry + 30 }; };
+    const corps = (i: IleCarte) => { const [x, y] = pos(i); return { x: x - i.rx, y: y - i.ry - 30, w: 2 * i.rx, h: 2 * i.ry + 30 }; };
     const toutes = ISLANDS.map(corps);
     const autres = ISLANDS.filter((i) => i !== cible).map(corps);
     type Rect = { x: number; y: number; w: number; h: number };
@@ -262,17 +259,17 @@ export function mapScreen(after?: { sticker?: StickerSpec }) {
       ici = [x, y];
       plumeVole!.style.transform = `translate(${x}px,${y}px)`;
     };
-    plumeVole.addEventListener("transitionend", (ev) => { if (ev.propertyName === "transform") plumeVole?.classList.remove("vers-gauche"); });
+    plumeVole.addEventListener("transitionend", (ev) => { if (ev.propertyName === "transform") plumeVole?.classList.toggle("vers-gauche", versGauche); });
     plumeVole.style.transform = `translate(${depart[0]}px,${depart[1]}px)`;
     cadre.replaceChildren(...iles, ciel, plumeVole);
     const reduit = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduit) { ici = arrivee; plumeVole.style.transform = `translate(${arrivee[0]}px,${arrivee[1]}px)`; }
+    if (reduit) { ici = arrivee; plumeVole.classList.toggle("vers-gauche", versGauche); plumeVole.style.transform = `translate(${arrivee[0]}px,${arrivee[1]}px)`; }
     else requestAnimationFrame(() => requestAnimationFrame(() => { plumeVole?.classList.add("en-vol"); placer(...arrivee); }));
     volerVers = (id) => new Promise<void>((fini) => {
       const isl = ISLANDS.find((i) => i.id === id);
       const pv = plumeVole;
       if (!isl || !pv || !pv.isConnected || (typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches)) { fini(); return; }
-      const [tx, ty] = perche(isl);
+      const [tx, ty] = perchoir(isl, portrait);
       // d'où elle part vraiment (elle peut être encore en vol vers la mission)
       const m = typeof DOMMatrixReadOnly === "function" ? new DOMMatrixReadOnly(getComputedStyle(pv).transform) : null;
       const [x0, y0] = m && !m.isIdentity ? [m.e, m.f] : ici;

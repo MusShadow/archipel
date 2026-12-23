@@ -1,6 +1,6 @@
 """Test de bout en bout (livraison 5, validation finale) : l'accessibilité, écran par écran.
 - Audit axe-core (outil de test seulement, jamais dans l'appli) sur chaque écran : premier lancement, accueil, carte,
-  les sept îles, les 17 activités, les écrans à part (dessin pas à pas et son coloriage, miroir, mon drapeau, une
+  les huit îles, toutes les activités, les écrans à part (dessin pas à pas et son coloriage, miroir, mon drapeau, une
   histoire), carnet, coin calme, fin de séance, code parent et les six onglets de l'espace parent ; règles WCAG 2.1 A
   et AA. Aucun défaut grave ou critique.
   Une exception, voulue : le zoom à deux doigts reste bloqué (meta viewport « user-scalable=no ») ; un enfant de
@@ -33,9 +33,9 @@ now = int(time.time() * 1000)
 ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"),
              ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
-             ("coeur", "theatre"), ("mots", "ecrire"), ("mots", "sons")]
+             ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace")]
 A_PART = [("atelier", "dessin"), ("atelier", "miroir"), ("port", "monDrapeau"), ("mots", "histoires")]
-ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes"]
+ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes", "ciel"]
 
 def donnees(profils=True):
     # des compétences à chaque état (découverte, en cours, acquise, consolidée) : le Suivi montre toutes ses pastilles
@@ -185,7 +185,7 @@ with sync_playwright() as pw:
         for i, a in ACTIVITES + A_PART:
             ile(page, i)
             page.click(f'[data-act="{a}"]')
-            try: page.wait_for_selector(".stage [data-t], .stage button, canvas, [data-story], .miroir, .drapeau-atelier, .drawpick", timeout=8000)
+            try: page.wait_for_selector(".stage [data-t], .stage button, .stage [role=button], canvas, [data-story], .miroir, .drapeau-atelier, .drawpick", timeout=8000)
             except Exception: check(False, f"{vue} {a} : l'activité ne s'ouvre pas (l'écran audité serait celui de l'île)")
             page.wait_for_timeout(900)
             auditer(page, f"{vue} {a}", reduit=reduit)

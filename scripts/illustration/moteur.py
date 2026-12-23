@@ -401,6 +401,8 @@ class Art:
                 alb = mix(alb, L(dc) if isinstance(dc, str) else np.asarray(dc, np.float32), da[..., None])
         if mat["sat"] != 1.0:
             alb = tweak(alb, sat=mat["sat"])
+        if getattr(self, "teinte", None):  # la nuit tombe sur tout un dessin : ses couleurs changent ensemble (espace.py)
+            alb = self.teinte(alb)
         # ---- distance intérieure et normales
         inside = (A > 0.5).astype(np.uint8)
         D = cv2.distanceTransform(inside, cv2.DIST_L2, 5).astype(np.float32) + (A - 0.5)

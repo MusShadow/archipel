@@ -16,6 +16,9 @@ import { TRACE_CSS } from "./activities/trace_commun";
 import { CHIFFRES_CSS } from "./activities/chiffres";
 import { ECRIRE_CSS } from "./activities/ecrire";
 import { SONS_CSS } from "./activities/sons";
+import { VOIX_HAUTE_CSS } from "./activities/voix_haute";
+import { CORPS_CSS } from "./activities/corps";
+import { ESPACE_CSS } from "./activities/espace";
 import { ILE_CSS } from "./screens/ile";
 import { VIVANT_CSS } from "./screens/vivant";
 import { CADRE_CSS, PEAU_ACTIVITE_CSS } from "./host";
@@ -32,7 +35,7 @@ import { STYLES_L4 } from "./screens/styles4";
 
 const style = document.createElement("style");
 // Système de design d'Archipel 2 (variables et composants album), puis les styles des écrans.
-style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS + THEATRE_SCENE_CSS + PLANCHE_CSS + ESSAI_TRACE_CSS + TRACE_CSS + CHIFFRES_CSS + ECRIRE_CSS + SONS_CSS;
+style.textContent = cssVariables() + CSS_COMPOSANTS + CSS + PEAU_ACTIVITE_CSS + SCREENS_CSS + FETE_CSS + ILE_CSS + VIVANT_CSS + CADRE_CSS + STYLES_L2 + DESSINS_CSS + STYLES_L3 + STYLES_L4 + MARIONNETTE_CSS + VOLCAN_VIVANT_CSS + SCENES_CSS + GOUTTE_SCENE_CSS + DECHETS_SCENE_CSS + THEATRE_SCENE_CSS + PLANCHE_CSS + ESSAI_TRACE_CSS + TRACE_CSS + CHIFFRES_CSS + ECRIRE_CSS + VOIX_HAUTE_CSS + SONS_CSS + CORPS_CSS + ESPACE_CSS;
 document.head.appendChild(style);
 
 app.root = document.getElementById("app")!;

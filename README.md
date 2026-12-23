@@ -40,7 +40,7 @@ La **livraison 6** (nouveaux contenus) est en cours : voir sa section, après ce
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
-Un archipel de sept îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin et émotions.
+Un archipel de huit îles à explorer avec Plume, un colibri voyageur : nombres, lecture, drapeaux du monde, énigmes et formes, découvertes, dessin, émotions et corps, ciel et planètes.
 
 Principes : pas de publicité, pas d'achat, pas de compte, pas d'inconnus, pas d'accès libre à Internet.
 Les progrès restent sur l'appareil. Les séances sont courtes (12 minutes par défaut) et se terminent par un défi à faire hors écran.
@@ -296,7 +296,7 @@ Deux retours de l'essai sur l'iPad, dans le volcan d'Octave.
 ## Livraison 6 : nouveaux contenus (en cours)
 
 Le plan est le document « Archipel 2 — plan de la livraison 6 », dans le compte claude.ai du propriétaire ; ses
-décisions sont les D22 à D35 de `PROJECT_CONTEXT.md`. Sept lots : le tracé (capitales, chiffres et cursive), les sons
+décisions sont les D22 et suivantes de `PROJECT_CONTEXT.md`. Sept lots : le tracé (capitales, chiffres et cursive), les sons
 des lettres en vraie voix, le corps humain et l'île du Ciel avec l'espace, le temps, l'orchestre, raisonner, les
 métiers.
 
@@ -505,6 +505,151 @@ sur les tracés de l'essai (page `#essai-trace`).
   sur iPad Pro 11 et iPad mini, dans les deux sens, deux jours de suite et la réponse du parent, la création d'un profil,
   le petit départ, la carte, le studio, axe-core).
 
+### Lot 3, 1re partie : Mon corps
+
+- **Mon corps** (`src/corps.ts`, `src/activities/corps.ts`, `src/activities/corps_scene.ts` ; île du Cœur, emplacement
+  C : une grande feuille où un enfant est dessiné, une toise jaune et un pantin de bois ; le banc a laissé la place).
+  L'enfant nomme son corps avec Pico, dehors, puis dedans. Six niveaux : 1, les grandes parties, sur un enfant debout,
+  de face ou de dos ; 2, le visage, puis la bouche et l'œil vus de près ; 3, la main (la paume, puis le dos de la main)
+  et le pied ; 4, là où ça plie, sur un pantin de bois qui bouge ; 5, les cinq sens ; 6, dedans (D30) : neuf organes,
+  trois morceaux du squelette, et le voyage d'une pomme, de la bouche aux toilettes. Une question sur six vient d'un
+  niveau d'avant.
+- **Six sortes d'exercices.** « Touche le ventre. » ; une devinette (« Je suis le plus long des doigts. Qui suis-je ? »),
+  pour les doigts et l'intérieur du corps ; « Comment ça s'appelle, ici ? » : une partie est entourée, l'enfant dit son
+  nom tout haut, un silence de 2,6 s, puis des bulles parlent et il touche celle qui dit pareil (comme les coquillages de
+  Mona : le code est commun, `src/activities/voix_haute.ts`, avec l'appui long « Dit tout seul » de l'adulte) ; « Avec
+  quoi sens-tu l'odeur de la rose ? », sur le visage et la main ; la question à l'envers (« Qu'est-ce qu'on peut
+  entendre ? », trois images, des leurres faux sans discussion) ; le chemin de la pomme, organe par organe, où le foie,
+  le cœur et les poumons sont des pièges : l'enfant touche l'organe, ou y fait glisser la pomme. Elle attend ensuite au
+  milieu de l'organe : la toucher redit la question, sans donner la réponse.
+- **La partie que l'enfant touche est nommée**, juste ou pas : « Ça, c'est le cou. Cherche le ventre. », même quand
+  l'aide de l'hôte suit. Ce qu'on ne demande pas (le bassin, les os des membres, le bois du pantin…) est nommé aussi, et ne
+  compte jamais pour la partie d'à côté ; un doigt posé loin de tout ne compte pas. Chaque partie a son nom, un fait court
+  et un endroit où la chercher ; quand on ne dit pas son nom, l'aide a son sujet à elle (« La partie que tu cherches est au
+  milieu des doigts. ») : avec « il », on croirait qu'elle parle de ce que l'enfant vient de toucher.
+- **Une question en plusieurs étapes** (`View.etape`, `src/host.ts`) : à chaque organe trouvé, l'oreille redit la question
+  de cette étape (« La pomme est dans l'estomac. Où va-t-elle après ? »), et les aides et les erreurs repartent de zéro.
+  L'exercice entier ne compte qu'une fois.
+- **Le doigt.** Le contour de chaque partie est relevé sur le dessin au moment où l'atelier le peint, et les parties ne
+  se recouvrent pas. Un doigt posé sur la partie demandée, ou à moins de 24 points de son bord, compte pour elle ; en
+  plein milieu d'une autre partie, non (`zoneTouchee`, `src/zones.ts`). Chaque morceau est aussi un bouton d'au moins
+  80 points, pour le clavier ; son centre tombe sur la partie, là où appuie un lecteur d'écran (VoiceOver : jamais essayé
+  sur un iPad).
+- **La gym du pantin**, à la fin d'une partie : trois mouvements que le pantin montre et que l'enfant fait pour de vrai
+  (lever les bras, plier les genoux, faire l'oiseau, tenir sur une jambe…). Rien n'est noté ; le gros bouton, ou onze
+  secondes, passe au suivant.
+- « Premiers pas » : les niveaux 1 à 3, sans les mots les plus rares (les doigts, sauf le pouce ; paume, poignet, sourcil…).
+  Au troisième, il ne reste que quatre mots : une question sur deux vient alors des niveaux d'avant.
+- Compétences (domaine « Cœur », qui s'appelle maintenant « Cœur et corps » dans l'espace parent) : CORPS.PARTIES,
+  CORPS.VISAGE, CORPS.MAIN, CORPS.ARTICULATIONS, CORPS.SENS, CORPS.DEDANS, CORPS.DIGESTION.
+- **Ce que l'appli apprend du corps**, vérifié en décembre 2026. Rien sur les maladies, aucun organe intime, aucun
+  nombre d'os (D30). Le programme de maternelle demande les parties du corps, les cinq sens et leurs organes, et les
+  articulations ; l'intérieur du corps le dépasse ([programme
+  consolidé](https://eduscol.education.gouv.fr/sites/default/files/document/programme-cycle-1-consolide-127565.pdf)).
+
+  | Ce que dit Pico | Source |
+  | --- | --- |
+  | Le nom des cinq doigts | [Larousse](https://www.larousse.fr/encyclopedie/divers/doigt/44297) |
+  | Les cils protègent l'œil, comme une petite barrière | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/troubles-oculaires/biologie-de-l-%C5%93il/structures-de-protection) |
+  | Le coude, le genou plient ; l'épaule et la hanche bougent dans tous les sens ; la cheville relie la jambe et le pied | Vikidia : [articulation](https://fr.vikidia.org/wiki/Articulation), [cheville](https://fr.vikidia.org/wiki/Cheville) |
+  | Le cerveau pense et se souvient | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/troubles-du-cerveau-de-la-moelle-%C3%A9pini%C3%A8re-et-des-nerfs/biologie-du-syst%C3%A8me-nerveux/cerveau) |
+  | Le cœur envoie le sang partout, plus vite quand on court | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/troubles-cardiaques-et-vasculaires/biologie-du-c%C5%93ur-et-des-vaisseaux-sanguins/biologie-du-c%C5%93ur) |
+  | Le crâne protège le cerveau ; les côtes, le cœur et les poumons | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-osseux-articulaires-et-musculaires/biologie-des-muscles-et-des-os/os) |
+  | L'œsophage pousse ce qu'on mange jusqu'à l'estomac | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-digestifs/biologie-de-l-appareil-digestif/%C5%93sophage) |
+  | L'estomac, une poche, transforme ce qu'on mange en bouillie | [Vidal](https://www.vidal.fr/sante/nutrition/corps-aliments/digestion-aliments/estomac.html), [Manuel MSD](https://www.msdmanuals.com/fr/accueil/troubles-digestifs/biologie-de-l-appareil-digestif/estomac) |
+  | Le foie fabrique la bile, qui aide à digérer | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/troubles-du-foie-et-de-la-v%C3%A9sicule-biliaire/biologie-du-foie-et-de-la-v%C3%A9sicule-biliaire/foie) |
+  | Dans l'intestin grêle, ce qui nourrit passe dans le sang | [Inserm, sur sante.fr](https://www.sante.fr/node/1108672) |
+  | Le gros intestin reprend l'eau de ce qui reste | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-digestifs/biologie-de-l-appareil-digestif/gros-intestin) |
+  | Quand le rectum se remplit, on a envie d'aller aux toilettes | [Manuel MSD](https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-digestifs/biologie-de-l-appareil-digestif/rectum-et-anus) |
+
+- Images : l'enfant de face et de dos, le visage, la bouche, l'œil, la main, le pied, le pantin en quatorze pièces,
+  l'intérieur du corps et ses neuf organes, le squelette, trois bulles (`scripts/illustration/corps.py`) ; le lieu de l'île
+  (`ile_coeur.py`).
+- Voix : 674 clips nouveaux, contrôlés par la reconnaissance vocale et les consonnes finales. « les cils » finissait par un
+  souffle : il s'écrit « cil » pour la voix. « un œil », dit seul, était mal prononcé : Pico demande « les yeux ».
+- Tests : `tests/corps.test.ts` (les contenus, les zones relevées sur les dessins, les six niveaux, les aides, la voix) ;
+  parcours `tests/e2e/corps.py` (chaque partie de chaque dessin au doigt dans les deux sens, chaque exercice et ses quatre
+  aides, la pomme, la gym, « Premiers pas », animations réduites, axe-core).
+
+### Lot 3, 2e partie : L'île du Ciel
+
+- **Une huitième île**, l'île du Ciel, chez Nova la chouette (plumage bleu nuit semé d'étoiles, lunettes d'aviateur sur
+  le front). La nuit y tombe : un ciel étoilé, un croissant de lune, des lampions, des lucioles à la place des
+  papillons, et parfois une étoile filante. Le lieu ouvert est la fusée sur son pas de tir ; l'observatoire et la
+  lunette attendent les lots suivants. Domaine « Ciel et temps » dans l'espace parent.
+- **La carte à huit îles** (`src/carte.ts`, qui porte maintenant les positions en paysage et en portrait) : les îles sont
+  redistribuées. En portrait, elles se suivent de plus près ; Plume se pose donc entre les deux colonnes, tournée vers
+  l'île, et tous les noms se lisent.
+- **Le voyage dans l'espace** (`src/espace.ts`, `src/activities/espace.ts`, `src/activities/espace_scene.ts`). Six niveaux :
+  1, le ciel du jour et le ciel de la nuit ; 2, la Terre qui tourne et la Lune ; 3, le nom des huit planètes ; 4, leur
+  ordre, en partant du Soleil ; 5, les indices, avec Pluton, planète naine (D29) ; 6, la fusée, l'astronaute et le voyage
+  vers la Lune. Une question sur six vient d'un niveau d'avant.
+- **Treize sortes d'exercices.** Trois se font en bougeant le ciel : l'enfant fait descendre le Soleil avec son doigt,
+  et la nuit tombe ; il fait tourner la Terre jusqu'à ce qu'il fasse nuit sur la maison ; il fait faire à la Lune le
+  tour de la Terre. Chacune se fait aussi avec de grosses flèches. Un doigt levé en route, ou un simple appui, n'est
+  jamais une erreur : Nova montre le geste ; une fois réussi, plus rien ne bouge. Les autres : toucher ce qu'on demande
+  dans le ciel, dire si c'est le jour ou la nuit, nommer une planète tout haut puis reconnaître la bulle qui dit pareil
+  (comme chez Mona et Pico), ranger les planètes, trouver celle qui manque, deviner (« Je tourne couchée, comme une
+  balle qui roule. Qui suis-je ? »), comparer les tailles, choisir une image, remettre le voyage dans l'ordre. L'astre
+  que l'enfant touche est toujours nommé ; dans les scènes des planètes, le nom de chacune s'écrit aussi sous elle.
+- **Une réponse qui se défend n'est jamais comptée fausse.** « Touche une étoile. » : les petits points du ciel en sont ; un
+  doigt posé sur le ciel étoilé en allume une. L'étoile filante, touchée pour une étoile, et Saturne, la plus large du
+  dessin avec ses anneaux, touchée pour la plus grosse, sont expliquées sans compter d'erreur.
+- **La visite des planètes** passe juste avant la première question sur elles, même en pleine partie (c'est souvent là
+  que l'escalier y arrive) : l'enfant les touche dans l'ordre qu'il veut ; chacune dit son nom et un fait. Elle revient
+  à la partie d'après, tant qu'il a répondu à moins de quatre questions sur elles. **À la fin, le compte à rebours** :
+  cinq, quatre, trois, deux, un, et la fusée de Nova décolle dans le soir. Rien n'y est noté.
+- **La phrase pour retenir l'ordre**, dite par Nova quand l'enfant demande de l'aide : « Me voici tout mouillé, j'ai
+  suivi un nuage. » (Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.)
+- **Ce qui est vrai dans les images, et ce qui ne l'est pas.** Sont vrais : l'ordre des planètes, les continents de la
+  Terre, le côté éclairé de la Terre et de la Lune, le sens de leurs tours, et les tailles quand Nova demande la plus
+  grosse ou la plus petite. Les couleurs sont proches des photos : Uranus est d'un bleu-vert pâle, et Neptune un peu
+  plus bleue, comme sur les images corrigées en 2024 ; l'écart est un peu grossi, pour qu'on les distingue. Ne sont pas
+  à l'échelle, parce que l'écran est trop petit : les distances ; les tailles dans la scène où l'on touche les planètes
+  (leur classement reste juste) ; et les images à ranger, toutes de la même taille, où Mercure est aussi grande que
+  Jupiter. Les records (« la plus chaude ») sont ceux « des huit planètes » : d'autres étoiles ont les leurs.
+- « Premiers pas » : le niveau 1 seulement (le ciel, le Soleil qui descend, le jour ou la nuit), et un compte à rebours
+  de trois.
+- Compétences : CIEL.JOUR, CIEL.LUNE, CIEL.PLANETES, CIEL.ORDRE, CIEL.INDICES, CIEL.FUSEE.
+- **Ce que l'appli apprend du ciel**, vérifié en décembre 2026. Les planètes dépassent le programme de maternelle : une
+  phrase simple chacune, aucun nombre (ni distance, ni compte des lunes des autres planètes, qui change souvent). Nova
+  ne dit jamais que Pluton est la plus lointaine : elle passe parfois plus près du Soleil que Neptune. L'appli rappelle
+  de ne jamais regarder le Soleil en face, et l'astuce parent aussi.
+
+  | Ce que dit Nova | Source |
+  | --- | --- |
+  | L'ordre des planètes ; Mercure, la plus petite ; Jupiter, la plus grosse ; Neptune, la plus lointaine ; Pluton, planète naine | [NASA, les planètes](https://science.nasa.gov/solar-system/planets/) |
+  | Les tailles côte à côte | [NASA, tailles et distances](https://science.nasa.gov/solar-system/planet-sizes-and-locations-in-our-solar-system/) |
+  | Vénus, la plus chaude : son air très épais garde la chaleur | [NASA, Vénus](https://science.nasa.gov/venus/facts) |
+  | La Terre : des êtres vivants, un jour et une nuit parce qu'elle tourne, un an pour faire le tour du Soleil | [NASA, la Terre](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-k-4) |
+  | Mars, couverte de poussière rouillée ; seuls des robots y ont roulé | [NASA, Mars](https://science.nasa.gov/mars/facts/) |
+  | La grande tache rouge de Jupiter est une tempête géante | [NASA, Jupiter](https://science.nasa.gov/jupiter/jupiter-facts/) |
+  | Les anneaux de Saturne : des morceaux de glace et de roche | [NASA, Saturne](https://science.nasa.gov/saturn/facts/) |
+  | Uranus tourne couchée, comme une balle qui roule | [NASA, Uranus](https://science.nasa.gov/uranus/facts/) |
+  | Neptune, là où le vent souffle le plus fort | [NASA, Neptune](https://science.nasa.gov/neptune/facts/) |
+  | Les vraies couleurs de Neptune et d'Uranus | [université d'Oxford](https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0) |
+  | Le Soleil éclaire la Lune ; elle fait le tour de la Terre en un mois à peu près ; des astronautes y ont marché | [NASA, la Lune](https://spaceplace.nasa.gov/all-about-the-moon/) |
+  | On voit parfois la Lune le jour ; le ciel est alors trop clair pour voir les étoiles | [NASA](https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/) |
+  | Une étoile filante est un petit caillou qui brûle en traversant l'air | [NASA, les étoiles filantes](https://spaceplace.nasa.gov/meteor-shower/en/) |
+  | Dans l'espace, la combinaison donne de l'air à l'astronaute | [NASA, la combinaison](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacesuit-grades-k-4/) |
+  | La phrase « Me voici tout mouillé, j'ai suivi un nuage » | [Cité de l'espace, fiche de maternelle](https://www.cite-espace.com/assets/uploads/fiche-de-visite-enseignant-mater-planetes-1.pdf) |
+
+- Images : l'île (`ile_ciel.py`), Nova et ses sept dessins (`hotes.py`), l'île sur la carte (`carte.py`), et trente-cinq
+  dessins de l'espace (`scripts/illustration/espace.py`) : les planètes sont enroulées sur une boule à partir d'une
+  carte à plat (les continents de la Terre viennent du planisphère du jeu des drapeaux), puis éclairées.
+- Voix : 355 clips nouveaux pour l'espace, et une trentaine pour l'île, la carte et les défis, dans un
+  dixième fichier (« ciel »), contrôlés comme les autres. « Ça, c'est Vénus. » perdait son dernier son : elle s'écrit
+  « Vénusse » pour la voix. Couverture de la voix, tout compris : 100 %.
+- **Pour toutes les activités** (`src/host.ts`) : tant que « Revenir à la carte ? » ou « Une petite pause ? » est à l'écran,
+  la partie attend ; ce qui finit derrière (la fête, un astre qui glisse, une scène) ne parle pas par-dessus et ne pose pas
+  la question suivante. Une réponse écartée par une aide n'est plus lue.
+- Tests : `tests/espace.test.ts` (les contenus, la place et la taille des astres, le jour et la nuit, les gestes au
+  doigt, les six niveaux, les aides, la voix, la carte à huit îles) ; `tests/hote.test.ts` (l'écran d'exercice, avec une
+  activité d'essai : les étapes, la question que redit l'oreille, les fenêtres, une scène en pleine partie) ; parcours
+  `tests/e2e/espace.py` (chaque exercice au doigt dans les deux sens, chaque astre touché en son milieu, l'iPad qu'on
+  tourne en plein exercice, les quatre aides sur l'iPad mini, la visite, le compte à rebours, « Répondre après la
+  question », « Premiers pas », animations réduites, axe-core).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -558,6 +703,8 @@ python3 tests/e2e/intrus.py       # l'intrus du volcan au doigt (la glace) : à 
 python3 tests/e2e/essai_trace.py  # l'essai du tracé (#essai-trace) : doigt simulé, paume posée la première, paysage et portrait, texte copié
 python3 tests/e2e/ecrire.py       # J'écris avec Mona et les chiffres de Basile, au doigt : envers, cursive, prénom, écrire sans modèle (shots-ecrire)
 python3 tests/e2e/sons.py         # les sons de Mona au doigt (leçon, exercices, suivi, parent) et « Premiers pas » (shots-sons)
+python3 tests/e2e/corps.py        # Mon corps au doigt : chaque partie de chaque dessin, les exercices et leurs aides, la pomme, la gym (shots-corps)
+python3 tests/e2e/espace.py       # l'île du Ciel au doigt : la carte à huit îles, chaque astre, les exercices et leurs aides, la visite, le compte à rebours (shots-espace) ; SEUL=ciel,terre pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -573,7 +720,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 92 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 98 écrans, cibles de 78 px au doigt et jamais recouvertes, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -590,7 +737,7 @@ python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par er
 
 L'inventaire tire les exercices au hasard : `clips.ts` garde donc les clips de la liste précédente qui ne sont pas
 ressortis cette fois (`KEEP=0` pour repartir de zéro). Une activité peut aussi donner la liste complète de ses phrases
-(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona…), reprise telle quelle par
+(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona, Mon corps…), reprise telle quelle par
 l'inventaire.
 
 `generer.py` reprend tels quels les clips du pack publié (voir `voix/pack.json`) et ne fabrique que les nouveaux.
@@ -635,6 +782,11 @@ embarquées, gardées hors ligne par le service worker).
 | `src/activities/trace_commun.ts` | Le tracé dans une activité : démonstration, retours au fil des traits, essais, aides de Plume |
 | `src/activities/ecrire.ts`, `chiffres.ts` | J'écris avec Mona (capitales, prénom, trois écritures, cursive, mots) ; les chiffres de Basile |
 | `src/activities/sons.ts`, `src/sons.ts` | Les sons de Mona ; mots repères, mots à composer et suivi son par son (sans DOM, testé) |
+| `src/carte.ts` | la carte à huit îles : la place de chaque île en paysage et en portrait, son hôte, son nom |
+| `src/corps.ts`, `src/activities/corps.ts`, `corps_scene.ts` | Mon corps : parties, sens, organes (sans DOM, testé) ; les exercices ; les dessins, le pantin, la pomme, la gym |
+| `src/espace.ts`, `src/activities/espace.ts`, `espace_scene.ts` | Le voyage dans l'espace : planètes, ciel, questions, places et tailles des astres (sans DOM, testé) ; les exercices ; les scènes, la visite, le compte à rebours |
+| `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
+| `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés |

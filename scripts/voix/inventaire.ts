@@ -92,6 +92,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
           stage, rng: ctx.rng, hintStep: () => hints,
           say: (t: string) => { add(t, `${mod.id}:rendu`); return Promise.resolve(); },
           answer: (_c: boolean, _el: any, retry?: string) => { if (retry) add(retry, `${mod.id}:erreur`); },
+          etape: (q: string) => add(q, `${mod.id}:etape`),
         };
         try { where = `${mod.id}:rendu`; mod.render(item, view as any); } catch (e) { /* DOM simulé incomplet */ }
         // Réponses proposées que Plume lit après la consigne (ou au haut-parleur de chaque carte).
@@ -156,7 +157,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
 // Lot 2 : « Les sons de Mona » (les 26 sons, leurs mots repères, les premiers sons et les mots à composer).
-for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons"]) {
+for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }

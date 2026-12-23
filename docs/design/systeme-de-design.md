@@ -23,9 +23,10 @@ Les tailles s'écrivent en u avec un minimum en px pour les petits écrans : `ma
 | Découvertes | `#D5F0E1` | `#34B37A` | `#007D4B` | `#005532` |
 | Atelier | `#FFEDC2` | `#FFC145` | `#976100` | `#694400` |
 | Cœur | `#FBD9E7` | `#E85D9A` | `#BC3C77` | `#852D54` |
+| Ciel (livraison 6, lot 3) | `#DCE1F7` | `#4457B8` | `#33439A` | `#222D6E` |
 
 - Variables : `--ile-<île>-<ton>`, par exemple `--ile-mots-fonce`.
-- Les tons « clair » et « vif » sont ceux de la v1 : l'enfant les connaît, un test le vérifie.
+- Les tons « clair » et « vif » des sept premières îles sont ceux de la v1 : l'enfant les connaît, un test le vérifie.
 - Le vif n'est **jamais** une couleur de texte. Pour du texte coloré, on prend le foncé.
 
 ### Neutres
@@ -182,7 +183,7 @@ Plutôt que des vidéos, de petites scènes faites des dessins de l'atelier (`sc
 
 ### Retours de l'essai, lots D bis et E : une scène au début et à la fin de chaque partie
 
-Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que l'enfant fait vivre lui-même, comme le grand tri s'ouvre sur Basile. L'activité les donne (`ouverture`, `cloture`) ; l'hôte les pose à la place des exercices et la partie attend leur fin (`src/host.ts`).
+Le volcan, la goutte et les déchets s'ouvrent et se ferment sur une scène que l'enfant fait vivre lui-même, comme le grand tri s'ouvre sur Basile. L'activité les donne (`ouverture`, `cloture`, et `avant` pour une scène juste avant un exercice, en pleine partie : la visite des planètes) ; l'hôte les pose à la place des exercices et la partie attend leur fin (`src/host.ts`).
 
 | Activité | Au début | À la fin |
 |---|---|---|
@@ -317,7 +318,7 @@ Le modèle est dans `src/iles.ts`.
 - chaque activité et chaque écran à part a un lieu, un seul, sur la bonne île ;
 - chaque île est valide ;
 - les quartiers s'ouvrent au-delà de six lieux ;
-- les sept îles sont dessinées et bien posées : un dessin par lieu, un remplissage par emplacement libre, des étiquettes qui ne se chevauchent pas (zones de toucher comprises) ;
+- les huit îles sont dessinées et bien posées : un dessin par lieu, un remplissage par emplacement libre, des étiquettes qui ne se chevauchent pas (zones de toucher comprises) ;
 - sur les iPad, en paysage comme en portrait, chaque lieu, chaque étiquette et l'hôte qui salue restent entiers à l'écran ;
 - les lieux de l'île des Nombres restent à l'écran sur cinq formats, téléphone compris.
 

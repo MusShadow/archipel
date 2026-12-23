@@ -1,9 +1,9 @@
-"""Carte de l'archipel d'Archipel 2 (livraison 2) : la mer, et les sept îles redessinées, toutes différentes.
+"""Carte de l'archipel d'Archipel 2 (livraison 2) : la mer, et les huit îles, toutes différentes.
 Chaque île est rendue seule, à sa taille sur la carte (repère 1180 x 820 de la v1) ; l'appli la pose à sa place, en
 paysage comme en portrait, avec son nom, l'anneau de la mission et Plume qui vole vers elle. Silhouettes : ovale
 (Nombres), haricot (Mots), croissant autour d'un port (Port), île découpée (Énigmes), grande île ronde du volcan
-(Découvertes), palette avec son trou (Atelier), cœur (Cœur). Repères : marché, livre, phare, tour au point
-d'interrogation, volcan, chevalet, arbre en fleurs."""
+(Découvertes), palette avec son trou (Atelier), cœur (Cœur), étoile entourée de nuages (Ciel). Repères : marché,
+livre, phare, tour au point d'interrogation, volcan, chevalet, arbre en fleurs, observatoire et fusée."""
 import math
 import numpy as np
 from moteur import *
@@ -105,7 +105,7 @@ def maisonnette(R, x, y, w, h, mur, toit, porte="#8B5A35"):
     part(R, R.mask(np.array([(x - w / 2 - 6, y - h + 2), (x, y - h - h * 0.75), (x + w / 2 + 6, y - h + 2)], float)), toit, Mat(puff=5, line_w=1.3, tex=0.8))
     part(R, R.mask(rrect(x - w * 0.14, y - h * 0.55, w * 0.28, h * 0.55, 3)), porte, Mat(puff=2, line_w=1.0), shadow=False)
 
-# ---------------------------------------------------------------------------- les sept îles
+# ---------------------------------------------------------------------------- les huit îles
 # Cadre de chaque île : 380 x 330, centre de l'île (point de la carte de la v1) en (190, 200).
 CADRE_ILE = (380, 360)
 CX, CY = 190, 200
@@ -277,7 +277,50 @@ def ile_coeur(R):
         coeur = m_union(R.mask(circle(x - 4, y - 3, 5)), R.mask(circle(x + 4, y - 3, 5)), R.mask(np.array([(x - 9, y - 1), (x + 9, y - 1), (x, y + 9)], float)))
         part(R, coeur, "#E85D9A", Mat(puff=3, line_w=0.9), shadow=False)
 
-ILES = {"nombres": ile_nombres, "mots": ile_mots, "port": ile_port, "enigmes": ile_enigmes, "decouvertes": ile_decouvertes, "atelier": ile_atelier, "coeur": ile_coeur}
+def ile_ciel(R):
+    # une étoile à cinq branches arrondies, un anneau de petits nuages autour (livraison 6, lot 3)
+    pts = []
+    for k in range(10):
+        a, q = math.radians(-90 + k * 36), 1.0 if k % 2 == 0 else 0.66
+        pts.append((CX + 124 * q * math.cos(a), CY + 4 + 88 * q * math.sin(a)))
+    nuage = lambda x, y, s: m_fuse(m_union(*[R.mask(circle(x + bx * s, y + by * s, br * s)) for bx, by, br in ((-15, 2, 10), (0, -4, 14), (16, 1, 11), (28, 5, 7), (-27, 5, 7))]), 1.6 * R.S)
+    for (x, y, s) in ((CX - 92, CY - 34, 0.9), (CX + 88, CY - 36, 0.86)):
+        R.paint(nuage(x, y, s), "#FFFFFF", Mat(puff=8, line=False, tex=0.4))
+    socle(R, pts, seed=8, herbe=("#8CCBA4", "#66B08F"), inset=13)
+    # l'observatoire : sa coupole ouverte et la longue-vue
+    ox, oy = CX - 38, CY + 12
+    D.ground_shadow(R, ox + 5, oy + 2, 36, 6, 0.24, dx=4, blur=3)
+    part(R, R.mask(catmull([(ox - 28, oy, "c"), (ox - 26, oy - 34, "c"), (ox + 26, oy - 34, "c"), (ox + 28, oy, "c")], n=4)), "#F1EAF7", Mat(puff=8, profile="pillow", line_w=1.3, tex=0.8))
+    dome = R.mask(catmull([(ox - 31, oy - 32, "c"), (ox - 28, oy - 52), (ox, oy - 68), (ox + 28, oy - 52), (ox + 31, oy - 32, "c")], n=8))
+    part(R, dome, "#4457B8", Mat(puff=12, line_w=1.4, tex=0.8, spec=0.1), decal=[(m_union(*[R.mask(circle(ox + dx, oy + dy, 1.5)) for dx, dy in ((-18, -46), (-8, -58), (-22, -38))]), "#DCE3FA", 0.5)])
+    part(R, m_clip(R.mask(catmull([(ox + 2, oy - 70), (ox + 17, oy - 64), (ox + 21, oy - 36), (ox + 4, oy - 36)], n=5)), dome), "#222D6E", Mat(puff=2, line_w=1.0), shadow=False)
+    part(R, baton(R, (ox + 10, oy - 48), (ox + 36, oy - 78), 5.6), "#FFC145", Mat(puff=3, line_w=1.1, spec=0.3))
+    part(R, baton(R, (ox + 34, oy - 75.5), (ox + 40, oy - 82.5), 7.6), "#C98A1C", Mat(puff=3, line_w=1.0, spec=0.3), shadow=False)
+    part(R, R.mask(rrect(ox - 33, oy - 37, 66, 6.5, 3)), "#C9BDE0", Mat(puff=2.6, line_w=1.0))
+    part(R, R.mask(rrect(ox - 7, oy - 21, 14, 21, 6)), "#7A5A8E", Mat(puff=2.6, line_w=1.0), shadow=False)
+    # la fusée sur son pas de tir
+    fx, fy = CX + 44, CY + 18
+    part(R, R.mask(ellipse(fx, fy, 32, 9)), "#C98B55", Mat(puff=4, profile="pillow", line_w=1.2, tex=1.0))
+    for c in (-1, 1):
+        part(R, R.mask(catmull([(fx + c * 9, fy - 32), (fx + c * 21, fy - 17), (fx + c * 25, fy + 1, "c"), (fx + c * 8, fy - 7)], n=6)), "#4457B8", Mat(puff=4, line_w=1.2))
+    corps = R.mask(catmull([(fx, fy - 94), (fx + 10, fy - 78), (fx + 15, fy - 54), (fx + 14, fy - 28), (fx + 9, fy - 5, "c"), (fx - 9, fy - 5, "c"), (fx - 14, fy - 28), (fx - 15, fy - 54), (fx - 10, fy - 78)], n=8))
+    part(R, corps, "#FFF7E6", Mat(puff=10, line_w=1.4, spec=0.15), decal=[(m_clip(R.mask(rrect(fx - 30, fy - 100, 60, 31, 0)), corps), "#4457B8", 0.3), (m_clip(R.mask(rrect(fx - 30, fy - 25, 60, 5, 0)), corps), "#FFC145", 0.3)])
+    part(R, R.mask(circle(fx, fy - 50, 7.6)), "#FFC145", Mat(puff=3, line_w=1.1, spec=0.3), shadow=False)
+    part(R, R.mask(circle(fx, fy - 50, 5)), "#8FD9E8", Mat(puff=3, line_w=0.9, spec=0.8, shin=40), shadow=False)
+    # un lampion, un cristal, une étoile au-dessus
+    for (x, y, h, c) in ((CX - 84, CY + 26, 20, "#A9B6F0"), (CX - 75, CY + 29, 14, "#C9B8F6")):
+        part(R, R.mask(np.array([(x - 5, y), (x - 4, y - h * 0.7), (x, y - h), (x + 4, y - h * 0.7), (x + 5, y)], float)), c, Mat(puff=3, spec=0.6, shin=40, line_w=1.0))
+    D.bush(R, CX + 4, CY + 48, 0.34, "#4F9A83", seed=83, flowers="#F3EFFF")
+    for (x, y, s) in ((CX - 104, CY + 58, 0.74), (CX + 104, CY + 54, 0.8)):
+        R.paint(nuage(x, y, s), "#FFFFFF", Mat(puff=8, line=False, tex=0.4))
+    for (x, y, q) in ((CX + 2, CY - 92, 9), (CX - 78, CY - 84, 5), (CX + 92, CY - 86, 6)):
+        part(R, m_fuse(R.mask(etoile5(x, y, q)), 0.6 * R.S), "#FFC145", Mat(puff=3, line_w=1.0, spec=0.4), shadow=False)
+
+def etoile5(x, y, r):
+    """Une étoile à cinq branches."""
+    return np.array([(x + (r if k % 2 == 0 else r * 0.46) * math.cos(math.radians(-90 + k * 36)), y + (r if k % 2 == 0 else r * 0.46) * math.sin(math.radians(-90 + k * 36))) for k in range(10)])
+
+ILES = {"nombres": ile_nombres, "mots": ile_mots, "port": ile_port, "enigmes": ile_enigmes, "decouvertes": ile_decouvertes, "atelier": ile_atelier, "coeur": ile_coeur, "ciel": ile_ciel}
 
 # ---------------------------------------------------------------------------- soleil et lune de la séance
 ASTRE = (100, 100)

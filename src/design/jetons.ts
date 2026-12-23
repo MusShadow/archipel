@@ -3,7 +3,7 @@
 // les contrastes. La finition est celle de l'« album illustré » : papier crème, bord sable, ombre posée chaude,
 // lumière venue d'en haut à gauche, formes rondes. Voir docs/design/systeme-de-design.md.
 
-export type IleId = "nombres" | "mots" | "port" | "enigmes" | "decouvertes" | "atelier" | "coeur";
+export type IleId = "nombres" | "mots" | "port" | "enigmes" | "decouvertes" | "atelier" | "coeur" | "ciel";
 
 // Quatre tons par île : clair (fonds), vif (la couleur que l'enfant connaît), foncé (texte ou fond d'un texte blanc,
 // contraste d'au moins 4,5 pour 1) et ombre (bord et ombre posée des éléments pleins).
@@ -17,8 +17,9 @@ export const ILES: Record<IleId, Tons> = {
   decouvertes: { clair: "#D5F0E1", vif: "#34B37A", fonce: "#007D4B", ombre: "#005532" },
   atelier: { clair: "#FFEDC2", vif: "#FFC145", fonce: "#976100", ombre: "#694400" },
   coeur: { clair: "#FBD9E7", vif: "#E85D9A", fonce: "#BC3C77", ombre: "#852D54" },
+  ciel: { clair: "#DCE1F7", vif: "#4457B8", fonce: "#33439A", ombre: "#222D6E" }, // livraison 6, lot 3
 };
-export const ORDRE_ILES: IleId[] = ["nombres", "mots", "port", "enigmes", "decouvertes", "atelier", "coeur"];
+export const ORDRE_ILES: IleId[] = ["nombres", "mots", "port", "enigmes", "decouvertes", "atelier", "coeur", "ciel"];
 
 export const NEUTRES = {
   creme: "#FFF7EA", // fond des écrans de l'enfant

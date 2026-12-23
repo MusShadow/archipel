@@ -37,9 +37,9 @@ INIT = """
   window.__cacher = (v) => { cache = v; document.dispatchEvent(new Event('visibilitychange')); };
 })();
 """ % json.dumps(json.dumps(DATA))
-ILES = ["nombres", "mots", "enigmes", "decouvertes", "atelier", "coeur", "port"]
+ILES = ["nombres", "mots", "enigmes", "decouvertes", "atelier", "coeur", "port", "ciel"]
 DUREES = {"dauphin": 2600, "baleine": 6000, "oiseaux": 12000, "poisson": 2400, "souffle": 2600, "ballon": 9000, "volcan": 4200,
-          "arc-en-ciel": 8000, "coeurs": 4200, "voilier": 16000, "grenouille": 1400}
+          "arc-en-ciel": 8000, "coeurs": 4200, "voilier": 16000, "grenouille": 1400, "etoile-filante": 1700}
 CATALOGUE = json.loads((ROOT / "scripts/illustration/catalogue.json").read_text())
 JOUE = "() => document.querySelectorAll('[data-surprise].joue').length"
 

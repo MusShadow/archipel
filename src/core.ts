@@ -1,11 +1,11 @@
 // Moteur pédagogique : référentiel de compétences, modèle de l'enfant (Elo), planificateur.
 // Module pur, sans DOM : testable par simulation (voir tests/).
 
-export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouvertes" | "atelier" | "coeur";
+export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouvertes" | "atelier" | "coeur" | "ciel";
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -16,7 +16,8 @@ export const DOMAINS: DomainDef[] = [
   { id: "enigmes", label: "Énigmes", color: "#8C6BE0", island: "enigmes" },
   { id: "decouvertes", label: "Découvertes", color: "#34B37A", island: "decouvertes" },
   { id: "atelier", label: "Atelier", color: "#FFC145", island: "atelier" },
-  { id: "coeur", label: "Cœur", color: "#E85D9A", island: "coeur" },
+  { id: "coeur", label: "Cœur et corps", color: "#E85D9A", island: "coeur" },
+  { id: "ciel", label: "Ciel et temps", color: "#4457B8", island: "ciel" },
 ];
 
 export interface SkillDef { id: string; domain: DomainId; label: string; palier: 1 | 2 | 3 | 4; dRef: number; activity?: ActivityId }
@@ -95,6 +96,21 @@ export const SKILLS: SkillDef[] = [
   { id: "COEUR.DESIRS", domain: "coeur", label: "Comprendre que chacun a ses goûts", palier: 2, dRef: 0.5, activity: "theatre" },
   { id: "COEUR.CROYANCE", domain: "coeur", label: "Comprendre que quelqu'un peut se tromper (fausse croyance)", palier: 3, dRef: 1.1, activity: "theatre" },
   { id: "COEUR.CACHEE", domain: "coeur", label: "Deviner une émotion cachée", palier: 3, dRef: 1.6, activity: "theatre" },
+  // Livraison 6, lot 3 : « Mon corps », chez Pico
+  { id: "CORPS.PARTIES", domain: "coeur", label: "Nommer les grandes parties du corps", palier: 1, dRef: -0.9, activity: "corps" },
+  { id: "CORPS.VISAGE", domain: "coeur", label: "Nommer les parties du visage", palier: 1, dRef: -0.5, activity: "corps" },
+  { id: "CORPS.MAIN", domain: "coeur", label: "La main et ses cinq doigts, le pied", palier: 2, dRef: 0.3, activity: "corps" },
+  { id: "CORPS.ARTICULATIONS", domain: "coeur", label: "Là où le corps plie : épaule, coude, poignet, hanche, genou, cheville", palier: 2, dRef: 0.5, activity: "corps" },
+  { id: "CORPS.SENS", domain: "coeur", label: "Les cinq sens et leurs organes", palier: 2, dRef: 0.2, activity: "corps" },
+  { id: "CORPS.DEDANS", domain: "coeur", label: "Dedans : le cœur, les poumons, le cerveau, l'estomac, les os", palier: 3, dRef: 0.9, activity: "corps" },
+  { id: "CORPS.DIGESTION", domain: "coeur", label: "Le voyage de la nourriture, de la bouche aux toilettes", palier: 3, dRef: 1.3, activity: "corps" },
+  // « Le voyage dans l'espace », chez Nova (île du Ciel)
+  { id: "CIEL.JOUR", domain: "ciel", label: "Le ciel du jour et de la nuit : le Soleil, la Lune, les étoiles", palier: 1, dRef: -0.7, activity: "espace" },
+  { id: "CIEL.LUNE", domain: "ciel", label: "La Terre tourne (le jour, la nuit, l'année), la Lune tourne autour d'elle", palier: 2, dRef: 0.1, activity: "espace" },
+  { id: "CIEL.PLANETES", domain: "ciel", label: "Nommer les huit planètes", palier: 2, dRef: 0.5, activity: "espace" },
+  { id: "CIEL.ORDRE", domain: "ciel", label: "Ranger les planètes, de la plus proche du Soleil à la plus lointaine", palier: 3, dRef: 1.1, activity: "espace" },
+  { id: "CIEL.INDICES", domain: "ciel", label: "Reconnaître une planète à un indice, et Pluton, planète naine", palier: 3, dRef: 1.0, activity: "espace" },
+  { id: "CIEL.FUSEE", domain: "ciel", label: "Aller dans l'espace : la fusée, l'astronaute, la Lune, les robots de Mars", palier: 3, dRef: 0.8, activity: "espace" },
   { id: "ART.TRACE", domain: "atelier", label: "Suivre un tracé au doigt", palier: 1, dRef: -0.2, activity: "dessin" },
   { id: "ART.ETAPES", domain: "atelier", label: "Dessiner un modèle étape par étape", palier: 2, dRef: 0.6, activity: "dessin" },
   { id: "LECT.TEXTE.COMPRENDRE", domain: "lecture", label: "Lire une petite histoire et la comprendre", palier: 3, dRef: 1.8, activity: "histoires" },

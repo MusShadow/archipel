@@ -586,4 +586,95 @@ def pico(R, x, y, s=1.0, expr="content", salut=False, pose=None):
     _bras(R, (74, 178), (64, 196), (70, 212), 8, VISAGE_D, VISAGE_D, 9)
     R.pop()
 
-HOTES = {"basile": None, "mona": mona, "rico": rico, "bip": bip, "octave": octave, "kiki": kiki, "pico": pico}
+# ============================================================================ Nova, la chouette (île du Ciel, livraison 6)
+NOVA, NOVA_D, NOVA_DD, NOVA_L = "#4457B8", "#33439A", "#222D6E", "#7F90DC"
+DISQUE, DISQUE_D, OR, OR_D = "#FBEFD9", "#E7D0AC", "#FFC145", "#C98A1C"
+
+def etoile(x, y, r, creux=0.46, tourne=-90.0):
+    """Une étoile à cinq branches, aux pointes adoucies."""
+    pts = []
+    for k in range(10):
+        a, q = math.radians(tourne + k * 36), r if k % 2 == 0 else r * creux
+        pts.append((x + q * math.cos(a), y + q * math.sin(a)))
+    return pts
+
+def _aile_nova(R, epaule, bouts, w=(31, 28, 25)):
+    """Une aile : trois longues plumes en éventail depuis l'épaule, qui font une seule forme ; des points clairs en haut.
+    bouts : le bout des plumes, de la plus longue à la plus courte."""
+    e = np.array(epaule, float)
+    plumes = [R.mask(leaf(epaule, b, l, bend=0.0, tip_round=0.6, base_w=l * 0.8)) for b, l in zip(bouts, w)]
+    m = m_fuse(m_union(R.mask(circle(*epaule, w[0] * 0.44)), *plumes), 2.4 * R.k)
+    traits = [R.line_mask([tuple(e + (np.array(a) + np.array(b) - 2 * e) * 0.5 * t) for t in (0.52, 0.94)], 1.8, smooth_it=False) for a, b in zip(bouts, bouts[1:])]
+    u = (np.array(bouts[0]) + np.array(bouts[-1]) - 2 * e) * 0.5; v = np.array([-u[1], u[0]]) / np.linalg.norm(u)
+    pois = [R.mask(circle(*(e + u * t + v * q), 2.5)) for t, q in ((0.12, -5), (0.26, 5), (0.4, -4), (0.02, 6))]
+    part(R, m, NOVA_D, Mat(puff=11, line_w=1.7, spec=0.06, tex=0.9), decal=[(m_clip(m_union(*traits), m), NOVA_DD, 0.7), (m_clip(m_union(*pois), m), "#DCE3FA", 0.8)])
+
+def nova(R, x, y, s=1.0, expr="content", salut=False, pose=None):
+    """Nova, la petite chouette du ciel : bleu nuit à points clairs comme des étoiles, disque de la face crème, grands yeux
+    dorés, lunettes d'aviatrice sur le front, une étoile d'or sur la poitrine. (x, y) = milieu du ventre."""
+    expr = expr_de(expr)
+    E = EXPRESSIONS[expr]
+    R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-110, -160))
+    # queue et pattes
+    part(R, R.mask(catmull([(88, 222), (132, 222), (138, 246), (110, 252), (82, 246)], n=8)), NOVA_DD, Mat(puff=6, line_w=1.4))
+    for fx in (86, 134):
+        for dx in (-9, 0, 9):
+            part(R, R.mask(ribbon(stroke_pts([(fx + dx * 0.4, 232), (fx + dx, 246)], n=6), np.linspace(4.6, 4.0, 7))), OR, Mat(puff=3, line_w=1.1, spec=0.2))
+            part(R, R.mask(circle(fx + dx, 246, 4.4)), OR, Mat(puff=3, line_w=1.0, spec=0.2), shadow=False)
+    # le corps et la tête d'un seul tenant, un œuf
+    corps = R.mask(catmull([(110, 32), (148, 42), (172, 74), (178, 116), (174, 170), (154, 218), (110, 238), (66, 218), (46, 170), (42, 116), (48, 74), (72, 42)], n=12))
+    pois = [R.mask(circle(px, py, pr)) for px, py, pr in ((78, 66, 2.6), (110, 78, 0.1), (60, 86, 2.2), (142, 68, 2.4), (160, 88, 2.0), (98, 60, 2.0), (124, 58, 2.2), (54, 128, 2.4), (166, 130, 2.4))]
+    part(R, corps, NOVA, Mat(puff=24, spec=0.07, shin=14, rim=0.3, line_w=1.8, tex=0.9), decal=[(m_union(*pois), "#DCE3FA", 0.9), (R.mask(ellipse(78, 58, 26, 14, -28)), NOVA_L, 7.0)])
+    ventre = R.mask(catmull([(110, 146), (142, 158), (152, 188), (138, 220), (110, 230), (82, 220), (68, 188), (78, 158)], n=10))
+    chevrons = [R.line_mask([(cx - 7, cy - 3), (cx, cy + 3), (cx + 7, cy - 3)], 2.2) for cx, cy in ((92, 184), (128, 184), (110, 198), (90, 208), (130, 208), (110, 218))]
+    part(R, ventre, "#E4E9FB", Mat(puff=10, line_w=1.2, tex=0.8), shadow=False, decal=[(m_clip(m_union(*chevrons), ventre), "#8C9BE0", 0.6)])
+    # le disque de la face : deux grands ronds, le menton
+    face = m_fuse(m_union(R.mask(circle(83, 106, 35)), R.mask(circle(137, 106, 35)), R.mask(ellipse(110, 128, 30, 24))), 4 * R.k)
+    part(R, m_grow(face, 3.2 * R.k), NOVA_DD, Mat(puff=5, line=False, tex=0.7), shadow=False)
+    part(R, face, DISQUE, Mat(puff=12, line_w=1.3, tex=0.6, spec=0.04), shadow=False, decal=[(R.mask(catmull([(110, 74), (117, 92), (110, 110), (103, 92)], n=6)), NOVA, 2.2), (R.mask(circle(83, 104, 25)), DISQUE_D, 4.0), (R.mask(circle(137, 104, 25)), DISQUE_D, 4.0)])
+    for chx in (66, 154):
+        R.paint(R.mask(ellipse(chx, 130, 9, 6)), "#F49AB8", Mat(flat=True))
+    # les yeux : un iris d'or autour, comme les vraies chouettes
+    for ex in (84, 136):
+        if E["oeil"] not in ("rieur", "ferme"):
+            part(R, R.mask(ellipse(ex, 104, 18.6, 20)), OR, Mat(puff=5, line_w=1.2, tex=0.4, spec=0.1), shadow=False)
+        eye_parts(R, ex, 104, E["oeil"], r=15.5, look=(1.0, 1.0), lid=DISQUE)
+    dy, tilt = E["sourcil"]
+    brow(R, 82, 79 + dy, 20, tilt, NOVA_DD, 3.0)
+    brow(R, 138, 79 + dy, -20, tilt, NOVA_DD, 3.0)
+    # le bec, et la bouche dessous
+    mouth(R, 110, 140, 24 if E["bouche"] == "grand" else 20, E["bouche"], ink="#6B4129")
+    bec = R.mask(catmull([(110, 112), (119, 118), (114, 129), (110, 135, "c"), (106, 129), (101, 118)], n=6))
+    part(R, bec, OR, Mat(puff=5, spec=0.35, shin=30, line_w=1.2))
+    # les lunettes d'aviatrice, relevées sur le front
+    sangle = m_clip(R.mask(ribbon(stroke_pts([(44, 74), (74, 52), (110, 45), (146, 52), (176, 74)], n=12), np.full(49, 6.0))), m_grow(corps, 2.0 * R.k))
+    part(R, sangle, "#8A5A36", Mat(puff=4, line_w=1.3, tex=1.0))
+    for gx, gy in ((88, 45), (132, 45)):
+        part(R, R.mask(ellipse(gx, gy, 19, 16)), "#C98A3C", Mat(puff=5, line_w=1.4, spec=0.35, shin=30))
+        part(R, R.mask(ellipse(gx, gy, 13.5, 11)), "#9FE3EE", Mat(puff=6, line_w=1.1, spec=0.9, shin=46, tex=0.2), shadow=False, decal=[(R.mask(ellipse(gx - 4, gy - 4, 4.4, 2.6, -30)), "#FFFFFF", 0.8)])
+    part(R, R.mask(rrect(105, 41, 10, 7, 2.5)), "#C98A3C", Mat(puff=2, line_w=1.0, spec=0.3), shadow=False)
+    # l'étoile d'or
+    part(R, m_fuse(R.mask(etoile(110, 166, 14)), 1.4 * R.k), OR, Mat(puff=6, spec=0.5, shin=34, line_w=1.3))
+    # les ailes
+    if pose in AILES_NOVA:
+        for a in AILES_NOVA[pose]:
+            _aile_nova(R, *a)
+        R.pop()
+        return
+    _aile_nova(R, EPAULE_G, AILE_POSEE)
+    if salut:
+        _aile_nova(R, EPAULE_D, AILE_LEVEE)
+    else:
+        _aile_nova(R, EPAULE_D, tuple((220 - a, b) for a, b in AILE_POSEE))
+    R.pop()
+
+# Les ailes de Nova : posée le long du corps, puis les autres poses (épaule, bouts des plumes), à droite et à gauche.
+EPAULE_G, EPAULE_D = (54, 138), (166, 138)
+AILE_POSEE = ((50, 218), (38, 210), (29, 196))
+AILE_LEVEE = ((206, 60), (220, 73), (228, 90))
+AILES_NOVA = {
+    "joie": ((EPAULE_D, AILE_LEVEE), (EPAULE_G, tuple((220 - a, b) for a, b in AILE_LEVEE))),
+    "montre": ((EPAULE_D, ((240, 118), (238, 134), (230, 148))), (EPAULE_G, AILE_POSEE)),
+}
+
+HOTES = {"basile": None, "mona": mona, "rico": rico, "bip": bip, "octave": octave, "kiki": kiki, "pico": pico, "nova": nova}

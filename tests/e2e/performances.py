@@ -1,7 +1,8 @@
 """Performances du décor vivant (livraison 4), mesurées sur chaque île, en paysage (iPad 11 pouces), et pendant les deux
 mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie, l'éruption du volcan d'Octave,
-(lot E) la pluie de la goutte et le tapis du centre de tri, (lot F) les deux scènes les plus chargées du théâtre, et
-(livraison 5) le temps de démarrage : de l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
+(lot E) la pluie de la goutte et le tapis du centre de tri, (lot F) les deux scènes les plus chargées du théâtre,
+(livraison 6) la Terre que l'enfant fait tourner et la fusée qui décolle, et (livraison 5) le temps de démarrage : de
+l'ouverture à l'accueil, puis jusqu'à la carte prête à être touchée.
 - Chaque animation du décor ne touche que transform et opacity : le navigateur les confie au compositeur, sans
   recalculer la page à chaque image (vérifié animation par animation).
 - Images par seconde et intervalle entre deux images (95e centile, le plus long), pendant 6 s, décor vivant puis animations
@@ -10,7 +11,7 @@ mouvements les plus lourds de la livraison : le vol de Plume vers l'île choisie
 Chrome sans écran dessine sans carte graphique : les chiffres sont plus bas que sur l'iPad. Échec si moins de 50 images
 par seconde, si une image sur vingt met plus de 34 ms (deux images à 60 Hz), ou si une tâche dure plus de 200 ms.
 Usage : python3 tests/e2e/performances.py [fichier.json]"""
-import os, json, sys, time
+import math, os, json, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -34,7 +35,7 @@ INIT = """
   try { new PerformanceObserver((l) => l.getEntries().forEach((e) => window.__longues.push(Math.round(e.duration)))).observe({ type: 'longtask', buffered: true }); } catch (e) {}
 })();
 """ % json.dumps(json.dumps(DATA))
-ILES = ["nombres", "mots", "enigmes", "decouvertes", "atelier", "coeur", "port"]
+ILES = ["nombres", "mots", "enigmes", "decouvertes", "atelier", "coeur", "port", "ciel"]
 MESURE = """(ms) => new Promise((ok) => { const t = []; const t0 = performance.now(); window.__longues = [];
   const pas = (x) => { t.push(x); if (x - t0 < ms) requestAnimationFrame(pas); else {
     const d = t.slice(1).map((v, i) => v - t[i]).sort((a, b) => a - b);
@@ -203,6 +204,39 @@ def theatre(b, jeu, nom):
     ctx.close()
     return m
 
+def scene_espace(b, quoi, nom):
+    """Livraison 6, lot 3 : « Le voyage dans l'espace ». La Terre que l'enfant fait tourner au doigt (une grande image, sous
+    l'ombre de la nuit), puis la fusée qui décolle pendant que le ciel s'assombrit."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"espace": {"level": 2, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("(v) => { Object.assign(window.__archipelTest, { espace: [v], exercices: 1, scenes: v.kind !== 'terre' }); }",
+                  {"kind": "terre", "cible": "nuit"} if quoi == "terre" else {"kind": "question", "cible": "vie"})
+    page.click('[data-isl="ciel"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="espace"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .es-globe, .stage [data-t=terre]", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1500)
+        if quoi == "terre":
+            cx, cy, k = page.evaluate("""() => { const t = /rotate\\(([-\\d.]+) ([-\\d.]+) ([-\\d.]+)/.exec(document.querySelector('.stage .es-globe').getAttribute('transform')), s = document.querySelector('.stage .es-svg').getScreenCTM(); return [s.a * t[2] + s.e, s.d * t[3] + s.f, s.a]; }""")
+            ou = lambda a: (cx + 130 * k * math.sin(math.radians(a)), cy - 130 * k * math.cos(math.radians(a)))
+            page.mouse.move(*ou(40)); page.mouse.down()
+            page.evaluate(LANCER, 2600)
+            for i in range(110): page.mouse.move(*ou(40 + 35 * math.sin(i / 9))); page.wait_for_timeout(18)
+            m = page.evaluate("() => window.__mesure"); page.mouse.up()
+        else:
+            page.click('.stage [data-t="terre"]')
+            page.wait_for_selector(".es-nombre", timeout=20000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1200)
+            for v in range(5, 0, -1): page.click(f'.es-nombre[data-nombre="{v}"]'); page.wait_for_timeout(150)
+            page.wait_for_selector(".es-scene.part", timeout=15000)
+            page.evaluate(LANCER, 2600); page.wait_for_timeout(2700)
+            m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def demarrage(b):
     """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
     carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
@@ -274,6 +308,12 @@ with sync_playwright() as pw:
                   f" · image longue à l'apparition {m['premiere_image_ms']} ms, rideau encore fermé")
             juger(nom, m)
             lignes.append({"theatre": jeu, **m})
+    for quoi, nom in (("terre", "la Terre qui tourne"), ("fusee", "la fusée qui décolle")):
+        m = scene_espace(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"espace": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

@@ -3,7 +3,7 @@
 - Les petits sujets que l'appli pose et anime sur tous les écrans d'île : l'étincelle sur la mer, la bouffée de fumée,
   deux papillons ; et ceux des surprises (une à la fois, toutes les 20 à 60 secondes) : le dauphin et ses gerbes, la
   baleine au loin et son souffle, les oiseaux (deux poses d'ailes), le poisson de l'étang, les cœurs, le voilier,
-  l'arc-en-ciel, le ballon de Rico. Chacun est un élément à part (ELEMENTS, dossier vivant/).
+  l'arc-en-ciel, le ballon de Rico, l'étoile filante de Nova (et ses lucioles, à la place des papillons). Chacun est un élément à part (ELEMENTS, dossier vivant/).
 - Les calques propres à chaque île sont rendus par fabriquer.py à partir de ce que le fond a noté (decors.noter) :
   les nuages, les palmes des palmiers, les deux jeux de reflets sur la mer ; et les variantes « yeux fermés » des hôtes.
 - Les places de ces sujets (étincelles, dauphin, baleine, papillons) sont choisies ici, sur la mer ou sur l'herbe
@@ -50,6 +50,24 @@ def poisson(R):
 def papillon(R, couleur):
     D.butterfly(R, 20, 20, couleur, 1.25)
 
+def luciole(R):
+    """Une luciole : un point de lumière dans l'herbe, le soir (l'île du Ciel, à la place des papillons)."""
+    halo = R.mask(circle(20, 20, 9)).padded(int(12 * R.S)); halo.a = cv2.GaussianBlur(halo.a, (0, 0), 4.6 * R.S) * 0.75
+    R.paint(halo, "#F6EE8C", Mat(flat=True))
+    flat(R, R.mask(circle(20, 20, 3.4)), "#FFFBD6")
+
+def etoile_filante(R):
+    """Une étoile filante : la tête, brillante, en bas à gauche, et son trait de lumière qui s'efface derrière elle."""
+    tete, queue = (24, 66), (214, 12)
+    pts = stroke_pts([tete, queue], n=24)
+    for (l, force, flou, c) in ((11, 0.45, 3.2, "#BFC8F6"), (6.5, 0.75, 1.2, "#E6EAFF"), (3.0, 1.0, 0.4, "#FFFDF0")):
+        m = R.mask(ribbon(pts, l * np.linspace(1, 0.02, len(pts)) ** 0.8)).padded(int(12 * R.S))
+        m.a = cv2.GaussianBlur(m.a, (0, 0), flou * R.S) * force
+        R.paint(m, c, Mat(flat=True))
+    halo = R.mask(circle(tete[0] + 1, tete[1] - 1, 9)).padded(int(14 * R.S)); halo.a = cv2.GaussianBlur(halo.a, (0, 0), 4 * R.S) * 0.8
+    R.paint(halo, "#FFF6D0", Mat(flat=True))
+    flat(R, R.mask(circle(tete[0] + 1, tete[1] - 1, 4.6)), "#FFFFFF")
+
 def petit_coeur(R):
     m = R.mask(coeur(20, 19, 15))
     part(R, m, "#F25C7A", Mat(puff=6, spec=0.45, shin=36, line_w=1.3), decal=[(R.mask(ellipse(14, 13, 4, 3)), "#FFFFFF", 1.2)])
@@ -95,6 +113,9 @@ ELEMENTS = {
     "vivant/voilier": dict(cadre=(92, 88), dessin=voilier),
     "vivant/arc-en-ciel": dict(cadre=(420, 200), dessin=arc_en_ciel),
     "vivant/ballon": dict(cadre=(60, 104), dessin=ballon),
+    # livraison 6, lot 3 : l'île du Ciel, à la tombée de la nuit
+    "vivant/luciole": dict(cadre=(40, 40), dessin=luciole),
+    "vivant/etoile-filante": dict(cadre=(230, 84), dessin=etoile_filante),
 }
 
 # ---------------------------------------------------------------------------- calques propres à une île

@@ -21,7 +21,11 @@ export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: numb
 // finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
 // aide (livraison 6, lot 1) : l'activité demande une aide de Plume, au moins de ce rang (écrire sans modèle : après deux
 // écritures illisibles, qui ne comptent pas comme des erreurs), et elle compte comme une aide.
-export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void; aide?: (etape: number) => void }
+// etape (livraison 6, lot 3) : un exercice en plusieurs étapes (la pomme, d'un organe à l'autre ; les planètes à ranger).
+// Une étape est réussie : les aides et les erreurs repartent de zéro pour la suivante, et l'oreille redit sa question à
+// elle. L'exercice entier garde ses comptes : une aide ou une erreur, à n'importe quelle étape, et il n'est plus « du
+// premier coup ».
+export interface View { stage: HTMLElement; rng: Rng; answer: (correct: boolean, el?: Element | null, retry?: string) => void; say: (t: string) => Promise<void>; hintStep: () => number; finJouee?: (p: Promise<unknown>) => void; aide?: (etape: number) => void; etape?: (question: string) => void }
 export interface RoundSummary { items: number; firstTry: number; helped: number; errors: number; last: Item | null; learned: string[] }
 export interface StickerSpec { kind: string; ref?: string; reason: string; svg: string }
 export interface ActivityModule<I extends Item = Item> {
@@ -62,6 +66,9 @@ export interface ActivityModule<I extends Item = Item> {
   // une question. dire : Plume parle pendant la scène.
   ouverture?(ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie | null;
   cloture?(ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie | null;
+  // Livraison 6, lot 3 : une scène juste avant cet exercice, même en pleine partie (la visite des planètes, avant la
+  // première question sur elles : l'escalier y arrive souvent au milieu d'une partie).
+  avant?(item: I, ctx: Ctx, dire: (t: string) => Promise<void>): ScenePartie | null;
 }
 export interface ScenePartie {
   /** son nom (pour les tests : data-scene) */
@@ -186,6 +193,10 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   if (objets) ctx.objets = objets.vus;
   const t0 = Date.now();
   let index = 0, attempts = 0, hints = 0, errorsInRow = 0, recorded = false, locked = false, itemStart = 0;
+  // l'exercice entier (attempts et hints : son étape en cours, voir View.etape), et la question de cette étape, que redit
+  // l'oreille (vide : celle de l'exercice, qu'une activité peut changer en route : « Octave se trompe », au volcan)
+  let erreurs = 0, aides = 0, question = "";
+  const aDire = () => question || current?.prompt || "";
   let current: Item | null = null;
   let alive = true;
 
@@ -215,19 +226,29 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     stage,
     h("div", { class: "bottom" }, hote?.el ?? null, tip, plumeBtn));
 
+  // Une fenêtre est ouverte (« Revenir à la carte ? », « Une petite pause ? ») : la partie l'attend. Ce qui finit pendant ce
+  // temps (la fête, une planète qui glisse, une scène) ne parle pas par-dessus et ne pose pas la question suivante.
+  let fenetre: HTMLElement | null = null;
+  const enAttente: (() => void)[] = [];
+  const ouvrir = (ov: HTMLElement) => { fenetre = ov; screen.appendChild(ov); };
+  const fermer = () => { fenetre?.remove(); fenetre = null; for (const suite of enAttente.splice(0)) suite(); };
+  const libre = () => (fenetre ? new Promise<void>((suite) => enAttente.push(suite)) : Promise.resolve());
+  const dire = (t: string) => (fenetre ? libre().then(() => (alive ? speech.say(t) : undefined)) : speech.say(t));
+
   let finScene: Promise<unknown> | null = null;
-  const view: View = { stage, rng, say: (t) => speech.say(t), answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; }, aide: (n) => giveHint(Math.min(4, Math.max(hints + 1, n))) };
+  const view: View = { stage, rng, say: dire, answer: (c, el, retry) => answer(c, el ?? null, retry), hintStep: () => hints, finJouee: (p) => { finScene = p; }, aide: (n) => giveHint(Math.min(4, Math.max(hints + 1, n))),
+    etape: (q) => { question = q; attempts = 0; hints = 0; errorsInRow = 0; } };
   // Lot D : quand le personnage de l'hôte est déjà dans la scène (Octave dans le volcan, dans la présentation du tri),
   // l'hôte du coin s'efface : un seul Octave à l'écran.
   const unSeulHote = () => hote?.el.classList.toggle("efface", !!stage.querySelector("[data-sans-hote]"));
 
   function record(correct: boolean) {
     if (!current) return;
-    const ev = { skill: current.skill, correct, hints, guess: current.guess, difficulty: current.difficulty, form: current.form };
+    const ev = { skill: current.skill, correct, hints: aides, guess: current.guess, difficulty: current.difficulty, form: current.form };
     const now = Date.now();
     p.skills[current.skill] = applyEvidence(p.skills[current.skill] ?? newSkill(), ev, now);
-    p.log.push({ t: now, activity: mod.id, level: current.level, skill: current.skill, correct, hints, form: current.form, ms: now - itemStart });
-    stair = (opts.fast ? fastStep : stepStaircase)(stair, correct && hints === 0, !correct, plafond);
+    p.log.push({ t: now, activity: mod.id, level: current.level, skill: current.skill, correct, hints: aides, form: current.form, ms: now - itemStart });
+    stair = (opts.fast ? fastStep : stepStaircase)(stair, correct && aides === 0, !correct, plafond);
     p.stairs[mod.id] = plusHaut ?? stair;
     app.save();
   }
@@ -240,7 +261,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     if (!faire || opts.fast || opts.items || (test && !test.scenes)) return;
     // une scène en panne ne bloque pas la partie : on passe aux exercices (ou à la fin)
     let sc: ScenePartie | null = null;
-    try { sc = faire.call(mod, ctx, (t) => speech.say(t)); } catch (e) { console.error(e); return; }
+    try { sc = faire.call(mod, ctx, dire); } catch (e) { console.error(e); return; }
     if (!sc || !alive) return;
     scene = sc; indicesScene = 0;
     dotsHost.replaceChildren(dots(total, index));
@@ -258,20 +279,27 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   async function finir() {
     // la scène de la fin, après au moins un exercice (pas si le temps de la séance s'est écoulé pendant l'ouverture)
     if (!clos) { clos = true; if (summary.items > 0) await jouerScene(mod.cloture); }
+    await libre();
     if (alive) finish();
   }
 
   async function next() {
+    if (fenetre) await libre();
     if (!alive) return;
     if (index >= total || (!opts.fast && app.timeUp())) return finir();
     dotsHost.replaceChildren(dots(total, index));
     const item = freshItem(mod, stair.level, ctx, seen, 80, debutSeance);
     retenir();
     objets?.montrer(mod.objets!(item));
+    if (mod.avant) {
+      await jouerScene((c, d) => mod.avant!(item, c, d));
+      await libre();
+      if (!alive) return;
+    }
     current = item;
     // Crochet pour les tests de bout en bout (inexistant en usage normal).
     (globalThis as any).__archipelTest?.onItem?.(item, mod.id);
-    attempts = 0; hints = 0; recorded = false; locked = false; finScene = null;
+    attempts = 0; hints = 0; erreurs = 0; aides = 0; question = ""; recorded = false; locked = false; finScene = null;
     hote?.expr("content");
     tipText.innerHTML = `<b>Astuce parent</b> : ${mod.tip(item)}`;
     stage.replaceChildren();
@@ -363,8 +391,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     if (!current) return;
     stopReading();
     const run = reading;
-    const list = optionsInPrompt(options, current.prompt) ? [] : options;
-    speech.say(current.prompt).then(async () => {
+    const list = optionsInPrompt(options, aDire()) ? [] : options;
+    speech.say(aDire()).then(async () => {
       if (run !== reading) return;
       // la question a été dite jusqu'au bout : les réponses s'éveillent (celles qui s'écoutent : une fois dites, plus bas)
       const aEcouter = !!current?.pause && list.length > 0;
@@ -380,6 +408,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     readingOptions = true;
     for (const o of list) {
       if (run !== reading || !alive || locked || !o.el.isConnected) break;
+      if (o.el.style.pointerEvents === "none") continue; // une aide l'a écartée : elle ne se lit plus
       o.el.classList.add("saying");
       await speech.say(o.text);
       o.el.classList.remove("saying");
@@ -420,6 +449,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
 
   function answer(correct: boolean, el: Element | null, retry?: string) {
     if (!alive || locked || !current) return; // écran quitté : une animation en retard ne répond plus à sa place
+    if (fenetre) { enAttente.push(() => answer(correct, el, retry)); return; }
     stopReading();
     speech.stop();
     if (!recorded) { record(correct); recorded = true; }
@@ -430,7 +460,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       sfx.success();
       hote?.expr("rieur", true);
       if (el) el.classList.add("right");
-      const firstTry = attempts === 0 && hints === 0;
+      const firstTry = erreurs === 0 && aides === 0;
       // Petite fête (une scène différente à chaque fois) ; la grande pour la dernière réussite de l'activité. Lot F : la
       // scène de l'exercice joue sa fin (le théâtre animé) ; on l'attend, 4 s au plus, avant l'exercice suivant, et la
       // grande fête ne la recouvre qu'une fois jouée ; si Pico joue sur la scène, il ne monte pas aussi dans la fête.
@@ -442,7 +472,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       summary.items++; summary.last = current;
       if (firstTry) summary.firstTry++; else summary.helped++;
       errorsInRow = 0;
-      mod.onResult?.(current, attempts === 0, ctx, summary, hints);
+      mod.onResult?.(current, erreurs === 0, ctx, summary, aides);
       app.save();
       const line = mod.success?.(current);
       const pool = firstTry ? PRAISE : PRAISE_AFTER_EFFORT;
@@ -454,7 +484,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       const spoken = speech.say(text).then(() => (parent ? voice.play(clip) : undefined));
       Promise.all([spoken, fin, partyP.then((pa) => pa.done)]).then(() => partyP).then((pa) => { pa.end(); return sleep(250); }).then(() => { index++; next(); });
     } else {
-      attempts++; summary.errors++; errorsInRow++;
+      attempts++; erreurs++; summary.errors++; errorsInRow++;
       sfx.soft();
       if (el) wobble(el);
       hote?.expr("doux", false, 1800);
@@ -479,6 +509,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     stopReading();
     reveiller();
     hints = Math.min(4, target ?? hints + 1);
+    aides = Math.max(aides, hints);
     const text = mod.hint(current, hints, view);
     hote?.expr("pensif", false, 2600);
     if (text) { const dit = speech.say(text); if (hints < 4) redireReponses(dit); }
@@ -491,12 +522,13 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
         h("p", { class: "title", style: "font-size:28px;margin:0" }, "On fait une petite pause avec Pico ?"),
         h("div", { class: "row" },
           h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); exit(summary.items > 0 ? summary : null, "calm"); } }, "Oui, une pause"),
-          h("button", { type: "button", class: "bigbtn alt", onclick: () => { ov.remove(); giveHint(Math.max(hints + 1, 2)); } }, "Je continue"))));
-    screen.appendChild(ov);
+          h("button", { type: "button", class: "bigbtn alt", onclick: () => { fermer(); giveHint(Math.max(hints + 1, 2)); } }, "Je continue"))));
+    ouvrir(ov);
     speech.say("Ce n'est pas facile ! On fait une petite pause avec Pico, ou tu continues ?");
   }
 
   function askExit() {
+    if (fenetre) return;
     // la question et les réponses se taisent : sinon, une réponse coupait « Tu veux revenir à la carte ? »
     const coupee = ecoute;
     stopReading();
@@ -507,8 +539,8 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
           // pendant la scène de la fin, les exercices sont faits : la partie compte comme finie (la gommette arrive)
           h("button", { type: "button", class: "bigbtn", onclick: () => { ov.remove(); finish(!clos); } }, "Oui"),
           // la question n'avait pas fini d'être posée (« Répondre après la question ») : Plume la reprend, les réponses s'éveillent après
-          h("button", { type: "button", class: "bigbtn alt", onclick: () => { ov.remove(); if (coupee && ecoute) sayPrompt(); } }, "Non, je reste"))));
-    screen.appendChild(ov);
+          h("button", { type: "button", class: "bigbtn alt", onclick: () => { fermer(); if (coupee && ecoute) sayPrompt(); } }, "Non, je reste"))));
+    ouvrir(ov);
     speech.say("Tu veux revenir à la carte ?");
   }
 

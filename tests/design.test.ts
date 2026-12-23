@@ -1,7 +1,7 @@
 // Système de design : contrastes, couleurs d'îles inchangées, variables complètes, mouvements dans les repères.
 import { expect, test } from "bun:test";
 import { DOMAINS } from "../src/core";
-import { ISLANDS } from "../src/art_static";
+import { ISLANDS } from "../src/carte";
 import { CSS_COMPOSANTS } from "../src/design/composants";
 import { CIBLES, ILES, MOUVEMENTS, NEUTRES, ORDRE_ILES, POLICES, RETOURS, TEXTES, contraste, pairesDeTexte, variablesCSS } from "../src/design/jetons";
 
@@ -18,11 +18,11 @@ test("le calcul de contraste suit la norme (noir sur blanc : 21 pour 1)", () => 
 });
 
 test("les couleurs d'îles sont celles que l'enfant connaît, en quatre tons", () => {
-  expect(ORDRE_ILES.length).toBe(7);
+  expect(ORDRE_ILES.length).toBe(8);
+  expect(ISLANDS.map((i) => i.id).sort()).toEqual([...ORDRE_ILES].sort());
   for (const isl of ISLANDS) {
     const t = ILES[isl.id as keyof typeof ILES];
     expect(t.vif).toBe(isl.color);
-    expect(t.clair).toBe(isl.tint);
   }
   for (const d of DOMAINS) expect(ILES[d.island as keyof typeof ILES].vif).toBe(d.color);
   for (const id of ORDRE_ILES) {

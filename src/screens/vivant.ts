@@ -5,7 +5,8 @@
 //   l'hôte salue quand Plume dit qu'il fait coucou (Basile agite le bras, les autres sautillent).
 // - Des surprises rares, une à la fois, toutes les 20 à 60 secondes : le dauphin, la baleine au loin, les oiseaux, et celle
 //   de l'île (le poisson de l'étang et le saut de la grenouille, le souffle de Mona, le ballon de Rico, la grosse bouffée
-//   du volcan, l'arc-en-ciel, les cœurs de Pico, le voilier du Port).
+//   du volcan, l'arc-en-ciel, les cœurs de Pico, le voilier du Port, l'étoile filante de Nova).
+// - Sur l'île du Ciel, la nuit tombe : les étincelles sont des étoiles du ciel, et des lucioles volent à la place des papillons.
 // - Le décor répond au toucher : l'hôte sautille, le palmier se secoue, le bateau tangue. Ce qui est posé sur un lieu (la
 //   grenouille sur l'étang, la fumée au-dessus du petit volcan) ouvre ce lieu, comme le reste de son dessin.
 // Garde-fous : Plume reste l'élément le plus calme (tout ce qui bouge en continu va moins vite qu'elle ; seules les
@@ -175,7 +176,7 @@ export function decorVivant(d: DecorIle, cadre: HTMLElement, env: Partial<Enviro
   }
   (v.papillons ?? []).forEach(([x, y], i) => {
     const p = boiteVide(`viv-papillon v${i + 1}`, [x - 16, y - 16, 32, 32]);
-    p.appendChild(sujet(i % 2 ? "papillon-rose" : "papillon-jaune", 16, 16, 0.8, "viv-ailes"));
+    p.appendChild(v.nuit ? sujet("luciole", 16, 16, 1, "viv-lueur") : sujet(i % 2 ? "papillon-rose" : "papillon-jaune", 16, 16, 0.8, "viv-ailes"));
     haut.push(p);
   });
 
@@ -245,6 +246,12 @@ export function decorVivant(d: DecorIle, cadre: HTMLElement, env: Partial<Enviro
       const el = boiteVide("viv-surprise viv-voilier", [1250, y - 52, 56, 54]);
       el.appendChild(sujet("voilier", 28, 27, 0.6, "b"));
       ajouter({ nom: "voilier", el, duree: 16000 }, "fond");
+    } else if (sp.type === "etoile-filante") {
+      // elle traverse le ciel, de droite à gauche, vers la mer (point : là où sa tête apparaît)
+      const im = ELEMENTS["vivant/etoile-filante"], [W, H] = im.cadre!;
+      const el = boiteVide("viv-surprise viv-filante", [x - 24, y - 66, W, H]);
+      el.appendChild(poser(img(im, "viv f"), im.boite));
+      ajouter({ nom: "etoile-filante", el, duree: 1700 }, "fond");
     }
   }
   if (grenouilleEl) ajouter({ nom: "grenouille", el: grenouilleEl, duree: 1400 }); // elle est déjà posée sur l'île
@@ -459,6 +466,12 @@ ${arc("viv-bond", 18, 34, 22)}
 .viv-coeurs.joue .c{animation:viv-coeur 3000ms ease-out both}
 @keyframes viv-croise{from{transform:translateX(0)}to{transform:translateX(-1380px)}}
 .viv-voilier.joue{animation:viv-croise 16000ms linear both}
+/* l'étoile filante de l'île du Ciel, le long de sa traîne ; les lucioles, dont la lumière va et vient lentement */
+@keyframes viv-file{0%{opacity:0;transform:translate(0,0)}14%,68%{opacity:1}100%{opacity:0;transform:translate(-400px,114px)}}
+.viv-filante .f{opacity:0}
+.viv-filante.joue .f{animation:viv-file 1500ms ease-in both}
+@keyframes viv-lueur{from{opacity:.25}to{opacity:1}}
+.viv-papillon .viv-lueur{animation:viv-lueur 2600ms ${M.courbes.calme} infinite alternate}
 /* « Réduire les animations » : le décor reste immobile (la règle générale arrête tout) ; la fumée des volcans reste
    visible, posée ; les surprises ne jouent pas */
 @media (prefers-reduced-motion:reduce){.viv-fumee{opacity:.85;transform:translate(var(--rx),var(--ry)) scale(var(--rs))}.viv-surprise{display:none}}

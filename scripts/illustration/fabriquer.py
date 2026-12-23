@@ -20,7 +20,7 @@ import importlib, importlib.util
 
 # Éléments isolés des livraisons 2 à 4 bis (une image chacun) : module → ELEMENTS {nom: cadre, dessin, options}.
 MODULES_ELEMENTS = ["activites", "fetes", "carte", "accueil", "visages", "fin", "calme", "jeux", "jeux_mots", "jeux_decouvertes", "jeux_enigmes", "vivant", "pictos", "figurines",
-                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene"]
+                    "volcan_vivant", "marionnettes", "goutte_vivante", "centre_tri", "theatre_scene", "corps", "espace"]
 def tous_elements(quoi=None):
     out = {}
     for m in MODULES_ELEMENTS:
@@ -44,7 +44,7 @@ def _hote(fn, sol):
 
 # Les hôtes qui accueillent l'enfant dans une activité (src/activities : « host ») : eux seuls respirent et clignent
 # des yeux à côté du jeu (src/host.ts, hoteActivite).
-HOTES_ACTIVITE = {"basile", "mona", "rico", "octave", "pico", "octave-volcan"}
+HOTES_ACTIVITE = {"basile", "mona", "rico", "octave", "pico", "octave-volcan", "nova"}
 PERSOS = {
     "basile": dict(dessin=lambda R, x, y, s, expr, salut: P.basile(R, x, y, s, wave=salut, expr=expr), s=1.1, cadre=(300, 360), sol=103, ombre=(64, 11)),
     "mona": dict(dessin=_hote(H.mona, 0), s=1.0, cadre=(320, 260), sol=None),
@@ -55,6 +55,7 @@ PERSOS = {
     "octave-volcan": dict(dessin=lambda R, x, y, s, expr, salut: H.octave(R, x, y, s, expr=expr, salut=salut, combi=True), s=1.0, cadre=(300, 320), sol=140, ombre=(70, 12)),
     "kiki": dict(dessin=_hote(H.kiki, 81), s=1.0, cadre=(320, 280), sol=81, ombre=(84, 9)),
     "pico": dict(dessin=_hote(H.pico, 85), s=1.15, cadre=(300, 340), sol=85, ombre=(60, 11)),
+    "nova": dict(dessin=_hote(H.nova, 92), s=1.15, cadre=(300, 340), sol=92, ombre=(58, 10)),  # livraison 6, lot 3
 }
 PLUME_S, PLUME_CADRE = 0.9, (360, 300)
 
@@ -170,8 +171,8 @@ def calques_vivants(ile, disp, d, A, note, lieux):
     if note.get("reflets"):
         for k, g in (("a", 5), ("b", 17)):
             calque(f"reflets-{k}", lambda R, g=g: V.reflets(R, note, g), "reflets")
-    for k, (x, y, s, sd) in enumerate(note.get("nuages", []), 1):
-        calque(f"nuage-{k}", lambda R, x=x, y=y, s=s, sd=sd: D.cloud(R, x, y, s, sd), "nuage")
+    for k, (x, y, s, sd, *c) in enumerate(note.get("nuages", []), 1):
+        calque(f"nuage-{k}", lambda R, x=x, y=y, s=s, sd=sd, c=c: D.cloud(R, x, y, s, sd, *c), "nuage")
     # les palmes des palmiers, qui se balancent autour du haut du tronc
     for k, (x, y, s, lean, sd, flip) in enumerate(note.get("palmiers", []), 1):
         sg = -1 if flip else 1
@@ -193,13 +194,14 @@ def calques_vivants(ile, disp, d, A, note, lieux):
     eviter = [plume, *pastilles]
     boites = [l["boite"] for l in lieux.values()] + [animes[n]["boite"] for n in animes if animes[n]["role"] in ("hote", "bateau")]
     places = {
-        "etincelles": V.places_mer(note, 5, 11, eviter=eviter),
+        # sur une île de nuit, ce sont les étoiles du ciel qui scintillent, aux places que donne la disposition
+        "etincelles": viv.get("etincelles") or V.places_mer(note, 5, 11, eviter=eviter),
         "dauphin": V.place_saut(note, [plume]),
         "baleine": V.place_baleine(note, [plume]),
         "papillons": V.places_papillons(note, boites, eviter),
         "fumees": [list(p) for p in note.get("fumees", [])],
     }
-    for k in ("fumeeLieu", "surprise"):
+    for k in ("fumeeLieu", "surprise", "nuit"):
         if k in viv:
             places[k] = viv[k]
     return animes, places
@@ -224,6 +226,11 @@ def elements(cat, quoi):
         t = time.time()
         opaque = e.get("opaque", False)
         col, a = (A.opaque if opaque else A.rgba)(e["dessin"])
+        if e.get("fondu"):  # un dessin coupé (un poignet, un cou) s'efface en douceur : ("haut" ou "bas", hauteur)
+            cote, ht = e["fondu"]
+            r = np.clip((np.arange(a.shape[0]) + 0.5) / (ht * A.S), 0, 1)
+            r = (r * r * (3 - 2 * r))[:, None] if cote == "haut" else (r * r * (3 - 2 * r))[::-1, None]
+            a = a * r
         fichier = f"{nom}.webp"
         boite = A.enregistrer(SORTIE / fichier, col, a, opaque=opaque, qualite=e.get("qualite", 86 if not opaque else 80))
         if e.get("decalage"):
@@ -235,8 +242,13 @@ def elements(cat, quoi):
             ent["rendu"] = A.S  # échelle de rendu, si ce n'est pas 2 (les dessins repeints de la livraison 4 bis)
         if e.get("points"):
             ent["points"] = {k: rel(boite, *pt) for k, pt in e["points"].items()}
-        if e.get("infos"):
-            ent["infos"] = e["infos"]
+        # infos : des nombres et des textes ; zones (contours SVG à toucher), pivots et trajet : le corps (lot 3)
+        inf = dict(e.get("infos") or {})
+        for c in ("zones", "pivots", "trajet"):
+            if inf.get(c):
+                ent[c] = inf.pop(c)
+        if inf:
+            ent["infos"] = inf
         out[nom] = ent
         print(f"  {fichier:42} {boite}  {round(time.time() - t, 1)} s")
 
@@ -246,7 +258,7 @@ def nettoyer(cat, quoi):
     for d in cat["iles"].values():
         gardes |= {d["base"]["fichier"]} | {x["fichier"] for k in ("remplissages", "lieux", "animes") for x in d[k].values()}
     parties = ["personnages", "iles"] + ["activites", "gommettes", "fetes", "carte", "accueil", "visages", "fin", "calme", "vivant", "goutte", "dechets", "tri", "monde", "volcan", "mots", "figurines",
-                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri", "theatre"]
+                                         "volcan-vivant", "marionnettes", "goutte-vivante", "centre-tri", "theatre", "corps", "espace"]
     for partie in parties:
         if not (SORTIE / partie).exists() or (partie == "personnages" and partie not in quoi) or (partie == "iles" and "iles" not in quoi and not ({q for q in quoi if q in I.DISPOSITIONS})):
             continue
@@ -266,11 +278,13 @@ def ecrire_ts(cat):
         "// de l'image si ce n'est pas 2 (les dessins repeints de la livraison 4 bis, plus fins).",
         "export type Boite = [number, number, number, number];",
         "// role : ce que fait un calque du décor vivant d'une île (nuage, palmes, reflets, hote, cligne, bateau, bras, grenouille).",
-        "export interface ImageCadree { fichier: string; boite: Boite; cadre?: [number, number]; ancre?: [number, number]; echelle?: number; pivot?: [number, number]; points?: Record<string, [number, number]>; infos?: Record<string, number | string>; role?: string; rendu?: number }",
+        "export interface ImageCadree { fichier: string; boite: Boite; cadre?: [number, number]; ancre?: [number, number]; echelle?: number; pivot?: [number, number]; points?: Record<string, [number, number]>; infos?: Record<string, number | string>; zones?: Record<string, string>; pivots?: Record<string, [number, number]>; trajet?: Record<string, [number, number][]>; role?: string; rendu?: number }",
         "// Décor vivant d'une île (livraison 4) : les places des petits sujets (px CSS dans le cadre de l'île) et sa surprise.",
         "export interface VivantIle {",
         "  etincelles?: [number, number][]; dauphin?: [number, number] | null; baleine?: [number, number] | null; papillons?: [number, number][];",
         "  fumees?: [number, number][]; fumeeLieu?: [number, number][]; surprise?: { type: string; point: [number, number] };",
+        "  /** la nuit tombe sur cette île : les étincelles sont dans le ciel, des lucioles remplacent les papillons */",
+        "  nuit?: boolean;",
         "}",
         "export interface DecorIle {",
         "  cadre: [number, number]; base: ImageCadree; remplissages: Record<string, ImageCadree>; lieux: Record<string, ImageCadree>; animes: Record<string, ImageCadree>;",
