@@ -115,8 +115,9 @@ BRAS_RICO = {
     "decu": (((156, 154), (166, 186), (162, 214)), ((64, 154), (54, 186), (58, 214))),
 }
 
-def rico(R, x, y, s=1.0, expr="content", salut=False, pose=None):
-    """Rico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 270. pose : voir BRAS_RICO."""
+def rico(R, x, y, s=1.0, expr="content", salut=False, pose=None, foulard=True):
+    """Rico debout, de face, (x, y) = milieu du ventre. Repère local ~ 220 x 270. pose : voir BRAS_RICO. foulard : le sien ;
+    ses cousins n'en ont pas (cassetetes.py)."""
     expr = expr_de(expr)
     E = EXPRESSIONS[expr]
     R.push(Affine.T(x, y) @ Affine.S(s) @ Affine.T(-110, -170))
@@ -168,12 +169,13 @@ def rico(R, x, y, s=1.0, expr="content", salut=False, pose=None):
         R.paint(R.mask(ellipse(cx, 120, 7, 4.5)), "#EDA0AC", Mat(flat=True))
     mouth(R, 110, 123, 18, E["bouche"], ink="#3A3F52")
     # foulard violet à pois, noué au cou
-    tour = R.mask(ribbon(stroke_pts([(70, 134), (110, 146), (150, 134)], n=10), np.full(21, 7.0)))
-    pointe = R.mask(catmull([(86, 140), (134, 140), (112, 170, "c")]))
-    pois = m_union(*[R.mask(circle(px, py, 2.6)) for px, py in ((100, 148), (118, 150), (110, 160), (126, 144), (94, 140))])
-    fm = m_union(tour, pointe)
-    part(R, fm, FOULARD, Mat(puff=6, profile="pillow", line_w=1.4, spec=0.05), decal=[(m_clip(pois, fm), "#E6DEFA", 0.0)])
-    part(R, R.mask(ellipse(110, 142, 9, 7)), FOULARD_D, Mat(puff=4, profile="pillow", line_w=1.2), shadow=False)
+    if foulard:
+        tour = R.mask(ribbon(stroke_pts([(70, 134), (110, 146), (150, 134)], n=10), np.full(21, 7.0)))
+        pointe = R.mask(catmull([(86, 140), (134, 140), (112, 170, "c")]))
+        pois = m_union(*[R.mask(circle(px, py, 2.6)) for px, py in ((100, 148), (118, 150), (110, 160), (126, 144), (94, 140))])
+        fm = m_union(tour, pointe)
+        part(R, fm, FOULARD, Mat(puff=6, profile="pillow", line_w=1.4, spec=0.05), decal=[(m_clip(pois, fm), "#E6DEFA", 0.0)])
+        part(R, R.mask(ellipse(110, 142, 9, 7)), FOULARD_D, Mat(puff=4, profile="pillow", line_w=1.2), shadow=False)
     # bras : mains sombres de raton laveur
     if pose in BRAS_RICO:
         for pts in BRAS_RICO[pose]:

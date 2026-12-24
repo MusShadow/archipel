@@ -8,7 +8,7 @@ import { accent, boutonRond } from "./design/composants";
 import { MOUVEMENTS, type IleId } from "./design/jetons";
 import { DECORS_ILES, PERSONNAGES } from "./illustrations";
 import { urlImage } from "./images";
-import { dots, h, icon, sleep, wobble } from "./ui";
+import { dots, h, icon, sleep, wobble, insecables } from "./ui";
 import { imagerEmojis } from "./lexique";
 import { aMusique, nombreDeSons } from "./musique";
 import { exercicesPartie, niveauMax } from "./parcours";
@@ -16,7 +16,9 @@ import { sansSons } from "./voix";
 
 // pause (livraison 6, lot 2) : après la question, le temps de répondre tout haut avant que Plume lise les réponses (ms) ;
 // ces réponses s'écoutent (les coquillages de Mona) : avec « Répondre après la question », elles s'éveillent une fois dites.
-export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number; pause?: number }
+// relire (lot 6) : quand ces réponses sont-elles redites ? « erreur » : après une erreur, pas après une aide (les enquêtes de Rico :
+// l'aide redit déjà un indice). « aide » : après une aide, pas après une erreur (la tour : l'erreur redit l'indice qu'elle contredit).
+export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number; pause?: number; relire?: "erreur" | "aide" }
 // objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
 export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
 // finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
@@ -43,6 +45,9 @@ export interface ActivityModule<I extends Item = Item> {
   generate(level: number, ctx: Ctx): I;
   render(item: I, view: View): void;
   hint(item: I, step: number, view: View): string;
+  /** la sorte d'un exercice (ranger, peser…) : elle se tire d'abord, comme le niveau la dose, puis on cherche le plus frais de cette
+   *  sorte (pas celui d'hier). Sans cela, la sorte qui a le plus d'exercices différents finit par prendre toute la place. */
+  sorte?(item: I): string;
   intro?(item: I, ctx: Ctx): { text: string; el: HTMLElement } | null;
   /** l'exercice est réussi ; firstTry : sans erreur ; aides : le nombre d'aides reçues (0 : tout seul) */
   onResult?(item: I, firstTry: boolean, ctx: Ctx, summary: RoundSummary, aides?: number): void;
@@ -107,6 +112,9 @@ const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 // vu. Si tout a déjà été vu à ce niveau, on reprend celui qui a été vu il y a le plus longtemps, s'il date d'une séance
 // précédente ; s'il date de celle-ci (peu de mots connus, par exemple), on cherche un exercice nouveau aux niveaux en
 // dessous (une révision), sinon on reprend le plus ancien.
+// Une activité dit de quelle `sorte` est chaque exercice : la sorte se tire alors d'abord, puis le plus frais de cette sorte. Mais
+// une sorte qui n'a que deux ou trois exercices ne les redonne pas d'un jour à l'autre : il faut un jour et demi.
+const REPOS_SORTE = 1.5 * 86400000;
 let seenStamp = 0;
 const tampon = () => (seenStamp = Math.max(Date.now(), seenStamp + 1)); // une date, toujours croissante
 // L'identité d'un exercice, en court (une empreinte) : la mémoire des séances passées reste légère dans le profil.
@@ -115,6 +123,16 @@ export const identityOf = (mod: ActivityModule<any>, it: Item) => empreinte(Stri
 export function freshItem<I extends Item>(mod: ActivityModule<I>, level: number, ctx: Ctx, seen: Record<string, number>, tries = 80, debutSeance = 0): I {
   let best: I | null = null, bestAt = Infinity, revision: I | null = null, revisionAt = Infinity;
   const keep = (it: I) => { seen[identityOf(mod, it)] = tampon(); return it; };
+  if (mod.sorte) {
+    let sorte = "", frais: I | null = null, vuLe = Infinity;
+    for (let t = 0; t < tries; t++) {
+      const it = mod.generate(level, ctx), s = mod.sorte(it), at = (sorte ||= s) === s ? seen[identityOf(mod, it)] ?? -1 : Infinity;
+      if (at < 0) return keep(it);
+      if (at < vuLe) { frais = it; vuLe = at; }
+    }
+    // (le plus ancien de cette sorte a été vu tout à l'heure, ou hier : la suite cherche parmi les autres)
+    if (frais && vuLe < debutSeance - REPOS_SORTE) return keep(frais);
+  }
   for (let lv = level; lv >= 1; lv--) {
     for (let t = 0; t < (lv === level ? tries : 40); t++) {
       const it = mod.generate(lv, ctx);
@@ -291,7 +309,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     scene = sc; indicesScene = 0;
     dotsHost.replaceChildren(dots(total, index));
     hote?.expr("content");
-    tipText.innerHTML = sc.astuce ? `<b>Astuce parent</b> : ${sc.astuce}` : "";
+    tipText.innerHTML = sc.astuce ? insecables(`<b>Astuce parent</b> : ${sc.astuce}`) : "";
     stage.replaceChildren(h("div", { class: "scene-partie", "data-scene": sc.nom }, sc.el));
     unSeulHote();
     test?.onScene?.(sc.nom);
@@ -326,7 +344,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     (globalThis as any).__archipelTest?.onItem?.(item, mod.id);
     attempts = 0; hints = 0; erreurs = 0; aides = 0; question = ""; recorded = false; locked = false; finScene = null;
     hote?.expr("content");
-    tipText.innerHTML = `<b>Astuce parent</b> : ${mod.tip(item)}`;
+    tipText.innerHTML = insecables(`<b>Astuce parent</b> : ${mod.tip(item)}`);
     stage.replaceChildren();
     const intro = mod.intro?.(item, ctx);
     if (intro) {
@@ -529,13 +547,14 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
       if (el) wobble(el);
       hote?.expr("doux", false, 1800);
       if (errorsInRow >= 4) { errorsInRow = 0; offerCalm(); return; }
-      if (attempts >= 3) giveHint(4);
-      else if (attempts === 2) giveHint(Math.max(hints + 1, 2));
-      else redireReponses(speech.say(retry ?? pick(RETRY)));
+      if (attempts >= 3) giveHint(4, true);
+      else if (attempts === 2) giveHint(Math.max(hints + 1, 2), true);
+      else { const dit = speech.say(retry ?? pick(RETRY)); if (current.relire !== "aide") redireReponses(dit); }
     }
   }
 
-  function giveHint(target?: number) {
+  /** erreur : l'aide vient d'une erreur, qu'elle redit d'abord */
+  function giveHint(target?: number, erreur = false) {
     if (!alive) return;
     if (scene) {
       indicesScene = Math.min(4, target ?? indicesScene + 1);
@@ -552,7 +571,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
     aides = Math.max(aides, hints);
     const text = mod.hint(current, hints, view);
     hote?.expr("pensif", false, 2600);
-    if (text) { const dit = speech.say(text); if (hints < 4) redireReponses(dit); }
+    if (text) { const dit = speech.say(text); if (hints < 4 && (!current.relire || (current.relire === "aide" && !erreur))) redireReponses(dit); }
   }
 
   function offerCalm() {

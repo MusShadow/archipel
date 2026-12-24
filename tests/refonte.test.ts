@@ -124,7 +124,7 @@ describe("écran de l'île", () => {
         const p = DECORS_ILES[ile.id].perchoirs?.[id];
         if (p) { perches++; expect([id, Math.round(bulle.x - p[0]), Math.round(bulle.y - p[1])]).toEqual([id, p[2], p[3]]); }
       }
-      expect(vus).toBe(30); expect(perches).toBeGreaterThanOrEqual(5);
+      expect(vus).toBe(31); expect(perches).toBeGreaterThanOrEqual(5);
     } finally { for (const [n, d] of Object.entries(avant)) { if (d) Object.defineProperty(HTMLElement.prototype, n, d); else delete (HTMLElement.prototype as unknown as Record<string, unknown>)[n]; } document.body.replaceChildren(); }
   });
 });

@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre" | "cassetetes";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -65,6 +65,12 @@ export const SKILLS: SkillDef[] = [
   { id: "ENIG.DEBUG", domain: "enigmes", label: "Trouver l'erreur dans un programme", palier: 3, dRef: 1.3, activity: "bip" },
   { id: "ENIG.MOTIFS", domain: "enigmes", label: "Continuer et corriger des suites", palier: 1, dRef: 0, activity: "motifs" },
   { id: "ENIG.MATRICES", domain: "enigmes", label: "Compléter un tableau à double entrée", palier: 3, dRef: 1.3, activity: "motifs" },
+  // « Les casse-têtes de Rico » (livraison 6, lot 6)
+  { id: "ENIG.RANGER", domain: "enigmes", label: "Ranger du plus petit au plus grand", palier: 1, dRef: -0.3, activity: "cassetetes" },
+  { id: "ENIG.FAMILLES", domain: "enigmes", label: "Trouver ce qui va ensemble, et l'intrus", palier: 1, dRef: -0.1, activity: "cassetetes" },
+  { id: "ENIG.BALANCE", domain: "enigmes", label: "Comparer des poids avec une balance", palier: 2, dRef: 0.6, activity: "cassetetes" },
+  { id: "ENIG.GRILLE", domain: "enigmes", label: "Compléter une grille sans répéter une image", palier: 2, dRef: 1, activity: "cassetetes" },
+  { id: "ENIG.DEDUIRE", domain: "enigmes", label: "Trouver qui c'est, avec des indices", palier: 3, dRef: 1.5, activity: "cassetetes" },
   { id: "DECOUV.FLOTTE", domain: "decouvertes", label: "Prédire, tester : flotte ou coule ?", palier: 1, dRef: 0.2, activity: "flotte" },
   { id: "DECOUV.EAU.CYCLE", domain: "decouvertes", label: "Le voyage de l'eau dans la nature : mer, vapeur, nuage, pluie, rivière", palier: 1, dRef: -0.3, activity: "goutte" },
   { id: "DECOUV.EAU.ETATS", domain: "decouvertes", label: "Glace, eau, vapeur : ce que font le chaud et le froid", palier: 2, dRef: 0.3, activity: "goutte" },

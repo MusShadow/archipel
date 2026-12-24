@@ -360,9 +360,9 @@
 "spelling": null
 },
 "c'est le reflet du flamant rose|.": {
-"h": "a25eab31a1b59401",
-"say": "C'est le reflet du flamant rose.",
-"per": 0.0,
+"h": "8f6dcfd998e303f3",
+"say": "C'est le reflet du flaman rose.",
+"per": 0.053,
 "spelling": null
 },
 "c'est le reflet du manchot|.": {
@@ -390,8 +390,8 @@
 "spelling": null
 },
 "c'est un cerf-volant|.": {
-"h": "4ca5929a4824f7c2",
-"say": "C'est un cerf-volant !",
+"h": "93e439eb6aeee4e8",
+"say": "C'est un serre-volant !",
 "per": 0.0,
 "spelling": null
 },
@@ -822,9 +822,9 @@
 "spelling": null
 },
 "ça c'est la moitié du tournesol|.": {
-"h": "6dbd4a338fac7591",
-"say": "Ça, c'est la moitié du tournesol.",
-"per": 0.045,
+"h": "5e348e7d6f771a1f",
+"say": "Ça, c'est la moitié du tournessole.",
+"per": 0.0,
 "spelling": null
 },
 "ça c'est la sanza|.": {
@@ -1002,9 +1002,9 @@
 "spelling": null
 },
 "ça c'est le reflet du flamant rose|.": {
-"h": "6b6cbf59484e2499",
-"say": "Ça, c'est le reflet du flamant rose.",
-"per": 0.0,
+"h": "520a3fc2d593fe74",
+"say": "Ça, c'est le reflet du flaman rose.",
+"per": 0.048,
 "spelling": null
 },
 "ça c'est le reflet du manchot|.": {
@@ -2375,12 +2375,6 @@
 "per": 0.0,
 "spelling": null
 },
-"lequel est le plus court|?": {
-"h": "5952a4cf3df1f715",
-"say": "Lequel est le plus court ?",
-"per": 0.0,
-"spelling": null
-},
 "lequel est le plus doux|?": {
 "h": "da66590cafd32966",
 "say": "Lequel est le plus doux ?",
@@ -2456,12 +2450,6 @@
 "les vents on souffle de l'air dedans|.": {
 "h": "1d3a28a7f54856a6",
 "say": "Les vents, on souffle de l'air dedans.",
-"per": 0.0,
-"spelling": null
-},
-"maintenant à toi de jouer|.": {
-"h": "f2759ba9b3a0df27",
-"say": "Maintenant, à toi de jouer !",
 "per": 0.0,
 "spelling": null
 },
@@ -4062,8 +4050,8 @@
 "spelling": null
 },
 "un petit oiseau fait un son aigu|.": {
-"h": "e5f0618070dc53ca",
-"say": "Un petit oiseau fait un son aigu.",
+"h": "1045e07b3dbd275a",
+"say": "Un petite oiseau fait un son aigu.",
 "per": 0.0,
 "spelling": null
 },
@@ -4722,9 +4710,9 @@
 "spelling": null
 },
 "voici la moitié du tournesol|.": {
-"h": "2aed57f121a0f7bb",
-"say": "Voici la moitié du tournesol.",
-"per": 0.043,
+"h": "1b73fb1e6762ea68",
+"say": "Voici la moitié du tournessole.",
+"per": 0.0,
 "spelling": null
 },
 "voici la montagne|.": {
@@ -4848,8 +4836,8 @@
 "spelling": null
 },
 "voici le flamant rose|.": {
-"h": "9a6d4d72de3ac6e1",
-"say": "Voici le flamant rose.",
+"h": "d311708d7fb63cd2",
+"say": "Voici le flaman rose.",
 "per": 0.0,
 "spelling": null
 },
@@ -5598,9 +5586,9 @@
 "spelling": null
 },
 "voilà le tournesol en entier|.": {
-"h": "029341eafeaef6e4",
-"say": "Voilà le tournesol en entier.",
-"per": 0.048,
+"h": "511a092b9b7c529e",
+"say": "Voilà le tournessole en entier.",
+"per": 0.0,
 "spelling": null
 },
 "voilà le triangle|.": {
@@ -10781,12 +10769,6 @@
 "per": 0.0,
 "spelling": null
 },
-"il y a une image de moins|.": {
-"h": "8f8716bc541ad2c2",
-"say": "Il y a une image de moins.",
-"per": 0.0,
-"spelling": null
-},
 "il y a une réponse de moins|.": {
 "h": "cdf3b8a397e37cf1",
 "say": "Il y a une réponse de moins.",
@@ -10812,9 +10794,9 @@
 "spelling": null
 },
 "je suis couverte de poussière rouillée et des robots roulent sur moi|.": {
-"h": "8ea22f2ccb550bd4",
-"say": "Je suis couverte de poussière rouillée, et des robots roulent sur moi.",
-"per": 0.0,
+"h": "97a28511cc7934b4",
+"say": "Je suis couverte de poussière rouillée, et des robots roule sur moi.",
+"per": 0.026,
 "spelling": null
 },
 "je suis la plus chaude des huit planètes mon air très épais garde la chaleur|.": {
@@ -14012,12 +13994,6 @@
 "regarde bien la petite|.": {
 "h": "e378b349d3d9e943",
 "say": "Regarde bien la petite.",
-"per": 0.0,
-"spelling": null
-},
-"regarde bien les autres|.": {
-"h": "790e37240f2ed1ff",
-"say": "Regarde bien les autres.",
 "per": 0.0,
 "spelling": null
 },
@@ -23604,8 +23580,8 @@
 "spelling": null
 },
 "aigu comme un petit oiseau|.": {
-"h": "f115fe4f9131cd08",
-"say": "Aigu, comme un petit oiseau.",
+"h": "84dfb303264ab103",
+"say": "Aigu, comme un petite oiseau.",
 "per": 0.0,
 "spelling": null
 },
@@ -24203,6 +24179,24 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est la neige|.": {
+"h": "84db29c78d3c1965",
+"say": "Ça, c'est la neige.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la pluie|.": {
+"h": "dcdc8b258168f440",
+"say": "Ça, c'est la pluie.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le bain|.": {
+"h": "c6765dc6115491fc",
+"say": "Ça, c'est le bain.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est le cœur|.": {
 "h": "3e2e9421ca276b90",
 "say": "Ça, c'est le cœur.",
@@ -24569,6 +24563,24 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour ce que tu as pesé|.": {
+"h": "2cd8b2a8e3263331",
+"say": "Celle-ci, c'est pour ce que tu as pesé.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour ce qui va ensemble|.": {
+"h": "1ca5133ff41862a8",
+"say": "Celle-ci, c'est pour ce qui va ensemble.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour le détective que tu es|.": {
+"h": "bc56911fa7704c13",
+"say": "Celle-ci, c'est pour le détective que tu es.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour le drapeau de cuba que tu as découvert aujourd'hui|.": {
 "h": "dbb23483dcbd10c8",
 "say": "Celle-ci, c'est pour le drapeau de Cuba, que tu as découvert aujourd'hui.",
@@ -24899,6 +24911,12 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour les grilles que tu as remplies|.": {
+"h": "4955e55eb60fb3c2",
+"say": "Celle-ci, c'est pour les grilles que tu as remplies.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les lettres que tu as tracées avec mona|.": {
 "h": "cc51fae658799853",
 "say": "Celle-ci, c'est pour les lettres que tu as tracées avec Mona.",
@@ -25040,6 +25058,12 @@
 "celle-ci c'est pour tous les sauts bien comptés|.": {
 "h": "ef254fc5578047af",
 "say": "Celle-ci, c'est pour tous les sauts bien comptés.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour tout ce que tu as bien rangé|.": {
+"h": "41a69af334d78245",
+"say": "Celle-ci, c'est pour tout ce que tu as bien rangé.",
 "per": 0.0,
 "spelling": null
 },
@@ -25208,6 +25232,12 @@
 "citron|.": {
 "h": "71bfaf68ec49904d",
 "say": "citron",
+"per": 0.0,
+"spelling": null
+},
+"clac|.": {
+"h": "0fa3bdada208a91e",
+"say": "Clac !",
 "per": 0.0,
 "spelling": null
 },
@@ -26021,6 +26051,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et trouver avec des indices|.": {
+"h": "db1dcf8f9a767f82",
+"say": "et trouver avec des indices.",
+"per": 0.0,
+"spelling": null
+},
 "états-unis|.": {
 "h": "0ddaab890d191024",
 "say": "États-Unis",
@@ -26327,6 +26363,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a une image de moins|.": {
+"h": "8f8716bc541ad2c2",
+"say": "Il y a une image de moins.",
+"per": 0.0,
+"spelling": null
+},
 "ils s'éloignent avec les adultes|.": {
 "h": "9661386044f8944b",
 "say": "Ils s'éloignent avec les adultes.",
@@ -26574,8 +26616,8 @@
 "spelling": null
 },
 "kiwi|.": {
-"h": "c4c3ab94eff7e0ee",
-"say": "kiwi.",
+"h": "78e28ca77c1a6390",
+"say": "ki-oui.",
 "per": 0.0,
 "spelling": null
 },
@@ -28260,8 +28302,8 @@
 "spelling": null
 },
 "le short|.": {
-"h": "4812d77bfa54e1d2",
-"say": "Le short.",
+"h": "9b665be43b02b88f",
+"say": "Le chorte.",
 "per": 0.0,
 "spelling": null
 },
@@ -28368,9 +28410,9 @@
 "spelling": null
 },
 "le tournesol|.": {
-"h": "3c141269764129bf",
-"say": "le tournesol",
-"per": 0.071,
+"h": "238d39c3d0ab8502",
+"say": "le tournessole",
+"per": 0.0,
 "spelling": null
 },
 "le triangle|.": {
@@ -28487,6 +28529,12 @@
 "per": 0.0,
 "spelling": null
 },
+"lequel est le plus court|?": {
+"h": "5952a4cf3df1f715",
+"say": "Lequel est le plus court ?",
+"per": 0.0,
+"spelling": null
+},
 "lequel|?": {
 "h": "14401cedd277271b",
 "say": "Lequel ?",
@@ -28497,6 +28545,18 @@
 "h": "41a91359ba6645cd",
 "say": "Les branches à ronger.",
 "per": 0.083,
+"spelling": null
+},
+"les casse-têtes de rico|,": {
+"h": "5a0ad02f83ca3cda",
+"say": "Les casse-têtes de Rico,",
+"per": 0.0,
+"spelling": null
+},
+"les casse-têtes de rico|.": {
+"h": "0420d978342ee608",
+"say": "les casse-têtes de rico.",
+"per": 0.071,
 "spelling": null
 },
 "les cendres tombent|.": {
@@ -28868,6 +28928,12 @@
 "main|.": {
 "h": "a5c107d5c2cd707e",
 "say": "main.",
+"per": 0.0,
+"spelling": null
+},
+"maintenant à toi de jouer|.": {
+"h": "f2759ba9b3a0df27",
+"say": "Maintenant, à toi de jouer !",
 "per": 0.0,
 "spelling": null
 },
@@ -29723,6 +29789,12 @@
 "per": 0.0,
 "spelling": null
 },
+"peser|,": {
+"h": "55a5200ae85a7e70",
+"say": "peser,",
+"per": 0.0,
+"spelling": null
+},
 "pi|.": {
 "h": "944f04200d68e456",
 "say": "pi.",
@@ -30047,6 +30119,12 @@
 "per": 0.0,
 "spelling": null
 },
+"pour ranger|,": {
+"h": "b95cfe04ea618394",
+"say": "pour ranger,",
+"per": 0.0,
+"spelling": null
+},
 "pour reconnaître les formes plates|": {
 "h": "22d2bf99db6952b0",
 "say": "pour reconnaître les formes plates",
@@ -30254,6 +30332,12 @@
 "regarde bien et écoute encore|.": {
 "h": "bcd7cf4e7a80cda0",
 "say": "Regarde bien, et écoute encore.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien les autres|.": {
+"h": "790e37240f2ed1ff",
+"say": "Regarde bien les autres.",
 "per": 0.0,
 "spelling": null
 },
@@ -30785,6 +30869,12 @@
 "per": 0.032,
 "spelling": null
 },
+"ton défi pour la maison aide un adulte à ranger les couverts les cuillères avec les cuillères|.": {
+"h": "30c52206e272854a",
+"say": "Ton défi pour la maison : Aide un adulte à ranger les couverts, les cuillères avec les cuillères.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison après la douche regarde la buée sur le miroir c'est la vapeur qui redevient de l'eau|.": {
 "h": "432b1408f822a57d",
 "say": "Ton défi pour la maison : Après la douche, regarde la buée sur le miroir : c'est la vapeur qui redevient de l'eau.",
@@ -31181,6 +31271,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison joue à je pense à un animal donne des indices à un adulte il doit trouver|.": {
+"h": "97b71b34a0da999e",
+"say": "Ton défi pour la maison : Joue à je pense à un animal : donne des indices à un adulte, il doit trouver.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison joue à la devinette dis le premier son d'un objet un adulte doit le trouver|.": {
 "h": "529db59743ae8819",
 "say": "Ton défi pour la maison : Joue à la devinette : dis le premier son d'un objet, un adulte doit le trouver !",
@@ -31301,6 +31397,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ton défi pour la maison range les chaussures de la famille de la plus petite à la plus grande|.": {
+"h": "f3f310a0bfa7c85a",
+"say": "Ton défi pour la maison : Range les chaussures de la famille, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison range les couverts en suite fourchette cuillère fourchette cuillère|.": {
 "h": "f9255bd270d68a53",
 "say": "Ton défi pour la maison : Range les couverts en suite : fourchette, cuillère, fourchette, cuillère…",
@@ -31311,6 +31413,12 @@
 "h": "2a27c6e23a7283b3",
 "say": "Ton défi pour la maison : Range tes petites voitures par paquets de disse.",
 "per": 0.047,
+"spelling": null
+},
+"ton défi pour la maison range trois chaussures de la plus petite à la plus grande|.": {
+"h": "7f65259654cb6cbf",
+"say": "Ton défi pour la maison : Range trois chaussures, de la plus petite à la plus grande.",
+"per": 0.0,
 "spelling": null
 },
 "ton défi pour la maison redessine sur une feuille le dessin que tu as fait avec kiki|.": {
@@ -31382,6 +31490,12 @@
 "ton défi pour la maison un jour de beau temps cherche ton ombre par terre et fais-la bouger|.": {
 "h": "8050feb056eb00b4",
 "say": "Ton défi pour la maison : Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger.",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison un objet dans chaque main les yeux fermés lequel est le plus lourd|?": {
+"h": "bdd3c06b87dbd4ab",
+"say": "Ton défi pour la maison : Un objet dans chaque main, les yeux fermés, lequel est le plus lourd ?",
 "per": 0.0,
 "spelling": null
 },
@@ -31482,8 +31596,8 @@
 "spelling": null
 },
 "tournesol|.": {
-"h": "ec84354c39d89076",
-"say": "tournesol !",
+"h": "12e3dd0dbbdc69b8",
+"say": "tournessole !",
 "per": 0.083,
 "spelling": null
 },
@@ -32897,12 +33011,6 @@
 "per": 0.0,
 "spelling": null
 },
-"ça c'est la neige|.": {
-"h": "84db29c78d3c1965",
-"say": "Ça, c'est la neige.",
-"per": 0.0,
-"spelling": null
-},
 "ça c'est la nouvelle terre dans la mer|.": {
 "h": "1b8a1953576a938a",
 "say": "Ça, c'est la nouvelle terre dans la mer.",
@@ -32912,12 +33020,6 @@
 "ça c'est la pluie de cendres|.": {
 "h": "d896ddb1ba1c6abb",
 "say": "Ça, c'est la pluie de cendres.",
-"per": 0.0,
-"spelling": null
-},
-"ça c'est la pluie|.": {
-"h": "dcdc8b258168f440",
-"say": "Ça, c'est la pluie.",
 "per": 0.0,
 "spelling": null
 },
@@ -32948,12 +33050,6 @@
 "ça c'est la vapeur qui monte|.": {
 "h": "36031b8828b96e35",
 "say": "Ça, c'est la vapeur qui monte.",
-"per": 0.0,
-"spelling": null
-},
-"ça c'est le bain|.": {
-"h": "c6765dc6115491fc",
-"say": "Ça, c'est le bain.",
 "per": 0.0,
 "spelling": null
 },
@@ -33312,8 +33408,8 @@
 "spelling": null
 },
 "cerf-volant|.": {
-"h": "da893c0a762e3866",
-"say": "Cerf-volant.",
+"h": "be1ab58cd5ebdb95",
+"say": "Serre-volant.",
 "per": 0.0,
 "spelling": null
 },
@@ -33590,12 +33686,6 @@
 "cherche un habit brillant|.": {
 "h": "1096baa36133b439",
 "say": "Cherche un habit brillant.",
-"per": 0.0,
-"spelling": null
-},
-"clac|.": {
-"h": "0fa3bdada208a91e",
-"say": "Clac !",
 "per": 0.0,
 "spelling": null
 },
@@ -39384,8 +39474,8 @@
 "spelling": null
 },
 "on garde le cerf-volant on s'en sert encore|.": {
-"h": "b17340b92cf51675",
-"say": "On garde le cerf-volant, on s'en sert encore.",
+"h": "acf5ced5b8c7022e",
+"say": "On garde le serre-volant, on s'en sert encore.",
 "per": 0.0,
 "spelling": null
 },
@@ -40986,8 +41076,8 @@
 "spelling": null
 },
 "un short ne protège pas de la chaleur de la lave|.": {
-"h": "1d988a21a750fa7f",
-"say": "Un short ne protège pas de la chaleur de la lave.",
+"h": "2b23d0f0bb128d7b",
+"say": "Un chorte ne protège pas de la chaleur de la lave.",
 "per": 0.0,
 "spelling": null
 },
@@ -41429,9 +41519,135 @@
 "per": 0.0,
 "spelling": null
 },
+"à ton avis qu'est-ce qui est le plus lourd la grande feuille ou la petite clé|?": {
+"h": "a70ca4f4cf155f90",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la grande feuille, ou la petite clé ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la grande plume ou la petite pomme|?": {
+"h": "18a393e1ce8264cd",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la grande plume, ou la petite pomme ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la grosse brique ou la petite plume|?": {
+"h": "1c22fb235735f8e4",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la grosse brique, ou la petite plume ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la grosse citrouille ou la petite fraise|?": {
+"h": "23968b87b9b9b28e",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la grosse citrouille, ou la petite fraise ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite brique ou le grand chapeau de paille|?": {
+"h": "23ebbaeaf5da5a9a",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite brique, ou le grand chapeau de paille ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite clé ou la grande feuille|?": {
+"h": "3c1811dfba83f1dc",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite clé, ou la grande feuille ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite feuille ou les gros livres|?": {
+"h": "17ad2e1fd64f2282",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite feuille, ou les gros livres ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite fraise ou la grosse citrouille|?": {
+"h": "ba85dbc631ce5ee5",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite fraise, ou la grosse citrouille ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite plume ou la grosse brique|?": {
+"h": "90a9b66e25bb3c87",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite plume, ou la grosse brique ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd la petite pomme ou la grande plume|?": {
+"h": "4aad7e56aed4222f",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, la petite pomme, ou la grande plume ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le grand ballon ou le petit caillou|?": {
+"h": "fed7bb02fdaace4d",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le grand ballon, ou le petit caillou ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le grand ballon ou le petit œuf|?": {
+"h": "2f76e49af041e3a1",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le grand ballon, ou le petite œuf ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le grand cerf-volant ou le petit marteau|?": {
+"h": "dc171a0437685c63",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le grand serre-volant, ou le petit marteau ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le grand chapeau de paille ou la petite brique|?": {
+"h": "14aeacc770aed85f",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le grand chapeau de paille, ou la petite brique ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le petit caillou ou le grand ballon|?": {
+"h": "4376b7f59a4ae37b",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le petit caillou, ou le grand ballon ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le petit marteau ou le grand cerf-volant|?": {
+"h": "5d2b24ffa683fa3d",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le petit marteau, ou le grand serre-volant ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le petit marteau ou les grandes chaussettes|?": {
+"h": "5730863b8168f355",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le petit marteau, ou les grandes chaussettes ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd le petit œuf ou le grand ballon|?": {
+"h": "09a7dce4bb26f498",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, le petite œuf, ou le grand ballon ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd les grandes chaussettes ou le petit marteau|?": {
+"h": "fe9244b39c5c2f47",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, les grandes chaussettes, ou le petit marteau ?",
+"per": 0.0,
+"spelling": null
+},
+"à ton avis qu'est-ce qui est le plus lourd les gros livres ou la petite feuille|?": {
+"h": "e81e7047319d54cd",
+"say": "À ton avis, qu'est-ce qui est le plus lourd, les gros livres, ou la petite feuille ?",
+"per": 0.0,
+"spelling": null
+},
 "aide bip à aller jusqu'à l'étoile|.": {
 "h": "16e45febd0104002",
 "say": "Aide Bip à aller jusqu'à l'étoile.",
+"per": 0.0,
+"spelling": null
+},
+"ajoute des cubes jusqu'à ce que la balance soit bien droite|.": {
+"h": "71be990603ca11fb",
+"say": "Ajoute des cubes, jusqu'à ce que la balance soit bien droite.",
 "per": 0.0,
 "spelling": null
 },
@@ -41447,9 +41663,57 @@
 "per": 0.0,
 "spelling": null
 },
+"ajoute un cube|.": {
+"h": "133f00f7c0ad4822",
+"say": "Ajoute un cube.",
+"per": 0.0,
+"spelling": null
+},
 "appuie sur le bouton vert|.": {
 "h": "bf6e61cca7fe6af1",
 "say": "Appuie sur le bouton vert.",
+"per": 0.0,
+"spelling": null
+},
+"au pied on met une chaussure|.": {
+"h": "1d0d49bb58c1390f",
+"say": "Au pied, on met une chaussure.",
+"per": 0.067,
+"spelling": null
+},
+"avec de la peinture on fait un tableau|.": {
+"h": "a11a919c916b129e",
+"say": "Avec de la peinture, on fait un tableau.",
+"per": 0.0,
+"spelling": null
+},
+"avec le télescope on regarde les planètes|.": {
+"h": "ab6b992fb57b23a1",
+"say": "Avec le télescope, on regarde les planètes.",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi est-ce qu'on fait le tableau|?": {
+"h": "cbeec431ccc28ca9",
+"say": "Avec quoi est-ce qu'on fait le tableau ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi est-ce qu'on glisse sur la neige|?": {
+"h": "682a2af183a51f26",
+"say": "Avec quoi est-ce qu'on glisse sur la neige ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi est-ce qu'on la voit|?": {
+"h": "a1580bf2f53d59a1",
+"say": "Avec quoi est-ce qu'on la voit ?",
+"per": 0.0,
+"spelling": null
+},
+"avec quoi est-ce qu'on se lave dans le bain|?": {
+"h": "5bc4cfd0459987b6",
+"say": "Avec quoi est-ce qu'on se lave, dans le bain ?",
 "per": 0.0,
 "spelling": null
 },
@@ -41471,6 +41735,12 @@
 "per": 0.0,
 "spelling": null
 },
+"bravo tu as ouvert le coffre de rico|.": {
+"h": "a6f4adb464ae7621",
+"say": "Bravo, tu as ouvert le coffre de Rico.",
+"per": 0.0,
+"spelling": null
+},
 "bravo tu as trouvé l'erreur de rico|.": {
 "h": "08aadb51d4cb786e",
 "say": "Bravo, tu as trouvé l'erreur de Rico !",
@@ -41489,9 +41759,213 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est l'ancre|.": {
+"h": "1d560d4efcececd7",
+"say": "C'est l'ancre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'œuf|.": {
+"h": "6ea5605098fb5f37",
+"say": "C'est l'œuf.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'ourson le plus léger des trois|.": {
+"h": "f5d3c05e062ba214",
+"say": "C'est l'ourson le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'ourson le plus lourd des trois|.": {
+"h": "b483163663c7289a",
+"say": "C'est l'ourson le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la brique|.": {
+"h": "bc676b03c1cd6557",
+"say": "C'est la brique.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la citrouille|.": {
+"h": "508fbe4914bbefe5",
+"say": "C'est la citrouille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la clé|.": {
+"h": "3349a72bfb8aa57a",
+"say": "C'est la clé.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la feuille|.": {
+"h": "d5bb9f78c6c637f3",
+"say": "C'est la feuille.",
+"per": 0.0,
+"spelling": null
+},
 "c'est la flèche qui brille qui se trompe|.": {
 "h": "9cc3cd2d19c9027c",
 "say": "C'est la flèche qui brille qui se trompe.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la fraise|.": {
+"h": "9c6007c22a4814df",
+"say": "C'est la fraise.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la petite voiture la plus légère des trois|.": {
+"h": "a6606344bd2828f2",
+"say": "C'est la petite voiture la plus légère des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la petite voiture la plus lourde des trois|.": {
+"h": "76a2cc15906c2841",
+"say": "C'est la petite voiture la plus lourde des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la plume|.": {
+"h": "ca3b5840644f2a48",
+"say": "C'est la plume.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la pomme|.": {
+"h": "a2940511564318dd",
+"say": "C'est la pomme.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la règle jamais deux fois la même image ni sur une ligne ni dans une colonne|.": {
+"h": "43964895271bea79",
+"say": "C'est la règle : jamais deux fois la même image, ni sur une ligne, ni dans une colonne.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le ballon|.": {
+"h": "a186a894b8dbf93f",
+"say": "C'est le ballon.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le caillou|.": {
+"h": "3d93c14717cbf3ec",
+"say": "C'est le caillou.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le canard le plus léger des trois|.": {
+"h": "323cb514391f8bbd",
+"say": "C'est le canard le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le canard le plus lourd des trois|.": {
+"h": "93cf408ed658a82f",
+"say": "C'est le canard le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le cerf-volant|.": {
+"h": "2c26d286fbc2cb20",
+"say": "C'est le serre-volant.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le chapeau de paille|.": {
+"h": "0cccbc72b114120e",
+"say": "C'est le chapeau de paille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le dinosaure le plus léger des trois|.": {
+"h": "5c8e155164a4b6d2",
+"say": "C'est le dinosaure le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le dinosaure le plus lourd des trois|.": {
+"h": "ccd3ba162cd3f5d5",
+"say": "C'est le dinosaure le plus lourd des trois.",
+"per": 0.08,
+"spelling": null
+},
+"c'est le marteau|.": {
+"h": "dc916301ac2e4d7d",
+"say": "C'est le marteau.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le petit bateau le plus léger des trois|.": {
+"h": "ac04db530d3fce94",
+"say": "C'est le petit bateau le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le petit bateau le plus lourd des trois|.": {
+"h": "85ddbf8950806d55",
+"say": "C'est le petit bateau le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le petit train le plus léger des trois|.": {
+"h": "a30788532b6b94e2",
+"say": "C'est le petit train le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le petit train le plus lourd des trois|.": {
+"h": "35c3380c98f2339c",
+"say": "C'est le petit train le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le robot le plus léger des trois|.": {
+"h": "7beff712e25239ed",
+"say": "C'est le robot le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le robot le plus lourd des trois|.": {
+"h": "7f8aec99ae7ea2f7",
+"say": "C'est le robot le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le tambour le plus léger des trois|.": {
+"h": "c6756e8ffa3e0f1b",
+"say": "C'est le tambour le plus léger des trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le tambour le plus lourd des trois|.": {
+"h": "ec0d12328765ad46",
+"say": "C'est le tambour le plus lourd des trois.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'abeille|.": {
+"h": "552413d2cce490f9",
+"say": "Ça, c'est l'abeille.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'aimant|.": {
+"h": "cb4849cf79ba6895",
+"say": "Ça, c'est l'aimant.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'astronaute|.": {
+"h": "45545b896937199f",
+"say": "Ça, c'est l'astronaute.",
 "per": 0.0,
 "spelling": null
 },
@@ -41507,9 +41981,27 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est l'œuf|.": {
+"h": "d00b96e14bae218a",
+"say": "Ça, c'est l'œuf.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'oiseau|.": {
+"h": "349060f313f155a4",
+"say": "Ça, c'est l'oiseau.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est l'orange|.": {
 "h": "e29fe23b9671372f",
 "say": "Ça, c'est l'orange.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est l'os|.": {
+"h": "eb7d60ca3ae4b13b",
+"say": "Ça, c'est l'osse.",
 "per": 0.0,
 "spelling": null
 },
@@ -41519,9 +42011,21 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est la banane|.": {
+"h": "df31f0f015e7778b",
+"say": "Ça, c'est la banane.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est la boîte de conserve|.": {
 "h": "0a4b13bfc0a1d3d7",
 "say": "Ça, c'est la boîte de conserve.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la bougie|.": {
+"h": "898a430ce1fca647",
+"say": "Ça, c'est la bougie.",
 "per": 0.0,
 "spelling": null
 },
@@ -41549,9 +42053,69 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est la chaussure|.": {
+"h": "35338e63243f4c6b",
+"say": "Ça, c'est la chaussure.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la clé|.": {
+"h": "f52f84509fad49a3",
+"say": "Ça, c'est la clé.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la fusée|.": {
+"h": "939ed6e079ca91e6",
+"say": "Ça, c'est la fusée.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la lampe de poche|.": {
+"h": "7673b4018c1d428e",
+"say": "Ça, c'est la lampe de poche.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la luge|.": {
+"h": "4c396af871c14f1b",
+"say": "Ça, c'est la luge.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la peinture|.": {
+"h": "443fcb831078cd9d",
+"say": "Ça, c'est la peinture.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est la pile|.": {
 "h": "5b6f85dd062a67f0",
 "say": "Ça, c'est la pile.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la planète|.": {
+"h": "c9d5c3cf6ac7962a",
+"say": "Ça, c'est la planète.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la porte|.": {
+"h": "054a85f0c14a6bef",
+"say": "Ça, c'est la porte.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la poule|.": {
+"h": "ba6a8de4f1abea30",
+"say": "Ça, c'est la poule.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la princesse|.": {
+"h": "fe052f6a2caa6fce",
+"say": "Ça, c'est la princesse.",
 "per": 0.0,
 "spelling": null
 },
@@ -41561,9 +42125,27 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est la vache|.": {
+"h": "531e55ca9ec6673a",
+"say": "Ça, c'est la vache.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est la vis|.": {
+"h": "d2af138d3bca70eb",
+"say": "Ça, c'est la visse.",
+"per": 0.111,
+"spelling": null
+},
 "ça c'est le ballon|.": {
 "h": "c5c595ea4b236c24",
 "say": "Ça, c'est le ballon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le camion des pompiers|.": {
+"h": "2a6142f2487a282c",
+"say": "Ça, c'est le camion des pompiers.",
 "per": 0.0,
 "spelling": null
 },
@@ -41582,6 +42164,18 @@
 "ça c'est le cercle|.": {
 "h": "3e47ee067d2a0ec5",
 "say": "Ça, c'est le cercle.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le château|.": {
+"h": "9e169bd479416219",
+"say": "Ça, c'est le château.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le chien|.": {
+"h": "04dfa23c4ca94b8a",
+"say": "Ça, c'est le chien.",
 "per": 0.0,
 "spelling": null
 },
@@ -41615,15 +42209,57 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est le feu|.": {
+"h": "d285de96a62901ce",
+"say": "Ça, c'est le feu.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le gâteau|.": {
+"h": "c8701732a343722c",
+"say": "Ça, c'est le gâteau.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est le glaçon|.": {
 "h": "89bbe26a96464c63",
 "say": "Ça, c'est le glaçon.",
 "per": 0.0,
 "spelling": null
 },
+"ça c'est le lait|.": {
+"h": "d8b0e2f6a73946d3",
+"say": "Ça, c'est le lait.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le lapin|.": {
+"h": "543539b185ba71b6",
+"say": "Ça, c'est le lapin.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est le losange|.": {
 "h": "ae98adc32a0f850a",
 "say": "Ça, c'est le losange.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le miel|.": {
+"h": "3235303aea54ace5",
+"say": "Ça, c'est le miel.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nid|.": {
+"h": "2557e683e6444f95",
+"say": "Ça, c'est le ni.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le parapluie|.": {
+"h": "b2c7bcdb9f5b1cd0",
+"say": "Ça, c'est le parapluie.",
 "per": 0.0,
 "spelling": null
 },
@@ -41636,6 +42272,12 @@
 "ça c'est le pentagone|.": {
 "h": "09cf2afe63cbf96b",
 "say": "Ça, c'est le pentagone.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le pied|.": {
+"h": "cc44f439a3d4d41c",
+"say": "Ça, c'est le pied.",
 "per": 0.0,
 "spelling": null
 },
@@ -41654,6 +42296,30 @@
 "ça c'est le rouleau|.": {
 "h": "c6696dfb9d2a95c1",
 "say": "Ça, c'est le rouleau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le savon|.": {
+"h": "820ef89ffccb40b4",
+"say": "Ça, c'est le savon.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le singe|.": {
+"h": "f9cf9535488b6162",
+"say": "Ça, c'est le singe.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le tableau|.": {
+"h": "65261d845aab19c3",
+"say": "Ça, c'est le tableau.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le télescope|.": {
+"h": "177c2e4db3fa22e6",
+"say": "Ça, c'est le télescope.",
 "per": 0.0,
 "spelling": null
 },
@@ -41705,9 +42371,69 @@
 "per": 0.0,
 "spelling": null
 },
+"ce cadeau est descendu il est lourd|.": {
+"h": "45d021394e3209fe",
+"say": "Ce cadeau est descendu : il est lourd.",
+"per": 0.0,
+"spelling": null
+},
+"ce cadeau est monté il est léger|.": {
+"h": "e5128583cff70e45",
+"say": "Ce cadeau est monté : il est léger.",
+"per": 0.0,
+"spelling": null
+},
+"ce n'est pas sa place|.": {
+"h": "559748d742b5bf47",
+"say": "Ce n'est pas sa place.",
+"per": 0.0,
+"spelling": null
+},
+"ce plateau est descendu c'est le plus lourd|.": {
+"h": "55faa8bdf73c7d92",
+"say": "Ce plateau est descendu : c'est le plus lourd.",
+"per": 0.0,
+"spelling": null
+},
+"ce plateau est monté c'est le plus léger|.": {
+"h": "81227725bc6cc458",
+"say": "Ce plateau est monté : c'est le plus léger.",
+"per": 0.0,
+"spelling": null
+},
+"ce qui roule|.": {
+"h": "e3713f3105dc4bb7",
+"say": "Ce qui roule.",
+"per": 0.0,
+"spelling": null
+},
+"ce qui vole|.": {
+"h": "851d5240439c675c",
+"say": "Ce qui vole.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les chaussettes|.": {
+"h": "c590235ee850b6b2",
+"say": "Ce sont les chaussettes.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les livres|.": {
+"h": "7b07e8308189d6f1",
+"say": "Ce sont les livres.",
+"per": 0.0,
+"spelling": null
+},
 "celle-là est bonne|.": {
 "h": "b79ac07a95689c1d",
 "say": "Celle-là est bonne.",
+"per": 0.0,
+"spelling": null
+},
+"celui qu'on cherche c'est celui qui brille|.": {
+"h": "720c541c361303af",
+"say": "Celui qu'on cherche, c'est celui qui brille.",
 "per": 0.0,
 "spelling": null
 },
@@ -41715,6 +42441,282 @@
 "h": "b67dab0ed80995a4",
 "say": "Celui-là est bien à sa place.",
 "per": 0.0,
+"spelling": null
+},
+"cette clé n'entre pas ici|.": {
+"h": "7cc706ad7fb3b066",
+"say": "Cette clé n'entre pas ici.",
+"per": 0.0,
+"spelling": null
+},
+"cette image va dans la boîte qui brille|.": {
+"h": "17992431bccf2314",
+"say": "Cette image va dans la boîte qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"chacun est chez lui|.": {
+"h": "60318d66285a9cf2",
+"say": "Chacun est chez lui.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas d'écharpe bleue|.": {
+"h": "bf2c48ca28bf9182",
+"say": "Cherche d'abord ceux qui n'ont pas d'écharpe bleue.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas d'écharpe jaune|.": {
+"h": "9381ea7941473744",
+"say": "Cherche d'abord ceux qui n'ont pas d'écharpe jaune.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas d'écharpe rouge|.": {
+"h": "840f880f9d858301",
+"say": "Cherche d'abord ceux qui n'ont pas d'écharpe rouge.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas de bec|.": {
+"h": "6182bad4709c3c88",
+"say": "Cherche d'abord ceux qui n'ont pas de bec.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas de chapeau|.": {
+"h": "150c1dedd1e5945f",
+"say": "Cherche d'abord ceux qui n'ont pas de chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas de lunettes|.": {
+"h": "ed2958eba9f7c302",
+"say": "Cherche d'abord ceux qui n'ont pas de lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas de taches|.": {
+"h": "b588cf23ea5b308f",
+"say": "Cherche d'abord ceux qui n'ont pas de taches.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui n'ont pas quatre pattes|.": {
+"h": "3c7956799a1c315a",
+"say": "Cherche d'abord ceux qui n'ont pas quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne portent pas leur maison sur leur dos|.": {
+"h": "0c9e587641144bb3",
+"say": "Cherche d'abord ceux qui ne portent pas leur maison sur leur dos.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne savent pas voler|.": {
+"h": "a11f263766f709f8",
+"say": "Cherche d'abord ceux qui ne savent pas voler.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne sont pas bleus|.": {
+"h": "f003e0a4e0ed4622",
+"say": "Cherche d'abord ceux qui ne sont pas bleus.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne sont pas gris|.": {
+"h": "13e52862fe2324d7",
+"say": "Cherche d'abord ceux qui ne sont pas gris.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne sont pas roses|.": {
+"h": "024a1e9079a7485f",
+"say": "Cherche d'abord ceux qui ne sont pas roses.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne sont pas verts|.": {
+"h": "52cd3fb74b182583",
+"say": "Cherche d'abord ceux qui ne sont pas verts.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne tiennent pas de fleur|.": {
+"h": "bd92d16e926deea0",
+"say": "Cherche d'abord ceux qui ne tiennent pas de fleur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne vivent pas à la ferme|.": {
+"h": "0c636e7cebf20755",
+"say": "Cherche d'abord ceux qui ne vivent pas à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ne vivent pas dans la mer|.": {
+"h": "ad409c4da0d9411a",
+"say": "Cherche d'abord ceux qui ne vivent pas dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont des lunettes|.": {
+"h": "eb1b0bfa4ef24b33",
+"say": "Cherche d'abord ceux qui ont des lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont des taches|.": {
+"h": "861165f8c5ed46f4",
+"say": "Cherche d'abord ceux qui ont des taches.",
+"per": 0.053,
+"spelling": null
+},
+"cherche d'abord ceux qui ont quatre pattes|.": {
+"h": "7837e9ce5c0f9b91",
+"say": "Cherche d'abord ceux qui ont quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont un bec|.": {
+"h": "1d2a64eabb8bf881",
+"say": "Cherche d'abord ceux qui ont un bec.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont un chapeau|.": {
+"h": "bc5cdb6d83dc9899",
+"say": "Cherche d'abord ceux qui ont un chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont une écharpe bleue|.": {
+"h": "841d46877f5c2798",
+"say": "Cherche d'abord ceux qui ont une écharpe bleue.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont une écharpe jaune|.": {
+"h": "7e27a8ee7b5b54ad",
+"say": "Cherche d'abord ceux qui ont une écharpe jaune.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui ont une écharpe rouge|.": {
+"h": "91b93108c843bdab",
+"say": "Cherche d'abord ceux qui ont une écharpe rouge.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui portent leur maison sur leur dos|.": {
+"h": "1acfa26edfaa334e",
+"say": "Cherche d'abord ceux qui portent leur maison sur leur dos.",
+"per": 0.061,
+"spelling": null
+},
+"cherche d'abord ceux qui savent voler|.": {
+"h": "99556c081073e684",
+"say": "Cherche d'abord ceux qui savent voler.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui sont bleus|.": {
+"h": "1a030f51a6a66ed1",
+"say": "Cherche d'abord ceux qui sont bleus.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui sont gris|.": {
+"h": "f296bd1f2301cda0",
+"say": "Cherche d'abord ceux qui sont gris.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui sont roses|.": {
+"h": "01d80b49869ae349",
+"say": "Cherche d'abord ceux qui sont roses.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui sont verts|.": {
+"h": "c6311bee6d7a6670",
+"say": "Cherche d'abord ceux qui sont verts.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui tiennent une fleur|.": {
+"h": "fd3257a00fbd589a",
+"say": "Cherche d'abord ceux qui tiennent une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui vivent à la ferme|.": {
+"h": "7c37c47d53802c3f",
+"say": "Cherche d'abord ceux qui vivent à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord ceux qui vivent dans la mer|.": {
+"h": "f4bdd11e965811b6",
+"say": "Cherche d'abord ceux qui vivent dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite la souris|.": {
+"h": "d7dafa7128d7e124",
+"say": "Cherche d'abord où habite la souri.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite la tortue|.": {
+"h": "667ccd0d0de876c5",
+"say": "Cherche d'abord où habite la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite le chat|.": {
+"h": "3067a2052d3a9718",
+"say": "Cherche d'abord où habite le cha.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite le chien|.": {
+"h": "2aa052e8ff2cb2db",
+"say": "Cherche d'abord où habite le chien.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite le hibou|.": {
+"h": "9887be197b8015e2",
+"say": "Cherche d'abord où habite leu hibou.",
+"per": 0.0,
+"spelling": null
+},
+"cherche d'abord où habite le lapin|.": {
+"h": "e3584dd5c036d1df",
+"say": "Cherche d'abord où habite le lapin.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cadeau le plus léger|.": {
+"h": "540e8049a68012ed",
+"say": "Cherche le cadeau le plus léger.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le cadeau le plus lourd|.": {
+"h": "7fa78ebaeecf2d10",
+"say": "Cherche le cadeau le plus lourd.",
+"per": 0.0,
+"spelling": null
+},
+"cherche une case où une seule image peut aller|.": {
+"h": "367e6ffcaf88d9db",
+"say": "Cherche une case où une seule image peut aller.",
+"per": 0.04,
 "spelling": null
 },
 "cœur bleu|,": {
@@ -41804,6 +42806,54 @@
 "combien de côtés a le triangle|?": {
 "h": "1d8a6a1c022682df",
 "say": "Combien de côtés a le triangle ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que l'ourson|?": {
+"h": "12a0f351bd61d4f7",
+"say": "Combien de cubes faut-il, pour peser autant que l'ourson ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que la petite voiture|?": {
+"h": "c9061125f37328fd",
+"say": "Combien de cubes faut-il, pour peser autant que la petite voiture ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le canard|?": {
+"h": "3d5e4fa683835750",
+"say": "Combien de cubes faut-il, pour peser autant que le canard ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le dinosaure|?": {
+"h": "48243c3d56ae5013",
+"say": "Combien de cubes faut-il, pour peser autant que le dinosaure ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le petit bateau|?": {
+"h": "5791f63fafe74005",
+"say": "Combien de cubes faut-il, pour peser autant que le petit bateau ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le petit train|?": {
+"h": "49bb2de856147ea9",
+"say": "Combien de cubes faut-il, pour peser autant que le petit train ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le robot|?": {
+"h": "dec17a5fb67c543c",
+"say": "Combien de cubes faut-il, pour peser autant que le robot ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de cubes faut-il pour peser autant que le tambour|?": {
+"h": "b44ecab3d49e7ccf",
+"say": "Combien de cubes faut-il, pour peser autant que le tambour ?",
 "per": 0.0,
 "spelling": null
 },
@@ -41903,6 +42953,18 @@
 "per": 0.0,
 "spelling": null
 },
+"commence par l'indice le plus facile|.": {
+"h": "02cb709f7403ee8a",
+"say": "Commence par l'indice le plus facile.",
+"per": 0.0,
+"spelling": null
+},
+"comment l'ouvrir|?": {
+"h": "1384280f4f787d02",
+"say": "Comment l'ouvrir ?",
+"per": 0.0,
+"spelling": null
+},
 "compte-les avec moi|.": {
 "h": "563d90ee3a9f2b69",
 "say": "Compte-les avec moi !",
@@ -41927,6 +42989,96 @@
 "per": 0.0,
 "spelling": null
 },
+"dans le bain on se lave avec du savon|.": {
+"h": "e5b25619605899de",
+"say": "Dans le bain, on se lave avec du savon.",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est l'œuf|?": {
+"h": "81af301b440acec9",
+"say": "Dans quel cadeau est l'œuf ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est la brique|?": {
+"h": "50b11f797ea32aec",
+"say": "Dans quel cadeau est la brique ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est la feuille|?": {
+"h": "ccd99d0b257b324a",
+"say": "Dans quel cadeau est la feuille ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est la fraise|?": {
+"h": "c13e34f80c7b6e81",
+"say": "Dans quel cadeau est la fraise ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est la plume|?": {
+"h": "ae6a1d2da2266f62",
+"say": "Dans quel cadeau est la plume ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est le caillou|?": {
+"h": "6e0601273abde72d",
+"say": "Dans quel cadeau est le caillou ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau est le marteau|?": {
+"h": "2ba879776c2de652",
+"say": "Dans quel cadeau est le marteau ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau sont les chaussettes|?": {
+"h": "7a3112322b0fb5cb",
+"say": "Dans quel cadeau sont les chaussettes ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quel cadeau sont les livres|?": {
+"h": "8adaf4d5eea17174",
+"say": "Dans quel cadeau sont les livres ?",
+"per": 0.0,
+"spelling": null
+},
+"dans quoi part l'astronaute|?": {
+"h": "ba5eff378b2a685e",
+"say": "Dans quoi part l'astronaute ?",
+"per": 0.059,
+"spelling": null
+},
+"dans une colonne non plus jamais deux fois la même image|.": {
+"h": "efa66696dbe8a11d",
+"say": "Dans une colonne non plus, jamais deux fois la même image.",
+"per": 0.0,
+"spelling": null
+},
+"dans une colonne non plus|.": {
+"h": "aa2d03c7ef7079f5",
+"say": "Dans une colonne non plus.",
+"per": 0.0,
+"spelling": null
+},
+"de la plus grande à la plus petite|.": {
+"h": "ef2c048169627d7a",
+"say": "De la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"de la plus petite à la plus grande|.": {
+"h": "4910a97846ddf00a",
+"say": "De la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
 "dis la suite à voix haute pour trouver l'erreur|.": {
 "h": "47e5bccb1e629820",
 "say": "Dis la suite à voix haute pour trouver l'erreur.",
@@ -41939,10 +43091,166 @@
 "per": 0.0,
 "spelling": null
 },
+"dis le nom de chaque image|.": {
+"h": "c14e4779956455d3",
+"say": "Dis le nom de chaque image.",
+"per": 0.0,
+"spelling": null
+},
+"du plus court au plus long|.": {
+"h": "f260c7df194abb86",
+"say": "Du plus court au plus long.",
+"per": 0.0,
+"spelling": null
+},
+"du plus grand au plus petit|.": {
+"h": "fe5035040739dabc",
+"say": "Du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"du plus long au plus court|.": {
+"h": "677ffa5d2d1177cb",
+"say": "Du plus long au plus court.",
+"per": 0.0,
+"spelling": null
+},
+"du plus petit au plus grand|.": {
+"h": "489c0f09ce205fe9",
+"say": "Du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"écoute les indices et mets chacun à son étage|.": {
+"h": "364ff3e379f95c6d",
+"say": "Écoute les indices, et mets chacun à son étage.",
+"per": 0.036,
+"spelling": null
+},
+"écoute les indices et trouve-le|.": {
+"h": "2412a823cc40de37",
+"say": "Écoute les indices, et trouve-leu !",
+"per": 0.0,
+"spelling": null
+},
+"elle descend de l'autre côté|.": {
+"h": "46bdc61819ed8ed7",
+"say": "Elle descend de l'autre côté.",
+"per": 0.0,
+"spelling": null
+},
+"elle va dans l'autre boîte|.": {
+"h": "eb4cc485cf085417",
+"say": "Elle va dans l'autre boîte.",
+"per": 0.0,
+"spelling": null
+},
+"elles vont dans l'autre boîte|.": {
+"h": "b0fdc2dae0ea62bd",
+"say": "Elles vont dans l'autre boîte.",
+"per": 0.0,
+"spelling": null
+},
 "en suivant le programme|.": {
 "h": "f9e434a2a7320a4a",
 "say": "en suivant le programme.",
 "per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que l'éléphant|.": {
+"h": "f4b25802b82bef6f",
+"say": "En vrai, il y a plus petit que l'éléphant.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que l'escargot|.": {
+"h": "43ed5c926c90547d",
+"say": "En vrai, il y a plus petit que l'escargot.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la baleine|.": {
+"h": "00d8146f616a6170",
+"say": "En vrai, il y a plus petit que la baleine.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la girafe|.": {
+"h": "fb4d22ebfca97148",
+"say": "En vrai, il y a plus petit que la girafe.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la pomme|.": {
+"h": "76d4c84107340a59",
+"say": "En vrai, il y a plus petit que la pomme.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la souris|.": {
+"h": "bb7261d3fdfc3252",
+"say": "En vrai, il y a plus petit que la souri.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la vache|.": {
+"h": "5f49b5b70e3313d1",
+"say": "En vrai, il y a plus petit que la vache.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que la voiture|.": {
+"h": "71b32a8c9ece135e",
+"say": "En vrai, il y a plus petit que la voiture.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le bus|.": {
+"h": "e0f23dd37bd184e4",
+"say": "En vrai, il y a plus petit que le bus.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le chat|.": {
+"h": "a484e03c476bed6a",
+"say": "En vrai, il y a plus petit que le cha.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le lapin|.": {
+"h": "2177a70bce0b8468",
+"say": "En vrai, il y a plus petit que le lapin.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le mouton|.": {
+"h": "5c2dab852164a447",
+"say": "En vrai, il y a plus petit que le mouton.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le paquebot|.": {
+"h": "f0cf85eb5547e4dd",
+"say": "En vrai, il y a plus petit que le paquebot.",
+"per": 0.0,
+"spelling": null
+},
+"en vrai il y a plus petit que le tournesol|.": {
+"h": "ea0b9ccbdc23d6ed",
+"say": "En vrai, il y a plus petit que le tournessole.",
+"per": 0.037,
+"spelling": null
+},
+"en vrai lequel est le plus petit|?": {
+"h": "e860587afd302b4f",
+"say": "En vrai, lequel est le plus petit ?",
+"per": 0.0,
+"spelling": null
+},
+"essaie encore avec autre chose|.": {
+"h": "a5191fa596161713",
+"say": "Essaie encore, avec autre chose.",
+"per": 0.059,
 "spelling": null
 },
 "et ça recommence|.": {
@@ -41954,6 +43262,78 @@
 "et la même colonne|.": {
 "h": "c6bc8fefe3f4c7fa",
 "say": "et la même colonne.",
+"per": 0.0,
+"spelling": null
+},
+"et les autres où habitent-ils|?": {
+"h": "66ee342c31c8ed8f",
+"say": "Et les autres, où habitent-ils ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant l'autre indice|.": {
+"h": "cafb0974d250e1a7",
+"say": "Et maintenant, l'autre indice.",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant laquelle est la plus grande|?": {
+"h": "12372796902bd1a1",
+"say": "Et maintenant, laquelle est la plus grande ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant laquelle est la plus petite|?": {
+"h": "a3a40a4f9f0d6fab",
+"say": "Et maintenant, laquelle est la plus petite ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant le dernier indice|.": {
+"h": "ece884a8fac11d60",
+"say": "Et maintenant, le dernier indice.",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant lequel est le plus court|?": {
+"h": "c0432d692becac4d",
+"say": "Et maintenant, lequel est le plus court ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant lequel est le plus grand|?": {
+"h": "9f55daed4afd3d92",
+"say": "Et maintenant, lequel est le plus grand ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant lequel est le plus long|?": {
+"h": "a7757acff2a03ce1",
+"say": "Et maintenant, lequel est le plus long ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant lequel est le plus petit en vrai|?": {
+"h": "09c9ed78fe6c8149",
+"say": "Et maintenant, lequel est le plus petit, en vrai ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant lequel est le plus petit|?": {
+"h": "a8dd138c6d015c45",
+"say": "Et maintenant, lequel est le plus petit ?",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant touche une flèche du haut|.": {
+"h": "f00d623a10e3cfbe",
+"say": "Et maintenant, touche une flèche du haut.",
+"per": 0.0,
+"spelling": null
+},
+"et maintenant un autre indice|.": {
+"h": "a1d3fedeaac0e384",
+"say": "Et maintenant, un autre indice.",
 "per": 0.0,
 "spelling": null
 },
@@ -42029,15 +43409,771 @@
 "per": 0.0,
 "spelling": null
 },
+"glisse chaque clé dans la bonne serrure|.": {
+"h": "ecda0b60ee89e1ca",
+"say": "Glisse chaque clé dans la bonne serrure !",
+"per": 0.0,
+"spelling": null
+},
+"glisse une image sur un plateau de la balance|.": {
+"h": "b884909eb8e46771",
+"say": "Glisse une image sur un plateau de la balance.",
+"per": 0.0,
+"spelling": null
+},
+"grand ça ne veut pas dire lourd|.": {
+"h": "691e594cd05b06e0",
+"say": "Grand, ça ne veut pas dire lourd.",
+"per": 0.0,
+"spelling": null
+},
+"ici ils ont tous la même taille|.": {
+"h": "4c1efaefa9c0a852",
+"say": "Ici, ils ont tous la même taille.",
+"per": 0.0,
+"spelling": null
+},
+"il a des lunettes|.": {
+"h": "b691e064ec27a130",
+"say": "Il a des lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"il a des taches|.": {
+"h": "c287fffe60b1644f",
+"say": "Il a des taches.",
+"per": 0.0,
+"spelling": null
+},
+"il a quatre pattes|.": {
+"h": "73df504aaa82ef0c",
+"say": "Il a quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"il a trois serrures|.": {
+"h": "4572b94ab8658c8c",
+"say": "Il a trois serrures.",
+"per": 0.0,
+"spelling": null
+},
+"il a un bec|.": {
+"h": "0052e491957b9240",
+"say": "Il a un bec.",
+"per": 0.0,
+"spelling": null
+},
+"il a un chapeau|.": {
+"h": "bb08d9437188f6eb",
+"say": "Il a un chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"il est bleu|.": {
+"h": "92b40a115b04acd6",
+"say": "Il est bleu.",
+"per": 0.0,
+"spelling": null
+},
+"il est gris|.": {
+"h": "82eae6807b68e69a",
+"say": "Il est gris.",
+"per": 0.0,
+"spelling": null
+},
+"il est rose|.": {
+"h": "6a833e31fc628764",
+"say": "Il est rose.",
+"per": 0.0,
+"spelling": null
+},
+"il est vert|.": {
+"h": "0bf5e5e149ae319c",
+"say": "Il est vert.",
+"per": 0.0,
+"spelling": null
+},
 "il manque un morceau dans la suite|.": {
 "h": "184ee7e5d3ff8e8e",
 "say": "Il manque un morceau dans la suite.",
 "per": 0.0,
 "spelling": null
 },
+"il n'a pas de bec|.": {
+"h": "1b237a4b04b0587f",
+"say": "Il n'a pas de bec.",
+"per": 0.0,
+"spelling": null
+},
+"il n'a pas de chapeau|.": {
+"h": "dc168cf8e4bb41c3",
+"say": "Il n'a pas de chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"il n'a pas de lunettes|.": {
+"h": "27e052aa1e975818",
+"say": "Il n'a pas de lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"il n'a pas de taches|.": {
+"h": "483836f502afe2ee",
+"say": "Il n'a pas de taches.",
+"per": 0.0,
+"spelling": null
+},
+"il n'a pas quatre pattes|.": {
+"h": "fb3aee033a82f329",
+"say": "Il n'a pas quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"il n'est pas bleu|.": {
+"h": "2dc8ffdeff52ec86",
+"say": "Il n'est pas bleu.",
+"per": 0.0,
+"spelling": null
+},
+"il n'est pas gris|.": {
+"h": "e4bf981d316e92c3",
+"say": "Il n'est pas gris.",
+"per": 0.0,
+"spelling": null
+},
+"il n'est pas rose|.": {
+"h": "1d2cdd78ad6e31f8",
+"say": "Il n'est pas rose.",
+"per": 0.0,
+"spelling": null
+},
+"il n'est pas vert|.": {
+"h": "57db83127085cd7d",
+"say": "Il n'est pas vert.",
+"per": 0.0,
+"spelling": null
+},
+"il ne porte pas sa maison sur son dos|.": {
+"h": "f0622d7b05759c1d",
+"say": "Il ne porte pas sa maison sur son dos.",
+"per": 0.0,
+"spelling": null
+},
+"il ne sait pas voler|.": {
+"h": "cd36d3753af198d6",
+"say": "Il ne sait pas voler.",
+"per": 0.0,
+"spelling": null
+},
+"il ne tient pas de fleur|.": {
+"h": "e556cb4fd5ecdb88",
+"say": "Il ne tient pas de fleur.",
+"per": 0.0,
+"spelling": null
+},
+"il ne vit pas à la ferme|.": {
+"h": "d3d960c1cc757696",
+"say": "Il ne vit pas à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"il ne vit pas dans la mer|.": {
+"h": "84e6e97d6899628d",
+"say": "Il ne vit pas dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"il porte sa maison sur son dos|.": {
+"h": "9dc04106d1489208",
+"say": "Il porte sa maison sur son dos.",
+"per": 0.0,
+"spelling": null
+},
+"il reste un ami|.": {
+"h": "f7f0ca589a00cac5",
+"say": "Il reste un ami.",
+"per": 0.0,
+"spelling": null
+},
+"il sait voler|.": {
+"h": "179b8c56108999cd",
+"say": "Il sait voler.",
+"per": 0.0,
+"spelling": null
+},
+"il tient une fleur|.": {
+"h": "b9775a2e1c9750ab",
+"say": "Il tient une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"il va dans l'autre boîte|.": {
+"h": "744c5eb21a315803",
+"say": "Il va dans l'autre boîte.",
+"per": 0.0,
+"spelling": null
+},
+"il vit à la ferme|.": {
+"h": "4b1de9e47c6b8fd2",
+"say": "Il vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"il vit dans la mer|.": {
+"h": "050672c18ef608b6",
+"say": "Il vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'abeille dans cette colonne|.": {
+"h": "e314db97e5d11cd0",
+"say": "Il y a déjà l'abeille dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'abeille sur cette ligne|.": {
+"h": "b24067d511555a8a",
+"say": "Il y a déjà l'abeille sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'accordéon dans cette colonne|.": {
+"h": "e41008e3f5fe847a",
+"say": "Il y a déjà l'accordéon dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'accordéon sur cette ligne|.": {
+"h": "b47330fbac83e0d8",
+"say": "Il y a déjà l'accordéon sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'éléphant dans cette colonne|.": {
+"h": "08a64007bddc70c5",
+"say": "Il y a déjà l'éléphant dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'éléphant sur cette ligne|.": {
+"h": "fb577b408cfd5b78",
+"say": "Il y a déjà l'éléphant sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'orange dans cette colonne|.": {
+"h": "37a5f7135ef57b9f",
+"say": "Il y a déjà l'orange dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'orange sur cette ligne|.": {
+"h": "3e944252ebe4a549",
+"say": "Il y a déjà l'orange sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'ourson dans cette colonne|.": {
+"h": "adbc08d6ba60c781",
+"say": "Il y a déjà l'ourson dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà l'ourson sur cette ligne|.": {
+"h": "86aee0989bf11050",
+"say": "Il y a déjà l'ourson sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la banane dans cette colonne|.": {
+"h": "b12b0c99f790b97b",
+"say": "Il y a déjà la banane dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la banane sur cette ligne|.": {
+"h": "2716aba7783766e2",
+"say": "Il y a déjà la banane sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la chenille dans cette colonne|.": {
+"h": "00b6db2800f2e0f6",
+"say": "Il y a déjà la chenille dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la chenille sur cette ligne|.": {
+"h": "a91339c2c0bebe49",
+"say": "Il y a déjà la chenille sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la coccinelle dans cette colonne|.": {
+"h": "c3b01093196ef8e5",
+"say": "Il y a déjà la coccinelle dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la coccinelle sur cette ligne|.": {
+"h": "b7da553b1e7d515d",
+"say": "Il y a déjà la coccinelle sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la fourmi dans cette colonne|.": {
+"h": "3f6fe70cc78129fb",
+"say": "Il y a déjà la fourmi dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la fourmi sur cette ligne|.": {
+"h": "d11024ee808758eb",
+"say": "Il y a déjà la fourmi sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la grenouille dans cette colonne|.": {
+"h": "5a0889f84bc16983",
+"say": "Il y a déjà la grenouille dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la grenouille sur cette ligne|.": {
+"h": "11a3b652d739a1c9",
+"say": "Il y a déjà la grenouille sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la guitare dans cette colonne|.": {
+"h": "d11b8c1d2e0ff87a",
+"say": "Il y a déjà la guitare dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la guitare sur cette ligne|.": {
+"h": "90cf93d404e39170",
+"say": "Il y a déjà la guitare sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la pomme dans cette colonne|.": {
+"h": "245ed6f0e7303293",
+"say": "Il y a déjà la pomme dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la pomme sur cette ligne|.": {
+"h": "48eb80c6b414e5e5",
+"say": "Il y a déjà la pomme sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la trompette dans cette colonne|.": {
+"h": "be8db857ce4bb333",
+"say": "Il y a déjà la trompette dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la trompette sur cette ligne|.": {
+"h": "5c4b8086d70ade01",
+"say": "Il y a déjà la trompette sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la trottinette dans cette colonne|.": {
+"h": "104cf2fcb6e59e00",
+"say": "Il y a déjà la trottinette dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la trottinette sur cette ligne|.": {
+"h": "dee4583d7af3f411",
+"say": "Il y a déjà la trottinette sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la voiture dans cette colonne|.": {
+"h": "0737575c365a6852",
+"say": "Il y a déjà la voiture dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà la voiture sur cette ligne|.": {
+"h": "d16efea1ffd1c534",
+"say": "Il y a déjà la voiture sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le bus dans cette colonne|.": {
+"h": "cbe403a2991ab37b",
+"say": "Il y a déjà le busse dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le bus sur cette ligne|.": {
+"h": "92d7191b36371b48",
+"say": "Il y a déjà le busse sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le canard dans cette colonne|.": {
+"h": "ad11a0fddf8aee2b",
+"say": "Il y a déjà le canard dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le canard sur cette ligne|.": {
+"h": "a0f4d88990abc39b",
+"say": "Il y a déjà le canard sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le cochon dans cette colonne|.": {
+"h": "7d69a02bff27f520",
+"say": "Il y a déjà le cochon dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le cochon sur cette ligne|.": {
+"h": "187659577ac7d359",
+"say": "Il y a déjà le cochon sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le petit bateau dans cette colonne|.": {
+"h": "9bd7e9db6b494bb5",
+"say": "Il y a déjà le petit bateau dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le petit bateau sur cette ligne|.": {
+"h": "f221d010786f62e2",
+"say": "Il y a déjà le petit bateau sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le poisson dans cette colonne|.": {
+"h": "dd913e068be5019d",
+"say": "Il y a déjà le poisson dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le poisson sur cette ligne|.": {
+"h": "669d1f0fcb5bbaf6",
+"say": "Il y a déjà le poisson sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le raisin dans cette colonne|.": {
+"h": "43b72fc1c050b00c",
+"say": "Il y a déjà le raisin dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le raisin sur cette ligne|.": {
+"h": "824b2b06aeb2f54c",
+"say": "Il y a déjà le raisin sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le robot dans cette colonne|.": {
+"h": "c715091167d9c58c",
+"say": "Il y a déjà le robot dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le robot sur cette ligne|.": {
+"h": "86072a7976302d58",
+"say": "Il y a déjà le robot sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le tracteur dans cette colonne|.": {
+"h": "a34f3c28bfeadc92",
+"say": "Il y a déjà le tracteur dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le tracteur sur cette ligne|.": {
+"h": "23fa1d7a02fd8439",
+"say": "Il y a déjà le tracteur sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le violon dans cette colonne|.": {
+"h": "c36ed5d130f3fc7b",
+"say": "Il y a déjà le violon dans cette colonne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà le violon sur cette ligne|.": {
+"h": "33fbd86dead14470",
+"say": "Il y a déjà le violon sur cette ligne.",
+"per": 0.0,
+"spelling": null
+},
+"il y a trop de cubes|.": {
+"h": "54b81e29754da373",
+"say": "Il y a trop de cubes.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui roulent|.": {
+"h": "7ad2cd0ade24b0e4",
+"say": "Il y en a trois qui roule.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des animaux|.": {
+"h": "566fad4ee8bdedae",
+"say": "Il y en a trois qui sont des animaux.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des bateaux|.": {
+"h": "b2a9e6e782293d54",
+"say": "Il y en a trois qui sont des bateaux.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des fleurs|.": {
+"h": "b36885541c1c8747",
+"say": "Il y en a trois qui sont des fleurs.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des fruits|.": {
+"h": "05517cb58c5cd7f4",
+"say": "Il y en a trois qui sont des fruits.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des habits|.": {
+"h": "f760a7c1929013dd",
+"say": "Il y en a trois qui sont des habits.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des instruments de musique|.": {
+"h": "0a7b615a76df8b74",
+"say": "Il y en a trois qui sont des instruments de musique.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des oiseaux|.": {
+"h": "804ffa3b8db4960b",
+"say": "Il y en a trois qui sont des oiseaux.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui sont des petites bêtes|.": {
+"h": "2b8066228b3f4cdd",
+"say": "Il y en a trois qui sont des petites bêtes.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui vivent à la ferme|.": {
+"h": "5a434f98b3e7f7b0",
+"say": "Il y en a trois qui vivent à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui vivent dans la mer|.": {
+"h": "d12b15fdf655649f",
+"say": "Il y en a trois qui vivent dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a trois qui volent|.": {
+"h": "ddcb993365c6c0dc",
+"say": "Il y en a trois qui vole.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a un plus court|.": {
+"h": "c1742c38d4e35e37",
+"say": "Il y en a un plus court.",
+"per": 0.077,
+"spelling": null
+},
+"il y en a un plus grand|.": {
+"h": "b758cf5090c8bddc",
+"say": "Il y en a un plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a un plus long|.": {
+"h": "ed07fbfee92e241b",
+"say": "Il y en a un plus long.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a un plus petit|.": {
+"h": "9c6d402576659835",
+"say": "Il y en a un plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a une plus grande|.": {
+"h": "134887d3cc9cc6d1",
+"say": "Il y en a une plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a une plus petite|.": {
+"h": "7655cfa3bf4a9e54",
+"say": "Il y en a une plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"ils vont dans l'autre boîte|.": {
+"h": "29ce956813646bc1",
+"say": "Ils vont dans l'autre boîte.",
+"per": 0.0,
+"spelling": null
+},
+"imagine que tu les portes dans tes deux mains|.": {
+"h": "9135d9d781ae644f",
+"say": "Imagine que tu les portes, dans tes deux mains.",
+"per": 0.0,
+"spelling": null
+},
+"imagine-les en vrai tous côte à côte|.": {
+"h": "c0eca474c5820018",
+"say": "Imagine-les en vrai, tous côte à côte.",
+"per": 0.0,
+"spelling": null
+},
+"l'abeille est un animal|.": {
+"h": "9ba082932609fb97",
+"say": "L'abeille est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"l'abeille est une petite bête|.": {
+"h": "e35d0b876277a1ce",
+"say": "L'abeille est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"l'abeille fabrique le miel|.": {
+"h": "0e3f673edea49f28",
+"say": "L'abeille fabrique le miel.",
+"per": 0.0,
+"spelling": null
+},
+"l'abeille vole|.": {
+"h": "6b791f2505edb619",
+"say": "L'abeille vole.",
+"per": 0.0,
+"spelling": null
+},
+"l'abeille|.": {
+"h": "3726d1857c4ffaff",
+"say": "L'abeille.",
+"per": 0.0,
+"spelling": null
+},
+"l'accordéon est un instrument de musique|.": {
+"h": "0949e97a67a3264d",
+"say": "L'accordéon est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"l'aigle est un animal|.": {
+"h": "9d5c52f161446604",
+"say": "L'aigle est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"l'aigle est un oiseau|.": {
+"h": "8fb13daaea6b8866",
+"say": "L'aigle est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"l'aigle vole|.": {
+"h": "0e676891e0ea2533",
+"say": "L'aigle vole.",
+"per": 0.0,
+"spelling": null
+},
+"l'aigle|.": {
+"h": "6a60fe3f970ce54e",
+"say": "L'aigle.",
+"per": 0.0,
+"spelling": null
+},
+"l'aimant attire la vis en fer|.": {
+"h": "3abed7b5856f6b9f",
+"say": "L'aimant attire la visse en fer.",
+"per": 0.0,
+"spelling": null
+},
+"l'aimant attire le fer|.": {
+"h": "ede0a70d8f5d2bff",
+"say": "L'aimant attire le fer.",
+"per": 0.0,
+"spelling": null
+},
+"l'astronaute part dans la fusée|.": {
+"h": "a80f577102f686c3",
+"say": "L'astronaute part dans la fusée.",
+"per": 0.0,
+"spelling": null
+},
+"l'avion vole|.": {
+"h": "95ae281ba0dc5e63",
+"say": "L'avion vole.",
+"per": 0.0,
+"spelling": null
+},
+"l'écharpe est un habit|.": {
+"h": "c737de7d91393bcc",
+"say": "L'écharpe est un habit.",
+"per": 0.0,
+"spelling": null
+},
+"l'éléphant est un animal|.": {
+"h": "36ba6e202fc5f029",
+"say": "L'éléphant est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"l'escargot est un animal|.": {
+"h": "4954c7c23d6f969a",
+"say": "L'escargot est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"l'escargot est une petite bête|.": {
+"h": "e8e9c7a3351daa50",
+"say": "L'escargot est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"l'escargot|.": {
+"h": "77f8a232cbf029e2",
+"say": "L'escargot.",
+"per": 0.083,
+"spelling": null
+},
 "l'étoile c'est plein de branches pointues|.": {
 "h": "76c609de96a617e5",
 "say": "L'étoile, c'est plein de branches pointues.",
+"per": 0.0,
+"spelling": null
+},
+"l'hélicoptère vole|.": {
+"h": "16b7f7761dd4bd1d",
+"say": "L'hélicoptère vole.",
+"per": 0.0,
+"spelling": null
+},
+"l'hélicoptère|.": {
+"h": "958bab4090415adb",
+"say": "L'hélicoptère.",
 "per": 0.0,
 "spelling": null
 },
@@ -42053,9 +44189,39 @@
 "per": 0.0,
 "spelling": null
 },
+"l'hibiscus est une fleur|.": {
+"h": "9085124610b9ba6f",
+"say": "L'hibiscus est une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"l'hibiscus|.": {
+"h": "7e230c78a7060154",
+"say": "L'hibiscus.",
+"per": 0.0,
+"spelling": null
+},
+"l'intrus c'est l'image qui brille|.": {
+"h": "7d2c588737843361",
+"say": "L'intrus, c'est l'image qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"l'oiseau fait son nid|.": {
+"h": "4dbacab5e09a4944",
+"say": "L'oiseau fait son ni.",
+"per": 0.0,
+"spelling": null
+},
 "l'orange a la forme d'une boule|.": {
 "h": "426fb8117bf4625e",
 "say": "L'orange a la forme d'une boule.",
+"per": 0.0,
+"spelling": null
+},
+"l'orange est un fruit|.": {
+"h": "a076e96c9ad4e35a",
+"say": "L'orange est un frui.",
 "per": 0.0,
 "spelling": null
 },
@@ -42065,9 +44231,69 @@
 "per": 0.0,
 "spelling": null
 },
+"l'orange|.": {
+"h": "e4e9bf928483360d",
+"say": "L'orange.",
+"per": 0.0,
+"spelling": null
+},
+"l'ourson pèse autant que cinq cubes|.": {
+"h": "0670baffa04fbca7",
+"say": "L'ourson pèse autant que cinq cubes.",
+"per": 0.053,
+"spelling": null
+},
+"l'ourson pèse autant que deux cubes|.": {
+"h": "8d80b73e4744b9ac",
+"say": "L'ourson pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"l'ourson pèse autant que quatre cubes|.": {
+"h": "1edab0d071de3967",
+"say": "L'ourson pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"l'ourson pèse autant que six cubes|.": {
+"h": "c6a5b6fdd338bbc5",
+"say": "L'ourson pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"l'ourson pèse autant que trois cubes|.": {
+"h": "dac92c8aff9b740e",
+"say": "L'ourson pèse autant que trois cubes.",
+"per": 0.05,
+"spelling": null
+},
 "l'ovale c'est rond mais allongé comme un œuf|.": {
 "h": "c4cf99d9d0f03d4e",
 "say": "L'ovale, c'est rond mais allongé, comme un œuf.",
+"per": 0.0,
+"spelling": null
+},
+"la baleine est un animal|.": {
+"h": "b31af4c59fb3b7f9",
+"say": "La baleine est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la baleine vit dans la mer|.": {
+"h": "8a211ec5ec322703",
+"say": "La baleine vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"la baleine|.": {
+"h": "b9b4c35ab6d7281b",
+"say": "La baleine.",
+"per": 0.0,
+"spelling": null
+},
+"la banane est un fruit|.": {
+"h": "ae12d87d150caab9",
+"say": "La banane est un frui.",
 "per": 0.0,
 "spelling": null
 },
@@ -42086,6 +44312,12 @@
 "la boîte de conserve|?": {
 "h": "10479dd1edaf22fb",
 "say": "la boîte de conserve ?",
+"per": 0.0,
+"spelling": null
+},
+"la bonne image c'est celle qui brille|.": {
+"h": "38ba6327bab087aa",
+"say": "La bonne image, c'est celle qui brille.",
 "per": 0.0,
 "spelling": null
 },
@@ -42119,6 +44351,24 @@
 "per": 0.105,
 "spelling": null
 },
+"la brique est plus lourde que la fraise|.": {
+"h": "ec6abf99ca6a5fa4",
+"say": "La brique est plus lourde que la fraise.",
+"per": 0.0,
+"spelling": null
+},
+"la brique est plus lourde que la plume|.": {
+"h": "045fb109d9a8a371",
+"say": "La brique est plus lourde que la plume.",
+"per": 0.0,
+"spelling": null
+},
+"la brique est plus lourde que la pomme|.": {
+"h": "caa511b90d3ae241",
+"say": "La brique est plus lourde que la pomme.",
+"per": 0.0,
+"spelling": null
+},
 "la brique|?": {
 "h": "d1e999d31ffc559b",
 "say": "la brique ?",
@@ -42131,15 +44381,297 @@
 "per": 0.0,
 "spelling": null
 },
+"la carotte est un légume|.": {
+"h": "805dadbd0b0d6eda",
+"say": "La carotte est un légume.",
+"per": 0.0,
+"spelling": null
+},
 "la carotte|?": {
 "h": "00263ab88d921b81",
 "say": "la carotte ?",
 "per": 0.0,
 "spelling": null
 },
+"la casquette est un habit|.": {
+"h": "2ab00d25c16fcfa9",
+"say": "La casquette est un habit.",
+"per": 0.0,
+"spelling": null
+},
+"la casquette|.": {
+"h": "e7925ff7b5663669",
+"say": "La casquette.",
+"per": 0.0,
+"spelling": null
+},
+"la chenille est un animal|.": {
+"h": "8143933278d0ab93",
+"say": "La chenille est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la chenille est une petite bête|.": {
+"h": "11c3668e969d736f",
+"say": "La chenille est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"la chenille|.": {
+"h": "be10809ba5e18248",
+"say": "La chenille.",
+"per": 0.0,
+"spelling": null
+},
+"la chèvre est un animal|.": {
+"h": "d8af4cb0275640ad",
+"say": "La chèvre est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la chèvre vit à la ferme|.": {
+"h": "2d5cdd2c7d61a5e1",
+"say": "La chèvre vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"la chèvre|.": {
+"h": "845896f852d336aa",
+"say": "La chèvre.",
+"per": 0.0,
+"spelling": null
+},
+"la clé ouvre la porte|.": {
+"h": "05d7969cc3fa1eb4",
+"say": "La clé ouvre la porte.",
+"per": 0.0,
+"spelling": null
+},
+"la clé sert à ouvrir quelque chose|.": {
+"h": "79ed4418777df06f",
+"say": "La clé sert à ouvrir quelque chose.",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle est un animal|.": {
+"h": "74737ecf3f74a283",
+"say": "La coccinelle est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle est une petite bête|.": {
+"h": "c5ff20bc927f5294",
+"say": "La coccinelle est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle vole|.": {
+"h": "d25ac103987a56d5",
+"say": "La coccinelle vole.",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle|.": {
+"h": "dc5ec7cc8396b4d3",
+"say": "La coccinelle.",
+"per": 0.0,
+"spelling": null
+},
+"la fourmi est un animal|.": {
+"h": "f2d7fbb9f2b570ad",
+"say": "La fourmi est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la fourmi est une petite bête|.": {
+"h": "e28cba18b235ae66",
+"say": "La fourmi est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"la fraise est plus lourde que la plume|.": {
+"h": "f287826790ad9633",
+"say": "La fraise est plus lourde que la plume.",
+"per": 0.0,
+"spelling": null
+},
+"la fraise est un fruit|.": {
+"h": "cf5a8452d345e305",
+"say": "La fraise est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"la fraise|.": {
+"h": "7884ce29d0aff903",
+"say": "La fraise.",
+"per": 0.0,
+"spelling": null
+},
+"la fusée vole|.": {
+"h": "4a808ec93c83bda0",
+"say": "La fusée vole.",
+"per": 0.0,
+"spelling": null
+},
+"la fusée|.": {
+"h": "4e4d4bfb8a7207f7",
+"say": "La fusée.",
+"per": 0.0,
+"spelling": null
+},
+"la girafe est un animal|.": {
+"h": "cfa4c0e4be1e4b08",
+"say": "La girafe est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la girafe|.": {
+"h": "008d3c6d21db07a6",
+"say": "La girafe.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille est un animal|.": {
+"h": "5f546fe2fc36bb09",
+"say": "La grenouille est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille|.": {
+"h": "e08544fb7a06f670",
+"say": "La grenouille.",
+"per": 0.0,
+"spelling": null
+},
+"la grille est complète|.": {
+"h": "a6a6645c93cd9248",
+"say": "La grille est complète.",
+"per": 0.0,
+"spelling": null
+},
+"la grosse brique est plus lourde que la petite plume|.": {
+"h": "c2471ccb8e388ed6",
+"say": "La grosse brique est plus lourde que la petite plume.",
+"per": 0.0,
+"spelling": null
+},
+"la grosse citrouille est plus lourde que la petite fraise|.": {
+"h": "bf23047444ddabb7",
+"say": "La grosse citrouille est plus lourde que la petite fraise.",
+"per": 0.0,
+"spelling": null
+},
+"la guitare est un instrument de musique|.": {
+"h": "64719cc1008170be",
+"say": "La guitare est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"la marguerite est une fleur|.": {
+"h": "767986d8e2d36583",
+"say": "La marguerite est une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"la marguerite|.": {
+"h": "22424478a4f830ef",
+"say": "La marguerite.",
+"per": 0.0,
+"spelling": null
+},
+"la moto roule|.": {
+"h": "74eb62343868b6a3",
+"say": "La moto roule.",
+"per": 0.0,
+"spelling": null
+},
+"la pêche est un fruit|.": {
+"h": "8d0045cad005b70b",
+"say": "La pêche est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"la pêche|.": {
+"h": "cb23e92d69fa756e",
+"say": "La pêche.",
+"per": 0.0,
+"spelling": null
+},
+"la petite brique est plus lourde que le grand chapeau de paille|.": {
+"h": "b5448eafdf8bff85",
+"say": "La petite brique est plus lourde que le grand chapeau de paille.",
+"per": 0.0,
+"spelling": null
+},
+"la petite clé est plus lourde que la grande feuille|.": {
+"h": "e46b852789937868",
+"say": "La petite clé est plus lourde que la grande feuille.",
+"per": 0.0,
+"spelling": null
+},
+"la petite pomme est plus lourde que la grande plume|.": {
+"h": "d7ccfe020915bad4",
+"say": "La petite pomme est plus lourde que la grande plume.",
+"per": 0.0,
+"spelling": null
+},
+"la petite voiture pèse autant que cinq cubes|.": {
+"h": "5ad1dc0ad20f0a91",
+"say": "La petite voiture pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"la petite voiture pèse autant que deux cubes|.": {
+"h": "e2e41d6437aa3c3d",
+"say": "La petite voiture pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"la petite voiture pèse autant que quatre cubes|.": {
+"h": "887ae6be67e87d90",
+"say": "La petite voiture pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"la petite voiture pèse autant que six cubes|.": {
+"h": "ce8bfa1103b3ac28",
+"say": "La petite voiture pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"la petite voiture pèse autant que trois cubes|.": {
+"h": "32ca1bf2f594c73e",
+"say": "La petite voiture pèse autant que trois cubes.",
+"per": 0.0,
+"spelling": null
+},
+"la pieuvre est un animal|.": {
+"h": "5a0dab02892d0baa",
+"say": "La pieuvre est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la pieuvre vit dans la mer|.": {
+"h": "ea7931bf0cccb11c",
+"say": "La pieuvre vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"la pieuvre|.": {
+"h": "df1680becd0bb085",
+"say": "La pieuvre.",
+"per": 0.0,
+"spelling": null
+},
 "la pile a la forme d'un cylindre|.": {
 "h": "2ab3d38ffc1e4bf9",
 "say": "La pile a la forme d'un cylindre.",
+"per": 0.0,
+"spelling": null
+},
+"la pile fait marcher la lampe|.": {
+"h": "042282fb9084ebb2",
+"say": "La pile fait marcher la lampe.",
 "per": 0.0,
 "spelling": null
 },
@@ -42155,6 +44687,84 @@
 "per": 0.0,
 "spelling": null
 },
+"la planète est très loin|.": {
+"h": "709b5e8a8c7f3428",
+"say": "La planète est très loin.",
+"per": 0.0,
+"spelling": null
+},
+"la plus grande se met à la place qui brille|.": {
+"h": "ad615104a3fae450",
+"say": "La plus grande se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"la plus petite se met à la place qui brille|.": {
+"h": "7cfd535b68f8b27a",
+"say": "La plus petite se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"la poire est un fruit|.": {
+"h": "f1e38bc41392f5c4",
+"say": "La poire est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est plus lourde que la fraise|.": {
+"h": "41247885aeef2572",
+"say": "La pomme est plus lourde que la fraise.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est plus lourde que la plume|.": {
+"h": "c715769f27036907",
+"say": "La pomme est plus lourde que la plume.",
+"per": 0.0,
+"spelling": null
+},
+"la pomme est un fruit|.": {
+"h": "a1a5026cf1c9ebd4",
+"say": "La pomme est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"la porte est fermée|.": {
+"h": "749f37dfae7300f8",
+"say": "La porte est fermée.",
+"per": 0.0,
+"spelling": null
+},
+"la poule est un animal|.": {
+"h": "29e87ad9ee66865c",
+"say": "La poule est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la poule est un oiseau|.": {
+"h": "00a8c3bc777c59ef",
+"say": "La poule est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"la poule pond des œufs|.": {
+"h": "3e67cd463d7a0cad",
+"say": "La poule pond des eux.",
+"per": 0.091,
+"spelling": null
+},
+"la poule vit à la ferme|.": {
+"h": "94ae6b8fa22ae538",
+"say": "La poule vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"la princesse habite dans le château|.": {
+"h": "5f246f6ff35ae9b6",
+"say": "La princesse habite dans le château.",
+"per": 0.0,
+"spelling": null
+},
 "la pyramide c'est un carré en bas et des triangles qui montent jusqu'à une pointe|.": {
 "h": "57cea6d13d786612",
 "say": "La pyramide, c'est un carré en bas et des triangles qui montent jusqu'à une pointe.",
@@ -42167,6 +44777,312 @@
 "per": 0.0,
 "spelling": null
 },
+"la robe est un habit|.": {
+"h": "a206170758b74cda",
+"say": "La robe est un habit.",
+"per": 0.0,
+"spelling": null
+},
+"la rose est une fleur|.": {
+"h": "181e73b933cd90eb",
+"say": "La rose est une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"la rose|.": {
+"h": "f3824145d8c3b6a1",
+"say": "La rose.",
+"per": 0.0,
+"spelling": null
+},
+"la souris est un animal|.": {
+"h": "b0574e29211b58fd",
+"say": "La souri est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite à l'étage qui brille|.": {
+"h": "25aa60b1675dc75a",
+"say": "La souri habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite au milieu|.": {
+"h": "57e311c72bf1ce6d",
+"say": "La souri habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite au-dessus de la tortue|.": {
+"h": "e52dd4096d25d3b0",
+"say": "La souri habite au-dessu de la tortue.",
+"per": 0.042,
+"spelling": null
+},
+"la souris habite au-dessus du chat|.": {
+"h": "6fbcad02693259a9",
+"say": "La souri habite au-dessu du cha.",
+"per": 0.053,
+"spelling": null
+},
+"la souris habite au-dessus du chien|.": {
+"h": "1c7d4f5320bdb2bd",
+"say": "La souri habite au-dessu du chien.",
+"per": 0.05,
+"spelling": null
+},
+"la souris habite au-dessus du hibou|.": {
+"h": "810c9353f0c7bd3a",
+"say": "La souri habite au-dessu du hibou.",
+"per": 0.05,
+"spelling": null
+},
+"la souris habite au-dessus du lapin|.": {
+"h": "108c11b12a6b19b4",
+"say": "La souri habite au-dessu du lapin.",
+"per": 0.048,
+"spelling": null
+},
+"la souris habite en dessous de la tortue|.": {
+"h": "c8adf261b1c34c16",
+"say": "La souri habite en dessous de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite en dessous du chat|.": {
+"h": "4b3897aea9864827",
+"say": "La souri habite en dessous du cha.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite en dessous du chien|.": {
+"h": "b53fe24b9c52793a",
+"say": "La souri habite en dessous du chien.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite en dessous du hibou|.": {
+"h": "93aaefe6f2aec96d",
+"say": "La souri habite en dessous du hibou.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite en dessous du lapin|.": {
+"h": "65acad006a6a08d8",
+"say": "La souri habite en dessous du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite tout en bas|.": {
+"h": "18c68f6721590631",
+"say": "La souri habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la souris habite tout en haut|.": {
+"h": "5c491b7fd767cd06",
+"say": "La souri habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"la souris n'habite pas au milieu|.": {
+"h": "9e59de95cca64fe6",
+"say": "La souri n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"la souris n'habite pas tout en bas|.": {
+"h": "8d1d195566bfc371",
+"say": "La souri n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la souris n'habite pas tout en haut|.": {
+"h": "5afca424ccc55ebc",
+"say": "La souri n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue est un animal|.": {
+"h": "aa856c939f5bd5c1",
+"say": "La tortue est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite à l'étage qui brille|.": {
+"h": "530d6ebaccdd8008",
+"say": "La tortue habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite au milieu|.": {
+"h": "7b829208007c9410",
+"say": "La tortue habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite au-dessus de la souris|.": {
+"h": "e7512cc4f3602b6f",
+"say": "La tortue habite au-dessu de la souri.",
+"per": 0.042,
+"spelling": null
+},
+"la tortue habite au-dessus du chat|.": {
+"h": "83f71e9e3b0c488f",
+"say": "La tortue habite au-dessu du cha.",
+"per": 0.05,
+"spelling": null
+},
+"la tortue habite au-dessus du chien|.": {
+"h": "50da616264f25feb",
+"say": "La tortue habite au-dessu du chien.",
+"per": 0.048,
+"spelling": null
+},
+"la tortue habite au-dessus du hibou|.": {
+"h": "8440032cd2607b64",
+"say": "La tortue habite au-dessu du hibou.",
+"per": 0.048,
+"spelling": null
+},
+"la tortue habite au-dessus du lapin|.": {
+"h": "0d2fd9e4eaae7720",
+"say": "La tortue habite au-dessu du lapin.",
+"per": 0.045,
+"spelling": null
+},
+"la tortue habite en dessous de la souris|.": {
+"h": "e2041035b8ab5a9c",
+"say": "La tortue habite en dessous de la souri.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite en dessous du chat|.": {
+"h": "1355f2c3f4b2bd6b",
+"say": "La tortue habite en dessous du cha.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite en dessous du chien|.": {
+"h": "40e8d510a1e67397",
+"say": "La tortue habite en dessous du chien.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite en dessous du hibou|.": {
+"h": "f090618c14c2fb49",
+"say": "La tortue habite en dessous du hibou.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite en dessous du lapin|.": {
+"h": "c1cac2bf4c806c01",
+"say": "La tortue habite en dessous du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite tout en bas|.": {
+"h": "f904d9f5a3fea9a8",
+"say": "La tortue habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue habite tout en haut|.": {
+"h": "9de99880fb56af19",
+"say": "La tortue habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue n'habite pas au milieu|.": {
+"h": "2a6563d5df7c3df7",
+"say": "La tortue n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue n'habite pas tout en bas|.": {
+"h": "130b4250b05db273",
+"say": "La tortue n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"la tortue n'habite pas tout en haut|.": {
+"h": "c572406fe1aa53b0",
+"say": "La tortue n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"la trompette est un instrument de musique|.": {
+"h": "e44daff21d8d46d1",
+"say": "La trompette est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"la trottinette roule|.": {
+"h": "ffcaf21e7553f733",
+"say": "La trottinette roule.",
+"per": 0.0,
+"spelling": null
+},
+"la trottinette|.": {
+"h": "0699572076be16ae",
+"say": "La trottinette.",
+"per": 0.0,
+"spelling": null
+},
+"la tulipe est une fleur|.": {
+"h": "e1cbaffeb7e66415",
+"say": "La tulipe est une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"la vache donne du lait|.": {
+"h": "d87306eb5ecda2c3",
+"say": "La vache donne du lait.",
+"per": 0.0,
+"spelling": null
+},
+"la vache est un animal|.": {
+"h": "bcfe92f45225686b",
+"say": "La vache est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"la vache vit à la ferme|.": {
+"h": "e62107d74b7e051f",
+"say": "La vache vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"la vis est en fer|.": {
+"h": "adc719150918feee",
+"say": "La visse est en fer.",
+"per": 0.0,
+"spelling": null
+},
+"la voiture roule|.": {
+"h": "74f75fa519861109",
+"say": "La voiture roule.",
+"per": 0.0,
+"spelling": null
+},
+"laquelle est la plus grande|?": {
+"h": "8bfd70988760b103",
+"say": "Laquelle est la plus grande ?",
+"per": 0.0,
+"spelling": null
+},
+"laquelle est la plus petite|?": {
+"h": "403e63f8a00910d6",
+"say": "Laquelle est la plus petite ?",
+"per": 0.0,
+"spelling": null
+},
+"laquelle reste-t-il|?": {
+"h": "94cd03bd2413549a",
+"say": "Laquelle reste-t-il ?",
+"per": 0.0,
+"spelling": null
+},
 "le ballon a la forme d'une boule|.": {
 "h": "a09a41b7f7f750e3",
 "say": "Le ballon a la forme d'une boule.",
@@ -42176,6 +45092,84 @@
 "le ballon|?": {
 "h": "43b3b7169b678040",
 "say": "le ballon ?",
+"per": 0.0,
+"spelling": null
+},
+"le bon cadeau c'est celui qui brille|.": {
+"h": "a35629549deea7ce",
+"say": "Le bon cadeau, c'est celui qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le brocoli est un légume|.": {
+"h": "cd8b6c5d1f026495",
+"say": "Le brocoli est un légume.",
+"per": 0.0,
+"spelling": null
+},
+"le bus roule|.": {
+"h": "d14bfcb0c2eaad49",
+"say": "Le busse roule.",
+"per": 0.0,
+"spelling": null
+},
+"le camion roule|.": {
+"h": "5ce4216c6a31e682",
+"say": "Le camion roule.",
+"per": 0.0,
+"spelling": null
+},
+"le canard est un animal|.": {
+"h": "fbc11bb92a345212",
+"say": "Le canard est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le canard est un oiseau|.": {
+"h": "c2bb48de90d69b74",
+"say": "Le canard est un oiseau.",
+"per": 0.067,
+"spelling": null
+},
+"le canard pèse autant que cinq cubes|.": {
+"h": "dfc26d5a9f9fa870",
+"say": "Le canard pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le canard pèse autant que deux cubes|.": {
+"h": "7a86ac7b9db723c2",
+"say": "Le canard pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le canard pèse autant que quatre cubes|.": {
+"h": "40ccca50b9064557",
+"say": "Le canard pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le canard pèse autant que six cubes|.": {
+"h": "a5fd5b384090fd7b",
+"say": "Le canard pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le canard pèse autant que trois cubes|.": {
+"h": "cad1274957078eba",
+"say": "Le canard pèse autant que trois cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le canoë est un bateau|.": {
+"h": "8da2210ecd73e608",
+"say": "Le canoë est un bateau.",
+"per": 0.0,
+"spelling": null
+},
+"le canoë|.": {
+"h": "dee87a83a74f2ef3",
+"say": "Le canoë.",
 "per": 0.0,
 "spelling": null
 },
@@ -42215,9 +45209,279 @@
 "per": 0.0,
 "spelling": null
 },
+"le cerf-volant vole|.": {
+"h": "565484f8f4910c2b",
+"say": "Le serre-volant vole.",
+"per": 0.0,
+"spelling": null
+},
+"le cerf-volant|.": {
+"h": "1b5c5513f8302676",
+"say": "Le serre-volant.",
+"per": 0.0,
+"spelling": null
+},
+"le chat est un animal|.": {
+"h": "e4530fa07f999889",
+"say": "Le cha est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite à l'étage qui brille|.": {
+"h": "abd11b1acbeb677b",
+"say": "Le cha habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite au milieu|.": {
+"h": "850f3c8eb4e03670",
+"say": "Le cha habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite au-dessus de la souris|.": {
+"h": "64238cd9825af3a0",
+"say": "Le cha habite au-dessu de la souri.",
+"per": 0.048,
+"spelling": null
+},
+"le chat habite au-dessus de la tortue|.": {
+"h": "bd34e65a944ead21",
+"say": "Le cha habite au-dessu de la tortue.",
+"per": 0.045,
+"spelling": null
+},
+"le chat habite au-dessus du chien|.": {
+"h": "8a2605ba1b415929",
+"say": "Le cha habite au-dessu du chien.",
+"per": 0.056,
+"spelling": null
+},
+"le chat habite au-dessus du hibou|.": {
+"h": "84889dfef36d9736",
+"say": "Le cha habite au-dessu du hibou.",
+"per": 0.056,
+"spelling": null
+},
+"le chat habite au-dessus du lapin|.": {
+"h": "975fb4a2ea1e95db",
+"say": "Le cha habite au-dessu du lapin.",
+"per": 0.053,
+"spelling": null
+},
+"le chat habite en dessous de la souris|.": {
+"h": "a66d5620979037e8",
+"say": "Le cha habite en dessous de la souri.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite en dessous de la tortue|.": {
+"h": "b62035b000e05760",
+"say": "Le cha habite en dessous de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite en dessous du chien|.": {
+"h": "19e18ac5671bdf72",
+"say": "Le cha habite en dessous du chien.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite en dessous du hibou|.": {
+"h": "fa132d4e2076fe87",
+"say": "Le cha habite en dessous du hibou.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite en dessous du lapin|.": {
+"h": "f4ab848ea9af4b94",
+"say": "Le cha habite en dessous du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite tout en bas|.": {
+"h": "95a8240b3aaaaa61",
+"say": "Le cha habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le chat habite tout en haut|.": {
+"h": "5cf75b9719e9c13b",
+"say": "Le cha habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le chat n'habite pas au milieu|.": {
+"h": "6d0b2a9c0b400024",
+"say": "Le cha n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le chat n'habite pas tout en bas|.": {
+"h": "e5321350a74d393c",
+"say": "Le cha n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le chat n'habite pas tout en haut|.": {
+"h": "4371f77ef8889e4b",
+"say": "Le cha n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
 "le chemin de bip pour programmer un petit robot avec des flèches|.": {
 "h": "df05c9cda11f3780",
 "say": "Le chemin de Bip, pour programmer un petit robot avec des flèches.",
+"per": 0.0,
+"spelling": null
+},
+"le chien aime ronger quelque chose|.": {
+"h": "4451ecb5942f423a",
+"say": "Le chien aime ronger quelque chose.",
+"per": 0.0,
+"spelling": null
+},
+"le chien est un animal|.": {
+"h": "e910afeb010536f7",
+"say": "Le chien est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite à l'étage qui brille|.": {
+"h": "7fcfb87c6031cbca",
+"say": "Le chien habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite au milieu|.": {
+"h": "93f6bc3505ff7034",
+"say": "Le chien habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite au-dessus de la souris|.": {
+"h": "c50bfbf708e04fe6",
+"say": "Le chien habite au-dessu de la souri.",
+"per": 0.045,
+"spelling": null
+},
+"le chien habite au-dessus de la tortue|.": {
+"h": "2c40f372f194b998",
+"say": "Le chien habite au-dessu de la tortue.",
+"per": 0.043,
+"spelling": null
+},
+"le chien habite au-dessus du chat|.": {
+"h": "7b1ed5c9d8c1f3c4",
+"say": "Le chien habite au-dessu du cha.",
+"per": 0.056,
+"spelling": null
+},
+"le chien habite au-dessus du hibou|.": {
+"h": "7abdd75c553047cc",
+"say": "Le chien habite au-dessu du hibou.",
+"per": 0.053,
+"spelling": null
+},
+"le chien habite au-dessus du lapin|.": {
+"h": "baf79c3dd719a560",
+"say": "Le chien habite au-dessu du lapin.",
+"per": 0.05,
+"spelling": null
+},
+"le chien habite en dessous de la souris|.": {
+"h": "ac7f5781068ce2ef",
+"say": "Le chien habite en dessous de la souri.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite en dessous de la tortue|.": {
+"h": "678895df607dbedb",
+"say": "Le chien habite en dessous de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite en dessous du chat|.": {
+"h": "ec214234e84634ab",
+"say": "Le chien habite en dessous du cha.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite en dessous du hibou|.": {
+"h": "497a7da5fa486143",
+"say": "Le chien habite en dessous du hibou.",
+"per": 0.053,
+"spelling": null
+},
+"le chien habite en dessous du lapin|.": {
+"h": "fa66b8d37d1807d5",
+"say": "Le chien habite en dessous du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite tout en bas|.": {
+"h": "68f861deb85c7679",
+"say": "Le chien habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le chien habite tout en haut|.": {
+"h": "d054e51b6dd21750",
+"say": "Le chien habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le chien n'habite pas au milieu|.": {
+"h": "a9f78468ffbc36c2",
+"say": "Le chien n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le chien n'habite pas tout en bas|.": {
+"h": "ac2c9727350d403b",
+"say": "Le chien n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le chien n'habite pas tout en haut|.": {
+"h": "0ff1343011bc3571",
+"say": "Le chien n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le chien ronge son os|.": {
+"h": "dc1c122483b03eaf",
+"say": "Le chien ronge son osse.",
+"per": 0.0,
+"spelling": null
+},
+"le chien|.": {
+"h": "a39081510161cc99",
+"say": "Le chien.",
+"per": 0.0,
+"spelling": null
+},
+"le citron est un fruit|.": {
+"h": "55bd20bd61530171",
+"say": "Le citron est un frui.",
+"per": 0.071,
+"spelling": null
+},
+"le citron|.": {
+"h": "35142556ccc8bbdc",
+"say": "Le citron.",
+"per": 0.0,
+"spelling": null
+},
+"le cochon est un animal|.": {
+"h": "103fa7dca67b528e",
+"say": "Le cochon est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le cochon vit à la ferme|.": {
+"h": "5fe9754d1cd63b3e",
+"say": "Le cochon vit à la ferme.",
 "per": 0.0,
 "spelling": null
 },
@@ -42239,6 +45503,30 @@
 "per": 0.0,
 "spelling": null
 },
+"le coq est un animal|.": {
+"h": "4dcd42b06255ce4b",
+"say": "Le coq est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le coq est un oiseau|.": {
+"h": "8a16333b533efd4c",
+"say": "Le coq est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"le coq vit à la ferme|.": {
+"h": "abe6f100de01c47a",
+"say": "Le coq vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"le coq|.": {
+"h": "dfeb0ea0dd414d1f",
+"say": "Le coq.",
+"per": 0.0,
+"spelling": null
+},
 "le cornet de glace a la forme d'un cône|.": {
 "h": "a8d7295f89c1caf7",
 "say": "Le cornet de glace a la forme d'un cône.",
@@ -42257,6 +45545,24 @@
 "per": 0.0,
 "spelling": null
 },
+"le crabe est un animal|.": {
+"h": "96f12ffa3367336e",
+"say": "Le crabe est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le crabe vit dans la mer|.": {
+"h": "7439facf9cf123d1",
+"say": "Le crabe vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"le crocodile est un animal|.": {
+"h": "ff3ccde8b9986292",
+"say": "Le crocodile est un animal.",
+"per": 0.0,
+"spelling": null
+},
 "le cube c'est 6 faces carrées comme un dé|.": {
 "h": "02e4076fa5db26d3",
 "say": "Le cube, c'est si faces carrées, comme un dé.",
@@ -42269,6 +45575,24 @@
 "per": 0.0,
 "spelling": null
 },
+"le cygne est un animal|.": {
+"h": "db22984b8889eaf2",
+"say": "Le signe est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le cygne est un oiseau|.": {
+"h": "7f9d6f090a24d32e",
+"say": "Le signe est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"le cygne|.": {
+"h": "dcde7d8028e07b62",
+"say": "Le signe.",
+"per": 0.0,
+"spelling": null
+},
 "le cylindre c'est rond en haut et en bas droit sur le côté comme une boîte de conserve|.": {
 "h": "6edb4db4df926391",
 "say": "Le cylindre, c'est rond en haut et en bas, droit sur le côté, comme une boîte de conserve.",
@@ -42278,6 +45602,24 @@
 "le cylindre laisse la trace d'un cercle|.": {
 "h": "2e00d246c82cf51b",
 "say": "Le cylindre laisse la trace d'un cercle.",
+"per": 0.0,
+"spelling": null
+},
+"le dauphin est un animal|.": {
+"h": "11716ec0e2c2d48b",
+"say": "Le dauphin est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le dauphin vit dans la mer|.": {
+"h": "64c2fda68738a2ee",
+"say": "Le dauphin vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"le dauphin|.": {
+"h": "97e733916872e370",
+"say": "Le dauphin.",
 "per": 0.0,
 "spelling": null
 },
@@ -42299,6 +45641,84 @@
 "per": 0.0,
 "spelling": null
 },
+"le dinosaure pèse autant que cinq cubes|.": {
+"h": "20a04e9a793b560c",
+"say": "Le dinosaure pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le dinosaure pèse autant que deux cubes|.": {
+"h": "e82d59d8bbf3f563",
+"say": "Le dinosaure pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le dinosaure pèse autant que quatre cubes|.": {
+"h": "39baae7178f93c11",
+"say": "Le dinosaure pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le dinosaure pèse autant que six cubes|.": {
+"h": "151b6048b374614b",
+"say": "Le dinosaure pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le dinosaure pèse autant que trois cubes|.": {
+"h": "bf28e40ff3bf49c2",
+"say": "Le dinosaure pèse autant que trois cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le dromadaire est un animal|.": {
+"h": "1515e2f406bf1aff",
+"say": "Le dromadaire est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le dromadaire|.": {
+"h": "53e244c844c46901",
+"say": "Le dromadaire.",
+"per": 0.0,
+"spelling": null
+},
+"le ferry est un bateau|.": {
+"h": "2f9fbe96b805a069",
+"say": "Le ferry est un bateau.",
+"per": 0.0,
+"spelling": null
+},
+"le ferry|.": {
+"h": "c4cbd84f63708f3c",
+"say": "Le ferry.",
+"per": 0.0,
+"spelling": null
+},
+"le flamant rose est un animal|.": {
+"h": "b572dfcb382d1141",
+"say": "Le flaman rose est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le flamant rose est un oiseau|.": {
+"h": "12f6bb38a61e5366",
+"say": "Le flaman rose est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"le flamant rose vole|.": {
+"h": "ff16b2ddb1134781",
+"say": "Le flaman rose vole.",
+"per": 0.0,
+"spelling": null
+},
+"le flamant rose|.": {
+"h": "22a5eef0b209edbb",
+"say": "Le flaman rose.",
+"per": 0.0,
+"spelling": null
+},
 "le glaçon a la forme d'un cube|.": {
 "h": "a1eb9e68a8d1320b",
 "say": "Le glaçon a la forme d'un cube.",
@@ -42311,6 +45731,276 @@
 "per": 0.0,
 "spelling": null
 },
+"le hibou est un animal|.": {
+"h": "e35221d14e6f3595",
+"say": "Leu hibou est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou est un oiseau|.": {
+"h": "51304e010f8c643d",
+"say": "Leu hibou est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite à l'étage qui brille|.": {
+"h": "4975719a27578fa6",
+"say": "Leu hibou habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite au milieu|.": {
+"h": "9ae4bfe25a4172a3",
+"say": "Leu hibou habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite au-dessus de la souris|.": {
+"h": "65ca9816828fd6df",
+"say": "Leu hibou habite au-dessu de la souri.",
+"per": 0.045,
+"spelling": null
+},
+"le hibou habite au-dessus de la tortue|.": {
+"h": "d8e15b60ec6336c8",
+"say": "Leu hibou habite au-dessu de la tortue.",
+"per": 0.043,
+"spelling": null
+},
+"le hibou habite au-dessus du chat|.": {
+"h": "cf14207dcf039e60",
+"say": "Leu hibou habite au-dessu du cha.",
+"per": 0.056,
+"spelling": null
+},
+"le hibou habite au-dessus du chien|.": {
+"h": "4f33e82df0bf4a71",
+"say": "Leu hibou habite au-dessu du chien.",
+"per": 0.053,
+"spelling": null
+},
+"le hibou habite au-dessus du lapin|.": {
+"h": "33c8bd03b27ecc5c",
+"say": "Leu hibou habite au-dessu du lapin.",
+"per": 0.05,
+"spelling": null
+},
+"le hibou habite en dessous de la souris|.": {
+"h": "9b945232fe33513a",
+"say": "Leu hibou habite en dessous de la souri.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite en dessous de la tortue|.": {
+"h": "842339975ac3dac3",
+"say": "Leu hibou habite en dessous de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite en dessous du chat|.": {
+"h": "34624f957be24c99",
+"say": "Leu hibou habite en dessous du cha.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite en dessous du chien|.": {
+"h": "94adeb687d752b7e",
+"say": "Leu hibou habite en dessous du chien.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite en dessous du lapin|.": {
+"h": "75199547b78c7f49",
+"say": "Leu hibou habite en dessous du lapin.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite tout en bas|.": {
+"h": "9baa900408545792",
+"say": "Leu hibou habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou habite tout en haut|.": {
+"h": "65eccff9a6a15bea",
+"say": "Leu hibou habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou n'habite pas au milieu|.": {
+"h": "75358dbb67f40ac6",
+"say": "Leu hibou n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou n'habite pas tout en bas|.": {
+"h": "6d4e310a45c1796c",
+"say": "Leu hibou n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou n'habite pas tout en haut|.": {
+"h": "cd8dd4d989641f35",
+"say": "Leu hibou n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou vole|.": {
+"h": "6b54b9ba5467842f",
+"say": "Leu hibou vole.",
+"per": 0.0,
+"spelling": null
+},
+"le hibou|.": {
+"h": "e739a56d5a69d3bb",
+"say": "Leu hibou.",
+"per": 0.0,
+"spelling": null
+},
+"le hors-bord est un bateau|.": {
+"h": "b7ff162addac734c",
+"say": "Le hors-bord est un bateau.",
+"per": 0.0,
+"spelling": null
+},
+"le hors-bord|.": {
+"h": "32a1e31f212f3c2c",
+"say": "Le hors-bord.",
+"per": 0.0,
+"spelling": null
+},
+"le jouet est toujours le plus lourd|.": {
+"h": "39c8c5cc3b80910b",
+"say": "Le jouet est toujours le plus lourd.",
+"per": 0.0,
+"spelling": null
+},
+"le kiwi est un fruit|.": {
+"h": "dbce17b363b76ca8",
+"say": "Le ki-oui est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"le kiwi|.": {
+"h": "7f5a5d4158c8f875",
+"say": "Le ki-oui.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin croque la carotte|.": {
+"h": "d0f5762841684a8c",
+"say": "Le lapin croque la carotte.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin est un animal|.": {
+"h": "7b6ab6e34a1675a6",
+"say": "Le lapin est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite à l'étage qui brille|.": {
+"h": "5bde5687d78adc23",
+"say": "Le lapin habite à l'étage qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite au milieu|.": {
+"h": "75ae2899716aca57",
+"say": "Le lapin habite au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite au-dessus de la souris|.": {
+"h": "829db0aaee87e47f",
+"say": "Le lapin habite au-dessu de la souri.",
+"per": 0.043,
+"spelling": null
+},
+"le lapin habite au-dessus de la tortue|.": {
+"h": "c2ed18fb4c6d7f4c",
+"say": "Le lapin habite au-dessu de la tortue.",
+"per": 0.042,
+"spelling": null
+},
+"le lapin habite au-dessus du chat|.": {
+"h": "4e428bc58a0b59e8",
+"say": "Le lapin habite au-dessu du cha.",
+"per": 0.053,
+"spelling": null
+},
+"le lapin habite au-dessus du chien|.": {
+"h": "746717abfc2c86c0",
+"say": "Le lapin habite au-dessu du chien.",
+"per": 0.05,
+"spelling": null
+},
+"le lapin habite au-dessus du hibou|.": {
+"h": "727f2124fcc0e14e",
+"say": "Le lapin habite au-dessu du hibou.",
+"per": 0.05,
+"spelling": null
+},
+"le lapin habite en dessous de la souris|.": {
+"h": "46969c7e248c4ce1",
+"say": "Le lapin habite en dessous de la souri.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite en dessous de la tortue|.": {
+"h": "25d6594a1b8873fe",
+"say": "Le lapin habite en dessous de la tortue.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite en dessous du chat|.": {
+"h": "36d4a421f8585ec2",
+"say": "Le lapin habite en dessous du cha.",
+"per": 0.053,
+"spelling": null
+},
+"le lapin habite en dessous du chien|.": {
+"h": "a78a3e50af0fa933",
+"say": "Le lapin habite en dessous du chien.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite en dessous du hibou|.": {
+"h": "44ec5478055241a2",
+"say": "Le lapin habite en dessous du hibou.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite tout en bas|.": {
+"h": "14ad91ca0d06b55f",
+"say": "Le lapin habite tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin habite tout en haut|.": {
+"h": "59e56b9d015c99ad",
+"say": "Le lapin habite tout en haut.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin n'habite pas au milieu|.": {
+"h": "016d21f14f86bc78",
+"say": "Le lapin n'habite pas au milieu.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin n'habite pas tout en bas|.": {
+"h": "c4005f6d4bf7c7fd",
+"say": "Le lapin n'habite pas tout en bas.",
+"per": 0.0,
+"spelling": null
+},
+"le lapin n'habite pas tout en haut|.": {
+"h": "1f59de148a8efca8",
+"say": "Le lapin n'habite pas tout en haut.",
+"per": 0.0,
+"spelling": null
+},
 "le losange a 4 côtés|.": {
 "h": "f50d241cb80fd9f7",
 "say": "Le losange a quatre côtés.",
@@ -42318,9 +46008,57 @@
 "spelling": null
 },
 "le losange c'est 4 côtés pareils posé sur une pointe comme un cerf-volant|.": {
-"h": "a51219372abac0e4",
-"say": "Le losange, c'est quatre côtés pareils, posé sur une pointe, comme un cerf-volant.",
-"per": 0.022,
+"h": "2b201de84897acf4",
+"say": "Le losange, c'est quatre côtés pareils, posé sur une pointe, comme un serre-volant.",
+"per": 0.0,
+"spelling": null
+},
+"le mouton est un animal|.": {
+"h": "042baaa6c8482189",
+"say": "Le mouton est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le mouton vit à la ferme|.": {
+"h": "26a7d6b83be05577",
+"say": "Le mouton vit à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"le papillon est un animal|.": {
+"h": "5766c82abd723ab9",
+"say": "Le papillon est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le papillon est une petite bête|.": {
+"h": "22bf9b7300086e83",
+"say": "Le papillon est une petite bête.",
+"per": 0.0,
+"spelling": null
+},
+"le papillon vole|.": {
+"h": "4ddce1f402c59ce9",
+"say": "Le papillon vole.",
+"per": 0.0,
+"spelling": null
+},
+"le papillon|.": {
+"h": "361941556e6e4d18",
+"say": "Le papillon.",
+"per": 0.0,
+"spelling": null
+},
+"le paquebot est un bateau|.": {
+"h": "8d6711b52dfc95d0",
+"say": "Le paquebot est un bateau.",
+"per": 0.0,
+"spelling": null
+},
+"le paquebot|.": {
+"h": "18d4b1827e3a62b9",
+"say": "Le paquebot.",
+"per": 0.091,
 "spelling": null
 },
 "le pavé c'est comme une boîte en carton avec des faces rectangles|.": {
@@ -42344,6 +46082,174 @@
 "le pentagone c'est 5 côtés|.": {
 "h": "e25cf1290fbffc16",
 "say": "Le pentagone, c'est cinq côtés.",
+"per": 0.0,
+"spelling": null
+},
+"le perroquet est un animal|.": {
+"h": "58f238d164ab3dc5",
+"say": "Le perroquet est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le perroquet est un oiseau|.": {
+"h": "0359be03a534e33d",
+"say": "Le perroquet est un oiseau.",
+"per": 0.0,
+"spelling": null
+},
+"le perroquet vole|.": {
+"h": "dc37d4275516de16",
+"say": "Le perroquet vole.",
+"per": 0.0,
+"spelling": null
+},
+"le perroquet|.": {
+"h": "a3d749cb383fc186",
+"say": "Le perroquet.",
+"per": 0.0,
+"spelling": null
+},
+"le petit bateau pèse autant que cinq cubes|.": {
+"h": "d82a21cbb3968989",
+"say": "Le petit bateau pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit bateau pèse autant que deux cubes|.": {
+"h": "763c8fc81365530d",
+"say": "Le petit bateau pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit bateau pèse autant que quatre cubes|.": {
+"h": "94303b6210c8c2e2",
+"say": "Le petit bateau pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit bateau pèse autant que six cubes|.": {
+"h": "25d8128bec6820b7",
+"say": "Le petit bateau pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit bateau pèse autant que trois cubes|.": {
+"h": "fbe7716fc68fa7e3",
+"say": "Le petit bateau pèse autant que trois cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit caillou est plus lourd que le grand ballon|.": {
+"h": "5491f88e3d9b3d52",
+"say": "Le petit caillou est plus lourd que le grand ballon.",
+"per": 0.0,
+"spelling": null
+},
+"le petit marteau est plus lourd que le grand cerf-volant|.": {
+"h": "20f6e58cb3e47d0b",
+"say": "Le petit marteau est plus lourd que le grand serre-volant.",
+"per": 0.0,
+"spelling": null
+},
+"le petit marteau est plus lourd que les grandes chaussettes|.": {
+"h": "7f7dd63d2b83dcc6",
+"say": "Le petit marteau est plus lourd que les grandes chaussettes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit œuf est plus lourd que le grand ballon|.": {
+"h": "1df2a35700c531b8",
+"say": "Le petite œuf est plus lourd que le grand ballon.",
+"per": 0.0,
+"spelling": null
+},
+"le petit train pèse autant que cinq cubes|.": {
+"h": "dbccf398e8ba0334",
+"say": "Le petit train pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit train pèse autant que deux cubes|.": {
+"h": "0e9cf8579d135b49",
+"say": "Le petit train pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit train pèse autant que quatre cubes|.": {
+"h": "80ede32d689b21bb",
+"say": "Le petit train pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit train pèse autant que six cubes|.": {
+"h": "6f57e598cf45a850",
+"say": "Le petit train pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le petit train pèse autant que trois cubes|.": {
+"h": "56f41502b7f16e75",
+"say": "Le petit train pèse autant que trois cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le plateau le plus bas porte le plus lourd|.": {
+"h": "c892760e60ed5f5c",
+"say": "Le plateau le plus bas porte le plus lourd.",
+"per": 0.0,
+"spelling": null
+},
+"le plateau le plus haut porte le plus léger|.": {
+"h": "e7ee05cfda83ae24",
+"say": "Le plateau le plus haut porte le plus léger.",
+"per": 0.0,
+"spelling": null
+},
+"le plus court se met à la place qui brille|.": {
+"h": "28897ef8d3de4d4b",
+"say": "Le plus court se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le plus grand se met à la place qui brille|.": {
+"h": "e33d642deaa44b9e",
+"say": "Le plus grand se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le plus léger monte|.": {
+"h": "bc99f32dc0c0de40",
+"say": "Le plus léger monte.",
+"per": 0.0,
+"spelling": null
+},
+"le plus long se met à la place qui brille|.": {
+"h": "f8eef84b73a491cc",
+"say": "Le plus long se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le plus lourd fait descendre la balance|.": {
+"h": "ecc8e2aa69535da2",
+"say": "Le plus lourd fait descendre la balance.",
+"per": 0.0,
+"spelling": null
+},
+"le plus petit se met à la place qui brille|.": {
+"h": "706bfd53e3361361",
+"say": "Le plus petit se met à la place qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le poisson est un animal|.": {
+"h": "8401c350f079353f",
+"say": "Le poisson est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le poisson vit dans la mer|.": {
+"h": "c8accada4b04aadd",
+"say": "Le poisson vit dans la mer.",
 "per": 0.0,
 "spelling": null
 },
@@ -42371,6 +46277,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le raisin est un fruit|.": {
+"h": "40c5834db61c98b4",
+"say": "Le raisin est un frui.",
+"per": 0.0,
+"spelling": null
+},
+"le raisin|.": {
+"h": "689be6833c2a719a",
+"say": "Le raisin.",
+"per": 0.0,
+"spelling": null
+},
 "le rectangle a 4 côtés|.": {
 "h": "d3c18eb50d6a382c",
 "say": "Le rectangle a quatre côtés.",
@@ -42381,6 +46299,54 @@
 "h": "9edacd50b8307dba",
 "say": "Le rectangle, c'est quatre côtés, deux longs et deux cour.",
 "per": 0.033,
+"spelling": null
+},
+"le requin est un animal|.": {
+"h": "0fe6354b841125ba",
+"say": "Le requin est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le requin vit dans la mer|.": {
+"h": "1f5ef1f344fe1468",
+"say": "Le requin vit dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"le requin|.": {
+"h": "ceedb5ca21615f67",
+"say": "Le requin.",
+"per": 0.0,
+"spelling": null
+},
+"le robot pèse autant que cinq cubes|.": {
+"h": "0dba06583941a779",
+"say": "Le robot pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le robot pèse autant que deux cubes|.": {
+"h": "0b9dc47e6dfc6b2f",
+"say": "Le robot pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le robot pèse autant que quatre cubes|.": {
+"h": "4297169a46bd3ad4",
+"say": "Le robot pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le robot pèse autant que six cubes|.": {
+"h": "091e2675499004a8",
+"say": "Le robot pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le robot pèse autant que trois cubes|.": {
+"h": "f1c7d78db65eb757",
+"say": "Le robot pèse autant que trois cubes.",
+"per": 0.0,
 "spelling": null
 },
 "le rouleau a la forme d'un cylindre|.": {
@@ -42401,9 +46367,63 @@
 "per": 0.0,
 "spelling": null
 },
+"le saxophone est un instrument de musique|.": {
+"h": "f398b1ea900de04f",
+"say": "Le saxophone est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"le short est un habit|.": {
+"h": "e138ce14448cef88",
+"say": "Le chorte est un habit.",
+"per": 0.0,
+"spelling": null
+},
+"le singe mange une banane|.": {
+"h": "175030afb44021c2",
+"say": "Le singe mange une banane.",
+"per": 0.0,
+"spelling": null
+},
 "le tambour a la forme d'un cylindre|.": {
 "h": "256ed7748e044979",
 "say": "Le tambour a la forme d'un cylindre.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour est un instrument de musique|.": {
+"h": "b84aceb1db6e162e",
+"say": "Le tambour est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour pèse autant que cinq cubes|.": {
+"h": "30c2a00533b0cd5d",
+"say": "Le tambour pèse autant que cinq cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour pèse autant que deux cubes|.": {
+"h": "df09f654980c57ab",
+"say": "Le tambour pèse autant que deux cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour pèse autant que quatre cubes|.": {
+"h": "597c9ba02cec8e33",
+"say": "Le tambour pèse autant que quatre cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour pèse autant que six cubes|.": {
+"h": "2d68be416e9b5e31",
+"say": "Le tambour pèse autant que si cubes.",
+"per": 0.0,
+"spelling": null
+},
+"le tambour pèse autant que trois cubes|.": {
+"h": "c7b26db23af202d5",
+"say": "Le tambour pèse autant que trois cubes.",
 "per": 0.0,
 "spelling": null
 },
@@ -42419,6 +46439,24 @@
 "per": 0.0,
 "spelling": null
 },
+"le tournesol est une fleur|.": {
+"h": "e58b4bc0237b2dab",
+"say": "Le tournessole est une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"le tracteur roule|.": {
+"h": "501b0a8b3926143a",
+"say": "Le tracteur roule.",
+"per": 0.0,
+"spelling": null
+},
+"le tracteur|.": {
+"h": "be2f8065a6d9e396",
+"say": "Le tracteur.",
+"per": 0.0,
+"spelling": null
+},
 "le triangle a 3 côtés|.": {
 "h": "20f2c6900580dbff",
 "say": "Le triangle a trois côtés.",
@@ -42428,6 +46466,156 @@
 "le triangle c'est 3 côtés et 3 coins|.": {
 "h": "6b4d4ad97dab47e5",
 "say": "Le triangle, c'est trois côtés et trois coins.",
+"per": 0.0,
+"spelling": null
+},
+"le vélo roule|.": {
+"h": "33f6c52381a6e1e9",
+"say": "Le vélo roule.",
+"per": 0.0,
+"spelling": null
+},
+"le violon est un instrument de musique|.": {
+"h": "b94c64cf27b3f268",
+"say": "Le violon est un instrument de musique.",
+"per": 0.0,
+"spelling": null
+},
+"le voilier est un bateau|.": {
+"h": "f2ccde1ffe9d1c71",
+"say": "Le voilier est un bateau.",
+"per": 0.0,
+"spelling": null
+},
+"le voilier|.": {
+"h": "cdb82e70c4ba6475",
+"say": "Le voilier.",
+"per": 0.0,
+"spelling": null
+},
+"le zèbre est un animal|.": {
+"h": "76489f9c786f78df",
+"say": "Le zèbre est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"le zèbre|.": {
+"h": "583ba693e586644a",
+"say": "Le zèbre.",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus grand|?": {
+"h": "aca4464dbbe9cc15",
+"say": "Lequel est le plus grand ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus long|?": {
+"h": "a221ea5af3c227e1",
+"say": "Lequel est le plus long ?",
+"per": 0.0,
+"spelling": null
+},
+"lequel est le plus petit|?": {
+"h": "b6cd2ad4046d1522",
+"say": "Lequel est le plus petit ?",
+"per": 0.0,
+"spelling": null
+},
+"les animaux de la ferme|.": {
+"h": "72094fc875d02ccd",
+"say": "Les animaux de la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"les animaux de la mer|.": {
+"h": "9ded566878d0a6de",
+"say": "Les animaux de la mer.",
+"per": 0.0,
+"spelling": null
+},
+"les animaux|.": {
+"h": "51de02bb8df1321d",
+"say": "Les animaux.",
+"per": 0.0,
+"spelling": null
+},
+"les autres roulent|.": {
+"h": "b7355c1ddad7c10a",
+"say": "Les autres roule.",
+"per": 0.111,
+"spelling": null
+},
+"les autres sont des animaux|.": {
+"h": "4daa75de62a3e75e",
+"say": "Les autres sont des animaux.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des bateaux|.": {
+"h": "b8ce50a69f259ee1",
+"say": "Les autres sont des bateaux.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des fleurs|.": {
+"h": "a64f8f886b9497c6",
+"say": "Les autres sont des fleurs.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des fruits|.": {
+"h": "e9fee00898516353",
+"say": "Les autres sont des fruits.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des habits|.": {
+"h": "9b26ec6cc834e53e",
+"say": "Les autres sont des habits.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des instruments de musique|.": {
+"h": "5cefc931dc64d491",
+"say": "Les autres sont des instruments de musique.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des oiseaux|.": {
+"h": "395905ac455513eb",
+"say": "Les autres sont des oiseaux.",
+"per": 0.0,
+"spelling": null
+},
+"les autres sont des petites bêtes|.": {
+"h": "8fde3683ea557bfc",
+"say": "Les autres sont des petites bêtes.",
+"per": 0.0,
+"spelling": null
+},
+"les autres vivent à la ferme|.": {
+"h": "46fd422c7c8ee96f",
+"say": "Les autres vivent à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"les autres vivent dans la mer|.": {
+"h": "e964f5e4d24702a0",
+"say": "Les autres vivent dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"les autres volent|.": {
+"h": "1c5fa184231a4bb8",
+"say": "Les autres vole.",
+"per": 0.0,
+"spelling": null
+},
+"les bateaux|.": {
+"h": "821e572c2f1d23e5",
+"say": "Les bateaux.",
 "per": 0.0,
 "spelling": null
 },
@@ -42443,9 +46631,87 @@
 "per": 0.0,
 "spelling": null
 },
+"les casse-têtes de rico pour ranger peser et trouver avec des indices|.": {
+"h": "8843850a7a60a817",
+"say": "Les casse-têtes de Rico, pour ranger, peser, et trouver avec des indices.",
+"per": 0.0,
+"spelling": null
+},
+"les cerises sont des fruits|.": {
+"h": "1d30c5e608bcc807",
+"say": "Les cerises sont des fruits.",
+"per": 0.0,
+"spelling": null
+},
+"les cerises|.": {
+"h": "f3c17d0bebe55066",
+"say": "Les cerises.",
+"per": 0.0,
+"spelling": null
+},
+"les chaussettes sont des habits|.": {
+"h": "50ca8c2b93dbc8f5",
+"say": "Les chaussettes sont des habits.",
+"per": 0.0,
+"spelling": null
+},
+"les chaussettes|.": {
+"h": "e67751113fe190ec",
+"say": "Les chaussettes.",
+"per": 0.0,
+"spelling": null
+},
+"les flèches sont au bord de la grille|.": {
+"h": "56020d181ea21cb6",
+"say": "Les flèches sont au bord de la grille.",
+"per": 0.0,
+"spelling": null
+},
+"les fleurs|.": {
+"h": "f9ac32841b55a2df",
+"say": "Les fleurs.",
+"per": 0.0,
+"spelling": null
+},
 "les formes de rico pour reconnaître les formes plates et les solides|.": {
 "h": "4f5ebc8a30112c72",
 "say": "Les formes de Rico, pour reconnaître les formes plates et les solides.",
+"per": 0.0,
+"spelling": null
+},
+"les fruits|.": {
+"h": "12df481797c3c3ef",
+"say": "Les fruits.",
+"per": 0.0,
+"spelling": null
+},
+"les gants sont des habits|.": {
+"h": "cd03622d87a3a7b1",
+"say": "Les gants sont des habits.",
+"per": 0.0,
+"spelling": null
+},
+"les gants|.": {
+"h": "4b98535fa5949a96",
+"say": "Les gants.",
+"per": 0.0,
+"spelling": null
+},
+"les gros livres sont plus lourds que la petite feuille|.": {
+"h": "a0280bc8540a6fc4",
+"say": "Les gros livres sont plus lourds que la petite feuille.",
+"per": 0.0,
+"spelling": null
+},
+"les habits|.": {
+"h": "a30d5476ae0427bf",
+"say": "Les habits.",
+"per": 0.0,
+"spelling": null
+},
+"les instruments de musique|.": {
+"h": "67139f7ef4701201",
+"say": "Les instruments de musique.",
 "per": 0.0,
 "spelling": null
 },
@@ -42458,6 +46724,48 @@
 "les motifs de rico pour trouver ce qui vient après|.": {
 "h": "04b3c71e36e6fedc",
 "say": "Les motifs de Rico, pour trouver ce qui vient après.",
+"per": 0.0,
+"spelling": null
+},
+"les oiseaux|.": {
+"h": "dcd17396d0b9064b",
+"say": "Les oiseaux.",
+"per": 0.0,
+"spelling": null
+},
+"les petites bêtes|.": {
+"h": "8da3d4bce3c49f1b",
+"say": "Les petites bêtes.",
+"per": 0.0,
+"spelling": null
+},
+"les pompiers éteignent le feu|.": {
+"h": "8a5f79da205e80d1",
+"say": "Les pompiers éteignent le feu.",
+"per": 0.0,
+"spelling": null
+},
+"lesquelles vont ensemble|?": {
+"h": "ee74dc2742721bbc",
+"say": "Lesquelles vont ensemble ?",
+"per": 0.0,
+"spelling": null
+},
+"mais en vrai|?": {
+"h": "3f7a89242637ebdb",
+"say": "Mais en vrai ?",
+"per": 0.0,
+"spelling": null
+},
+"mets l'image qui brille dans la case qui brille|.": {
+"h": "1ac74253a836c6b4",
+"say": "Mets l'image qui brille dans la case qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"mets les indices ensemble|.": {
+"h": "03cee932f3fb1d4f",
+"say": "Mets les indices ensemble.",
 "per": 0.0,
 "spelling": null
 },
@@ -42563,6 +46871,18 @@
 "per": 0.0,
 "spelling": null
 },
+"oh un trésor|.": {
+"h": "10c9404fd198ac7f",
+"say": "Oh, un trésor !",
+"per": 0.0,
+"spelling": null
+},
+"on souffle les bougies du gâteau|.": {
+"h": "fca17c461859b5a2",
+"say": "On souffle les bougies du gâteau.",
+"per": 0.0,
+"spelling": null
+},
 "on trempe la pyramide dans la peinture|,": {
 "h": "2b9bbe836232f5fa",
 "say": "On trempe la pyramide dans la peinture,",
@@ -42593,6 +46913,54 @@
 "per": 0.0,
 "spelling": null
 },
+"on va les peser|.": {
+"h": "e54cf877bec00364",
+"say": "On va les peser.",
+"per": 0.0,
+"spelling": null
+},
+"où est l'intrus|?": {
+"h": "f17bcbc43e2ba5b7",
+"say": "Où est l'intrus ?",
+"per": 0.0,
+"spelling": null
+},
+"où est-ce qu'on met la chaussure|?": {
+"h": "79dfaa847424c747",
+"say": "Où est-ce qu'on met la chaussure ?",
+"per": 0.0,
+"spelling": null
+},
+"où est-ce qu'on pose les bougies à un anniversaire|?": {
+"h": "fb47ddaa873738af",
+"say": "Où est-ce qu'on pose les bougies, à un anniversaire ?",
+"per": 0.0,
+"spelling": null
+},
+"où est-ce qu'on se lave avec du savon|?": {
+"h": "556eb10887b2706f",
+"say": "Où est-ce qu'on se lave avec du savon ?",
+"per": 0.0,
+"spelling": null
+},
+"où habite la princesse|?": {
+"h": "5beec236288b9788",
+"say": "Où habite la princesse ?",
+"per": 0.0,
+"spelling": null
+},
+"où habite-t-il|?": {
+"h": "84ab019e78b3fbf7",
+"say": "Où habite-t-il ?",
+"per": 0.0,
+"spelling": null
+},
+"où l'oiseau pose-t-il ses œufs|?": {
+"h": "bd5221b8ac0f023e",
+"say": "Où l'oiseau pose-t-il ses eux ?",
+"per": 0.0,
+"spelling": null
+},
 "oui 3 côtés|.": {
 "h": "0d6c26ac5c712897",
 "say": "Oui, trois côtés !",
@@ -42614,6 +46982,12 @@
 "oui 6 côtés|.": {
 "h": "742cc3c30331e4de",
 "say": "Oui, si côtés !",
+"per": 0.0,
+"spelling": null
+},
+"oui c'est lui|.": {
+"h": "3a6c871226a14c72",
+"say": "Oui, c'est lui !",
 "per": 0.0,
 "spelling": null
 },
@@ -42756,8 +47130,8 @@
 "spelling": null
 },
 "oui le losange 4 côtés pareils posé sur une pointe comme un cerf-volant|.": {
-"h": "ce269adf5adaf3d3",
-"say": "Oui, le losange : quatre côtés pareils, posé sur une pointe, comme un cerf-volant !",
+"h": "a4e650568fb549e5",
+"say": "Oui, le losange : quatre côtés pareils, posé sur une pointe, comme un serre-volant !",
 "per": 0.0,
 "spelling": null
 },
@@ -42839,6 +47213,24 @@
 "per": 0.083,
 "spelling": null
 },
+"pas là|.": {
+"h": "ede3a7ee0ef5b5b4",
+"say": "Pas là.",
+"per": 0.0,
+"spelling": null
+},
+"peut-être mais on ne peut pas encore le savoir|.": {
+"h": "57595f0bb42d12f2",
+"say": "Peut-être, mais on ne peut pas encore le savoir.",
+"per": 0.0,
+"spelling": null
+},
+"pose quelque chose de chaque côté et regarde bien|.": {
+"h": "e65b9d9bd47bab2c",
+"say": "Pose quelque chose de chaque côté, et regarde bien.",
+"per": 0.0,
+"spelling": null
+},
 "posé sur sa base|,": {
 "h": "abd96960adf53c71",
 "say": "posé sur sa base,",
@@ -42848,6 +47240,18 @@
 "pose ton doigt sur un coin puis suis chaque côté en comptant un deux trois|.": {
 "h": "27c8ae357aa0e805",
 "say": "Pose ton doigt sur un coin, puis suis chaque côté en comptant, un, deux, trois…",
+"per": 0.0,
+"spelling": null
+},
+"pour la case qui brille les images pâles sont déjà prises|.": {
+"h": "1f05509eeb3c91bb",
+"say": "Pour la case qui brille, les images pâles sont déjà prises.",
+"per": 0.0,
+"spelling": null
+},
+"prends une image et demande-toi ce que c'est|.": {
+"h": "d6c92df3e7add10c",
+"say": "Prends une image, et demande-toi ce que c'est.",
 "per": 0.0,
 "spelling": null
 },
@@ -43055,9 +47459,465 @@
 "per": 0.0,
 "spelling": null
 },
+"qu'est-ce que la pile fait marcher|?": {
+"h": "7ad3cd2827f632cb",
+"say": "Qu'est-ce que la pile fait marcher ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui attire le fer|?": {
+"h": "5a35917375b79f15",
+"say": "Qu'est-ce qui attire le fer ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est en fer|?": {
+"h": "aeffd350a3e85b89",
+"say": "Qu'est-ce qui est en fer ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus difficile à porter|?": {
+"h": "376487145c66d358",
+"say": "Qu'est-ce qui est le plus difficile à porter ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus léger|?": {
+"h": "132e43ac6b315927",
+"say": "Qu'est-ce qui est le plus léger ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd l'œuf ou la brique|?": {
+"h": "14afc096b6379c8e",
+"say": "Qu'est-ce qui est le plus lourd, l'œuf, ou la brique ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la brique ou l'œuf|?": {
+"h": "98a19159fcdce85f",
+"say": "Qu'est-ce qui est le plus lourd, la brique, ou l'œuf ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la brique ou la plume|?": {
+"h": "c432603755e5b506",
+"say": "Qu'est-ce qui est le plus lourd, la brique, ou la plume ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la feuille ou le marteau|?": {
+"h": "51e8c943a84077d0",
+"say": "Qu'est-ce qui est le plus lourd, la feuille, ou le marteau ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la fraise ou les livres|?": {
+"h": "f2906644db260ca8",
+"say": "Qu'est-ce qui est le plus lourd, la fraise, ou les livres ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la plume ou la brique|?": {
+"h": "247eafdcdeb4d9eb",
+"say": "Qu'est-ce qui est le plus lourd, la plume, ou la brique ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd la plume ou le caillou|?": {
+"h": "d3e19899d1abed4e",
+"say": "Qu'est-ce qui est le plus lourd, la plume, ou le caillou ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd le caillou ou la plume|?": {
+"h": "7c56b675138b000f",
+"say": "Qu'est-ce qui est le plus lourd, le caillou, ou la plume ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd le marteau ou la feuille|?": {
+"h": "45945f4680608eeb",
+"say": "Qu'est-ce qui est le plus lourd, le marteau, ou la feuille ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd les chaussettes ou les livres|?": {
+"h": "3f699c02279441ed",
+"say": "Qu'est-ce qui est le plus lourd, les chaussettes, ou les livres ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd les livres ou la fraise|?": {
+"h": "52d17322db7e0574",
+"say": "Qu'est-ce qui est le plus lourd, les livres, ou la fraise ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd les livres ou les chaussettes|?": {
+"h": "2d9fbb78ea8a4efa",
+"say": "Qu'est-ce qui est le plus lourd, les livres, ou les chaussettes ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui est le plus lourd|?": {
+"h": "62cc8746e519fbc3",
+"say": "Qu'est-ce qui est le plus lourd ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'abeille|?": {
+"h": "dbd098cacc14bd1d",
+"say": "Qu'est-ce qui va avec l'abeille ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'aimant|?": {
+"h": "7f814c9a095da4d6",
+"say": "Qu'est-ce qui va avec l'aimant ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'astronaute|?": {
+"h": "7b86031c8edb64e9",
+"say": "Qu'est-ce qui va avec l'astronaute ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'œuf|?": {
+"h": "64335f225a27b12f",
+"say": "Qu'est-ce qui va avec l'œuf ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'oiseau|?": {
+"h": "2a677cfcffd50897",
+"say": "Qu'est-ce qui va avec l'oiseau ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec l'os|?": {
+"h": "67f96b0058e7f9c9",
+"say": "Qu'est-ce qui va avec l'osse ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la banane|?": {
+"h": "345217dd8605e3af",
+"say": "Qu'est-ce qui va avec la banane ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la bougie|?": {
+"h": "4ce47e3915b8f936",
+"say": "Qu'est-ce qui va avec la bougie ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la carotte|?": {
+"h": "23adfe4090130f9a",
+"say": "Qu'est-ce qui va avec la carotte ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la chaussure|?": {
+"h": "50a2bc900f0f23d1",
+"say": "Qu'est-ce qui va avec la chaussure ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la clé|?": {
+"h": "d6cc497e8e5c1d85",
+"say": "Qu'est-ce qui va avec la clé ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la fusée|?": {
+"h": "2d367797e63ae837",
+"say": "Qu'est-ce qui va avec la fusée ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la lampe de poche|?": {
+"h": "a0d576badeebce9c",
+"say": "Qu'est-ce qui va avec la lampe de poche ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la luge|?": {
+"h": "6add3dfe9d42330e",
+"say": "Qu'est-ce qui va avec la luge ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la neige|?": {
+"h": "d0ae0ac2317072f8",
+"say": "Qu'est-ce qui va avec la neige ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la peinture|?": {
+"h": "6e57c147c7d0a15b",
+"say": "Qu'est-ce qui va avec la peinture ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la pile|?": {
+"h": "71a9da041d2c0ab4",
+"say": "Qu'est-ce qui va avec la pile ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la planète|?": {
+"h": "80683802dcf3e1eb",
+"say": "Qu'est-ce qui va avec la planète ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la pluie|?": {
+"h": "e28f59d1dbc13335",
+"say": "Qu'est-ce qui va avec la pluie ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la porte|?": {
+"h": "b277f29fc7ed7088",
+"say": "Qu'est-ce qui va avec la porte ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la poule|?": {
+"h": "75026f48734143d6",
+"say": "Qu'est-ce qui va avec la poule ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la princesse|?": {
+"h": "d286b746d15a60f3",
+"say": "Qu'est-ce qui va avec la princesse ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la vache|?": {
+"h": "4695118b5b6387ca",
+"say": "Qu'est-ce qui va avec la vache ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec la vis|?": {
+"h": "5264ef151f42c3f0",
+"say": "Qu'est-ce qui va avec la visse ?",
+"per": 0.062,
+"spelling": null
+},
+"qu'est-ce qui va avec le bain|?": {
+"h": "a6c43b8cc0defd61",
+"say": "Qu'est-ce qui va avec le bain ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le camion des pompiers|?": {
+"h": "d90e4011c82ee298",
+"say": "Qu'est-ce qui va avec le camion des pompiers ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le château|?": {
+"h": "f08a5f9bfa1a4c99",
+"say": "Qu'est-ce qui va avec le château ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le chien|?": {
+"h": "853cbc49809d415f",
+"say": "Qu'est-ce qui va avec le chien ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le feu|?": {
+"h": "74ffae8d75849219",
+"say": "Qu'est-ce qui va avec le feu ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le gâteau|?": {
+"h": "6d1274131defe965",
+"say": "Qu'est-ce qui va avec le gâteau ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le lait|?": {
+"h": "393000dff1a12be5",
+"say": "Qu'est-ce qui va avec le lait ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le lapin|?": {
+"h": "6add88dec87e7bb8",
+"say": "Qu'est-ce qui va avec le lapin ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le miel|?": {
+"h": "b4687517530f43a2",
+"say": "Qu'est-ce qui va avec le miel ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le nid|?": {
+"h": "6c38e448804ae5fb",
+"say": "Qu'est-ce qui va avec le ni ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le parapluie|?": {
+"h": "9327e6876f1c9735",
+"say": "Qu'est-ce qui va avec le parapluie ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le pied|?": {
+"h": "8fc9889a20996cfd",
+"say": "Qu'est-ce qui va avec le pied ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le savon|?": {
+"h": "7c0f0085ce8b0031",
+"say": "Qu'est-ce qui va avec le savon ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le singe|?": {
+"h": "f695517b1fc8e141",
+"say": "Qu'est-ce qui va avec le singe ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le tableau|?": {
+"h": "4e8cacbc07cab024",
+"say": "Qu'est-ce qui va avec le tableau ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qui va avec le télescope|?": {
+"h": "b54340b1a20431e7",
+"say": "Qu'est-ce qui va avec le télescope ?",
+"per": 0.0,
+"spelling": null
+},
 "qu'est-ce qui vient à la place du point d'interrogation|?": {
 "h": "aa7e6f66afb9d9ff",
 "say": "Qu'est-ce qui vient à la place du point d'interrogation ?",
+"per": 0.0,
+"spelling": null
+},
+"qu'y a-t-il dans ton histoire|?": {
+"h": "e5485f2789fce930",
+"say": "Qu'y a-t-il dans ton histoire ?",
+"per": 0.0,
+"spelling": null
+},
+"quand est-ce qu'on ouvre le parapluie|?": {
+"h": "2a0d8960b6b9c63a",
+"say": "Quand est-ce qu'on ouvre le parapluie ?",
+"per": 0.0,
+"spelling": null
+},
+"quand la balance est droite les deux côtés pèsent pareil|.": {
+"h": "7c1483a26aaf6e5b",
+"say": "Quand la balance est droite, les deux côtés pèsent pareil.",
+"per": 0.0,
+"spelling": null
+},
+"que croque le lapin|?": {
+"h": "54587fe2889b749a",
+"say": "Que croque le lapin ?",
+"per": 0.0,
+"spelling": null
+},
+"que donne la vache à la fermière|?": {
+"h": "0948cef9e8f4c194",
+"say": "Que donne la vache à la fermière ?",
+"per": 0.0,
+"spelling": null
+},
+"que fabrique l'abeille dans sa ruche|?": {
+"h": "1460716a28deb07b",
+"say": "Que fabrique l'abeille, dans sa ruche ?",
+"per": 0.0,
+"spelling": null
+},
+"que fait un peintre avec de la peinture|?": {
+"h": "46737369b10da3b7",
+"say": "Que fait un peintre, avec de la peinture ?",
+"per": 0.0,
+"spelling": null
+},
+"que mange le singe|?": {
+"h": "b49c3fb9c1c541e4",
+"say": "Que mange le singe ?",
+"per": 0.0,
+"spelling": null
+},
+"que met-on au pied pour marcher dehors|?": {
+"h": "7000f2a6cfc2c83b",
+"say": "Que met-on au pied, pour marcher dehors ?",
+"per": 0.13,
+"spelling": null
+},
+"que met-on dans la lampe pour qu'elle s'allume|?": {
+"h": "5a22ac9c8fcde54d",
+"say": "Que met-on dans la lampe, pour qu'elle s'allume ?",
+"per": 0.0,
+"spelling": null
+},
+"que pond la poule|?": {
+"h": "4172133a0066f7d3",
+"say": "Que pond la poule ?",
+"per": 0.0,
+"spelling": null
+},
+"que prend-on pour marcher sous la pluie sans être mouillé|?": {
+"h": "2c6ac37f80efb79f",
+"say": "Que prend-on, pour marcher sous la pluie sans être mouillé ?",
+"per": 0.0,
+"spelling": null
+},
+"que regarde-t-on avec le télescope|?": {
+"h": "f06785c03c24913c",
+"say": "Que regarde-t-on avec le télescope ?",
+"per": 0.042,
+"spelling": null
+},
+"que souffle-t-on sur le gâteau d'anniversaire|?": {
+"h": "2ff677981d89761f",
+"say": "Que souffle-t-on sur le gâteau d'anniversaire ?",
+"per": 0.0,
+"spelling": null
+},
+"que vont éteindre les pompiers|?": {
+"h": "3606f56d92b726bb",
+"say": "Que vont éteindre les pompiers ?",
+"per": 0.0,
+"spelling": null
+},
+"quel animal nous donne du lait|?": {
+"h": "50cb338d29904171",
+"say": "Quel animal nous donne du lait ?",
+"per": 0.0,
+"spelling": null
+},
+"quel jouet est le plus léger des trois|?": {
+"h": "4d87832657767be9",
+"say": "Quel jouet est le plus léger des trois ?",
+"per": 0.0,
+"spelling": null
+},
+"quel jouet est le plus lourd des trois|?": {
+"h": "d9cfe85e4358c70e",
+"say": "Quel jouet est le plus lourd des trois ?",
 "per": 0.0,
 "spelling": null
 },
@@ -43091,6 +47951,18 @@
 "per": 0.0,
 "spelling": null
 },
+"quel plateau est descendu|?": {
+"h": "7dd2729342fc5aed",
+"say": "Quel plateau est descendu ?",
+"per": 0.0,
+"spelling": null
+},
+"quel plateau est monté|?": {
+"h": "cd7e03a40dbd68f3",
+"say": "Quel plateau est monté ?",
+"per": 0.0,
+"spelling": null
+},
 "quelle couleur|?": {
 "h": "7409e8be2bf168d6",
 "say": "quelle couleur ?",
@@ -43109,6 +47981,408 @@
 "per": 0.0,
 "spelling": null
 },
+"qui a construit le nid avec des brindilles|?": {
+"h": "c89aeddd822d6b00",
+"say": "Qui a construit le ni, avec des brindilles ?",
+"per": 0.0,
+"spelling": null
+},
+"qui a pondu l'œuf|?": {
+"h": "62cdc60df195f900",
+"say": "Qui a pondu l'œuf ?",
+"per": 0.1,
+"spelling": null
+},
+"qui adore manger des bananes|?": {
+"h": "cdf5b1f3d65883d2",
+"say": "Qui adore manger des bananes ?",
+"per": 0.0,
+"spelling": null
+},
+"qui aime croquer une carotte|?": {
+"h": "2295ac56d85f28af",
+"say": "Qui aime croquer une carotte ?",
+"per": 0.0,
+"spelling": null
+},
+"qui aime ronger un os|?": {
+"h": "bb4425e38ddd60ef",
+"say": "Qui aime ronger un osse ?",
+"per": 0.0,
+"spelling": null
+},
+"qui fabrique le miel dans une ruche|?": {
+"h": "2ecada2cd62578b8",
+"say": "Qui fabrique le miel, dans une ruche ?",
+"per": 0.0,
+"spelling": null
+},
+"qui habite dans le château|?": {
+"h": "eec3c840e45a2039",
+"say": "Qui habite dans le château ?",
+"per": 0.0,
+"spelling": null
+},
+"qui vient éteindre le feu|?": {
+"h": "b770a8a9de68d308",
+"say": "Qui vient éteindre le feu ?",
+"per": 0.0,
+"spelling": null
+},
+"qui voyage dans la fusée|?": {
+"h": "520b52fea29b4de2",
+"say": "Qui voyage dans la fusée ?",
+"per": 0.0,
+"spelling": null
+},
+"raconte une petite histoire avec l'image du haut|.": {
+"h": "f337b032d6eb9028",
+"say": "Raconte une petite histoire, avec l'image du haut.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui roule dans une boîte et ce qui vole dans l'autre|.": {
+"h": "efbc1e7fa524d4ed",
+"say": "Range ce qui roule dans une boîte, et ce qui vole dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui roule dans une boîte et les animaux dans l'autre|.": {
+"h": "99837518ac86a81f",
+"say": "Range ce qui roule dans une boîte, et les animaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui roule dans une boîte et les bateaux dans l'autre|.": {
+"h": "0fb459e75075598b",
+"say": "Range ce qui roule dans une boîte, et les bateaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui roule dans une boîte et les fruits dans l'autre|.": {
+"h": "754d49b0a2800bf5",
+"say": "Range ce qui roule dans une boîte, et les fruits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui roule dans une boîte et les habits dans l'autre|.": {
+"h": "1db0ad7c27c64e12",
+"say": "Range ce qui roule dans une boîte, et les habits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui vole dans une boîte et ce qui roule dans l'autre|.": {
+"h": "f30b05bca77f4091",
+"say": "Range ce qui vole dans une boîte, et ce qui roule dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range ce qui vole dans une boîte et les bateaux dans l'autre|.": {
+"h": "5f48421eba1a170e",
+"say": "Range ce qui vole dans une boîte, et les bateaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux dans une boîte et ce qui roule dans l'autre|.": {
+"h": "106a95e3791cfa12",
+"say": "Range les animaux dans une boîte, et ce qui roule dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux dans une boîte et les fleurs dans l'autre|.": {
+"h": "1fdd4e9abc6b5b02",
+"say": "Range les animaux dans une boîte, et les fleurs dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux dans une boîte et les fruits dans l'autre|.": {
+"h": "9e3660b966e13937",
+"say": "Range les animaux dans une boîte, et les fruits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux dans une boîte et les habits dans l'autre|.": {
+"h": "5206b44090712c26",
+"say": "Range les animaux dans une boîte, et les habits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux de la ferme dans une boîte et les animaux de la mer dans l'autre|.": {
+"h": "362b693a0beb73aa",
+"say": "Range les animaux de la ferme dans une boîte, et les animaux de la mer dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux de la ferme dans une boîte et les petites bêtes dans l'autre|.": {
+"h": "7c8d944047c4b350",
+"say": "Range les animaux de la ferme dans une boîte, et les petites bêtes dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux de la mer dans une boîte et les animaux de la ferme dans l'autre|.": {
+"h": "02f95ef532e0703c",
+"say": "Range les animaux de la mer dans une boîte, et les animaux de la ferme dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les animaux de la mer dans une boîte et les oiseaux dans l'autre|.": {
+"h": "8e7690b6ece9b2c1",
+"say": "Range les animaux de la mer dans une boîte, et les oiseaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les bateaux dans une boîte et ce qui roule dans l'autre|.": {
+"h": "1376ea48a3561cfb",
+"say": "Range les bateaux dans une boîte, et ce qui roule dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les bateaux dans une boîte et ce qui vole dans l'autre|.": {
+"h": "148683ef0565b526",
+"say": "Range les bateaux dans une boîte, et ce qui vole dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les champignons du plus grand au plus petit|.": {
+"h": "23ae25cb65b52fb5",
+"say": "Range les champignons, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les champignons du plus petit au plus grand|.": {
+"h": "c70e104225630e8d",
+"say": "Range les champignons, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range les clés de la plus grande à la plus petite|.": {
+"h": "4a694743cf616d49",
+"say": "Range les clés, de la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"range les clés de la plus petite à la plus grande|.": {
+"h": "c60c741f7c7f8de6",
+"say": "Range les clés, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"range les crayons du plus court au plus long|.": {
+"h": "59338796c03c1e6e",
+"say": "Range les crayons, du plus court au plus long.",
+"per": 0.0,
+"spelling": null
+},
+"range les crayons du plus long au plus court|.": {
+"h": "d94884cf64d8cc1c",
+"say": "Range les crayons, du plus long au plus court.",
+"per": 0.0,
+"spelling": null
+},
+"range les escargots du plus grand au plus petit|.": {
+"h": "6ab8466dbbd6f081",
+"say": "Range les escargots, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les escargots du plus petit au plus grand|.": {
+"h": "b6d7bc7630341556",
+"say": "Range les escargots, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range les étoiles de la plus grande à la plus petite|.": {
+"h": "36f771d38864e096",
+"say": "Range les étoiles, de la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"range les étoiles de la plus petite à la plus grande|.": {
+"h": "406ca14737f4fe8d",
+"say": "Range les étoiles, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"range les fleurs dans une boîte et les animaux dans l'autre|.": {
+"h": "049c9243d691f7ee",
+"say": "Range les fleurs dans une boîte, et les animaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fleurs dans une boîte et les fruits dans l'autre|.": {
+"h": "37b6a3e4a486ebf3",
+"say": "Range les fleurs dans une boîte, et les fruits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fruits dans une boîte et ce qui roule dans l'autre|.": {
+"h": "09b50ec3cc1982d9",
+"say": "Range les fruits dans une boîte, et ce qui roule dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fruits dans une boîte et les animaux dans l'autre|.": {
+"h": "7523c1b758fade49",
+"say": "Range les fruits dans une boîte, et les animaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fruits dans une boîte et les fleurs dans l'autre|.": {
+"h": "7bb794274110b9f0",
+"say": "Range les fruits dans une boîte, et les fleurs dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fruits dans une boîte et les instruments de musique dans l'autre|.": {
+"h": "c67825b03278ce60",
+"say": "Range les fruits dans une boîte, et les instruments de musique dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les fusées de la plus grande à la plus petite|.": {
+"h": "272cfa688d306d41",
+"say": "Range les fusées, de la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"range les fusées de la plus petite à la plus grande|.": {
+"h": "f2d7942cc0198b4e",
+"say": "Range les fusées, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"range les habits dans une boîte et ce qui roule dans l'autre|.": {
+"h": "2dc3c0541ba276d4",
+"say": "Range les habits dans une boîte, et ce qui roule dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les habits dans une boîte et les animaux dans l'autre|.": {
+"h": "44615493c3a8541c",
+"say": "Range les habits dans une boîte, et les animaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les habits dans une boîte et les instruments de musique dans l'autre|.": {
+"h": "7f33ab77590eb387",
+"say": "Range les habits dans une boîte, et les instruments de musique dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les instruments de musique dans une boîte et les fruits dans l'autre|.": {
+"h": "79260c7fb1f2e8cb",
+"say": "Range les instruments de musique dans une boîte, et les fruits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les instruments de musique dans une boîte et les habits dans l'autre|.": {
+"h": "c658dc43fcaf397a",
+"say": "Range les instruments de musique dans une boîte, et les habits dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les maisons de la plus grande à la plus petite|.": {
+"h": "e7f07e52ed4d5056",
+"say": "Range les maisons, de la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"range les maisons de la plus petite à la plus grande|.": {
+"h": "ca3594954b37a2a6",
+"say": "Range les maisons, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"range les oiseaux dans une boîte et les animaux de la mer dans l'autre|.": {
+"h": "61e399dc41894c33",
+"say": "Range les oiseaux dans une boîte, et les animaux de la mer dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les oiseaux dans une boîte et les petites bêtes dans l'autre|.": {
+"h": "49ef60ae847b617d",
+"say": "Range les oiseaux dans une boîte, et les petites bêtes dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les oursons du plus grand au plus petit|.": {
+"h": "ce514eb32339de9d",
+"say": "Range les oursons, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les oursons du plus petit au plus grand|.": {
+"h": "fff38d17af1a73b0",
+"say": "Range les oursons, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range les parapluies du plus grand au plus petit|.": {
+"h": "d46d8250e39072e1",
+"say": "Range les parapluies, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les parapluies du plus petit au plus grand|.": {
+"h": "69695c52c295dd68",
+"say": "Range les parapluies, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range les petites bêtes dans une boîte et les animaux de la ferme dans l'autre|.": {
+"h": "9a6e8a26d6048d98",
+"say": "Range les petites bêtes dans une boîte, et les animaux de la ferme dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les petites bêtes dans une boîte et les oiseaux dans l'autre|.": {
+"h": "816a15443e86252a",
+"say": "Range les petites bêtes dans une boîte, et les oiseaux dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"range les poissons du plus grand au plus petit|.": {
+"h": "b3f962657153c809",
+"say": "Range les poissons, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les poissons du plus petit au plus grand|.": {
+"h": "cc91f9027c2a2a53",
+"say": "Range les poissons, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range les poupées de la plus grande à la plus petite|.": {
+"h": "79c8d19241218793",
+"say": "Range les poupées, de la plus grande à la plus petite.",
+"per": 0.0,
+"spelling": null
+},
+"range les poupées de la plus petite à la plus grande|.": {
+"h": "96b8d75a810c10f9",
+"say": "Range les poupées, de la plus petite à la plus grande.",
+"per": 0.0,
+"spelling": null
+},
+"range les sapins du plus grand au plus petit|.": {
+"h": "659e236bb6799a6b",
+"say": "Range les sapins, du plus grand au plus petit.",
+"per": 0.0,
+"spelling": null
+},
+"range les sapins du plus petit au plus grand|.": {
+"h": "8cf578a8b1ae7add",
+"say": "Range les sapins, du plus petit au plus grand.",
+"per": 0.0,
+"spelling": null
+},
+"range-les du plus petit au plus grand|.": {
+"h": "5b1eada3ad7e0a64",
+"say": "Range-les, du plus petit au plus grand.",
+"per": 0.045,
+"spelling": null
+},
 "recompte en touchant chaque côté un par un|.": {
 "h": "bf7e41756b18aa90",
 "say": "Recompte en touchant chaque côté, un par un.",
@@ -43121,9 +48395,81 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde bien la balance|.": {
+"h": "54e3e2463675bcef",
+"say": "Regarde bien la balance.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien le dessous du solide la partie qui touche la feuille|.": {
 "h": "30640669e74c9ff3",
 "say": "Regarde bien le dessous du solide, la partie qui touche la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien|.": {
+"h": "d5f14ee071885f16",
+"say": "Regarde bien.",
+"per": 0.0,
+"spelling": null
+},
+"regarde celui-là|.": {
+"h": "4c6e3134d0e41390",
+"say": "Regarde celui-là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde cette grille|.": {
+"h": "c8851940954c3710",
+"say": "Regarde cette grille.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré la souris n'habite pas là|.": {
+"h": "03fe4b817a7c0f87",
+"say": "Regarde l'étage barré : la souri n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré la tortue n'habite pas là|.": {
+"h": "5ef2065a875efe18",
+"say": "Regarde l'étage barré : la tortue n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré le chat n'habite pas là|.": {
+"h": "a3f4dd9c48bb86eb",
+"say": "Regarde l'étage barré : le cha n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré le chien n'habite pas là|.": {
+"h": "57724cec4bd10656",
+"say": "Regarde l'étage barré : le chien n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré le hibou n'habite pas là|.": {
+"h": "5b2619aa2cdfe7e7",
+"say": "Regarde l'étage barré : leu hibou n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'étage barré le lapin n'habite pas là|.": {
+"h": "bf923ca584ccdd1a",
+"say": "Regarde l'étage barré : le lapin n'habite pas là.",
+"per": 0.0,
+"spelling": null
+},
+"regarde la balance|.": {
+"h": "72af1e33011d8d25",
+"say": "Regarde la balance !",
+"per": 0.0,
+"spelling": null
+},
+"regarde la forme de la clé et cherche la serrure pareille|.": {
+"h": "10c63de586b75be8",
+"say": "Regarde la forme de la clé, et cherche la serrure pareille.",
 "per": 0.0,
 "spelling": null
 },
@@ -43139,9 +48485,129 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde les deux balances|.": {
+"h": "4914ac6f92c5c245",
+"say": "Regarde les deux balances.",
+"per": 0.0,
+"spelling": null
+},
 "regarde où et change la flèche|.": {
 "h": "79e1d50197b3a196",
 "say": "Regarde où, et change la flèche.",
+"per": 0.0,
+"spelling": null
+},
+"regarde plutôt la case qui brille qu'y a-t-il déjà sur sa ligne et dans sa colonne|?": {
+"h": "7c9715f652836445",
+"say": "Regarde plutôt la case qui brille : qu'y a-t-il déjà sur sa ligne, et dans sa colonne ?",
+"per": 0.0,
+"spelling": null
+},
+"regarde plutôt la case qui brille|.": {
+"h": "2ccca058296561ab",
+"say": "Regarde plutôt la case qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"regarde sa forme|.": {
+"h": "398f8737f6635c44",
+"say": "Regarde sa forme.",
+"per": 0.0,
+"spelling": null
+},
+"remplis la dernière case|.": {
+"h": "e2273d5491ce8b10",
+"say": "Remplis la dernière case.",
+"per": 0.0,
+"spelling": null
+},
+"remplis la grille|.": {
+"h": "df9ba9307c82f080",
+"say": "Remplis la grille.",
+"per": 0.0,
+"spelling": null
+},
+"remplis les autres cases|.": {
+"h": "ffb295f826bd8b79",
+"say": "Remplis les autres cases.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché l'œuf dans un cadeau et la brique dans l'autre|.": {
+"h": "09e3c51a68800e61",
+"say": "Rico a caché l'œuf dans un cadeau, et la brique dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la brique dans un cadeau et l'œuf dans l'autre|.": {
+"h": "e8cbb033aa3e940d",
+"say": "Rico a caché la brique dans un cadeau, et l'œuf dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la brique dans un cadeau et la plume dans l'autre|.": {
+"h": "b098e19c788f6f7a",
+"say": "Rico a caché la brique dans un cadeau, et la plume dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la feuille dans un cadeau et le marteau dans l'autre|.": {
+"h": "5e5a62d5ac4c1f93",
+"say": "Rico a caché la feuille dans un cadeau, et le marteau dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la fraise dans un cadeau et les livres dans l'autre|.": {
+"h": "b465d6d6e61869e9",
+"say": "Rico a caché la fraise dans un cadeau, et les livres dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la plume dans un cadeau et la brique dans l'autre|.": {
+"h": "611d26f5ee21d6e1",
+"say": "Rico a caché la plume dans un cadeau, et la brique dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché la plume dans un cadeau et le caillou dans l'autre|.": {
+"h": "41f1d651c4aabc21",
+"say": "Rico a caché la plume dans un cadeau, et le caillou dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché le caillou dans un cadeau et la plume dans l'autre|.": {
+"h": "ad2334c9af67ff6d",
+"say": "Rico a caché le caillou dans un cadeau, et la plume dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché le marteau dans un cadeau et la feuille dans l'autre|.": {
+"h": "13b4475b81c9877a",
+"say": "Rico a caché le marteau dans un cadeau, et la feuille dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché les chaussettes dans un cadeau et les livres dans l'autre|.": {
+"h": "1378bd577965c78b",
+"say": "Rico a caché les chaussettes dans un cadeau, et les livres dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché les livres dans un cadeau et la fraise dans l'autre|.": {
+"h": "e0f12de935f95327",
+"say": "Rico a caché les livres dans un cadeau, et la fraise dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico a caché les livres dans un cadeau et les chaussettes dans l'autre|.": {
+"h": "6a4e9411b9f325b5",
+"say": "Rico a caché les livres dans un cadeau, et les chaussettes dans l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"rico pense à un animal|.": {
+"h": "bd471a03d83b7a46",
+"say": "Rico pense à un animal.",
 "per": 0.0,
 "spelling": null
 },
@@ -43199,10 +48665,124 @@
 "per": 0.0,
 "spelling": null
 },
+"son écharpe est bleue|.": {
+"h": "a5262bb0bd9787f9",
+"say": "Son écharpe est bleue.",
+"per": 0.0,
+"spelling": null
+},
+"son écharpe est jaune|.": {
+"h": "2756038cf6f26c21",
+"say": "Son écharpe est jaune.",
+"per": 0.0,
+"spelling": null
+},
+"son écharpe est rouge|.": {
+"h": "f38ed8e133806b16",
+"say": "Son écharpe est rouge.",
+"per": 0.0,
+"spelling": null
+},
+"son écharpe n'est pas bleue|.": {
+"h": "34099c0189d006ca",
+"say": "Son écharpe n'est pas bleue.",
+"per": 0.0,
+"spelling": null
+},
+"son écharpe n'est pas jaune|.": {
+"h": "04298d7b5ecf7827",
+"say": "Son écharpe n'est pas jaune.",
+"per": 0.0,
+"spelling": null
+},
+"son écharpe n'est pas rouge|.": {
+"h": "31fea697b0beee42",
+"say": "Son écharpe n'est pas rouge.",
+"per": 0.0,
+"spelling": null
+},
+"sous la pluie on ouvre son parapluie|.": {
+"h": "8bf092cc2ea951bf",
+"say": "Sous la pluie, on ouvre son parapluie.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque balance cherche le plus léger|.": {
+"h": "2ca200e14d1a181d",
+"say": "Sur chaque balance, cherche le plus léger.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque balance cherche le plus lourd|.": {
+"h": "c4b30b172583e4ba",
+"say": "Sur chaque balance, cherche le plus lourd.",
+"per": 0.0,
+"spelling": null
+},
+"sur la neige on glisse avec la luge|.": {
+"h": "0f35662a9c61b124",
+"say": "Sur la neige, on glisse avec la luge.",
+"per": 0.0,
+"spelling": null
+},
+"sur quoi glisse la luge en hiver|?": {
+"h": "edc82bbe35f898a4",
+"say": "Sur quoi glisse la luge, en hiver ?",
+"per": 0.0,
+"spelling": null
+},
+"sur une ligne jamais deux fois la même image|.": {
+"h": "2a2d32897dd58342",
+"say": "Sur une ligne, jamais deux fois la même image.",
+"per": 0.0,
+"spelling": null
+},
 "touche ce qui n'est pas à sa place|.": {
 "h": "97ab5c02b3025c6f",
 "say": "Touche ce qui n'est pas à sa place.",
 "per": 0.053,
+"spelling": null
+},
+"touche l'intrus celui qui ne va pas avec les autres|.": {
+"h": "3e20c2739f45a605",
+"say": "Touche l'intrus, celui qui ne va pas avec les autres.",
+"per": 0.0,
+"spelling": null
+},
+"touche le cube en bas pour en ajouter un|.": {
+"h": "bb7347a0d563bed5",
+"say": "Touche le cube, en bas, pour en ajouter un.",
+"per": 0.0,
+"spelling": null
+},
+"touche les cubes de la balance pour en enlever un|.": {
+"h": "798e079107d875c4",
+"say": "Touche les cubes de la balance, pour en enlever un.",
+"per": 0.0,
+"spelling": null
+},
+"touche une flèche sur une ligne chaque image ne vient qu'une fois|.": {
+"h": "db6bf5288f9072d7",
+"say": "Touche une flèche : sur une ligne, chaque image ne vient qu'une fois.",
+"per": 0.0,
+"spelling": null
+},
+"touche une flèche|.": {
+"h": "fa411fb9b6f08516",
+"say": "Touche une flèche.",
+"per": 0.0,
+"spelling": null
+},
+"touche une image elle se pose sur la balance|.": {
+"h": "3a16683b5234248f",
+"say": "Touche une image : elle se pose sur la balance.",
+"per": 0.0,
+"spelling": null
+},
+"tout est bien rangé|.": {
+"h": "5318675b1b60f414",
+"say": "Tout est bien rangé.",
+"per": 0.0,
 "spelling": null
 },
 "triangle bleu|,": {
@@ -43250,6 +48830,414 @@
 "triangle vert|?": {
 "h": "284b5d4fedb9f95a",
 "say": "triangle vert ?",
+"per": 0.0,
+"spelling": null
+},
+"trois amis habitent dans la tour|.": {
+"h": "3048ee79823f9a46",
+"say": "Trois amis habitent dans la tour.",
+"per": 0.0,
+"spelling": null
+},
+"trois images vont ensemble|.": {
+"h": "4de39ff12a370b05",
+"say": "Trois images vont ensemble.",
+"per": 0.0,
+"spelling": null
+},
+"tu sais t'en servir|.": {
+"h": "9d9623adda3bf770",
+"say": "Tu sais t'en servir.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que l'ourson|.": {
+"h": "42fbb44754f917bf",
+"say": "Un autre jouet est plus léger que l'ourson.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que la petite voiture|.": {
+"h": "c6bf6b7a9316eaea",
+"say": "Un autre jouet est plus léger que la petite voiture.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le canard|.": {
+"h": "75d2904cf57c9423",
+"say": "Un autre jouet est plus léger que le canard.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le dinosaure|.": {
+"h": "1fd5a1409fbee692",
+"say": "Un autre jouet est plus léger que le dinosaure.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le petit bateau|.": {
+"h": "7e85bde5d3c023fb",
+"say": "Un autre jouet est plus léger que le petit bateau.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le petit train|.": {
+"h": "2dc3a9582adc604e",
+"say": "Un autre jouet est plus léger que le petit train.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le robot|.": {
+"h": "6347f7e58b52c9a5",
+"say": "Un autre jouet est plus léger que le robot.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus léger que le tambour|.": {
+"h": "9c8362ab5c3fd10c",
+"say": "Un autre jouet est plus léger que le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que l'ourson|.": {
+"h": "ead357c108f0ebbf",
+"say": "Un autre jouet est plus lourd que l'ourson.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que la petite voiture|.": {
+"h": "2983e5d660b41607",
+"say": "Un autre jouet est plus lourd que la petite voiture.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le canard|.": {
+"h": "0e7b56db1c43e4f9",
+"say": "Un autre jouet est plus lourd que le canard.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le dinosaure|.": {
+"h": "53a54ccbae7b3b2f",
+"say": "Un autre jouet est plus lourd que le dinosaure.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le petit bateau|.": {
+"h": "4b78f7c73ff735c4",
+"say": "Un autre jouet est plus lourd que le petit bateau.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le petit train|.": {
+"h": "fb9401145744063a",
+"say": "Un autre jouet est plus lourd que le petit train.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le robot|.": {
+"h": "ccf9467cfc5cec69",
+"say": "Un autre jouet est plus lourd que le robot.",
+"per": 0.0,
+"spelling": null
+},
+"un autre jouet est plus lourd que le tambour|.": {
+"h": "5119c952574b1442",
+"say": "Un autre jouet est plus lourd que le tambour.",
+"per": 0.0,
+"spelling": null
+},
+"un cousin de rico se cache ici|.": {
+"h": "49fc8409ead61f8e",
+"say": "Un cousin de Rico se cache ici.",
+"per": 0.0,
+"spelling": null
+},
+"un cube de moins|.": {
+"h": "c3f0e23428580597",
+"say": "Un cube de moins.",
+"per": 0.0,
+"spelling": null
+},
+"un cube de plus|.": {
+"h": "2b844374935c1be1",
+"say": "Un cube de plus.",
+"per": 0.0,
+"spelling": null
+},
+"un jouet est sur les deux balances il n'est ni le plus lourd ni le plus léger|.": {
+"h": "f2bcff3c5bce073e",
+"say": "Un jouet est sur les deux balances, il n'est ni le plus lourd, ni le plus léger.",
+"per": 0.0,
+"spelling": null
+},
+"voici la balance de rico|.": {
+"h": "bc164640e02d0f76",
+"say": "Voici la balance de Rico.",
+"per": 0.0,
+"spelling": null
+},
+"voici le coffre de rico|.": {
+"h": "b8561e9d343f9a89",
+"say": "Voici le coffre de Rico.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas d'écharpe bleue|.": {
+"h": "7572bc8ed1406384",
+"say": "Voilà ceux qui n'ont pas d'écharpe bleue.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas d'écharpe jaune|.": {
+"h": "2f915c0ab31dcfe4",
+"say": "Voilà ceux qui n'ont pas d'écharpe jaune.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas d'écharpe rouge|.": {
+"h": "33d7c9735cb85a7b",
+"say": "Voilà ceux qui n'ont pas d'écharpe rouge.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas de bec|.": {
+"h": "921c410c63f2320f",
+"say": "Voilà ceux qui n'ont pas de bec.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas de chapeau|.": {
+"h": "07848e319240a0d8",
+"say": "Voilà ceux qui n'ont pas de chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas de lunettes|.": {
+"h": "0160a9e5dc49a4fd",
+"say": "Voilà ceux qui n'ont pas de lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas de taches|.": {
+"h": "2a496f2a496012e0",
+"say": "Voilà ceux qui n'ont pas de taches.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui n'ont pas quatre pattes|.": {
+"h": "36d243dd178bf601",
+"say": "Voilà ceux qui n'ont pas quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne portent pas leur maison sur leur dos|.": {
+"h": "8716ae8936a1ffd1",
+"say": "Voilà ceux qui ne portent pas leur maison sur leur dos.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne savent pas voler|.": {
+"h": "333efe7b195feab8",
+"say": "Voilà ceux qui ne savent pas voler.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne sont pas bleus|.": {
+"h": "557a59b126d9b511",
+"say": "Voilà ceux qui ne sont pas bleus.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne sont pas gris|.": {
+"h": "5bdddf79cd9230e6",
+"say": "Voilà ceux qui ne sont pas gris.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne sont pas roses|.": {
+"h": "5561f4269c04cc07",
+"say": "Voilà ceux qui ne sont pas roses.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne sont pas verts|.": {
+"h": "7fc0c7ab48eadfcc",
+"say": "Voilà ceux qui ne sont pas verts.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne tiennent pas de fleur|.": {
+"h": "59783bf21af7391b",
+"say": "Voilà ceux qui ne tiennent pas de fleur.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne vivent pas à la ferme|.": {
+"h": "e7b67ab2b1e73635",
+"say": "Voilà ceux qui ne vivent pas à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ne vivent pas dans la mer|.": {
+"h": "1d41ea96d08b43e0",
+"say": "Voilà ceux qui ne vivent pas dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont des lunettes|.": {
+"h": "1d4131a7f0d500ab",
+"say": "Voilà ceux qui ont des lunettes.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont des taches|.": {
+"h": "f2bc1e2b028193db",
+"say": "Voilà ceux qui ont des taches.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont quatre pattes|.": {
+"h": "4f0f4cd4b1fa9948",
+"say": "Voilà ceux qui ont quatre pattes.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont un bec|.": {
+"h": "011bcbde7b9b74f1",
+"say": "Voilà ceux qui ont un bec.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont un chapeau|.": {
+"h": "9f0ad18320fd7e64",
+"say": "Voilà ceux qui ont un chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont une écharpe bleue|.": {
+"h": "96e3a8dd4c4072c5",
+"say": "Voilà ceux qui ont une écharpe bleue.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont une écharpe jaune|.": {
+"h": "e8306f1c1712c7db",
+"say": "Voilà ceux qui ont une écharpe jaune.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui ont une écharpe rouge|.": {
+"h": "3d19273e36aa9b32",
+"say": "Voilà ceux qui ont une écharpe rouge.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui portent leur maison sur leur dos|.": {
+"h": "26453b27ef6da0da",
+"say": "Voilà ceux qui portent leur maison sur leur dos.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui savent voler|.": {
+"h": "517c2ba7b9d780e3",
+"say": "Voilà ceux qui savent voler.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui sont bleus|.": {
+"h": "4b71db5f7d292e44",
+"say": "Voilà ceux qui sont bleus.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui sont gris|.": {
+"h": "54df0798b4647333",
+"say": "Voilà ceux qui sont gris.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui sont roses|.": {
+"h": "00c53a85510b2f5f",
+"say": "Voilà ceux qui sont roses.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui sont verts|.": {
+"h": "6c6804b660dcf9fa",
+"say": "Voilà ceux qui sont verts.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui tiennent une fleur|.": {
+"h": "ba0eeea156dfc850",
+"say": "Voilà ceux qui tiennent une fleur.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui vivent à la ferme|.": {
+"h": "e29a5070fee864cf",
+"say": "Voilà ceux qui vivent à la ferme.",
+"per": 0.0,
+"spelling": null
+},
+"voilà ceux qui vivent dans la mer|.": {
+"h": "21a9e9b620a5ac2b",
+"say": "Voilà ceux qui vivent dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"voilà l'œuf|.": {
+"h": "1ad74aa8c09734bd",
+"say": "Voilà l'œuf.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la brique|.": {
+"h": "9336f29ba0d9e26b",
+"say": "Voilà la brique.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la feuille|.": {
+"h": "375f135da31c8d30",
+"say": "Voilà la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la fraise|.": {
+"h": "6128ac2f0850709f",
+"say": "Voilà la fraise.",
+"per": 0.0,
+"spelling": null
+},
+"voilà la plume|.": {
+"h": "3d45ebb1c893feb2",
+"say": "Voilà la plume.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le caillou|.": {
+"h": "1bda13891522c64e",
+"say": "Voilà le caillou.",
+"per": 0.0,
+"spelling": null
+},
+"voilà le marteau|.": {
+"h": "fce55ccd1c2cc687",
+"say": "Voilà le marteau.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les chaussettes|.": {
+"h": "e8b748c61f8501d8",
+"say": "Voilà les chaussettes.",
+"per": 0.0,
+"spelling": null
+},
+"voilà les livres|.": {
+"h": "77d7c5bce4784400",
+"say": "Voilà les livres.",
 "per": 0.0,
 "spelling": null
 },
@@ -44250,8 +50238,8 @@
 "spelling": null
 },
 "ce n'est pas kiwi|.": {
-"h": "7fba3e8d0c3d982a",
-"say": "Ce n'est pas kiwi.",
+"h": "d2814093dd36df3d",
+"say": "Ce n'est pas ki-oui.",
 "per": 0.0,
 "spelling": null
 },
@@ -46284,8 +52272,8 @@
 "spelling": null
 },
 "est sous le tournesol|.": {
-"h": "85e9ffc5b0355a78",
-"say": "est sous le tournesol.",
+"h": "0d94693df22b8cdb",
+"say": "est sous le tournessole.",
 "per": 0.077,
 "spelling": null
 },
@@ -46872,9 +52860,9 @@
 "spelling": null
 },
 "est sur le tournesol|.": {
-"h": "27f58d698961fc93",
-"say": "est sur le tournesol.",
-"per": 0.071,
+"h": "6a2001ec37b8be72",
+"say": "est sur le tournessole.",
+"per": 0.0,
 "spelling": null
 },
 "est sur le vélo|.": {
@@ -47118,8 +53106,8 @@
 "spelling": null
 },
 "et kiwi|.": {
-"h": "663625ab1dfc0215",
-"say": "et kiwi.",
+"h": "358c3abc2a25e2cf",
+"say": "et ki-oui.",
 "per": 0.111,
 "spelling": null
 },
@@ -47676,9 +53664,9 @@
 "spelling": null
 },
 "et le tournesol|.": {
-"h": "570e4f55e9fdae6e",
-"say": "et le tournesol.",
-"per": 0.091,
+"h": "17b786e83435ccd7",
+"say": "et le tournessole.",
+"per": 0.0,
 "spelling": null
 },
 "et le vélo|.": {
@@ -48630,14 +54618,14 @@
 "spelling": null
 },
 "kiwi|": {
-"h": "08bd392a50928372",
-"say": "kiwi",
+"h": "250b8c12b1920f32",
+"say": "ki-oui",
 "per": 0.0,
 "spelling": null
 },
 "kiwi|,": {
-"h": "4982dfb6b9684fa3",
-"say": "kiwi,",
+"h": "6b88915dc8391934",
+"say": "ki-oui,",
 "per": 0.0,
 "spelling": null
 },
@@ -49266,9 +55254,9 @@
 "spelling": null
 },
 "le tournesol|": {
-"h": "3c141269764129bf",
-"say": "le tournesol",
-"per": 0.071,
+"h": "238d39c3d0ab8502",
+"say": "le tournessole",
+"per": 0.0,
 "spelling": null
 },
 "le vélo|": {
@@ -50046,9 +56034,9 @@
 "spelling": null
 },
 "ou kiwi|?": {
-"h": "3a472683e3e766f7",
-"say": "ou kiwi ?",
-"per": 0.0,
+"h": "44d2c4d7f6dfea7c",
+"say": "ou ki-oui ?",
+"per": 0.111,
 "spelling": null
 },
 "ou lama|?": {
@@ -51054,8 +57042,8 @@
 "spelling": null
 },
 "qu'est-ce qui commence par le même son que kiwi|,": {
-"h": "73cff5c5e74ce9f3",
-"say": "Qu'est-ce qui commence par le même son que kiwi :",
+"h": "309a86860548abfa",
+"say": "Qu'est-ce qui commence par le même son que ki-oui :",
 "per": 0.0,
 "spelling": null
 },
@@ -51444,8 +57432,8 @@
 "spelling": null
 },
 "qu'est-ce qui rime avec kiwi|,": {
-"h": "29e9eaf643ea81b2",
-"say": "Qu'est-ce qui rimme avec kiwi :",
+"h": "3bf1bb4c8ecc8dcb",
+"say": "Qu'est-ce qui rimme avec ki-oui :",
 "per": 0.0,
 "spelling": null
 },
@@ -52404,9 +58392,9 @@
 "spelling": null
 },
 "tournesol commence par|,": {
-"h": "36dc94ae2be70e9f",
-"say": "Tournesol commence par :",
-"per": 0.0,
+"h": "1aa8bf0c3d2bed30",
+"say": "Tournessole commence par :",
+"per": 0.062,
 "spelling": null
 },
 "trac|,": {

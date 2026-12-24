@@ -126,7 +126,8 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - **queue touffue à anneaux** ;
   - mains sombres.
 - **Ajout v2** : un **foulard violet à pois**, la couleur de son île.
-- **Lieux** : les formes, les motifs, et le chemin de Bip avec son robot.
+- **Lieux** : les formes, les motifs, le chemin de Bip avec son robot, et les casse-têtes, au pied de sa tour.
+- **Ses cousins** (casse-têtes, livraison 6, lot 6) : des ratons laveurs qui lui ressemblent, sans son foulard. Chacun a une écharpe rouge, bleue ou jaune, et parfois un chapeau, des lunettes, une fleur : ce sont ces détails que disent les indices.
 - **Caractère** : malin, observateur, adore les énigmes. Il n'aime pas du tout les bananes.
 - **Il.**
 

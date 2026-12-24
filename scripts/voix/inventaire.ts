@@ -160,7 +160,7 @@ for (const mod of ACTIVITIES.filter((m) => !ONLY || ONLY.includes(m.id))) {
 // Livraison 6, lot 1 : les chiffres de Basile et « J'écris avec Mona » (tous les nombres, tous les mots, et ce que dit le
 // tracé : un trait loin, un trait à l'envers, les aides de Plume).
 // Lot 2 : « Les sons de Mona » (les 26 sons, leurs mots repères, les premiers sons et les mots à composer).
-for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier", "miroir", "orchestre"]) {
+for (const id of ["partage", "marche", "flotte", "theatre", "lis", "chiffres", "ecrire", "sons", "corps", "espace", "horloge", "calendrier", "miroir", "orchestre", "cassetetes"]) {
   const { voiceLines } = await import(`../../src/activities/${id}`);
   if (!ONLY || ONLY.includes(id)) for (const x of voiceLines()) add(x.text, x.fam);
 }

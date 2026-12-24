@@ -101,7 +101,7 @@ test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous prés
 const TITRES_LIEUX: Record<string, string> = {
   marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter", chiffres: "Les chiffres de Basile",
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires", sons: "Les sons",
-  formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico",
+  formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico", cassetetes: "Les casse-têtes",
   goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
   dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", orchestre: "L'orchestre", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",

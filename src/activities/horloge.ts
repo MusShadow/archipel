@@ -389,6 +389,7 @@ export const horloge: ActivityModule<HorlogeItem> = {
   card: `<span style="display:block;width:1em;height:1em">${horlogeHTML("10:10").replace("ho-svg", "ho-svg ho-mini")}</span>`,
   pitch: "L'horloge, avec Nova, pour apprendre à lire l'heure.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.cible}:${it.vers ?? ""}`,
 
   generate(level, ctx) {

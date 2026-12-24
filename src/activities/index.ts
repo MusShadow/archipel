@@ -6,6 +6,7 @@ import { portraitSVG } from "../ui";
 import { atelierdrapeaux } from "./atelierdrapeaux";
 import { bip, bipStickerSVG } from "./bip";
 import { calendrier, calendrierStickerSVG } from "./calendrier";
+import { cassetetes, casseteteStickerSVG } from "./cassetetes";
 import { chants, emojiStickerSVG } from "./chants";
 import { chiffres, chiffreStickerSVG } from "./chiffres";
 import { corps, corpsStickerSVG } from "./corps";
@@ -34,7 +35,7 @@ import { triStickerSVG } from "./tri_art";
 import { volcan } from "./volcan";
 import { volcanStickerSVG } from "./volcan_art";
 
-export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, flotte, goutte, volcan, tri, dechets, theatre, corps, espace, calendrier, horloge, ecrire, miroir, orchestre];
+export const ACTIVITIES: ActivityModule<any>[] = [marche, nenuphars, partage, chiffres, sons, syllabes, chants, lis, drapeau, atelierdrapeaux, formes, bip, motifs, cassetetes, flotte, goutte, volcan, tri, dechets, theatre, corps, espace, calendrier, horloge, ecrire, miroir, orchestre];
 export const ACTIVITY_BY_ID: Record<string, ActivityModule<any>> = Object.fromEntries(ACTIVITIES.map((a) => [a.id, a]));
 export const ACTIVITIES_BY_ISLAND: Record<string, ActivityModule<any>[]> = {};
 for (const a of ACTIVITIES) (ACTIVITIES_BY_ISLAND[a.island] ??= []).push(a);
@@ -65,6 +66,7 @@ export function stickerArt(kind: string, ref?: string): string {
   if (kind === "depart") return departStickerSVG();
   if (kind === "forme" || kind === "motif") return emojiStickerSVG(ref ?? "🔷", "#E6DEFA");
   if (kind === "bip") return bipStickerSVG();
+  if (kind === "cassetete") return casseteteStickerSVG(ref);
   if (kind === "theatre") return emojiStickerSVG(ref ?? "🎭", "#FBD9E7");
   if (kind === "flotte") return emojiStickerSVG(ref ?? "🦆", "#D5F0E1");
   if (kind === "goutte") return goutteStickerSVG(ref);

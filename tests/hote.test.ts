@@ -13,7 +13,8 @@ const withDom = test.skipIf(!dom);
 
 const { applyEvidence, newSkill } = await import("../src/core");
 const { app, createProfile } = await import("../src/app");
-const { activityScreen } = await import("../src/host");
+const { activityScreen, freshItem, identityOf, memoireExercices } = await import("../src/host");
+const { insecables } = await import("../src/ui");
 const { defaultData, speech } = await import("../src/services");
 const vraieVoix = { say: speech.say, stop: speech.stop };
 type View = import("../src/host").View;
@@ -340,6 +341,66 @@ describe("un exercice où un instrument joue", () => {
     k.vue().answer(true, null); await attendre(50); k.carte(); await attendre(900); expect([fetes(), k.sorties.length]).toEqual([0, 0]);
     k.bouton("Non, je reste"); expect(await jusqua(() => fetes() > 0)).toBe(true); expect(await jusqua(() => k.sorties.length > 0)).toBe(true);
   }, 30000);
+});
+
+describe("ce qui se relit après une erreur, et après une aide", () => {
+  withDom("d'ordinaire, les deux ; « erreur » : pas après une aide ; « aide » : pas après une erreur", async () => {
+    for (const [relire, erreur, aide] of [[undefined, true, true], ["erreur", true, false], ["aide", false, true]] as const) {
+      const j = jouer({}, () => ({ pause: 20, ...(relire ? { relire } : {}) }), true), relu = async (faire: () => void) => { j.dites.length = 0; faire(); await attendre(700); return j.dites.includes("Réponse un."); };
+      expect(await jusqua(() => j.dites.at(-1) === "Réponse trois.")).toBe(true);
+      expect([relire, "erreur", await relu(() => j.vue().answer(false, null, "Non."))]).toEqual([relire, "erreur", erreur]);
+      expect([relire, "aide", await relu(j.plume)]).toEqual([relire, "aide", aide]);
+      // la deuxième erreur appelle l'aide elle-même : elle vient d'une erreur
+      expect([relire, "deuxième erreur", await relu(() => j.vue().answer(false, null, "Non."))]).toEqual([relire, "deuxième erreur", relire === undefined]); expect(j.dites[0]).toBe("Aide 2.");
+      // une aide que l'activité donne d'elle-même compte comme une aide demandée
+      expect([relire, "aide de l'activité", await relu(() => j.vue().aide!(3))]).toEqual([relire, "aide de l'activité", aide]);
+    }
+  }, 30000);
+});
+
+describe("l'exercice suivant", () => {
+  const rng = { next: () => 0 }, faux = (sorte: boolean) => { let n = 0; return { generate: () => { n++; return n % 10 < 7 ? { sorte: "rare", key: `rare-${n % 3}` } : { sorte: "riche", key: `riche-${n}` }; }, ...(sorte ? { sorte: (it: { sorte: string }) => it.sorte } : {}) } as never; };
+  const JOUR = 86400000;
+  /** Deux exercices par jour, pendant deux cents jours : la part de la sorte qui n'en a que trois, et ce qui revient du lendemain. */
+  const jours = (m: never, n = 200) => {
+    const seen: Record<string, number> = {}; let rare = 0, hier = 0, veille = new Set<string>();
+    for (let k = 0; k < n; k++) {
+      const debut = Date.now(), ici = new Set<string>();
+      for (let i = 0; i < 2; i++) { const it = freshItem(m, 1, { rng } as never, seen, 80, debut) as unknown as { sorte: string; key: string }; if (it.sorte === "rare") rare++; if (veille.has(it.key)) hier++; ici.add(it.key); }
+      for (const x of Object.keys(seen)) seen[x] = Math.min(seen[x], debut) - JOUR; veille = ici;
+    }
+    return { rare: rare / (2 * n), hier };
+  };
+  test("la sorte se tire d'abord : celle qui a peu d'exercices différents garde sa part, au lieu de s'effacer ; mais rien ne revient du lendemain", () => {
+    const avec = jours(faux(true)), sans = jours(faux(false)); expect(avec.rare).toBeGreaterThan(0.4); expect(sans.rare).toBeLessThan(0.1); expect([avec.hier, sans.hier]).toEqual([0, 0]);
+  });
+  test("quand toute la sorte a été vue pendant cette séance, une autre vient", () => {
+    const m = { generate: () => ({ sorte: "a", key: "a" }), sorte: (it: { sorte: string }) => it.sorte }, seen: Record<string, number> = {}; let k = 0;
+    const deux = { ...m, generate: () => (k++ % 2 ? { sorte: "b", key: "b" } : { sorte: "a", key: "a" }) }, l = [0, 1].map(() => (freshItem(deux as never, 1, { rng } as never, seen, 20, 0) as unknown as { key: string }).key);
+    expect(l).toEqual(["a", "b"]);
+  });
+});
+
+test("partie après partie, dans les activités de la livraison 6, chaque sorte d'exercice garde la place que son niveau lui donne", async () => {
+  const { ACTIVITIES } = await import("../src/activities"), { makeRng } = await import("../src/core"), mods = ACTIVITIES.filter((m) => m.sorte); expect(mods.map((m) => m.id).sort()).toEqual(["calendrier", "cassetetes", "corps", "espace", "horloge", "miroir", "orchestre"]);
+  for (const m of mods) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {
+    const p = { name: "Lou", vus: {}, skills: Object.fromEntries(m.skills.map((s) => [s, { n: 12, theta: 1, streak: 1, forms: [], nextReview: 0, firstSeen: 1, lastSeen: 1 }])), knownK: 40, readingK: 40, stairs: {}, ...(parcours ? { parcours } : {}) } as never;
+    const c = (g: number) => ({ profile: p, rng: makeRng(g), known: new Set("aioulmrspt"), now: 1 }) as never, prevu: Record<string, number> = {}, differents: Record<string, Set<string>> = {}, vu: Record<string, number> = {}, PARTIES = 45, APRES = 12; let tot = 0, hier = 0, veille = new Set<string>();
+    for (let g = 1; g <= 1500; g++) { const it = m.generate(n, c(g)), s = m.sorte!(it); prevu[s] = (prevu[s] ?? 0) + 1 / 1500; (differents[s] ??= new Set()).add(identityOf(m, it)); }
+    // une partie par jour (une date déjà en avance, laissée par un autre test, ne compte pas)
+    for (let k = 0; k < PARTIES; k++) {
+      const seen: Record<string, number> = {}, debut = Date.now(), retenir = memoireExercices(p, m.id, seen), x = c(k * 7919 + n), ici = new Set<string>();
+      for (let i = 0; i < 5; i++) { const it = freshItem(m, n, x, seen, 80, debut), s = m.sorte!(it), cle = identityOf(m, it); if (veille.has(cle)) hier++; ici.add(cle); if (k >= APRES) { vu[s] = (vu[s] ?? 0) + 1; tot++; } }
+      retenir(); const v = (p as unknown as { vus: Record<string, Record<string, number>> }).vus[m.id]; for (const e of Object.keys(v)) v[e] = Math.min(v[e], debut) - 86400000; veille = ici;
+    }
+    // (une sorte de trois exercices ou moins ne peut pas tenir sa part sans se répéter d'un jour à l'autre)
+    for (const [s, part] of Object.entries(prevu)) if (part >= 0.15 && differents[s].size > 4) expect([m.id, n, parcours, s, (vu[s] ?? 0) / tot > part * 0.5]).toEqual([m.id, n, parcours, s, true]);
+    expect([m.id, n, parcours, "revenus du lendemain", hier]).toEqual([m.id, n, parcours, "revenus du lendemain", 0]);
+  }
+}, 60000);
+
+test("l'astuce du parent : jamais un « ? » ou un « : » seul au début d'une ligne", () => {
+  expect(insecables("<b>Astuce parent</b> : lequel est le plus lourd ? « La plume ! »")).toBe("<b>Astuce parent</b>\u00a0: lequel est le plus lourd\u00a0? «\u00a0La plume\u00a0!\u00a0»");
 });
 
 withDom("après ces tests, la vraie voix est remise : les fichiers suivants s'en servent", () => { expect([speech.say, speech.stop]).toEqual([vraieVoix.say, vraieVoix.stop]); });

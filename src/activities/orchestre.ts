@@ -318,6 +318,7 @@ export const orchestre: ActivityModule<OrchestreItem> = {
   card: `<svg viewBox="0 0 60 44" aria-hidden="true" style="display:block;width:1.3em;height:.95em"><path d="M8 18 L30 4 L52 18 Z" fill="#E2564A"/><path d="M20 18 L30 4 L40 18 Z" fill="#FFF4DC"/><path d="M12 18 V38 M48 18 V38" stroke="#B9834B" stroke-width="3"/><path d="M8 39 H52" stroke="#8E5A2C" stroke-width="4" stroke-linecap="round"/><path d="M27 34 V24 L36 22 V32" stroke="#8C6BE0" stroke-width="2.6" fill="none"/><ellipse cx="24.6" cy="34" rx="3.4" ry="2.6" fill="#8C6BE0"/><ellipse cx="33.6" cy="32" rx="3.4" ry="2.6" fill="#8C6BE0"/></svg>`,
   pitch: "L'orchestre de Kiki, pour écouter et reconnaître les instruments.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.cible}${it.qualite ? `:${it.qualite}` : ""}`,
   objets: (it) => [it.cible],
 

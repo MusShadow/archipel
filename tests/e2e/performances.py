@@ -322,6 +322,35 @@ def scene_orchestre(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_cassetetes(b, quoi, nom):
+    """Livraison 6, lot 6 : la balance qui se balance pendant que l'enfant ajoute des cubes ; une image qui suit le doigt au-dessus
+    d'une grille de seize cases, qui s'éclairent l'une après l'autre."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"cassetetes": {"level": 5, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("(x) => { Object.assign(window.__archipelTest, { cassetetes: [x], exercices: 1, scenes: false }); }", {"kind": "equilibre", "jouet": "robot", "cubes": 6} if quoi == "balance" else {"kind": "grille", "n": 4})
+    page.click('[data-isl="enigmes"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="cassetetes"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .ct-balance, .stage .ct-grille", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1500)
+        page.evaluate(LANCER, 2600)
+        if quoi == "balance":
+            for _ in range(5): page.click(".stage .ct-plus"); page.wait_for_timeout(480)
+        else:
+            x, y = page.evaluate("() => { const r = document.querySelector('.stage .ct-piece').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }")
+            g = page.evaluate("() => { const r = document.querySelector('.stage .ct-grille').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, r.width * .38]; }")
+            page.mouse.move(x, y); page.mouse.down()
+            for i in range(110): page.mouse.move(g[0] + g[2] * math.sin(i / 7), g[1] + g[2] * math.sin(i / 11)); page.wait_for_timeout(18)
+            page.mouse.move(2, 2); page.mouse.up()
+        page.wait_for_timeout(500)
+        m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def demarrage(b):
     """Livraison 5 : de l'ouverture de la page à l'accueil (les prénoms affichés), puis de l'appui sur le prénom à la
     carte prête (Plume a fini de se poser). Moyenne de trois ouvertures à froid."""
@@ -417,6 +446,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"orchestre": quoi, **m})
+    for quoi, nom in (("balance", "la balance et ses cubes"), ("grille", "l'image sur la grille")):
+        m = scene_cassetetes(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"cassetetes": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

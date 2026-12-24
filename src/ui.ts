@@ -102,6 +102,8 @@ export function wobble(el: Element) {
   void (el as HTMLElement).offsetWidth;
   el.classList.add("wobble");
 }
+/** Un « ? » ou un « : » ne part pas seul à la ligne : l'espace d'avant est insécable. */
+export const insecables = (t: string) => t.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
 export function glow(el: Element, on = true) { el.classList.toggle("glow", on); }
 export function fly(el: HTMLElement, target: HTMLElement, ms = 450): Promise<void> {
   const a = el.getBoundingClientRect();

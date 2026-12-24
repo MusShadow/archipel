@@ -373,6 +373,7 @@ export const espace: ActivityModule<EspaceItem> = {
   card: `<span style="display:block;width:1.5em;height:1em">${imgHTML("espace/saturne", "", "display:block;width:100%;height:100%;object-fit:contain")}</span>`,
   pitch: "Le voyage dans l'espace, avec Nova, pour découvrir le Soleil, la Lune et les planètes.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.cible}:${it.ciel ?? ""}`,
 
   generate(level, ctx) {

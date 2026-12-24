@@ -1672,15 +1672,6 @@
     ]
    },
    "remplissages": {
-    "D": {
-     "fichier": "iles/enigmes/remplissage-D.webp",
-     "boite": [
-      526.5,
-      190.0,
-      151.5,
-      241.0
-     ]
-    },
     "E": {
      "fichier": "iles/enigmes/remplissage-E.webp",
      "boite": [
@@ -1726,6 +1717,15 @@
       509.5,
       280.5,
       194.5
+     ]
+    },
+    "cassetetes": {
+     "fichier": "iles/enigmes/lieu-cassetetes.webp",
+     "boite": [
+      495.0,
+      190.0,
+      198.5,
+      252.5
      ]
     }
    },
@@ -1844,7 +1844,8 @@
    "lieuxEmplacement": {
     "formes": "A",
     "bip": "B",
-    "motifs": "C"
+    "motifs": "C",
+    "cassetetes": "D"
    },
    "pastilles": {
     "formes": [
@@ -1858,12 +1859,24 @@
     "motifs": [
      560,
      758
+    ],
+    "cassetetes": [
+     590,
+     462
     ]
    },
    "plume": [
     726,
     330
    ],
+   "perchoirs": {
+    "cassetetes": [
+     412,
+     230,
+     132,
+     -62
+    ]
+   },
    "vivant": {
     "etincelles": [
      [
@@ -1901,8 +1914,8 @@
       629
      ],
      [
-      594,
-      444
+      352,
+      675
      ]
     ],
     "fumees": [
@@ -14467,6 +14480,906 @@
    ],
    "module": "orchestre",
    "rendu": 1.7
+  },
+  "cassetetes/balance-pied": {
+   "fichier": "cassetetes/balance-pied.webp",
+   "boite": [
+    160.6,
+    210.0,
+    318.8,
+    230.0
+   ],
+   "cadre": [
+    640,
+    440
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/balance-fleau": {
+   "fichier": "cassetetes/balance-fleau.webp",
+   "boite": [
+    86.5,
+    187.6,
+    468.2,
+    148.8
+   ],
+   "cadre": [
+    640,
+    440
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/balance-plateau": {
+   "fichier": "cassetetes/balance-plateau.webp",
+   "boite": [
+    3.5,
+    4.1,
+    224.1,
+    80.6
+   ],
+   "cadre": [
+    230,
+    90
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/cube": {
+   "fichier": "cassetetes/cube.webp",
+   "boite": [
+    1.8,
+    4.7,
+    87.6,
+    85.3
+   ],
+   "cadre": [
+    90,
+    90
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/poupee-1": {
+   "fichier": "cassetetes/poupee-1.webp",
+   "boite": [
+    16.4,
+    7.1,
+    188.6,
+    312.9
+   ],
+   "cadre": [
+    220,
+    320
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/poupee-2": {
+   "fichier": "cassetetes/poupee-2.webp",
+   "boite": [
+    16.4,
+    7.1,
+    188.6,
+    312.9
+   ],
+   "cadre": [
+    220,
+    320
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/poupee-3": {
+   "fichier": "cassetetes/poupee-3.webp",
+   "boite": [
+    16.4,
+    7.1,
+    188.6,
+    312.9
+   ],
+   "cadre": [
+    220,
+    320
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/poupee-4": {
+   "fichier": "cassetetes/poupee-4.webp",
+   "boite": [
+    16.4,
+    7.1,
+    188.6,
+    312.9
+   ],
+   "cadre": [
+    220,
+    320
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/poupee-5": {
+   "fichier": "cassetetes/poupee-5.webp",
+   "boite": [
+    16.4,
+    7.1,
+    188.6,
+    312.9
+   ],
+   "cadre": [
+    220,
+    320
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/crayon-1": {
+   "fichier": "cassetetes/crayon-1.webp",
+   "boite": [
+    5.4,
+    256.9,
+    79.2,
+    163.1
+   ],
+   "cadre": [
+    90,
+    420
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/crayon-2": {
+   "fichier": "cassetetes/crayon-2.webp",
+   "boite": [
+    5.4,
+    215.4,
+    79.2,
+    204.6
+   ],
+   "cadre": [
+    90,
+    420
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/crayon-3": {
+   "fichier": "cassetetes/crayon-3.webp",
+   "boite": [
+    5.4,
+    160.8,
+    79.2,
+    259.2
+   ],
+   "cadre": [
+    90,
+    420
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/crayon-4": {
+   "fichier": "cassetetes/crayon-4.webp",
+   "boite": [
+    5.4,
+    89.2,
+    79.2,
+    330.8
+   ],
+   "cadre": [
+    90,
+    420
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/crayon-5": {
+   "fichier": "cassetetes/crayon-5.webp",
+   "boite": [
+    5.4,
+    5.4,
+    79.2,
+    414.6
+   ],
+   "cadre": [
+    90,
+    420
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/etagere": {
+   "fichier": "cassetetes/etagere.webp",
+   "boite": [
+    1.5,
+    2.3,
+    998.5,
+    67.7
+   ],
+   "cadre": [
+    1000,
+    70
+   ],
+   "module": "cassetetes",
+   "rendu": 1.3
+  },
+  "cassetetes/boite-bleue": {
+   "fichier": "cassetetes/boite-bleue.webp",
+   "boite": [
+    6.5,
+    13.5,
+    288.2,
+    226.5
+   ],
+   "cadre": [
+    300,
+    240
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/boite-orange": {
+   "fichier": "cassetetes/boite-orange.webp",
+   "boite": [
+    6.5,
+    13.5,
+    288.2,
+    226.5
+   ],
+   "cadre": [
+    300,
+    240
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/grille-3": {
+   "fichier": "cassetetes/grille-3.webp",
+   "boite": [
+    2.0,
+    3.3,
+    638.0,
+    636.7
+   ],
+   "cadre": [
+    640,
+    640
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/grille-4": {
+   "fichier": "cassetetes/grille-4.webp",
+   "boite": [
+    2.0,
+    3.3,
+    638.0,
+    636.7
+   ],
+   "cadre": [
+    640,
+    640
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/cadeau": {
+   "fichier": "cassetetes/cadeau.webp",
+   "boite": [
+    10.0,
+    11.2,
+    221.2,
+    238.8
+   ],
+   "cadre": [
+    240,
+    250
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/cadeau-ouvert": {
+   "fichier": "cassetetes/cadeau-ouvert.webp",
+   "boite": [
+    14.1,
+    30.6,
+    211.8,
+    219.4
+   ],
+   "cadre": [
+    240,
+    250
+   ],
+   "module": "cassetetes",
+   "rendu": 1.7
+  },
+  "cassetetes/cousin": {
+   "fichier": "cassetetes/cousin.webp",
+   "boite": [
+    41.2,
+    48.8,
+    218.8,
+    221.2
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-rouge": {
+   "fichier": "cassetetes/cousin-rouge.webp",
+   "boite": [
+    65.6,
+    166.2,
+    130.0,
+    103.8
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-bleue": {
+   "fichier": "cassetetes/cousin-bleue.webp",
+   "boite": [
+    65.6,
+    166.2,
+    130.0,
+    103.8
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-jaune": {
+   "fichier": "cassetetes/cousin-jaune.webp",
+   "boite": [
+    65.6,
+    166.2,
+    130.0,
+    103.8
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-chapeau": {
+   "fichier": "cassetetes/cousin-chapeau.webp",
+   "boite": [
+    53.8,
+    11.2,
+    153.8,
+    92.5
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-lunettes": {
+   "fichier": "cassetetes/cousin-lunettes.webp",
+   "boite": [
+    55.6,
+    98.1,
+    150.6,
+    67.5
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cousin-fleur": {
+   "fichier": "cassetetes/cousin-fleur.webp",
+   "boite": [
+    167.5,
+    144.4,
+    81.9,
+    125.6
+   ],
+   "cadre": [
+    260,
+    270
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/signe-chapeau": {
+   "fichier": "cassetetes/signe-chapeau.webp",
+   "boite": [
+    5.3,
+    41.3,
+    150.7,
+    90.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-lunettes": {
+   "fichier": "cassetetes/signe-lunettes.webp",
+   "boite": [
+    4.0,
+    48.0,
+    154.0,
+    68.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-rouge": {
+   "fichier": "cassetetes/signe-rouge.webp",
+   "boite": [
+    16.7,
+    28.7,
+    128.0,
+    110.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-bleue": {
+   "fichier": "cassetetes/signe-bleue.webp",
+   "boite": [
+    16.7,
+    28.7,
+    128.0,
+    110.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-jaune": {
+   "fichier": "cassetetes/signe-jaune.webp",
+   "boite": [
+    16.7,
+    28.7,
+    128.0,
+    110.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-fleur": {
+   "fichier": "cassetetes/signe-fleur.webp",
+   "boite": [
+    37.3,
+    12.0,
+    80.7,
+    130.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-bec": {
+   "fichier": "cassetetes/signe-bec.webp",
+   "boite": [
+    12.0,
+    33.3,
+    147.3,
+    101.3
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-pattes": {
+   "fichier": "cassetetes/signe-pattes.webp",
+   "boite": [
+    5.3,
+    15.3,
+    150.0,
+    136.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-mer": {
+   "fichier": "cassetetes/signe-mer.webp",
+   "boite": [
+    0.7,
+    40.7,
+    159.3,
+    115.3
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-ailes": {
+   "fichier": "cassetetes/signe-ailes.webp",
+   "boite": [
+    1.3,
+    38.0,
+    158.7,
+    86.7
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-coquille": {
+   "fichier": "cassetetes/signe-coquille.webp",
+   "boite": [
+    16.0,
+    17.3,
+    129.3,
+    129.3
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-gris": {
+   "fichier": "cassetetes/signe-gris.webp",
+   "boite": [
+    20.0,
+    22.0,
+    134.7,
+    124.0
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-vert": {
+   "fichier": "cassetetes/signe-vert.webp",
+   "boite": [
+    20.0,
+    22.0,
+    134.7,
+    124.0
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-rose": {
+   "fichier": "cassetetes/signe-rose.webp",
+   "boite": [
+    20.0,
+    22.0,
+    134.7,
+    124.0
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/tour": {
+   "fichier": "cassetetes/tour.webp",
+   "boite": [
+    42.1,
+    21.4,
+    376.4,
+    678.6
+   ],
+   "cadre": [
+    460,
+    700
+   ],
+   "module": "cassetetes",
+   "rendu": 1.4
+  },
+  "cassetetes/coffre-ferme": {
+   "fichier": "cassetetes/coffre-ferme.webp",
+   "boite": [
+    22.0,
+    36.7,
+    518.0,
+    403.3
+   ],
+   "cadre": [
+    560,
+    440
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/coffre-ouvert": {
+   "fichier": "cassetetes/coffre-ouvert.webp",
+   "boite": [
+    22.0,
+    0.0,
+    518.0,
+    440.0
+   ],
+   "cadre": [
+    560,
+    440
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/serrure-rond": {
+   "fichier": "cassetetes/serrure-rond.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/serrure-carre": {
+   "fichier": "cassetetes/serrure-carre.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/serrure-triangle": {
+   "fichier": "cassetetes/serrure-triangle.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/serrure-etoile": {
+   "fichier": "cassetetes/serrure-etoile.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/serrure-coeur": {
+   "fichier": "cassetetes/serrure-coeur.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/serrure-lune": {
+   "fichier": "cassetetes/serrure-lune.webp",
+   "boite": [
+    3.8,
+    3.8,
+    113.8,
+    145.6
+   ],
+   "cadre": [
+    120,
+    150
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-rond": {
+   "fichier": "cassetetes/cle-rond.webp",
+   "boite": [
+    10.0,
+    5.0,
+    111.2,
+    225.0
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-carre": {
+   "fichier": "cassetetes/cle-carre.webp",
+   "boite": [
+    15.6,
+    10.6,
+    100.0,
+    219.4
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-triangle": {
+   "fichier": "cassetetes/cle-triangle.webp",
+   "boite": [
+    10.6,
+    8.1,
+    110.6,
+    221.9
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-etoile": {
+   "fichier": "cassetetes/cle-etoile.webp",
+   "boite": [
+    8.8,
+    0.6,
+    114.4,
+    229.4
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-coeur": {
+   "fichier": "cassetetes/cle-coeur.webp",
+   "boite": [
+    11.2,
+    27.5,
+    108.8,
+    202.5
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/cle-lune": {
+   "fichier": "cassetetes/cle-lune.webp",
+   "boite": [
+    16.9,
+    6.2,
+    86.2,
+    223.8
+   ],
+   "cadre": [
+    130,
+    230
+   ],
+   "module": "cassetetes",
+   "rendu": 1.6
+  },
+  "cassetetes/signe-bleu": {
+   "fichier": "cassetetes/signe-bleu.webp",
+   "boite": [
+    20.0,
+    22.0,
+    134.7,
+    124.0
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-taches": {
+   "fichier": "cassetetes/signe-taches.webp",
+   "boite": [
+    1.3,
+    16.7,
+    157.3,
+    130.0
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "cassetetes/signe-ferme": {
+   "fichier": "cassetetes/signe-ferme.webp",
+   "boite": [
+    2.7,
+    12.0,
+    156.0,
+    145.3
+   ],
+   "cadre": [
+    160,
+    160
+   ],
+   "module": "cassetetes",
+   "rendu": 1.5
   }
  }
 }

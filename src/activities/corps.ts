@@ -344,6 +344,7 @@ export const corps: ActivityModule<CorpsItem> = {
   card: `<span style="display:block;width:1em;height:1.15em">${imgHTML("corps/main", "", "display:block;width:100%;height:100%;object-fit:contain")}</span>`,
   pitch: "Mon corps, avec Pico, pour apprendre le nom de tout ce qui te fait bouger.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.figure}:${it.cible}${it.kind === "sens" ? `:${it.chose!.e}` : ""}`,
 
   generate(level, ctx) {

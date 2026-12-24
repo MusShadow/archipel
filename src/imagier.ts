@@ -137,6 +137,7 @@ export const IMAGIER: Record<string, ImageImagier> = {
   "😨": { fichier: "imagier/fearful-face.webp", nom: "fearful face" },
   "🪶": { fichier: "imagier/feather.webp", nom: "feather" },
   "🎡": { fichier: "imagier/ferris-wheel.webp", nom: "ferris wheel" },
+  "⛴": { fichier: "imagier/ferry.webp", nom: "ferry" },
   "🗄": { fichier: "imagier/file-cabinet.webp", nom: "file cabinet" },
   "🔥": { fichier: "imagier/fire.webp", nom: "fire" },
   "🚒": { fichier: "imagier/fire-engine.webp", nom: "fire engine" },

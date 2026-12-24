@@ -220,6 +220,7 @@ export const miroir: ActivityModule<MiroirItem> = {
   card: `<svg viewBox="0 0 60 44" aria-hidden="true" style="display:block;width:1.3em;height:.95em"><path d="M30 4 V40" stroke="#5B6475" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><path d="M28 22 C20 6 6 8 6 18 C6 28 18 26 28 24 C20 26 12 32 14 38 C18 42 26 34 28 26 Z" fill="#E85D9A"/><path d="M32 22 C40 6 54 8 54 18 C54 28 42 26 32 24 C40 26 48 32 46 38 C42 42 34 34 32 26 Z" fill="none" stroke="#E85D9A" stroke-width="2.4" stroke-dasharray="1 4" stroke-linecap="round"/></svg>`,
   pitch: "Le miroir de Kiki, pour finir des images à moitié faites.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.cible}${it.guide ? `:${it.guide}` : ""}`,
 
   generate(level, ctx) {

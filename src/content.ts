@@ -93,6 +93,7 @@ export const DEFIS_PREMIERS_PAS: Record<string, string[]> = {
   corps: ["Dans le bain, montre et nomme ton ventre, tes bras, tes pieds.", "Devant le miroir, touche ton nez, ta bouche, tes oreilles, et dis leur nom."],
   espace: ["Ce soir, avec un adulte, cherche la Lune dans le ciel. Est-elle toute ronde ?", "Un jour de beau temps, cherche ton ombre par terre, et fais-la bouger."],
   miroir: ["Devant le miroir, lève un bras, puis tire la langue : que fait ton reflet ?", "Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la."],
+  cassetetes: ["Range trois chaussures, de la plus petite à la plus grande.", "Aide un adulte à ranger les couverts : les cuillères avec les cuillères."],
   orchestre: ["Avec un adulte, tape sur une casserole, puis sur un coussin : est-ce le même bruit ?", "Secoue une boîte de pâtes en écoutant une chanson."],
   calendrier: ["Dis à un adulte ce que tu vas faire maintenant, et ce que tu feras ensuite.", "Regarde un arbre près de chez toi : a-t-il des feuilles, des fleurs, ou plus rien du tout ?"],
 };
@@ -227,6 +228,11 @@ export const DEFIS: Record<string, string[]> = {
     "Cherche dans la maison trois choses qui ont deux moitiés pareilles.",
     "Mets de la peinture sur une moitié de feuille, plie-la, puis ouvre-la.",
     "Au bord d'une flaque, cherche ton reflet : où est ta tête ?",
+  ],
+  cassetetes: [
+    "Range les chaussures de la famille, de la plus petite à la plus grande.",
+    "Un objet dans chaque main, les yeux fermés : lequel est le plus lourd ?",
+    "Joue à « je pense à un animal » : donne des indices à un adulte, il doit trouver.",
   ],
   orchestre: [
     "Avec un adulte, verse de l'eau dans deux verres, un peu et beaucoup, et tape dessus avec une cuillère : lequel est le plus grave ?",

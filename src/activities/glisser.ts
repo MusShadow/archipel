@@ -19,7 +19,7 @@ export function sortBoard(view: View, o: SortOpts): SortBoard {
   const zoneEl = new Map<string, HTMLElement>();
   const row = h("div", { class: `tbins n${o.zones.length}${o.zonesCls ? ` ${o.zonesCls}` : ""}` });
   let selected: string | null = null, focus: string | null = null;
-  let lastUp = { t: -1e9, x: NaN, y: NaN };
+  let lastUp = { t: -1e9, x: NaN, y: NaN, id: "" }, tenu = false;
   const echo = (e: MouseEvent) => e.timeStamp - lastUp.t < 350 && Math.hypot(e.clientX - lastUp.x, e.clientY - lastUp.y) < 4;
   for (const z of o.zones) {
     const el = h("button", { type: "button", class: "tbin", "data-bin": z.id, "aria-label": z.label },
@@ -36,14 +36,22 @@ export function sortBoard(view: View, o: SortOpts): SortBoard {
   const art = new Map(o.things.map((t) => [t.id, t.art]));
   const name = new Map(o.things.map((t) => [t.id, t.name]));
   for (const t of o.things) {
-    const el = h("span", { class: "titem", "data-item": t.id, role: "button", "aria-label": t.name, html: t.art });
+    const el = h("span", { class: "titem", "data-item": t.id, role: "button", tabindex: "0", "aria-label": t.name, html: t.art });
     el.addEventListener("pointerdown", (e) => startDrag(e as PointerEvent, el, t.id));
+    // au clavier, ou avec VoiceOver : pas de doigt, un clic seul (celui qui suit le doigt levé a déjà eu sa réponse)
+    el.addEventListener("click", (e) => { if (lastUp.id !== t.id || e.timeStamp - lastUp.t > 450) choisir(t.id); });
+    el.addEventListener("keydown", (e) => { const k = (e as KeyboardEvent).key; if (k === "Enter" || k === " ") { e.preventDefault(); choisir(t.id); } });
     thingEl.set(t.id, el); tray.appendChild(el);
   }
   const select = (id: string | null) => {
     selected = id;
     if (id) focus = id;
     thingEl.forEach((el, k) => el.classList.toggle("selected", k === id));
+  };
+  const choisir = (id: string) => {
+    sfx.tap();
+    if (selected === id) { select(null); return; }
+    select(id); view.say(`${name.get(id)}.`);
   };
   const flyInto = (src: Element, zone: HTMLElement, id: string) => {
     const a = src.getBoundingClientRect(), t = zone.querySelector(".tbinart")!.getBoundingClientRect();
@@ -74,8 +82,9 @@ export function sortBoard(view: View, o: SortOpts): SortBoard {
     }
   }
   function startDrag(e: PointerEvent, src: HTMLElement, id: string) {
-    if (e.button > 0 || !e.isPrimary) return;
+    if (e.button > 0 || tenu) return;
     e.preventDefault();
+    tenu = true;
     const pid = e.pointerId, r = src.getBoundingClientRect(), size = r.width * 1.1;
     const ghost = h("span", { class: "tghost", html: art.get(id)!, style: `width:${size}px;height:${size}px;visibility:hidden` });
     document.body.appendChild(ghost);
@@ -101,18 +110,14 @@ export function sortBoard(view: View, o: SortOpts): SortBoard {
     };
     const end = (ev: PointerEvent) => {
       if (ev.pointerId !== pid) return;
+      tenu = false;
       window.removeEventListener("pointermove", onMove);
       window.removeEventListener("pointerup", end);
       window.removeEventListener("pointercancel", end);
       ghost.remove(); src.classList.remove("lifted"); mark(null);
-      lastUp = { t: ev.timeStamp, x: ev.clientX, y: ev.clientY };
+      lastUp = { t: ev.timeStamp, x: ev.clientX, y: ev.clientY, id };
       if (!view.stage.isConnected) return;
-      if (!moved) {
-        sfx.tap();
-        if (selected === id) { select(null); return; }
-        select(id); view.say(`${name.get(id)}.`);
-        return;
-      }
+      if (!moved) { choisir(id); return; }
       const z = ev.type === "pointercancel" ? null : zoneAt(ev.clientX, ev.clientY);
       if (z) drop(id, z);
     };

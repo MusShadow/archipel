@@ -37,4 +37,6 @@ export function ecarter(cartes: readonly HTMLElement[], bon: string): boolean {
   faux[0].style.opacity = "0.25"; faux[0].style.pointerEvents = "none";
   return true;
 }
+/** Un exercice en plusieurs étapes : à la suivante, les cartes écartées reviennent, et plus rien ne brille. */
+export function ramener(cartes: readonly HTMLElement[]) { for (const c of cartes) { glow(c, false); if (ecartee(c)) { c.style.opacity = ""; c.style.pointerEvents = ""; } } }
 export function eclairer(cartes: readonly HTMLElement[], bon: string) { const c = cartes.find((x) => x.dataset.t === bon); if (c) glow(c); }

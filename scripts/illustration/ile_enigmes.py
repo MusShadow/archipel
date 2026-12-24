@@ -1,6 +1,6 @@
 """Île des Énigmes (livraison 3) : le jardin des formes de Rico, le chemin de Bip (un damier de dalles avec ses
-flèches), le cadre à perles des motifs. Rico salue sur le chemin ; la tour au point d'interrogation veille au fond.
-Couleur de l'île : violet."""
+flèches), le cadre à perles des motifs. Rico salue sur le chemin ; au fond, la tour au point d'interrogation, avec sa
+balance et son coffre : les casse-têtes (livraison 6, lot 6). Couleur de l'île : violet."""
 import math
 import numpy as np
 from moteur import *
@@ -8,13 +8,16 @@ from personnages import part, flat, leaf
 import decors as D
 import hotes as HT
 import ile_commun as C
+import cassetetes as K
 
 VIOLET, VIOLET_F, VIOLET_C = "#8C6BE0", "#7959C6", "#E6DEFA"
 DISPOSITION = {
     "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"formes": "A", "bip": "B", "motifs": "C"},
-    "pastilles": {"formes": (290, 544), "bip": (842, 620), "motifs": (560, 758)},
+    "lieux": {"formes": "A", "bip": "B", "motifs": "C", "cassetetes": "D"},
+    "pastilles": {"formes": (290, 544), "bip": (842, 620), "motifs": (560, 758), "cassetetes": (590, 462)},
     "plume": (726, 330),
+    # à gauche du drapeau de la tour : sa bulle ne cache ni la tour, ni la balance
+    "perchoirs": {"cassetetes": (412, 230, 132, -62)},
     "animes": ["rico"],
     # décor vivant (livraison 4) : un ballon point d'interrogation s'envole au-dessus de l'île
     "vivant": {"hote": "rico", "surprise": {"type": "ballon", "point": [600, 300]}},
@@ -39,7 +42,7 @@ def base(R):
         D.flower_stem(R, fx, fy, c, h=14)
 
 def tour(R, x=590, y=404):
-    """La tour aux énigmes (même repère que sur la carte), dans l'emplacement D tant qu'il est libre."""
+    """La tour aux énigmes (même repère que sur la carte)."""
     D.ground_shadow(R, x + 10, y + 3, 62, 12, 0.26, dx=6, blur=5)
     corps = R.mask(catmull([(x - 46, y), (x - 42, y - 128), (x + 42, y - 128), (x + 46, y)], n=4))
     part(R, corps, VIOLET, Mat(puff=14, line_w=1.6, tex=0.9),
@@ -53,9 +56,7 @@ def tour(R, x=590, y=404):
     flat(R, D.text_mask(R, "?", x, y - 92, 32), "#543F8A")
 
 def remplissage(R, ident):
-    if ident == "D":
-        tour(R)
-    elif ident == "E":
+    if ident == "E":
         D.bush(R, 984, 636, 0.9, seed=36, flowers=VIOLET)
         cristal(R, 1024, 652, 20, "#B9A4F2")
     elif ident == "F":
@@ -137,6 +138,28 @@ def motifs(R):
             part(R, perle, c, Mat(puff=5, spec=0.35, shin=30, line_w=1.0), shadow=False)
     part(R, R.mask(rrect(x - 132, y - 14, 264, 16, 6)), "#B98250", Mat(puff=5, profile="pillow", line_w=1.3, tex=1.0))
 
+def cassetetes(R):
+    """Les casse-têtes de Rico : sa tour ; à son pied, la balance (une pomme d'un côté, un cube de l'autre) et le coffre. Tout tient
+    entre x = 497 et x = 693 : au-delà, le doigt toucherait le jardin des formes ou le chemin de Bip, qui sont devant."""
+    tour(R)
+    k, (px, py), penche = 0.135, K.PIVOT, 9
+    R.push(Affine.T(540 - px * k, 424 - 422 * k) @ Affine.S(k))
+    K.balance_pied(R)
+    R.push(Affine.R(-penche, px, py)); K.balance_fleau(R); R.pop()
+    for sg in (-1, 1):
+        t = math.radians(penche); bx, by = px + sg * K.BRAS * math.cos(t), K.PLATEAU_Y - sg * K.BRAS * math.sin(t)
+        R.push(Affine.T(bx - 115, by - 14)); K.balance_plateau(R)
+        if sg < 0:
+            part(R, R.mask(catmull([(115, -62), (152, -76), (176, -40), (158, 4), (115, 12), (72, 4), (54, -40), (78, -76)], n=8)), "#E2564A", Mat(puff=24, line_w=2.2, spec=0.4)); part(R, R.mask(leaf((116, -64), (150, -100), 26, 0.1)), "#5FAE68", Mat(puff=6, line_w=1.8))
+        else:
+            R.push(Affine.T(70, -76)); K.cube(R); R.pop()
+        R.pop()
+    R.pop()
+    k = 0.135
+    R.push(Affine.T(654 - 280 * k, 428 - 420 * k) @ Affine.S(k)); K.coffre(False)(R)
+    for (x, y), f in zip(K.SERRURES, ("rond", "etoile", "carre")): R.push(Affine.T(x - 60, y - 70)); K.serrure(f)(R); R.pop()
+    R.pop()
+
 def anime(R, nom):
     if nom == "rico":
         # Rico accueille à l'entrée du chemin
@@ -146,6 +169,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"formes": formes, "bip": bip, "motifs": motifs}[activite](R)
+    {"formes": formes, "bip": bip, "motifs": motifs, "cassetetes": cassetetes}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

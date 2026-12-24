@@ -856,6 +856,70 @@ sur les tracés de l'essai (page `#essai-trace`).
   question, les réponses, une aide, la présentation d'un exercice, la consigne d'une scène). Sur les îles, la bulle de Plume choisit une place où rien ne la couvre, et ne
   cache pas le lieu qu'elle conseille (mesuré pour chaque lieu dans `tests/e2e/accessibilite.py`).
 
+### Lot 6, 1re partie : les casse-têtes de Rico
+
+- **Une tour, une balance et un coffre sur l'île des Énigmes** : ranger, peser, compléter une grille, trouver avec des indices
+  (`src/cassetetes.ts`, `src/activities/cassetetes.ts`, `src/activities/cassetetes_scene.ts`). Six niveaux, treize sortes
+  d'exercices :
+
+  | Niveau | Ce que fait l'enfant |
+  | --- | --- |
+  | 1 | ranger trois poupées de la plus petite à la plus grande ; trouver ce qui va ensemble (la clé et la porte) ; ranger quatre images dans deux boîtes (les animaux, les fruits) |
+  | 2 | ranger cinq choses, dans un sens ou dans l'autre ; en ranger trois « en vrai » (sur les images, la souris est aussi grande que l'éléphant) ; l'intrus ; deux familles plus proches (les animaux de la ferme, ceux de la mer) |
+  | 3 | lire la balance ; deviner ce qui est le plus lourd, puis le vérifier en pesant ; trouver dans quel cadeau Rico a caché la brique |
+  | 4 | la grille de trois sur trois : jamais deux fois la même image sur une ligne, ni dans une colonne |
+  | 5 | la grille de quatre sur quatre ; peser un jouet avec des cubes, jusqu'à ce que la balance soit droite ; deux balances, pour trouver le plus lourd des trois |
+  | 6 | trouver un cousin de Rico, ou un animal, avec deux ou trois indices ; loger trois amis dans la tour (« la souris habite en dessous du chat ») |
+
+- **Une seule réponse se défend, et un test le vérifie.** Une grille se remplit sans jamais deviner : à chaque pas, il y a une case
+  où une seule image peut aller. Une enquête n'a qu'un coupable, et chacun de ses indices sert. Une chose qui pourrait se ranger
+  dans les deux boîtes (la tortue, à la ferme ou à la mer) n'est jamais proposée contre l'autre famille. L'intrus n'a jamais la
+  couleur de deux autres images, et un animal n'est jamais seul parmi des choses, sauf si c'est lui. Un leurre ne va pas avec l'image
+  du haut (le chien mangerait bien du gâteau, et tire parfois la luge).
+- **« Peut-être, mais on ne peut pas encore le savoir. »** Une image qui respecte la règle, posée dans une case où l'on hésite
+  encore, n'est pas une erreur : Rico le dit, et montre une case plus facile. C'est compté comme une aide. Dans la tour, tous les
+  indices sont donnés dès le début : quand il en faut deux pour dire non, Rico le dit (« Mets les indices ensemble »), et les relit.
+- **Une erreur dit ce qui est vrai.** « Les cerises sont des fruits », « Il y a déjà la pomme sur cette ligne », « Regarde
+  celui-là. Il n'a pas de chapeau », « Ce plateau est monté : c'est le plus léger » ; devant la balance vide, une mauvaise
+  réponse se pèse, et l'enfant voit. L'aide qui suit nomme ce dont elle parle (« Le chien aime ronger quelque chose ») : « il »
+  désignerait l'image qu'on vient de toucher.
+- **Grand ne veut pas dire lourd.** Le grand ballon et le petit caillou : l'enfant devine, puis la balance penche. Deux choses à
+  comparer ont toujours un écart net (l'une pèse au moins trois fois plus que l'autre).
+- **Glisser, ou toucher** (`src/activities/poser.ts`, qui servira ailleurs) : l'enfant glisse l'image dans la case ; ou il touche
+  l'image, puis la case ; ou la case, puis l'image. Une image lâchée un peu à côté va dans la place la plus proche ; lâchée loin,
+  ou reposée où elle était, elle revient, sans un mot. Un deuxième doigt posé en même temps ne compte pas, mais une main posée sur
+  l'écran n'empêche pas l'autre de glisser. L'enfant qui va vite n'attend pas : la pièce suivante part pendant que la première vole.
+  Tout marche aussi au clavier et avec VoiceOver.
+- **Les indices sont des fiches** : Rico les dit l'une après l'autre, chacune s'éclaire, et l'enfant les touche pour les réentendre.
+  Une barre dit « il n'a pas ». L'aide les prend un par un : ceux que le premier indice écarte pâlissent, puis vient le suivant.
+  Trente-deux animaux, onze signes : ce qui se discute (la vache est-elle grise ?), ou se voit mal sur l'image, n'est pas demandé.
+- **Trois scènes où rien n'est noté** : essayer la balance avant sa première question ; la règle de la grille, en touchant une
+  ligne, puis une colonne ; à la fin d'une partie, le coffre de Rico, ses trois clés et ses trois serrures.
+- « Premiers pas » : le premier niveau, deux réponses pour commencer ; pas les duos qui demandent d'en savoir plus (l'aimant et la
+  vis, le télescope et la planète, la lampe et la pile, la peinture et le tableau).
+- Compétences : ENIG.RANGER, ENIG.FAMILLES, ENIG.BALANCE, ENIG.GRILLE, ENIG.DEDUIRE.
+- Ce que l'activité retient : le [programme de maternelle](https://www.education.gouv.fr/sites/default/files/ensel135_annexe2.pdf)
+  (mathématiques, 31 octobre 2024) fait trier et ranger d'abord ; vers 4 ans, comparer deux masses sans confondre « grand » et
+  « lourd » ; vers 5 ans, en comparer trois et chercher l'équilibre sur une balance. Les grilles et les indices n'y sont pas :
+  c'est du jeu de logique. L'ordre des niveaux 4 à 6 est donc une estimation [proposition].
+- Images : la balance (le fléau et les plateaux bougent), la tour, les grilles de bois, l'étagère, les poupées, les crayons, les
+  cadeaux, les vingt-quatre cousins de Rico (une écharpe, un chapeau, des lunettes, une fleur, en calques), les signes des indices, le
+  coffre, ses serrures et ses clés (`scripts/illustration/cassetetes.py`) ; les choses à ranger viennent de l'imagier.
+- Voix : 998 clips nouveaux, presque tous dans le fichier « énigmes », contrôlés comme les autres. Couverture de la voix, tout
+  compris : 100 %. Des mots mal dits sont corrigés, aussi dans les anciens clips (« cerf-volant », « tournesol », « short », « kiwi »).
+- Tests : `tests/cassetetes.test.ts` (ce qui est vrai de chaque chose, écrit une seconde fois à part ; les grilles et les enquêtes à
+  une seule solution, les erreurs, les aides, les gestes, les scènes, la voix ; et, dans le vrai écran d'exercice, une erreur suivie de
+  son aide) ; parcours `tests/e2e/cassetetes.py` (au doigt, en
+  paysage et en portrait ; il mesure aussi de quel côté penche la balance, et joue des exercices tirés au hasard à chaque niveau).
+- Pour les tests de bout en bout : `__archipelTest.cassetetes = [{ kind: "grille", n: 4 }]` impose les prochains exercices.
+- **Pour toutes les activités** : dans l'astuce pour le parent, un « ? » ou un « : » ne part plus seul à la ligne ; le tri (les
+  poubelles, le centre de tri) se joue aussi au clavier et avec VoiceOver.
+- **Chaque sorte d'exercice garde sa place** (`sorte` dans `src/host.ts`), pour les activités de la livraison 6 : l'hôte cherche un
+  exercice jamais vu ; au bout d'une dizaine de parties, la sorte qui a le plus d'exercices différents prenait toute la place (au
+  miroir, dans « Premiers pas », dessiner tombait de sept exercices sur dix à un ou deux). La sorte se tire maintenant d'abord, comme
+  le niveau la dose, puis on cherche le plus frais de cette sorte. Un exercice de la veille ne revient pas pour autant : ce jour-là,
+  une autre sorte prend la place. « Les sons de Mona » gardent l'ancienne règle : la nouvelle y ralentirait l'apprentissage des sons.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -914,6 +978,7 @@ python3 tests/e2e/espace.py       # l'île du Ciel au doigt : la carte à huit �
 python3 tests/e2e/temps.py        # l'horloge et le calendrier de Nova au doigt : aiguilles, réveil, roue, train, page du mois, aides, scènes, rotation (shots-temps) ; SEUL=horloge,mois pour quelques parties
 python3 tests/e2e/miroir.py       # le miroir de Kiki au doigt : moitiés, reflets, points, aides, scènes, rotation, pixels des deux moitiés (shots-miroir) ; SEUL=dessiner,points pour quelques parties
 python3 tests/e2e/orchestre.py    # l'orchestre de Kiki au doigt : questions, rideau, ce qui se redit après une coupure, scènes, aides, et les sons mesurés à la sortie, hors ligne aussi (shots-orchestre) ; SEUL=questions,vrai pour quelques parties
+python3 tests/e2e/cassetetes.py   # les casse-têtes de Rico au doigt : questions, gestes, balance mesurée, indices, scènes, aides, exercices au hasard, rotation (shots-cassetetes) ; SEUL=questions,doigt pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -929,7 +994,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 106 écrans, cibles de 78 px au doigt et jamais recouvertes, la bulle de Plume pour chaque lieu, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 108 écrans, cibles de 78 px au doigt et jamais recouvertes, la bulle de Plume pour chaque lieu, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -1001,7 +1066,9 @@ embarquées, gardées hors ligne par le service worker).
 | `src/orchestre.ts`, `src/activities/orchestre.ts`, `orchestre_scene.ts` | L'orchestre de Kiki : les 45 instruments, leurs gestes, leurs familles, ce qui se confond à l'œil ou à l'oreille (sans DOM, testé) ; les exercices ; le kiosque, la parade, le concert |
 | `src/musique.ts` | Un son d'instrument écrit dans une phrase (« Écoute. ♪violon♪ Quel instrument joue ? ») : la voix et le son, dans l'ordre (sans DOM, testé) |
 | `public/musique/` | Les sons des instruments, leurs parties de « Frère Jacques », et la source de chacun (`SOURCES.json`) |
-| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier, au miroir et à l'orchestre |
+| `src/cassetetes.ts`, `src/activities/cassetetes.ts`, `cassetetes_scene.ts` | Les casse-têtes de Rico : les choses et leurs familles, ce qui va ensemble, les poids, les grilles et les enquêtes à une seule solution (sans DOM, testé) ; les exercices ; l'étagère, la balance, la grille, les fiches d'indices, la tour, le coffre |
+| `src/activities/poser.ts` | Poser une pièce à sa place : glisser au doigt, ou toucher la pièce puis la place |
+| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier, au miroir, à l'orchestre et aux casse-têtes |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
 | `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps, l'espace, l'horloge) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |

@@ -399,6 +399,7 @@ export const calendrier: ActivityModule<CalendrierItem> = {
   card: `<span style="display:block;width:1em;height:1em">${imgHTML("temps/saison-automne", "", "display:block;width:100%;height:100%;object-fit:contain")}</span>`,
   pitch: "Le calendrier, avec Nova, pour connaître les moments de la journée, les jours, les mois et les saisons.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   identity: (it) => `${it.kind}:${it.groupe ?? ""}:${it.cible}:${it.kind === "quoi" ? it.depuis : it.kind === "roue" || it.kind === "case" ? "" : it.depuis ?? ""}`,
 
   generate(level, ctx) {
