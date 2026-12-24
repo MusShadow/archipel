@@ -97,7 +97,7 @@ describe("écran de l'île", () => {
     const { el } = ecranIle(ilesV2().nombres, { conseil: "nenuphars", disponible: (id) => id !== "partage", onLieu: (id) => ouverts.push(id) });
     document.body.appendChild(el);
     const pills = Array.from(el.querySelectorAll<HTMLElement>(".a-pastille[data-act]"));
-    expect(pills.map((p) => p.dataset.act).sort()).toEqual(["chiffres", "marche", "nenuphars", "partage"]);
+    expect(pills.map((p) => p.dataset.act).sort()).toEqual(["chiffres", "defis", "marche", "nenuphars", "partage"]);
     expect(el.querySelector('.a-pastille[data-act="nenuphars"]')!.classList.contains("conseillee")).toBe(true);
     expect(el.querySelector('.a-pastille[data-act="partage"]')!.getAttribute("aria-label")).toContain("pas encore ouverte");
     (el.querySelector('.a-pastille[data-act="marche"]') as HTMLElement).click();
@@ -124,7 +124,7 @@ describe("écran de l'île", () => {
         const p = DECORS_ILES[ile.id].perchoirs?.[id];
         if (p) { perches++; expect([id, Math.round(bulle.x - p[0]), Math.round(bulle.y - p[1])]).toEqual([id, p[2], p[3]]); }
       }
-      expect(vus).toBe(31); expect(perches).toBeGreaterThanOrEqual(5);
+      expect(vus).toBe(32); expect(perches).toBeGreaterThanOrEqual(5);
     } finally { for (const [n, d] of Object.entries(avant)) { if (d) Object.defineProperty(HTMLElement.prototype, n, d); else delete (HTMLElement.prototype as unknown as Record<string, unknown>)[n]; } document.body.replaceChildren(); }
   });
 });

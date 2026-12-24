@@ -358,6 +358,16 @@ describe("ce qui se relit après une erreur, et après une aide", () => {
   }, 30000);
 });
 
+describe("une histoire, des indices : la question est dans ce qui se lit", () => {
+  withDom("d'ordinaire, un doigt posé arrête la lecture des réponses ; pas celle d'un récit ; une réponse l'arrête toujours", async () => {
+    for (const recit of [undefined, true]) {
+      const j = jouer({}, () => ({ pause: 20, ...(recit ? { recit } : {}) }), true), premiere = () => jusqua(() => j.dites.at(-1) === "Réponse un."); await attendre(30); lente(j.dites, 60);
+      j.oreille(); expect(await premiere()).toBe(true); j.el.querySelector(".stage")!.dispatchEvent(new Event("pointerdown", { bubbles: true })); await attendre(400); expect([!!recit, j.dites.at(-1)]).toEqual([!!recit, recit ? "Réponse trois." : "Réponse un."]);
+      j.oreille(); expect(await premiere()).toBe(true); j.dites.length = 0; j.vue().answer(true, null); await attendre(300); expect(j.dites.filter((t) => /^Réponse/.test(t))).toEqual([]);
+    }
+  }, 20000);
+});
+
 describe("l'exercice suivant", () => {
   const rng = { next: () => 0 }, faux = (sorte: boolean) => { let n = 0; return { generate: () => { n++; return n % 10 < 7 ? { sorte: "rare", key: `rare-${n % 3}` } : { sorte: "riche", key: `riche-${n}` }; }, ...(sorte ? { sorte: (it: { sorte: string }) => it.sorte } : {}) } as never; };
   const JOUR = 86400000;
@@ -382,7 +392,7 @@ describe("l'exercice suivant", () => {
 });
 
 test("partie après partie, dans les activités de la livraison 6, chaque sorte d'exercice garde la place que son niveau lui donne", async () => {
-  const { ACTIVITIES } = await import("../src/activities"), { makeRng } = await import("../src/core"), mods = ACTIVITIES.filter((m) => m.sorte); expect(mods.map((m) => m.id).sort()).toEqual(["calendrier", "cassetetes", "corps", "espace", "horloge", "miroir", "orchestre"]);
+  const { ACTIVITIES } = await import("../src/activities"), { makeRng } = await import("../src/core"), mods = ACTIVITIES.filter((m) => m.sorte); expect(mods.map((m) => m.id).sort()).toEqual(["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"]);
   for (const m of mods) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {
     const p = { name: "Lou", vus: {}, skills: Object.fromEntries(m.skills.map((s) => [s, { n: 12, theta: 1, streak: 1, forms: [], nextReview: 0, firstSeen: 1, lastSeen: 1 }])), knownK: 40, readingK: 40, stairs: {}, ...(parcours ? { parcours } : {}) } as never;
     const c = (g: number) => ({ profile: p, rng: makeRng(g), known: new Set("aioulmrspt"), now: 1 }) as never, prevu: Record<string, number> = {}, differents: Record<string, Set<string>> = {}, vu: Record<string, number> = {}, PARTIES = 45, APRES = 12; let tot = 0, hier = 0, veille = new Set<string>();

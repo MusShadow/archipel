@@ -322,6 +322,37 @@ def scene_orchestre(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_defis(b, quoi, nom):
+    """Livraison 6, lot 6 : un fruit qui suit le doigt au-dessus des paniers et de la maison ; dix pommes cueillies d'affilée,
+    qui volent toutes jusqu'au panier."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"defis": {"level": 2, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("(x) => { Object.assign(window.__archipelTest, { defis: [x], exercices: 1, scenes: x.kind === 'plus' }); }", {"kind": "maison", "n": 5} if quoi == "maison" else {"kind": "plus", "paniers": [1, 4]})
+    page.click('[data-isl="nombres"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="defis"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .df-maison, .stage .df-choix", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1200)
+        if quoi == "maison":
+            page.evaluate(LANCER, 2600)
+            x, y = page.evaluate("() => { const r = document.querySelector('.stage .df-pile').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }")
+            g = page.evaluate("() => { const r = document.querySelector('.stage .df-petits').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, r.width * .42]; }")
+            page.mouse.move(x, y); page.mouse.down()
+            for i in range(110): page.mouse.move(g[0] + g[2] * math.sin(i / 7), g[1] + 40 * math.sin(i / 11)); page.wait_for_timeout(18)
+            page.mouse.up()
+        else:
+            page.click('.stage [data-t="1"]'); page.wait_for_selector(".stage .df-pommier", timeout=20000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(900)
+            page.evaluate(LANCER, 2600)
+            for k in range(10): page.click(f'.stage [data-pomme="{k}"]', force=True); page.wait_for_timeout(170)
+        page.wait_for_timeout(500)
+        m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def scene_cassetetes(b, quoi, nom):
     """Livraison 6, lot 6 : la balance qui se balance pendant que l'enfant ajoute des cubes ; une image qui suit le doigt au-dessus
     d'une grille de seize cases, qui s'éclairent l'une après l'autre."""
@@ -452,6 +483,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"cassetetes": quoi, **m})
+    for quoi, nom in (("maison", "un fruit sur la maison"), ("cueillette", "la cueillette")):
+        m = scene_defis(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"defis": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

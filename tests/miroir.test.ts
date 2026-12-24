@@ -492,11 +492,13 @@ describe("Dessiner la moitié", () => {
   });
   withDom("sans geste, Plume dit de continuer, puis montre ce qui reste ; sur les points aussi", async () => {
     const avant = { ...S.RELANCES }; Object.assign(S.RELANCES, { continue: 25, aide: 25, points: 25 });
+    // (sur une machine chargée, les minuteries prennent du retard : on attend ce qui doit venir, pas une durée)
+    const venu = async (l: unknown[]) => { for (const t0 = Date.now(); !l.length && Date.now() - t0 < 3000;) await attendre(10); };
     try {
       const j = jouer(impose({ kind: "dessiner", cible: "cabane", guide: "coins" }, 3)), b = bordDe({ id: "cabane" });
-      j.dessine(b.slice(0, Math.floor(b.length / 2))); await attendre(120);
+      j.dessine(b.slice(0, Math.floor(b.length / 2))); await venu(j.aides);
       expect(j.dits).toEqual([S.PHRASES.continue]); expect(j.aides).toEqual([3]);
-      const p = jouer(impose({ kind: "points", cible: "fleche" }, 6)); p.relie([[0, 0], [2, 2]]); await attendre(60); expect(p.dits).toEqual([S.PHRASES_POINTS.continue]);
+      const p = jouer(impose({ kind: "points", cible: "fleche" }, 6)); p.relie([[0, 0], [2, 2]]); await venu(p.dits); expect(p.dits).toEqual([S.PHRASES_POINTS.continue]);
     } finally { Object.assign(S.RELANCES, avant); }
   });
   withDom("d'un seul trait ou en plusieurs, à droite ou à gauche : l'image se peint", () => {

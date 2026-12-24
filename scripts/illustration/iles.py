@@ -16,10 +16,12 @@ W, H = D.W, D.H
 # (centre de l'étiquette du lieu). Les îles pas encore dessinées utilisent la disposition générique de src/iles.ts.
 DISPOSITIONS = {
     "nombres": {
-        "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-        "lieux": {"marche": "A", "nenuphars": "B", "partage": "C", "chiffres": "D"},
-        "pastilles": {"marche": (318, 612), "nenuphars": (842, 630), "partage": (560, 750), "chiffres": (585, 458)},
+        "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (858, 332), "F": (232, 652)},
+        "lieux": {"marche": "A", "nenuphars": "B", "partage": "C", "chiffres": "D", "defis": "E"},
+        "pastilles": {"marche": (318, 612), "nenuphars": (842, 630), "partage": (560, 750), "chiffres": (585, 458), "defis": (866, 398)},
         "plume": (726, 330),
+        # à gauche du toit de la maison du 5, ou entre l'ardoise et la maison : sa bulle ne cache ni la maison ni une étiquette
+        "perchoirs": {"defis": (772, 222, 138, -56), "nenuphars": (692, 358, 62, -104)},
         "animes": ["bateau", "bras", "basile-cligne", "grenouille"],  # rendus à part pour bouger seuls (livraison 4)
         # Basile est à son étal (le lieu du marché) : son bras salue, ses yeux clignent ; la grenouille de l'étang saute
         # quand on la touche ; la surprise de l'île : un poisson saute dans l'étang
@@ -46,6 +48,9 @@ def nombres_base(R):
         D.flower_stem(R, fx, fy, c, h=14)
     D.rock(R, 860, 666, 14, 10, seed=3)
     D.rock(R, 300, 696, 11, 8, seed=4)
+    D.bush(R, 970, 628, 0.95, seed=10, flowers="#E85D9A")
+    D.rock(R, 1018, 652, 15, 10, seed=24)
+    D.flower_stem(R, 1040, 612, "#FFC145", h=14)
     D.dock_boat(R, part_="ponton")
 
 def nombres_remplissage(R, ident):
@@ -55,10 +60,6 @@ def nombres_remplissage(R, ident):
         D.bush(R, 600, 396, 0.9, seed=6, flowers="#FF7F50")
         D.bush(R, 676, 386, 0.72, "#56A84A", seed=7)
         D.flower_stem(R, 640, 430, "#FFC145", h=14)
-    elif ident == "E":
-        D.bush(R, 970, 628, 0.95, seed=10, flowers="#E85D9A")
-        D.rock(R, 1018, 652, 15, 10, seed=24)
-        D.flower_stem(R, 1040, 612, "#FFC145", h=14)
     elif ident == "F":
         D.bush(R, 244, 650, 0.8, "#56A84A", seed=11, flowers="#FFC145")
         D.flower_stem(R, 196, 616, "#E85D9A")
@@ -80,6 +81,8 @@ def nombres_lieu(R, activite):
         D.picnic(R, *e["C"])
     elif activite == "chiffres":
         ardoise_trottoir(R, *e["D"])
+    elif activite == "defis":
+        maison_du_cinq(R, *e["E"])
     else:
         raise KeyError(activite)
 
@@ -105,6 +108,19 @@ def ardoise_trottoir(R, cx=590, cy=398):
         px, py = cx - 22 + k * 22, cy - 46
         flat(R, R.line_mask(catmull([(px, py - 7), (px + 7, py - 4), (px + 6, py + 5), (px, py + 7), (px - 6, py + 5), (px - 7, py - 4)], n=6, closed=True), 2.2, closed=True), "#F08A84")
         flat(R, R.line_mask([(px, py - 7), (px + 2, py - 12)], 1.8, smooth_it=False), "#A7D39A")
+
+def maison_du_cinq(R, cx=858, cy=332):
+    """Les défis de Basile (livraison 6, lot 6) : la maison du 5 ; à chaque étage, deux nombres (ou des pommes) qui font 5. Elle est
+    derrière l'étang, et finit au-dessus de lui (y = 374) : là où leurs dessins se couvriraient, un seul des deux répondrait au doigt."""
+    import defis as F
+    k = 0.3
+    D.ground_shadow(R, cx, cy + 24, 58, 9, 0.26, dx=2, blur=4)
+    R.push(Affine.T(cx - 5 - 240 * k, cy + 26 - 622 * k) @ Affine.S(k)); F.maison(R)
+    flat(R, D.text_mask(R, "5", 240, 118, 82 * k), F.BLEU_N)
+    for x, n in ((144, 2), (336, 3)):
+        for j in range(n): px = x + (j - (n - 1) / 2) * 46; part(R, R.mask(circle(px, 372, 20)), "#E2564A", Mat(puff=8, line_w=3.0, spec=0.35)); flat(R, R.line_mask([(px, 354), (px + 4, 340)], 5), "#7A4A2C")
+    for y, (a, b) in ((236, ("1", "4")), (500, ("4", "1"))): flat(R, D.text_mask(R, a, 144, y, 72 * k), F.BLEU_N); flat(R, D.text_mask(R, b, 336, y, 72 * k), F.ORANGE_N)
+    R.pop()
 
 def nombres_anime(R, nom):
     e = DISPOSITIONS["nombres"]["emplacements"]

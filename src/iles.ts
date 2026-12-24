@@ -49,7 +49,7 @@ let iles: Record<IleId, Ile> | null = null;
 const quartier = (id: IleId, ids: string[]): Quartier => (DECORS_ILES[id] ? quartierDessine(DECORS_ILES[id]) : quartierGenerique(ids));
 export function ilesV2(): Record<IleId, Ile> {
   return iles ??= {
-    nombres: { id: "nombres", nom: "Île des Nombres", hote: "basile", quartiers: [quartier("nombres", ["marche", "nenuphars", "partage"])] },
+    nombres: { id: "nombres", nom: "Île des Nombres", hote: "basile", quartiers: [quartier("nombres", ["marche", "nenuphars", "partage", "chiffres", "defis"])] },
     mots: { id: "mots", nom: "Île des Mots", hote: "mona", quartiers: [quartier("mots", ["syllabes", "chants", "lis", "histoires"])] },
     port: { id: "port", nom: "Port des Voyages", hote: "plume", quartiers: [quartier("port", ["drapeau", "atelierdrapeaux", "monDrapeau"])] },
     enigmes: { id: "enigmes", nom: "Île des Énigmes", hote: "rico", quartiers: [quartier("enigmes", ["formes", "bip", "motifs", "cassetetes"])] },

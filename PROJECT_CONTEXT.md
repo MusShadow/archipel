@@ -8,7 +8,8 @@ d'essai, la cursive) et 2e partie (`d2cf86a` : « J'écris avec Mona », « Les 
 les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : les sons de Mona, « Premiers pas ») ; lot 3
 (`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (`0d6d510`, `d72e824` : « L'horloge de
 Nova » et « Le calendrier de Nova ») ; lot 5 (`3f679a3` : « Le miroir de Kiki » refait ;
-`84de0a3` : « L'orchestre de Kiki ») ; lot 6, 1re partie (le commit suivant : « Les casse-têtes de Rico »).
+`84de0a3` : « L'orchestre de Kiki ») ; lot 6 (`0cf8f3a` : « Les casse-têtes de Rico » ;
+le commit suivant : « Les défis de Basile »).
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -122,7 +123,7 @@ planètes et temps qui passe.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : le commit suivant, les casse-têtes) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : `0cf8f3a`, les casse-têtes, puis le commit suivant, les défis) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -136,7 +137,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 
 | Île | Hôte | Lieux |
 | --- | --- | --- |
-| Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4), Les chiffres de Basile (6) |
+| Île des Nombres | Basile (castor) | Le marché de Basile (6), Les nénuphars (5), Le partage du goûter (4), Les chiffres de Basile (6), Les défis de Basile (6) |
 | Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), J'écris avec Mona (6), Les sons de Mona (6), Mes histoires (histoires sur mesure) ; l'île est pleine (six lieux) |
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5), Les casse-têtes de Rico (6) |
@@ -153,16 +154,22 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : treize activités sans rien
+Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : quatorze activités sans rien
 à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Chiffres : 124 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 12 154 clips en 10 fichiers (89,2 Mo) ;
-1 321 images embarquées (19,0 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,6 Mo.
+Chiffres : 128 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 12 943 clips en 10 fichiers (94,8 Mo) ;
+1 329 images embarquées (19,3 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,7 Mo.
 
-Qualité au 24 décembre 2026 (lot 6, 1re partie) : 953 tests unitaires (52 fichiers), types vérifiés, rejoués aussi dans l'ordre de
-la CI ; les 31 parcours de bout en bout verts en local (neuf rejoués après le second passage de
-relecture : tri, déchets, sons, casse-têtes, théâtre, séance, appuis, décor vivant, smoke ; les vingt-deux autres juste avant ; la CI
-les rejoue tous) ; 108 écrans sans défaut grave ; toutes les scènes fluides (57 à 60 i/s) ; couverture de la voix 29 227/29 227.
+Qualité au 24 décembre 2026 (lot 6, 2e partie) : 1 043 tests unitaires (53 fichiers), types vérifiés, rejoués aussi dans l'ordre de
+la CI ; les 32 parcours de bout en bout, dont `defis`, nouveau (623 vérifications), tous passés sur la version finale. Accessibilité :
+110 écrans et 64 conseils de Plume, aucun défaut. Performances : 58 à 60 images par seconde. Couverture de la voix 100 % (30 304
+phrases sur 30 304, inventaire tiré avec la graine 42).
+
+Au lot 6, 1re partie (24 décembre) : 953 tests unitaires (52 fichiers), types vérifiés, rejoués aussi dans l'ordre de
+la CI ; les 31 parcours de bout en bout verts en local (neuf rejoués après le second passage de relecture : tri, déchets, sons,
+casse-têtes, théâtre, séance, appuis, décor vivant, smoke ; les vingt-deux autres juste avant). La CI, elle, ne joue pas les parcours :
+seulement les tests unitaires, les types et la construction. 108 écrans sans défaut grave ; toutes les scènes fluides (57 à 60 i/s) ;
+couverture de la voix 29 227/29 227.
 
 Au lot 5, 2e partie (24 décembre) : 860 tests unitaires (51 fichiers), types vérifiés, rejoués aussi dans l'ordre de
 la CI ; les 30 parcours de bout en bout, dont `orchestre`, nouveau (280 vérifications), tous passés sur la version finale ;
@@ -224,7 +231,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
 La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre),
-sections 7 et 9 ; les lots 1 à 5 sont faits, et la 1re partie du lot 6.
+sections 7 et 9 ; les lots 1 à 6 sont faits.
 
 ### 2.4 Historique des livraisons
 
@@ -257,7 +264,8 @@ sections 7 et 9 ; les lots 1 à 5 sont faits, et la 1re partie du lot 6.
 | 23 déc. | Livraison 6, lot 4 | « L'horloge de Nova » (les aiguilles au doigt, pile, et demie, et quart, puis 14:35) et « Le calendrier de Nova » (les moments, la journée, les saisons, les jours, les mois, la date) | `0d6d510`, `d72e824` |
 | 23 déc. | Livraison 6, lot 5 (1re partie) | « Le miroir de Kiki » refait (D37) : trouver ou dessiner la moitié qui manque, le reflet dans l'eau, une figure sur des points ; la feuille qui se plie ; le miroir libre passe dans « Dessine pas à pas » | `3f679a3` |
 | 23-24 déc. | Livraison 6, lot 5 (2e partie) | « L'orchestre de Kiki » (D33) : 45 instruments et de vrais enregistrements, à trouver, à reconnaître derrière un rideau, à ranger ; les sons graves et aigus, forts et doux ; un concert à la fin ; la bulle de Plume ne se fait plus couvrir sur les îles | `84de0a3` |
-| 24 déc. | Livraison 6, lot 6 (1re partie) | « Les casse-têtes de Rico » : ranger, ce qui va ensemble, l'intrus, la balance, les grilles, les enquêtes et la tour ; chaque sorte d'exercice garde sa place d'une partie à l'autre | le commit qui suit `84de0a3` |
+| 24 déc. | Livraison 6, lot 6 (1re partie) | « Les casse-têtes de Rico » : ranger, ce qui va ensemble, l'intrus, la balance, les grilles, les enquêtes et la tour ; chaque sorte d'exercice garde sa place d'une partie à l'autre | `0cf8f3a` |
+| 24 déc. | Livraison 6, lot 6 (2e partie) | « Les défis de Basile » : comparer deux paniers, la maison d'un nombre, ce que cache le chapeau, neuf petites histoires avec puis sans leurs objets, les doubles et les moitiés | le commit qui suit `0cf8f3a` |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -316,6 +324,7 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/orchestre.ts`, `src/activities/orchestre.ts`, `orchestre_scene.ts` | « L'orchestre de Kiki » : les 45 instruments et leur rang, leurs gestes, leurs familles, ce qui se confond (sans DOM, testé) ; exercices ; kiosque, parade, rencontre, concert |
 | `src/musique.ts`, `public/musique/` | un son écrit dans une phrase (« ♪violon♪ »), que la voix laisse jouer à sa place (sans DOM, testé) ; les 90 sons et leur source |
 | `src/cassetetes.ts`, `src/activities/cassetetes.ts`, `cassetetes_scene.ts` | « Les casse-têtes de Rico » : les choses et leurs familles, les duos, les poids, les grilles et les enquêtes à une seule solution, la tour (sans DOM, testé) ; exercices ; étagère, balance, grille, fiches d'indices, tour, coffre |
+| `src/defis.ts`, `src/activities/defis.ts`, `defis_scene.ts` | « Les défis de Basile » : les paniers, les façons de faire un nombre, les histoires et leurs nombres (sans DOM, testé) ; exercices ; paniers et assiettes où l'on glisse des fruits (`bacs`), maison, chapeau, coccinelle, tableau d'une histoire, visite, cueillette |
 | `src/activities/poser.ts` | poser une pièce à sa place, au doigt, en deux touchers, au clavier ou avec VoiceOver (grille, tour, étagère, coffre) |
 | `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer, ramener), communs aux activités des lots 4 à 6 |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) ; Mon corps et l'espace |
@@ -328,8 +337,8 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 Pour ajouter une activité : README, fin de la section « Organisation du code ».
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
-du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier, du miroir, de l'orchestre
-et des casse-têtes imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`, `orchestre`, `cassetetes`), jour et heure imposés au
+du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier, du miroir, de l'orchestre,
+des casse-têtes et des défis imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`, `orchestre`, `cassetetes`, `defis`), jour et heure imposés au
 calendrier (`maintenant`), lieu que Plume conseille sur une île (`conseil`), durée des sons d'instruments (`dureeSon` ; ce qui a
 joué est noté dans `sons` et `concert`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
@@ -525,6 +534,24 @@ Les casse-têtes (`src/cassetetes.ts`, lot 6 de la livraison 6) :
   (tour) : une aide, pas une erreur.
 - Une aide nomme ce dont elle parle : après une erreur, elle se dit à sa suite, et « il » ou « les autres » désignerait l'image touchée.
 - Des échecs ne rendent pas la suite plus dure : `aLAise` regarde le niveau estimé, pas seulement le nombre d'essais.
+
+Les défis (`src/defis.ts`, lot 6 de la livraison 6) :
+
+- Une phrase d'histoire n'a qu'un nombre ; il reste toujours quelque chose à la fin, et rien ne dépasse 10. La première aide ne donne
+  jamais la réponse.
+- Les nombres proposés : la bonne réponse et deux erreurs probables (redire un nombre de l'histoire, ajouter au lieu d'enlever, se
+  tromper d'un). Combien sont plus petits se tire au sort : sinon, « toujours celui du milieu » suffisait. Ce que Basile répond dépend
+  de l'erreur.
+- Une carte de nombre a ses points, sauf si un des trois nombres dépasse 10 : aucun n'en a alors, et ils sont lus (la carte sans points
+  se remarquerait).
+- Un nombre seul dans une phrase d'erreur ou d'aide : attention à l'accord (« le gâteau de Mona », « celui de Kiki »), et à ce qu'on
+  voit (« il y en a moins » est faux quand tous les bonbons sont à l'écran : « Mona en aura moins que ça. »).
+- Une histoire est un `recit` : un doigt posé sur l'écran ne coupe pas sa lecture (les enquêtes et la tour de Rico aussi).
+- Dans la maison, « 2 et 3 » et « 3 et 2 » sont deux façons (le panier bleu, le panier orange), et « 5 et 0 » en est une. Une façon déjà
+  trouvée n'est pas une erreur. On juge les paniers après 650 ms sans geste.
+- À la fin et à la troisième aide, ce qu'on voit doit donner la réponse, et le rester pendant la redite : les parts sont refaites,
+  égales, même si l'enfant avait partagé autrement.
+- La visite de la maison vient avant la toute première maison (le mot « maison » dans la mémoire des objets montrés le retient).
 
 Séance :
 
@@ -861,6 +888,25 @@ Puis la livraison 6, lot 6, 1re partie (24 décembre 2026 ; détail et sources d
   se faisaient couper quand l'enfant va vite (l'étagère, la balance d'essai, le coffre) ; la pieuvre a un bec.
 - Trouvé par `vivant.py` : le bout de la balance et le bord du coffre, sur l'île, répondaient pour le jardin des formes et pour le
   chemin de Bip. Le dessin du lieu tient maintenant entre les deux.
+Puis la livraison 6, lot 6, 2e partie (24 décembre 2026 ; détail et sources dans le README, « Lot 6, 2e partie ») :
+
+- « Les défis de Basile » : `src/defis.ts` (nouveau, sans DOM), `src/activities/defis.ts` et `defis_scene.ts` (nouveaux) ; quatre
+  compétences (NUM.COMPARER, NUM.DECOMPOSER, NUM.PROBLEMES, NUM.DOUBLES) ; dans « Premiers pas », le niveau 1. Leur lieu, une petite
+  maison à trois étages, prend l'emplacement E de l'île des Nombres, déplacé derrière l'étang ; les nénuphars ont reçu leur perchoir (la
+  bulle de Plume tombait sur la maison).
+- `src/host.ts` : `recit` (une histoire, des indices : un doigt posé sur l'écran ne coupe pas ce qui se lit), posé aussi sur les
+  enquêtes et la tour de Rico.
+- Voix : 789 clips nouveaux. « Sept » devant un nom perdait son t dans toute l'appli : 123 anciens clips sont refaits.
+- Choix de ce lot, à valider [proposition] : « Premiers pas » jusqu'au niveau 1, « le plus » d'abord ; ce qui s'ajoute au plan (le
+  chapeau, le nombre qui manque à un étage, les paquets pareils, la nappe, la coccinelle, la visite de la maison, la cueillette) ; les
+  doubles jusqu'à 20 quand l'enfant est à l'aise, les moitiés jusqu'à 10.
+- Relecture indépendante, premier passage : treize constats, tous corrigés et testés. Les plus gênants pour l'enfant : toucher l'écran
+  pendant une histoire la coupait, et il n'entendait jamais la question ; après la troisième aide, la redite remettait la scène au
+  début ; les aides de la maison disaient faux quand le panier bleu avait déjà des fruits ; la bonne réponse se devinait à sa taille.
+  Trente-cinq casses volontaires passaient inaperçues : rejouées avec quatre-vingt-douze autres, elles sont toutes vues par les tests.
+- Deuxième passage : onze corrections justes, deux à compléter (une main posée qui glisse un peu ; la visite qui restait muette), et six
+  défauts de plus, corrigés et testés : « il y en a moins que ça » devant neuf bonbons à l'écran, « les gâteaux de Mona » quand il n'y en
+  a qu'un, une aide qui proposait ce que l'enfant venait de faire, le bouton vert qui brillait encore quand le compte n'était plus bon…
 
 Dette connue (rien de bloquant) :
 
@@ -924,6 +970,8 @@ Dette connue (rien de bloquant) :
   graves : le tuba, la contrebasse, le didgeridoo ; les tout doux : le gong, le tambour ; d'après un calcul, sans l'iPad, ils
   restent de 8 à 16 décibels sous la voix) ? ; le concert reste-t-il en mesure dans Safari (réglé et mesuré dans Chrome) ? ;
   l'enfant pense-t-il à toucher le rideau pour réécouter ? ; l'ordre des instruments est-il le bon pour lui ?
+- Lot 6, les défis : glisser une pomme d'un panier à l'autre ; l'enfant voit-il qu'une grenouille pâle n'est plus là ? ; pense-t-il à
+  partager les bonbons au doigt ? ; les histoires sans les objets (niveau 5) sont-elles trop difficiles juste après le niveau 4 ?
 - Lot 6, les casse-têtes : glisser une image dans une case de la grille de quatre (87 points au moins, sur le mini) ; l'enfant touche-t-il
   les fiches d'indices pour les réentendre ? ; comprend-il la barre « il n'a pas » ? ; l'ordre des niveaux 4 à 6 (grilles, puis
   enquêtes) est une estimation ; « Premiers pas » : ranger, deux familles et ce qui va ensemble, est-ce à la portée d'un enfant de 3-4 ans ?
@@ -960,7 +1008,9 @@ Dette connue (rien de bloquant) :
 - Constaté au lot 5 : trois listes ensemble sur deux cœurs, c'est trop (`retours` et `ecoute` : un appui sur une île perdu) ; deux
   listes passent. `theatre` (la grande fête n'attend la fin de la scène que quatre secondes) et `vitrine` (une image
   passée trop vite ne se charge pas) échouaient pendant que la machine fabriquait la voix ou jouait un autre parcours ; seuls, ils
-  passent. `vitrine` retourne maintenant voir les images qui manquent, et passe aussi sous la charge.
+  passent. `vitrine` retourne maintenant voir les images qui manquent, et passe aussi sous la charge. Au lot 6, `theatre` a encore
+  échoué deux fois pendant que d'autres tests tournaient, et `smoke` une fois, faute de mémoire (un `bun test` prend 1 Go) ; seuls, ils
+  passent.
 - Règle : lancer les parcours l'un après l'autre (`bash scripts/e2e.sh`) et relancer seul un parcours en échec avant
   de conclure à un bug.
 - Tests unitaires : la CI n'ouvre pas les fichiers dans le même ordre que la machine de travail, et l'appli (`app.data`) est
@@ -1031,8 +1081,8 @@ Dette connue (rien de bloquant) :
    voir avec l'enfant les aiguilles au doigt et la page du mois (8.2).
 5. **L'Atelier de Kiki** (fait les 23 et 24 décembre) : le miroir refait (D37), puis l'orchestre (D33). Reste : voir avec l'enfant la
    tolérance du dessin au miroir, et l'ordre des instruments, du plus connu au plus rare (8.2).
-6. **Raisonner** : les casse-têtes de Rico (faits le 24 décembre), puis les défis de Basile (en cours). 7. **Les métiers**. Puis une
-   validation finale.
+6. **Raisonner** : les casse-têtes de Rico et les défis de Basile (faits le 24 décembre). 7. **Les métiers**. Puis une validation
+   finale.
 
 Autour de la livraison 6, ordre proposé [proposition] :
 
@@ -1084,11 +1134,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 953 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes) | environ 6 min |
+| `bun test` | 1 043 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis) | environ 7 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 31 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 125 min (dont `cassetetes` 17 min, `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
-| `bash scripts/e2e.sh accessibilite` | 108 écrans, axe-core, cibles au doigt ; la bulle de Plume pour chacun des 31 lieux, dans les deux sens | environ 10 min |
+| `bash scripts/e2e.sh` | les 32 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 140 min (dont `cassetetes` 17 min, `defis` 15 min, `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 110 écrans, axe-core, cibles au doigt ; la bulle de Plume pour chacun des 32 lieux, dans les deux sens | environ 10 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -1284,7 +1334,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (la 1re partie du lot 6 de la livraison 6 au-dessus de `84de0a3`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (la 2e partie du lot 6 de la livraison 6 au-dessus de `0cf8f3a`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et

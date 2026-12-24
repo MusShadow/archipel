@@ -1,7 +1,7 @@
 {
- "clips": 12154,
- "octets": 89186418,
- "minutes": 347.5,
+ "clips": 12943,
+ "octets": 94809699,
+ "minutes": 369.3,
  "a_revoir": [
   {
    "key": "dos|.",
@@ -124,10 +124,40 @@
    "per": 0.25
   },
   {
+   "key": "1 et 6 ça fait 7|.",
+   "say": "un et sisse, ça fait sept.",
+   "heard": "1 et 6, ça fait 7.",
+   "per": 0.154
+  },
+  {
+   "key": "1 et 8 ça fait 9|.",
+   "say": "un et huite, ça fait neuf.",
+   "heard": "1 et 8, ça fait 9.",
+   "per": 0.154
+  },
+  {
    "key": "basile voudrait 11 poires|.",
    "say": "Basile voudrait onze poires.",
    "heard": "",
    "per": 0.188
+  },
+  {
+   "key": "le 11|.",
+   "say": "Le honnze.",
+   "heard": "Jeudi, le 11.",
+   "per": 0.222
+  },
+  {
+   "key": "le double de 10 c'est 20|.",
+   "say": "Le double de disse, c'est vin.",
+   "heard": "Le double dix, c' vingt.",
+   "per": 0.2
+  },
+  {
+   "key": "oui 10 oranges|.",
+   "say": "Oui, dize oranges !",
+   "heard": "Oui 10 oranges.",
+   "per": 0.2
   },
   {
    "key": "oui 11 poires|.",

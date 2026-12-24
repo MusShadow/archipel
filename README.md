@@ -920,6 +920,58 @@ sur les tracés de l'essai (page `#essai-trace`).
   le niveau la dose, puis on cherche le plus frais de cette sorte. Un exercice de la veille ne revient pas pour autant : ce jour-là,
   une autre sorte prend la place. « Les sons de Mona » gardent l'ancienne règle : la nouvelle y ralentirait l'apprentissage des sons.
 
+### Lot 6, 2e partie : les défis de Basile
+
+- **Une petite maison sur l'île des Nombres** : comparer, décomposer, raconter et compter une histoire, doubler et partager
+  (`src/defis.ts`, `src/activities/defis.ts`, `src/activities/defis_scene.ts`). Six niveaux, huit sortes d'exercices :
+
+  | Niveau | Ce que fait l'enfant |
+  | --- | --- |
+  | 1 | deux paniers : lequel a le plus de pommes, ou le moins (jusqu'à 6) ; mettre autant de poires que de pommes |
+  | 2 | la maison du 5 (parfois du 3, du 4 ou du 6) : ranger les pommes dans deux paniers, de trois façons ; combien Basile en cache-t-il sous son chapeau ? |
+  | 3 | le chapeau, jusqu'à 10 ; la maison du 6 ou du 7 ; le nombre qui manque à un étage, jusqu'à 10 |
+  | 4 | neuf petites histoires, avec leurs objets : il en arrive, il en part, on partage, plusieurs paniers pareils |
+  | 5 | les mêmes histoires, les objets cachés sous une nappe |
+  | 6 | le double (la coccinelle a autant de points de chaque côté) ; la moitié (Basile partage avec Mona) |
+
+- **La maison d'un nombre.** L'enfant fait passer les fruits d'un panier à l'autre ; chaque façon trouvée s'écrit à un étage, avec
+  ses points. « 5 et 0 » compte aussi. Une façon déjà trouvée n'est pas une erreur : « 3 et 2, c'est déjà dans la maison. Trouve une
+  autre façon. » On ne juge que ce qui reste en place : déplacer deux pommes d'affilée ne remplit qu'un étage.
+- **Les histoires se jouent pendant que Basile les dit** : les pommes arrivent, les grenouilles plongent (elles pâlissent, et l'enfant
+  compte celles qui restent). Trois fiches les redisent, une phrase chacune. Quand on partage, les bonbons se partagent pour de vrai,
+  au doigt. À la troisième aide, et à la fin, tout se voit, et reste visible : la nappe s'enlève, les parts sont faites, et pareilles.
+- **Un doigt posé sur l'écran ne coupe pas une histoire** (`Item.recit`, dans `src/host.ts`) : la question est dans ce qui se lit. Les
+  indices des enquêtes de Rico et de sa tour en profitent aussi. Une réponse, elle, arrête toujours la lecture.
+- **Une erreur dit ce qui est vrai.** « 3 et 5, ça fait 8. Il en faut 5. », « 5, c'est au début de l'histoire. Et après ? », « Ça,
+  ce sont les gâteaux de Mona. Et ceux de Kiki ? ». Après l'erreur, le nombre du panier touché s'écrit dessus, et l'aide compte l'autre.
+- **La deuxième aide dit comment faire** : « Compte seulement les pommes qui restent. » Quand les objets sont sous la nappe, elle passe
+  par les doigts : « Lève 5 doigts, baisse 2 doigts, et compte ceux qui restent. »
+- **Chaque nombre a ses points**, par rangées de cinq : l'enfant qui ne lit pas encore bien les chiffres les compte. Quand un des trois
+  nombres dépasse 10 (les grands doubles), aucun n'a de points, et Plume les lit : « Le 14. Le 7. Le 13. » Dans les deux paniers, les
+  fruits sont posés au hasard : la longueur du rang ne dit pas combien il y en a.
+- **La bonne réponse ne se devine pas à sa taille** : parmi les trois nombres proposés, combien sont plus petits se tire au sort.
+- **Deux scènes où rien n'est noté** : ouvrir les volets de la maison du 5, avant la toute première ; à la fin d'une partie, cueillir les
+  dix pommes du pommier de Basile, en les comptant.
+- Les nombres ne grandissent que si l'enfant réussit : l'écart entre deux paniers, les histoires au-delà de 6, les doubles au-delà
+  de 10.
+- « Premiers pas » : le premier niveau ; « le plus » d'abord, « le moins » quand l'enfant est à l'aise ; pour « autant », jusqu'à 4.
+- Compétences : NUM.COMPARER, NUM.DECOMPOSER, NUM.PROBLEMES, NUM.DOUBLES.
+- Ce que l'activité retient : le [programme de maternelle](https://www.education.gouv.fr/sites/default/files/ensel135_annexe2.pdf)
+  (mathématiques, 31 octobre 2024) fait comparer jusqu'à 6 vers 4 ans, jusqu'à 10 vers 5 ans, avec « plus que », « moins que » et
+  « autant que » ; décomposer jusqu'à 6, puis jusqu'à 10 ; ajouter, enlever, partager, avec les objets puis sans. Au
+  [CP](https://www.education.gouv.fr/sites/default/files/ensel135_annexe4.pdf) viennent les doubles et les moitiés jusqu'à 20 ; ici, les
+  moitiés s'arrêtent à 10.
+- Images : la maison à trois étages, les deux paniers et leur linge, le chapeau de paille, la coccinelle et sa feuille, la nappe, le
+  pommier (`scripts/illustration/defis.py`) ; les fruits et les gâteaux viennent de l'imagier, les grenouilles et l'étang de l'activité
+  des nénuphars, les assiettes du goûter partagé.
+- Voix : 789 clips nouveaux, contrôlés comme les autres. Au passage, « sept » devant un nom perdait son t (« il y a sept pommes »
+  s'entendait « ses pommes » cinq fois sur huit) : 123 clips de toute l'appli sont refaits. Couverture de la voix, tout compris :
+  100 %.
+- Tests : `tests/defis.test.ts` (chaque compte est refait autrement que dans l'appli, en déplaçant des jetons un par un ; la question,
+  l'erreur, l'aide et la réussite disent vrai ; les gestes, les scènes ; et, dans le vrai écran d'exercice, une erreur suivie de son
+  aide) ; parcours `tests/e2e/defis.py` (au doigt, en paysage et en portrait, avec des exercices tirés au hasard à chaque niveau).
+- Pour les tests de bout en bout : `__archipelTest.defis = [{ kind: "maison", n: 5 }]` impose les prochains exercices.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant

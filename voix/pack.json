@@ -6414,8 +6414,8 @@
 "spelling": null
 },
 "avec les flèches mets le sept devant les deux points|.": {
-"h": "ae002344b412ba43",
-"say": "Avec les flèches, mets le sept devant les deux points.",
+"h": "5d369f6399843f20",
+"say": "Avec les flèches, mets le sète devant les deux points.",
 "per": 0.0,
 "spelling": null
 },
@@ -8556,8 +8556,8 @@
 "spelling": null
 },
 "cherche l'horloge où la petite aiguille est au milieu entre le sept et le huit|.": {
-"h": "0b32d271e8a9a458",
-"say": "Cherche l'horloge où la petite aigu-ille est au milieu, entre le sept et le huite.",
+"h": "7844f70d73c2844a",
+"say": "Cherche l'horloge où la petite aigu-ille est au milieu, entre le sète et le huite.",
 "per": 0.022,
 "spelling": null
 },
@@ -11352,8 +11352,8 @@
 "spelling": null
 },
 "la terre tourne autour du soleil comme les sept autres planètes|.": {
-"h": "5a76b89861daa172",
-"say": "La Terre tourne autour du Soleil, comme les sept autres planètes.",
+"h": "0bd9ac130bb62787",
+"say": "La Terre tourne autour du Soleil, comme les sète autres planètes.",
 "per": 0.0,
 "spelling": null
 },
@@ -12246,8 +12246,8 @@
 "spelling": null
 },
 "mets la petite aiguille au milieu entre le sept et le huit|.": {
-"h": "6537a021cd4910d3",
-"say": "Mets la petite aigu-ille au milieu, entre le sept et le huite.",
+"h": "adbd2314a4759090",
+"say": "Mets la petite aigu-ille au milieu, entre le sète et le huite.",
 "per": 0.029,
 "spelling": null
 },
@@ -14538,15 +14538,15 @@
 "spelling": null
 },
 "sept coups il est sept heures|.": {
-"h": "de94839ce5474f20",
-"say": "Sept coups, il est sète heures.",
-"per": 0.071,
+"h": "d114f22502322adf",
+"say": "Sète coups, il est sète heures.",
+"per": 0.0,
 "spelling": null
 },
 "sept wagons sept jours|.": {
-"h": "bbb263f874d1d4a2",
-"say": "Sept wagons, sept jours.",
-"per": 0.077,
+"h": "646bb755ff47173b",
+"say": "Sète wagons, sète jours.",
+"per": 0.0,
 "spelling": null
 },
 "ses grands anneaux sont faits de morceaux de glace et de roche|.": {
@@ -22968,8 +22968,8 @@
 "spelling": null
 },
 "1|.": {
-"h": "cc9e16a86eeb635a",
-"say": "un",
+"h": "1628158c90329cae",
+"say": "Un…",
 "per": 0.0,
 "spelling": null
 },
@@ -23040,8 +23040,8 @@
 "spelling": null
 },
 "2|.": {
-"h": "172b2fdb7e8f83a8",
-"say": "deux",
+"h": "32867d951548a2b9",
+"say": "deux !",
 "per": 0.0,
 "spelling": null
 },
@@ -23106,8 +23106,8 @@
 "spelling": null
 },
 "3|.": {
-"h": "97c3e56fc2439892",
-"say": "trois",
+"h": "714dae9c0d0c9a86",
+"say": "trois !",
 "per": 0.0,
 "spelling": null
 },
@@ -23172,8 +23172,8 @@
 "spelling": null
 },
 "4|.": {
-"h": "f0e26e2b221d4502",
-"say": "quatre",
+"h": "9c3400777b261c33",
+"say": "quatre !",
 "per": 0.0,
 "spelling": null
 },
@@ -23238,8 +23238,8 @@
 "spelling": null
 },
 "5|.": {
-"h": "1033558457678f70",
-"say": "cinq",
+"h": "7bba182882c581ff",
+"say": "cinq !",
 "per": 0.0,
 "spelling": null
 },
@@ -23304,8 +23304,8 @@
 "spelling": null
 },
 "6|.": {
-"h": "f31a540ba366f98a",
-"say": "sisse",
+"h": "e2526ae208637d72",
+"say": "sisse !",
 "per": 0.0,
 "spelling": null
 },
@@ -23370,8 +23370,8 @@
 "spelling": null
 },
 "7|.": {
-"h": "358783604efd8414",
-"say": "sept",
+"h": "0d9d81c78c52e7ff",
+"say": "sept !",
 "per": 0.0,
 "spelling": null
 },
@@ -23436,8 +23436,8 @@
 "spelling": null
 },
 "8|.": {
-"h": "1cb280ccd89cf14e",
-"say": "huite",
+"h": "ea7dd6bb5ddeded2",
+"say": "huite !",
 "per": 0.0,
 "spelling": null
 },
@@ -23502,8 +23502,8 @@
 "spelling": null
 },
 "9|.": {
-"h": "fd8e28c98c45e213",
-"say": "neuf",
+"h": "6f35800d3c196e8e",
+"say": "neuf !",
 "per": 0.0,
 "spelling": null
 },
@@ -24569,9 +24569,21 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour ce que tu as trouvé sous le chapeau|.": {
+"h": "4b4e52ba424c8a3e",
+"say": "Celle-ci, c'est pour ce que tu as trouvé sous le chapeau.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour ce qui va ensemble|.": {
 "h": "1ca5133ff41862a8",
 "say": "Celle-ci, c'est pour ce qui va ensemble.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour la maison que tu as remplie|.": {
+"h": "4e74b9b731d41e1c",
+"say": "Celle-ci, c'est pour la maison que tu as remplie.",
 "per": 0.0,
 "spelling": null
 },
@@ -24905,6 +24917,12 @@
 "per": 0.025,
 "spelling": null
 },
+"celle-ci c'est pour les doubles et les moitiés que tu as trouvés|.": {
+"h": "cdc58344bad1f729",
+"say": "Celle-ci, c'est pour les doubles et les moitiés que tu as trouvés.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les drapeaux que tu as coloriés|.": {
 "h": "dad5b8dadf9b680e",
 "say": "Celle-ci, c'est pour les drapeaux que tu as coloriés.",
@@ -24914,6 +24932,12 @@
 "celle-ci c'est pour les grilles que tu as remplies|.": {
 "h": "4955e55eb60fb3c2",
 "say": "Celle-ci, c'est pour les grilles que tu as remplies.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les histoires où tu as trouvé le bon nombre|.": {
+"h": "aac8a9122d9744a5",
+"say": "Celle-ci, c'est pour les histoires où tu as trouvé le bon nombre.",
 "per": 0.0,
 "spelling": null
 },
@@ -25058,6 +25082,12 @@
 "celle-ci c'est pour tous les sauts bien comptés|.": {
 "h": "ef254fc5578047af",
 "say": "Celle-ci, c'est pour tous les sauts bien comptés.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour tout ce que tu as bien comparé|.": {
+"h": "e5255d9b8a86797d",
+"say": "Celle-ci, c'est pour tout ce que tu as bien comparé.",
 "per": 0.0,
 "spelling": null
 },
@@ -26054,6 +26084,12 @@
 "et trouver avec des indices|.": {
 "h": "db1dcf8f9a767f82",
 "say": "et trouver avec des indices.",
+"per": 0.0,
+"spelling": null
+},
+"et trouver combien|.": {
+"h": "fa1e920a99ae0116",
+"say": "et trouver combien.",
 "per": 0.0,
 "spelling": null
 },
@@ -28619,6 +28655,18 @@
 "per": 0.0,
 "spelling": null
 },
+"les défis de basile|,": {
+"h": "3dccfbc58428c090",
+"say": "Les défis de Basile,",
+"per": 0.0,
+"spelling": null
+},
+"les défis de basile|.": {
+"h": "ce7267e003a13487",
+"say": "les défis de basile.",
+"per": 0.0,
+"spelling": null
+},
 "les égouts|.": {
 "h": "d240eb3017632b5f",
 "say": "Les égouts.",
@@ -29747,6 +29795,12 @@
 "per": 0.0,
 "spelling": null
 },
+"partager|,": {
+"h": "c73e7ae0c000c409",
+"say": "partager,",
+"per": 0.0,
+"spelling": null
+},
 "partir jouer sans lui|.": {
 "h": "4c14586393bc8a59",
 "say": "Partir jouer sans lui.",
@@ -29996,6 +30050,12 @@
 "pour colorier les drapeaux du monde|.": {
 "h": "a2f3b6f72e6e14c6",
 "say": "pour colorier les drapeaux du monde.",
+"per": 0.0,
+"spelling": null
+},
+"pour comparer|,": {
+"h": "589cf2b1fb4f0912",
+"say": "pour comparer,",
 "per": 0.0,
 "spelling": null
 },
@@ -30887,6 +30947,12 @@
 "per": 0.045,
 "spelling": null
 },
+"ton défi pour la maison au goûter partage les biscuits avec quelqu'un la moitié pour chacun|.": {
+"h": "2642e3267a43369c",
+"say": "Ton défi pour la maison : Au goûté, partage les biscuits avec quelqu'un : la moitié pour chacun.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison au goûter partage les biscuits de la famille chacun la même part|.": {
 "h": "55add080327b4941",
 "say": "Ton défi pour la maison : Au goûté, partage les biscuits de la famille : chacun la même part.",
@@ -31076,6 +31142,12 @@
 "ton défi pour la maison cherche une pierre ponce à la maison et pose-la dans l'eau flotte-t-elle|?": {
 "h": "c6ee1154b6a9dd05",
 "say": "Ton défi pour la maison : Cherche une pierre ponce à la maison et pose-la dans l'eau : flotte-t-elle ?",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison compte les marches d'un escalier une par une en montant|.": {
+"h": "7df065e7efb8bab3",
+"say": "Ton défi pour la maison : Compte les marches d'un escalier, une par une, en montant.",
 "per": 0.0,
 "spelling": null
 },
@@ -31307,6 +31379,18 @@
 "per": 0.018,
 "spelling": null
 },
+"ton défi pour la maison mets la table avec un adulte autant de fourchettes que d'assiettes autant de verres aussi|.": {
+"h": "42fe495e2084f5d2",
+"say": "Ton défi pour la maison : Mets la table avec un adulte : autant de fourchettes que d'assiettes, autant de verres aussi.",
+"per": 0.015,
+"spelling": null
+},
+"ton défi pour la maison mets le couvert avec un adulte autant de verres que d'assiettes|.": {
+"h": "d435e21cc0a0132a",
+"say": "Ton défi pour la maison : Mets le couvert avec un adulte : autant de verres que d'assiettes.",
+"per": 0.0,
+"spelling": null
+},
 "ton défi pour la maison mets une cuillère devant chaque assiette une par une|.": {
 "h": "9846c7220bcb39f5",
 "say": "Ton défi pour la maison : Mets une cuillère devant chaque assiette, une par une.",
@@ -31326,8 +31410,8 @@
 "spelling": null
 },
 "ton défi pour la maison partage 7 raisins entre 2 doudous combien en reste-t-il|?": {
-"h": "dabfcf731c6a39a1",
-"say": "Ton défi pour la maison : Partage sept raisins entre deux doudous, combien en reste-t-il ?",
+"h": "311e882166bc19c3",
+"say": "Ton défi pour la maison : Partage sète raisins entre deux doudous, combien en reste-t-il ?",
 "per": 0.0,
 "spelling": null
 },
@@ -31358,6 +31442,12 @@
 "ton défi pour la maison pour la prochaine promenade prépare ta gourde|.": {
 "h": "254ee37a4dce8c10",
 "say": "Ton défi pour la maison : Pour la prochaine promenade, prépare ta gourde !",
+"per": 0.0,
+"spelling": null
+},
+"ton défi pour la maison prends 5 bouchons partage-les dans tes deux mains trouve plusieurs façons|.": {
+"h": "c9a519c75c05f741",
+"say": "Ton défi pour la maison : Prends cinq bouchons, partage-les dans tes deux mains, trouve plusieurs façons.",
 "per": 0.0,
 "spelling": null
 },
@@ -59273,6 +59363,12 @@
 "per": 0.0,
 "spelling": "zion"
 },
+"0 et 3 ça fait 3|.": {
+"h": "b3a05a516d5b1d6b",
+"say": "zéro et trois, ça fait trois.",
+"per": 0.0,
+"spelling": null
+},
 "0|": {
 "h": "8323337d33564d3c",
 "say": "zéro",
@@ -59288,6 +59384,126 @@
 "0|?": {
 "h": "e448c96e99f2e6a3",
 "say": "zéro ?",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est au début de l'histoire|.": {
+"h": "e50466ea24231a5b",
+"say": "un, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 10|.": {
+"h": "44b11b5f78743888",
+"say": "un, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 2|.": {
+"h": "dfd995d6c6b81351",
+"say": "un, c'est moins que deux.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 3|.": {
+"h": "c85222d426235b7f",
+"say": "un, c'est moins que trois.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 4|.": {
+"h": "bc26d6609e60d2bc",
+"say": "un, c'est moins que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 5|.": {
+"h": "eeaa4ca032a15315",
+"say": "un, c'est moins que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 6|.": {
+"h": "ac17fe2b090c8de6",
+"say": "un, c'est moins que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 7|.": {
+"h": "3594f5c90de1b8d5",
+"say": "un, c'est moins que sept.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 8|.": {
+"h": "0d997270ac58a3c2",
+"say": "un, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"1 c'est moins que 9|.": {
+"h": "e56a9bd1f9aee1ec",
+"say": "un, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"1 et 1 ça fait 2|.": {
+"h": "092d3b871aebf764",
+"say": "un et un, ça fait deux.",
+"per": 0.0,
+"spelling": null
+},
+"1 et 10 ça fait 11|.": {
+"h": "6c334072cb3f61b4",
+"say": "un et disse, ça fait onze.",
+"per": 0.083,
+"spelling": null
+},
+"1 et 2 ça fait 3|.": {
+"h": "2690ef934c15dbb3",
+"say": "un et deux, ça fait trois.",
+"per": 0.0,
+"spelling": null
+},
+"1 et 3 ça fait 4|.": {
+"h": "098ec8da9d1b56f0",
+"say": "un et trois, ça fait quatre.",
+"per": 0.067,
+"spelling": null
+},
+"1 et 4 ça fait 5|.": {
+"h": "3ce66657869754df",
+"say": "un et quatre, ça fait cinq.",
+"per": 0.071,
+"spelling": null
+},
+"1 et 5 ça fait 6|.": {
+"h": "b4e3415bc0893055",
+"say": "un et cinq, ça fait sisse.",
+"per": 0.077,
+"spelling": null
+},
+"1 et 6 ça fait 7|.": {
+"h": "76b6bb6c6cb11b16",
+"say": "un et sisse, ça fait sept.",
+"per": 0.154,
+"spelling": null
+},
+"1 et 7 ça fait 8|.": {
+"h": "2f5eac067f3e1710",
+"say": "un et sept, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"1 et 8 ça fait 9|.": {
+"h": "1329047a15767362",
+"say": "un et huite, ça fait neuf.",
+"per": 0.154,
+"spelling": null
+},
+"1 et 9 ça fait 10|.": {
+"h": "20c05632385e8c4f",
+"say": "un et neuf, ça fait disse.",
 "per": 0.0,
 "spelling": null
 },
@@ -59309,6 +59525,78 @@
 "per": 0.0,
 "spelling": null
 },
+"10 c'est au début de l'histoire|.": {
+"h": "9ae3a2b7ac7d821f",
+"say": "disse, c'est au début de l'histoire.",
+"per": 0.05,
+"spelling": null
+},
+"10 c'est plus que 1|.": {
+"h": "79459af99866aa5a",
+"say": "disse, c'est plus que un.",
+"per": 0.091,
+"spelling": null
+},
+"10 c'est plus que 2|.": {
+"h": "b089c95e5f997bce",
+"say": "disse, c'est plus que deux.",
+"per": 0.083,
+"spelling": null
+},
+"10 c'est plus que 3|.": {
+"h": "2bbddcaf3307ad4f",
+"say": "disse, c'est plus que trois.",
+"per": 0.071,
+"spelling": null
+},
+"10 c'est plus que 4|.": {
+"h": "3b920501182dcf93",
+"say": "disse, c'est plus que quatre.",
+"per": 0.071,
+"spelling": null
+},
+"10 c'est plus que 5|.": {
+"h": "777d47ed7d9d49b0",
+"say": "disse, c'est plus que cinq.",
+"per": 0.077,
+"spelling": null
+},
+"10 c'est plus que 6|.": {
+"h": "0605a8d565297c28",
+"say": "disse, c'est plus que sisse.",
+"per": 0.077,
+"spelling": null
+},
+"10 c'est plus que 7|.": {
+"h": "66e0d33d9a67ee97",
+"say": "disse, c'est plus que sept.",
+"per": 0.077,
+"spelling": null
+},
+"10 c'est plus que 8|.": {
+"h": "3911ff71600d43ee",
+"say": "disse, c'est plus que huite.",
+"per": 0.077,
+"spelling": null
+},
+"10 c'est plus que 9|.": {
+"h": "ed16a9f8fb5367a3",
+"say": "disse, c'est plus que neuf.",
+"per": 0.077,
+"spelling": null
+},
+"10 pommes|.": {
+"h": "942d75e900d2bdb5",
+"say": "di pommes !",
+"per": 0.0,
+"spelling": null
+},
+"10|": {
+"h": "98df8967d1b8c729",
+"say": "disse",
+"per": 0.0,
+"spelling": null
+},
 "10|,": {
 "h": "ca9524e68708346c",
 "say": "disse,",
@@ -59318,6 +59606,168 @@
 "10|?": {
 "h": "a6fc75ace6e3f7b4",
 "say": "disse ?",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est au début de l'histoire|.": {
+"h": "66d4436fa60d7604",
+"say": "deux, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 10|.": {
+"h": "c9cd1476912e545f",
+"say": "deux, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 3|.": {
+"h": "7a9c46c7211197b3",
+"say": "deux, c'est moins que trois.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 4|.": {
+"h": "d8fe6f12d2283606",
+"say": "deux, c'est moins que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 5|.": {
+"h": "aada6ddfba52625b",
+"say": "deux, c'est moins que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 6|.": {
+"h": "607a41a89082b86c",
+"say": "deux, c'est moins que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 7|.": {
+"h": "bf7778960349f7ee",
+"say": "deux, c'est moins que sept.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 8|.": {
+"h": "6b13267a473e9d87",
+"say": "deux, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est moins que 9|.": {
+"h": "a53a27b191bb05c5",
+"say": "deux, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"2 c'est plus que 1|.": {
+"h": "b3a5b3225f71fbb1",
+"say": "deux, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"2 dans le panier bleu|,": {
+"h": "c2c708d1a863e3fa",
+"say": "deux dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"2 et 1 ça fait 3|.": {
+"h": "d5cb12e6fe58befe",
+"say": "deux et un, ça fait trois.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 10 ça fait 12|.": {
+"h": "e3531f47cb6ea565",
+"say": "deux et disse, ça fait douze.",
+"per": 0.071,
+"spelling": null
+},
+"2 et 2 ça fait 4|.": {
+"h": "53b94cd8ea25b620",
+"say": "deux et deux, ça fait quatre.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 2 et 2 ça fait 6|.": {
+"h": "d03cee932573e750",
+"say": "deux et deux et deux, ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 2 et 2 et 2 ça fait 8|.": {
+"h": "fd37fdd88ce9eae0",
+"say": "deux et deux et deux et deux, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 2 et 2 et 2 et 2 ça fait 10|.": {
+"h": "34f1fe7d8f4786a2",
+"say": "deux et deux et deux et deux et deux, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 3 ça fait 5|.": {
+"h": "e284b8ce627be586",
+"say": "deux et trois, ça fait cinq.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 4 ça fait 6|.": {
+"h": "2547335942035dd8",
+"say": "deux et quatre, ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 5 ça fait 7|.": {
+"h": "7d7b69a6c65b29de",
+"say": "deux et cinq, ça fait sept.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 6 ça fait 8|.": {
+"h": "bf37b4102a158343",
+"say": "deux et sisse, ça fait huite.",
+"per": 0.071,
+"spelling": null
+},
+"2 et 7 ça fait 9|.": {
+"h": "5f68785b4fb864ab",
+"say": "deux et sept, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
+"2 et 8 ça fait 10|.": {
+"h": "d4f61b1ed492629e",
+"say": "deux et huite, ça fait disse.",
+"per": 0.071,
+"spelling": null
+},
+"2 et 9 ça fait 11|.": {
+"h": "5769860fd7821b05",
+"say": "deux et neuf, ça fait onze.",
+"per": 0.0,
+"spelling": null
+},
+"2 grenouilles arrivent|.": {
+"h": "3f37918b3bd4c80d",
+"say": "deux grenouilles arrivent.",
+"per": 0.0,
+"spelling": null
+},
+"2 grenouilles plongent|.": {
+"h": "43267d9857ef8fbf",
+"say": "deux grenouilles plongent.",
+"per": 0.0,
+"spelling": null
+},
+"2 pour chacun|.": {
+"h": "2bddfdb9ccde9a5b",
+"say": "deux pour chacun.",
 "per": 0.0,
 "spelling": null
 },
@@ -59399,9 +59849,159 @@
 "per": 0.0,
 "spelling": null
 },
+"3 c'est au début de l'histoire|.": {
+"h": "bb4195e25facf826",
+"say": "trois, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 10|.": {
+"h": "ae67d73202fc0979",
+"say": "trois, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 4|.": {
+"h": "c4cf4084028c90cc",
+"say": "trois, c'est moins que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 5|.": {
+"h": "c6d640a9c0fb2da2",
+"say": "trois, c'est moins que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 6|.": {
+"h": "f3135497060c3863",
+"say": "trois, c'est moins que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 7|.": {
+"h": "c5f084ea9d7fa1cb",
+"say": "trois, c'est moins que sept.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 8|.": {
+"h": "9681205576c4d40f",
+"say": "trois, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est moins que 9|.": {
+"h": "14f7a779d29e9147",
+"say": "trois, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est plus que 1|.": {
+"h": "0f670f0cc2f94750",
+"say": "trois, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"3 c'est plus que 2|.": {
+"h": "bf7fd4809a68ddf1",
+"say": "trois, c'est plus que deux.",
+"per": 0.0,
+"spelling": null
+},
+"3 dans le panier bleu|,": {
+"h": "6c10569ee2bb752f",
+"say": "trois dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"3 et 0 ça fait 3|.": {
+"h": "a73f079975441819",
+"say": "trois et zéro, ça fait trois.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 1 ça fait 4|.": {
+"h": "38e54e7e21f4f4e4",
+"say": "trois et un, ça fait quatre.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 10 ça fait 13|.": {
+"h": "7d0d8a5ab61cdd82",
+"say": "trois et disse, ça fait treize.",
+"per": 0.059,
+"spelling": null
+},
+"3 et 2 ça fait 5|.": {
+"h": "bb093d1a8c03c71e",
+"say": "trois et deux, ça fait cinq.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 3 ça fait 6|.": {
+"h": "d17e096d05cff549",
+"say": "trois et trois, ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 3 et 3 ça fait 9|.": {
+"h": "aecc9a59da1f6f50",
+"say": "trois et trois et trois, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 4 ça fait 7|.": {
+"h": "b23667ddecd1f376",
+"say": "trois et quatre, ça fait sept.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 5 ça fait 8|.": {
+"h": "abdc075bb326c7ac",
+"say": "trois et cinq, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 6 ça fait 9|.": {
+"h": "21999cf01de2b4a3",
+"say": "trois et sisse, ça fait neuf.",
+"per": 0.062,
+"spelling": null
+},
 "3 et 7 ça fait 10|.": {
 "h": "533a6aa0010f88f0",
 "say": "trois et sept, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"3 et 8 ça fait 11|.": {
+"h": "5cf1e35bd3c375c7",
+"say": "trois et huite, ça fait onze.",
+"per": 0.067,
+"spelling": null
+},
+"3 et 9 ça fait 12|.": {
+"h": "20cf3ac3008354f4",
+"say": "trois et neuf, ça fait douze.",
+"per": 0.0,
+"spelling": null
+},
+"3 grenouilles arrivent|.": {
+"h": "aa4b12d3137ca938",
+"say": "trois grenouilles arrivent.",
+"per": 0.0,
+"spelling": null
+},
+"3 grenouilles plongent|.": {
+"h": "5fb0eb68d61972fa",
+"say": "trois grenouilles plongent.",
+"per": 0.0,
+"spelling": null
+},
+"3 pour chacun|.": {
+"h": "493f9db6ce899be4",
+"say": "trois pour chacun.",
 "per": 0.0,
 "spelling": null
 },
@@ -59483,9 +60083,147 @@
 "per": 0.0,
 "spelling": null
 },
+"4 c'est au début de l'histoire|.": {
+"h": "c3fe2f6180384654",
+"say": "quatre, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 10|.": {
+"h": "59de848a787a63bd",
+"say": "quatre, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 5|.": {
+"h": "21701b22f645bb08",
+"say": "quatre, c'est moins que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 6|.": {
+"h": "a469f159c4e6f519",
+"say": "quatre, c'est moins que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 7|.": {
+"h": "19dd8a81bfd66b04",
+"say": "quatre, c'est moins que sept.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 8|.": {
+"h": "c0f97af1ad4f0572",
+"say": "quatre, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est moins que 9|.": {
+"h": "c08ccfa9b14f8c1d",
+"say": "quatre, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est plus que 1|.": {
+"h": "d991edf0432049ca",
+"say": "quatre, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est plus que 2|.": {
+"h": "b0700b4dd871171c",
+"say": "quatre, c'est plus que deux.",
+"per": 0.0,
+"spelling": null
+},
+"4 c'est plus que 3|.": {
+"h": "dcff044acf5d252f",
+"say": "quatre, c'est plus que trois.",
+"per": 0.0,
+"spelling": null
+},
+"4 dans le panier bleu|,": {
+"h": "7279470302d21f8a",
+"say": "quatre dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"4 et 0 ça fait 4|.": {
+"h": "a87763f911902fd6",
+"say": "quatre et zéro, ça fait quatre.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 1 ça fait 5|.": {
+"h": "d9c8c32a47a28456",
+"say": "quatre et un, ça fait cinq.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 10 ça fait 14|.": {
+"h": "dd4d28ccbc54519c",
+"say": "quatre et disse, ça fait quatorze.",
+"per": 0.056,
+"spelling": null
+},
+"4 et 2 ça fait 6|.": {
+"h": "08fe1521fec6b661",
+"say": "quatre et deux, ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 3 ça fait 7|.": {
+"h": "c060d676913bc620",
+"say": "quatre et trois, ça fait sept.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 4 ça fait 8|.": {
+"h": "468b80c6bce7749f",
+"say": "quatre et quatre, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 5 ça fait 9|.": {
+"h": "58b013a6cc2c35b0",
+"say": "quatre et cinq, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
 "4 et 6 ça fait 10|.": {
 "h": "2bb569fb5c824aa5",
 "say": "quatre et sisse, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"4 et 8 ça fait 12|.": {
+"h": "1ad2661e660f44d3",
+"say": "quatre et huite, ça fait douze.",
+"per": 0.067,
+"spelling": null
+},
+"4 et 9 ça fait 13|.": {
+"h": "574890e6c9fd0b89",
+"say": "quatre et neuf, ça fait treize.",
+"per": 0.0,
+"spelling": null
+},
+"4 grenouilles arrivent|.": {
+"h": "5fa55fb8882c4c13",
+"say": "quatre grenouilles arrivent.",
+"per": 0.0,
+"spelling": null
+},
+"4 grenouilles plongent|.": {
+"h": "df59333b196cebb2",
+"say": "quatre grenouilles plongent.",
+"per": 0.0,
+"spelling": null
+},
+"4 pour chacun|.": {
+"h": "1acc57657024eb7b",
+"say": "quatre pour chacun.",
 "per": 0.0,
 "spelling": null
 },
@@ -59567,9 +60305,141 @@
 "per": 0.0,
 "spelling": null
 },
+"5 c'est au début de l'histoire|.": {
+"h": "d7b84facacdbc298",
+"say": "cinq, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est moins que 10|.": {
+"h": "bb6f874faa546006",
+"say": "cinq, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est moins que 6|.": {
+"h": "3883b7a9dbed7d01",
+"say": "cinq, c'est moins que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est moins que 7|.": {
+"h": "3accf08019344cfd",
+"say": "cinq, c'est moins que sept.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est moins que 8|.": {
+"h": "1988a40326630594",
+"say": "cinq, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est moins que 9|.": {
+"h": "56bd54260ef7c568",
+"say": "cinq, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est plus que 1|.": {
+"h": "fd71eb7ab5972e4c",
+"say": "cinq, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est plus que 2|.": {
+"h": "f8a5a6e7834ef7b8",
+"say": "cinq, c'est plus que deux.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est plus que 3|.": {
+"h": "abeffa52695f667b",
+"say": "cinq, c'est plus que trois.",
+"per": 0.0,
+"spelling": null
+},
+"5 c'est plus que 4|.": {
+"h": "ef381419577ac43a",
+"say": "cinq, c'est plus que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"5 dans le panier bleu|,": {
+"h": "bc9fa92481218f88",
+"say": "cinq dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"5 et 0 ça fait 5|.": {
+"h": "e952cb93326d91ab",
+"say": "cinq et zéro, ça fait cinq.",
+"per": 0.0,
+"spelling": null
+},
+"5 et 1 ça fait 6|.": {
+"h": "32acc5296f841517",
+"say": "cinq et un, ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"5 et 10 ça fait 15|.": {
+"h": "9152dca84e2bb3e4",
+"say": "cinq et disse, ça fait quinze.",
+"per": 0.071,
+"spelling": null
+},
+"5 et 2 ça fait 7|.": {
+"h": "7680ec40d630178b",
+"say": "cinq et deux, ça fait sept.",
+"per": 0.0,
+"spelling": null
+},
+"5 et 3 ça fait 8|.": {
+"h": "bb3eb296d4bc7679",
+"say": "cinq et trois, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"5 et 4 ça fait 9|.": {
+"h": "d87d716436b218af",
+"say": "cinq et quatre, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
 "5 et 5 ça fait 10|.": {
 "h": "f267f5048b8de795",
 "say": "cinq et cinq, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"5 et 6 ça fait 11|.": {
+"h": "506f6c56b23c96cd",
+"say": "cinq et sisse, ça fait onze.",
+"per": 0.077,
+"spelling": null
+},
+"5 et 7 ça fait 12|.": {
+"h": "995e8d064c6da40a",
+"say": "cinq et sept, ça fait douze.",
+"per": 0.0,
+"spelling": null
+},
+"5 grenouilles arrivent|.": {
+"h": "378d557acd8be58d",
+"say": "cinq grenouilles arrivent.",
+"per": 0.071,
+"spelling": null
+},
+"5 grenouilles plongent|.": {
+"h": "aa94e1a459ef8cc3",
+"say": "cinq grenouilles plongent.",
+"per": 0.0,
+"spelling": null
+},
+"5 pour chacun|.": {
+"h": "c9bc68a2ee5b0688",
+"say": "cinq pour chacun.",
 "per": 0.0,
 "spelling": null
 },
@@ -59651,10 +60521,118 @@
 "per": 0.0,
 "spelling": null
 },
+"6 c'est au début de l'histoire|.": {
+"h": "1877c2e8ac00c68c",
+"say": "sisse, c'est au début de l'histoire.",
+"per": 0.05,
+"spelling": null
+},
+"6 c'est moins que 10|.": {
+"h": "24c86267f1b45ac2",
+"say": "sisse, c'est moins que disse.",
+"per": 0.077,
+"spelling": null
+},
+"6 c'est moins que 7|.": {
+"h": "ec7227da0bed6267",
+"say": "sisse, c'est moins que sept.",
+"per": 0.077,
+"spelling": null
+},
+"6 c'est moins que 8|.": {
+"h": "6b36145892bf406f",
+"say": "sisse, c'est moins que huite.",
+"per": 0.077,
+"spelling": null
+},
+"6 c'est moins que 9|.": {
+"h": "e3de2e3163c1cb7f",
+"say": "sisse, c'est moins que neuf.",
+"per": 0.077,
+"spelling": null
+},
+"6 c'est plus que 1|.": {
+"h": "cb323f4e5ca45b85",
+"say": "sisse, c'est plus que un.",
+"per": 0.091,
+"spelling": null
+},
+"6 c'est plus que 2|.": {
+"h": "455d669d7894cc95",
+"say": "sisse, c'est plus que deux.",
+"per": 0.083,
+"spelling": null
+},
+"6 c'est plus que 3|.": {
+"h": "b2b6dadf751fafbf",
+"say": "sisse, c'est plus que trois.",
+"per": 0.071,
+"spelling": null
+},
+"6 c'est plus que 4|.": {
+"h": "08c6fa341b8626fb",
+"say": "sisse, c'est plus que quatre.",
+"per": 0.071,
+"spelling": null
+},
+"6 c'est plus que 5|.": {
+"h": "9b2be5547f7fa736",
+"say": "sisse, c'est plus que cinq.",
+"per": 0.077,
+"spelling": null
+},
+"6 dans le panier bleu|,": {
+"h": "5e5aa8d5524720c0",
+"say": "si dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"6 et 1 ça fait 7|.": {
+"h": "cc63d0a7db8d558b",
+"say": "sisse et un, ça fait sept.",
+"per": 0.083,
+"spelling": null
+},
+"6 et 2 ça fait 8|.": {
+"h": "d6f87980bed0dd7a",
+"say": "sisse et deux, ça fait huite.",
+"per": 0.077,
+"spelling": null
+},
+"6 et 3 ça fait 9|.": {
+"h": "5d340941ff73d886",
+"say": "sisse et trois, ça fait neuf.",
+"per": 0.067,
+"spelling": null
+},
 "6 et 4 ça fait 10|.": {
 "h": "c3fc41affa345fb1",
 "say": "sisse et quatre, ça fait disse.",
 "per": 0.0,
+"spelling": null
+},
+"6 et 6 ça fait 12|.": {
+"h": "ad6fffa5f3072e52",
+"say": "sisse et sisse, ça fait douze.",
+"per": 0.143,
+"spelling": null
+},
+"6 et 7 ça fait 13|.": {
+"h": "938580897c871642",
+"say": "sisse et sept, ça fait treize.",
+"per": 0.067,
+"spelling": null
+},
+"6 et 8 ça fait 14|.": {
+"h": "df0c675d1b288abe",
+"say": "sisse et huite, ça fait quatorze.",
+"per": 0.118,
+"spelling": null
+},
+"6 et 9 ça fait 15|.": {
+"h": "4dbd906ca12229a4",
+"say": "sisse et neuf, ça fait quinze.",
+"per": 0.071,
 "spelling": null
 },
 "6 sacs|": {
@@ -59735,9 +60713,99 @@
 "per": 0.0,
 "spelling": null
 },
+"7 c'est au début de l'histoire|.": {
+"h": "fc9734872d61c580",
+"say": "sept, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est moins que 10|.": {
+"h": "3a973caffad331e2",
+"say": "sept, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est moins que 8|.": {
+"h": "c2fe3ff5ff5afdcc",
+"say": "sept, c'est moins que huite.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est moins que 9|.": {
+"h": "523eb38852d135ba",
+"say": "sept, c'est moins que neuf.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 1|.": {
+"h": "d7571a720ac7b5ba",
+"say": "sept, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 2|.": {
+"h": "ba5f0ee931523aec",
+"say": "sept, c'est plus que deux.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 3|.": {
+"h": "b92be3a49a4687f1",
+"say": "sept, c'est plus que trois.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 4|.": {
+"h": "9788534627bfe5af",
+"say": "sept, c'est plus que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 5|.": {
+"h": "37ef005d187ccbf5",
+"say": "sept, c'est plus que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"7 c'est plus que 6|.": {
+"h": "08efd1bb6f6fd6fc",
+"say": "sept, c'est plus que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"7 et 1 ça fait 8|.": {
+"h": "baf7a92021c0a249",
+"say": "sète et un, ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"7 et 2 ça fait 9|.": {
+"h": "3a98dbfed4ff8f86",
+"say": "sète et deux, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
 "7 et 3 ça fait 10|.": {
-"h": "9841b5d01be21232",
-"say": "sept et trois, ça fait disse.",
+"h": "9e22d2ad0c199f64",
+"say": "sète et trois, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"7 et 7 ça fait 14|.": {
+"h": "f6042e188f554606",
+"say": "sète et sept, ça fait quatorze.",
+"per": 0.0,
+"spelling": null
+},
+"7 et 8 ça fait 15|.": {
+"h": "d0172a95de5d8646",
+"say": "sète et huite, ça fait quinze.",
+"per": 0.071,
+"spelling": null
+},
+"7 et 9 ça fait 16|.": {
+"h": "a6fe4eb82ab254e0",
+"say": "sète et neuf, ça fait seize.",
 "per": 0.0,
 "spelling": null
 },
@@ -59759,10 +60827,88 @@
 "per": 0.0,
 "spelling": null
 },
+"8 c'est au début de l'histoire|.": {
+"h": "57fce87fc47b0695",
+"say": "huite, c'est au début de l'histoire.",
+"per": 0.05,
+"spelling": null
+},
+"8 c'est moins que 10|.": {
+"h": "d7b74c22c78deb3d",
+"say": "huite, c'est moins que disse.",
+"per": 0.077,
+"spelling": null
+},
+"8 c'est moins que 9|.": {
+"h": "12f830d471f2c067",
+"say": "huite, c'est moins que neuf.",
+"per": 0.077,
+"spelling": null
+},
+"8 c'est plus que 1|.": {
+"h": "981ee2d37f2a370b",
+"say": "huite, c'est plus que un.",
+"per": 0.091,
+"spelling": null
+},
+"8 c'est plus que 2|.": {
+"h": "ebcaef97caadc7c3",
+"say": "huite, c'est plus que deux.",
+"per": 0.083,
+"spelling": null
+},
+"8 c'est plus que 3|.": {
+"h": "cfd2c05eb169e362",
+"say": "huite, c'est plus que trois.",
+"per": 0.071,
+"spelling": null
+},
+"8 c'est plus que 4|.": {
+"h": "384feeab24d06b41",
+"say": "huite, c'est plus que quatre.",
+"per": 0.071,
+"spelling": null
+},
+"8 c'est plus que 5|.": {
+"h": "acbc7aca270d8bc0",
+"say": "huite, c'est plus que cinq.",
+"per": 0.077,
+"spelling": null
+},
+"8 c'est plus que 6|.": {
+"h": "eb54f2efa0fd4944",
+"say": "huite, c'est plus que sisse.",
+"per": 0.077,
+"spelling": null
+},
+"8 c'est plus que 7|.": {
+"h": "71b9a624f7d034de",
+"say": "huite, c'est plus que sept.",
+"per": 0.077,
+"spelling": null
+},
+"8 et 1 ça fait 9|.": {
+"h": "7e1c027d2458728f",
+"say": "huite et un, ça fait neuf.",
+"per": 0.0,
+"spelling": null
+},
 "8 et 2 ça fait 10|.": {
 "h": "672bf220354dca8d",
 "say": "huite et deux, ça fait disse.",
 "per": 0.0,
+"spelling": null
+},
+"8 et 8 ça fait 16|.": {
+"h": "61577da0d536219b",
+"say": "huite et huite, ça fait seize.",
+"per": 0.071,
+"spelling": null
+},
+"8 et 9 ça fait 17|.": {
+"h": "171757a86069613e",
+"say": "huite et neuf, ça fait disse-sept.",
+"per": 0.059,
 "spelling": null
 },
 "8|": {
@@ -59783,6 +60929,84 @@
 "per": 0.0,
 "spelling": null
 },
+"9 c'est au début de l'histoire|.": {
+"h": "8c553b7efedb84cd",
+"say": "neuf, c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est moins que 10|.": {
+"h": "a5d57e307fc9137c",
+"say": "neuf, c'est moins que disse.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 1|.": {
+"h": "f3b3b7150a9e203d",
+"say": "neuf, c'est plus que un.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 2|.": {
+"h": "5847ea83723c08e0",
+"say": "neuf, c'est plus que deux.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 3|.": {
+"h": "06c8dcc751282c3c",
+"say": "neuf, c'est plus que trois.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 4|.": {
+"h": "7772fe133a07f69f",
+"say": "neuf, c'est plus que quatre.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 5|.": {
+"h": "7cb4f81fa7dc7b32",
+"say": "neuf, c'est plus que cinq.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 6|.": {
+"h": "e5d3c14205a03bab",
+"say": "neuf, c'est plus que sisse.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 7|.": {
+"h": "0cd95767b7311e51",
+"say": "neuf, c'est plus que sept.",
+"per": 0.0,
+"spelling": null
+},
+"9 c'est plus que 8|.": {
+"h": "5c1123eb76e9668d",
+"say": "neuf, c'est plus que huite.",
+"per": 0.0,
+"spelling": null
+},
+"9 et 1 ça fait 10|.": {
+"h": "bbbcf63e6de99528",
+"say": "neuf et un, ça fait disse.",
+"per": 0.0,
+"spelling": null
+},
+"9 et 10 ça fait 19|.": {
+"h": "11ffe1cc064734c6",
+"say": "neuf et disse, ça fait diz-neuf.",
+"per": 0.059,
+"spelling": null
+},
+"9 et 9 ça fait 18|.": {
+"h": "cfc855c7c21754d5",
+"say": "neuf et neuf, ça fait diz-huite.",
+"per": 0.0,
+"spelling": null
+},
 "9|": {
 "h": "fd8e28c98c45e213",
 "say": "neuf",
@@ -59798,6 +61022,12 @@
 "9|?": {
 "h": "1235ae0d3a10ae07",
 "say": "neuf ?",
+"per": 0.0,
+"spelling": null
+},
+"à chaque étage ça fait toujours 5|.": {
+"h": "f9dbbef5fb7eba4d",
+"say": "À chaque étage, ça fait toujours cinq.",
 "per": 0.0,
 "spelling": null
 },
@@ -59885,9 +61115,33 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 10 biscuits|.": {
+"h": "e98fb42e0cfa097d",
+"say": "Basile a di biscuits.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 10 bonbons pour le goûter|.": {
 "h": "b145af2df54d940f",
 "say": "Basile a di bonbons pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 10 bonbons|.": {
+"h": "f95aa892190ff05f",
+"say": "Basile a di bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 10 citrons|.": {
+"h": "26abd99905d3631b",
+"say": "Basile a di citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 10 fraises|.": {
+"h": "10506d26b9e04f2d",
+"say": "Basile a di fraises.",
 "per": 0.0,
 "spelling": null
 },
@@ -59897,9 +61151,39 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 10 gâteaux|.": {
+"h": "9da36f20b69a0cc3",
+"say": "Basile a di gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 10 oranges|.": {
+"h": "09615d441bda3618",
+"say": "Basile a dize oranges.",
+"per": 0.143,
+"spelling": null
+},
+"basile a 10 poires|.": {
+"h": "d3cacb7308797568",
+"say": "Basile a di poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 10 pommes|.": {
+"h": "d51d88b5c8095674",
+"say": "Basile a di pommes.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 2 biscuits pour le goûter|.": {
 "h": "8e9998f376817fcf",
 "say": "Basile a deux biscuits pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 2 biscuits|.": {
+"h": "2451b5c39fa000ee",
+"say": "Basile a deux biscuits.",
 "per": 0.0,
 "spelling": null
 },
@@ -59909,9 +61193,33 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 2 bonbons|.": {
+"h": "1ed6ea969d0202f1",
+"say": "Basile a deux bonbons.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 2 gâteaux pour le goûter|.": {
 "h": "e8b5c1fd5018ace4",
 "say": "Basile a deux gâteaux pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 2 gâteaux|.": {
+"h": "edea0372bb20104b",
+"say": "Basile a deux gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 2 paniers|.": {
+"h": "c81d196ef92be8fc",
+"say": "Basile a deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 2 pommes|.": {
+"h": "3f628db1369d0515",
+"say": "Basile a deux pommes.",
 "per": 0.0,
 "spelling": null
 },
@@ -59927,9 +61235,45 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 3 citrons|.": {
+"h": "4f441c4548412a63",
+"say": "Basile a trois citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 3 fraises|.": {
+"h": "0d8f6cba233b532e",
+"say": "Basile a trois fraises.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 3 gâteaux pour le goûter|.": {
 "h": "341eb6b33fb960a1",
 "say": "Basile a trois gâteaux pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 3 oranges|.": {
+"h": "0d42b8a3ff96572e",
+"say": "Basile a trois oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 3 paniers|.": {
+"h": "a95d5961a4e5aa60",
+"say": "Basile a trois paniers.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 3 poires|.": {
+"h": "8adad1c65ac2690d",
+"say": "Basile a trois poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 3 pommes|.": {
+"h": "74235d14050eabdb",
+"say": "Basile a trois pommes.",
 "per": 0.0,
 "spelling": null
 },
@@ -59939,9 +61283,33 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 4 biscuits|.": {
+"h": "ceaaccd81cb220bf",
+"say": "Basile a quatre biscuits.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 4 bonbons pour le goûter|.": {
 "h": "6bd133b71a9e908a",
 "say": "Basile a quatre bonbons pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 bonbons|.": {
+"h": "9f90d1abbe125d53",
+"say": "Basile a quatre bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 citrons|.": {
+"h": "45964f713d2d13c2",
+"say": "Basile a quatre citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 fraises|.": {
+"h": "aaa60229d8743416",
+"say": "Basile a quatre fraises.",
 "per": 0.0,
 "spelling": null
 },
@@ -59951,9 +61319,81 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 4 gâteaux|.": {
+"h": "50d1500773d4dc9b",
+"say": "Basile a quatre gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 oranges|.": {
+"h": "8b8c9efbdb57ac97",
+"say": "Basile a quatre oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 paniers|.": {
+"h": "3976e50c096cb5e6",
+"say": "Basile a quatre paniers.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 poires|.": {
+"h": "1a4931b7e8336664",
+"say": "Basile a quatre poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 4 pommes|.": {
+"h": "2e6df7718801e2e3",
+"say": "Basile a quatre pommes.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 citrons|.": {
+"h": "4fb12363d69f884c",
+"say": "Basile a cinq citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 fraises|.": {
+"h": "e1db8fcfe888a762",
+"say": "Basile a cinq fraises.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 oranges|.": {
+"h": "66eaf8c8d661c014",
+"say": "Basile a cinq oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 paniers|.": {
+"h": "9324e542d3d6603f",
+"say": "Basile a cinq paniers.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 poires|.": {
+"h": "45603640e4525e89",
+"say": "Basile a cinq poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 5 pommes|.": {
+"h": "5fa0e7e985ce0286",
+"say": "Basile a cinq pommes.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 6 biscuits pour le goûter|.": {
 "h": "c6efbb170da1e4ae",
 "say": "Basile a si biscuits pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 biscuits|.": {
+"h": "41694d183c0d732b",
+"say": "Basile a si biscuits.",
 "per": 0.0,
 "spelling": null
 },
@@ -59963,9 +61403,81 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 6 bonbons|.": {
+"h": "e427811dbfe3c538",
+"say": "Basile a si bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 citrons|.": {
+"h": "f8148dbea32556f2",
+"say": "Basile a si citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 fraises|.": {
+"h": "a7116a0f6aedf9f7",
+"say": "Basile a si fraises.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 6 gâteaux pour le goûter|.": {
 "h": "e2d1421cc98d8024",
 "say": "Basile a si gâteaux pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 gâteaux|.": {
+"h": "5aba7d20dcdfd23b",
+"say": "Basile a si gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 oranges|.": {
+"h": "c5c195437741f5f2",
+"say": "Basile a siz oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 poires|.": {
+"h": "3752ffc096cce48d",
+"say": "Basile a si poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 6 pommes|.": {
+"h": "9c577d09eb10d623",
+"say": "Basile a si pommes.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 7 citrons|.": {
+"h": "e9b55d1a96905729",
+"say": "Basile a sète citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 7 fraises|.": {
+"h": "1ef56bcef8504041",
+"say": "Basile a sète fraises.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 7 oranges|.": {
+"h": "eb7a9a0daba60f19",
+"say": "Basile a sète oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 7 poires|.": {
+"h": "42871a103cf761fd",
+"say": "Basile a sète poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 7 pommes|.": {
+"h": "42e8bdef35c8acce",
+"say": "Basile a sète pommes.",
 "per": 0.0,
 "spelling": null
 },
@@ -59975,15 +61487,105 @@
 "per": 0.0,
 "spelling": null
 },
+"basile a 8 biscuits|.": {
+"h": "d312e6b4df1d5d52",
+"say": "Basile a huit biscuits.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 8 bonbons pour le goûter|.": {
 "h": "b0f4b3fc4a6c41c0",
 "say": "Basile a huit bonbons pour le goûté.",
 "per": 0.0,
 "spelling": null
 },
+"basile a 8 bonbons|.": {
+"h": "b9ae464782202e5c",
+"say": "Basile a huit bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 citrons|.": {
+"h": "dd6499a4cc231acb",
+"say": "Basile a huit citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 fraises|.": {
+"h": "45a0de432f20ddd5",
+"say": "Basile a huit fraises.",
+"per": 0.0,
+"spelling": null
+},
 "basile a 8 gâteaux pour le goûter|.": {
 "h": "9a5139ac5071fcc7",
 "say": "Basile a huit gâteaux pour le goûté.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 gâteaux|.": {
+"h": "bb0e17b08df22ad2",
+"say": "Basile a huit gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 oranges|.": {
+"h": "88b62e8f69ee824e",
+"say": "Basile a huite oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 poires|.": {
+"h": "43a9e5b83782e0dd",
+"say": "Basile a huit poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 8 pommes|.": {
+"h": "6b076d4b186ef157",
+"say": "Basile a huit pommes.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 bonbons|.": {
+"h": "18869e610656ceec",
+"say": "Basile a neuf bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 citrons|.": {
+"h": "312372ca0c964805",
+"say": "Basile a neuf citrons.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 fraises|.": {
+"h": "127a299c6f222429",
+"say": "Basile a neuf fraises.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 oranges|.": {
+"h": "d99fcdac35e90d3d",
+"say": "Basile a neuf oranges.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 poires|.": {
+"h": "0d70586da1e98071",
+"say": "Basile a neuf poires.",
+"per": 0.0,
+"spelling": null
+},
+"basile a 9 pommes|.": {
+"h": "8d5639a2f7dcb81c",
+"say": "Basile a neuf pommes.",
+"per": 0.0,
+"spelling": null
+},
+"basile a une pomme|.": {
+"h": "0b36e18b11aee635",
+"say": "Basile a une pomme.",
 "per": 0.0,
 "spelling": null
 },
@@ -60006,9 +61608,9 @@
 "spelling": null
 },
 "basile voudrait 10 oranges|.": {
-"h": "b18a184549ef9886",
-"say": "Basile voudrait diz oranges.",
-"per": 0.0,
+"h": "21b63a6e9478167e",
+"say": "Basile voudrait dize oranges.",
+"per": 0.111,
 "spelling": null
 },
 "basile voudrait 10 poires|.": {
@@ -60186,21 +61788,21 @@
 "spelling": null
 },
 "basile voudrait 7 oranges|.": {
-"h": "683a505b1339e439",
-"say": "Basile voudrait sept oranges.",
+"h": "5aabe20de50bb54e",
+"say": "Basile voudrait sète oranges.",
 "per": 0.0,
 "spelling": null
 },
 "basile voudrait 7 poires|.": {
-"h": "ac43992afd44b7ac",
-"say": "Basile voudrait sept poires.",
+"h": "2aaf18c523229e24",
+"say": "Basile voudrait sète poires.",
 "per": 0.0,
 "spelling": null
 },
 "basile voudrait 7 pommes|.": {
-"h": "495aa059a72f508e",
-"say": "Basile voudrait sept pommes.",
-"per": 0.062,
+"h": "f2dfcc1a1c3c492e",
+"say": "Basile voudrait sète pommes.",
+"per": 0.0,
 "spelling": null
 },
 "basile voudrait 8 oranges|.": {
@@ -60455,6 +62057,12 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est déjà dans la maison|.": {
+"h": "048d9f57a74d60e4",
+"say": "c'est déjà dans la maison.",
+"per": 0.0,
+"spelling": null
+},
 "c'est le chiffre cinq|.": {
 "h": "9e2f113795558fb4",
 "say": "C'est le chiffre cinq.",
@@ -60521,6 +62129,84 @@
 "per": 0.0,
 "spelling": null
 },
+"ça c'est d'un seul côté|.": {
+"h": "2eb6516c5e3d6e99",
+"say": "Ça, c'est d'un seul côté.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est dans un seul panier|.": {
+"h": "c7767d81179c0a3d",
+"say": "Ça, c'est dans un seul panier.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le gâteau de kiki|.": {
+"h": "cf2ac62afe4943ae",
+"say": "Ça, c'est le gâteau de Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le gâteau de mona|.": {
+"h": "20806f3f6dd91a28",
+"say": "Ça, c'est le gâteau de Mona.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de biscuits que kiki croque|.": {
+"h": "8f91c9b00ffa1570",
+"say": "Ça, c'est le nombre de biscuits que Kiki croque.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de grenouilles qui arrivent|.": {
+"h": "ce47915e6abfd6d0",
+"say": "Ça, c'est le nombre de grenouilles qui arrivent.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de grenouilles qui plongent|.": {
+"h": "15b0eec595d6936a",
+"say": "Ça, c'est le nombre de grenouilles qui plongent.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de nénuphars|.": {
+"h": "5426242b44508a33",
+"say": "Ça, c'est le nombre de nénuphars.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de paniers|.": {
+"h": "1252a7919a971ff8",
+"say": "Ça, c'est le nombre de paniers.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de pommes qu'il cueille|.": {
+"h": "9dcb0ce626e91e42",
+"say": "Ça, c'est le nombre de pommes qu'il cueille.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est le nombre de pommes qu'il donne|.": {
+"h": "453015878c4e86d1",
+"say": "Ça, c'est le nombre de pommes qu'il donne.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est pour tout le monde|.": {
+"h": "e6d8517ee1914a4e",
+"say": "Ça, c'est pour tout le monde.",
+"per": 0.0,
+"spelling": null
+},
+"ça c'est sur un seul nénuphar|.": {
+"h": "e0ac922e170cd53e",
+"say": "Ça, c'est sur un seul nénuphar.",
+"per": 0.0,
+"spelling": null
+},
 "ça c'est tous les biscuits|.": {
 "h": "a705f8c1010bbabf",
 "say": "Ça, c'est tous les biscuits !",
@@ -60539,10 +62225,52 @@
 "per": 0.0,
 "spelling": null
 },
+"ça ce sont les gâteaux de kiki|.": {
+"h": "80ae0fc7b9c658e5",
+"say": "Ça, ce sont les gâteaux de Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont les gâteaux de mona|.": {
+"h": "aa5359a19693032f",
+"say": "Ça, ce sont les gâteaux de Mona.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont tous les biscuits|.": {
+"h": "56897ae1c54e3e9b",
+"say": "Ça, ce sont tous les biscuits.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont tous les bonbons|.": {
+"h": "7906160bd39ff7f9",
+"say": "Ça, ce sont tous les bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"ça ce sont tous les gâteaux|.": {
+"h": "044807d09649b20e",
+"say": "Ça, ce sont tous les gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"ça fait 1 et encore 1|.": {
+"h": "6ab164ee53ec28c1",
+"say": "Ça fait un, et encore un.",
+"per": 0.0,
+"spelling": null
+},
 "ça fait 1|.": {
 "h": "c2cf6e07757bbf8d",
 "say": "ça fait un.",
 "per": 0.0,
+"spelling": null
+},
+"ça fait 10 et encore 10|.": {
+"h": "0717ede1acbc20a5",
+"say": "Ça fait disse, et encore disse.",
+"per": 0.067,
 "spelling": null
 },
 "ça fait 10|.": {
@@ -60602,6 +62330,12 @@
 "ça fait 19|.": {
 "h": "b1cffe2b5f13c7ae",
 "say": "ça fait diz-neuf.",
+"per": 0.0,
+"spelling": null
+},
+"ça fait 2 et encore 2|.": {
+"h": "ad21c20092630e99",
+"say": "Ça fait deux, et encore deux.",
 "per": 0.0,
 "spelling": null
 },
@@ -60671,6 +62405,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ça fait 3 et encore 3|.": {
+"h": "0fdc11be013d474c",
+"say": "Ça fait trois, et encore trois.",
+"per": 0.0,
+"spelling": null
+},
 "ça fait 3|.": {
 "h": "31572f6347537396",
 "say": "ça fait trois.",
@@ -60734,6 +62474,12 @@
 "ça fait 39|.": {
 "h": "0e34a5e99db8fe6a",
 "say": "ça fait trente-neuf.",
+"per": 0.0,
+"spelling": null
+},
+"ça fait 4 et encore 4|.": {
+"h": "eb70064f0fc90cde",
+"say": "Ça fait quatre, et encore quatre.",
 "per": 0.0,
 "spelling": null
 },
@@ -60803,6 +62549,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ça fait 5 et encore 5|.": {
+"h": "6e8388b1e6dae6fb",
+"say": "Ça fait cinq, et encore cinq.",
+"per": 0.067,
+"spelling": null
+},
 "ça fait 5|.": {
 "h": "c7d7c6022dfd4c2a",
 "say": "ça fait cinq.",
@@ -60869,9 +62621,21 @@
 "per": 0.0,
 "spelling": null
 },
+"ça fait 6 et encore 6|.": {
+"h": "0efac32b377e0c54",
+"say": "Ça fait sisse, et encore sisse.",
+"per": 0.067,
+"spelling": null
+},
 "ça fait 6|.": {
 "h": "b67be2554e35a5e8",
 "say": "ça fait sisse.",
+"per": 0.0,
+"spelling": null
+},
+"ça fait 7 et encore 7|.": {
+"h": "dce55c9aaeb55049",
+"say": "Ça fait sept, et encore sept.",
 "per": 0.0,
 "spelling": null
 },
@@ -60881,9 +62645,21 @@
 "per": 0.0,
 "spelling": null
 },
+"ça fait 8 et encore 8|.": {
+"h": "a63e70a794d63a11",
+"say": "Ça fait huite, et encore huite.",
+"per": 0.0,
+"spelling": null
+},
 "ça fait 8|.": {
 "h": "877730eee2b2d701",
 "say": "ça fait huite.",
+"per": 0.0,
+"spelling": null
+},
+"ça fait 9 et encore 9|.": {
+"h": "b404d19db6f7444d",
+"say": "Ça fait neuf, et encore neuf.",
 "per": 0.0,
 "spelling": null
 },
@@ -61163,10 +62939,22 @@
 "per": 0.0,
 "spelling": null
 },
-"chaque sac contient 10 oranges|.": {
-"h": "624f2a1a2cfc6f8c",
-"say": "Chaque sac contient diz oranges.",
+"change un fruit de panier|,": {
+"h": "3b8988ba1da42178",
+"say": "Change un fruit de panier,",
 "per": 0.0,
+"spelling": null
+},
+"chaque étage fait 5|.": {
+"h": "696394493bf7a699",
+"say": "chaque étage fait cinq.",
+"per": 0.0,
+"spelling": null
+},
+"chaque sac contient 10 oranges|.": {
+"h": "6d3950ef4443282a",
+"say": "Chaque sac contient dize oranges.",
+"per": 0.105,
 "spelling": null
 },
 "chaque sac contient 10 poires|.": {
@@ -61332,21 +63120,21 @@
 "spelling": null
 },
 "cherche le panier où il y a sept oranges|.": {
-"h": "75f182acaa3eb02f",
-"say": "Cherche le panier où il y a sept oranges.",
-"per": 0.043,
+"h": "dbf95c1f1bbb066a",
+"say": "Cherche le panier où il y a sète oranges.",
+"per": 0.0,
 "spelling": null
 },
 "cherche le panier où il y a sept poires|.": {
-"h": "e441adb1bb982069",
-"say": "Cherche le panier où il y a sept poires.",
-"per": 0.043,
+"h": "22b7153311e79174",
+"say": "Cherche le panier où il y a sète poires.",
+"per": 0.0,
 "spelling": null
 },
 "cherche le panier où il y a sept pommes|.": {
-"h": "77952cba704c5543",
-"say": "Cherche le panier où il y a sept pommes.",
-"per": 0.045,
+"h": "efcb2094593ea5fb",
+"say": "Cherche le panier où il y a sète pommes.",
+"per": 0.0,
 "spelling": null
 },
 "cherche le panier où il y a six oranges|.": {
@@ -61415,6 +63203,12 @@
 "per": 0.071,
 "spelling": null
 },
+"combien d'oranges sont cachées|?": {
+"h": "751decd690d8597e",
+"say": "Combien d'oranges sont cachées ?",
+"per": 0.0,
+"spelling": null
+},
 "combien d'oranges vois-tu|?": {
 "h": "8f3f3270f755b43f",
 "say": "Combien d'oranges vois-tu ?",
@@ -61427,9 +63221,39 @@
 "per": 0.0,
 "spelling": null
 },
+"combien de biscuits aura mona|?": {
+"h": "66fc7c7afd400c9b",
+"say": "Combien de biscuits aura Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de biscuits reste-t-il|?": {
+"h": "7ad859996220aa31",
+"say": "Combien de biscuits reste-t-il ?",
+"per": 0.0,
+"spelling": null
+},
 "combien de bonbons aura chacun|?": {
 "h": "cd2100cd25e58815",
 "say": "combien de bonbons aura chacun ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de bonbons aura mona|?": {
+"h": "03bc41014ac7b9dd",
+"say": "Combien de bonbons aura Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de citrons sont cachés|?": {
+"h": "276ca08000d94484",
+"say": "Combien de citrons sont cachés ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de fraises sont cachées|?": {
+"h": "629488af9a84760f",
+"say": "Combien de fraises sont cachées ?",
 "per": 0.0,
 "spelling": null
 },
@@ -61439,15 +63263,63 @@
 "per": 0.0,
 "spelling": null
 },
+"combien de gâteaux aura mona|?": {
+"h": "1a800dc0a412ba82",
+"say": "Combien de gâteaux aura Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de gâteaux y a-t-il en tout|?": {
+"h": "d4dd8b62138503af",
+"say": "Combien de gâteaux y a-t-il en tout ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de grenouilles reste-t-il|?": {
+"h": "16c220695c4d8449",
+"say": "Combien de grenouilles reste-t-il ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de grenouilles y a-t-il en tout|?": {
+"h": "dd722c870d857981",
+"say": "Combien de grenouilles y a-t-il en tout ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de grenouilles y a-t-il maintenant|?": {
+"h": "703cbed7fc76b35c",
+"say": "Combien de grenouilles y a-t-il maintenant ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de points a-t-elle en tout|?": {
+"h": "4537ea5fb719dd3f",
+"say": "Combien de points a-t-elle en tout ?",
+"per": 0.0,
+"spelling": null
+},
 "combien de poires en tout|?": {
 "h": "e27c235f54d86f0c",
 "say": "Combien de poires en tout ?",
 "per": 0.067,
 "spelling": null
 },
+"combien de poires sont cachées|?": {
+"h": "40c8d128498020b9",
+"say": "Combien de poires sont cachées ?",
+"per": 0.0,
+"spelling": null
+},
 "combien de poires vois-tu|?": {
 "h": "b5445f0f204bced7",
 "say": "Combien de poires vois-tu ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de pommes a-t-il maintenant|?": {
+"h": "f47e46c844aa5ff5",
+"say": "Combien de pommes a-t-il maintenant ?",
 "per": 0.0,
 "spelling": null
 },
@@ -61457,9 +63329,27 @@
 "per": 0.0,
 "spelling": null
 },
+"combien de pommes reste-t-il à basile|?": {
+"h": "ce6924ea145d770e",
+"say": "Combien de pommes reste-t-il à Basile ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de pommes sont cachées|?": {
+"h": "10a3bd217b1ee669",
+"say": "Combien de pommes sont cachées ?",
+"per": 0.0,
+"spelling": null
+},
 "combien de pommes vois-tu|?": {
 "h": "c6b6f3f11da83352",
 "say": "Combien de pommes vois-tu ?",
+"per": 0.0,
+"spelling": null
+},
+"combien de pommes y a-t-il en tout|?": {
+"h": "f3002f12d8649a01",
+"say": "Combien de pommes y a-t-il en tout ?",
 "per": 0.0,
 "spelling": null
 },
@@ -61472,6 +63362,12 @@
 "combien pour un seul ami|?": {
 "h": "11397d5ad9e52d76",
 "say": "Combien pour un seul ami ?",
+"per": 0.0,
+"spelling": null
+},
+"combien y en a-t-il chez mona|?": {
+"h": "1cd141a02284dae0",
+"say": "Combien y en a-t-il chez Mona ?",
 "per": 0.0,
 "spelling": null
 },
@@ -61502,6 +63398,24 @@
 "compte à voix haute en ajoutant les pommes une par une|.": {
 "h": "0a1c9e0e76592da1",
 "say": "Compte à voix haute en ajoutant les pommes une par une.",
+"per": 0.0,
+"spelling": null
+},
+"compte aussi dans l'autre panier|.": {
+"h": "bed9123870ca1e33",
+"say": "Compte aussi dans l'autre panier.",
+"per": 0.0,
+"spelling": null
+},
+"compte d'abord ce que tu vois|.": {
+"h": "2d657005ab705914",
+"say": "Compte d'abord ce que tu vois.",
+"per": 0.0,
+"spelling": null
+},
+"compte dans un panier puis dans l'autre|.": {
+"h": "6a2d408b9446fb3a",
+"say": "Compte dans un panier, puis dans l'autre.",
 "per": 0.0,
 "spelling": null
 },
@@ -61547,6 +63461,24 @@
 "per": 0.0,
 "spelling": null
 },
+"compte les citrons|.": {
+"h": "65b763c27dfdade3",
+"say": "Compte les citrons.",
+"per": 0.0,
+"spelling": null
+},
+"compte les fraises|.": {
+"h": "3f5003559b781ef8",
+"say": "Compte les fraises.",
+"per": 0.0,
+"spelling": null
+},
+"compte les grenouilles un nénuphar après l'autre|.": {
+"h": "d5f375f0cf0a2bc4",
+"say": "Compte les grenouilles, un nénuphar après l'autre.",
+"per": 0.0,
+"spelling": null
+},
 "compte les oranges avec ton doigt une par une|.": {
 "h": "7141dc8a32c741de",
 "say": "Compte les oranges avec ton doigt, une par une.",
@@ -61577,10 +63509,28 @@
 "per": 0.0,
 "spelling": null
 },
+"compte les pommes un panier après l'autre|.": {
+"h": "6adc6a33b39cef2c",
+"say": "Compte les pommes, un panier après l'autre.",
+"per": 0.0,
+"spelling": null
+},
 "compte les pommes|.": {
 "h": "f21af66a79a6a030",
 "say": "Compte les pommes.",
 "per": 0.125,
+"spelling": null
+},
+"compte les ronds sur le chapeau|.": {
+"h": "0b9058e89a6a46ee",
+"say": "Compte les ronds sur le chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"compte les ronds vides|.": {
+"h": "cada221f10c5e8aa",
+"say": "Compte les ronds vides.",
+"per": 0.0,
 "spelling": null
 },
 "compte les sacs de dix|,": {
@@ -61595,15 +63545,309 @@
 "per": 0.0,
 "spelling": null
 },
+"compte seulement les biscuits qui restent|.": {
+"h": "2dc24e6b4103d22b",
+"say": "Compte seulement les biscuits qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"compte seulement les grenouilles qui restent|.": {
+"h": "35ffba3912623676",
+"say": "Compte seulement les grenouilles qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"compte seulement les pommes qui restent|.": {
+"h": "7227ab3ffccb58d5",
+"say": "Compte seulement les pommes qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"compte tous les gâteaux d'abord chez mona puis chez kiki|.": {
+"h": "55fac3cf1fef71cf",
+"say": "Compte tous les gâteaux, d'abord chez Mona, puis chez Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"compte tous les points|.": {
+"h": "68c0afbd30f64028",
+"say": "Compte tous les points.",
+"per": 0.0,
+"spelling": null
+},
+"compte toutes les grenouilles de l'étang|.": {
+"h": "42ed98f93918458e",
+"say": "Compte toutes les grenouilles de l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"compte toutes les pommes du panier|.": {
+"h": "9198ec2ab1a516b9",
+"say": "Compte toutes les pommes du panier.",
+"per": 0.0,
+"spelling": null
+},
+"compte-les tous|.": {
+"h": "5846c7412af6b333",
+"say": "Compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
 "continue comme ça|.": {
 "h": "d763fb2fea40a8e8",
 "say": "Continue comme ça !",
 "per": 0.0,
 "spelling": null
 },
+"continue de compter jusqu'à 10|.": {
+"h": "376c93280fbf0d19",
+"say": "Continue de compter, jusqu'à disse.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 3|.": {
+"h": "75a1b62635a19002",
+"say": "Continue de compter, jusqu'à trois.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 4|.": {
+"h": "79c965b94468f459",
+"say": "Continue de compter, jusqu'à quatre.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 5|.": {
+"h": "d3d28b915819d31f",
+"say": "Continue de compter, jusqu'à cinq.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 6|.": {
+"h": "80e94f7ebcebb340",
+"say": "Continue de compter, jusqu'à sisse.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 7|.": {
+"h": "dacc32c81214d6eb",
+"say": "Continue de compter, jusqu'à sept.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 8|.": {
+"h": "2f8e017db2b4a186",
+"say": "Continue de compter, jusqu'à huite.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter jusqu'à 9|.": {
+"h": "2fc496ab5a692cf4",
+"say": "Continue de compter, jusqu'à neuf.",
+"per": 0.0,
+"spelling": null
+},
+"continue de compter|,": {
+"h": "4a11a4bf000dea69",
+"say": "Continue de compter,",
+"per": 0.0,
+"spelling": null
+},
 "continue il manque encore un trait|.": {
 "h": "0efb24c19e70dae2",
 "say": "Continue, il manque encore un trait.",
+"per": 0.0,
+"spelling": null
+},
+"dans chaque panier il y a 2 pommes|.": {
+"h": "c1bc0fcc17bc777e",
+"say": "Dans chaque panier, il y a deux pommes.",
+"per": 0.0,
+"spelling": null
+},
+"dans chaque panier il y a 3 pommes|.": {
+"h": "f322dec9113c9cea",
+"say": "Dans chaque panier, il y a trois pommes.",
+"per": 0.0,
+"spelling": null
+},
+"dans chaque panier il y a 4 pommes|.": {
+"h": "317707acc6872360",
+"say": "Dans chaque panier, il y a quatre pommes.",
+"per": 0.0,
+"spelling": null
+},
+"dans chaque panier il y a 5 pommes|.": {
+"h": "49b05b4ed3826ffa",
+"say": "Dans chaque panier, il y a cinq pommes.",
+"per": 0.0,
+"spelling": null
+},
+"dans la maison du 10 chaque étage fait 10|.": {
+"h": "3b5e2a298e7810a0",
+"say": "Dans la maison du disse, chaque étage fait disse.",
+"per": 0.04,
+"spelling": null
+},
+"dans la maison du 5|,": {
+"h": "88df96e99954504d",
+"say": "Dans la maison du cinq,",
+"per": 0.0,
+"spelling": null
+},
+"dans la maison du 6 chaque étage fait 6|.": {
+"h": "5dcbc1d0d8fddb3c",
+"say": "Dans la maison du sisse, chaque étage fait sisse.",
+"per": 0.04,
+"spelling": null
+},
+"dans la maison du 7 chaque étage fait 7|.": {
+"h": "c2b0a9b5df2c347d",
+"say": "Dans la maison du sept, chaque étage fait sept.",
+"per": 0.0,
+"spelling": null
+},
+"dans la maison du 8 chaque étage fait 8|.": {
+"h": "3f35ecc7e9224d4f",
+"say": "Dans la maison du huite, chaque étage fait huite.",
+"per": 0.04,
+"spelling": null
+},
+"dans la maison du 9 chaque étage fait 9|.": {
+"h": "65f3d62bfda61c42",
+"say": "Dans la maison du neuf, chaque étage fait neuf.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 10|.": {
+"h": "4790e93fc9c30c11",
+"say": "Dans le panier bleu, il y en a disse.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 2|.": {
+"h": "b42bf0b41aa16538",
+"say": "Dans le panier bleu, il y en a deux.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 3|.": {
+"h": "2eb5b92bc2874a43",
+"say": "Dans le panier bleu, il y en a trois.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 4|.": {
+"h": "2b914576db3ffe57",
+"say": "Dans le panier bleu, il y en a quatre.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 5|.": {
+"h": "c9c708eae27ce5ad",
+"say": "Dans le panier bleu, il y en a cinq.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 6|.": {
+"h": "f90e59253b9cd680",
+"say": "Dans le panier bleu, il y en a sisse.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 7|.": {
+"h": "54607f0fe1771f9f",
+"say": "Dans le panier bleu, il y en a sept.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 8|.": {
+"h": "45779f49edce8b85",
+"say": "Dans le panier bleu, il y en a huite.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a 9|.": {
+"h": "5989c0cec627b516",
+"say": "Dans le panier bleu, il y en a neuf.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a un|.": {
+"h": "25a63a9b0ab7befd",
+"say": "Dans le panier bleu, il y en a un.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier bleu il y en a une|.": {
+"h": "08528e82ac97e21c",
+"say": "Dans le panier bleu, il y en a une.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 10|.": {
+"h": "1a18bb1af4cbfe26",
+"say": "Dans le panier orange, il y en a disse.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 2|.": {
+"h": "33d878f93ad3e418",
+"say": "Dans le panier orange, il y en a deux.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 3|.": {
+"h": "882040ee7fb7e34a",
+"say": "Dans le panier orange, il y en a trois.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 4|.": {
+"h": "b3a76b83da8c2118",
+"say": "Dans le panier orange, il y en a quatre.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 5|.": {
+"h": "9f6848e43c63335d",
+"say": "Dans le panier orange, il y en a cinq.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 6|.": {
+"h": "fea2c9a24a3c803d",
+"say": "Dans le panier orange, il y en a sisse.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 7|.": {
+"h": "6298e685814abc82",
+"say": "Dans le panier orange, il y en a sept.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 8|.": {
+"h": "e47ae2d532b9d9e4",
+"say": "Dans le panier orange, il y en a huite.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a 9|.": {
+"h": "96f4c00f3fd63406",
+"say": "Dans le panier orange, il y en a neuf.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a un|.": {
+"h": "4d89c7243494407b",
+"say": "Dans le panier orange, il y en a un.",
+"per": 0.0,
+"spelling": null
+},
+"dans le panier orange il y en a une|.": {
+"h": "766aa68007982407",
+"say": "Dans le panier orange, il y en a une.",
 "per": 0.0,
 "spelling": null
 },
@@ -61616,6 +63860,12 @@
 "de 2 en 2 1 3 5|.": {
 "h": "c574f81f37bd6c78",
 "say": "De deux en deux, un, trois, cinq…",
+"per": 0.0,
+"spelling": null
+},
+"de l'autre côté il y en a autant|.": {
+"h": "f57e45004589d790",
+"say": "De l'autre côté, il y en a autant.",
 "per": 0.0,
 "spelling": null
 },
@@ -61662,20 +63912,20 @@
 "spelling": null
 },
 "dix-sept c'est un sac de dix et sept oranges|.": {
-"h": "c0db439785021060",
-"say": "disse-sept, c'est un sac de disse et sept oranges.",
+"h": "df5932d78c180414",
+"say": "disse-sept, c'est un sac de disse et sète oranges.",
 "per": 0.077,
 "spelling": null
 },
 "dix-sept c'est un sac de dix et sept poires|.": {
-"h": "4a423e8d6a32ee8c",
-"say": "disse-sept, c'est un sac de disse et sept poires.",
+"h": "c79208302042a8a0",
+"say": "disse-sept, c'est un sac de disse et sète poires.",
 "per": 0.077,
 "spelling": null
 },
 "dix-sept c'est un sac de dix et sept pommes|.": {
-"h": "a1c81e95dae4dd56",
-"say": "disse-sept, c'est un sac de disse et sept pommes.",
+"h": "03a5ff89478383d9",
+"say": "disse-sept, c'est un sac de disse et sète pommes.",
 "per": 0.08,
 "spelling": null
 },
@@ -61749,6 +63999,12 @@
 "h": "a91daa60252b8b66",
 "say": "douze, c'est un sac de disse et deux pommes.",
 "per": 0.048,
+"spelling": null
+},
+"écoute cette petite histoire|.": {
+"h": "e94083f25c303135",
+"say": "Écoute cette petite histoire.",
+"per": 0.0,
 "spelling": null
 },
 "écris combien il y en a puis touche la coche|.": {
@@ -61829,6 +64085,60 @@
 "per": 0.0,
 "spelling": null
 },
+"essaie avec 2 dans le panier bleu|,": {
+"h": "31ef31cf1d63ce10",
+"say": "Essaie avec deux dans le panier bleu,",
+"per": 0.048,
+"spelling": null
+},
+"essaie avec 3 dans le panier bleu|,": {
+"h": "dc57b33cc44e1a25",
+"say": "Essaie avec trois dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec 4 dans le panier bleu|,": {
+"h": "abd36dcfc2ecf1e4",
+"say": "Essaie avec quatre dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec 5 dans le panier bleu|,": {
+"h": "d018dffeca85ac79",
+"say": "Essaie avec cinq dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec 6 dans le panier bleu|,": {
+"h": "fc01de235d946c64",
+"say": "Essaie avec si dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec le panier bleu tout vide|.": {
+"h": "006a934782828980",
+"say": "Essaie avec le panier bleu tout vide.",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec tout dans le panier bleu|.": {
+"h": "e6e2c4f89d871732",
+"say": "Essaie avec tout dans le panier bleu.",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec un seul dans le panier bleu|,": {
+"h": "9991e85f8ad5e205",
+"say": "Essaie avec un seul dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"essaie avec une seule dans le panier bleu|,": {
+"h": "cde829b26d9a8d48",
+"say": "Essaie avec une seule dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
 "essaie de passer sur les petits points|.": {
 "h": "39304be4082292e6",
 "say": "Essaie de passer sur les petits points.",
@@ -61844,6 +64154,12 @@
 "essaie de suivre les petits points sans gribouiller|.": {
 "h": "57becc0cfcedbdb9",
 "say": "Essaie de suivre les petits points, sans gribouiller.",
+"per": 0.0,
+"spelling": null
+},
+"et 0|,": {
+"h": "d0a7c7409ecbb6cd",
+"say": "et zéro,",
 "per": 0.0,
 "spelling": null
 },
@@ -61880,6 +64196,18 @@
 "et 1 pomme|.": {
 "h": "f509484d2d1edcc7",
 "say": "et une pomme.",
+"per": 0.0,
+"spelling": null
+},
+"et 1|,": {
+"h": "f72ac805a542d233",
+"say": "et un,",
+"per": 0.0,
+"spelling": null
+},
+"et 10|,": {
+"h": "d211759832c22be3",
+"say": "et disse,",
 "per": 0.0,
 "spelling": null
 },
@@ -62094,38 +64422,38 @@
 "spelling": null
 },
 "et 7 oranges|,": {
-"h": "82d2098311298c6a",
-"say": "et sept oranges,",
+"h": "2c7a548ecfc4d3b6",
+"say": "et sète oranges,",
 "per": 0.0,
 "spelling": null
 },
 "et 7 oranges|.": {
-"h": "7af408f5389104fc",
-"say": "et sept oranges.",
+"h": "2b270af2bbf99831",
+"say": "et sète oranges.",
 "per": 0.0,
 "spelling": null
 },
 "et 7 poires|,": {
-"h": "8062ec633619c9ad",
-"say": "et sept poires,",
+"h": "da209461fd9c86c8",
+"say": "et sète poires,",
 "per": 0.0,
 "spelling": null
 },
 "et 7 poires|.": {
-"h": "9b8e61a42c57b914",
-"say": "et sept poires.",
+"h": "62c0b0b1eb43ab74",
+"say": "et sète poires.",
 "per": 0.0,
 "spelling": null
 },
 "et 7 pommes|,": {
-"h": "ae8df5ecd2bb5a3b",
-"say": "et sept pommes,",
-"per": 0.143,
+"h": "f0eaf35b6c5501f7",
+"say": "et sète pommes,",
+"per": 0.0,
 "spelling": null
 },
 "et 7 pommes|.": {
-"h": "8f380c2ac79da4d0",
-"say": "et sept pommes.",
+"h": "9e219925618eae6a",
+"say": "et sète pommes.",
 "per": 0.0,
 "spelling": null
 },
@@ -62171,6 +64499,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et 8|,": {
+"h": "1eedae228bded617",
+"say": "et huite,",
+"per": 0.0,
+"spelling": null
+},
 "et 9 oranges|,": {
 "h": "ab0ceb3e188354a5",
 "say": "et neuf oranges,",
@@ -62207,6 +64541,42 @@
 "per": 0.0,
 "spelling": null
 },
+"et 9|,": {
+"h": "a8cd6e9f92d67cb8",
+"say": "et neuf,",
+"per": 0.0,
+"spelling": null
+},
+"et celui de kiki|?": {
+"h": "031b69bccf75a8e4",
+"say": "Et celui de Kiki ?",
+"per": 0.0,
+"spelling": null
+},
+"et celui de mona|?": {
+"h": "9d19dbda06c5b3e5",
+"say": "Et celui de Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"et ceux de kiki|?": {
+"h": "4458d8df98780ff4",
+"say": "Et ceux de Kiki ?",
+"per": 0.0,
+"spelling": null
+},
+"et ceux de mona|?": {
+"h": "83fd27730be32214",
+"say": "Et ceux de Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"et en tout|?": {
+"h": "b4faae4b5cfd34a2",
+"say": "Et en tout ?",
+"per": 0.0,
+"spelling": null
+},
 "et encore 1 bond|,": {
 "h": "fd0a2dba778419ec",
 "say": "et encore un bond,",
@@ -62240,6 +64610,12 @@
 "et kiki|.": {
 "h": "36437d4cd380b438",
 "say": "et Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"et le reste dans l'autre|.": {
+"h": "e47f9734ce6bc758",
+"say": "et le reste dans l'autre.",
 "per": 0.0,
 "spelling": null
 },
@@ -62297,6 +64673,18 @@
 "per": 0.0,
 "spelling": null
 },
+"et pour mona|?": {
+"h": "dbe6e4f8ca022c1a",
+"say": "Et pour Mona ?",
+"per": 0.0,
+"spelling": null
+},
+"et regarde ce que ça fait|.": {
+"h": "2993a88a194158fe",
+"say": "et regarde ce que ça fait.",
+"per": 0.0,
+"spelling": null
+},
 "et rico|,": {
 "h": "d8df4d617e4c5042",
 "say": "et Rico :",
@@ -62306,6 +64694,12 @@
 "et rico|.": {
 "h": "56fff1081a52d540",
 "say": "et Rico.",
+"per": 0.0,
+"spelling": null
+},
+"et tous les autres dans l'autre|.": {
+"h": "efcea448989a2507",
+"say": "et tous les autres dans l'autre.",
 "per": 0.0,
 "spelling": null
 },
@@ -62435,6 +64829,204 @@
 "per": 0.045,
 "spelling": null
 },
+"il en cache sous son chapeau|.": {
+"h": "3c81d8a9d624910a",
+"say": "Il en cache sous son chapeau.",
+"per": 0.0,
+"spelling": null
+},
+"il en cueille encore 2|.": {
+"h": "bcbb199a28f88ca7",
+"say": "Il en cueille encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"il en cueille encore 3|.": {
+"h": "f2f4dcc325a13b45",
+"say": "Il en cueille encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"il en cueille encore 4|.": {
+"h": "efc4ab67e793c7e1",
+"say": "Il en cueille encore quatre.",
+"per": 0.0,
+"spelling": null
+},
+"il en cueille encore 5|.": {
+"h": "43858b526036d7c5",
+"say": "Il en cueille encore cinq.",
+"per": 0.0,
+"spelling": null
+},
+"il en cueille encore une|.": {
+"h": "382a1ed3af3f5225",
+"say": "Il en cueille encore une.",
+"per": 0.0,
+"spelling": null
+},
+"il en donne 2 à rico|.": {
+"h": "15e3a1344ffbdef7",
+"say": "Il en donne deux à Rico.",
+"per": 0.0,
+"spelling": null
+},
+"il en donne 3 à rico|.": {
+"h": "332ff020a6506371",
+"say": "Il en donne trois à Rico.",
+"per": 0.062,
+"spelling": null
+},
+"il en donne 4 à rico|.": {
+"h": "a5e1e1eba17ebfae",
+"say": "Il en donne quatre à Rico.",
+"per": 0.0,
+"spelling": null
+},
+"il en donne 5 à rico|.": {
+"h": "ee65f5daabc41b58",
+"say": "Il en donne cinq à Rico.",
+"per": 0.0,
+"spelling": null
+},
+"il en donne la moitié à mona|.": {
+"h": "aa6211c09a5119c0",
+"say": "Il en donne la moitié à Mona.",
+"per": 0.0,
+"spelling": null
+},
+"il en donne une à rico|.": {
+"h": "3b33dd120bab3f05",
+"say": "Il en donne une à Rico.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 10|.": {
+"h": "1c114f242da3bd35",
+"say": "Il en faut disse.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 2|.": {
+"h": "4c50b88ec95a80a6",
+"say": "Il en faut deux.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 3|.": {
+"h": "9fa96526c4d3611b",
+"say": "Il en faut trois.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 4|.": {
+"h": "d0cca55d6786985a",
+"say": "Il en faut quatre.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 5|.": {
+"h": "4bf9b4e41ec003d8",
+"say": "Il en faut cinq.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 6|.": {
+"h": "e33b93a5d777375b",
+"say": "Il en faut sisse.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 7|.": {
+"h": "835019e23e427e39",
+"say": "Il en faut sept.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 8|.": {
+"h": "e9bf0a9f7d3684f9",
+"say": "Il en faut huite.",
+"per": 0.0,
+"spelling": null
+},
+"il en faut 9|.": {
+"h": "ea6e104b3102f1b0",
+"say": "Il en faut neuf.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 2|.": {
+"h": "7272c7b82fa878dc",
+"say": "Il en reste deux.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 3|.": {
+"h": "6b2f4b3533b6a0e6",
+"say": "Il en reste trois.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 4|.": {
+"h": "233dac6e820c77be",
+"say": "Il en reste quatre.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 5|.": {
+"h": "2db99ecb72208751",
+"say": "Il en reste cinq.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 6|.": {
+"h": "96dcac7a4f22b94b",
+"say": "Il en reste sisse.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 7|.": {
+"h": "cf17495f3729389b",
+"say": "Il en reste sept.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 8|.": {
+"h": "0ddf96af5bec669f",
+"say": "Il en reste huite.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste 9|.": {
+"h": "c059a5b0039481bb",
+"say": "Il en reste neuf.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste un seul|.": {
+"h": "5ea33cad43a3b990",
+"say": "Il en reste un seul.",
+"per": 0.0,
+"spelling": null
+},
+"il en reste une seule|.": {
+"h": "fc8cd94406427ec7",
+"say": "Il en reste une seule.",
+"per": 0.0,
+"spelling": null
+},
+"il les partage entre mona et rico autant pour chacun|.": {
+"h": "c81e45dc088ef86a",
+"say": "Il les partage entre Mona et Rico : autant pour chacun.",
+"per": 0.0,
+"spelling": null
+},
+"il les partage entre mona rico et kiki autant pour chacun|.": {
+"h": "6ce9ffa376acb27a",
+"say": "Il les partage entre Mona, Rico et Kiki : autant pour chacun.",
+"per": 0.0,
+"spelling": null
+},
 "il manque le sac de dix|.": {
 "h": "b98865289ad61776",
 "say": "Il manque le sac de disse.",
@@ -62456,6 +65048,36 @@
 "il n'y a pas assez de pommes dans ce panier|.": {
 "h": "3ac3e3c2566d9f05",
 "say": "Il n'y a pas assez de pommes dans ce panier.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas encore assez d'oranges|.": {
+"h": "dc39231969cfadb7",
+"say": "Il n'y a pas encore assez d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas encore assez de citrons|.": {
+"h": "500bd18ed1a2f50a",
+"say": "Il n'y a pas encore assez de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas encore assez de fraises|.": {
+"h": "428cb36746676edf",
+"say": "Il n'y a pas encore assez de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas encore assez de poires|.": {
+"h": "0a83b30f808d7258",
+"say": "Il n'y a pas encore assez de poires.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas encore assez de pommes|.": {
+"h": "99ca2fa38deef3d2",
+"say": "Il n'y a pas encore assez de pommes.",
 "per": 0.0,
 "spelling": null
 },
@@ -62640,20 +65262,20 @@
 "spelling": null
 },
 "il reste 7 biscuits à partager|.": {
-"h": "11aac742ec2c3d41",
-"say": "Il reste sept biscuits à partager.",
+"h": "dbf22f44ca5d3069",
+"say": "Il reste sète biscuits à partager.",
 "per": 0.0,
 "spelling": null
 },
 "il reste 7 bonbons à partager|.": {
-"h": "5fd270e2d7363656",
-"say": "Il reste sept bonbons à partager.",
+"h": "40099be4124aad02",
+"say": "Il reste sète bonbons à partager.",
 "per": 0.0,
 "spelling": null
 },
 "il reste 7 gâteaux à partager|.": {
-"h": "607fabd23cd21bc1",
-"say": "Il reste sept gâteaux à partager.",
+"h": "f845aa3cfc646d57",
+"say": "Il reste sète gâteaux à partager.",
 "per": 0.0,
 "spelling": null
 },
@@ -62696,6 +65318,12 @@
 "il y a 1 sac|,": {
 "h": "a8e6bab64ebe8e99",
 "say": "Il y a un sac,",
+"per": 0.0,
+"spelling": null
+},
+"il y a 10 biscuits dans l'assiette|.": {
+"h": "c8cc69e4fd273515",
+"say": "Il y a di biscuits dans l'assiette.",
 "per": 0.0,
 "spelling": null
 },
@@ -62807,6 +65435,42 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 10 grenouilles sur l'étang|.": {
+"h": "85406c4306b9cad8",
+"say": "Il y a di grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 2 biscuits dans l'assiette|.": {
+"h": "c6130bc804e77162",
+"say": "Il y a deux biscuits dans l'assiette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 2 citrons|.": {
+"h": "f20490994f1bc523",
+"say": "Il y a deux citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 2 fraises|.": {
+"h": "37ce18f05319fb43",
+"say": "Il y a deux fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 2 grenouilles sur l'étang|.": {
+"h": "a0fb9baed81bfa2c",
+"say": "Il y a deux grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 2 nénuphars|.": {
+"h": "134b3a9266ba5f7c",
+"say": "Il y a deux nénuphars.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 2 oranges|.": {
 "h": "f9ad58c593491671",
 "say": "Il y a deux oranges.",
@@ -62828,6 +65492,36 @@
 "il y a 2 sacs|,": {
 "h": "0e222cb5048657e5",
 "say": "Il y a deux sacs,",
+"per": 0.0,
+"spelling": null
+},
+"il y a 3 biscuits dans l'assiette|.": {
+"h": "eb379276d6bcf061",
+"say": "Il y a trois biscuits dans l'assiette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 3 citrons|.": {
+"h": "3d9bf05352e513a7",
+"say": "Il y a trois citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 3 fraises|.": {
+"h": "fcd5796acce86d71",
+"say": "Il y a trois fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 3 grenouilles sur l'étang|.": {
+"h": "31649be07314d798",
+"say": "Il y a trois grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 3 nénuphars|.": {
+"h": "f9c79dad3ccc127d",
+"say": "Il y a trois nénuphars.",
 "per": 0.0,
 "spelling": null
 },
@@ -62870,6 +65564,12 @@
 "il y a 3 sacs|,": {
 "h": "72a68e08cf7fcca3",
 "say": "Il y a trois sacs,",
+"per": 0.0,
+"spelling": null
+},
+"il y a 4 biscuits dans l'assiette|.": {
+"h": "c621a8565577ff2c",
+"say": "Il y a quatre biscuits dans l'assiette.",
 "per": 0.0,
 "spelling": null
 },
@@ -62945,6 +65645,18 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 4 citrons|.": {
+"h": "339cade5b0d95d31",
+"say": "Il y a quatre citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 4 fraises|.": {
+"h": "92e9921904b088b5",
+"say": "Il y a quatre fraises.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 4 gâteaux pour 2 amis|.": {
 "h": "ad6e9ff4f9d80dd0",
 "say": "Il y a quatre gâteaux pour deux amis.",
@@ -62978,6 +65690,18 @@
 "il y a 4 gâteaux pour rico|": {
 "h": "5097e85b6c673bc0",
 "say": "Il y a quatre gâteaux pour Rico",
+"per": 0.0,
+"spelling": null
+},
+"il y a 4 grenouilles sur l'étang|.": {
+"h": "fb6de51d338e2bd9",
+"say": "Il y a quatre grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 4 nénuphars|.": {
+"h": "51a678d24413d3eb",
+"say": "Il y a quatre nénuphars.",
 "per": 0.0,
 "spelling": null
 },
@@ -63023,9 +65747,45 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 5 biscuits dans l'assiette|.": {
+"h": "55e3e38ca487eb52",
+"say": "Il y a cinq biscuits dans l'assiette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 5 citrons|.": {
+"h": "4b4a53c51f41b31a",
+"say": "Il y a cinq citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 5 fraises|.": {
+"h": "7b9b73d2bb65033c",
+"say": "Il y a cinq fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 5 grenouilles sur l'étang|.": {
+"h": "71e25a6e9bccdc82",
+"say": "Il y a cinq grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 5 nénuphars|.": {
+"h": "e4ce88741336c9ef",
+"say": "Il y a cinq nénuphars.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 5 oranges dans la cagette|.": {
 "h": "25ccf74edb4878c7",
 "say": "Il y a cinq oranges dans la cagette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 5 oranges|.": {
+"h": "024ee2a19337d597",
+"say": "Il y a cinq oranges.",
 "per": 0.0,
 "spelling": null
 },
@@ -63035,15 +65795,33 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 5 poires|.": {
+"h": "331977fd604e4e76",
+"say": "Il y a cinq poires.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 5 pommes dans la cagette|.": {
 "h": "1d1b83ae35033165",
 "say": "Il y a cinq pommes dans la cagette.",
 "per": 0.0,
 "spelling": null
 },
+"il y a 5 pommes|.": {
+"h": "cf3199f59e6b78a6",
+"say": "Il y a cinq pommes.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 5 sacs|,": {
 "h": "ace0725fe6a9e953",
 "say": "Il y a cinq sacs,",
+"per": 0.0,
+"spelling": null
+},
+"il y a 6 biscuits dans l'assiette|.": {
+"h": "b9e69b38845a6d32",
+"say": "Il y a si biscuits dans l'assiette.",
 "per": 0.0,
 "spelling": null
 },
@@ -63191,6 +65969,18 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 6 citrons|.": {
+"h": "788ead0615578fdc",
+"say": "Il y a si citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 6 fraises|.": {
+"h": "58cc07f9c67dd398",
+"say": "Il y a si fraises.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 6 gâteaux pour 2 amis|.": {
 "h": "a43ba08e8a5c9a6e",
 "say": "Il y a si gâteaux pour deux amis.",
@@ -63263,9 +66053,21 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 6 grenouilles sur l'étang|.": {
+"h": "bd573c0cf9638c82",
+"say": "Il y a si grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 6 oranges dans la cagette|.": {
 "h": "8136696ccf0fe5bc",
 "say": "Il y a siz oranges dans la cagette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 6 oranges|.": {
+"h": "2172c3da9ba4d7fb",
+"say": "Il y a siz oranges.",
 "per": 0.0,
 "spelling": null
 },
@@ -63275,27 +66077,87 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 6 poires|.": {
+"h": "db0544e10c58445f",
+"say": "Il y a si poires.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 6 pommes dans la cagette|.": {
 "h": "d7408cd88bf02fed",
 "say": "Il y a si pommes dans la cagette.",
 "per": 0.0,
 "spelling": null
 },
+"il y a 6 pommes|.": {
+"h": "85a03a3148c552c8",
+"say": "Il y a si pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 biscuits dans l'assiette|.": {
+"h": "d8aa90b60c34fb74",
+"say": "Il y a sète biscuits dans l'assiette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 citrons|.": {
+"h": "6744a7ad7de7bd12",
+"say": "Il y a sète citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 fraises|.": {
+"h": "b1f6f6f636744a0b",
+"say": "Il y a sète fraises.",
+"per": 0.091,
+"spelling": null
+},
+"il y a 7 grenouilles sur l'étang|.": {
+"h": "a6018836bb869fca",
+"say": "Il y a sète grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
 "il y a 7 oranges dans la cagette|.": {
-"h": "8bc218c5694a1fb6",
-"say": "Il y a sept oranges dans la cagette.",
+"h": "c9d4aff3bef9b7c5",
+"say": "Il y a sète oranges dans la cagette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 oranges|.": {
+"h": "ae5b8153d8a87577",
+"say": "Il y a sète oranges.",
 "per": 0.0,
 "spelling": null
 },
 "il y a 7 poires dans la cagette|.": {
-"h": "78ab6c82f82d3de6",
-"say": "Il y a sept poires dans la cagette.",
-"per": 0.05,
+"h": "25e8449cab5c58ad",
+"say": "Il y a sète poires dans la cagette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 poires|.": {
+"h": "4fb80a993fa5564a",
+"say": "Il y a sète poires.",
+"per": 0.0,
 "spelling": null
 },
 "il y a 7 pommes dans la cagette|.": {
-"h": "b397bab7d8a8165c",
-"say": "Il y a sept pommes dans la cagette.",
+"h": "fdf9fcd2307377b3",
+"say": "Il y a sète pommes dans la cagette.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 7 pommes|.": {
+"h": "73c58e40ccffa30e",
+"say": "Il y a sète pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a 8 biscuits dans l'assiette|.": {
+"h": "288e8ec7643afaaa",
+"say": "Il y a huit biscuits dans l'assiette.",
 "per": 0.0,
 "spelling": null
 },
@@ -63407,6 +66269,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 8 grenouilles sur l'étang|.": {
+"h": "1b7e323f8327d48f",
+"say": "Il y a huit grenouilles sur l'étang.",
+"per": 0.053,
+"spelling": null
+},
 "il y a 8 oranges dans la cagette|.": {
 "h": "5413d040db9079c1",
 "say": "Il y a huite oranges dans la cagette.",
@@ -63423,6 +66291,12 @@
 "h": "e9f93fcea1cc84c5",
 "say": "Il y a huit pommes dans la cagette.",
 "per": 0.0,
+"spelling": null
+},
+"il y a 9 biscuits dans l'assiette|.": {
+"h": "9d0029598ceb38c4",
+"say": "Il y a neuf biscuits dans l'assiette.",
+"per": 0.048,
 "spelling": null
 },
 "il y a 9 biscuits pour 3 amis|.": {
@@ -63533,6 +66407,132 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a 9 grenouilles sur l'étang|.": {
+"h": "8953b8e0f7fc5fa1",
+"say": "Il y a neuf grenouilles sur l'étang.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant d'oranges que de citrons|.": {
+"h": "001529d6813037da",
+"say": "Il y a autant d'oranges que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant d'oranges que de fraises|.": {
+"h": "457284a99494cb4a",
+"say": "Il y a autant d'oranges que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant d'oranges que de poires|.": {
+"h": "306cb0a74996d344",
+"say": "Il y a autant d'oranges que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant d'oranges que de pommes|.": {
+"h": "7cfda4a29f545022",
+"say": "Il y a autant d'oranges que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de citrons que d'oranges|.": {
+"h": "fdd1034792d6bc4a",
+"say": "Il y a autant de citrons que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de citrons que de fraises|.": {
+"h": "0b9b6ca4ebc78460",
+"say": "Il y a autant de citrons que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de citrons que de poires|.": {
+"h": "534ec29e226d8fbd",
+"say": "Il y a autant de citrons que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de citrons que de pommes|.": {
+"h": "d0aa122b0739eed3",
+"say": "Il y a autant de citrons que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de fraises que d'oranges|.": {
+"h": "ae6cd7de4dfaa900",
+"say": "Il y a autant de fraises que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de fraises que de citrons|.": {
+"h": "9a5a7e3279d3cc5e",
+"say": "Il y a autant de fraises que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de fraises que de poires|.": {
+"h": "370d717283f7cb23",
+"say": "Il y a autant de fraises que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de fraises que de pommes|.": {
+"h": "68d7b3e2bdbeb8c4",
+"say": "Il y a autant de fraises que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de poires que d'oranges|.": {
+"h": "4e59f8713d9f95f7",
+"say": "Il y a autant de poires que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de poires que de citrons|.": {
+"h": "dd3866bf67d861b3",
+"say": "Il y a autant de poires que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de poires que de fraises|.": {
+"h": "472cc54b22605313",
+"say": "Il y a autant de poires que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de poires que de pommes|.": {
+"h": "61319e12f97da655",
+"say": "Il y a autant de poires que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de pommes que d'oranges|.": {
+"h": "5cbc48e33cb4830a",
+"say": "Il y a autant de pommes que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de pommes que de citrons|.": {
+"h": "cd290c51f28c7a9b",
+"say": "Il y a autant de pommes que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de pommes que de fraises|.": {
+"h": "1f71ea505a16e743",
+"say": "Il y a autant de pommes que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"il y a autant de pommes que de poires|.": {
+"h": "abe27afe5ffac418",
+"say": "Il y a autant de pommes que de poires.",
+"per": 0.0,
+"spelling": null
+},
 "il y a cinq oranges|.": {
 "h": "024ee2a19337d597",
 "say": "Il y a cinq oranges.",
@@ -63548,6 +66548,60 @@
 "il y a cinq pommes|.": {
 "h": "cf3199f59e6b78a6",
 "say": "Il y a cinq pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 1|.": {
+"h": "480f0793bbf707f0",
+"say": "Il y a déjà un.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 2|.": {
+"h": "58371d23e1514f45",
+"say": "Il y a déjà deux.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 3|.": {
+"h": "036afd59c2ce1e94",
+"say": "Il y a déjà trois.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 4|.": {
+"h": "83b340c25c5070c4",
+"say": "Il y a déjà quatre.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 5|.": {
+"h": "2255a30ec1f42ba0",
+"say": "Il y a déjà cinq.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 6|.": {
+"h": "6076aa6d798ef806",
+"say": "Il y a déjà sisse.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 7|.": {
+"h": "91783d24f43f5daf",
+"say": "Il y a déjà sept.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 8|.": {
+"h": "4c207b4abb67c6e0",
+"say": "Il y a déjà huite.",
+"per": 0.0,
+"spelling": null
+},
+"il y a déjà 9|.": {
+"h": "c84d5ca1af2ed564",
+"say": "Il y a déjà neuf.",
 "per": 0.0,
 "spelling": null
 },
@@ -63605,6 +66659,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a plusieurs façons|.": {
+"h": "beb1ae98767db53b",
+"say": "Il y a plusieurs façons.",
+"per": 0.0,
+"spelling": null
+},
 "il y a quatre oranges|.": {
 "h": "adb357a1e8e64c4a",
 "say": "Il y a quatre oranges.",
@@ -63624,21 +66684,21 @@
 "spelling": null
 },
 "il y a sept oranges|.": {
-"h": "a52f5bbb2903ffc5",
-"say": "Il y a sept oranges.",
+"h": "ae5b8153d8a87577",
+"say": "Il y a sète oranges.",
 "per": 0.0,
 "spelling": null
 },
 "il y a sept poires|.": {
-"h": "810a916b358cc392",
-"say": "Il y a sept poires.",
+"h": "4fb80a993fa5564a",
+"say": "Il y a sète poires.",
 "per": 0.0,
 "spelling": null
 },
 "il y a sept pommes|.": {
-"h": "79375fecb79b641e",
-"say": "Il y a sept pommes.",
-"per": 0.1,
+"h": "73c58e40ccffa30e",
+"say": "Il y a sète pommes.",
+"per": 0.0,
 "spelling": null
 },
 "il y a six oranges|.": {
@@ -63677,6 +66737,24 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a trop d'oranges|.": {
+"h": "3e6913c16d73f3bf",
+"say": "Il y a trop d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"il y a trop de citrons|.": {
+"h": "d4efb516d1a32199",
+"say": "Il y a trop de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"il y a trop de fraises|.": {
+"h": "7e8a2719afb28ebe",
+"say": "Il y a trop de fraises.",
+"per": 0.0,
+"spelling": null
+},
 "il y a trop de oranges dans ce panier|.": {
 "h": "7823e9f22c0c59c4",
 "say": "Il y a trop de oranges dans ce panier.",
@@ -63689,9 +66767,27 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a trop de poires|.": {
+"h": "87b79de04d0c4d21",
+"say": "Il y a trop de poires.",
+"per": 0.0,
+"spelling": null
+},
 "il y a trop de pommes dans ce panier|.": {
 "h": "db043ab129666068",
 "say": "Il y a trop de pommes dans ce panier.",
+"per": 0.0,
+"spelling": null
+},
+"il y a trop de pommes|.": {
+"h": "aa237059977cca7c",
+"say": "Il y a trop de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"il y a une grenouille sur l'étang|.": {
+"h": "17fe437d4db1c006",
+"say": "Il y a une grenouille sur l'étang.",
 "per": 0.0,
 "spelling": null
 },
@@ -63734,6 +66830,24 @@
 "il y en a assez dans le panier pour en redonner un à chacun|.": {
 "h": "c63fc8a790103afc",
 "say": "Il y en a assez dans le panier pour en redonner un à chacun !",
+"per": 0.0,
+"spelling": null
+},
+"il y en a autant touche le bouton vert|.": {
+"h": "36465b5b267b958f",
+"say": "Il y en a autant, touche le bouton vert.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a moins que ça|.": {
+"h": "de8278993e63836c",
+"say": "Il y en a moins que ça.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a plus que ça|.": {
+"h": "0ba13cb8800c3b49",
+"say": "Il y en a plus que ça.",
 "per": 0.0,
 "spelling": null
 },
@@ -63809,9 +66923,129 @@
 "per": 0.0,
 "spelling": null
 },
+"jusqu'à 10|.": {
+"h": "d9090d8df85c077f",
+"say": "jusqu'à disse.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 2|.": {
+"h": "dd470caf9cb8c5d1",
+"say": "jusqu'à deux.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 3|.": {
+"h": "5f2be400d09464a6",
+"say": "jusqu'à trois.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 4|.": {
+"h": "e9cbf2bf726c4458",
+"say": "jusqu'à quatre.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 5|.": {
+"h": "8529078cec9578c7",
+"say": "jusqu'à cinq.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 6|.": {
+"h": "6c0a41559ea5222e",
+"say": "jusqu'à sisse.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 7|.": {
+"h": "f5f7036b914e56a4",
+"say": "jusqu'à sept.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 8|.": {
+"h": "fe87716780177aab",
+"say": "jusqu'à huite.",
+"per": 0.0,
+"spelling": null
+},
+"jusqu'à 9|.": {
+"h": "70872339145c7f7e",
+"say": "jusqu'à neuf.",
+"per": 0.0,
+"spelling": null
+},
+"kiki apporte 2 gâteaux|.": {
+"h": "b6e563c9ebefbf2f",
+"say": "Kiki apporte deux gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"kiki apporte 3 gâteaux|.": {
+"h": "e68b424da661865f",
+"say": "Kiki apporte trois gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"kiki apporte 4 gâteaux|.": {
+"h": "7a28c35ba568024c",
+"say": "Kiki apporte quatre gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"kiki apporte 5 gâteaux|.": {
+"h": "f743875a33b5e5bd",
+"say": "Kiki apporte cinq gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"kiki apporte un gâteau|.": {
+"h": "1cccc9fd22f7d72b",
+"say": "Kiki apporte un gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"kiki en croque 2|.": {
+"h": "ee6bb267bc51d682",
+"say": "Kiki en croque deux.",
+"per": 0.0,
+"spelling": null
+},
+"kiki en croque 3|.": {
+"h": "8a8d763909926f72",
+"say": "Kiki en croque trois.",
+"per": 0.0,
+"spelling": null
+},
+"kiki en croque 4|.": {
+"h": "4c42c341afe3af24",
+"say": "Kiki en croque quatre.",
+"per": 0.0,
+"spelling": null
+},
+"kiki en croque 5|.": {
+"h": "e56c16f5fb6c6567",
+"say": "Kiki en croque cinq.",
+"per": 0.0,
+"spelling": null
+},
+"kiki en croque un|.": {
+"h": "1c0373314cce7cbe",
+"say": "Kiki en croque un.",
+"per": 0.0,
+"spelling": null
+},
 "kiki|": {
 "h": "ef6ff6dc70379c8e",
 "say": "Kiki",
+"per": 0.0,
+"spelling": null
+},
+"la coccinelle a autant de points de chaque côté|.": {
+"h": "d67175d623814299",
+"say": "La coccinelle a autant de points de chaque côté.",
 "per": 0.0,
 "spelling": null
 },
@@ -63953,6 +67187,48 @@
 "per": 0.0,
 "spelling": null
 },
+"la maison est pleine|.": {
+"h": "661ab6553fee93b0",
+"say": "La maison est pleine.",
+"per": 0.0,
+"spelling": null
+},
+"la moitié c'est une part|.": {
+"h": "c509c968af6edde5",
+"say": "La moitié, c'est une part.",
+"per": 0.0,
+"spelling": null
+},
+"la moitié de 10 c'est 5|.": {
+"h": "272745eeccadfc77",
+"say": "La moitié de disse, c'est cinq.",
+"per": 0.056,
+"spelling": null
+},
+"la moitié de 2 c'est 1|.": {
+"h": "4503f5826ce8de64",
+"say": "La moitié de deux, c'est un.",
+"per": 0.0,
+"spelling": null
+},
+"la moitié de 4 c'est 2|.": {
+"h": "ae295c8885747063",
+"say": "La moitié de quatre, c'est deux.",
+"per": 0.0,
+"spelling": null
+},
+"la moitié de 6 c'est 3|.": {
+"h": "20f090608c4f74a5",
+"say": "La moitié de sisse, c'est trois.",
+"per": 0.053,
+"spelling": null
+},
+"la moitié de 8 c'est 4|.": {
+"h": "7c95b587d4f56bcd",
+"say": "La moitié de huite, c'est quatre.",
+"per": 0.105,
+"spelling": null
+},
 "le 1 c'est juste après le 0|.": {
 "h": "d8f0f7eb7d16eb62",
 "say": "Le un, c'est juste après le zéro.",
@@ -63977,6 +67253,60 @@
 "per": 0.0,
 "spelling": null
 },
+"le 11|.": {
+"h": "27b75413c80bf95a",
+"say": "Le honnze.",
+"per": 0.222,
+"spelling": null
+},
+"le 12|.": {
+"h": "9c780a4a86b171ff",
+"say": "Le douze.",
+"per": 0.0,
+"spelling": null
+},
+"le 13|.": {
+"h": "7ccd03910dcc01ae",
+"say": "Le treize.",
+"per": 0.0,
+"spelling": null
+},
+"le 14|.": {
+"h": "ca18496174b29f52",
+"say": "Le quatorze.",
+"per": 0.0,
+"spelling": null
+},
+"le 15|.": {
+"h": "86ad92342eb0ca2b",
+"say": "Le quinze.",
+"per": 0.0,
+"spelling": null
+},
+"le 16|.": {
+"h": "056ecae85b10c615",
+"say": "Le seize.",
+"per": 0.0,
+"spelling": null
+},
+"le 17|.": {
+"h": "1426a8976837d6b2",
+"say": "Le disse-sept.",
+"per": 0.083,
+"spelling": null
+},
+"le 18|.": {
+"h": "e5e197a3482eeacf",
+"say": "Le diz-huite.",
+"per": 0.0,
+"spelling": null
+},
+"le 19|.": {
+"h": "e3905ec01eca95b0",
+"say": "Le diz-neuf.",
+"per": 0.0,
+"spelling": null
+},
 "le 2 c'est juste après le 1|.": {
 "h": "1579651074694b07",
 "say": "Le deux, c'est juste après le un.",
@@ -63986,6 +67316,24 @@
 "le 2|.": {
 "h": "57d509d6ff981016",
 "say": "le deux !",
+"per": 0.0,
+"spelling": null
+},
+"le 20|.": {
+"h": "3f2c46b50a4dfcd8",
+"say": "Le vin.",
+"per": 0.0,
+"spelling": null
+},
+"le 21|.": {
+"h": "2aa0140b3bf72d03",
+"say": "Le vinté un.",
+"per": 0.0,
+"spelling": null
+},
+"le 22|.": {
+"h": "1d3ce40f6c1d996f",
+"say": "Le vinte-deux.",
 "per": 0.0,
 "spelling": null
 },
@@ -64073,9 +67421,87 @@
 "per": 0.0,
 "spelling": null
 },
+"le bon nombre c'est celui qui brille|.": {
+"h": "bc4760c636060a2a",
+"say": "Le bon nombre, c'est celui qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le bon panier c'est celui qui brille|.": {
+"h": "98cf5d0fc838671e",
+"say": "Le bon panier, c'est celui qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 1 c'est 2|.": {
+"h": "0f9d364be21156e5",
+"say": "Le double de un, c'est deux.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 10 c'est 20|.": {
+"h": "361657586d151cab",
+"say": "Le double de disse, c'est vin.",
+"per": 0.2,
+"spelling": null
+},
+"le double de 2 c'est 4|.": {
+"h": "93316f2aa47ffee9",
+"say": "Le double de deux, c'est quatre.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 3 c'est 6|.": {
+"h": "bef3d3ef0a820e4d",
+"say": "Le double de trois, c'est sisse.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 4 c'est 8|.": {
+"h": "9cf02eb56fb1ec46",
+"say": "Le double de quatre, c'est huite.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 5 c'est 10|.": {
+"h": "48e2debe2df60501",
+"say": "Le double de cinq, c'est disse.",
+"per": 0.125,
+"spelling": null
+},
+"le double de 6 c'est 12|.": {
+"h": "fc1d896dd5e9e9fd",
+"say": "Le double de sisse, c'est douze.",
+"per": 0.062,
+"spelling": null
+},
+"le double de 7 c'est 14|.": {
+"h": "c18ae2cb11d5dffb",
+"say": "Le double de sept, c'est quatorze.",
+"per": 0.0,
+"spelling": null
+},
+"le double de 8 c'est 16|.": {
+"h": "5703887d9a6a93a6",
+"say": "Le double de huite, c'est seize.",
+"per": 0.062,
+"spelling": null
+},
+"le double de 9 c'est 18|.": {
+"h": "0485bdc73e7ac1a0",
+"say": "Le double de neuf, c'est diz-huite.",
+"per": 0.0,
+"spelling": null
+},
 "le marché de basile pour compter les fruits|.": {
 "h": "ed5e5360731aab52",
 "say": "Le marché de Basile, pour compter les fruits.",
+"per": 0.0,
+"spelling": null
+},
+"le panier de basile est plein|.": {
+"h": "cdfe20d7db30de04",
+"say": "Le panier de Basile est plein.",
 "per": 0.0,
 "spelling": null
 },
@@ -64088,6 +67514,12 @@
 "les chiffres de basile pour apprendre à écrire les chiffres|.": {
 "h": "86dc27edcb8fa33d",
 "say": "Les chiffres de Basile, pour apprendre à écrire les chiffres.",
+"per": 0.0,
+"spelling": null
+},
+"les défis de basile pour comparer partager et trouver combien|.": {
+"h": "3ba65f279b6f1c0b",
+"say": "Les défis de Basile, pour comparer, partager, et trouver combien.",
 "per": 0.0,
 "spelling": null
 },
@@ -64106,6 +67538,438 @@
 "les trous qui brillent sont vides|.": {
 "h": "2d08eade03d77df3",
 "say": "Les trous qui brillent sont vides.",
+"per": 0.0,
+"spelling": null
+},
+"lève 10 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "39603841df97a412",
+"say": "Lève di doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 10 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "d1ff882c16c65f52",
+"say": "Lève di doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 10 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "2a903323500b89c9",
+"say": "Lève di doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 10 doigts baisse 5 doigts et compte ceux qui restent|.": {
+"h": "b9d81a45244a09e7",
+"say": "Lève di doigts, baisse cinq doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 10 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "16159b476ff5393f",
+"say": "Lève di doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "2a9058e27498b71c",
+"say": "Lève deux doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts pour chaque nénuphar puis compte-les tous|.": {
+"h": "ed21f24a5b05670b",
+"say": "Lève deux doigts pour chaque nénuphar, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts pour chaque panier puis compte-les tous|.": {
+"h": "fcb96540c2887ba8",
+"say": "Lève deux doigts pour chaque panier, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts puis encore 2|.": {
+"h": "9b11aed181053f95",
+"say": "Lève deux doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts puis encore 3|.": {
+"h": "905302838ff61fe0",
+"say": "Lève deux doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 2 doigts puis encore un|.": {
+"h": "7aadba867d6e09e2",
+"say": "Lève deux doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "06b164766624d901",
+"say": "Lève trois doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "190164207124503a",
+"say": "Lève trois doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts pour chaque nénuphar puis compte-les tous|.": {
+"h": "0ba7d5ce19533887",
+"say": "Lève trois doigts pour chaque nénuphar, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts pour chaque panier puis compte-les tous|.": {
+"h": "62f01054faa6f6b3",
+"say": "Lève trois doigts pour chaque panier, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts puis encore 2|.": {
+"h": "c82af44218144c50",
+"say": "Lève trois doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts puis encore 3|.": {
+"h": "591f06cc353fd331",
+"say": "Lève trois doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts puis encore 4|.": {
+"h": "149deed4899e0bbf",
+"say": "Lève trois doigts, puis encore quatre.",
+"per": 0.0,
+"spelling": null
+},
+"lève 3 doigts puis encore un|.": {
+"h": "326dba2a4a88511d",
+"say": "Lève trois doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "4ee5d76caa345b13",
+"say": "Lève quatre doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "e32143e9cf91f95a",
+"say": "Lève quatre doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "c76fd8365fee25d4",
+"say": "Lève quatre doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts pour chaque nénuphar puis compte-les tous|.": {
+"h": "356528893d8577fc",
+"say": "Lève quatre doigts pour chaque nénuphar, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts pour chaque panier puis compte-les tous|.": {
+"h": "39dbe91fbc3acd88",
+"say": "Lève quatre doigts pour chaque panier, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts puis encore 2|.": {
+"h": "d7d4a1f061d15641",
+"say": "Lève quatre doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts puis encore 3|.": {
+"h": "6a25f45367a7acbd",
+"say": "Lève quatre doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts puis encore 4|.": {
+"h": "e77bd76f2f99ff59",
+"say": "Lève quatre doigts, puis encore quatre.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts puis encore 5|.": {
+"h": "a4fdcacab3f7ed6f",
+"say": "Lève quatre doigts, puis encore cinq.",
+"per": 0.0,
+"spelling": null
+},
+"lève 4 doigts puis encore un|.": {
+"h": "4c4fb969e1af0ece",
+"say": "Lève quatre doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "c8aed370daf42996",
+"say": "Lève cinq doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "38ef3f2df642cdf9",
+"say": "Lève cinq doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "acc9cbe6e13679f3",
+"say": "Lève cinq doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "1ee2ac8e6bc86089",
+"say": "Lève cinq doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts pour chaque nénuphar puis compte-les tous|.": {
+"h": "01827ca79f695822",
+"say": "Lève cinq doigts pour chaque nénuphar, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts pour chaque panier puis compte-les tous|.": {
+"h": "70c9a79a543bcbb3",
+"say": "Lève cinq doigts pour chaque panier, puis compte-les tous.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts puis encore 2|.": {
+"h": "976c025873496c89",
+"say": "Lève cinq doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts puis encore 3|.": {
+"h": "e5c3a7c0990fe7d7",
+"say": "Lève cinq doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts puis encore 4|.": {
+"h": "073824e33e8771d2",
+"say": "Lève cinq doigts, puis encore quatre.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts puis encore 5|.": {
+"h": "db3b661d8692ef04",
+"say": "Lève cinq doigts, puis encore cinq.",
+"per": 0.0,
+"spelling": null
+},
+"lève 5 doigts puis encore un|.": {
+"h": "f804a7fb35c51ea2",
+"say": "Lève cinq doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "bd30f48e9becb940",
+"say": "Lève si doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "9d1a700a499ff54b",
+"say": "Lève si doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "ef205e5c5d6b1596",
+"say": "Lève si doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.032,
+"spelling": null
+},
+"lève 6 doigts baisse 5 doigts et compte ceux qui restent|.": {
+"h": "3f13a4f8130d318a",
+"say": "Lève si doigts, baisse cinq doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "a6b9be9352a9a270",
+"say": "Lève si doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts puis encore 2|.": {
+"h": "fdba57c6e9564235",
+"say": "Lève si doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts puis encore 3|.": {
+"h": "c93d41bcaffcf34f",
+"say": "Lève si doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts puis encore 4|.": {
+"h": "7ae155a486722795",
+"say": "Lève si doigts, puis encore quatre.",
+"per": 0.0,
+"spelling": null
+},
+"lève 6 doigts puis encore un|.": {
+"h": "fd38d901315fc4b7",
+"say": "Lève si doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "bf0695249c22780b",
+"say": "Lève sète doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "339ee2f1f5ad6ec9",
+"say": "Lève sète doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "34add2865830fbed",
+"say": "Lève sète doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts baisse 5 doigts et compte ceux qui restent|.": {
+"h": "e7969df4a499016e",
+"say": "Lève sète doigts, baisse cinq doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "246042cdbbcbf33d",
+"say": "Lève sète doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts puis encore 2|.": {
+"h": "184573473042ba84",
+"say": "Lève sète doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts puis encore 3|.": {
+"h": "0bf4fca75a5dac6f",
+"say": "Lève sète doigts, puis encore trois.",
+"per": 0.0,
+"spelling": null
+},
+"lève 7 doigts puis encore un|.": {
+"h": "804b058a2c3ca908",
+"say": "Lève sète doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "2ed691853c58a254",
+"say": "Lève huit doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "e5bafc696747ae16",
+"say": "Lève huit doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "7eaf64a87476436c",
+"say": "Lève huit doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts baisse 5 doigts et compte ceux qui restent|.": {
+"h": "9528b3240208751f",
+"say": "Lève huit doigts, baisse cinq doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "86e4e00e20cc1195",
+"say": "Lève huit doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts puis encore 2|.": {
+"h": "2ae4f5bb58ce7264",
+"say": "Lève huit doigts, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève 8 doigts puis encore un|.": {
+"h": "99c9f1e210c31c8b",
+"say": "Lève huit doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts baisse 2 doigts et compte ceux qui restent|.": {
+"h": "7c48192bdd633475",
+"say": "Lève neuf doigts, baisse deux doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts baisse 3 doigts et compte ceux qui restent|.": {
+"h": "2900cb789a3e22df",
+"say": "Lève neuf doigts, baisse trois doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts baisse 4 doigts et compte ceux qui restent|.": {
+"h": "b60a1388e09b08f2",
+"say": "Lève neuf doigts, baisse quatre doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts baisse 5 doigts et compte ceux qui restent|.": {
+"h": "97add625d609a9ee",
+"say": "Lève neuf doigts, baisse cinq doigts, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts baisse un doigt et compte ceux qui restent|.": {
+"h": "0fd27fa79ed644a8",
+"say": "Lève neuf doigts, baisse un doigt, et compte ceux qui restent.",
+"per": 0.0,
+"spelling": null
+},
+"lève 9 doigts puis encore un|.": {
+"h": "024ccaeaef90a936",
+"say": "Lève neuf doigts, puis encore un.",
+"per": 0.0,
+"spelling": null
+},
+"lève un doigt puis encore 2|.": {
+"h": "d8d5fad00f17afc8",
+"say": "Lève un doigt, puis encore deux.",
+"per": 0.0,
+"spelling": null
+},
+"lève un doigt puis encore un|.": {
+"h": "f4e4055ed469ff9d",
+"say": "Lève un doigt, puis encore un.",
 "per": 0.0,
 "spelling": null
 },
@@ -64163,10 +68027,16 @@
 "per": 0.0,
 "spelling": null
 },
-"mets 10 oranges dans le panier puis touche la coche|.": {
-"h": "5364ac524c9b38f0",
-"say": "Mets diz oranges dans le panier, puis touche la coche.",
+"merci et bravo|.": {
+"h": "478192e1d41f11d5",
+"say": "Merci, et bravo !",
 "per": 0.0,
+"spelling": null
+},
+"mets 10 oranges dans le panier puis touche la coche|.": {
+"h": "c23047571ab4ebd0",
+"say": "Mets dize oranges dans le panier, puis touche la coche.",
+"per": 0.067,
 "spelling": null
 },
 "mets 10 poires dans le panier puis touche la coche|.": {
@@ -64344,21 +68214,21 @@
 "spelling": null
 },
 "mets 7 oranges dans le panier puis touche la coche|.": {
-"h": "60dc42b4437b3253",
-"say": "Mets sept oranges dans le panier, puis touche la coche.",
+"h": "1b72b53bdf0edd0d",
+"say": "Mets sète oranges dans le panier, puis touche la coche.",
 "per": 0.0,
 "spelling": null
 },
 "mets 7 poires dans le panier puis touche la coche|.": {
-"h": "8974ae0cce9dc07e",
-"say": "Mets sept poires dans le panier, puis touche la coche.",
+"h": "eda718f27dd4a331",
+"say": "Mets sète poires dans le panier, puis touche la coche.",
 "per": 0.0,
 "spelling": null
 },
 "mets 7 pommes dans le panier puis touche la coche|.": {
-"h": "c86a5ae29f25a0d6",
-"say": "Mets sept pommes dans le panier, puis touche la coche.",
-"per": 0.036,
+"h": "71d700f68d75f66f",
+"say": "Mets sète pommes dans le panier, puis touche la coche.",
+"per": 0.0,
 "spelling": null
 },
 "mets 8 oranges dans le panier puis touche la coche|.": {
@@ -64397,6 +68267,126 @@
 "per": 0.0,
 "spelling": null
 },
+"mets autant d'oranges que de citrons|.": {
+"h": "436562d31963aae0",
+"say": "Mets autant d'oranges que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant d'oranges que de fraises|.": {
+"h": "34af351ad34f379b",
+"say": "Mets autant d'oranges que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant d'oranges que de poires|.": {
+"h": "95e0af2410b9d497",
+"say": "Mets autant d'oranges que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant d'oranges que de pommes|.": {
+"h": "4112abcc2d2c5f59",
+"say": "Mets autant d'oranges que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de citrons que d'oranges|.": {
+"h": "e901ea6a6b92f503",
+"say": "Mets autant de citrons que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de citrons que de fraises|.": {
+"h": "55dc8460b837f531",
+"say": "Mets autant de citrons que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de citrons que de poires|.": {
+"h": "71d6003bd757c895",
+"say": "Mets autant de citrons que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de citrons que de pommes|.": {
+"h": "00e44fbc1dd8d91e",
+"say": "Mets autant de citrons que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de fraises que d'oranges|.": {
+"h": "b510274ce242d8ea",
+"say": "Mets autant de fraises que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de fraises que de citrons|.": {
+"h": "3953a3706ef50637",
+"say": "Mets autant de fraises que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de fraises que de poires|.": {
+"h": "4ee64b1991e631be",
+"say": "Mets autant de fraises que de poires.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de fraises que de pommes|.": {
+"h": "2d353c04b179f9f9",
+"say": "Mets autant de fraises que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de poires que d'oranges|.": {
+"h": "acb13e57b781ffe9",
+"say": "Mets autant de poires que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de poires que de citrons|.": {
+"h": "0eaa94bdffdf5da2",
+"say": "Mets autant de poires que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de poires que de fraises|.": {
+"h": "ecd67fabe8a850be",
+"say": "Mets autant de poires que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de poires que de pommes|.": {
+"h": "88fe64162a1fa218",
+"say": "Mets autant de poires que de pommes.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de pommes que d'oranges|.": {
+"h": "1e1b9c1ae1dc3a54",
+"say": "Mets autant de pommes que d'oranges.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de pommes que de citrons|.": {
+"h": "5f6f93ba7f02c65c",
+"say": "Mets autant de pommes que de citrons.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de pommes que de fraises|.": {
+"h": "cab82a0a53157039",
+"say": "Mets autant de pommes que de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"mets autant de pommes que de poires|.": {
+"h": "c7eb387e7fe2c2bb",
+"say": "Mets autant de pommes que de poires.",
+"per": 0.0,
+"spelling": null
+},
 "mets d'abord 2 sacs|,": {
 "h": "eff50718e6602fe2",
 "say": "Mets d'abord deux sacs,",
@@ -64427,6 +68417,90 @@
 "per": 0.0,
 "spelling": null
 },
+"mets des fruits dans les deux paniers|.": {
+"h": "e502038162346037",
+"say": "Mets des fruits dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"mets quelques fruits dans un panier|,": {
+"h": "c5bde221359b0098",
+"say": "Mets quelques fruits dans un panier,",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 2 gâteaux|.": {
+"h": "021393f51718804f",
+"say": "Mona apporte deux gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 3 gâteaux|.": {
+"h": "f3fc513b026a1126",
+"say": "Mona apporte trois gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 4 gâteaux|.": {
+"h": "c7ec638262b45050",
+"say": "Mona apporte quatre gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 5 gâteaux|.": {
+"h": "2478db31e935636a",
+"say": "Mona apporte cinq gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 6 gâteaux|.": {
+"h": "41c6c1e7ad277985",
+"say": "Mona apporte si gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 7 gâteaux|.": {
+"h": "2168a76bb5196b9a",
+"say": "Mona apporte sète gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 8 gâteaux|.": {
+"h": "bf660b422806e231",
+"say": "Mona apporte huit gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte 9 gâteaux|.": {
+"h": "f3edd2eb034b602b",
+"say": "Mona apporte neuf gâteaux.",
+"per": 0.0,
+"spelling": null
+},
+"mona apporte un gâteau|.": {
+"h": "0f16c5a2dd55af00",
+"say": "Mona apporte un gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"mona en aura moins que ça|.": {
+"h": "dea226f43d0ad2f0",
+"say": "Mona en aura moins que ça.",
+"per": 0.0,
+"spelling": null
+},
+"mona en aura plus que ça|.": {
+"h": "e527c567a9955250",
+"say": "Mona en aura plus que ça.",
+"per": 0.0,
+"spelling": null
+},
+"mona n'en a que la moitié|.": {
+"h": "a4b7952e567899d9",
+"say": "Mona n'en a que la moitié.",
+"per": 0.056,
+"spelling": null
+},
 "mona|": {
 "h": "3c330d27fd54cabf",
 "say": "Mona",
@@ -64442,6 +68516,12 @@
 "on cherchait un autre nénuphar|.": {
 "h": "40ac525b68ecbc57",
 "say": "On cherchait un autre nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"on fait deux parts pareilles|.": {
+"h": "edb378eae1b74c69",
+"say": "On fait deux parts pareilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -64482,9 +68562,9 @@
 "spelling": null
 },
 "oui 10 oranges|.": {
-"h": "079128dd09f2a456",
-"say": "Oui, diz oranges !",
-"per": 0.0,
+"h": "5a9d217d75055607",
+"say": "Oui, dize oranges !",
+"per": 0.2,
 "spelling": null
 },
 "oui 10 poires|.": {
@@ -64608,21 +68688,21 @@
 "spelling": null
 },
 "oui 17 oranges|.": {
-"h": "004b58073e768dce",
-"say": "Oui, disse-sept oranges !",
+"h": "39718f1f30d150c0",
+"say": "Oui, disse-sète oranges !",
 "per": 0.083,
 "spelling": null
 },
 "oui 17 poires|.": {
-"h": "b534d373ce569857",
-"say": "Oui, disse-sept poires !",
+"h": "5cfb320d6444ca21",
+"say": "Oui, disse-sète poires !",
 "per": 0.083,
 "spelling": null
 },
 "oui 17 pommes|.": {
-"h": "118392b63fea8cde",
-"say": "Oui, disse-sept pommes !",
-"per": 0.0,
+"h": "29dc82c0cb4645fb",
+"say": "Oui, disse-sète pommes !",
+"per": 0.091,
 "spelling": null
 },
 "oui 18 oranges|.": {
@@ -64812,20 +68892,20 @@
 "spelling": null
 },
 "oui 27 oranges|.": {
-"h": "74e46ad142cab681",
-"say": "Oui, vinte-sept oranges !",
+"h": "ebb3eca3323bfa50",
+"say": "Oui, vinte-sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui 27 poires|.": {
-"h": "5e25d5b346ede4f7",
-"say": "Oui, vinte-sept poires !",
+"h": "8e8871c1b25ffb1e",
+"say": "Oui, vinte-sète poires !",
 "per": 0.0,
 "spelling": null
 },
 "oui 27 pommes|.": {
-"h": "fe2f88bd891f387d",
-"say": "Oui, vinte-sept pommes !",
+"h": "89cbb5f9bea81774",
+"say": "Oui, vinte-sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65016,20 +69096,20 @@
 "spelling": null
 },
 "oui 37 oranges|.": {
-"h": "b5f1fa6586505907",
-"say": "Oui, trente-sept oranges !",
+"h": "3dc813c677a33833",
+"say": "Oui, trente-sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui 37 poires|.": {
-"h": "33d7f242ae08033c",
-"say": "Oui, trente-sept poires !",
+"h": "242b37559ea38994",
+"say": "Oui, trente-sète poires !",
 "per": 0.0,
 "spelling": null
 },
 "oui 37 pommes|.": {
-"h": "8e7a3e62aa671782",
-"say": "Oui, trente-sept pommes !",
+"h": "482ada08aa3dfad0",
+"say": "Oui, trente-sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65220,20 +69300,20 @@
 "spelling": null
 },
 "oui 47 oranges|.": {
-"h": "350cb2cead55bc8e",
-"say": "Oui, quarante-sept oranges !",
+"h": "9d9e6132ea42c82d",
+"say": "Oui, quarante-sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui 47 poires|.": {
-"h": "c312d0994df08118",
-"say": "Oui, quarante-sept poires !",
+"h": "be1470963c7a3c08",
+"say": "Oui, quarante-sète poires !",
 "per": 0.0,
 "spelling": null
 },
 "oui 47 pommes|.": {
-"h": "f0d31c189357a5ac",
-"say": "Oui, quarante-sept pommes !",
+"h": "78edfd27c8deb85e",
+"say": "Oui, quarante-sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65424,20 +69504,20 @@
 "spelling": null
 },
 "oui 57 oranges|.": {
-"h": "0faa44456dac3097",
-"say": "Oui, cinquante-sept oranges !",
-"per": 0.071,
+"h": "d50c0a84f5f7a038",
+"say": "Oui, cinquante-sète oranges !",
+"per": 0.0,
 "spelling": null
 },
 "oui 57 poires|.": {
-"h": "dba0edb02a6a1545",
-"say": "Oui, cinquante-sept poires !",
+"h": "00a7f33b27bc52a1",
+"say": "Oui, cinquante-sète poires !",
 "per": 0.0,
 "spelling": null
 },
 "oui 57 pommes|.": {
-"h": "d1d571fbfcc4ea3d",
-"say": "Oui, cinquante-sept pommes !",
+"h": "24b0943d3d5a7db5",
+"say": "Oui, cinquante-sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65604,20 +69684,20 @@
 "spelling": null
 },
 "oui 67 oranges|.": {
-"h": "7e91eacd380f136f",
-"say": "Oui, soissante-sept oranges !",
+"h": "5051ff90ad291fc9",
+"say": "Oui, soissante-sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui 67 poires|.": {
-"h": "43acc50cac943d83",
-"say": "Oui, soissante-sept poires !",
+"h": "bcceaf2050457dfe",
+"say": "Oui, soissante-sète poires !",
 "per": 0.0,
 "spelling": null
 },
 "oui 67 pommes|.": {
-"h": "a49c1e2d2fddb90c",
-"say": "Oui, soissante-sept pommes !",
+"h": "b3a819fb1fad72dc",
+"say": "Oui, soissante-sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65658,21 +69738,21 @@
 "spelling": null
 },
 "oui 7 oranges|.": {
-"h": "5f38bbc9c296db4d",
-"say": "Oui, sept oranges !",
+"h": "9ad1405c177e9c81",
+"say": "Oui, sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui 7 poires|.": {
-"h": "5def80e523827da7",
-"say": "Oui, sept poires !",
-"per": 0.111,
+"h": "ee88fbb57147e2fd",
+"say": "Oui, sète poires !",
+"per": 0.0,
 "spelling": null
 },
 "oui 7 pommes|.": {
-"h": "f079b16575c05f2b",
-"say": "Oui, sept pommes !",
-"per": 0.125,
+"h": "d4bf529d01612515",
+"say": "Oui, sète pommes !",
+"per": 0.0,
 "spelling": null
 },
 "oui 8 oranges|.": {
@@ -65856,20 +69936,20 @@
 "spelling": null
 },
 "oui il y a sept oranges|.": {
-"h": "0dd3df9fe82a42a0",
-"say": "Oui, il y a sept oranges !",
+"h": "d0a6216c8880254b",
+"say": "Oui, il y a sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui il y a sept poires|.": {
-"h": "92dc66260768b087",
-"say": "Oui, il y a sept poires !",
-"per": 0.077,
+"h": "391ec3f1af3fe5c3",
+"say": "Oui, il y a sète poires !",
+"per": 0.0,
 "spelling": null
 },
 "oui il y a sept pommes|.": {
-"h": "897a5afd90a02c2c",
-"say": "Oui, il y a sept pommes !",
+"h": "7578a8bdea44efa8",
+"say": "Oui, il y a sète pommes !",
 "per": 0.0,
 "spelling": null
 },
@@ -65964,21 +70044,21 @@
 "spelling": null
 },
 "oui sept oranges|.": {
-"h": "5f38bbc9c296db4d",
-"say": "Oui, sept oranges !",
+"h": "9ad1405c177e9c81",
+"say": "Oui, sète oranges !",
 "per": 0.0,
 "spelling": null
 },
 "oui sept poires|.": {
-"h": "5def80e523827da7",
-"say": "Oui, sept poires !",
-"per": 0.111,
+"h": "ee88fbb57147e2fd",
+"say": "Oui, sète poires !",
+"per": 0.0,
 "spelling": null
 },
 "oui sept pommes|.": {
-"h": "f079b16575c05f2b",
-"say": "Oui, sept pommes !",
-"per": 0.125,
+"h": "d4bf529d01612515",
+"say": "Oui, sète pommes !",
+"per": 0.0,
 "spelling": null
 },
 "oui six oranges|.": {
@@ -66408,183 +70488,183 @@
 "spelling": null
 },
 "partage 7 biscuits entre kiki|": {
-"h": "7d5433626be3565a",
-"say": "Partage sept biscuits entre Kiki",
+"h": "cb00a28f4573aee2",
+"say": "Partage sète biscuits entre Kiki",
 "per": 0.043,
 "spelling": null
 },
 "partage 7 biscuits entre kiki|,": {
-"h": "40a602b4d2a98046",
-"say": "Partage sept biscuits entre Kiki,",
-"per": 0.043,
-"spelling": null
-},
-"partage 7 biscuits entre mona|": {
-"h": "84a2d4b92557d9cf",
-"say": "Partage sept biscuits entre Mona",
+"h": "226e199f1892b4b7",
+"say": "Partage sète biscuits entre Kiki,",
 "per": 0.0,
 "spelling": null
 },
+"partage 7 biscuits entre mona|": {
+"h": "b220f9b72f67b953",
+"say": "Partage sète biscuits entre Mona",
+"per": 0.043,
+"spelling": null
+},
 "partage 7 biscuits entre mona|,": {
-"h": "e2ac46663f5ea087",
-"say": "Partage sept biscuits entre Mona,",
+"h": "2eeb19033c900ff5",
+"say": "Partage sète biscuits entre Mona,",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 biscuits entre octave|": {
-"h": "10be3f77367f8312",
-"say": "Partage sept biscuits entre Octave",
+"h": "282f1f61f2c227df",
+"say": "Partage sète biscuits entre Octave",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 biscuits entre octave|,": {
-"h": "4df47e450b268689",
-"say": "Partage sept biscuits entre Octave,",
-"per": 0.042,
+"h": "845fafd4a5630ada",
+"say": "Partage sète biscuits entre Octave,",
+"per": 0.0,
 "spelling": null
 },
 "partage 7 biscuits entre pico|": {
-"h": "59116fd349a94004",
-"say": "Partage sept biscuits entre Pico",
+"h": "031406fe748ce1a1",
+"say": "Partage sète biscuits entre Pico",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 biscuits entre pico|,": {
-"h": "77d5c1aa4358ee6f",
-"say": "Partage sept biscuits entre Pico,",
+"h": "556caab342d5be16",
+"say": "Partage sète biscuits entre Pico,",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 biscuits entre rico|": {
-"h": "24e04759677418ad",
-"say": "Partage sept biscuits entre Rico",
-"per": 0.0,
-"spelling": null
-},
-"partage 7 biscuits entre rico|,": {
-"h": "a440e9cb5bea7a07",
-"say": "Partage sept biscuits entre Rico,",
+"h": "b20a764e5bb560ef",
+"say": "Partage sète biscuits entre Rico",
 "per": 0.043,
 "spelling": null
 },
+"partage 7 biscuits entre rico|,": {
+"h": "563d3d9963c02d3f",
+"say": "Partage sète biscuits entre Rico,",
+"per": 0.0,
+"spelling": null
+},
 "partage 7 bonbons entre kiki|": {
-"h": "bba34602e0379a17",
-"say": "Partage sept bonbons entre Kiki",
+"h": "b4c4fff2209c281e",
+"say": "Partage sète bonbons entre Kiki",
 "per": 0.048,
 "spelling": null
 },
 "partage 7 bonbons entre kiki|,": {
-"h": "a104d31f477f6460",
-"say": "Partage sept bonbons entre Kiki,",
+"h": "f1a3a07fed9e959a",
+"say": "Partage sète bonbons entre Kiki,",
 "per": 0.048,
 "spelling": null
 },
 "partage 7 bonbons entre mona|": {
-"h": "804b08c564ec8289",
-"say": "Partage sept bonbons entre Mona",
-"per": 0.048,
+"h": "a0260486eed04d72",
+"say": "Partage sète bonbons entre Mona",
+"per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre mona|,": {
-"h": "13cb906fe35d55e4",
-"say": "Partage sept bonbons entre Mona,",
-"per": 0.048,
+"h": "8c9c08b6940c73b8",
+"say": "Partage sète bonbons entre Mona,",
+"per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre octave|": {
-"h": "bce342a19228da88",
-"say": "Partage sept bonbons entre Octave",
+"h": "8b3a193dd5a2e857",
+"say": "Partage sète bonbons entre Octave",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre octave|,": {
-"h": "849b5efd0c7efeb6",
-"say": "Partage sept bonbons entre Octave,",
-"per": 0.045,
+"h": "9f2cbd7a3a1a2c3a",
+"say": "Partage sète bonbons entre Octave,",
+"per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre pico|": {
-"h": "60565cab27f32eeb",
-"say": "Partage sept bonbons entre Pico",
+"h": "0bd877dbfff6e479",
+"say": "Partage sète bonbons entre Pico",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre pico|,": {
-"h": "7a89950a9ce7ba2d",
-"say": "Partage sept bonbons entre Pico,",
+"h": "2ef0a985e6273867",
+"say": "Partage sète bonbons entre Pico,",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre rico|": {
-"h": "2de6e7fd0c0c04cb",
-"say": "Partage sept bonbons entre Rico",
+"h": "fb3b56889882f25d",
+"say": "Partage sète bonbons entre Rico",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 bonbons entre rico|,": {
-"h": "993dc3f4577014ca",
-"say": "Partage sept bonbons entre Rico,",
-"per": 0.0,
+"h": "ae7d78d57d815e3f",
+"say": "Partage sète bonbons entre Rico,",
+"per": 0.048,
 "spelling": null
 },
 "partage 7 gâteaux entre kiki|": {
-"h": "ae577748bca4f3e9",
-"say": "Partage sept gâteaux entre Kiki",
-"per": 0.0,
+"h": "af64a7799b93b145",
+"say": "Partage sète gâteaux entre Kiki",
+"per": 0.048,
 "spelling": null
 },
 "partage 7 gâteaux entre kiki|,": {
-"h": "cb3f3992bf05be5f",
-"say": "Partage sept gâteaux entre Kiki,",
+"h": "5c40bf022ffe1627",
+"say": "Partage sète gâteaux entre Kiki,",
 "per": 0.048,
 "spelling": null
 },
 "partage 7 gâteaux entre mona|": {
-"h": "fa6733556f2cb152",
-"say": "Partage sept gâteaux entre Mona",
-"per": 0.048,
+"h": "ea033436c4ba363c",
+"say": "Partage sète gâteaux entre Mona",
+"per": 0.0,
 "spelling": null
 },
 "partage 7 gâteaux entre mona|,": {
-"h": "91b9777d9a22c50a",
-"say": "Partage sept gâteaux entre Mona,",
+"h": "39c07d4a64b88af2",
+"say": "Partage sète gâteaux entre Mona,",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 gâteaux entre octave|": {
-"h": "113819702f78ef65",
-"say": "Partage sept gâteaux entre Octave",
-"per": 0.0,
+"h": "d03caf71b834e3e5",
+"say": "Partage sète gâteaux entre Octave",
+"per": 0.045,
 "spelling": null
 },
 "partage 7 gâteaux entre octave|,": {
-"h": "70598e1a74221566",
-"say": "Partage sept gâteaux entre Octave,",
+"h": "2ddb70a87f04270b",
+"say": "Partage sète gâteaux entre Octave,",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 gâteaux entre pico|": {
-"h": "36e8640276b1e874",
-"say": "Partage sept gâteaux entre Pico",
-"per": 0.0,
+"h": "b1dccca0dd5f159c",
+"say": "Partage sète gâteaux entre Pico",
+"per": 0.048,
 "spelling": null
 },
 "partage 7 gâteaux entre pico|,": {
-"h": "4e01b8f40038c6d1",
-"say": "Partage sept gâteaux entre Pico,",
-"per": 0.0,
+"h": "686465423e878a08",
+"say": "Partage sète gâteaux entre Pico,",
+"per": 0.048,
 "spelling": null
 },
 "partage 7 gâteaux entre rico|": {
-"h": "7b9bbeafdacdfb90",
-"say": "Partage sept gâteaux entre Rico",
+"h": "f6329bcf35358d1f",
+"say": "Partage sète gâteaux entre Rico",
 "per": 0.0,
 "spelling": null
 },
 "partage 7 gâteaux entre rico|,": {
-"h": "0e493dc2f05ec6f7",
-"say": "Partage sept gâteaux entre Rico,",
-"per": 0.0,
+"h": "6cda34dffa3d1ebf",
+"say": "Partage sète gâteaux entre Rico,",
+"per": 0.048,
 "spelling": null
 },
 "partage 8 biscuits entre kiki|,": {
@@ -66674,6 +70754,12 @@
 "partage 8 gâteaux entre rico|,": {
 "h": "e424e91dc6d8cc8f",
 "say": "Partage huit gâteaux entre Rico,",
+"per": 0.0,
+"spelling": null
+},
+"partage les bonbons touche une assiette|.": {
+"h": "b16f058f38bee686",
+"say": "Partage les bonbons, touche une assiette.",
 "per": 0.0,
 "spelling": null
 },
@@ -66798,20 +70884,20 @@
 "spelling": null
 },
 "prépare 27 oranges pour basile|.": {
-"h": "c53e56784c3e9dcb",
-"say": "Prépare vinte-sept oranges pour Basile.",
+"h": "65b4cc189ad059d3",
+"say": "Prépare vinte-sète oranges pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 27 poires pour basile|.": {
-"h": "fbfcf9dccceb7c6d",
-"say": "Prépare vinte-sept poires pour Basile.",
+"h": "50e44c12e010067a",
+"say": "Prépare vinte-sète poires pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 27 pommes pour basile|.": {
-"h": "9a729b19e9ee976d",
-"say": "Prépare vinte-sept pommes pour Basile.",
+"h": "5290b2b899d15d1b",
+"say": "Prépare vinte-sète pommes pour Basile.",
 "per": 0.0,
 "spelling": null
 },
@@ -66960,20 +71046,20 @@
 "spelling": null
 },
 "prépare 37 oranges pour basile|.": {
-"h": "0840f873c0696193",
-"say": "Prépare trente-sept oranges pour Basile.",
+"h": "f2ab427bf318bee1",
+"say": "Prépare trente-sète oranges pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 37 poires pour basile|.": {
-"h": "b3dc428cdf9f2fc5",
-"say": "Prépare trente-sept poires pour Basile.",
+"h": "816a88959cdae054",
+"say": "Prépare trente-sète poires pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 37 pommes pour basile|.": {
-"h": "1f9c4e7d3c230f94",
-"say": "Prépare trente-sept pommes pour Basile.",
+"h": "7f968e452f7b2b13",
+"say": "Prépare trente-sète pommes pour Basile.",
 "per": 0.0,
 "spelling": null
 },
@@ -67122,20 +71208,20 @@
 "spelling": null
 },
 "prépare 47 oranges pour basile|.": {
-"h": "371005a373d5d364",
-"say": "Prépare quarante-sept oranges pour Basile.",
+"h": "5409472d2c4d0bf0",
+"say": "Prépare quarante-sète oranges pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 47 poires pour basile|.": {
-"h": "73306a4e66193b00",
-"say": "Prépare quarante-sept poires pour Basile.",
+"h": "05bd9171155e8e99",
+"say": "Prépare quarante-sète poires pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 47 pommes pour basile|.": {
-"h": "a9d6a9bed7b60ac4",
-"say": "Prépare quarante-sept pommes pour Basile.",
+"h": "c278730d9d6ecae7",
+"say": "Prépare quarante-sète pommes pour Basile.",
 "per": 0.0,
 "spelling": null
 },
@@ -67284,21 +71370,21 @@
 "spelling": null
 },
 "prépare 57 oranges pour basile|.": {
-"h": "f1497751cae0aa6e",
-"say": "Prépare cinquante-sept oranges pour Basile.",
+"h": "526cb250652bd367",
+"say": "Prépare cinquante-sète oranges pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 57 poires pour basile|.": {
-"h": "00b2572b95df04a1",
-"say": "Prépare cinquante-sept poires pour Basile.",
+"h": "02eabaa7eb311e01",
+"say": "Prépare cinquante-sète poires pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 57 pommes pour basile|.": {
-"h": "c8e631fb4f4b04c4",
-"say": "Prépare cinquante-sept pommes pour Basile.",
-"per": 0.04,
+"h": "ec1ac46e611ecb97",
+"say": "Prépare cinquante-sète pommes pour Basile.",
+"per": 0.0,
 "spelling": null
 },
 "prépare 58 oranges pour basile|.": {
@@ -67446,20 +71532,20 @@
 "spelling": null
 },
 "prépare 67 oranges pour basile|.": {
-"h": "02a08285cc9d4ca1",
-"say": "Prépare soissante-sept oranges pour Basile.",
+"h": "ba2d2283ee8179c8",
+"say": "Prépare soissante-sète oranges pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 67 poires pour basile|.": {
-"h": "a06359b8a19bf006",
-"say": "Prépare soissante-sept poires pour Basile.",
+"h": "c67ad1ef028ef3d1",
+"say": "Prépare soissante-sète poires pour Basile.",
 "per": 0.0,
 "spelling": null
 },
 "prépare 67 pommes pour basile|.": {
-"h": "59617455589d1cee",
-"say": "Prépare soissante-sept pommes pour Basile.",
+"h": "37f0437950511884",
+"say": "Prépare soissante-sète pommes pour Basile.",
 "per": 0.0,
 "spelling": null
 },
@@ -67626,21 +71712,21 @@
 "spelling": null
 },
 "puis 7 oranges|.": {
-"h": "79c1b531d5365c99",
-"say": "Puis sept oranges.",
+"h": "c52b91f3bd2fec65",
+"say": "Puis sète oranges.",
 "per": 0.0,
 "spelling": null
 },
 "puis 7 poires|.": {
-"h": "d1c4a6e6300fe9bd",
-"say": "Puis sept poires.",
-"per": 0.1,
+"h": "dbcd0d4a737bb1f6",
+"say": "Puis sète poires.",
+"per": 0.0,
 "spelling": null
 },
 "puis 7 pommes|.": {
-"h": "ca5adb3caf86f763",
-"say": "Puis sept pommes.",
-"per": 0.111,
+"h": "ea026bcd184ec014",
+"say": "Puis sète pommes.",
+"per": 0.0,
 "spelling": null
 },
 "puis 8 oranges|.": {
@@ -67751,6 +71837,12 @@
 "per": 0.0,
 "spelling": null
 },
+"quand c'est prêt touche le bouton vert|.": {
+"h": "4919ed4a64d312fc",
+"say": "Quand c'est prêt, touche le bouton vert.",
+"per": 0.0,
+"spelling": null
+},
 "quand il n'y a plus rien on écrit zéro|.": {
 "h": "1fb54782233d0f49",
 "say": "Quand il n'y a plus rien, on écrit zéro.",
@@ -67764,9 +71856,9 @@
 "spelling": null
 },
 "quand il y a 10 oranges|,": {
-"h": "acfed26ed7080675",
-"say": "Quand il y a diz oranges,",
-"per": 0.0,
+"h": "497d6ea2d2704f0d",
+"say": "Quand il y a dize oranges,",
+"per": 0.133,
 "spelling": null
 },
 "quand il y a 10 poires|,": {
@@ -67944,21 +72036,21 @@
 "spelling": null
 },
 "quand il y a 7 oranges|,": {
-"h": "ce77918cb7cda57d",
-"say": "Quand il y a sept oranges,",
-"per": 0.143,
+"h": "a680f8ce660051ca",
+"say": "Quand il y a sète oranges,",
+"per": 0.0,
 "spelling": null
 },
 "quand il y a 7 poires|,": {
-"h": "16d4b59145ee39dc",
-"say": "Quand il y a sept poires,",
-"per": 0.071,
+"h": "7d305a748b730a4b",
+"say": "Quand il y a sète poires,",
+"per": 0.0,
 "spelling": null
 },
 "quand il y a 7 pommes|,": {
-"h": "e6d8c6ab496667c5",
-"say": "Quand il y a sept pommes,",
-"per": 0.077,
+"h": "6238a19888bb3861",
+"say": "Quand il y a sète pommes,",
+"per": 0.0,
 "spelling": null
 },
 "quand il y a 8 oranges|,": {
@@ -68015,6 +72107,72 @@
 "per": 0.038,
 "spelling": null
 },
+"quel nombre manque|?": {
+"h": "856473e8d5beea23",
+"say": "Quel nombre manque ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le moins d'oranges|?": {
+"h": "dde5af7a17663773",
+"say": "Quel panier a le moins d'oranges ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le moins de citrons|?": {
+"h": "03b8c989c883f22c",
+"say": "Quel panier a le moins de citrons ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le moins de fraises|?": {
+"h": "b43d871a571ae247",
+"say": "Quel panier a le moins de fraises ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le moins de poires|?": {
+"h": "0cd6426cd9a77219",
+"say": "Quel panier a le moins de poires ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le moins de pommes|?": {
+"h": "3aa52eeee5ba2343",
+"say": "Quel panier a le moins de pommes ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le plus d'oranges|?": {
+"h": "965e7544832edc00",
+"say": "Quel panier a le plus d'oranges ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le plus de citrons|?": {
+"h": "2a7b2803cbcbc6d1",
+"say": "Quel panier a le plus de citrons ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le plus de fraises|?": {
+"h": "70be29c6c4c7bd3c",
+"say": "Quel panier a le plus de fraises ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le plus de poires|?": {
+"h": "5b1f4aa446219629",
+"say": "Quel panier a le plus de poires ?",
+"per": 0.0,
+"spelling": null
+},
+"quel panier a le plus de pommes|?": {
+"h": "0c07ce9eb15429ec",
+"say": "Quel panier a le plus de pommes ?",
+"per": 0.0,
+"spelling": null
+},
 "quinze c'est un sac de dix et cinq oranges|.": {
 "h": "87f42a23ca2317e8",
 "say": "quinze, c'est un sac de disse et cinq oranges.",
@@ -68031,6 +72189,162 @@
 "h": "1ccd176504349435",
 "say": "quinze, c'est un sac de disse et cinq pommes.",
 "per": 0.045,
+"spelling": null
+},
+"raconte l'histoire avec tes doigts|.": {
+"h": "2c71dfc162d2677f",
+"say": "Raconte l'histoire avec tes doigts.",
+"per": 0.0,
+"spelling": null
+},
+"range les 3 citrons dans les deux paniers|.": {
+"h": "6934065ac42168d4",
+"say": "Range les trois citrons dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 3 fraises dans les deux paniers|.": {
+"h": "bb05ad27a2f0005d",
+"say": "Range les trois fraises dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 3 oranges dans les deux paniers|.": {
+"h": "1df312b1ecd0b5ba",
+"say": "Range les trois oranges dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 3 poires dans les deux paniers|.": {
+"h": "9b25d5a9179ab754",
+"say": "Range les trois poires dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 3 pommes dans les deux paniers|.": {
+"h": "e76f287088a28332",
+"say": "Range les trois pommes dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 4 citrons dans les deux paniers|.": {
+"h": "8ff5acc16dc4450e",
+"say": "Range les quatre citrons dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 4 fraises dans les deux paniers|.": {
+"h": "f3775c09b2479777",
+"say": "Range les quatre fraises dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 4 oranges dans les deux paniers|.": {
+"h": "2af0936a70f92302",
+"say": "Range les quatre oranges dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 4 poires dans les deux paniers|.": {
+"h": "1b3750c1847c2a51",
+"say": "Range les quatre poires dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 4 pommes dans les deux paniers|.": {
+"h": "32e691715181aade",
+"say": "Range les quatre pommes dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 5 citrons dans les deux paniers|.": {
+"h": "09983672adb649b4",
+"say": "Range les cinq citrons dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 5 fraises dans les deux paniers|.": {
+"h": "03ec51defe70f685",
+"say": "Range les cinq fraises dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 5 oranges dans les deux paniers|.": {
+"h": "1897d852a591e970",
+"say": "Range les cinq oranges dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 5 poires dans les deux paniers|.": {
+"h": "17263cb17ceac28e",
+"say": "Range les cinq poires dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 5 pommes dans les deux paniers|.": {
+"h": "0fd198be3032d14f",
+"say": "Range les cinq pommes dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 6 citrons dans les deux paniers|.": {
+"h": "71de3017e08975cc",
+"say": "Range les si citrons dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 6 fraises dans les deux paniers|.": {
+"h": "be981bd2015403bb",
+"say": "Range les si fraises dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 6 oranges dans les deux paniers|.": {
+"h": "e0b04be09668f940",
+"say": "Range les siz oranges dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 6 poires dans les deux paniers|.": {
+"h": "263a3e73d749cddb",
+"say": "Range les si poires dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 6 pommes dans les deux paniers|.": {
+"h": "f3fb797ba41138bf",
+"say": "Range les si pommes dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 7 citrons dans les deux paniers|.": {
+"h": "c9688e5169e249a9",
+"say": "Range les sète citrons dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 7 fraises dans les deux paniers|.": {
+"h": "09ed8d1f07b65a22",
+"say": "Range les sète fraises dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 7 oranges dans les deux paniers|.": {
+"h": "0b3c3e892a2edaa7",
+"say": "Range les sète oranges dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 7 poires dans les deux paniers|.": {
+"h": "1fa9c6fbc685ef74",
+"say": "Range les sète poires dans les deux paniers.",
+"per": 0.0,
+"spelling": null
+},
+"range les 7 pommes dans les deux paniers|.": {
+"h": "5356e9393826ac6c",
+"say": "Range les sète pommes dans les deux paniers.",
+"per": 0.0,
 "spelling": null
 },
 "regarde basile puis recommence|.": {
@@ -68066,6 +72380,12 @@
 "regarde bien est-ce que tout le monde en a autant|?": {
 "h": "8019bc660474eef3",
 "say": "Regarde bien : est-ce que tout le monde en a autant ?",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien et compte|.": {
+"h": "f7683b05cbe0d6c1",
+"say": "Regarde bien, et compte.",
 "per": 0.0,
 "spelling": null
 },
@@ -68105,6 +72425,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde la fenêtre d'à côté|.": {
+"h": "de50fba978dc229f",
+"say": "Regarde la fenêtre d'à côté.",
+"per": 0.0,
+"spelling": null
+},
 "regarde le chiffre de basile|.": {
 "h": "dcdc666d92ec4c0a",
 "say": "Regarde le chiffre de Basile.",
@@ -68120,6 +72446,12 @@
 "regarde le nombre juste avant le point d'interrogation|.": {
 "h": "9dc8611d542a004e",
 "say": "Regarde le nombre juste avant le point d'interrogation.",
+"per": 0.0,
+"spelling": null
+},
+"regarde les deux parts|.": {
+"h": "d05bdfa57e813a63",
+"say": "Regarde les deux parts.",
 "per": 0.0,
 "spelling": null
 },
@@ -68309,9 +72641,39 @@
 "per": 0.0,
 "spelling": null
 },
+"sous la feuille il y a autant de points|.": {
+"h": "39c8968607184e2b",
+"say": "Sous la feuille, il y a autant de points.",
+"per": 0.0,
+"spelling": null
+},
 "suis le crayon de basile avec ton doigt|.": {
 "h": "87c59abd9247924c",
 "say": "Suis le crayon de Basile avec ton doigt.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque nénuphar il y a 2 grenouilles|.": {
+"h": "665159565cfbfb27",
+"say": "Sur chaque nénuphar, il y a deux grenouilles.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque nénuphar il y a 3 grenouilles|.": {
+"h": "14469faa592a9678",
+"say": "Sur chaque nénuphar, il y a trois grenouilles.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque nénuphar il y a 4 grenouilles|.": {
+"h": "ebd875329f2001ed",
+"say": "Sur chaque nénuphar, il y a quatre grenouilles.",
+"per": 0.0,
+"spelling": null
+},
+"sur chaque nénuphar il y a 5 grenouilles|.": {
+"h": "e0715078f4bb5723",
+"say": "Sur chaque nénuphar, il y a cinq grenouilles.",
 "per": 0.0,
 "spelling": null
 },
@@ -68393,6 +72755,48 @@
 "per": 0.0,
 "spelling": null
 },
+"touche les pommes une par une on les compte|.": {
+"h": "36dff509a32b0dc8",
+"say": "Touche les pommes, une par une : on les compte !",
+"per": 0.0,
+"spelling": null
+},
+"touche un autre étage|.": {
+"h": "9b3b15de371cfaae",
+"say": "Touche un autre étage.",
+"per": 0.0,
+"spelling": null
+},
+"touche un étage de la maison|.": {
+"h": "92c0310b44f3ae09",
+"say": "Touche un étage de la maison.",
+"per": 0.0,
+"spelling": null
+},
+"touche un étage regarde ce qu'il y a derrière ses fenêtres|.": {
+"h": "6fcf30723d49c7a6",
+"say": "Touche un étage : regarde ce qu'il y a derrière ses fenêtres.",
+"per": 0.0,
+"spelling": null
+},
+"touche une pomme|.": {
+"h": "e5a14f34ffc08c92",
+"say": "Touche une pomme.",
+"per": 0.0,
+"spelling": null
+},
+"tout dans le panier bleu|.": {
+"h": "94292350370f2ef6",
+"say": "tout dans le panier bleu.",
+"per": 0.0,
+"spelling": null
+},
+"tout dans le panier orange|.": {
+"h": "23c83f361add9ee4",
+"say": "tout dans le panier orange.",
+"per": 0.0,
+"spelling": null
+},
 "tout le monde en a autant touche la coche|.": {
 "h": "3df65b51a2badd51",
 "say": "Tout le monde en a autant, touche la coche !",
@@ -68430,15 +72834,15 @@
 "spelling": null
 },
 "trace le chiffre sept avec ton doigt|.": {
-"h": "3ad982e7aa4b2f2b",
-"say": "Trace le chiffre sept avec ton doigt.",
+"h": "f169c7d83e429999",
+"say": "Trace le chiffre sète avec ton doigt.",
 "per": 0.0,
 "spelling": null
 },
 "trace le chiffre six avec ton doigt|.": {
-"h": "a063eb9e6c6c79af",
-"say": "Trace le chiffre siz avec ton doigt.",
-"per": 0.045,
+"h": "192e7723b5b1a3b7",
+"say": "Trace le chiffre sisse avec ton doigt.",
+"per": 0.0,
 "spelling": null
 },
 "trace le chiffre trois avec ton doigt|.": {
@@ -68460,9 +72864,9 @@
 "spelling": null
 },
 "trace le nombre dix avec ton doigt|.": {
-"h": "1686bb146da15549",
-"say": "Trace le nombre diz avec ton doigt.",
-"per": 0.045,
+"h": "2ce4ef1d90f4c2ee",
+"say": "Trace le nombre disse avec ton doigt.",
+"per": 0.0,
 "spelling": null
 },
 "trace le nombre dix-huit avec ton doigt|.": {
@@ -68478,8 +72882,8 @@
 "spelling": null
 },
 "trace le nombre dix-sept avec ton doigt|.": {
-"h": "7117e082959c7375",
-"say": "Trace le nombre disse-sept avec ton doigt.",
+"h": "f29a121c42a29cae",
+"say": "Trace le nombre disse-sète avec ton doigt.",
 "per": 0.04,
 "spelling": null
 },
@@ -68549,6 +72953,84 @@
 "per": 0.0,
 "spelling": null
 },
+"trouve une autre façon|.": {
+"h": "e6dd6e19ede0f70c",
+"say": "Trouve une autre façon.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 10|.": {
+"h": "c67a45d12202a2b5",
+"say": "Tu en vois disse.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 2|.": {
+"h": "278708ca87240cfb",
+"say": "Tu en vois deux.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 3|.": {
+"h": "c67c43dcf85200b3",
+"say": "Tu en vois trois.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 4|.": {
+"h": "5833d01ca9f794b3",
+"say": "Tu en vois quatre.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 5|.": {
+"h": "1bc1e7a3cf71f02a",
+"say": "Tu en vois cinq.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 6|.": {
+"h": "ea1f39e061b18358",
+"say": "Tu en vois sisse.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 7|.": {
+"h": "7cfb974a930d3fbb",
+"say": "Tu en vois sept.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 8|.": {
+"h": "9efb17b9bad863c8",
+"say": "Tu en vois huite.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois 9|.": {
+"h": "a59d3d0f1b9965cd",
+"say": "Tu en vois neuf.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois un|.": {
+"h": "7d509c1b8e3f1ca0",
+"say": "Tu en vois un.",
+"per": 0.0,
+"spelling": null
+},
+"tu en vois une|.": {
+"h": "6438c2c8b5567a3e",
+"say": "Tu en vois une.",
+"per": 0.0,
+"spelling": null
+},
+"tu peux aussi tout mettre du même côté|.": {
+"h": "cb89d70742564481",
+"say": "Tu peux aussi tout mettre du même côté.",
+"per": 0.0,
+"spelling": null
+},
 "tu peux glisser un biscuit d'une assiette à l'autre|.": {
 "h": "c1899398527244ff",
 "say": "Tu peux glisser un biscuit d'une assiette à l'autre.",
@@ -68567,16 +73049,64 @@
 "per": 0.0,
 "spelling": null
 },
+"un citron de moins|.": {
+"h": "25f56e5458b36ce5",
+"say": "Un citron de moins.",
+"per": 0.0,
+"spelling": null
+},
+"un citron de plus|.": {
+"h": "247e669fb832a650",
+"say": "Un citron de plus.",
+"per": 0.0,
+"spelling": null
+},
+"un citron pour chaque fraise|.": {
+"h": "8557a491194dd9bf",
+"say": "Un citron pour chaque fraise.",
+"per": 0.0,
+"spelling": null
+},
+"un citron pour chaque orange|.": {
+"h": "f4ba13f17ed41111",
+"say": "Un citron pour chaque orange.",
+"per": 0.0,
+"spelling": null
+},
+"un citron pour chaque poire|.": {
+"h": "fd7850eaf20aed20",
+"say": "Un citron pour chaque poire.",
+"per": 0.0,
+"spelling": null
+},
+"un citron pour chaque pomme|.": {
+"h": "f4ae5271e3cd0f8d",
+"say": "Un citron pour chaque pomme.",
+"per": 0.0,
+"spelling": null
+},
 "un nombre se cache sous le point d'interrogation|.": {
 "h": "1f42b07e9dd4eca9",
 "say": "Un nombre se cache sous le point d'interrogation.",
 "per": 0.0,
 "spelling": null
 },
-"un sac c'est 10 oranges|.": {
-"h": "6e5b532803aaa899",
-"say": "Un sac, c'est diz oranges.",
+"un pour basile un pour mona et on recommence|.": {
+"h": "92907fe35f7fcee0",
+"say": "Un pour Basile, un pour Mona, et on recommence.",
 "per": 0.0,
+"spelling": null
+},
+"un pour chacun puis encore un pour chacun|.": {
+"h": "5ffdb2983e938f6a",
+"say": "Un pour chacun, puis encore un pour chacun.",
+"per": 0.0,
+"spelling": null
+},
+"un sac c'est 10 oranges|.": {
+"h": "8e41f25434e4f06a",
+"say": "Un sac, c'est dize oranges.",
+"per": 0.143,
 "spelling": null
 },
 "un sac c'est 10 poires|.": {
@@ -68651,9 +73181,213 @@
 "per": 0.059,
 "spelling": null
 },
+"un seul dans le panier bleu|,": {
+"h": "49ea33167f87aefe",
+"say": "un seul dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"une fraise de moins|.": {
+"h": "b866f620621e4f40",
+"say": "Une fraise de moins.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise de plus|.": {
+"h": "66951cf4102e6f48",
+"say": "Une fraise de plus.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise pour chaque citron|.": {
+"h": "da6f1ec8b63859b3",
+"say": "Une fraise pour chaque citron.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise pour chaque orange|.": {
+"h": "a9886face3be63a1",
+"say": "Une fraise pour chaque orange.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise pour chaque poire|.": {
+"h": "5df0871cf45570e1",
+"say": "Une fraise pour chaque poire.",
+"per": 0.0,
+"spelling": null
+},
+"une fraise pour chaque pomme|.": {
+"h": "7bc99a3e55c23579",
+"say": "Une fraise pour chaque pomme.",
+"per": 0.0,
+"spelling": null
+},
+"une grenouille arrive|.": {
+"h": "383191555ca0dac1",
+"say": "Une grenouille arrive.",
+"per": 0.0,
+"spelling": null
+},
+"une grenouille plonge|.": {
+"h": "7df53c1494146cd4",
+"say": "Une grenouille plonge.",
+"per": 0.0,
+"spelling": null
+},
+"une orange de moins|.": {
+"h": "f0dbbd16608a1369",
+"say": "Une orange de moins.",
+"per": 0.0,
+"spelling": null
+},
+"une orange de plus|.": {
+"h": "716145454a3bbff7",
+"say": "Une orange de plus.",
+"per": 0.0,
+"spelling": null
+},
+"une orange pour chaque citron|.": {
+"h": "24772403dcc4b241",
+"say": "Une orange pour chaque citron.",
+"per": 0.0,
+"spelling": null
+},
+"une orange pour chaque fraise|.": {
+"h": "5c7b03f66073895d",
+"say": "Une orange pour chaque fraise.",
+"per": 0.0,
+"spelling": null
+},
+"une orange pour chaque poire|.": {
+"h": "69967e82f21b80f8",
+"say": "Une orange pour chaque poire.",
+"per": 0.0,
+"spelling": null
+},
+"une orange pour chaque pomme|.": {
+"h": "51650a8eb707a81b",
+"say": "Une orange pour chaque pomme.",
+"per": 0.0,
+"spelling": null
+},
+"une poire de moins|.": {
+"h": "80b68e2d53302d4e",
+"say": "Une poire de moins.",
+"per": 0.0,
+"spelling": null
+},
+"une poire de plus|.": {
+"h": "3a11902e80b39d1c",
+"say": "Une poire de plus.",
+"per": 0.0,
+"spelling": null
+},
+"une poire pour chaque citron|.": {
+"h": "7abbe5d6839b309c",
+"say": "Une poire pour chaque citron.",
+"per": 0.0,
+"spelling": null
+},
+"une poire pour chaque fraise|.": {
+"h": "5b439f309923767f",
+"say": "Une poire pour chaque fraise.",
+"per": 0.0,
+"spelling": null
+},
+"une poire pour chaque orange|.": {
+"h": "ab9d0fbd8691729c",
+"say": "Une poire pour chaque orange.",
+"per": 0.0,
+"spelling": null
+},
+"une poire pour chaque pomme|.": {
+"h": "dd4f3f2d000cc027",
+"say": "Une poire pour chaque pomme.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme de moins|.": {
+"h": "2cd44e4a098607e3",
+"say": "Une pomme de moins.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme de plus|.": {
+"h": "1748f7682cc735e0",
+"say": "Une pomme de plus.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme pour chaque citron|.": {
+"h": "1a4195c8cb8db8f8",
+"say": "Une pomme pour chaque citron.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme pour chaque fraise|.": {
+"h": "6749ca454522d3a5",
+"say": "Une pomme pour chaque fraise.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme pour chaque orange|.": {
+"h": "2a0533c10ab85454",
+"say": "Une pomme pour chaque orange.",
+"per": 0.0,
+"spelling": null
+},
+"une pomme pour chaque poire|.": {
+"h": "ea9649fa5ed8c874",
+"say": "Une pomme pour chaque poire.",
+"per": 0.0,
+"spelling": null
+},
+"une seule dans le panier bleu|,": {
+"h": "2c3975bf4c406acb",
+"say": "une seule dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
 "vingt|,": {
 "h": "a78fa4708c2c1cc5",
 "say": "vin,",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison du 3|.": {
+"h": "15a6924b65297d58",
+"say": "Voici la maison du trois.",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison du 4|.": {
+"h": "1a8191ba6e6eb825",
+"say": "Voici la maison du quatre.",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison du 5|.": {
+"h": "30a51d8f844cdab9",
+"say": "Voici la maison du cinq.",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison du 6|.": {
+"h": "651812a98a096f7e",
+"say": "Voici la maison du sisse.",
+"per": 0.0,
+"spelling": null
+},
+"voici la maison du 7|.": {
+"h": "592418c775854545",
+"say": "Voici la maison du sept.",
+"per": 0.0,
+"spelling": null
+},
+"voici le pommier de basile|.": {
+"h": "fa5cbeb4f7bb7ee3",
+"say": "Voici le pommier de Basile.",
 "per": 0.0,
 "spelling": null
 },

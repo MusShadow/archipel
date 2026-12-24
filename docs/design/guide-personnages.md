@@ -95,7 +95,7 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - truffe sombre, oreilles rondes ;
   - **tablier bleu à poche** ;
   - queue plate quadrillée.
-- **Lieux** : le marché (derrière son étal), les nénuphars, le partage du goûter.
+- **Lieux** : le marché (derrière son étal), les nénuphars, le partage du goûter, les chiffres (son ardoise de trottoir), les défis (la petite maison à trois étages).
 - **Caractère** : commerçant jovial et patient, il compte avec l'enfant. Il adore ronger des branches et n'aime pas le chocolat.
 - **Il.**
 

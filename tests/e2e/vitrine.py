@@ -66,13 +66,13 @@ with sync_playwright() as pw:
     check(abs(k[0] - 1194) < 2 and abs(k[1] - 834) < 2 and abs(k[2]) < 2, f"le dessin couvre l'écran de l'iPad Pro 11 : {k}")
     cibles = page.evaluate(CIBLES, ".v-ile .a-pastille, .v-ile .a-bulle, .v-ile .a-rond")
     petites = [(c["quoi"], c["haut"], c["large"]) for c in cibles if min(c["haut"], c["large"]) < CM15]
-    check(len(cibles) == 7 and not petites, f"chaque cible de l'île fait au moins 1,5 cm ({CM15} px) au toucher : " + ", ".join(f"{c['quoi'][:18]} {c['haut']}x{c['large']}" for c in cibles))
+    check(len(cibles) == 8 and not petites, f"chaque cible de l'île fait au moins 1,5 cm ({CM15} px) au toucher : " + ", ".join(f"{c['quoi'][:18]} {c['haut']}x{c['large']}" for c in cibles))
     boites = [c["boite"] for c in page.evaluate(CIBLES, ".v-ile .a-pastille")]
     chevauche = [(i, j) for i in range(len(boites)) for j in range(i + 1, len(boites))
                  if not (boites[i][2] < boites[j][0] or boites[j][2] < boites[i][0] or boites[i][3] < boites[j][1] or boites[j][3] < boites[i][1])]
     check(not chevauche, "les étiquettes ne se chevauchent pas")
     pills = page.locator(".v-ile .a-pastille").all_inner_texts()
-    check(len(pills) == 4 and any("Plume conseille" in p and "Les nénuphars" in p for p in pills), f"quatre étiquettes, Plume conseille les nénuphars : {pills}")
+    check(len(pills) == 5 and any("Plume conseille" in p and "Les nénuphars" in p for p in pills), f"cinq étiquettes, Plume conseille les nénuphars : {pills}")
     check(page.locator(".v-ile .a-ruban").inner_text().strip() == "Île des Nombres", "ruban de titre")
     ailes = page.evaluate("() => [...document.querySelectorAll('.v-ile .plume-aile')].map((a) => getComputedStyle(a).animationDuration)")
     check(ailes == ["1.1s", "1.1s"], f"Plume bat des ailes lentement : {ailes}")
@@ -115,7 +115,7 @@ with sync_playwright() as pw:
         page.wait_for_timeout(500)
         c2 = page.evaluate(CIBLES, ".v-ile .a-pastille, .v-ile .a-bulle")
         dedans = all(c["boite"][0] >= 0 and c["boite"][2] <= w and c["boite"][1] >= 0 and c["boite"][3] <= hh for c in c2)
-        check(len(c2) == 5 and dedans and all(min(c["haut"], c["large"]) >= CM15 for c in c2), f"{w}x{hh} : étiquettes et bulle à l'écran, d'au moins 1,5 cm : "
+        check(len(c2) == 6 and dedans and all(min(c["haut"], c["large"]) >= CM15 for c in c2), f"{w}x{hh} : étiquettes et bulle à l'écran, d'au moins 1,5 cm : "
               + ", ".join(f"{c['quoi'][:14]} {c['haut']}x{c['large']} {[round(v) for v in c['boite']]}" for c in c2))
     page.set_viewport_size({"width": 1194, "height": 834})
 

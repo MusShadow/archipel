@@ -184,11 +184,11 @@ export function grilleItem(t: Tirage, n: 3 | 4, trous: number, jeu = t.r.pick(JE
 export function quiItem(t: Tirage, genre: "cousins" | "animaux", combien: number, nIndices: 2 | 3, voulu?: { suspects: string[]; coupable: string; indices: Indice[] }): CasseTeteItem {
   const e = voulu ?? tirerEnquete(t.r, genre, combien, nIndices);
   // (pause : les fiches se lisent après la question, et se relisent après une erreur ; les aides redisent un indice chacune)
-  return { ...base(t, "qui", S.deduire, (genre === "cousins" ? 1.2 : 1.5) + (nIndices - 2) * 0.3 + (combien - 4) * 0.1, 1 / combien, "symbole"), cible: e.coupable, genre, indices: e.indices, choix: e.suspects, pause: 250, relire: "erreur", prompt: ph.qui[genre] };
+  return { ...base(t, "qui", S.deduire, (genre === "cousins" ? 1.2 : 1.5) + (nIndices - 2) * 0.3 + (combien - 4) * 0.1, 1 / combien, "symbole"), cible: e.coupable, genre, indices: e.indices, choix: e.suspects, pause: 250, relire: "erreur", recit: true, prompt: ph.qui[genre] };
 }
 export function tourItem(t: Tirage, nIndices: 2 | 3, voulu?: { habitants: string[]; tour: string[]; indices: IndiceTour[] }): CasseTeteItem {
   const x = voulu ?? tirerTour(t.r, nIndices);
-  return { ...base(t, "tour", S.deduire, 1.5 + (nIndices - 2) * 0.2, 1 / 6, "symbole"), cible: x.tour.join("+"), etages: x.tour, indicesTour: x.indices, choix: x.habitants, pause: 250, relire: "aide", prompt: ph.tour };
+  return { ...base(t, "tour", S.deduire, 1.5 + (nIndices - 2) * 0.2, 1 / 6, "symbole"), cible: x.tour.join("+"), etages: x.tour, indicesTour: x.indices, choix: x.habitants, pause: 250, relire: "aide", recit: true, prompt: ph.tour };
 }
 
 /** Un exercice voulu par un test de bout en bout. */

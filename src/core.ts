@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre" | "cassetetes";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre" | "cassetetes" | "defis";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -50,6 +50,10 @@ export const SKILLS: SkillDef[] = [
   { id: "NUM.PARTAGE.EGAL", domain: "nombres", label: "Partager en parts égales", palier: 1, dRef: -0.2, activity: "partage" },
   { id: "NUM.PARTAGE.RESTE", domain: "nombres", label: "Partager quand il en reste", palier: 2, dRef: 0.7, activity: "partage" },
   { id: "NUM.PARTAGE.COMBIEN", domain: "nombres", label: "Dire combien chacun aura", palier: 3, dRef: 1.3, activity: "partage" },
+  { id: "NUM.COMPARER", domain: "nombres", label: "Comparer : plus, moins, autant", palier: 1, dRef: -0.4, activity: "defis" },
+  { id: "NUM.DECOMPOSER", domain: "nombres", label: "Décomposer un nombre jusqu'à 10", palier: 2, dRef: 0.3, activity: "defis" },
+  { id: "NUM.PROBLEMES", domain: "nombres", label: "Résoudre un petit problème : ajouter, enlever, partager", palier: 2, dRef: 0.7, activity: "defis" },
+  { id: "NUM.DOUBLES", domain: "nombres", label: "Trouver un double, une moitié", palier: 3, dRef: 1.3, activity: "defis" },
   { id: "VOY.DRAPEAU.ECOUTE", domain: "voyages", label: "Reconnaître un drapeau dont on entend le nom", palier: 1, dRef: -0.5, activity: "drapeau" },
   { id: "VOY.CARTE.CONTINENT", domain: "voyages", label: "Placer un pays sur son continent", palier: 2, dRef: 0.6, activity: "drapeau" },
   { id: "VOY.DRAPEAU.LIRE", domain: "voyages", label: "Lire le nom d'un pays et trouver son drapeau", palier: 2, dRef: 0.8, activity: "drapeau" },

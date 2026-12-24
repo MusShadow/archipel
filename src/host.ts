@@ -18,7 +18,9 @@ import { sansSons } from "./voix";
 // ces réponses s'écoutent (les coquillages de Mona) : avec « Répondre après la question », elles s'éveillent une fois dites.
 // relire (lot 6) : quand ces réponses sont-elles redites ? « erreur » : après une erreur, pas après une aide (les enquêtes de Rico :
 // l'aide redit déjà un indice). « aide » : après une aide, pas après une erreur (la tour : l'erreur redit l'indice qu'elle contredit).
-export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number; pause?: number; relire?: "erreur" | "aide" }
+// recit (lot 6) : ces « réponses » portent la question elle-même (une histoire, les indices d'une enquête). Un doigt posé sur l'écran ne
+// les coupe pas : l'enfant n'entendrait jamais la question. Une réponse les coupe, elle ; une fiche touchée se redit, puis tout reprend.
+export interface Item { skill: string; difficulty: number; form: Form; guess: number; prompt: string; level: number; pause?: number; relire?: "erreur" | "aide"; recit?: boolean }
 // objets : quand chaque objet de l'activité a été montré pour la dernière fois (voir ActivityModule.objets).
 export interface Ctx { profile: Profile; rng: Rng; known: Set<string>; now: number; objets?: Record<string, number> }
 // finJouee (lot F) : une fin qui se joue après la bonne réponse (le théâtre animé) ; l'exercice suivant l'attend, 4 s au plus.
@@ -499,7 +501,7 @@ export function activityScreen(mod: ActivityModule<any>, onExit: (summary: Round
   if (typeof MutationObserver !== "undefined") new MutationObserver(() => { if (alive) imagerEmojis(stage); }).observe(stage, { childList: true, subtree: true });
   // Un geste de l'enfant pendant la lecture des réponses l'arrête (sauf le haut-parleur, qui relance la sienne).
   // (le bouton de l'adulte non plus : son appui long peut être relâché trop tôt, et les réponses doivent être dites)
-  stage.addEventListener("pointerdown", (e) => { if (readingOptions && !(e.target as Element | null)?.closest?.("[data-adulte]")) { stopReading(); speech.stop(); } });
+  stage.addEventListener("pointerdown", (e) => { if (readingOptions && !current?.recit && !(e.target as Element | null)?.closest?.("[data-adulte]")) { stopReading(); speech.stop(); } });
 
   function answer(correct: boolean, el: Element | null, retry?: string) {
     if (!alive || locked || !current) return; // écran quitté : une animation en retard ne répond plus à sa place

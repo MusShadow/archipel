@@ -1047,15 +1047,6 @@
     ]
    },
    "remplissages": {
-    "E": {
-     "fichier": "iles/nombres/remplissage-E.webp",
-     "boite": [
-      926.0,
-      589.0,
-      125.0,
-      79.5
-     ]
-    },
     "F": {
      "fichier": "iles/nombres/remplissage-F.webp",
      "boite": [
@@ -1101,6 +1092,15 @@
       233.5,
       149.5,
       189.0
+     ]
+    },
+    "defis": {
+     "fichier": "iles/nombres/lieu-defis.webp",
+     "boite": [
+      782.5,
+      174.5,
+      144.5,
+      200.5
      ]
     }
    },
@@ -1254,8 +1254,8 @@
      398
     ],
     "E": [
-     990,
-     640
+     858,
+     332
     ],
     "F": [
      232,
@@ -1266,7 +1266,8 @@
     "marche": "A",
     "nenuphars": "B",
     "partage": "C",
-    "chiffres": "D"
+    "chiffres": "D",
+    "defis": "E"
    },
    "pastilles": {
     "marche": [
@@ -1284,12 +1285,30 @@
     "chiffres": [
      585,
      458
+    ],
+    "defis": [
+     866,
+     398
     ]
    },
    "plume": [
     726,
     330
    ],
+   "perchoirs": {
+    "defis": [
+     772,
+     222,
+     138,
+     -56
+    ],
+    "nenuphars": [
+     692,
+     358,
+     62,
+     -104
+    ]
+   },
    "vivant": {
     "etincelles": [
      [
@@ -15379,6 +15398,126 @@
     160
    ],
    "module": "cassetetes",
+   "rendu": 1.5
+  },
+  "defis/maison": {
+   "fichier": "defis/maison.webp",
+   "boite": [
+    14.1,
+    14.7,
+    452.9,
+    625.3
+   ],
+   "cadre": [
+    480,
+    640
+   ],
+   "module": "defis",
+   "rendu": 1.7
+  },
+  "defis/panier-bleu": {
+   "fichier": "defis/panier-bleu.webp",
+   "boite": [
+    1.9,
+    11.9,
+    457.5,
+    288.1
+   ],
+   "cadre": [
+    460,
+    300
+   ],
+   "module": "defis",
+   "rendu": 1.6
+  },
+  "defis/panier-orange": {
+   "fichier": "defis/panier-orange.webp",
+   "boite": [
+    1.9,
+    11.9,
+    457.5,
+    288.1
+   ],
+   "cadre": [
+    460,
+    300
+   ],
+   "module": "defis",
+   "rendu": 1.6
+  },
+  "defis/chapeau": {
+   "fichier": "defis/chapeau.webp",
+   "boite": [
+    8.1,
+    25.6,
+    425.0,
+    254.4
+   ],
+   "cadre": [
+    440,
+    280
+   ],
+   "module": "defis",
+   "rendu": 1.6
+  },
+  "defis/coccinelle": {
+   "fichier": "defis/coccinelle.webp",
+   "boite": [
+    26.2,
+    8.1,
+    467.5,
+    449.4
+   ],
+   "cadre": [
+    520,
+    460
+   ],
+   "module": "defis",
+   "rendu": 1.6
+  },
+  "defis/feuille": {
+   "fichier": "defis/feuille.webp",
+   "boite": [
+    13.1,
+    8.8,
+    235.0,
+    391.2
+   ],
+   "cadre": [
+    260,
+    400
+   ],
+   "module": "defis",
+   "rendu": 1.6
+  },
+  "defis/nappe": {
+   "fichier": "defis/nappe.webp",
+   "boite": [
+    5.7,
+    20.7,
+    670.0,
+    329.3
+   ],
+   "cadre": [
+    680,
+    350
+   ],
+   "module": "defis",
+   "rendu": 1.4
+  },
+  "defis/pommier": {
+   "fichier": "defis/pommier.webp",
+   "boite": [
+    56.0,
+    11.3,
+    537.3,
+    588.7
+   ],
+   "cadre": [
+    640,
+    600
+   ],
+   "module": "defis",
    "rendu": 1.5
   }
  }

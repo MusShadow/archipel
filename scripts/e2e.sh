@@ -2,7 +2,7 @@
 # Lance les parcours de bout en bout (Playwright + Chrome, tests/e2e/*.py) un par un, puis donne un résumé.
 # À lancer après « bun run build » : les parcours ouvrent dist/index.html.
 #
-#   bash scripts/e2e.sh                 # les 31 parcours fonctionnels (environ 115 minutes en série)
+#   bash scripts/e2e.sh                 # les 32 parcours fonctionnels (environ 125 minutes en série)
 #   bash scripts/e2e.sh tout            # les mêmes, puis l'accessibilité (9 min) et les performances (4 min, machine au calme)
 #   bash scripts/e2e.sh smoke volcan    # seulement ceux-là
 #
@@ -11,7 +11,7 @@
 # sous forte charge, ils peuvent échouer à tort. On les relance alors seuls.
 set -u
 cd "$(dirname "$0")/.."
-SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace ecrire sons corps espace temps miroir orchestre cassetetes)
+SUITES=(smoke livraison2 livraison3 volcan intrus tri dechets donnees voix ipad offline retours jeux miseajour parent seance appuis vivant ecoute scenes vitrine theatre essai_trace ecrire sons corps espace temps miroir orchestre cassetetes defis)
 if [ $# -eq 0 ]; then set -- "${SUITES[@]}"; elif [ "$1" = "tout" ]; then set -- "${SUITES[@]}" accessibilite performances; fi
 LOGS="${LOGS:-/tmp/archipel-e2e}"
 mkdir -p "$LOGS"
