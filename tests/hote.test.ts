@@ -391,23 +391,44 @@ describe("l'exercice suivant", () => {
   });
 });
 
+// Une partie par jour, pendant quarante-cinq jours (ou plus) : la part de chaque sorte d'exercice (prévue par le niveau, puis à partir de la
+// treizième partie), combien d'exercices différents elle a, et combien reviennent du lendemain.
+async function partieApresPartie(m: Module, n: number, regle: boolean, parcours?: string, PARTIES = 45) {
+  const { makeRng } = await import("../src/core"), mod = Object.assign(Object.create(m), { sorte: regle ? m.sorte : undefined }) as Module, sorte = m.sorte ?? ((it: Item) => (it as { kind?: string }).kind ?? "");
+  const p = { name: "Lou", vus: {}, skills: Object.fromEntries(m.skills.map((s) => [s, { n: 12, theta: 1, streak: 1, forms: [], nextReview: 0, firstSeen: 1, lastSeen: 1 }])), knownK: 40, readingK: 40, stairs: {}, ...(parcours ? { parcours } : {}) } as never;
+  const c = (g: number) => ({ profile: p, rng: makeRng(g), known: new Set("aioulmrspt"), now: 1 }) as never, prevu: Record<string, number> = {}, differents: Record<string, Set<string>> = {}, vu: Record<string, number> = {}, APRES = 12; let tot = 0, hier = 0, veille = new Set<string>();
+  for (let g = 1; g <= 1500; g++) { const it = m.generate(n, c(g)), s = sorte(it); prevu[s] = (prevu[s] ?? 0) + 1 / 1500; (differents[s] ??= new Set()).add(identityOf(m, it)); }
+  for (let k = 0; k < PARTIES; k++) {
+    const seen: Record<string, number> = {}, debut = Date.now(), retenir = memoireExercices(p, m.id, seen), x = c(k * 7919 + n), ici = new Set<string>();
+    for (let i = 0; i < 5; i++) { const it = freshItem(mod, n, x, seen, 80, debut), s = sorte(it), cle = identityOf(m, it); if (veille.has(cle)) hier++; ici.add(cle); if (k >= APRES) { vu[s] = (vu[s] ?? 0) + 1; tot++; } }
+    // (une date déjà en avance, laissée par un autre test, ne compte pas)
+    retenir(); const v = (p as unknown as { vus: Record<string, Record<string, number>> }).vus[m.id]; for (const e of Object.keys(v)) v[e] = Math.min(v[e], debut) - 86400000; veille = ici;
+  }
+  return { hier, sortes: Object.entries(prevu).map(([sorte, part]) => ({ sorte, part, reste: (vu[sorte] ?? 0) / tot, differents: differents[sorte].size })) };
+}
+const RECENTES = ["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"], ANCIENNES = ["dechets", "flotte", "goutte", "nenuphars", "theatre", "volcan"];
 test("partie après partie, dans les activités de la livraison 6, chaque sorte d'exercice garde la place que son niveau lui donne", async () => {
-  const { ACTIVITIES } = await import("../src/activities"), { makeRng } = await import("../src/core"), mods = ACTIVITIES.filter((m) => m.sorte); expect(mods.map((m) => m.id).sort()).toEqual(["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"]);
-  for (const m of mods) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {
-    const p = { name: "Lou", vus: {}, skills: Object.fromEntries(m.skills.map((s) => [s, { n: 12, theta: 1, streak: 1, forms: [], nextReview: 0, firstSeen: 1, lastSeen: 1 }])), knownK: 40, readingK: 40, stairs: {}, ...(parcours ? { parcours } : {}) } as never;
-    const c = (g: number) => ({ profile: p, rng: makeRng(g), known: new Set("aioulmrspt"), now: 1 }) as never, prevu: Record<string, number> = {}, differents: Record<string, Set<string>> = {}, vu: Record<string, number> = {}, PARTIES = 45, APRES = 12; let tot = 0, hier = 0, veille = new Set<string>();
-    for (let g = 1; g <= 1500; g++) { const it = m.generate(n, c(g)), s = m.sorte!(it); prevu[s] = (prevu[s] ?? 0) + 1 / 1500; (differents[s] ??= new Set()).add(identityOf(m, it)); }
-    // une partie par jour (une date déjà en avance, laissée par un autre test, ne compte pas)
-    for (let k = 0; k < PARTIES; k++) {
-      const seen: Record<string, number> = {}, debut = Date.now(), retenir = memoireExercices(p, m.id, seen), x = c(k * 7919 + n), ici = new Set<string>();
-      for (let i = 0; i < 5; i++) { const it = freshItem(m, n, x, seen, 80, debut), s = m.sorte!(it), cle = identityOf(m, it); if (veille.has(cle)) hier++; ici.add(cle); if (k >= APRES) { vu[s] = (vu[s] ?? 0) + 1; tot++; } }
-      retenir(); const v = (p as unknown as { vus: Record<string, Record<string, number>> }).vus[m.id]; for (const e of Object.keys(v)) v[e] = Math.min(v[e], debut) - 86400000; veille = ici;
-    }
+  const { ACTIVITIES } = await import("../src/activities"); expect(ACTIVITIES.filter((m) => m.sorte).map((m) => m.id).sort()).toEqual([...RECENTES, ...ANCIENNES].sort());
+  for (const m of ACTIVITIES.filter((m) => RECENTES.includes(m.id))) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {
+    const { hier, sortes } = await partieApresPartie(m, n, true, parcours);
     // (une sorte de trois exercices ou moins ne peut pas tenir sa part sans se répéter d'un jour à l'autre)
-    for (const [s, part] of Object.entries(prevu)) if (part >= 0.15 && differents[s].size > 4) expect([m.id, n, parcours, s, (vu[s] ?? 0) / tot > part * 0.5]).toEqual([m.id, n, parcours, s, true]);
+    for (const x of sortes) if (x.part >= 0.15 && x.differents > 4) expect([m.id, n, parcours, x.sorte, x.reste > x.part * 0.5]).toEqual([m.id, n, parcours, x.sorte, true]);
     expect([m.id, n, parcours, "revenus du lendemain", hier]).toEqual([m.id, n, parcours, "revenus du lendemain", 0]);
   }
 }, 60000);
+test("dans six activités plus anciennes aussi, à chaque niveau : sans la règle, une sorte s'effaçait ; et rien ne revient du lendemain plus qu'avant", async () => {
+  const { ACTIVITIES } = await import("../src/activities"), effacees: string[] = [];
+  for (const m of ACTIVITIES.filter((m) => ANCIENNES.includes(m.id))) for (let n = 1; n <= m.maxLevel; n++) {
+    const avec = await partieApresPartie(m, n, true, undefined, 120), sans = await partieApresPartie(m, n, false, undefined, 120);
+    // (cinq exercices par jour, jamais les mêmes que la veille : une sorte qui n'en a que quatre peut en donner deux par jour, pas plus)
+    const possible = (x: { part: number; differents: number }) => Math.min(x.part, x.differents / 10);
+    for (const x of avec.sortes) if (x.part >= 0.15) expect([m.id, n, x.sorte, x.reste > possible(x) * 0.5]).toEqual([m.id, n, x.sorte, true]);
+    for (const x of sans.sortes) if (x.part >= 0.3 && x.reste < possible(x) / 3) effacees.push(`${m.id} ${n} ${x.sorte}`);
+    expect([m.id, n, avec.hier <= sans.hier]).toEqual([m.id, n, true]);
+  }
+  // ce que la règle répare : sans elle, ces sortes-là, et d'autres, disparaîtraient presque
+  expect(effacees).toEqual(expect.arrayContaining(["nenuphars 2 manque", "goutte 6 geste", "dechets 6 moins", "theatre 5 cachee"]));
+}, 120000);
 
 test("l'astuce du parent : jamais un « ? » ou un « : » seul au début d'une ligne", () => {
   expect(insecables("<b>Astuce parent</b> : lequel est le plus lourd ? « La plume ! »")).toBe("<b>Astuce parent</b>\u00a0: lequel est le plus lourd\u00a0? «\u00a0La plume\u00a0!\u00a0»");

@@ -744,6 +744,7 @@ export const dechets: ActivityModule<DechetsItem> = {
   card: `<span style="display:block;width:1.15em;height:1.15em">${dartSVG("camion")}</span>`,
   pitch: "Le voyage des déchets, pour suivre le camion poubelle et découvrir ce que deviennent nos déchets.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
   // Lot E : chaque partie commence dans la rue, avec le camion, et finit au centre de tri.
   ouverture: (ctx, dire) => sceneCamion(ctx, dire),
   cloture: (ctx, dire) => centreDeTri(ctx.rng, dire),

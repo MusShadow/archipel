@@ -1006,6 +1006,7 @@ export const volcan: ActivityModule<VolcanItem> = {
   // Lot F : « Touche la lave » et « Dehors, le magma s'appelle la lave : où est-elle ? », c'est la même question ; et
   // « Octave dit : la lave ! », presque : une partie du volcan ne revient pas deux fois dans une même partie de jeu.
   identity: (it) => { const k = partieDe(it); return k ? `part:${k}` : it.key; },
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r = ctx.rng;

@@ -9,7 +9,7 @@ les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : l
 (`0c40e53` : « Mon corps », l'île du Ciel et « Le voyage dans l'espace ») ; lot 4 (`0d6d510`, `d72e824` : « L'horloge de
 Nova » et « Le calendrier de Nova ») ; lot 5 (`3f679a3` : « Le miroir de Kiki » refait ;
 `84de0a3` : « L'orchestre de Kiki ») ; lot 6 (`0cf8f3a` : « Les casse-têtes de Rico » ;
-le commit suivant : « Les défis de Basile »).
+`c025946` : « Les défis de Basile ») ; puis le commit suivant : chaque type d'exercice garde sa place dans six activités plus anciennes.
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -123,7 +123,7 @@ planètes et temps qui passe.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : `0cf8f3a`, les casse-têtes, puis le commit suivant, les défis) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : `0cf8f3a`, les casse-têtes ; `c025946`, les défis ; puis le commit suivant, la règle des sortes dans six activités plus anciennes) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -160,7 +160,12 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 Chiffres : 128 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 12 943 clips en 10 fichiers (94,8 Mo) ;
 1 329 images embarquées (19,3 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,7 Mo.
 
-Qualité au 24 décembre 2026 (lot 6, 2e partie) : 1 043 tests unitaires (53 fichiers), types vérifiés, rejoués aussi dans l'ordre de
+Qualité au 24 décembre 2026 (après le lot 6) : 1 044 tests unitaires (53 fichiers), types vérifiés. Le changement tient en
+une ligne dans six activités : les douze parcours de bout en bout qui jouent ces activités sont rejoués et passés (théâtre, déchets,
+volcan, intrus, smoke, livraisons 2 et 3, décors, retours, jeux, séance, appuis) ; les vingt autres, l'accessibilité, les performances et
+la voix n'ont pas été rejoués : aucun écran, aucune image, aucune phrase ne change depuis `c025946`.
+
+Au lot 6, 2e partie (24 décembre) : 1 043 tests unitaires (53 fichiers), types vérifiés, rejoués aussi dans l'ordre de
 la CI ; les 32 parcours de bout en bout, dont `defis`, nouveau (623 vérifications), tous passés sur la version finale. Accessibilité :
 110 écrans et 64 conseils de Plume, aucun défaut. Performances : 58 à 60 images par seconde. Couverture de la voix 100 % (30 304
 phrases sur 30 304, inventaire tiré avec la graine 42).
@@ -265,7 +270,8 @@ sections 7 et 9 ; les lots 1 à 6 sont faits.
 | 23 déc. | Livraison 6, lot 5 (1re partie) | « Le miroir de Kiki » refait (D37) : trouver ou dessiner la moitié qui manque, le reflet dans l'eau, une figure sur des points ; la feuille qui se plie ; le miroir libre passe dans « Dessine pas à pas » | `3f679a3` |
 | 23-24 déc. | Livraison 6, lot 5 (2e partie) | « L'orchestre de Kiki » (D33) : 45 instruments et de vrais enregistrements, à trouver, à reconnaître derrière un rideau, à ranger ; les sons graves et aigus, forts et doux ; un concert à la fin ; la bulle de Plume ne se fait plus couvrir sur les îles | `84de0a3` |
 | 24 déc. | Livraison 6, lot 6 (1re partie) | « Les casse-têtes de Rico » : ranger, ce qui va ensemble, l'intrus, la balance, les grilles, les enquêtes et la tour ; chaque sorte d'exercice garde sa place d'une partie à l'autre | `0cf8f3a` |
-| 24 déc. | Livraison 6, lot 6 (2e partie) | « Les défis de Basile » : comparer deux paniers, la maison d'un nombre, ce que cache le chapeau, neuf petites histoires avec puis sans leurs objets, les doubles et les moitiés | le commit qui suit `0cf8f3a` |
+| 24 déc. | Livraison 6, lot 6 (2e partie) | « Les défis de Basile » : comparer deux paniers, la maison d'un nombre, ce que cache le chapeau, neuf petites histoires avec puis sans leurs objets, les doubles et les moitiés | `c025946` |
+| 24 déc. | Après le lot 6, à la demande du propriétaire | chaque sorte d'exercice garde sa place aussi dans le théâtre, les déchets, la goutte, le volcan, flotte ou coule et les nénuphars | le commit qui suit `c025946` |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -561,8 +567,8 @@ Séance :
   possible d'une séance à l'autre (gardés dans le profil).
 - Quand une activité dit la sorte de chaque exercice (`sorte`), la sorte se tire d'abord, comme le niveau la dose, puis l'hôte cherche
   le plus frais de cette sorte. Un exercice vu la veille ne revient pas pour autant (`REPOS_SORTE`, un jour et demi) : une autre sorte
-  prend sa place ce jour-là. Posé sur les activités de la livraison 6, sauf « Les sons de Mona » ; les plus anciennes ne l'ont pas
-  (section 7, dette).
+  prend sa place ce jour-là. Posé sur les activités de la livraison 6, sauf « Les sons de Mona », et sur six plus anciennes (théâtre,
+  déchets, goutte, volcan, flotte ou coule, nénuphars). Pour les autres : section 7, dette.
 - Un double appui est ignoré (garde de 400 ms, y compris pour un appui traité en retard).
 
 Voix et lecture :
@@ -888,6 +894,7 @@ Puis la livraison 6, lot 6, 1re partie (24 décembre 2026 ; détail et sources d
   se faisaient couper quand l'enfant va vite (l'étagère, la balance d'essai, le coffre) ; la pieuvre a un bec.
 - Trouvé par `vivant.py` : le bout de la balance et le bord du coffre, sur l'île, répondaient pour le jardin des formes et pour le
   chemin de Bip. Le dessin du lieu tient maintenant entre les deux.
+
 Puis la livraison 6, lot 6, 2e partie (24 décembre 2026 ; détail et sources dans le README, « Lot 6, 2e partie ») :
 
 - « Les défis de Basile » : `src/defis.ts` (nouveau, sans DOM), `src/activities/defis.ts` et `defis_scene.ts` (nouveaux) ; quatre
@@ -908,14 +915,26 @@ Puis la livraison 6, lot 6, 2e partie (24 décembre 2026 ; détail et sources da
   défauts de plus, corrigés et testés : « il y en a moins que ça » devant neuf bonbons à l'écran, « les gâteaux de Mona » quand il n'y en
   a qu'un, une aide qui proposait ce que l'enfant venait de faire, le bouton vert qui brillait encore quand le compte n'était plus bon…
 
+Puis, après le lot 6 (24 décembre 2026, à la demande du propriétaire) :
+
+- La règle des sortes (`sorte`, `src/host.ts`) est posée sur six activités plus anciennes : `theatre`, `dechets`, `goutte`, `volcan`,
+  `flotte`, `nenuphars` (une ligne chacune). Aucune phrase, aucune image ne change.
+- Un test (`tests/hote.test.ts`) joue cent vingt parties simulées à chaque niveau, avec et sans la règle : chaque sorte garde au moins la
+  moitié de la place prévue (ou possible, quand elle n'a que quelques exercices), et rien ne revient du lendemain plus qu'avant.
+
 Dette connue (rien de bloquant) :
 
-- Dans les activités d'avant la livraison 6, la sorte d'exercice qui a le plus d'images différentes finit par prendre la place des
-  autres quand l'enfant reste longtemps au même niveau. Mesuré après douze parties : au théâtre (niveau 5) l'émotion cachée passe de
-  60 à 3 % des exercices, au voyage des déchets (niveau 6) « moins de déchets » de 58 à 4 %, à la goutte (niveau 6) les gestes de 51
-  à 5 % ; aussi les nénuphars, flotte ou coule, le volcan. Une ligne par activité suffirait (`sorte`) [proposition].
-- « Les sons de Mona » n'ont pas cette règle non plus, exprès : au niveau 4, composer des mots tombe de 56 à 8 % des exercices, mais la
-  règle ralentirait l'apprentissage des sons (mois simulé du README : 21,9 sons au lieu de 24,8 si l'enfant réussit tout) [à trancher].
+- Quelques sortes d'exercices n'ont que quatre à huit exercices différents : au théâtre, l'émotion cachée (5) ; aux déchets, « moins de
+  déchets » (6) ; à la goutte, les gestes (4) ; à flotte ou coule, comparer (4) ; aux nénuphars, les bonds (6) ; au volcan, la lave (8).
+  Depuis que chaque sorte garde sa place, le même y revient au bout de deux parties environ (simulation, une partie par jour, après la
+  douzième). Le vrai remède : en écrire d'autres, avec leurs phrases et leurs images [proposition].
+- « Les chants de Mona » et « Lis et trouve » ont le défaut corrigé le 24 décembre dans six autres activités, en plus léger : la sorte
+  d'exercice qui a peu d'exercices différents perd sa place au fil des parties. Mesuré en simulation, après douze parties : aux chants
+  (niveau 4), le début des mots passe de 71 à 33 % des exercices ; à « Lis et trouve », les mots seuls de 20 à 7 % (niveau 3), « dans »
+  de 20 à 6 % (niveau 4). Une ligne par activité (`sorte`) ; à vérifier d'abord : que l'enfant n'apprenne pas moins vite [proposition].
+- « Les sons de Mona » n'ont pas cette règle, exprès : au niveau 4, composer des mots tombe de 56 à 8 % des exercices, mais la règle
+  ralentirait l'apprentissage des sons (mois simulé du README : 21,9 sons au lieu de 24,8 si l'enfant réussit tout). Proposé au
+  propriétaire le 24 décembre : ne rien changer.
 - Les styles sont répartis entre `src/screens/styles.ts` à `styles4.ts` et des chaînes CSS dans les modules : chercher
   partout avant de changer un style.
 - `docs/reprise-voix.md` a été écrit pour la v1 (noms de clés et de branche d'alors) ; une note en tête le dit.
@@ -1134,7 +1153,7 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 1 043 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis) | environ 7 min |
+| `bun test` | 1 044 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis) | environ 7 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
 | `bash scripts/e2e.sh` | les 32 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 140 min (dont `cassetetes` 17 min, `defis` 15 min, `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
@@ -1334,7 +1353,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (la 2e partie du lot 6 de la livraison 6 au-dessus de `0cf8f3a`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (la règle des sortes dans six activités plus anciennes au-dessus de `c025946`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et

@@ -919,6 +919,12 @@ sur les tracés de l'essai (page `#essai-trace`).
   miroir, dans « Premiers pas », dessiner tombait de sept exercices sur dix à un ou deux). La sorte se tire maintenant d'abord, comme
   le niveau la dose, puis on cherche le plus frais de cette sorte. Un exercice de la veille ne revient pas pour autant : ce jour-là,
   une autre sorte prend la place. « Les sons de Mona » gardent l'ancienne règle : la nouvelle y ralentirait l'apprentissage des sons.
+  **Six activités plus anciennes la suivent aussi** depuis le 24 décembre 2026 : le théâtre, les déchets, la goutte, le volcan, flotte ou
+  coule, les nénuphars. Mesuré en simulation, une partie par jour, après douze parties : au théâtre (niveau 5), l'émotion cachée, qui
+  n'a que cinq histoires, tombait de 61 à 3 % des exercices, et en garde maintenant 44 % ; aux déchets (niveau 6), « moins de déchets »
+  tombait de 58 à 4 % (46 % maintenant) ; à la goutte (niveau 6), les gestes de 51 à 4 % (32 % maintenant : ils ne sont que quatre).
+  En contrepartie, les exercices de ces sortes-là, peu nombreux, reviennent plus souvent : le même geste, la même histoire, une partie
+  sur deux environ (jamais le lendemain, si l'enfant joue tous les jours). Le vrai remède serait d'en écrire d'autres.
 
 ### Lot 6, 2e partie : les défis de Basile
 

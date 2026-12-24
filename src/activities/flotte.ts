@@ -82,6 +82,7 @@ export const flotte: ActivityModule<FlotteItem> = {
   card: `<span class="emo">🦆</span>`, pitch: "Flotte ou coule, pour deviner ce qui flotte dans le bassin d'Octave.",
   startLevel: () => 1,
   identity: (it) => `${it.kind}:${it.objs.map((o) => o.e).sort().join("+")}`,
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r: Rng = ctx.rng;

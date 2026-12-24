@@ -223,6 +223,7 @@ export const theatre: ActivityModule<TheatreItem> = {
   skills: ["COEUR.EMOTIONS", "COEUR.CAUSES", "COEUR.AIDER", "COEUR.DESIRS", "COEUR.CROYANCE", "COEUR.CACHEE"],
   card: emoji("🎭"), pitch: "Le théâtre de Pico, pour comprendre ce que ressentent les autres.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r = ctx.rng;

@@ -1,8 +1,8 @@
-// Service worker d'Archipel 2 (version 55d813f65f) : garde l'appli disponible sans Internet.
+// Service worker d'Archipel 2 (version 391a959759) : garde l'appli disponible sans Internet.
 // Le code de l'appli passe d'abord par le réseau (pour recevoir les mises à jour), sinon par la copie gardée.
 // La voix naturelle de Plume (index et paquets audio, noms à empreinte) est gardée à part, d'une version à l'autre :
 // seuls les fichiers nouveaux sont téléchargés. Les polices sont embarquées et gardées de même : aucun appel extérieur.
-const CACHE = "archipel2-55d813f65f";
+const CACHE = "archipel2-391a959759";
 const VOIX = "archipel2-voix";
 // Illustrations, imagier et sons des instruments : adresses à empreinte (?v=…), gardées à part d'une version à l'autre,
 // comme la voix.

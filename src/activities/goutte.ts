@@ -378,6 +378,7 @@ export const goutte: ActivityModule<GoutteItem> = {
   card: `<span style="display:block;width:1.1em;height:1.1em">${artSVG("ploc")}</span>`,
   pitch: "Le voyage de la goutte, pour suivre Ploc, de la mer jusqu'au robinet.",
   startLevel: () => 1,
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r = ctx.rng;

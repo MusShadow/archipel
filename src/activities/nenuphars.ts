@@ -19,6 +19,7 @@ export const nenuphars: ActivityModule<PadItem> = {
   card: `<span style="display:block;width:1.15em;height:1em">${imgHTML("activites/grenouille-assise", "", "display:block;width:100%;height:100%;object-fit:contain")}</span>`, pitch: "Les nénuphars, pour faire sauter la grenouille sur les nombres.",
   startLevel: () => 1,
   identity: (it) => `${it.kind}:${it.start}:${it.steps}:${it.stride}:${it.target}`,
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r = ctx.rng;
