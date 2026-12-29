@@ -1,6 +1,6 @@
 """Île des Découvertes (livraison 3) : le bassin d'Octave (flotte ou coule), le puits et son nuage (le voyage de la
-goutte), le petit volcan, les poubelles de tri, le camion des déchets. Octave salue depuis son rocher, au bord de
-l'eau. Couleur de l'île : vert."""
+goutte), le petit volcan, les poubelles de tri, le camion des déchets, et le portemanteau des métiers (livraison 6, lot 7).
+Octave salue depuis son rocher, au bord de l'eau. Couleur de l'île : vert."""
 import math
 import numpy as np
 from moteur import *
@@ -8,19 +8,22 @@ from personnages import part, flat, leaf
 import decors as D
 import hotes as HT
 import ile_commun as C
+import metiers as ME
 
 VERT, VERT_F = "#34B37A", "#007D4B"
 DISPOSITION = {
-    "emplacements": {"A": (318, 470), "B": (842, 496), "C": (560, 660), "D": (590, 398), "E": (990, 640), "F": (232, 652)},
-    "lieux": {"goutte": "A", "flotte": "B", "tri": "C", "volcan": "D", "dechets": "E"},
-    "pastilles": {"goutte": (300, 560), "flotte": (812, 566), "tri": (560, 770), "volcan": (590, 474), "dechets": (940, 742)},
+    "emplacements": {"A": (318, 470), "B": (790, 496), "C": (560, 660), "D": (576, 398), "E": (990, 640), "F": (976, 522)},
+    "lieux": {"goutte": "A", "flotte": "B", "tri": "C", "volcan": "D", "dechets": "E", "metiers": "F"},
+    "pastilles": {"goutte": (300, 560), "flotte": (750, 560), "tri": (560, 770), "volcan": (556, 474), "dechets": (940, 742), "metiers": (1008, 568)},
     "plume": (726, 330),
-    # devant le camion, Plume vole plus à gauche et plus bas, sous l'étiquette du bassin (x, y, puis l'écart de sa bulle)
-    "perchoirs": {"dechets": (786, 664, 186, -92)},
+    # pour le camion, Plume vole plus à gauche et plus bas, entre les poubelles et lui (x, y, puis l'écart de sa bulle) : les étiquettes du
+    # bassin et des métiers prennent la place au-dessus
+    # pour les métiers, un peu au-dessus du bassin : elle ne cache pas la toque du portemanteau
+    "perchoirs": {"dechets": (716, 738, 76, -90), "metiers": (856, 330, 160, -34)},
     "animes": ["octave"],
     # décor vivant (livraison 4) : le petit volcan fume en continu (bouffées posées par l'appli) ; sa surprise : une
     # grosse bouffée
-    "vivant": {"hote": "octave", "fumeeLieu": [[596, 280]], "surprise": {"type": "volcan", "point": [596, 280]}},
+    "vivant": {"hote": "octave", "fumeeLieu": [[582, 280]], "surprise": {"type": "volcan", "point": [582, 280]}},
 }
 COTE = C.crique(C.contour(seed=45, amp=(20, 14), ondes=(3, 2)))
 
@@ -34,24 +37,23 @@ def base(R):
     C.ciel_mer(R, nuages=((170, 104, 0.95, 10), (720, 84, 0.68, 11), (1030, 128, 0.85, 12)))
     C.ile(R, COTE, herbe=("#99D27A", "#6FBA5C"), seed=45)
     C.chemin(R, [([(352, 706), (334, 650), (322, 598)], 15), ([(300, 626), (420, 642), (510, 652), (560, 694)], 13),
-                 ([(560, 694), (680, 646), (770, 598), (834, 570)], 12), ([(780, 600), (880, 652), (962, 706)], 12), ([(440, 640), (520, 540), (580, 470)], 10)], seed=61)
+                 ([(560, 694), (680, 646), (740, 600), (788, 568)], 12), ([(780, 600), (880, 652), (962, 706)], 12), ([(440, 640), (510, 540), (566, 470)], 10)], seed=61)
     for (x, y, rx, ry, sd) in ((1120, 562, 18, 12, 53), (862, 690, 13, 9, 54)):
         D.rock(R, x, y, rx, ry, seed=sd)
-    D.palm(R, 1086, 502, 1.0, lean=-14, seed=15)
+    D.palm(R, 1126, 478, 0.96, lean=-10, seed=15)
+    # le petit buisson de la crique, à côté d'Octave (l'île n'a plus d'emplacement libre)
+    D.bush(R, 176, 618, 0.78, "#4E9E48", seed=46, flowers="#FFC145")
+    fougere(R, 212, 606, 0.8)
     D.palm(R, 214, 560, 0.88, lean=-8, seed=16)
-    for (x, y, s) in ((470, 700, 0.9), (690, 716, 0.8), (1030, 590, 0.9), (730, 480, 0.8)):
+    for (x, y, s) in ((470, 700, 0.9), (690, 716, 0.8), (1030, 590, 0.9), (748, 356, 0.8)):
         fougere(R, x, y, s)
     for (fx, fy, c) in ((420, 702, VERT), (640, 712, "#FFC145"), (520, 578, "#E85D9A")):
         D.flower_stem(R, fx, fy, c, h=14)
 
 def remplissage(R, ident):
-    if ident == "F":
-        D.bush(R, 176, 618, 0.78, "#4E9E48", seed=46, flowers="#FFC145")
-        fougere(R, 212, 606, 0.8)
-    else:
-        x, y = DISPOSITION["emplacements"][ident]
-        D.bush(R, x, y - 14, 0.9, seed=47, flowers=VERT)
-        fougere(R, x + 30, y, 0.8)
+    x, y = DISPOSITION["emplacements"][ident]
+    D.bush(R, x, y - 14, 0.9, seed=47, flowers=VERT)
+    fougere(R, x + 30, y, 0.8)
 
 # ---------------------------------------------------------------------------- lieux
 def goutte(R):
@@ -78,8 +80,10 @@ def goutte(R):
 
 def flotte(R):
     """Flotte ou coule ? Le bassin de verre d'Octave : un canard et un bateau flottent, un caillou est au fond."""
-    x, y = 842, 520
-    D.ground_shadow(R, x + 10, y + 3, 120, 12, 0.26, dx=6, blur=5)
+    # un peu plus petit depuis le lot 7 : entre le volcan et le portemanteau, chaque lieu reste entier sous le doigt
+    x, y = 790, 520
+    R.push(Affine.T(x, y) @ Affine.S(0.9) @ Affine.T(-x, -y))
+    D.ground_shadow(R, x + 2, y + 3, 112, 11, 0.26, dx=4, blur=4)
     part(R, R.mask(rrect(x - 116, y - 22, 232, 22, 6)), "#A8703F", Mat(puff=5, profile="pillow", line_w=1.3, tex=1.0))
     vitre = R.mask(rrect(x - 104, y - 132, 208, 112, 10))
     eau = R.mask(rrect(x - 100, y - 96, 200, 74, 8))
@@ -102,10 +106,11 @@ def flotte(R):
         flat(R, R.line_mask([(x - 90 + k * 64, y - 96), (x - 78 + k * 64, y - 100), (x - 66 + k * 64, y - 96)], 1.6), "#E4F6F8")
     # reflet de la vitre
     flat(R, R.line_mask([(x - 92, y - 124), (x - 92, y - 40)], 3.0, smooth_it=False), "#FFFFFF")
+    R.pop()
 
 def volcan(R):
     """Le volcan d'Octave : un petit volcan qui fume, au fond de l'île."""
-    x, y = 590, 410
+    x, y = 576, 410
     D.ground_shadow(R, x + 10, y + 3, 90, 12, 0.24, dx=6, blur=5)
     cone = R.mask(catmull([(x - 104, y), (x - 60, y - 60), (x - 26, y - 118), (x + 26, y - 118), (x + 60, y - 60), (x + 104, y)], n=8))
     def alb(xx, yy, base):
@@ -157,6 +162,25 @@ def dechets(R):
         flat(R, R.line_mask([(x - 36 + math.cos(a) * 11, y - 56 + math.sin(a) * 11), (x - 36 + math.cos(a + 1.6) * 11, y - 56 + math.sin(a + 1.6) * 11)], 3.0), VERT)
     R.pop()
 
+def metiers(R):
+    """Les métiers : un portemanteau de bois, et les chapeaux de trois métiers (la toque, le casque des pompiers, celui du chantier)."""
+    x, y = 976, 522
+    R.push(Affine.T(x, y) @ Affine.S(0.9) @ Affine.T(-x, -y))
+    D.ground_shadow(R, x + 6, y + 3, 50, 9, 0.26, dx=6, blur=5)
+    bois = Mat(puff=5, line_w=1.4, tex=1.0, spec=0.15)
+    for dx in (-32, 32, 0):
+        c = np.array(stroke_pts([(x, y - 34), (x + dx * 0.6, y - 16), (x + dx, y - (0 if dx else -4))], n=10), float); part(R, R.mask(ribbon(c, np.full(len(c), 5.0))), "#9A6539", bois)
+    part(R, R.mask(rrect(x - 5.5, y - 150, 11, 124, 5)), "#B57A45", bois)
+    for s in (-1, 1):
+        c = np.array(stroke_pts([(x, y - 92), (x + s * 24, y - 88), (x + s * 37, y - 104)], n=12), float); part(R, R.mask(ribbon(c, np.full(len(c), 4.2))), "#B57A45", bois)
+        part(R, R.mask(circle(x + s * 37, y - 106, 5.5)), "#E3B45C", Mat(puff=3, line_w=1.1, spec=0.4))
+    # une petite écharpe de travail, au milieu
+    part(R, R.mask(catmull([(x - 11, y - 84, "c"), (x + 11, y - 84, "c"), (x + 16, y - 40), (x + 13, y - 28, "c"), (x - 13, y - 28, "c"), (x - 16, y - 40)], n=6)), "#3D8BEA", Mat(puff=5, line_w=1.3, tex=0.9))
+    ME.casque_pompier(R, ME.repere(x - 37, y - 93, 0.37), 0.37)
+    ME.casque_chantier(R, ME.repere(x + 38, y - 91, 0.37), 0.37)
+    ME.toque(R, ME.repere(x, y - 126, 0.42), 0.42)
+    R.pop()
+
 def anime(R, nom):
     if nom == "octave":
         # Octave sur son rocher, dans la crique, au pied du puits
@@ -170,6 +194,6 @@ def anime(R, nom):
         raise KeyError(nom)
 
 def lieu(R, activite):
-    {"goutte": goutte, "flotte": flotte, "volcan": volcan, "tri": tri, "dechets": dechets}[activite](R)
+    {"goutte": goutte, "flotte": flotte, "volcan": volcan, "tri": tri, "dechets": dechets, "metiers": metiers}[activite](R)
 
 DESSINS = {"base": base, "remplissage": remplissage, "lieu": lieu, "anime": anime}

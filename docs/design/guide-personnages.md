@@ -155,7 +155,9 @@ Le coin calme a son Pico à part (`calme.py`) : assis, les yeux fermés et un pe
   - **lunettes rondes** à monture sombre et verres bleutés ;
   - **tentacules qui s'enroulent**, ventouses claires.
 - **Pour saluer**, il lève un tentacule.
-- **Lieux** : flotte ou coule, la goutte, le volcan, le grand tri, le voyage des déchets. C'est l'île la plus chargée, la première à passer en quartiers.
+- **Lieux** : flotte ou coule, la goutte, le volcan, le grand tri, le voyage des déchets, les métiers (un portemanteau et ses chapeaux). C'est l'île la plus chargée : ses six places sont prises, une activité de plus la ferait passer en quartiers.
+- **Ses chapeaux** (livraison 6, lot 7) : à la fin des métiers, il essaie les chapeaux un par un ; le chapeau se pose sur sa tête en bulbe, ses lunettes restent visibles.
+- **Les gens des métiers** (livraison 6, lot 7) : trente-trois métiers, chacun en femme et en homme, dans la silhouette de l'enfant de « Mon corps » (grande tête, corps court). Autant de femmes que d'hommes, des peaux, des cheveux et des âges différents. Ils ne parlent pas et n'ont pas de nom : on dit « la boulangère », « le pompier ».
 - **Caractère** : savant enthousiaste, il explique le monde avec des expériences. Il collectionne les coquillages.
 - **Il.**
 

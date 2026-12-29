@@ -16,8 +16,8 @@ export interface OptionsPoser {
   poser: (piece: HTMLElement, place: HTMLElement | null) => void;
   /** toucher une pièce la pose tout de suite, à la place suivante (l'étagère) */
   direct?: boolean;
-  /** une pièce vient d'être choisie : dire son nom */
-  choisie?: (piece: HTMLElement) => void;
+  /** une pièce vient d'être choisie (touchée), ou prise pour être glissée : dire son nom ; une place touchée la première : le sien */
+  choisie?: (piece: HTMLElement) => void; prise?: (piece: HTMLElement) => void; visee?: (place: HTMLElement) => void;
   /** peut-on poser maintenant ? (une animation joue, l'exercice est fini) */
   actif?: () => boolean;
 }
@@ -75,7 +75,7 @@ export function poseur(racine: HTMLElement, o: OptionsPoser): Poseur {
     if (!actif()) return;
     if (piece) { poser(piece, l); return; }
     if (o.direct) return;
-    place = place === l ? null : l; marquer();
+    place = place === l ? null : l; marquer(); if (place) o.visee?.(place);
   }
   function prendre(e: PointerEvent, p: HTMLElement) {
     if (e.button > 0 || tenue !== null || !actif()) return;
@@ -92,7 +92,7 @@ export function poseur(racine: HTMLElement, o: OptionsPoser): Poseur {
         if (Math.hypot(ev.clientX - x0, ev.clientY - y0) < BOUGE) return;
         relacher();
         fantome = h("span", { class: "tghost ct-vol", html: p.innerHTML, style: `width:${r.width}px;height:${r.height}px;transform:scale(${k})` });
-        document.body.appendChild(fantome); p.classList.add("ct-prise");
+        document.body.appendChild(fantome); p.classList.add("ct-prise"); o.prise?.(p);
       }
       fantome.style.left = `${ev.clientX + dx}px`; fantome.style.top = `${ev.clientY + dy}px`;
       survoler(placeSous(o.places(), ev.clientX, ev.clientY));

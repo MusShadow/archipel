@@ -34,7 +34,7 @@ CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 now = int(time.time() * 1000)
 ACTIVITES = [("nombres", "marche"), ("nombres", "nenuphars"), ("nombres", "partage"), ("nombres", "chiffres"), ("nombres", "defis"), ("mots", "syllabes"), ("mots", "chants"), ("mots", "lis"),
              ("port", "drapeau"), ("port", "atelierdrapeaux"), ("enigmes", "formes"), ("enigmes", "bip"), ("enigmes", "motifs"), ("enigmes", "cassetetes"),
-             ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"),
+             ("decouvertes", "flotte"), ("decouvertes", "goutte"), ("decouvertes", "volcan"), ("decouvertes", "tri"), ("decouvertes", "dechets"), ("decouvertes", "metiers"),
              ("coeur", "theatre"), ("coeur", "corps"), ("mots", "ecrire"), ("mots", "sons"), ("ciel", "espace"), ("ciel", "horloge"), ("ciel", "calendrier"), ("atelier", "miroir"), ("atelier", "orchestre")]
 A_PART = [("atelier", "dessin"), ("port", "monDrapeau"), ("mots", "histoires")]
 ILES = ["nombres", "mots", "port", "enigmes", "coeur", "atelier", "decouvertes", "ciel"]

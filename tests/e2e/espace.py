@@ -443,7 +443,7 @@ with sync_playwright() as p:
         MOMENTS = {"soleil": "jour", "etoiles": "nuit", "noir": "nuit", "clair": "jour", "rue": "nuit", "dormir": "nuit", "ombre": "jour"}
         ctx, page, cdp = contexte(browser, donnees(level=5, parcours="premiers", minutes=8), exercices=5, vp=PORTRAIT)
         page.click(".kid"); page.wait_for_timeout(500)
-        check(page.evaluate("() => Array.from(document.querySelectorAll('.ile-carte.sleep')).map((x) => x.dataset.isl).sort().join()") == "decouvertes,port", "Premiers pas : l'île du Ciel est réveillée ; Port et Découvertes dorment")
+        check(page.evaluate("() => Array.from(document.querySelectorAll('.ile-carte.sleep')).map((x) => x.dataset.isl).sort().join()") == "port", "Premiers pas : l'île du Ciel est réveillée ; seul le Port dort")
         page.click('[data-isl="ciel"]', force=True); page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(850); page.click('.a-pastille[data-act="espace"]')
         for n in range(1, 6):
             it = attendre(page, n)

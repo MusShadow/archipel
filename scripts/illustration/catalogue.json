@@ -1966,17 +1966,7 @@
      834.0
     ]
    },
-   "remplissages": {
-    "F": {
-     "fichier": "iles/decouvertes/remplissage-F.webp",
-     "boite": [
-      139.0,
-      580.0,
-      99.0,
-      69.5
-     ]
-    }
-   },
+   "remplissages": {},
    "lieux": {
     "goutte": {
      "fichier": "iles/decouvertes/lieu-goutte.webp",
@@ -1990,10 +1980,10 @@
     "flotte": {
      "fichier": "iles/decouvertes/lieu-flotte.webp",
      "boite": [
-      720.5,
-      368.5,
-      267.0,
-      178.5
+      680.5,
+      383.5,
+      223.5,
+      159.0
      ]
     },
     "tri": {
@@ -2008,7 +1998,7 @@
     "volcan": {
      "fichier": "iles/decouvertes/lieu-volcan.webp",
      "boite": [
-      480.5,
+      466.5,
       282.0,
       225.0,
       155.0
@@ -2021,6 +2011,15 @@
       603.0,
       215.5,
       105.5
+     ]
+    },
+    "metiers": {
+     "fichier": "iles/decouvertes/lieu-metiers.webp",
+     "boite": [
+      905.0,
+      342.0,
+      145.0,
+      203.0
      ]
     }
    },
@@ -2078,15 +2077,15 @@
     "palmes-1": {
      "fichier": "iles/decouvertes/anime-palmes-1.webp",
      "boite": [
-      960.0,
-      272.0,
-      189.0,
-      101.5
+      1014.0,
+      257.0,
+      180.0,
+      98.0
      ],
      "role": "palmes",
      "pivot": [
-      0.4889,
-      0.6108
+      0.4942,
+      0.6094
      ]
     },
     "palmes-2": {
@@ -2130,7 +2129,7 @@
      470
     ],
     "B": [
-     842,
+     790,
      496
     ],
     "C": [
@@ -2138,7 +2137,7 @@
      660
     ],
     "D": [
-     590,
+     576,
      398
     ],
     "E": [
@@ -2146,8 +2145,8 @@
      640
     ],
     "F": [
-     232,
-     652
+     976,
+     522
     ]
    },
    "lieuxEmplacement": {
@@ -2155,7 +2154,8 @@
     "flotte": "B",
     "tri": "C",
     "volcan": "D",
-    "dechets": "E"
+    "dechets": "E",
+    "metiers": "F"
    },
    "pastilles": {
     "goutte": [
@@ -2163,20 +2163,24 @@
      560
     ],
     "flotte": [
-     812,
-     566
+     750,
+     560
     ],
     "tri": [
      560,
      770
     ],
     "volcan": [
-     590,
+     556,
      474
     ],
     "dechets": [
      940,
      742
+    ],
+    "metiers": [
+     1008,
+     568
     ]
    },
    "plume": [
@@ -2185,10 +2189,16 @@
    ],
    "perchoirs": {
     "dechets": [
-     786,
-     664,
-     186,
-     -92
+     716,
+     738,
+     76,
+     -90
+    ],
+    "metiers": [
+     856,
+     330,
+     160,
+     -34
     ]
    },
    "vivant": {
@@ -2228,8 +2238,8 @@
       425
      ],
      [
-      786,
-      673
+      794,
+      664
      ]
     ],
     "fumees": [
@@ -2240,14 +2250,14 @@
     ],
     "fumeeLieu": [
      [
-      596,
+      582,
       280
      ]
     ],
     "surprise": {
      "type": "volcan",
      "point": [
-      596,
+      582,
       280
      ]
     }
@@ -16389,6 +16399,3576 @@
    ],
    "module": "pictos",
    "rendu": 3
+  },
+  "metiers/boulanger-f": {
+   "fichier": "metiers/boulanger-f.webp",
+   "boite": [
+    54.4,
+    51.2,
+    233.8,
+    388.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/boulanger-h": {
+   "fichier": "metiers/boulanger-h.webp",
+   "boite": [
+    54.4,
+    51.2,
+    192.5,
+    388.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pompier-f": {
+   "fichier": "metiers/pompier-f.webp",
+   "boite": [
+    54.4,
+    20.6,
+    233.8,
+    419.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pompier-h": {
+   "fichier": "metiers/pompier-h.webp",
+   "boite": [
+    54.4,
+    20.6,
+    192.5,
+    419.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/eboueur-f": {
+   "fichier": "metiers/eboueur-f.webp",
+   "boite": [
+    47.5,
+    38.8,
+    221.9,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/eboueur-h": {
+   "fichier": "metiers/eboueur-h.webp",
+   "boite": [
+    54.4,
+    38.8,
+    215.0,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/facteur-f": {
+   "fichier": "metiers/facteur-f.webp",
+   "boite": [
+    54.4,
+    38.8,
+    215.0,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/facteur-h": {
+   "fichier": "metiers/facteur-h.webp",
+   "boite": [
+    54.4,
+    38.8,
+    215.0,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/docteur-f": {
+   "fichier": "metiers/docteur-f.webp",
+   "boite": [
+    51.9,
+    55.0,
+    197.5,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/docteur-h": {
+   "fichier": "metiers/docteur-h.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/maitre-f": {
+   "fichier": "metiers/maitre-f.webp",
+   "boite": [
+    51.9,
+    55.0,
+    197.5,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/maitre-h": {
+   "fichier": "metiers/maitre-h.webp",
+   "boite": [
+    54.4,
+    51.2,
+    192.5,
+    388.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/cuisinier-f": {
+   "fichier": "metiers/cuisinier-f.webp",
+   "boite": [
+    54.4,
+    1.9,
+    192.5,
+    438.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/cuisinier-h": {
+   "fichier": "metiers/cuisinier-h.webp",
+   "boite": [
+    54.4,
+    1.9,
+    192.5,
+    438.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/agriculteur-f": {
+   "fichier": "metiers/agriculteur-f.webp",
+   "boite": [
+    25.0,
+    33.8,
+    251.2,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/agriculteur-h": {
+   "fichier": "metiers/agriculteur-h.webp",
+   "boite": [
+    25.0,
+    33.8,
+    251.2,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/coiffeur-f": {
+   "fichier": "metiers/coiffeur-f.webp",
+   "boite": [
+    33.8,
+    13.1,
+    234.4,
+    426.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/coiffeur-h": {
+   "fichier": "metiers/coiffeur-h.webp",
+   "boite": [
+    54.4,
+    51.2,
+    192.5,
+    388.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/macon-f": {
+   "fichier": "metiers/macon-f.webp",
+   "boite": [
+    51.9,
+    31.9,
+    197.5,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/macon-h": {
+   "fichier": "metiers/macon-h.webp",
+   "boite": [
+    54.4,
+    31.9,
+    192.5,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/policier-f": {
+   "fichier": "metiers/policier-f.webp",
+   "boite": [
+    52.5,
+    28.1,
+    235.6,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/policier-h": {
+   "fichier": "metiers/policier-h.webp",
+   "boite": [
+    52.5,
+    28.1,
+    196.2,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pilote-f": {
+   "fichier": "metiers/pilote-f.webp",
+   "boite": [
+    51.9,
+    28.1,
+    197.5,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pilote-h": {
+   "fichier": "metiers/pilote-h.webp",
+   "boite": [
+    52.5,
+    28.1,
+    196.2,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/veterinaire-f": {
+   "fichier": "metiers/veterinaire-f.webp",
+   "boite": [
+    51.9,
+    55.0,
+    197.5,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/veterinaire-h": {
+   "fichier": "metiers/veterinaire-h.webp",
+   "boite": [
+    54.4,
+    50.6,
+    192.5,
+    389.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/dentiste-f": {
+   "fichier": "metiers/dentiste-f.webp",
+   "boite": [
+    54.4,
+    40.6,
+    192.5,
+    399.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/dentiste-h": {
+   "fichier": "metiers/dentiste-h.webp",
+   "boite": [
+    54.4,
+    40.6,
+    192.5,
+    399.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/jardinier-f": {
+   "fichier": "metiers/jardinier-f.webp",
+   "boite": [
+    25.0,
+    33.8,
+    251.2,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/jardinier-h": {
+   "fichier": "metiers/jardinier-h.webp",
+   "boite": [
+    25.0,
+    33.8,
+    251.2,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/mecanicien-f": {
+   "fichier": "metiers/mecanicien-f.webp",
+   "boite": [
+    54.4,
+    38.8,
+    233.8,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/mecanicien-h": {
+   "fichier": "metiers/mecanicien-h.webp",
+   "boite": [
+    54.4,
+    38.8,
+    215.0,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/plombier-f": {
+   "fichier": "metiers/plombier-f.webp",
+   "boite": [
+    54.4,
+    55.6,
+    192.5,
+    384.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/plombier-h": {
+   "fichier": "metiers/plombier-h.webp",
+   "boite": [
+    39.4,
+    50.6,
+    223.1,
+    389.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/menuisier-f": {
+   "fichier": "metiers/menuisier-f.webp",
+   "boite": [
+    54.4,
+    57.5,
+    233.8,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/menuisier-h": {
+   "fichier": "metiers/menuisier-h.webp",
+   "boite": [
+    54.4,
+    70.6,
+    192.5,
+    369.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/peintre-f": {
+   "fichier": "metiers/peintre-f.webp",
+   "boite": [
+    31.9,
+    38.8,
+    217.5,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/peintre-h": {
+   "fichier": "metiers/peintre-h.webp",
+   "boite": [
+    31.9,
+    38.8,
+    215.0,
+    401.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pecheur-f": {
+   "fichier": "metiers/pecheur-f.webp",
+   "boite": [
+    47.5,
+    36.9,
+    206.9,
+    403.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/pecheur-h": {
+   "fichier": "metiers/pecheur-h.webp",
+   "boite": [
+    49.4,
+    36.9,
+    203.1,
+    403.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/photographe-f": {
+   "fichier": "metiers/photographe-f.webp",
+   "boite": [
+    54.4,
+    55.6,
+    192.5,
+    384.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/photographe-h": {
+   "fichier": "metiers/photographe-h.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/conducteur-f": {
+   "fichier": "metiers/conducteur-f.webp",
+   "boite": [
+    51.9,
+    28.1,
+    197.5,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/conducteur-h": {
+   "fichier": "metiers/conducteur-h.webp",
+   "boite": [
+    52.5,
+    28.1,
+    196.2,
+    411.9
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/apiculteur-f": {
+   "fichier": "metiers/apiculteur-f.webp",
+   "boite": [
+    23.1,
+    33.8,
+    255.0,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/apiculteur-h": {
+   "fichier": "metiers/apiculteur-h.webp",
+   "boite": [
+    23.1,
+    33.8,
+    255.0,
+    406.2
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/architecte-f": {
+   "fichier": "metiers/architecte-f.webp",
+   "boite": [
+    43.8,
+    31.9,
+    214.4,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/architecte-h": {
+   "fichier": "metiers/architecte-h.webp",
+   "boite": [
+    54.4,
+    31.9,
+    192.5,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/couturier-f": {
+   "fichier": "metiers/couturier-f.webp",
+   "boite": [
+    54.4,
+    21.2,
+    192.5,
+    418.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/couturier-h": {
+   "fichier": "metiers/couturier-h.webp",
+   "boite": [
+    54.4,
+    50.6,
+    192.5,
+    389.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/electricien-f": {
+   "fichier": "metiers/electricien-f.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/electricien-h": {
+   "fichier": "metiers/electricien-h.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/fleuriste-f": {
+   "fichier": "metiers/fleuriste-f.webp",
+   "boite": [
+    43.8,
+    55.0,
+    214.4,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/fleuriste-h": {
+   "fichier": "metiers/fleuriste-h.webp",
+   "boite": [
+    54.4,
+    50.6,
+    192.5,
+    389.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chercheur-f": {
+   "fichier": "metiers/chercheur-f.webp",
+   "boite": [
+    54.4,
+    57.5,
+    233.8,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chercheur-h": {
+   "fichier": "metiers/chercheur-h.webp",
+   "boite": [
+    54.4,
+    51.2,
+    192.5,
+    388.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/bibliothecaire-f": {
+   "fichier": "metiers/bibliothecaire-f.webp",
+   "boite": [
+    54.4,
+    21.2,
+    192.5,
+    418.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/bibliothecaire-h": {
+   "fichier": "metiers/bibliothecaire-h.webp",
+   "boite": [
+    54.4,
+    55.6,
+    192.5,
+    384.4
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/archeologue-f": {
+   "fichier": "metiers/archeologue-f.webp",
+   "boite": [
+    26.9,
+    37.5,
+    248.1,
+    402.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/archeologue-h": {
+   "fichier": "metiers/archeologue-h.webp",
+   "boite": [
+    26.9,
+    37.5,
+    248.1,
+    402.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/astronaute-f": {
+   "fichier": "metiers/astronaute-f.webp",
+   "boite": [
+    24.4,
+    31.9,
+    253.1,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/astronaute-h": {
+   "fichier": "metiers/astronaute-h.webp",
+   "boite": [
+    24.4,
+    31.9,
+    253.1,
+    408.1
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/ambulancier-f": {
+   "fichier": "metiers/ambulancier-f.webp",
+   "boite": [
+    54.4,
+    21.2,
+    192.5,
+    418.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/ambulancier-h": {
+   "fichier": "metiers/ambulancier-h.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/volcanologue-f": {
+   "fichier": "metiers/volcanologue-f.webp",
+   "boite": [
+    53.8,
+    26.2,
+    193.8,
+    413.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/volcanologue-h": {
+   "fichier": "metiers/volcanologue-h.webp",
+   "boite": [
+    53.8,
+    26.2,
+    193.8,
+    413.8
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/maman": {
+   "fichier": "metiers/maman.webp",
+   "boite": [
+    43.8,
+    55.0,
+    214.4,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/vendeuse": {
+   "fichier": "metiers/vendeuse.webp",
+   "boite": [
+    51.9,
+    55.0,
+    197.5,
+    385.0
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/tombee": {
+   "fichier": "metiers/tombee.webp",
+   "boite": [
+    21.3,
+    77.3,
+    405.3,
+    230.0
+   ],
+   "cadre": [
+    440,
+    320
+   ],
+   "module": "metiers",
+   "rendu": 1.5
+  },
+  "metiers/poitrine": {
+   "fichier": "metiers/poitrine.webp",
+   "boite": [
+    54.7,
+    56.7,
+    188.0,
+    383.3
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.5
+  },
+  "metiers/naissance": {
+   "fichier": "metiers/naissance.webp",
+   "boite": [
+    43.3,
+    54.7,
+    214.7,
+    385.3
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.5
+  },
+  "metiers/chapeau-toque": {
+   "fichier": "metiers/chapeau-toque.webp",
+   "boite": [
+    68.1,
+    19.4,
+    176.9,
+    140.0
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casque-pompier": {
+   "fichier": "metiers/chapeau-casque-pompier.webp",
+   "boite": [
+    64.4,
+    39.4,
+    192.5,
+    130.0
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casque-chantier": {
+   "fichier": "metiers/chapeau-casque-chantier.webp",
+   "boite": [
+    60.6,
+    50.6,
+    200.6,
+    116.9
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casquette-police": {
+   "fichier": "metiers/chapeau-casquette-police.webp",
+   "boite": [
+    58.8,
+    46.9,
+    204.4,
+    122.5
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casquette-pilote": {
+   "fichier": "metiers/chapeau-casquette-pilote.webp",
+   "boite": [
+    58.8,
+    46.9,
+    204.4,
+    122.5
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-chapeau-paille": {
+   "fichier": "metiers/chapeau-chapeau-paille.webp",
+   "boite": [
+    29.4,
+    52.5,
+    262.5,
+    115.0
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-voile": {
+   "fichier": "metiers/chapeau-voile.webp",
+   "boite": [
+    27.5,
+    52.5,
+    266.2,
+    266.9
+   ],
+   "cadre": [
+    320,
+    372
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casque-astronaute": {
+   "fichier": "metiers/chapeau-casque-astronaute.webp",
+   "boite": [
+    28.8,
+    50.6,
+    263.8,
+    248.8
+   ],
+   "cadre": [
+    320,
+    372
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-suroit": {
+   "fichier": "metiers/chapeau-suroit.webp",
+   "boite": [
+    55.0,
+    55.6,
+    211.9,
+    133.1
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casque-argent": {
+   "fichier": "metiers/chapeau-casque-argent.webp",
+   "boite": [
+    59.4,
+    45.0,
+    202.5,
+    136.2
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-chapeau-brousse": {
+   "fichier": "metiers/chapeau-chapeau-brousse.webp",
+   "boite": [
+    31.2,
+    56.9,
+    258.8,
+    111.2
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/chapeau-casquette-train": {
+   "fichier": "metiers/chapeau-casquette-train.webp",
+   "boite": [
+    58.8,
+    46.9,
+    204.4,
+    122.5
+   ],
+   "cadre": [
+    320,
+    260
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-nu": {
+   "fichier": "metiers/octave-nu.webp",
+   "boite": [
+    35.0,
+    70.0,
+    231.2,
+    266.2
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-toque": {
+   "fichier": "metiers/octave-toque.webp",
+   "boite": [
+    35.0,
+    0.0,
+    231.2,
+    336.2
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casque-pompier": {
+   "fichier": "metiers/octave-casque-pompier.webp",
+   "boite": [
+    35.0,
+    18.1,
+    231.2,
+    318.1
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casque-chantier": {
+   "fichier": "metiers/octave-casque-chantier.webp",
+   "boite": [
+    35.0,
+    29.4,
+    231.2,
+    306.9
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casquette-police": {
+   "fichier": "metiers/octave-casquette-police.webp",
+   "boite": [
+    35.0,
+    25.6,
+    231.2,
+    310.6
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casquette-pilote": {
+   "fichier": "metiers/octave-casquette-pilote.webp",
+   "boite": [
+    35.0,
+    25.6,
+    231.2,
+    310.6
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-chapeau-paille": {
+   "fichier": "metiers/octave-chapeau-paille.webp",
+   "boite": [
+    23.1,
+    30.6,
+    255.0,
+    305.6
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-voile": {
+   "fichier": "metiers/octave-voile.webp",
+   "boite": [
+    21.2,
+    30.6,
+    258.8,
+    305.6
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casque-astronaute": {
+   "fichier": "metiers/octave-casque-astronaute.webp",
+   "boite": [
+    22.5,
+    28.8,
+    256.2,
+    307.5
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-suroit": {
+   "fichier": "metiers/octave-suroit.webp",
+   "boite": [
+    35.0,
+    34.4,
+    231.2,
+    301.9
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casque-argent": {
+   "fichier": "metiers/octave-casque-argent.webp",
+   "boite": [
+    35.0,
+    23.8,
+    231.2,
+    312.5
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-chapeau-brousse": {
+   "fichier": "metiers/octave-chapeau-brousse.webp",
+   "boite": [
+    25.0,
+    35.0,
+    251.2,
+    301.2
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/octave-casquette-train": {
+   "fichier": "metiers/octave-casquette-train.webp",
+   "boite": [
+    35.0,
+    25.6,
+    231.2,
+    310.6
+   ],
+   "cadre": [
+    300,
+    336
+   ],
+   "module": "metiers",
+   "rendu": 1.6
+  },
+  "metiers/four": {
+   "fichier": "metiers/four.webp",
+   "boite": [
+    10.0,
+    16.7,
+    90.0,
+    82.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rouleau": {
+   "fichier": "metiers/rouleau.webp",
+   "boite": [
+    14.3,
+    24.0,
+    81.3,
+    62.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/pelle_pain": {
+   "fichier": "metiers/pelle_pain.webp",
+   "boite": [
+    20.3,
+    1.3,
+    84.7,
+    96.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/farine": {
+   "fichier": "metiers/farine.webp",
+   "boite": [
+    9.3,
+    18.7,
+    91.3,
+    85.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/lance": {
+   "fichier": "metiers/lance.webp",
+   "boite": [
+    1.0,
+    5.7,
+    107.3,
+    100.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/pince": {
+   "fichier": "metiers/pince.webp",
+   "boite": [
+    9.0,
+    9.7,
+    92.0,
+    95.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/bac": {
+   "fichier": "metiers/bac.webp",
+   "boite": [
+    19.0,
+    15.0,
+    72.0,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/sacoche": {
+   "fichier": "metiers/sacoche.webp",
+   "boite": [
+    15.0,
+    7.3,
+    80.0,
+    91.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tableau": {
+   "fichier": "metiers/tableau.webp",
+   "boite": [
+    7.0,
+    11.0,
+    96.0,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/cahiers": {
+   "fichier": "metiers/cahiers.webp",
+   "boite": [
+    15.0,
+    14.0,
+    80.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/marmite": {
+   "fichier": "metiers/marmite.webp",
+   "boite": [
+    6.0,
+    4.3,
+    98.0,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/louche": {
+   "fichier": "metiers/louche.webp",
+   "boite": [
+    15.0,
+    6.7,
+    80.0,
+    94.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fouet": {
+   "fichier": "metiers/fouet.webp",
+   "boite": [
+    11.3,
+    7.3,
+    83.0,
+    95.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fourche": {
+   "fichier": "metiers/fourche.webp",
+   "boite": [
+    24.0,
+    6.0,
+    62.0,
+    102.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/graines": {
+   "fichier": "metiers/graines.webp",
+   "boite": [
+    15.3,
+    8.3,
+    90.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/paille": {
+   "fichier": "metiers/paille.webp",
+   "boite": [
+    6.0,
+    17.0,
+    96.0,
+    82.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/bidon_lait": {
+   "fichier": "metiers/bidon_lait.webp",
+   "boite": [
+    14.0,
+    10.0,
+    82.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/seche_cheveux": {
+   "fichier": "metiers/seche_cheveux.webp",
+   "boite": [
+    9.0,
+    13.0,
+    96.7,
+    87.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/brosse": {
+   "fichier": "metiers/brosse.webp",
+   "boite": [
+    19.7,
+    9.0,
+    78.3,
+    86.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/truelle": {
+   "fichier": "metiers/truelle.webp",
+   "boite": [
+    22.7,
+    9.0,
+    62.0,
+    91.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/betonniere": {
+   "fichier": "metiers/betonniere.webp",
+   "boite": [
+    16.3,
+    11.0,
+    79.3,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/sifflet": {
+   "fichier": "metiers/sifflet.webp",
+   "boite": [
+    7.0,
+    10.3,
+    96.3,
+    84.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/insigne": {
+   "fichier": "metiers/insigne.webp",
+   "boite": [
+    17.0,
+    7.0,
+    76.0,
+    97.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/baton": {
+   "fichier": "metiers/baton.webp",
+   "boite": [
+    17.7,
+    4.0,
+    90.3,
+    91.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/manche": {
+   "fichier": "metiers/manche.webp",
+   "boite": [
+    7.0,
+    17.0,
+    96.0,
+    87.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tableau_bord": {
+   "fichier": "metiers/tableau_bord.webp",
+   "boite": [
+    6.0,
+    17.0,
+    98.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/collerette": {
+   "fichier": "metiers/collerette.webp",
+   "boite": [
+    9.0,
+    14.0,
+    92.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/caisse_chat": {
+   "fichier": "metiers/caisse_chat.webp",
+   "boite": [
+    9.0,
+    13.0,
+    92.0,
+    89.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/miroir_dent": {
+   "fichier": "metiers/miroir_dent.webp",
+   "boite": [
+    16.3,
+    10.7,
+    80.7,
+    86.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fauteuil": {
+   "fichier": "metiers/fauteuil.webp",
+   "boite": [
+    15.0,
+    7.3,
+    86.0,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/dentier": {
+   "fichier": "metiers/dentier.webp",
+   "boite": [
+    13.0,
+    11.0,
+    84.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/arrosoir": {
+   "fichier": "metiers/arrosoir.webp",
+   "boite": [
+    11.7,
+    27.7,
+    97.3,
+    71.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rateau": {
+   "fichier": "metiers/rateau.webp",
+   "boite": [
+    9.3,
+    3.3,
+    87.3,
+    102.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/brouette": {
+   "fichier": "metiers/brouette.webp",
+   "boite": [
+    13.0,
+    10.0,
+    95.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/secateur": {
+   "fichier": "metiers/secateur.webp",
+   "boite": [
+    30.0,
+    7.0,
+    59.0,
+    102.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/cric": {
+   "fichier": "metiers/cric.webp",
+   "boite": [
+    6.0,
+    22.3,
+    100.0,
+    78.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tuyaux": {
+   "fichier": "metiers/tuyaux.webp",
+   "boite": [
+    7.0,
+    11.0,
+    93.0,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rabot": {
+   "fichier": "metiers/rabot.webp",
+   "boite": [
+    7.0,
+    9.0,
+    96.0,
+    92.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/planches": {
+   "fichier": "metiers/planches.webp",
+   "boite": [
+    7.0,
+    33.0,
+    98.0,
+    56.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rouleau_peinture": {
+   "fichier": "metiers/rouleau_peinture.webp",
+   "boite": [
+    7.0,
+    11.0,
+    90.7,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/filet": {
+   "fichier": "metiers/filet.webp",
+   "boite": [
+    8.0,
+    24.0,
+    94.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/trepied": {
+   "fichier": "metiers/trepied.webp",
+   "boite": [
+    22.0,
+    5.0,
+    66.0,
+    101.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/photos": {
+   "fichier": "metiers/photos.webp",
+   "boite": [
+    6.7,
+    14.0,
+    96.7,
+    86.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/manette": {
+   "fichier": "metiers/manette.webp",
+   "boite": [
+    7.0,
+    7.0,
+    96.0,
+    95.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/ruche": {
+   "fichier": "metiers/ruche.webp",
+   "boite": [
+    6.3,
+    7.7,
+    95.3,
+    96.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/enfumoir": {
+   "fichier": "metiers/enfumoir.webp",
+   "boite": [
+    25.0,
+    5.7,
+    82.3,
+    93.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/cadre_miel": {
+   "fichier": "metiers/cadre_miel.webp",
+   "boite": [
+    5.0,
+    15.0,
+    100.0,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/plan": {
+   "fichier": "metiers/plan.webp",
+   "boite": [
+    7.0,
+    6.3,
+    96.7,
+    89.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/maquette": {
+   "fichier": "metiers/maquette.webp",
+   "boite": [
+    5.0,
+    33.0,
+    100.0,
+    74.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/machine_coudre": {
+   "fichier": "metiers/machine_coudre.webp",
+   "boite": [
+    8.0,
+    7.0,
+    95.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/mannequin": {
+   "fichier": "metiers/mannequin.webp",
+   "boite": [
+    27.3,
+    4.0,
+    55.3,
+    100.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/vase": {
+   "fichier": "metiers/vase.webp",
+   "boite": [
+    20.3,
+    6.0,
+    72.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/chariot_livres": {
+   "fichier": "metiers/chariot_livres.webp",
+   "boite": [
+    10.3,
+    8.3,
+    89.3,
+    95.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rayon": {
+   "fichier": "metiers/rayon.webp",
+   "boite": [
+    9.0,
+    7.0,
+    92.0,
+    96.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/pinceau_fouille": {
+   "fichier": "metiers/pinceau_fouille.webp",
+   "boite": [
+    5.0,
+    22.3,
+    100.7,
+    80.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tamis": {
+   "fichier": "metiers/tamis.webp",
+   "boite": [
+    9.0,
+    15.0,
+    92.0,
+    90.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/sachet": {
+   "fichier": "metiers/sachet.webp",
+   "boite": [
+    10.0,
+    4.0,
+    91.3,
+    95.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/brancard": {
+   "fichier": "metiers/brancard.webp",
+   "boite": [
+    1.3,
+    29.0,
+    107.3,
+    73.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/trousse": {
+   "fichier": "metiers/trousse.webp",
+   "boite": [
+    11.0,
+    11.0,
+    88.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/boulangerie": {
+   "fichier": "metiers/boulangerie.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/caserne": {
+   "fichier": "metiers/caserne.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/poste": {
+   "fichier": "metiers/poste.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/cabinet": {
+   "fichier": "metiers/cabinet.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/ecole": {
+   "fichier": "metiers/ecole.webp",
+   "boite": [
+    6.0,
+    5.0,
+    98.0,
+    95.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/restaurant": {
+   "fichier": "metiers/restaurant.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/ferme": {
+   "fichier": "metiers/ferme.webp",
+   "boite": [
+    3.3,
+    15.3,
+    100.7,
+    84.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/salon": {
+   "fichier": "metiers/salon.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/chantier": {
+   "fichier": "metiers/chantier.webp",
+   "boite": [
+    6.0,
+    11.3,
+    100.0,
+    89.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/commissariat": {
+   "fichier": "metiers/commissariat.webp",
+   "boite": [
+    6.0,
+    9.0,
+    98.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/aeroport": {
+   "fichier": "metiers/aeroport.webp",
+   "boite": [
+    6.0,
+    6.3,
+    100.0,
+    93.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/clinique": {
+   "fichier": "metiers/clinique.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/dentisterie": {
+   "fichier": "metiers/dentisterie.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/jardin": {
+   "fichier": "metiers/jardin.webp",
+   "boite": [
+    2.3,
+    25.0,
+    102.7,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/garage": {
+   "fichier": "metiers/garage.webp",
+   "boite": [
+    6.0,
+    12.0,
+    98.0,
+    88.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/menuiserie": {
+   "fichier": "metiers/menuiserie.webp",
+   "boite": [
+    6.0,
+    13.0,
+    98.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/port": {
+   "fichier": "metiers/port.webp",
+   "boite": [
+    5.0,
+    7.0,
+    100.0,
+    97.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/studio": {
+   "fichier": "metiers/studio.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/gare": {
+   "fichier": "metiers/gare.webp",
+   "boite": [
+    3.0,
+    15.0,
+    103.0,
+    89.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rucher": {
+   "fichier": "metiers/rucher.webp",
+   "boite": [
+    5.0,
+    16.0,
+    100.0,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/bureau": {
+   "fichier": "metiers/bureau.webp",
+   "boite": [
+    7.0,
+    9.0,
+    98.0,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/couture": {
+   "fichier": "metiers/couture.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fleuristerie": {
+   "fichier": "metiers/fleuristerie.webp",
+   "boite": [
+    6.0,
+    6.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/laboratoire": {
+   "fichier": "metiers/laboratoire.webp",
+   "boite": [
+    7.0,
+    7.0,
+    96.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/bibliotheque": {
+   "fichier": "metiers/bibliotheque.webp",
+   "boite": [
+    5.0,
+    11.0,
+    100.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fouilles": {
+   "fichier": "metiers/fouilles.webp",
+   "boite": [
+    5.0,
+    13.0,
+    100.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/station": {
+   "fichier": "metiers/station.webp",
+   "boite": [
+    4.0,
+    4.0,
+    102.0,
+    102.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rue": {
+   "fichier": "metiers/rue.webp",
+   "boite": [
+    4.0,
+    15.0,
+    101.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/hopital": {
+   "fichier": "metiers/hopital.webp",
+   "boite": [
+    6.0,
+    7.0,
+    98.0,
+    93.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/champ_ble": {
+   "fichier": "metiers/champ_ble.webp",
+   "boite": [
+    5.0,
+    3.3,
+    102.7,
+    101.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/moulin": {
+   "fichier": "metiers/moulin.webp",
+   "boite": [
+    6.0,
+    3.7,
+    98.0,
+    96.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/pate": {
+   "fichier": "metiers/pate.webp",
+   "boite": [
+    7.0,
+    13.3,
+    96.0,
+    77.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/pain_four": {
+   "fichier": "metiers/pain_four.webp",
+   "boite": [
+    10.0,
+    16.7,
+    90.0,
+    82.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/ecrire_lettre": {
+   "fichier": "metiers/ecrire_lettre.webp",
+   "boite": [
+    13.3,
+    8.7,
+    93.0,
+    90.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/boite_jaune": {
+   "fichier": "metiers/boite_jaune.webp",
+   "boite": [
+    17.0,
+    7.3,
+    76.0,
+    95.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/velo_facteur": {
+   "fichier": "metiers/velo_facteur.webp",
+   "boite": [
+    6.3,
+    21.7,
+    97.3,
+    77.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/fondations": {
+   "fichier": "metiers/fondations.webp",
+   "boite": [
+    5.0,
+    18.0,
+    100.0,
+    85.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/murs": {
+   "fichier": "metiers/murs.webp",
+   "boite": [
+    6.0,
+    20.7,
+    101.3,
+    80.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/moule_fromage": {
+   "fichier": "metiers/moule_fromage.webp",
+   "boite": [
+    19.0,
+    6.0,
+    87.0,
+    97.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tonte": {
+   "fichier": "metiers/tonte.webp",
+   "boite": [
+    5.0,
+    10.3,
+    102.7,
+    92.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/abeille_fleur": {
+   "fichier": "metiers/abeille_fleur.webp",
+   "boite": [
+    21.0,
+    8.0,
+    81.3,
+    96.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/extracteur": {
+   "fichier": "metiers/extracteur.webp",
+   "boite": [
+    13.0,
+    1.7,
+    90.0,
+    100.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/histoire": {
+   "fichier": "metiers/histoire.webp",
+   "boite": [
+    9.0,
+    21.3,
+    98.0,
+    74.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/illustrer": {
+   "fichier": "metiers/illustrer.webp",
+   "boite": [
+    9.0,
+    10.3,
+    95.0,
+    84.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/imprimerie": {
+   "fichier": "metiers/imprimerie.webp",
+   "boite": [
+    7.0,
+    9.0,
+    98.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/tissu": {
+   "fichier": "metiers/tissu.webp",
+   "boite": [
+    9.0,
+    17.0,
+    91.3,
+    80.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/patron": {
+   "fichier": "metiers/patron.webp",
+   "boite": [
+    11.0,
+    21.0,
+    93.0,
+    76.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/semer": {
+   "fichier": "metiers/semer.webp",
+   "boite": [
+    5.0,
+    2.0,
+    100.0,
+    99.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/carottes_terre": {
+   "fichier": "metiers/carottes_terre.webp",
+   "boite": [
+    5.0,
+    17.3,
+    100.0,
+    84.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/legumes_coupes": {
+   "fichier": "metiers/legumes_coupes.webp",
+   "boite": [
+    7.0,
+    11.0,
+    96.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/alarme": {
+   "fichier": "metiers/alarme.webp",
+   "boite": [
+    10.0,
+    19.0,
+    90.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/arroser_feu": {
+   "fichier": "metiers/arroser_feu.webp",
+   "boite": [
+    3.7,
+    29.7,
+    100.3,
+    70.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_eteint": {
+   "fichier": "metiers/feu_eteint.webp",
+   "boite": [
+    13.3,
+    9.3,
+    83.3,
+    95.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/bateau_peche": {
+   "fichier": "metiers/bateau_peche.webp",
+   "boite": [
+    5.0,
+    18.7,
+    100.0,
+    85.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/poissonnerie": {
+   "fichier": "metiers/poissonnerie.webp",
+   "boite": [
+    7.0,
+    9.0,
+    96.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/poisson_assiette": {
+   "fichier": "metiers/poisson_assiette.webp",
+   "boite": [
+    7.0,
+    14.3,
+    96.0,
+    78.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_maison": {
+   "fichier": "metiers/feu_maison.webp",
+   "boite": [
+    6.0,
+    4.3,
+    98.3,
+    95.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_foret": {
+   "fichier": "metiers/feu_foret.webp",
+   "boite": [
+    3.7,
+    7.3,
+    104.3,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_voiture": {
+   "fichier": "metiers/feu_voiture.webp",
+   "boite": [
+    6.0,
+    1.3,
+    98.0,
+    97.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_poubelle": {
+   "fichier": "metiers/feu_poubelle.webp",
+   "boite": [
+    6.3,
+    7.3,
+    88.7,
+    95.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_cuisine": {
+   "fichier": "metiers/feu_cuisine.webp",
+   "boite": [
+    9.0,
+    9.3,
+    99.0,
+    91.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/feu_camping": {
+   "fichier": "metiers/feu_camping.webp",
+   "boite": [
+    6.0,
+    5.3,
+    101.3,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/vitre_cassee": {
+   "fichier": "metiers/vitre_cassee.webp",
+   "boite": [
+    11.0,
+    11.0,
+    88.0,
+    93.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/porte_forcee": {
+   "fichier": "metiers/porte_forcee.webp",
+   "boite": [
+    6.0,
+    7.0,
+    102.0,
+    95.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/sac_vole": {
+   "fichier": "metiers/sac_vole.webp",
+   "boite": [
+    15.7,
+    14.0,
+    90.3,
+    94.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/voiture_folle": {
+   "fichier": "metiers/voiture_folle.webp",
+   "boite": [
+    2.0,
+    6.7,
+    105.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/produit_bu": {
+   "fichier": "metiers/produit_bu.webp",
+   "boite": [
+    19.0,
+    17.0,
+    76.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/velo_tombe": {
+   "fichier": "metiers/velo_tombe.webp",
+   "boite": [
+    6.0,
+    16.0,
+    98.0,
+    87.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/quatre_pattes": {
+   "fichier": "metiers/quatre_pattes.webp",
+   "boite": [
+    5.0,
+    5.0,
+    100.0,
+    98.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/debout_fumee": {
+   "fichier": "metiers/debout_fumee.webp",
+   "boite": [
+    5.0,
+    5.0,
+    100.0,
+    98.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/escalier": {
+   "fichier": "metiers/escalier.webp",
+   "boite": [
+    7.0,
+    6.3,
+    94.7,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/dire_nom": {
+   "fichier": "metiers/dire_nom.webp",
+   "boite": [
+    7.0,
+    9.0,
+    96.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/dire_gateau": {
+   "fichier": "metiers/dire_gateau.webp",
+   "boite": [
+    7.0,
+    9.0,
+    96.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/raccrocher": {
+   "fichier": "metiers/raccrocher.webp",
+   "boite": [
+    25.0,
+    6.0,
+    79.7,
+    101.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/ecouter": {
+   "fichier": "metiers/ecouter.webp",
+   "boite": [
+    13.7,
+    18.0,
+    92.0,
+    86.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/eau_fraiche": {
+   "fichier": "metiers/eau_fraiche.webp",
+   "boite": [
+    14.7,
+    2.0,
+    86.3,
+    102.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/voiture_cote": {
+   "fichier": "metiers/voiture_cote.webp",
+   "boite": [
+    5.0,
+    14.0,
+    100.0,
+    87.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/rang": {
+   "fichier": "metiers/rang.webp",
+   "boite": [
+    6.0,
+    7.0,
+    98.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/adresse": {
+   "fichier": "metiers/adresse.webp",
+   "boite": [
+    6.0,
+    9.0,
+    98.0,
+    93.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/allumettes": {
+   "fichier": "metiers/allumettes.webp",
+   "boite": [
+    9.0,
+    2.0,
+    94.7,
+    94.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/telephone_jouet": {
+   "fichier": "metiers/telephone_jouet.webp",
+   "boite": [
+    23.0,
+    13.0,
+    64.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/voiture_volee": {
+   "fichier": "metiers/voiture_volee.webp",
+   "boite": [
+    3.0,
+    28.0,
+    102.0,
+    71.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "metiers/papa": {
+   "fichier": "metiers/papa.webp",
+   "boite": [
+    54.4,
+    57.5,
+    192.5,
+    382.5
+   ],
+   "cadre": [
+    300,
+    440
+   ],
+   "module": "metiers",
+   "rendu": 1.6
   }
  }
 }

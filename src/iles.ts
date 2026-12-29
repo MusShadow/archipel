@@ -53,7 +53,7 @@ export function ilesV2(): Record<IleId, Ile> {
     mots: { id: "mots", nom: "Île des Mots", hote: "mona", quartiers: [quartier("mots", ["syllabes", "chants", "lis", "histoires"])] },
     port: { id: "port", nom: "Port des Voyages", hote: "plume", quartiers: [quartier("port", ["drapeau", "atelierdrapeaux", "monDrapeau"])] },
     enigmes: { id: "enigmes", nom: "Île des Énigmes", hote: "rico", quartiers: [quartier("enigmes", ["formes", "bip", "motifs", "cassetetes"])] },
-    decouvertes: { id: "decouvertes", nom: "Île des Découvertes", hote: "octave", quartiers: [quartier("decouvertes", ["flotte", "goutte", "volcan", "tri", "dechets"])] },
+    decouvertes: { id: "decouvertes", nom: "Île des Découvertes", hote: "octave", quartiers: [quartier("decouvertes", ["flotte", "goutte", "volcan", "tri", "dechets", "metiers"])] },
     atelier: { id: "atelier", nom: "Île de l'Atelier", hote: "kiki", quartiers: [quartier("atelier", ["dessin", "miroir", "orchestre"])] },
     coeur: { id: "coeur", nom: "Île du Cœur", hote: "pico", quartiers: [quartier("coeur", ["theatre", "calme", "corps"])] },
     ciel: { id: "ciel", nom: "Île du Ciel", hote: "nova", quartiers: [quartier("ciel", ["espace", "calendrier", "horloge"])] },

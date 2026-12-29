@@ -353,6 +353,39 @@ def scene_defis(b, quoi, nom):
     ctx.close()
     return m
 
+def scene_metiers(b, quoi, nom):
+    """Livraison 6, lot 7 : un outil qui suit le doigt au-dessus des trois personnes, qui s'éclairent l'une après l'autre ; Octave et
+    ses trois chapeaux, essayés d'affilée."""
+    data = json.loads(json.dumps(DATA))
+    data["profiles"][0]["stairs"] = {"metiers": {"level": 2, "up": 0, "down": 0}}
+    ctx, page = ouvrir(b, data)
+    page.evaluate("(x) => { Object.assign(window.__archipelTest, { metiers: [x], exercices: 1, scenes: x.kind === 'qui' }); }",
+                  {"kind": "rendre", "trois": [{"metier": "boulanger", "outil": "pelle_pain"}, {"metier": "facteur", "outil": "sacoche"}, {"metier": "coiffeur", "outil": "peigne"}]} if quoi == "outil" else {"kind": "qui"})
+    page.click('[data-isl="decouvertes"] .ile-zone', force=True)
+    page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
+    page.click('[data-act="metiers"]')
+    m = None
+    try:
+        page.wait_for_selector(".stage .me-piece, .stage .me-carte", timeout=12000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1200)
+        if quoi == "outil":
+            page.evaluate(LANCER, 2600)
+            x, y = page.evaluate("() => { const r = document.querySelector('.stage .me-piece').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }")
+            g = page.evaluate("() => { const l = Array.from(document.querySelectorAll('.stage .me-place')).map((e) => e.getBoundingClientRect()); const a = Math.min(...l.map((r) => r.left)), b = Math.max(...l.map((r) => r.right)); return [(a + b) / 2, l[0].top + l[0].height / 2, (b - a) * .42]; }")
+            page.mouse.move(x, y); page.mouse.down()
+            for i in range(110): page.mouse.move(g[0] + g[2] * math.sin(i / 7), g[1] + 40 * math.sin(i / 11)); page.wait_for_timeout(18)
+            page.mouse.move(2, 2); page.mouse.up()
+        else:
+            page.click(f'.stage [data-t="{page.evaluate("() => window.__archipelTest.item.cible")}"]')
+            page.wait_for_selector(".stage .me-chapeaux", timeout=20000); page.wait_for_selector(".garde-appui", state="detached"); page.wait_for_timeout(1200)
+            page.evaluate(LANCER, 2600)
+            for k in range(2): page.click(f".stage .me-chapeaux [data-t] >> nth={k}", force=True); page.wait_for_timeout(1100)
+        page.wait_for_timeout(500)
+        m = page.evaluate("() => window.__mesure")
+    except Exception as e:
+        echecs.append(f"{nom} : la scène n'a pas pu être jouée ({str(e).splitlines()[0][:120]})")
+    ctx.close()
+    return m
+
 def scene_cassetetes(b, quoi, nom):
     """Livraison 6, lot 6 : la balance qui se balance pendant que l'enfant ajoute des cubes ; une image qui suit le doigt au-dessus
     d'une grille de seize cases, qui s'éclairent l'une après l'autre."""
@@ -489,6 +522,12 @@ with sync_playwright() as pw:
             print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
             juger(nom, m)
             lignes.append({"defis": quoi, **m})
+    for quoi, nom in (("outil", "un outil sur les métiers"), ("chapeaux", "Octave et ses chapeaux")):
+        m = scene_metiers(b, quoi, nom)
+        if m:
+            print(f"{nom:22} : {m['ips']:3} i/s (p95 {m['p95']} ms, max {m['max']} ms) · tâches longues {m['longues']}")
+            juger(nom, m)
+            lignes.append({"metiers": quoi, **m})
     a, c = demarrage(b)
     print(f"démarrage              : accueil en {a} ms, carte prête {c} ms après l'appui (index.html {round((PAGE).stat().st_size / 1024)} Ko)")
     if a > 3000: echecs.append(f"démarrage : l'accueil met {a} ms")

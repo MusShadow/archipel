@@ -10,7 +10,8 @@ les lettres passent de l'Atelier à l'île des Mots, D36) ; lot 2 (`7dd9343` : l
 Nova » et « Le calendrier de Nova ») ; lot 5 (`3f679a3` : « Le miroir de Kiki » refait ;
 `84de0a3` : « L'orchestre de Kiki ») ; lot 6 (`0cf8f3a` : « Les casse-têtes de Rico » ;
 `c025946` : « Les défis de Basile ») ; puis `f4a82d8` : chaque type d'exercice garde sa place dans six activités plus anciennes ;
-lot 7, 1re partie (le commit suivant) : la même règle sur les chants et la lecture, et de nouveaux exercices là où il en manquait.
+lot 7, 1re partie (`5dbdc39`) : la même règle sur les chants et la lecture, et de nouveaux exercices là où il en manquait ;
+lot 7, 2e partie (le commit suivant) : « Les métiers d'Octave ». Les sept lots de la livraison 6 sont faits ; reste sa validation finale.
 
 Ce fichier dit ce qui n'est écrit nulle part ailleurs : les règles, les décisions, l'état, la méthode de travail et les
 pièges. Pour le reste, il renvoie aux documents du dépôt (section « Carte des documents ») sans les recopier.
@@ -124,7 +125,7 @@ planètes et temps qui passe.
 
 | Appli | Adresse | Branche, commit |
 | --- | --- | --- |
-| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : `0cf8f3a`, les casse-têtes ; `c025946`, les défis ; `f4a82d8`, la règle des sortes dans six activités plus anciennes), lot 7 (1re partie, 29 déc., le commit suivant : de nouveaux exercices) |
+| Archipel 2 (tous les jours) | https://musshadow.github.io/archipel/v2/ | `v2` : lot G (`2f207e4`, `25087eb`), puis livraison 6 : lot 1 (19-22 déc. 2026 : `f1fb18c`, `807a834`, `2b9754d`, `d2cf86a`, `3dd4c85`, `0f027c5`), lot 2 (22 déc. : `7dd9343`), lot 3 (23 déc. : `0c40e53`), lot 4 (23 déc. : `0d6d510`, `d72e824`), lot 5 (23-24 déc. : `3f679a3`, le miroir ; `84de0a3`, l'orchestre), lot 6 (24 déc. : `0cf8f3a`, les casse-têtes ; `c025946`, les défis ; `f4a82d8`, la règle des sortes dans six activités plus anciennes), lot 7 (29 déc. : `5dbdc39`, de nouveaux exercices ; puis le commit suivant, les métiers) |
 | Archipel (v1, figée) | https://musshadow.github.io/archipel/ | `v1`, `35873fe` = étiquette `v1.0` (`8694fea`) + un commit : le service worker laisse passer `/v2/`, la CI devient « Vérifier » |
 | Publication des deux | — | `main`, `054a4fb` (workflow et assemblage seulement) |
 
@@ -142,7 +143,7 @@ livraison 6) : rien n'y est enregistré ni envoyé.
 | Île des Mots | Mona (baleine) | L'atelier des syllabes (5), Les chants de Mona (5), Lis et trouve (4), J'écris avec Mona (6), Les sons de Mona (6), Mes histoires (histoires sur mesure) ; l'île est pleine (six lieux) |
 | Port des Voyages | Plume (colibri, le guide) | Le drapeau mystère (5), L'atelier des drapeaux (4), le drapeau de mon île |
 | Île des Énigmes | Rico (raton laveur) | Les formes de Rico (5), Le chemin de Bip (5, avec Bip le robot), Les motifs de Rico (5), Les casse-têtes de Rico (6) |
-| Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6) |
+| Île des Découvertes | Octave (pieuvre) | Flotte ou coule ? (3), Le voyage de la goutte (6), Le volcan d'Octave (6), Le grand tri (6), Le voyage des déchets (6), Les métiers d'Octave (6) ; l'île est pleine (six lieux) |
 | Île de l'Atelier | Kiki (caméléon) | Dessine pas à pas (3, avec le miroir libre), Le miroir de Kiki (6), L'orchestre de Kiki (6) |
 | Île du Cœur | Pico (hérisson) | Le théâtre de Pico (5), Mon corps (6), le coin calme |
 | Île du Ciel | Nova (chouette) | Le voyage dans l'espace (6), L'horloge de Nova (6), Le calendrier de Nova (6) ; la lunette et deux autres places attendent la suite |
@@ -155,13 +156,20 @@ hors écran), le coin calme, le repos d'une heure après une séance complète.
 
 Espace parent (code à 4 chiffres) : Suivi, Histoires, Profils, Réglages, Studio voix, Données.
 
-Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : quatorze activités sans rien
+Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas » (3-4 ans, D32) : quinze activités sans rien
 à lire, des niveaux qui s'arrêtent plus tôt, deux réponses au début, une durée de séance à lui ; le parent choisit.
 
-Chiffres : 128 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 13 379 clips en 10 fichiers (98,4 Mo) ;
-1 391 images embarquées (19,7 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,7 Mo.
+Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 506 clips en 10 fichiers (106,9 Mo) ;
+1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
 
-Qualité au 29 décembre 2026 (lot 7, 1re partie) : 1 073 tests unitaires (54 fichiers), types vérifiés. Rejoués et passés : les parcours
+Qualité au 29 décembre 2026 (lot 7, 2e partie) : 1 139 tests unitaires (55 fichiers), types vérifiés, rejoués aussi dans l'ordre de la CI ;
+les 33 parcours de bout en bout, dont `metiers`, nouveau (485 vérifications), tous passés ; après les derniers réglages (la place des lieux
+sur l'île des Découvertes, le texte de « Premiers pas » dans l'espace parent), rejoués : métiers, décor vivant, smoke, livraisons 2 et 3,
+sons, espace, orchestre, parent, séance, appuis, jeux. Accessibilité : 112 écrans et 66 conseils de Plume, aucun défaut. Performances : 58 à
+60 images par seconde, l'outil posé dans la main et les chapeaux d'Octave compris. Couverture de la voix 100 % (33 068 phrases sur 33 068,
+inventaire tiré avec la graine 42).
+
+Au lot 7, 1re partie (29 décembre) : 1 073 tests unitaires (54 fichiers), types vérifiés. Rejoués et passés : les parcours
 qui jouent les activités touchées (théâtre, déchets, volcan, intrus, livraisons 2 et 3, décors, retours, jeux, smoke, voix, séance, appuis).
 Couverture de la voix 100 % (30 687 phrases sur 30 687, inventaire tiré avec la graine 42).
 
@@ -241,7 +249,7 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
 
 La livraison 6 (nouveaux contenus) est décidée le 19 décembre : plan, décisions D22 à D35, puis D36 et D37 (22 décembre),
-sections 7 et 9 ; les lots 1 à 6 sont faits, et la 1re partie du lot 7.
+sections 7 et 9 ; les sept lots sont faits.
 
 ### 2.4 Historique des livraisons
 
@@ -277,7 +285,8 @@ sections 7 et 9 ; les lots 1 à 6 sont faits, et la 1re partie du lot 7.
 | 24 déc. | Livraison 6, lot 6 (1re partie) | « Les casse-têtes de Rico » : ranger, ce qui va ensemble, l'intrus, la balance, les grilles, les enquêtes et la tour ; chaque sorte d'exercice garde sa place d'une partie à l'autre | `0cf8f3a` |
 | 24 déc. | Livraison 6, lot 6 (2e partie) | « Les défis de Basile » : comparer deux paniers, la maison d'un nombre, ce que cache le chapeau, neuf petites histoires avec puis sans leurs objets, les doubles et les moitiés | `c025946` |
 | 24 déc. | Après le lot 6, à la demande du propriétaire | chaque sorte d'exercice garde sa place aussi dans le théâtre, les déchets, la goutte, le volcan, flotte ou coule et les nénuphars | `f4a82d8` |
-| 29 déc. | Livraison 6, lot 7 (1re partie), à la demande du propriétaire | la même règle sur les chants de Mona et sur « Lis et trouve » ; cinquante-deux nouvelles questions et vingt-quatre sauts de 2 en 2 dans les sept sortes qui en avaient trop peu | le commit qui suit `f4a82d8` |
+| 29 déc. | Livraison 6, lot 7 (1re partie), à la demande du propriétaire | la même règle sur les chants de Mona et sur « Lis et trouve » ; cinquante-deux nouvelles questions et vingt-quatre sauts de 2 en 2 dans les sept sortes qui en avaient trop peu | `5dbdc39` |
+| 29 déc. | Livraison 6, lot 7 (2e partie) | « Les métiers d'Octave » : trente-trois métiers, en femme et en homme ; leurs outils, leurs lieux, leurs véhicules ; l'intrus, les chapeaux ; dans l'ordre ; qui appeler, et composer 15, 17, 18 ou 112 sur un téléphone pour de faux | le commit qui suit `5dbdc39` |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -337,8 +346,9 @@ Le tableau complet est dans le README (« Organisation du code »). Repères :
 | `src/musique.ts`, `public/musique/` | un son écrit dans une phrase (« ♪violon♪ »), que la voix laisse jouer à sa place (sans DOM, testé) ; les 90 sons et leur source |
 | `src/cassetetes.ts`, `src/activities/cassetetes.ts`, `cassetetes_scene.ts` | « Les casse-têtes de Rico » : les choses et leurs familles, les duos, les poids, les grilles et les enquêtes à une seule solution, la tour (sans DOM, testé) ; exercices ; étagère, balance, grille, fiches d'indices, tour, coffre |
 | `src/defis.ts`, `src/activities/defis.ts`, `defis_scene.ts` | « Les défis de Basile » : les paniers, les façons de faire un nombre, les histoires et leurs nombres (sans DOM, testé) ; exercices ; paniers et assiettes où l'on glisse des fruits (`bacs`), maison, chapeau, coccinelle, tableau d'une histoire, visite, cueillette |
-| `src/activities/poser.ts` | poser une pièce à sa place, au doigt, en deux touchers, au clavier ou avec VoiceOver (grille, tour, étagère, coffre) |
-| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer, ramener), communs aux activités des lots 4 à 6 |
+| `src/metiers.ts`, `src/activities/metiers.ts`, `metiers_scene.ts`, `metiers_art.ts` | « Les métiers d'Octave » : les métiers, leurs outils, leurs lieux, leurs véhicules, les histoires à ranger, les secours et les bons réflexes, et ce qui se défend (sans DOM, testé) ; exercices ; cartes, frise, téléphone pour de faux, chapeaux ; dessins |
+| `src/activities/poser.ts` | poser une pièce à sa place, au doigt, en deux touchers, au clavier ou avec VoiceOver (grille, tour, étagère, coffre, outils à rendre, histoire à ranger) |
+| `src/activities/etats.ts` | l'état d'un exercice à l'écran et les gestes d'aide sur des cartes (écarter, éclairer, ramener), communs aux activités des lots 4 à 7 |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) ; Mon corps et l'espace |
 | `src/activities/voix_haute.ts` | « répondre tout haut » : le silence, les réponses qui parlent, « Dit tout seul » (sons de Mona, Mon corps, planètes, l'heure) |
 | `src/illustrations.ts`, `src/imagier.ts`, `src/art_static.ts` | **générés** : ne pas modifier à la main |
@@ -350,7 +360,7 @@ Pour ajouter une activité : README, fin de la section « Organisation du code �
 Les tests lisent des repères dans le DOM (`data-t`, `data-n`, `aria-label`) et des crochets de test
 (`window.__archipelTest` : graine du hasard, nombre d'exercices d'une partie, scène du théâtre ou fête imposée, intrus
 du volcan imposés, exercices de l'écriture, des chiffres, des sons, du corps, de l'espace, de l'horloge, du calendrier, du miroir, de l'orchestre,
-des casse-têtes et des défis imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`, `orchestre`, `cassetetes`, `defis`), jour et heure imposés au
+des casse-têtes, des défis et des métiers imposés (`ecrire`, `chiffres`, `sons`, `corps`, `espace`, `horloge`, `calendrier`, `miroir`, `orchestre`, `cassetetes`, `defis`, `metiers`), jour et heure imposés au
 calendrier (`maintenant`), lieu que Plume conseille sur une île (`conseil`), durée des sons d'instruments (`dureeSon` ; ce qui a
 joué est noté dans `sons` et `concert`), scènes et fêtes activées,
 réponse d'histoire simulée, suivi du dessin ; `window.__archipelVoix`).
@@ -942,6 +952,27 @@ Puis la livraison 6, lot 7, 1re partie (29 décembre 2026 ; détail et sources d
   difficiles donnés trop tôt, une ampoule à filament…). Sur 41 casses volontaires, 25 passaient sans qu'un test le voie : chaque question a
   maintenant sa bonne réponse et ses fausses écrites une deuxième fois, à la main, dans les tests.
 
+Puis la livraison 6, lot 7, 2e partie (29 décembre 2026 ; détail et sources dans le README, « Lot 7, 2e partie ») :
+
+- « Les métiers d'Octave » : `src/metiers.ts` (nouveau, sans DOM), `src/activities/metiers.ts`, `metiers_scene.ts` et `metiers_art.ts`
+  (nouveaux) ; cinq compétences DECOUV.METIERS.* ; dans « Premiers pas », le niveau 1 (l'île des Découvertes s'y réveille). Leur lieu, un
+  portemanteau et trois chapeaux, prend l'emplacement F de l'île des Découvertes, qui est pleine ; le bassin est un peu plus petit, le
+  volcan, leurs étiquettes et le perchoir du camion ont bougé un peu pour lui (aucun dessin sous la boîte d'un autre : le parcours `vivant`
+  le vérifie).
+- Une seule réponse se défend : un outil dit qui d'autre s'en sert (`aussi`) et ce qui ferait aussi l'affaire (`CONVIENT`), un métier ceux
+  qui lui ressemblent (`PROCHES`), un lieu ceux qui iraient aussi (`pas`), une image celles qu'on confondrait (`SE_RESSEMBLENT`). En ajoutant
+  un métier ou un outil, remplir ces listes, puis les tableaux de `tests/metiers.test.ts`, écrits une deuxième fois exprès.
+- Les conseils de sécurité (qui appeler, les bons réflexes) sont écrits mot pour mot dans les tests, avec leurs sources dans le README : ne
+  pas les retoucher sans relire ces sources. Le feu : la question dit « chez toi », parce que la consigne est l'inverse quand il est ailleurs
+  dans l'immeuble (rester chez soi, porte fermée).
+- Choix de ce lot, à valider [proposition] : trente-trois métiers au lieu de douze ; les bons réflexes ; le téléphone pour de faux, où l'on
+  compose 15, 17, 18 et 112 ; les chapeaux, à la fin de chaque partie ; « Premiers pas » jusqu'au niveau 1.
+- Relecture indépendante : dix constats importants et une vingtaine de mineurs, tous traités (des réponses justes comptées fausses, parce
+  qu'un outil sert aussi à d'autres ; des premières aides qui donnaient la réponse ; des conseils de sécurité trop vagues ; des images et des
+  places sans nom à entendre ; une aide qui n'aidait pas quand il n'y a que deux réponses ; des dessins peu reconnaissables). Sur 52 casses
+  volontaires, 35 passaient sans qu'un test le voie : les tests ont été complétés, puis rejouées avec 24 autres, les
+  76 sont vues.
+
 Dette connue (rien de bloquant) :
 
 - « Les sons de Mona » n'ont pas la règle des sortes, exprès : au niveau 4, composer des mots tombe de 56 à 8 % des exercices, mais la règle
@@ -1004,6 +1035,9 @@ Dette connue (rien de bloquant) :
   graves : le tuba, la contrebasse, le didgeridoo ; les tout doux : le gong, le tambour ; d'après un calcul, sans l'iPad, ils
   restent de 8 à 16 décibels sous la voix) ? ; le concert reste-t-il en mesure dans Safari (réglé et mesuré dans Chrome) ? ;
   l'enfant pense-t-il à toucher le rideau pour réécouter ? ; l'ordre des instruments est-il le bon pour lui ?
+- Lot 7, les métiers : l'enfant comprend-il que le téléphone est un jouet, et qu'en vrai on n'appelle que si c'est grave ? ; rendre à chacun
+  son outil et ranger une histoire au doigt ; les noms des métiers au féminin (« la maçonne », « la plombière ») sont-ils bien dits ? ;
+  les métiers rares arrivent-ils trop tôt ?
 - Lot 7, 1re partie : les nouvelles scènes du théâtre (le micro, la voiture de maman, le toboggan) se comprennent-elles sans aide ? ; les
   sauts de 2 en 2 en reculant arrivent-ils au bon moment ?
 - Lot 6, les défis : glisser une pomme d'un panier à l'autre ; l'enfant voit-il qu'une grenouille pâle n'est plus là ? ; pense-t-il à
@@ -1118,8 +1152,11 @@ Dette connue (rien de bloquant) :
 5. **L'Atelier de Kiki** (fait les 23 et 24 décembre) : le miroir refait (D37), puis l'orchestre (D33). Reste : voir avec l'enfant la
    tolérance du dessin au miroir, et l'ordre des instruments, du plus connu au plus rare (8.2).
 6. **Raisonner** : les casse-têtes de Rico et les défis de Basile (faits le 24 décembre).
-7. **Les métiers** : la 1re partie est faite (29 décembre : de nouveaux exercices dans sept sortes anciennes) ; reste l'activité elle-même,
-   sur l'île des Découvertes. Puis une validation finale.
+7. **Les métiers** (fait le 29 décembre), sur l'île des Découvertes, après de nouveaux exercices dans sept sortes anciennes. Reste : voir avec
+   l'enfant le téléphone pour de faux et l'ordre des métiers (8.2).
+
+Les sept lots sont faits. Reste la **validation finale** de la livraison 6, comme pour la livraison 5 : à lancer quand le propriétaire le
+demande.
 
 Autour de la livraison 6, ordre proposé [proposition] :
 
@@ -1171,11 +1208,11 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 1 073 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis) | environ 7 min |
+| `bun test` | 1 139 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis, métiers) | environ 8 min |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
-| `bash scripts/e2e.sh` | les 32 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 140 min (dont `cassetetes` 17 min, `defis` 15 min, `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
-| `bash scripts/e2e.sh accessibilite` | 110 écrans, axe-core, cibles au doigt ; la bulle de Plume pour chacun des 32 lieux, dans les deux sens | environ 10 min |
+| `bash scripts/e2e.sh` | les 33 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 160 min (dont `metiers` 15 min, `cassetetes` 17 min, `defis` 15 min, `vivant` 13 min, `temps` 14 min, `orchestre` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
+| `bash scripts/e2e.sh accessibilite` | 112 écrans, axe-core, cibles au doigt ; la bulle de Plume pour chacun des 33 lieux, dans les deux sens | environ 10 min |
 | `python3 tests/e2e/performances.py` | 60 images par seconde (machine au calme, rien d'autre ne tourne) | environ 4 min |
 | `bash scripts/e2e.sh smoke volcan` | seulement les parcours nommés | selon les parcours |
 | Sur `main` : `bash scripts/assembler.sh <dossier v1> <dossier v2> site && python3 tests/cohabitation.py site` | les deux applis côte à côte, en ligne et hors ligne | quelques minutes |
@@ -1337,7 +1374,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Séance, soleil, repos | une session de jeu, sa durée qui s'affiche, l'heure de pause après une séance complète |
 | Indice, oreille, points | l'aide graduée, le bouton qui redit la consigne, les ronds de progression d'une partie |
 | Gommette, fête, grande fête | récompense d'une partie, scène après une bonne réponse, scène de la dernière réussite |
-| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours ; les coups de l'horloge ; le grand arbre ; le miroir rond), ou juste avant un exercice (la visite des planètes ; la petite aiguille qui parle ; le train de la semaine ; le papillon qu'on plie ; le canard et son reflet) |
+| Scène de partie | la petite scène que l'enfant fait vivre au début ou à la fin d'une partie (volcan, goutte, déchets ; la gym du pantin ; le compte à rebours ; les coups de l'horloge ; le grand arbre ; le miroir rond), ou juste avant un exercice (la visite des planètes ; la petite aiguille qui parle ; le train de la semaine ; le papillon qu'on plie ; le canard et son reflet ; le téléphone d'Octave), ou à la fin (Octave et ses chapeaux) |
 | Marionnettes, figurines | personnages peints animés par l'appli ; personnages en pied du théâtre de Pico |
 | Défi hors écran | ce que l'enfant fait après la séance, sans écran |
 | Carnet | gommettes, dessins et passeport de l'enfant |
@@ -1354,7 +1391,7 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 | Mot repère | le mot et l'image toujours associés à un son (moto pour le son de M) |
 | Coquillages, bulles | les réponses qui parlent de « Qu'est-ce que c'est ? » (Mona), de « Comment ça s'appelle ? » (Pico, Nova) et de « Quelle heure est-il ? » (Nova) : elles disent un son, un nom ou une heure, sans l'écrire |
 | Étape | un pas d'un exercice qui en a plusieurs (la pomme, d'un organe à l'autre ; les planètes à ranger) : sa question, ses aides, ses essais |
-| Rang, parade, rencontre | l'orchestre de Kiki : la notoriété d'un instrument, de 1 (le piano) à 4 (la sanza) ; trois instruments nouveaux à écouter au début d'une partie ; un seul, juste avant sa première question |
+| Rang, parade, rencontre | la notoriété d'un instrument, de 1 (le piano) à 4 (la sanza), ou d'un métier, de 1 (la boulangère) à 3 (l'archéologue) ; dans l'orchestre de Kiki, trois instruments nouveaux à écouter au début d'une partie ; un seul, juste avant sa première question |
 | Sorte | la sorte d'un exercice (ranger, peser, l'intrus…) : elle se tire d'abord, comme le niveau la dose, puis l'hôte cherche le plus frais de cette sorte |
 | Leurre, intrus, coupable | les casse-têtes de Rico : une réponse fausse, vraiment fausse ; celui des quatre qui ne va pas avec les autres ; celui que les indices désignent |
 | Bord, repères, copie | le miroir de Kiki : le contour de la moitié à dessiner ; ses points verts (niveau 3) ; l'erreur classique, la moitié recopiée sans être retournée |
@@ -1371,11 +1408,11 @@ Dis ce qui est vérifié dans le code et ce qui est une hypothèse.
 
 1. Lire ce fichier en entier, puis ce que le README et les commits des lots disent de ce que la demande touche (carte
    des documents), le code, et l'en-tête de ses tests.
-2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 7, 1re partie, au-dessus de `f4a82d8`, ou plus récent),
+2. Vérifier l'état : `git log --oneline -3` sur `v2` (le lot 7, 2e partie, au-dessus de `5dbdc39`, ou plus récent),
    `git status` propre, `gh run list -R MusShadow/archipel -L 4` au vert.
 3. Vérifier la base avant tout changement (comme la CI) : `bun install --frozen-lockfile && bun test && npx -p typescript@7.0.2 tsc --noEmit -p . && bun run build && git diff --exit-code --stat -- dist`.
 4. Si la demande ne le dit pas, demander au propriétaire ce qu'a donné l'essai avec l'enfant sur l'iPad (8.1, 8.2) et
-   l'essai du tracé (8.7) ; reprendre la livraison 6 là où elle en est (section 9).
+   l'essai du tracé (8.7) ; proposer la validation finale de la livraison 6 (section 9).
 5. Bug : le reproduire par un test qui échoue avant de corriger. Nouvelle version : proposer un plan par lots avec les
    questions, et attendre la réponse.
 6. Avant de finir : vérifications (10.3), voix si besoin, documentation et ce fichier à jour, construction, commit en

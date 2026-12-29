@@ -406,7 +406,7 @@ async function partieApresPartie(m: Module, n: number, regle: boolean, parcours?
   }
   return { hier, sortes: Object.entries(prevu).map(([sorte, part]) => ({ sorte, part, reste: (vu[sorte] ?? 0) / tot, differents: differents[sorte].size })) };
 }
-const RECENTES = ["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"], ANCIENNES = ["chants", "dechets", "flotte", "goutte", "lis", "nenuphars", "theatre", "volcan"];
+const RECENTES = ["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "metiers", "miroir", "orchestre"], ANCIENNES = ["chants", "dechets", "flotte", "goutte", "lis", "nenuphars", "theatre", "volcan"];
 test("partie après partie, dans les activités de la livraison 6, chaque sorte d'exercice garde la place que son niveau lui donne", async () => {
   const { ACTIVITIES } = await import("../src/activities"); expect(ACTIVITIES.filter((m) => m.sorte).map((m) => m.id).sort()).toEqual([...RECENTES, ...ANCIENNES].sort());
   for (const m of ACTIVITIES.filter((m) => RECENTES.includes(m.id))) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {

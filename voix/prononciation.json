@@ -765,6 +765,10 @@
    "sauve"
   ],
   [
+   "\\btrouvent\\b",
+   "trouve"
+  ],
+  [
    "\\bcoud\\b",
    "cou"
   ],

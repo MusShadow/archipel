@@ -36,7 +36,7 @@ des personnages et les émotions du théâtre de Pico, le carnet qu'on feuillett
 peints, les écrans à part dans le cadre des activités, l'espace parent harmonisé), **4** (animations et décor vivant)
 et **4 bis** (les derniers jeux dessinés).
 La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre les fondations en taille réelle.
-La **livraison 6** (nouveaux contenus) est en cours : voir sa section, après celles des lots F et G.
+La **livraison 6** (nouveaux contenus) a ses sept lots ; sa validation finale reste à faire : voir sa section, après celles des lots F et G.
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
@@ -293,12 +293,12 @@ Deux retours de l'essai sur l'iPad, dans le volcan d'Octave.
   dans l'ordre ; deux intrus de la même partie du volcan dans une même séance : le second est sauté (une séance ne
   repose pas la même partie du volcan).
 
-## Livraison 6 : nouveaux contenus (en cours)
+## Livraison 6 : nouveaux contenus
 
 Le plan est le document « Archipel 2 — plan de la livraison 6 », dans le compte claude.ai du propriétaire ; ses
 décisions sont les D22 et suivantes de `PROJECT_CONTEXT.md`. Sept lots : le tracé (capitales, chiffres et cursive), les sons
 des lettres en vraie voix, le corps humain et l'île du Ciel avec l'espace, le temps, l'orchestre, raisonner, les
-métiers.
+métiers. Les sept sont faits (décembre 2026).
 
 ### Lot 1, 1re partie : le tracé au doigt, la cursive, et leur essai
 
@@ -1047,6 +1047,67 @@ sur les tracés de l'essai (page `#essai-trace`).
   activités plus anciennes) ; `tests/theatre-anime.test.ts` et le parcours `theatre` (les treize scènes, où chacun regarde ce que
   l'histoire raconte).
 
+### Lot 7, 2e partie : les métiers d'Octave
+
+- **Un portemanteau et ses chapeaux sur l'île des Découvertes** : qui fait quoi, avec quels outils, où, et qui appeler quand c'est grave
+  (`src/metiers.ts`, `src/activities/metiers.ts`, `src/activities/metiers_scene.ts`). Six niveaux, quatorze sortes d'exercices :
+
+  | Niveau | Ce que fait l'enfant |
+  | --- | --- |
+  | 1 | qui fait quoi (« Qui éteint les incendies ? ») ; de qui a-t-on besoin (« Tu as mal à une dent… ») |
+  | 2 | les outils : à qui est-ce, que lui faut-il pour…, rendre à trois personnes ce qui est à elles |
+  | 3 | les lieux et les véhicules : où travaille-t-elle, que conduit-il ; emmener trois personnes au travail |
+  | 4 | l'intrus (« Un objet n'est pas à elle. Lequel ? ») ; quel chapeau pour Octave |
+  | 5 | dans l'ordre : du blé au pain, du mouton au pull… ; l'image qui manque |
+  | 6 | les secours : qui appeler, puis composer 15, 17, 18 ou 112 sur un téléphone pour de faux ; les bons réflexes |
+
+- **Trente-trois métiers, du plus connu au moins connu**, en trois rangs. Aux niveaux 1 et 2 : douze pour commencer (la boulangère, le
+  pompier, l'éboueuse…), dix de plus quand l'enfant est à l'aise (le vétérinaire, la plombière…), puis onze qu'on découvre (l'apicultrice,
+  l'archéologue…). Aux niveaux 3 et 4, les vingt-deux premiers tout de suite, puis tous. Chaque réponse a son nom écrit dessous, et Octave le
+  lit ; une pièce qu'on prend, une place qu'on touche disent aussi le leur.
+- **Chaque métier est dessiné en femme et en homme.** À chaque question, il y a autant de femmes que d'hommes, à une personne près, et le
+  nom suit le personnage : « la maçonne », « le fleuriste », « l'éboueuse ».
+- **Une seule réponse se défend.** Chaque outil dit aussi qui d'autre pourrait s'en servir (les ciseaux : quatorze autres métiers), et ce qui
+  ferait aussi l'affaire (arroser le feu : la lance, mais aussi l'arrosoir ou le robinet) ; rien de cela n'est proposé à côté de la bonne
+  réponse. Le personnage ne porte pas l'outil dont on parle.
+- **Une erreur dit ce qui est vrai de ce que l'enfant a touché** : « La truelle sert à étaler le ciment. », « À l'école, on apprend plein
+  de choses. » Les aides : une idée, qui ne donne jamais la réponse (« Pense au grand four, où ça sent si bon. ») ; une image de moins, et ce
+  qui est vrai d'elle ; la bonne qui brille, et pourquoi. Quand il n'y a que deux réponses, la bonne brille dès la deuxième aide, après une
+  erreur.
+- **Les secours.** La situation est montrée et racontée ; l'enfant choisit qui appeler, puis compose le numéro. Au début, le numéro est
+  écrit en pâle ; quand il est à l'aise, il le retrouve seul. En vacances en Espagne ou en Italie : le 112. Pour un malade, les pompiers
+  viendraient peut-être aussi : ils ne sont pas proposés comme une erreur. On dit et on redit : « En vrai, on appelle seulement si c'est
+  grave. »
+- **Quatorze bons réflexes** : prévenir un adulte, sortir à quatre pattes sous la fumée, prendre l'escalier, dire son nom et où l'on est,
+  ne pas raccrocher le premier, la brûlure sous l'eau fraîche, le médicament trouvé par terre, la boîte d'allumettes…
+- **Deux scènes où rien n'est noté** : le téléphone d'Octave, un jouet, avant la toute première question sur les secours (un appel) ; et, à la fin de
+  chaque partie, Octave qui essaie des chapeaux.
+- « Premiers pas » : le premier niveau, avec les douze métiers les plus connus, et deux personnages pour commencer.
+- Compétences : DECOUV.METIERS.QUI, OUTILS, LIEUX, ETAPES, SECOURS.
+- Images : soixante-six personnages, douze chapeaux, Octave coiffé de chacun, trois adultes de tous les jours (une maman, un papa, une
+  vendeuse) et trois scènes avec quelqu'un à secourir, peints par le moteur (`scripts/illustration/metiers.py`) ; cent quarante et un
+  outils, lieux, étapes et situations (`src/activities/metiers_art.ts`) ; vingt-deux images de plus dans l'imagier. Sur l'île,
+  le bassin est un peu plus petit, et le volcan un peu plus à gauche, pour lui faire de la place : chaque lieu reste entier sous le doigt.
+- Faits vérifiés :
+  - les numéros d'urgence, et qui l'on joint : [service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F33954) ; ce qu'on
+    dit aux secours, et ce qu'apprennent les enfants :
+    [Éduscol, apprendre à porter secours](https://eduscol.education.gouv.fr/4950/apprendre-porter-secours-premier-degre) ; appeler sans
+    déverrouiller le téléphone (l'astuce du parent) : [Apple](https://support.apple.com/fr-afri/safety-features) ;
+  - le feu chez soi et la fumée (on sort, jamais par l'ascenseur ; on avance baissé) :
+    [Ville de Paris](https://www.paris.fr/pages/prevention-des-incendies-2530). La question dit bien « chez toi » : si le feu est ailleurs
+    dans l'immeuble, la consigne est l'inverse, rester chez soi, porte fermée ;
+    la brûlure (de l'eau fraîche, longtemps, jamais de beurre) : [Santé.fr](https://www.sante.fr/brulure) et
+    [Allo Docteurs, d'après l'Assurance maladie](https://www.allodocteurs.fr/quels-sont-les-premiers-soins-a-realiser-en-cas-de-brulure-38870.html) ;
+  - du blé au pain : [Planet-Vie](https://planet-vie.ens.fr/node/1351/download/pdf) et l'[Institut de la
+    consommation](https://www.inc-conso.fr/node/7369) ; le miel, dont les cadres tournent : [Vikidia](https://fr.vikidia.org/wiki/Apiculture) ;
+    la laine : [Vikidia](https://fr.vikidia.org/wiki/Laine) ; le fromage (cailler, mouler, attendre) : produits-laitiers.com.
+- Voix : 1 127 clips nouveaux. Couverture, tout compris : 100 %.
+- Tests : `tests/metiers.test.ts` (qui se sert de quoi, les histoires, les secours et les bons réflexes, écrits une deuxième fois, mot pour
+  mot ; autant de femmes que d'hommes ; la bonne réponse qui n'a pas de place à elle ; les aides qui ne donnent pas la réponse ; chaque phrase
+  enregistrée ; les gestes, le téléphone, les scènes) ; parcours
+  `tests/e2e/metiers.py` (au doigt, en paysage et en portrait, avec des exercices tirés au hasard à chaque niveau).
+- Pour les tests de bout en bout : `__archipelTest.metiers = [{ kind: "ordre", suite: "pain", n: 4 }]` impose les prochains exercices.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -1106,6 +1167,8 @@ python3 tests/e2e/temps.py        # l'horloge et le calendrier de Nova au doigt 
 python3 tests/e2e/miroir.py       # le miroir de Kiki au doigt : moitiés, reflets, points, aides, scènes, rotation, pixels des deux moitiés (shots-miroir) ; SEUL=dessiner,points pour quelques parties
 python3 tests/e2e/orchestre.py    # l'orchestre de Kiki au doigt : questions, rideau, ce qui se redit après une coupure, scènes, aides, et les sons mesurés à la sortie, hors ligne aussi (shots-orchestre) ; SEUL=questions,vrai pour quelques parties
 python3 tests/e2e/cassetetes.py   # les casse-têtes de Rico au doigt : questions, gestes, balance mesurée, indices, scènes, aides, exercices au hasard, rotation (shots-cassetetes) ; SEUL=questions,doigt pour quelques parties
+python3 tests/e2e/defis.py        # les défis de Basile au doigt : paniers, façons de faire un nombre, histoires, assiettes, cueillette, aides, rotation (shots-defis) ; SEUL=questions,doigt pour quelques parties
+python3 tests/e2e/metiers.py      # les métiers d'Octave au doigt : questions, outils à rendre, histoires à ranger, 15, 17, 18 et 112 à composer, scènes, aides, exercices au hasard, rotation (shots-metiers) ; SEUL=questions,secours pour quelques parties
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -1121,7 +1184,7 @@ python3 tests/e2e/ecoute.py       # « Répondre après la question » : répons
 python3 tests/e2e/donnees.py      # sauvegarder, restaurer, reprendre la v1 (aussi dès le premier lancement), tout effacer
 python3 tests/e2e/miseajour.py    # hors ligne servi par un serveur local, puis mise à jour : caches, voix gardée, données intactes
 python3 tests/e2e/parent.py       # espace parent : code, profils, réglages, histoire sur mesure sans prénom, aucune autre adresse
-python3 tests/e2e/accessibilite.py # axe-core sur 108 écrans, cibles de 78 px au doigt et jamais recouvertes, la bulle de Plume pour chaque lieu, noms VoiceOver, « Réduire les animations »
+python3 tests/e2e/accessibilite.py # axe-core sur 112 écrans, cibles de 78 px au doigt et jamais recouvertes, la bulle de Plume pour chaque lieu, noms VoiceOver, « Réduire les animations »
 python3 tests/e2e/captures5.py dist/index.html /tmp/captures5   # les seize écrans de l'audit, paysage et portrait, en planches
 bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l'autre, avec un résumé (« tout » : + accessibilité et performances)
 ```
@@ -1194,8 +1257,10 @@ embarquées, gardées hors ligne par le service worker).
 | `src/musique.ts` | Un son d'instrument écrit dans une phrase (« Écoute. ♪violon♪ Quel instrument joue ? ») : la voix et le son, dans l'ordre (sans DOM, testé) |
 | `public/musique/` | Les sons des instruments, leurs parties de « Frère Jacques », et la source de chacun (`SOURCES.json`) |
 | `src/cassetetes.ts`, `src/activities/cassetetes.ts`, `cassetetes_scene.ts` | Les casse-têtes de Rico : les choses et leurs familles, ce qui va ensemble, les poids, les grilles et les enquêtes à une seule solution (sans DOM, testé) ; les exercices ; l'étagère, la balance, la grille, les fiches d'indices, la tour, le coffre |
+| `src/defis.ts`, `src/activities/defis.ts`, `defis_scene.ts` | Les défis de Basile : les paniers, les façons de faire un nombre, les petites histoires (sans DOM, testé) ; les exercices ; la maison, les assiettes, la cueillette |
+| `src/metiers.ts`, `src/activities/metiers.ts`, `metiers_scene.ts`, `metiers_art.ts` | Les métiers d'Octave : les métiers, leurs outils, leurs lieux, les histoires à ranger, les secours, et ce qui se défend (sans DOM, testé) ; les exercices ; les cartes, la frise, le téléphone pour de faux, les chapeaux ; les dessins |
 | `src/activities/poser.ts` | Poser une pièce à sa place : glisser au doigt, ou toucher la pièce puis la place |
-| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier, au miroir, à l'orchestre et aux casse-têtes |
+| `src/activities/etats.ts` | L'état d'un exercice à l'écran et les gestes d'aide sur des cartes, communs à l'horloge, au calendrier, au miroir, à l'orchestre, aux casse-têtes et aux métiers |
 | `src/zones.ts` | les zones à toucher d'un dessin : quelle partie le doigt a voulue (sans DOM, testé) |
 | `src/activities/voix_haute.ts` | Répondre tout haut : le silence, les réponses qui parlent, « Dit tout seul » (les sons de Mona, Mon corps, l'espace, l'horloge) |
 | `src/parcours.ts` | « Premiers pas » : activités, niveaux, nombre de réponses, durée de séance (sans DOM, testé) |

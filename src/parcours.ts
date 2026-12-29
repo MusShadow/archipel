@@ -21,11 +21,12 @@ export const PREMIERS_PAS: Partial<Record<ActivityId, number>> = {
   orchestre: 2, // les instruments les plus connus, leurs sons, et comment on en joue
   defis: 1,     // le plus et autant, puis le moins : les paniers jusqu'à 6
   cassetetes: 1, // ranger trois choses, ce qui va ensemble, deux familles
+  metiers: 1,   // qui fait quoi : les douze métiers les plus connus
 };
 /** Les compétences que ces niveaux travaillent (l'espace parent ne montre qu'elles ; vérifié par tests/premiers_pas.test.ts). */
 export const COMPETENCES_PREMIERS_PAS = [
   "LECT.SON.MONTRER", "LECT.SON.DIRE", "LECT.SON.TRACER", "LECT.PHONO.PHONEME", "LECT.PHONO.SYLLABES", "LECT.PHONO.RIME",
-  "NUM.CHIFFRE.TRACER", "NUM.CHIFFRE.QUANTITE", "NUM.VOIR.4", "NUM.COMPARER", "GEO.FORMES2D.NOM", "COEUR.EMOTIONS",
+  "NUM.CHIFFRE.TRACER", "NUM.CHIFFRE.QUANTITE", "NUM.VOIR.4", "NUM.COMPARER", "DECOUV.METIERS.QUI", "GEO.FORMES2D.NOM", "COEUR.EMOTIONS",
   "CORPS.PARTIES", "CORPS.VISAGE", "CORPS.MAIN", "CIEL.JOUR", "TEMPS.MOMENTS", "TEMPS.JOURNEE", "TEMPS.SAISONS",
   "ENIG.RANGER", "ENIG.FAMILLES", "ART.MIROIR.TROUVER", "ART.MIROIR.DESSINER", "ART.MUSIQUE.NOMMER", "ART.MUSIQUE.GESTE", "ART.MUSIQUE.ECOUTER",
 ];

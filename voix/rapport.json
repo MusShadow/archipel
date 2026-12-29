@@ -1,7 +1,7 @@
 {
- "clips": 13379,
- "octets": 98415783,
- "minutes": 383.5,
+ "clips": 14506,
+ "octets": 106881474,
+ "minutes": 416.5,
  "a_revoir": [
   {
    "key": "dos|.",
@@ -62,6 +62,12 @@
    "say": "Beurk, surtout pas !",
    "heard": "",
    "per": 0.25
+  },
+  {
+   "key": "et maintenant assieds-toi|.",
+   "say": "Et maintenant, assié-toi !",
+   "heard": "Et maintenant, assieds-toi.",
+   "per": 0.308
   },
   {
    "key": "ça se lit|,",

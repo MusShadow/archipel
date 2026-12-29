@@ -44,7 +44,7 @@ test("chaque île est valide : six emplacements par quartier, un lieu par emplac
 });
 
 test("au-delà de six lieux, l'île passe en quartiers sans rien redessiner", () => {
-  let ile = ILES_V2.decouvertes;
+  let ile = ILES_V2.nombres;
   expect(ile.quartiers[0].lieux.length).toBe(5);
   ile = placer(ile, "nouvelle1");
   expect(ile.quartiers.length).toBe(1);
@@ -54,10 +54,10 @@ test("au-delà de six lieux, l'île passe en quartiers sans rien redessiner", ()
   expect(ile.quartiers[1].lieux.map((l) => l.ids[0])).toEqual(["nouvelle2"]);
   // l'île est dessinée (livraison 3) : le nouveau lieu prend l'emplacement libre, sa pastille le représente en attendant
   // son dessin, que la vérification réclame ; le nouveau quartier, générique, est valide tel quel
-  expect(verifier(ile)).toEqual(["decouvertes, quartier 1 : nouvelle1 n'a pas son dessin"]);
+  expect(verifier(ile)).toEqual(["nombres, quartier 1 : nouvelle1 n'a pas son dessin"]);
   expect(ile.quartiers[0].lieux.find((l) => l.ids[0] === "nouvelle1")?.emplacement).toBe("F");
   // l'île d'origine n'a pas bougé
-  expect(ILES_V2.decouvertes.quartiers[0].lieux.length).toBe(5);
+  expect(ILES_V2.nombres.quartiers[0].lieux.length).toBe(5);
 });
 
 test("l'île des Nombres est dessinée : décor, lieux, remplissages, tous présents et bien posés", () => {
@@ -102,7 +102,7 @@ const TITRES_LIEUX: Record<string, string> = {
   marche: "Le marché de Basile", nenuphars: "Les nénuphars", partage: "Le partage du goûter", chiffres: "Les chiffres de Basile",
   syllabes: "L'atelier des syllabes", chants: "Les chants de Mona", lis: "Lis et trouve", histoires: "Mes histoires", sons: "Les sons",
   formes: "Les formes de Rico", bip: "Le chemin de Bip", motifs: "Les motifs de Rico", cassetetes: "Les casse-têtes", defis: "Les défis",
-  goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets",
+  goutte: "Le voyage de la goutte", flotte: "Flotte ou coule ?", tri: "Le grand tri", volcan: "Le volcan d'Octave", dechets: "Le voyage des déchets", metiers: "Les métiers",
   dessin: "Dessine pas à pas", miroir: "Le miroir de Kiki", orchestre: "L'orchestre", ecrire: "J'écris avec Mona", theatre: "Le théâtre de Pico", calme: "Le coin calme", corps: "Mon corps",
   drapeau: "Le drapeau mystère", atelierdrapeaux: "L'atelier des drapeaux", monDrapeau: "Le drapeau de mon île",
   // sur l'île du Ciel, l'étiquette dit le nom court (« L'horloge »)

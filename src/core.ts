@@ -5,7 +5,7 @@ export type DomainId = "lecture" | "nombres" | "voyages" | "enigmes" | "decouver
 export type Form = "manipulation" | "image" | "symbole" | "recit" | "corrige";
 export type ActivityId = "drapeau" | "marche" | "syllabes" | "chants" | "lis" | "nenuphars" | "partage"
   | "formes" | "bip" | "motifs" | "theatre" | "flotte" | "goutte" | "volcan" | "tri" | "dechets" | "atelierdrapeaux" | "dessin" | "histoires"
-  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre" | "cassetetes" | "defis";
+  | "ecrire" | "chiffres" | "sons" | "corps" | "espace" | "horloge" | "calendrier" | "miroir" | "orchestre" | "cassetetes" | "defis" | "metiers";
 export type Mastery = "nouveau" | "decouverte" | "en-cours" | "acquise" | "consolidee";
 
 export interface DomainDef { id: DomainId; label: string; color: string; island: string }
@@ -100,6 +100,11 @@ export const SKILLS: SkillDef[] = [
   { id: "DECOUV.DECHETS.VIE", domain: "decouvertes", label: "La nouvelle vie des déchets recyclés, et leur voyage dans l'ordre", palier: 2, dRef: 0.6, activity: "dechets" },
   { id: "DECOUV.DECHETS.AILLEURS", domain: "decouvertes", label: "Piles, médicaments, vêtements, gros objets : où les rapporter", palier: 3, dRef: 0.9, activity: "dechets" },
   { id: "DECOUV.DECHETS.MOINS", domain: "decouvertes", label: "Faire moins de déchets : gourde, sac en tissu, réparer, donner", palier: 2, dRef: 0.3, activity: "dechets" },
+  { id: "DECOUV.METIERS.QUI", domain: "decouvertes", label: "Les métiers : qui fait quoi, et de qui a-t-on besoin", palier: 1, dRef: -0.4, activity: "metiers" },
+  { id: "DECOUV.METIERS.OUTILS", domain: "decouvertes", label: "Les outils de chaque métier, et à quoi ils servent", palier: 1, dRef: 0.2, activity: "metiers" },
+  { id: "DECOUV.METIERS.LIEUX", domain: "decouvertes", label: "Où travaille chacun, et ce qu'il conduit", palier: 2, dRef: 0.4, activity: "metiers" },
+  { id: "DECOUV.METIERS.ETAPES", domain: "decouvertes", label: "Dans l'ordre : du blé au pain, du mouton au pull", palier: 3, dRef: 1.1, activity: "metiers" },
+  { id: "DECOUV.METIERS.SECOURS", domain: "decouvertes", label: "Qui appeler quand c'est grave (15, 17, 18, 112), et les bons réflexes", palier: 3, dRef: 1.4, activity: "metiers" },
   { id: "COEUR.EMOTIONS", domain: "coeur", label: "Reconnaître et nommer les émotions", palier: 1, dRef: -0.6, activity: "theatre" },
   { id: "COEUR.CAUSES", domain: "coeur", label: "Comprendre pourquoi on ressent une émotion", palier: 1, dRef: 0, activity: "theatre" },
   { id: "COEUR.AIDER", domain: "coeur", label: "Choisir une façon d'aider", palier: 1, dRef: -0.2, activity: "theatre" },

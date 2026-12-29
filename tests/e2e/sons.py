@@ -13,7 +13,7 @@ Les sons de Mona
   visible ; axe-core (WCAG 2.1 A et AA) : aucun défaut grave, dans les deux orientations.
 Premiers pas
 - à la création, il est proposé avant 4 ans (et pas à l'âge par défaut du formulaire) ; le profil créé a huit minutes et répond après la
-  question ; le petit départ : trois jeux, sans drapeaux ; sur la carte, le Port et les Découvertes dorment ;
+  question ; le petit départ : trois jeux, sans drapeaux ; sur la carte, seul le Port dort ;
 - sur l'île des Mots, deux étiquettes ; deux réponses proposées au début ; le parent repasse en « Explorateur » : tout
   se réveille, et rien n'est perdu ;
 - le studio voix : un enregistrement pour un seul enfant, à côté des communs.
@@ -353,7 +353,7 @@ with sync_playwright() as p:
     page.wait_for_selector(".depart .sticker-big", timeout=10000); page.wait_for_timeout(600); page.click(".bigbtn")
     page.wait_for_selector(".mapwrap"); page.wait_for_timeout(700); page.screenshot(path=str(OUT / "premiers-pas-carte.png"))
     dorment = page.evaluate("() => Array.from(document.querySelectorAll('.ile-carte.sleep')).map((e) => e.dataset.isl).sort()")
-    check(dorment == ["decouvertes", "port"], f"sur la carte, le Port et les Découvertes dorment ({dorment})")
+    check(dorment == ["port"], f"sur la carte, seul le Port dort ({dorment})")
     page.click('[data-isl="mots"]', force=True); page.wait_for_selector(".ile-ecran"); page.wait_for_timeout(900)
     lieux = page.evaluate("() => Array.from(document.querySelectorAll('.a-pastille[data-act]')).map((e) => e.dataset.act).sort()")
     check(lieux == ["chants", "sons"], f"sur l'île des Mots : les sons et les chants seulement ({lieux})")

@@ -93,7 +93,7 @@ function choixCompagnon(etat: () => { avatar: string; color: string }, choisir: 
 // ---------- Le parcours d'un enfant (livraison 6, lot 2, D32) ----------
 const PARCOURS_TEXTE: Record<Parcours, string> = {
   explorateur: "Toutes les îles et toutes les activités, du premier au dernier niveau.",
-  premiers: "Pour 3-4 ans : les sons, les chants, compter jusqu'à 6, les formes, les émotions, le dessin et le coin calme. Rien à lire, deux réponses au début, des séances de 8 minutes ; les autres îles dorment. Les réponses attendent la fin de la question (Réglages › Écoute). Le mode accompagné est conseillé.",
+  premiers: "Pour 3-4 ans : le début de quinze activités, sans rien à lire (les sons, les chants, compter jusqu'à 6, les formes, les émotions, le corps, les métiers, la musique, le dessin…), et le coin calme. Deux réponses au début, des séances de 8 minutes ; le Port des Voyages dort encore. Les réponses attendent la fin de la question (Réglages › Écoute). Le mode accompagné est conseillé.",
 };
 function champParcours(actuel: Parcours, changer: (v: Parcours) => void) {
   const texte = h("p", { class: "muted", style: "margin-top:6px;font-weight:400", "data-parcours-texte": "" }, PARCOURS_TEXTE[actuel]);
