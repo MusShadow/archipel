@@ -15519,6 +15519,876 @@
    ],
    "module": "defis",
    "rendu": 1.5
+  },
+  "goutte/robinet_goutte": {
+   "fichier": "goutte/robinet_goutte.webp",
+   "boite": [
+    9.0,
+    11.0,
+    85.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/soir": {
+   "fichier": "goutte/soir.webp",
+   "boite": [
+    8.7,
+    8.7,
+    92.7,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/midi": {
+   "fichier": "goutte/midi.webp",
+   "boite": [
+    8.7,
+    8.7,
+    92.7,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/tonneau": {
+   "fichier": "goutte/tonneau.webp",
+   "boite": [
+    8.0,
+    7.0,
+    97.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/tuyau": {
+   "fichier": "goutte/tuyau.webp",
+   "boite": [
+    7.0,
+    15.3,
+    97.7,
+    82.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/arroser": {
+   "fichier": "goutte/arroser.webp",
+   "boite": [
+    11.0,
+    30.3,
+    88.0,
+    70.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/evier": {
+   "fichier": "goutte/evier.webp",
+   "boite": [
+    9.0,
+    11.0,
+    92.0,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/bassine": {
+   "fichier": "goutte/bassine.webp",
+   "boite": [
+    11.0,
+    11.7,
+    88.0,
+    85.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/plage_papier": {
+   "fichier": "goutte/plage_papier.webp",
+   "boite": [
+    8.7,
+    8.7,
+    92.7,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/bouteille_huile": {
+   "fichier": "goutte/bouteille_huile.webp",
+   "boite": [
+    29.0,
+    5.0,
+    44.0,
+    95.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/bouton_petit": {
+   "fichier": "goutte/bouton_petit.webp",
+   "boite": [
+    13.0,
+    13.0,
+    93.7,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/bouton_grand": {
+   "fichier": "goutte/bouton_grand.webp",
+   "boite": [
+    5.3,
+    13.0,
+    91.7,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/grille_rue": {
+   "fichier": "goutte/grille_rue.webp",
+   "boite": [
+    7.0,
+    9.0,
+    96.0,
+    92.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/lave_plein": {
+   "fichier": "goutte/lave_plein.webp",
+   "boite": [
+    6.0,
+    9.0,
+    98.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/lave_vide": {
+   "fichier": "goutte/lave_vide.webp",
+   "boite": [
+    6.0,
+    9.0,
+    98.0,
+    91.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/feuille_dos": {
+   "fichier": "dechets/feuille_dos.webp",
+   "boite": [
+    23.0,
+    17.0,
+    64.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/feuille_neuve": {
+   "fichier": "dechets/feuille_neuve.webp",
+   "boite": [
+    23.0,
+    19.0,
+    70.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/assiette_peu": {
+   "fichier": "dechets/assiette_peu.webp",
+   "boite": [
+    9.0,
+    30.3,
+    92.0,
+    65.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/assiette_trop": {
+   "fichier": "dechets/assiette_trop.webp",
+   "boite": [
+    8.3,
+    17.3,
+    94.3,
+    80.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/serviette_tissu": {
+   "fichier": "dechets/serviette_tissu.webp",
+   "boite": [
+    13.0,
+    11.0,
+    84.0,
+    88.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/serviettes_papier": {
+   "fichier": "dechets/serviettes_papier.webp",
+   "boite": [
+    13.0,
+    15.0,
+    84.0,
+    76.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/pommes_vrac": {
+   "fichier": "dechets/pommes_vrac.webp",
+   "boite": [
+    13.0,
+    15.7,
+    84.0,
+    76.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/pommes_barquette": {
+   "fichier": "dechets/pommes_barquette.webp",
+   "boite": [
+    9.0,
+    29.0,
+    92.0,
+    66.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/fusee_carton": {
+   "fichier": "dechets/fusee_carton.webp",
+   "boite": [
+    12.3,
+    8.0,
+    83.7,
+    96.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/jeter_carton": {
+   "fichier": "dechets/jeter_carton.webp",
+   "boite": [
+    21.3,
+    5.3,
+    67.3,
+    89.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/verres": {
+   "fichier": "dechets/verres.webp",
+   "boite": [
+    9.0,
+    12.3,
+    93.7,
+    77.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/gobelets": {
+   "fichier": "dechets/gobelets.webp",
+   "boite": [
+    11.0,
+    14.7,
+    92.7,
+    83.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/cadeau_tissu": {
+   "fichier": "dechets/cadeau_tissu.webp",
+   "boite": [
+    21.0,
+    23.0,
+    68.0,
+    75.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/piles_recharge": {
+   "fichier": "dechets/piles_recharge.webp",
+   "boite": [
+    11.0,
+    30.7,
+    93.0,
+    66.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/grille_pain": {
+   "fichier": "dechets/grille_pain.webp",
+   "boite": [
+    15.0,
+    15.0,
+    80.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/souliers": {
+   "fichier": "dechets/souliers.webp",
+   "boite": [
+    17.0,
+    18.3,
+    83.3,
+    89.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/matelas": {
+   "fichier": "dechets/matelas.webp",
+   "boite": [
+    11.0,
+    16.3,
+    90.0,
+    76.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/drap": {
+   "fichier": "dechets/drap.webp",
+   "boite": [
+    13.0,
+    22.0,
+    84.0,
+    70.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/huile": {
+   "fichier": "dechets/huile.webp",
+   "boite": [
+    21.0,
+    9.0,
+    82.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_deux": {
+   "fichier": "volcan/lave_deux.webp",
+   "boite": [
+    7.0,
+    34.7,
+    96.0,
+    52.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_dessus": {
+   "fichier": "volcan/lave_dessus.webp",
+   "boite": [
+    6.7,
+    15.7,
+    96.7,
+    71.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_dedans": {
+   "fichier": "volcan/lave_dedans.webp",
+   "boite": [
+    6.7,
+    15.7,
+    96.7,
+    71.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/tunnel_lave": {
+   "fichier": "volcan/tunnel_lave.webp",
+   "boite": [
+    4.7,
+    21.0,
+    100.7,
+    72.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_coussins": {
+   "fichier": "volcan/lave_coussins.webp",
+   "boite": [
+    6.7,
+    8.7,
+    96.7,
+    92.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/coussin": {
+   "fichier": "volcan/coussin.webp",
+   "boite": [
+    12.7,
+    24.0,
+    84.7,
+    69.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_cordee": {
+   "fichier": "volcan/lave_cordee.webp",
+   "boite": [
+    8.0,
+    10.0,
+    94.0,
+    88.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/corde": {
+   "fichier": "volcan/corde.webp",
+   "boite": [
+    4.3,
+    10.3,
+    101.3,
+    91.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/obsidienne": {
+   "fichier": "volcan/obsidienne.webp",
+   "boite": [
+    15.0,
+    14.0,
+    84.0,
+    83.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/vitre": {
+   "fichier": "volcan/vitre.webp",
+   "boite": [
+    17.0,
+    13.0,
+    76.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/orgues": {
+   "fichier": "volcan/orgues.webp",
+   "boite": [
+    4.7,
+    14.0,
+    100.7,
+    81.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/boite_crayons": {
+   "fichier": "volcan/boite_crayons.webp",
+   "boite": [
+    11.0,
+    17.0,
+    88.0,
+    80.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/roue": {
+   "fichier": "volcan/roue.webp",
+   "boite": [
+    13.0,
+    13.0,
+    84.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/nuage_vapeur": {
+   "fichier": "volcan/nuage_vapeur.webp",
+   "boite": [
+    7.0,
+    8.0,
+    96.0,
+    94.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/seau_cailloux": {
+   "fichier": "flotte/seau_cailloux.webp",
+   "boite": [
+    15.0,
+    14.3,
+    80.0,
+    85.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/cuillere_bois": {
+   "fichier": "flotte/cuillere_bois.webp",
+   "boite": [
+    14.7,
+    14.7,
+    78.0,
+    78.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/petanque": {
+   "fichier": "flotte/petanque.webp",
+   "boite": [
+    13.0,
+    13.0,
+    84.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/orange_pelee": {
+   "fichier": "flotte/orange_pelee.webp",
+   "boite": [
+    13.0,
+    13.0,
+    84.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "goutte/frites": {
+   "fichier": "goutte/frites.webp",
+   "boite": [
+    11.0,
+    11.0,
+    95.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/magasin_elec": {
+   "fichier": "dechets/magasin_elec.webp",
+   "boite": [
+    7.0,
+    26.7,
+    96.0,
+    70.3
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "dechets/ampoule_led": {
+   "fichier": "dechets/ampoule_led.webp",
+   "boite": [
+    20.0,
+    10.0,
+    70.0,
+    90.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "volcan/lave_mer": {
+   "fichier": "volcan/lave_mer.webp",
+   "boite": [
+    1.0,
+    25.0,
+    106.3,
+    81.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/balle_tennis": {
+   "fichier": "flotte/balle_tennis.webp",
+   "boite": [
+    13.0,
+    13.0,
+    84.0,
+    84.0
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
+  },
+  "flotte/pasteque": {
+   "fichier": "flotte/pasteque.webp",
+   "boite": [
+    9.0,
+    7.3,
+    92.0,
+    91.7
+   ],
+   "cadre": [
+    110,
+    110
+   ],
+   "module": "pictos",
+   "rendu": 3
   }
  }
 }

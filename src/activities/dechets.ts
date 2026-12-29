@@ -220,6 +220,8 @@ const STEP_LABEL: Record<string, string> = {
 // ---------- 5. Ni dans le bac jaune, ni dans le bac gris ----------
 export const DROP_OFF: Record<string, { label: string; cest: string }> = {
   magasin: { label: "Magasin", cest: "Le magasin reprend les piles usées." },
+  // le même mot, une autre enseigne : pas des piles, mais une prise
+  magasin_elec: { label: "Magasin", cest: "Ce magasin reprend les petits appareils électriques." },
   pharmacie: { label: "Pharmacie", cest: "La pharmacie reprend les vieux médicaments." },
   borne_textile: { label: "Borne à vêtements", cest: "La borne à vêtements, c'est pour les habits et les chaussures." },
   dechetterie: { label: "Déchetterie", cest: "La déchetterie, c'est pour les gros objets." },
@@ -243,6 +245,31 @@ export const AILLEURS_Q: { obj: string; label: string; place: string; others: st
   { obj: "peinture", label: "Pot de peinture", place: "dechetterie", others: ["pharmacie", "bac_reste"], prompt: "Où apporte-t-on ce vieux pot de peinture ?",
     clue: "La peinture est dangereuse pour la nature : elle ne va pas dans la poubelle.", why: "La peinture va à la déchetterie : elle est dangereuse pour la nature.",
     bin: "Non, pas dans la poubelle : la peinture abîme la nature." },
+  // Livraison 6, lot 7 : huit objets de plus (sources dans le README)
+  { obj: "ampoule_led", label: "Vieille ampoule", place: "magasin_elec", others: ["pharmacie", "bac_verre"], prompt: "Cette ampoule ne marche plus. Où la rapporte-t-on ?",
+    clue: "On la rapporte là où on achète les ampoules.", why: "Le magasin reprend les vieilles ampoules : elles seront recyclées.",
+    bin: "Non, pas avec le verre : une ampoule n'est pas une bouteille." },
+  { obj: "grille_pain", label: "Grille-pain cassé", place: "magasin_elec", others: ["borne_textile", "bac_reste"], prompt: "Ce grille-pain est cassé, et on ne peut plus le réparer. Où le rapporte-t-on ?",
+    clue: "On le rapporte là où on achète les grille-pain.", why: "Le magasin reprend les petits appareils cassés : ils seront recyclés.",
+    bin: "Non, pas dans la poubelle : un appareil électrique se recycle." },
+  { obj: "souliers", label: "Chaussures trop petites", place: "borne_textile", others: ["magasin_elec", "bac_reste"], prompt: "Ces chaussures sont trop petites. Où les apporte-t-on ?",
+    clue: "Elles vont au même endroit que les habits.", why: "Les chaussures vont dans la borne à vêtements, attachées deux par deux : un autre enfant pourra les porter.",
+    bin: "Non, pas dans la poubelle : elles peuvent encore servir." },
+  { obj: "matelas", label: "Vieux matelas", place: "dechetterie", others: ["borne_textile", "bac_jaune"], prompt: "Ce vieux matelas est tout abîmé. Où l'emporte-t-on ?",
+    clue: "Il est bien trop gros pour la poubelle.", why: "Le matelas va à la déchetterie, avec les gros objets.",
+    bin: "Un matelas dans le bac jaune ? Il est bien trop gros !" },
+  { obj: "📺", label: "Vieille télé", place: "dechetterie", others: ["pharmacie", "bac_reste"], prompt: "Cette vieille télé ne marche plus. Où l'emporte-t-on ?",
+    clue: "C'est un gros objet électrique.", why: "La télé va à la déchetterie : on récupère le métal et le plastique qu'il y a dedans.",
+    bin: "Non, pas dans la poubelle : dans une télé, il y a beaucoup de choses à recycler." },
+  { obj: "huile", label: "Huile de friture", place: "dechetterie", others: ["pharmacie", "bac_jaune"], prompt: "Octave a fait des frites. Où apporte-t-on la vieille huile ?",
+    clue: "On la met dans une bouteille bien fermée. Surtout pas dans l'évier !", why: "La vieille huile va à la déchetterie : dans l'évier, elle boucherait les tuyaux.",
+    bin: "Non, une bouteille pleine d'huile ne va pas dans le bac jaune." },
+  { obj: "drap", label: "Drap troué", place: "borne_textile", others: ["pharmacie", "bac_jaune"], prompt: "Ce drap est propre, mais il est tout troué. Où l'apporte-t-on ?",
+    clue: "C'est du tissu, comme les habits.", why: "Le drap va dans la borne à vêtements : même troué, son tissu peut servir de chiffon.",
+    bin: "Un drap n'est pas un emballage : pas dans le bac jaune." },
+  { obj: "📱", label: "Téléphone cassé", place: "magasin_elec", others: ["borne_textile", "bac_reste"], prompt: "Ce vieux téléphone ne marche plus. Où le rapporte-t-on ?",
+    clue: "On le rapporte là où on achète les téléphones.", why: "Le magasin reprend les vieux téléphones : on récupère les métaux qu'il y a dedans.",
+    bin: "Non, pas dans la poubelle : un appareil électrique se recycle." },
 ];
 
 // ---------- 6. Faire moins de déchets ----------
@@ -259,6 +286,23 @@ export const MOINS_Q: { good: string; bad: string; labels: [string, string]; pro
     clue: "Cherche ce qui se lave et sert encore.", why: "La boîte à goûter se lave et sert encore : pas d'emballage à jeter !", retry: "Tous ces petits paquets, ce sont des emballages à jeter." },
   { good: "carafe", bad: "bouteilles_eau", labels: ["Eau du robinet", "Bouteilles d'eau"], prompt: "Pour boire de l'eau à la maison, qu'est-ce qui fait le moins de déchets ?",
     clue: "Cherche l'eau qui arrive sans emballage.", why: "L'eau du robinet arrive sans emballage !", retry: "Les bouteilles d'eau font beaucoup d'emballages." },
+  // Livraison 6, lot 7 : huit questions de plus
+  { good: "feuille_dos", bad: "feuille_neuve", labels: ["Au dos de la feuille", "Sur une feuille neuve"], prompt: "Tu as dessiné d'un côté de la feuille. Où fais-tu ton prochain dessin, pour faire moins de déchets ?",
+    clue: "Une feuille a deux côtés !", why: "Au dos de la feuille : elle sert deux fois !", retry: "Regarde l'autre côté de ta feuille : il est encore tout blanc." },
+  { good: "assiette_peu", bad: "assiette_trop", labels: ["Un petit peu", "Une montagne"], prompt: "Basile n'a pas très faim. Que met-il dans son assiette, pour ne rien jeter ?",
+    clue: "S'il a encore faim, il pourra en reprendre.", why: "Un petit peu, et il en reprend s'il a encore faim : rien à jeter !", retry: "S'il en met une montagne, il ne pourra pas tout manger, et il faudra jeter le reste." },
+  { good: "serviette_tissu", bad: "serviettes_papier", labels: ["Serviette en tissu", "Serviettes en papier"], prompt: "À table, quelle serviette fait le moins de déchets ?",
+    clue: "Cherche celle qui passe à la machine à laver.", why: "La serviette en tissu se lave, et sert encore et encore !", retry: "La serviette en papier ne sert qu'une fois, puis on la jette." },
+  { good: "pommes_vrac", bad: "pommes_barquette", labels: ["Sans emballage", "Dans du plastique"], prompt: "Basile achète des pommes. Lesquelles font le moins de déchets ?",
+    clue: "La pomme a déjà une peau pour la protéger !", why: "Les pommes sans emballage : leur peau les protège déjà !", retry: "La barquette et le plastique finissent à la poubelle dès qu'on rentre à la maison." },
+  { good: "fusee_carton", bad: "jeter_carton", labels: ["Une fusée", "À la poubelle"], prompt: "Cette grande boîte en carton est vide. Qu'est-ce qu'on en fait, pour faire moins de déchets ?",
+    clue: "Avec un carton, des ciseaux et de la peinture, on peut fabriquer un jouet.", why: "Une fusée pour jouer ! Et quand elle sera toute cassée, on la recyclera.", retry: "Attends ! Ce grand carton peut encore servir à jouer." },
+  { good: "verres", bad: "gobelets", labels: ["Verres à laver", "Gobelets à jeter"], prompt: "C'est la fête ! Avec quoi boire, pour faire moins de déchets ?",
+    clue: "Cherche ce qui se lave et sert encore.", why: "Les verres se lavent, et servent encore à la prochaine fête !", retry: "Après la fête, tous ces gobelets vont à la poubelle." },
+  { good: "cadeau_tissu", bad: "🎁", labels: ["Dans un tissu", "Dans du papier"], prompt: "Octave emballe un cadeau. Dans quoi, pour faire moins de déchets ?",
+    clue: "Cherche ce qui peut servir pour un autre cadeau.", why: "Dans un joli tissu : il servira encore pour un autre cadeau !", retry: "Le papier se déchire quand on ouvre le cadeau : il ne sert qu'une fois." },
+  { good: "piles_recharge", bad: "piles", labels: ["Elles se rechargent", "Elles servent une fois"], prompt: "La lampe de Basile a besoin de piles. Lesquelles font le moins de déchets ?",
+    clue: "Cherche celles qu'on peut remplir encore et encore.", why: "Les piles qui se rechargent servent encore et encore !", retry: "Quand ces piles sont vides, il faut en racheter d'autres." },
 ];
 
 // Phrases communes des indices de choix (déjà dites par le volcan).
@@ -824,7 +868,8 @@ export const dechets: ActivityModule<DechetsItem> = {
       case ROUTE: return "beaucoup de centres de tri et d'usines se visitent lors de journées portes ouvertes : renseignez-vous auprès de votre commune.";
       case CENTRE: return "avec un aimant de frigo, testez ensemble : il colle à une boîte de conserve (en acier), pas à une canette en aluminium !";
       case VIE: return "le verre se recycle sans fin ; les bouteilles en plastique, elles, deviennent des fibres pour les pulls polaires ou les peluches.";
-      case AILLEURS: return "les magasins qui vendent des piles les reprennent gratuitement ; les pharmacies reprennent les médicaments non utilisés.";
+      case AILLEURS: return item.key === "ailleurs:ampoule_led" ? "les magasins reprennent les ampoules LED et basse consommation ; les anciennes, à filament ou halogènes, vont dans le bac gris."
+        : "les magasins qui vendent des piles les reprennent gratuitement ; les pharmacies reprennent les médicaments non utilisés.";
       default: return "au prochain marché, emportez ensemble un sac en tissu ; et pour la promenade, une gourde.";
     }
   },

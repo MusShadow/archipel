@@ -68,6 +68,7 @@ export const chants: ActivityModule<ChantItem> = {
   card: emoji("🎵"), pitch: "Les chants de Mona, pour jouer avec les sons des mots.",
   startLevel: () => 1,
   identity: (it) => it.word.w,
+  sorte: (it) => it.kind,
 
   generate(level, ctx) {
     const r = ctx.rng;

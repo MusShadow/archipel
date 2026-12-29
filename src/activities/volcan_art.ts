@@ -75,6 +75,12 @@ const sand = (color: string, dots: string) => `<path d="M0 8 H100 V44 H0 Z" fill
   + [[18, 62], [40, 74], [64, 60], [80, 80], [30, 88], [56, 90], [86, 64]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.8" fill="${dots}"/>`).join("")
   + `<path d="M0 44 Q30 36 60 42 T100 40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>`;
 
+// la lave qui arrive dans la mer
+const LAVE_MER = `<path d="M0 62 H100 V100 H0 Z" fill="${SEA}"/>${waves(84, 40, 5, 12)}<path d="M-2 62 L18 24 Q26 20 34 24 L58 62 Z" fill="${ROCK}" ${K}/>`
+    + `<path d="M18 24 Q26 20 34 24 Q26 27 18 24 Z" fill="${LAVA}" ${K2}/>`
+    + `<path d="M30 25 C36 38 44 48 54 58 C60 64 66 68 72 70" fill="none" stroke="${LAVA_D}" stroke-width="7" stroke-linecap="round"/><path d="M30 25 C36 38 44 48 54 58 C60 64 66 68 72 70" fill="none" stroke="${LAVA_L}" stroke-width="2.6" stroke-linecap="round"/>`
+    + `<path d="M54 62 Q66 60 78 66 Q76 74 60 74 Q52 72 50 66 Z" fill="${BASALT}" ${K2}/>`;
+
 export const VART: Record<string, string> = {
   // Étapes de l'éruption.
   chauffe: `<path d="M4 30 H96 V92 Q96 96 92 96 H8 Q4 96 4 92 Z" fill="${SOIL}" ${K}/><path d="M28 30 L44 12 Q50 9 56 12 L72 30 Z" fill="${ROCK}" ${K2}/>`
@@ -99,10 +105,9 @@ export const VART: Record<string, string> = {
     + `<path d="M24 70 C22 58 16 52 10 50 M24 70 C26 58 32 52 38 51 M24 70 V48" fill="none" stroke="${TREE}" stroke-width="3.4" stroke-linecap="round"/>`
     + `<path d="M66 72 V52 M66 60 C60 54 56 54 52 56 M66 58 C72 50 78 50 82 52" fill="none" stroke="${TREE}" stroke-width="3.4" stroke-linecap="round"/>`
     + `<circle cx="66" cy="48" r="5" fill="${LAVA_L}" ${K2}/><circle cx="44" cy="62" r="4" fill="#E85D9A" ${K2}/><path d="M44 66 V72" stroke="${TREE}" stroke-width="3" stroke-linecap="round"/>`,
-  ile: `<path d="M0 62 H100 V100 H0 Z" fill="${SEA}"/>${waves(84, 40, 5, 12)}<path d="M-2 62 L18 24 Q26 20 34 24 L58 62 Z" fill="${ROCK}" ${K}/>`
-    + `<path d="M18 24 Q26 20 34 24 Q26 27 18 24 Z" fill="${LAVA}" ${K2}/>`
-    + `<path d="M30 25 C36 38 44 48 54 58 C60 64 66 68 72 70" fill="none" stroke="${LAVA_D}" stroke-width="7" stroke-linecap="round"/><path d="M30 25 C36 38 44 48 54 58 C60 64 66 68 72 70" fill="none" stroke="${LAVA_L}" stroke-width="2.6" stroke-linecap="round"/>`
-    + `<path d="M54 62 Q66 60 78 66 Q76 74 60 74 Q52 72 50 66 Z" fill="${BASALT}" ${K2}/>` + puff(80, 56, 5, "#fff") + puff(88, 48, 6, "#fff") + puff(82, 40, 4, "#fff"),
+  ile: LAVE_MER + puff(80, 56, 5, "#fff") + puff(88, 48, 6, "#fff") + puff(82, 40, 4, "#fff"),
+  // la même, avant la vapeur (« Qu'est-ce qui monte dans le ciel ? ») : ni la réponse, ni rien qui y ressemble
+  lave_mer: LAVE_MER,
   // Volcans rouges, volcans gris, endormis, réveillés (scènes et icônes).
   rouge_fontaine: volcano({ fountain: true, rivers: true }),
   rouge_rivieres: volcano({ rivers: true, glow: true }),
@@ -134,6 +139,29 @@ export const VART: Record<string, string> = {
   coule_ponce: basin(`<path d="M38 86 C36 80 42 75 50 75 C58 75 64 80 62 86 Z" fill="#8A8F9C" ${K2}/>`),
   sable_noir: sand("#3E4250", "#9AA3B5"),
   sable_dore: sand("#F1D49A", "#D9A877"),
+  // Livraison 6, lot 7 : de nouvelles questions sur la lave.
+  lave_deux: `<path d="M4 40 C20 30 36 38 50 34 C66 28 82 36 96 32 V74 C80 82 64 74 50 78 C34 84 18 74 4 80 Z" fill="${BASALT}" ${K}/><path d="M5.5 41 C20 32 36 39.5 50 35.5 L54 48 L46 58 L53 77 C34 82 18 72 5.5 78 Z" fill="${LAVA_D}"/>`
+    + `<path d="M10 52 C20 46 30 54 42 48 M10 66 C22 60 32 68 44 62" fill="none" stroke="${LAVA_L}" stroke-width="4" stroke-linecap="round"/><path d="M50 35 L54 48 L46 58 L53 77" fill="none" stroke="#2B2F3A" stroke-width="2.4" stroke-linejoin="round"/><path d="M64 44 L72 54 L68 64 M84 42 L88 58" fill="none" stroke="#7D8597" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
+  lave_dessus: `<path d="M10 58 C10 36 26 28 50 28 C74 28 90 36 90 58 V80 H10 Z" fill="${LAVA_D}" ${K}/><path d="M22 66 q8 -6 16 0 q8 6 16 0 q8 -6 16 0" fill="none" stroke="${LAVA_L}" stroke-width="4" stroke-linecap="round"/><path d="M10 60 C10 36 26 28 50 28 C74 28 90 36 90 60 C90 52 78 44 50 44 C22 44 10 52 10 60 Z" fill="${BASALT}" ${K}/><path d="M4 80 H96" ${K}/>`
+    + `<path d="M34 16 q5 -5 10 0 q5 5 10 0 q5 -5 10 0" fill="none" stroke="#8FD3F0" stroke-width="3.4" stroke-linecap="round"/>`,
+  lave_dedans: `<path d="M10 58 C10 36 26 28 50 28 C74 28 90 36 90 58 V80 H10 Z" fill="${LAVA_D}" ${K}/><path d="M22 44 q8 -7 16 -2 q8 5 16 0 q8 -5 20 2" fill="none" stroke="${LAVA_L}" stroke-width="4" stroke-linecap="round"/><ellipse cx="50" cy="63" rx="24" ry="9.5" fill="${BASALT}" ${K}/><path d="M4 80 H96" ${K}/><path d="M34 16 q5 -5 10 0 q5 5 10 0 q5 -5 10 0" fill="none" stroke="#8FD3F0" stroke-width="3.4" stroke-linecap="round"/>`,
+  tunnel_lave: `<path d="M6 86 C6 40 24 18 50 18 C76 18 94 40 94 86 Z" fill="${BASALT}" ${K}/><path d="M24 86 C24 56 34 40 50 40 C66 40 76 56 76 86 Z" fill="#2B2F3A" ${K2}/><path d="M34 86 C34 66 40 56 50 56 C60 56 66 66 66 86 Z" fill="#171A22"/>`
+    + `<path d="M22 44 L30 50 M40 24 L42 32 M66 28 L60 35 M80 50 L73 54" stroke="#7D8597" stroke-width="2.6" stroke-linecap="round"/><path d="M46 86 V76 Q46 72 50 72 Q54 72 54 76 V86" fill="#FFC145" ${K2}/><circle cx="50" cy="67" r="4.6" fill="#F2C9A0" ${K2}/><path d="M55 74 L64 68 L70 64 L70 72 Z" fill="#FFF3B0" opacity=".75"/><path d="M2 86 H98" ${K}/>`,
+  lave_coussins: `<rect x="4" y="6" width="92" height="88" rx="10" fill="#3E86B8"/><path d="M14 22 q5 -4 10 0 q5 4 10 0 M62 16 q5 -4 10 0 q5 4 10 0" fill="none" stroke="#9FD3EC" stroke-width="2.6" stroke-linecap="round"/>`
+    + [[26, 78, 19, 12], [66, 80, 22, 12], [46, 60, 20, 12], [82, 60, 13, 10], [16, 58, 11, 9], [62, 42, 15, 10], [34, 42, 14, 10]].map(([x, y, rx, ry]) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${BASALT}" ${K2}/><path d="M${x - rx * 0.6} ${y - ry * 0.35} Q${x - rx * 0.2} ${y - ry * 0.75} ${x + rx * 0.3} ${y - ry * 0.6}" fill="none" stroke="#8790A3" stroke-width="2.4" stroke-linecap="round"/>`).join("")
+    + `<circle cx="84" cy="34" r="3" fill="none" stroke="#CFEFFA" stroke-width="2"/><circle cx="90" cy="26" r="2.2" fill="none" stroke="#CFEFFA" stroke-width="2"/><rect x="4" y="6" width="92" height="88" rx="10" fill="none" ${K}/>`,
+  coussin: `<path d="M16 26 Q50 16 84 26 Q94 28 88 40 Q80 54 88 70 Q92 82 82 82 Q50 90 18 82 Q8 82 12 70 Q20 54 12 40 Q6 28 16 26 Z" fill="#8E7CF0" ${K}/><path d="M26 36 Q50 28 70 34" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/><circle cx="50" cy="54" r="4.6" fill="#FFD23F" ${K2}/><path d="M50 54 L36 46 M50 54 L64 46 M50 54 L38 66 M50 54 L62 66" stroke="#5B4AB0" stroke-width="2.6" stroke-linecap="round"/>`,
+  lave_cordee: `<path d="M8 12 Q50 2 92 12 L95 52 Q94 74 74 86 Q50 97 26 86 Q6 74 5 52 Z" fill="${BASALT}" ${K}/>`
+    + [[14, 13, 87], [25, 11, 89], [36, 10, 90], [47, 10, 90], [58, 14, 86]].map(([y, x0, x1], i) => { const d = `M${x0} ${y} Q50 ${y + 38 - (i === 4 ? 6 : 0)} ${x1} ${y}`; return `<path d="${d}" fill="none" stroke="#2B2F3A" stroke-width="11" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${i % 2 ? "#7A8296" : "#98A1B4"}" stroke-width="7.4" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#5B6475" stroke-width="7.4" stroke-dasharray="1.8 7"/>`; }).join(""),
+  corde: `<path d="M50 14 C20 14 8 34 8 52 C8 74 26 88 50 88 C74 88 92 74 92 52 C92 34 78 18 58 18 C38 18 26 32 26 50 C26 64 36 72 50 72 C64 72 74 64 74 52 C74 42 66 36 56 36 C46 36 42 42 42 50" fill="none" stroke="#273043" stroke-width="15" stroke-linecap="round"/><path d="M50 14 C20 14 8 34 8 52 C8 74 26 88 50 88 C74 88 92 74 92 52 C92 34 78 18 58 18 C38 18 26 32 26 50 C26 64 36 72 50 72 C64 72 74 64 74 52 C74 42 66 36 56 36 C46 36 42 42 42 50" fill="none" stroke="#D9AE74" stroke-width="10" stroke-linecap="round"/>`
+    + `<path d="M50 14 C20 14 8 34 8 52 C8 74 26 88 50 88 C74 88 92 74 92 52 C92 34 78 18 58 18 C38 18 26 32 26 50 C26 64 36 72 50 72 C64 72 74 64 74 52 C74 42 66 36 56 36 C46 36 42 42 42 50" fill="none" stroke="#A97A42" stroke-width="10" stroke-dasharray="2 8"/>`,
+  obsidienne: `<path d="M20 78 L12 48 L30 22 L58 12 L84 30 L92 62 L70 86 L38 90 Z" fill="#20222B" ${K}/><path d="M30 22 L42 44 L12 48 M42 44 L58 12 M42 44 L66 52 L84 30 M66 52 L70 86 M42 44 L38 90" fill="none" stroke="#5B6475" stroke-width="2.4" stroke-linejoin="round"/><path d="M46 38 L56 20 L72 32 L64 44 Z" fill="#8FA3C4"/><path d="M20 52 L36 50 L34 66 Z" fill="#4D5872"/>${star4(80, 18, 8, "#fff")}${star4(24, 34, 5, "#fff")}`,
+  vitre: `<rect x="14" y="10" width="72" height="80" rx="4" fill="#A0673F" ${K}/><rect x="22" y="18" width="56" height="64" fill="#CFEFFA" ${K2}/><path d="M50 18 V82 M22 50 H78" stroke="#273043" stroke-width="9"/><path d="M50 18 V82 M22 50 H78" stroke="#A0673F" stroke-width="5"/><path d="M28 42 L40 24 M34 44 L44 30 M56 74 L70 56 M62 78 L73 63" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,
+  orgues: `<path d="M2 88 H98" ${K}/>` + [[8, 40], [20, 26], [32, 34], [44, 16], [56, 24], [68, 36], [80, 30]].map(([x, y]) => `<path d="M${x} ${y} L${x + 6} ${y - 5} L${x + 12} ${y} V88 H${x} Z" fill="${(x / 4) % 2 ? "#6B7284" : BASALT}" ${K2}/><path d="M${x} ${y} L${x + 6} ${y + 4} L${x + 12} ${y} L${x + 6} ${y - 5} Z" fill="#8790A3" ${K2}/>`).join("")
+    + `<path d="M4 88 Q10 80 16 88 M82 88 Q90 78 97 88" fill="${GRASS}" ${K2}/>`,
+  boite_crayons: [[14, "#E85D5D"], [26, "#FFC145"], [38, "#34B37A"], [50, "#3D8BEA"], [62, "#8E7CF0"], [74, "#FF8C42"]].map(([x, c]) => `<path d="M${x} 32 L${Number(x) + 6} 14 L${Number(x) + 12} 32 V70 H${x} Z" fill="${c}" ${K2}/><path d="M${Number(x) + 2.6} 25 L${Number(x) + 6} 14 L${Number(x) + 9.4} 25 Z" fill="#F2D3A0"/>`).join("") + `<path d="M8 48 H92 V84 Q92 90 86 90 H14 Q8 90 8 84 Z" fill="#CFEFFA" ${K}/><path d="M22 70 H78" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`,
+  roue: `<circle cx="50" cy="50" r="40" fill="#3D4B66" ${K}/><circle cx="50" cy="50" r="25" fill="#C9CED8" ${K2}/>` + [0, 60, 120, 180, 240, 300].map((a) => `<path d="M50 50 L${(50 + 23 * Math.cos((a * Math.PI) / 180)).toFixed(1)} ${(50 + 23 * Math.sin((a * Math.PI) / 180)).toFixed(1)}" stroke="#5B6475" stroke-width="5" stroke-linecap="round"/>`).join("") + `<circle cx="50" cy="50" r="7" fill="#5B6475" ${K2}/>`,
+  nuage_vapeur: `<path d="M4 78 H96 V90 Q96 95 91 95 H9 Q4 95 4 90 Z" fill="${SEA}" ${K}/>${waves(86, 12, 6, 12.6)}<path d="M26 72 C12 72 10 54 24 52 C20 38 36 30 46 38 C50 22 74 22 76 38 C90 38 94 56 82 62 C82 72 70 76 62 71 C54 78 36 78 26 72 Z" fill="#fff" ${K}/><path d="M34 22 q-5 -6 0 -12 M50 18 q-5 -6 0 -12 M66 20 q-5 -6 0 -12" fill="none" stroke="#9FC6D8" stroke-width="4" stroke-linecap="round"/><path d="M34 58 Q38 50 46 54 M60 50 Q68 46 72 54" fill="none" stroke="${ASH_L}" stroke-width="3" stroke-linecap="round"/>`,
   // Le métier de volcanologue.
   combinaison: `<path d="M34 24 C34 12 66 12 66 24 V36 H34 Z" fill="#D7DCE4" ${K}/><rect x="39" y="22" width="22" height="12" rx="5" fill="#3D4A63" ${K2}/>`
     + `<path d="M42 25 L48 25" stroke="#8FD3F0" stroke-width="2.4" stroke-linecap="round"/>`

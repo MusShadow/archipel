@@ -27,7 +27,8 @@ now = int(time.time() * 1000)
 OREILLE = '[aria-label="Réécouter la consigne"]'
 CAUSES = ["glace", "anniversaire", "chien", "tour", "diable", "doudou", "orage", "dessin", "ballon", "oreiller", "pluie"]
 AIDES = ["aide-doudou", "aide-genou", "aide-tour", "aide-noir", "aide-cour", "aide-glace"]
-CACHEES = ["cache-chaussettes", "cache-noir", "cache-jeu", "cache-vaccin", "cache-anniversaire"]
+CACHEES = ["cache-chaussettes", "cache-noir", "cache-jeu", "cache-vaccin", "cache-anniversaire",
+           "cache-bebe", "cache-chanson", "cache-gateau", "cache-maman", "cache-toboggan", "cache-telephone", "cache-dessin", "cache-tour"]
 GOUTS = [f"gout-{w}" for w in ["pico", "plume", "basile", "kiki", "rico", "mona", "octave"]]
 TOUS = CAUSES + AIDES + CACHEES + GOUTS + ["croyance", "contenu"]
 AVEC_EMOTION = set(CAUSES + AIDES + CACHEES + GOUTS)  # la fin change le visage du héros

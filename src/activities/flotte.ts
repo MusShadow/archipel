@@ -6,9 +6,10 @@ import { ELEMENTS } from "../illustrations";
 import { sfx } from "../services";
 import { glow, h, sleep } from "../ui";
 import { emojiStickerSVG } from "./chants";
+import { objetHTML } from "./flotte_art";
 
 interface Obj { e: string; nom: string; flotte: boolean; why: string; lvl: 1 | 2 | 3; s?: number }
-interface FlotteItem extends Item { kind: "predire" | "comparer"; objs: Obj[]; target: string; choices: string[]; why: string }
+interface FlotteItem extends Item { kind: "predire" | "comparer"; objs: Obj[]; target: string; choices: string[]; why: string; /** l'aide 2 de cette paire */ aide?: string }
 
 export const OBJETS: Obj[] = [
   { e: "🪨", nom: "le caillou", flotte: false, lvl: 1, why: "Le caillou est lourd pour sa taille : il coule." },
@@ -27,7 +28,7 @@ export const OBJETS: Obj[] = [
   { e: "🔩", nom: "la vis", flotte: false, lvl: 2, why: "La vis est en métal : elle coule." },
   { e: "🪵", nom: "le morceau de bois", flotte: true, lvl: 2, why: "Le bois est léger pour sa taille : il flotte." },
   { e: "🧱", nom: "la brique", flotte: false, lvl: 2, why: "La brique est lourde pour sa taille : elle coule." },
-  { e: "🎾", nom: "la balle de tennis", flotte: true, lvl: 2, why: "La balle de tennis est pleine d'air : elle flotte." },
+  { e: "balle_tennis", nom: "la balle de tennis", flotte: true, lvl: 2, why: "La balle de tennis est pleine d'air : elle flotte." },
   { e: "🧊", nom: "le glaçon", flotte: true, lvl: 3, why: "Surprise : la glace est un peu plus légère que l'eau, alors le glaçon flotte !" },
   { e: "🥚", nom: "l'œuf", flotte: false, lvl: 3, why: "Un œuf frais coule au fond de l'eau." },
   { e: "🍇", nom: "le grain de raisin", flotte: false, lvl: 3, why: "Même tout petit, le grain de raisin coule." },
@@ -46,15 +47,29 @@ export const OBJETS: Obj[] = [
   { e: "🥫", nom: "la boîte de conserve pleine", flotte: false, lvl: 2, why: "La boîte de conserve est pleine, sans air dedans : elle coule." },
   { e: "🐚", nom: "le coquillage", flotte: false, lvl: 2, why: "Le coquillage est dur et lourd pour sa taille : il coule." },
   { e: "🍌", nom: "la banane", flotte: true, lvl: 3, why: "Surprise : la banane est un peu plus légère que l'eau, alors elle flotte !" },
-  { e: "🍉", nom: "la pastèque", flotte: true, lvl: 3, why: "Même très grosse, la pastèque flotte : ce n'est pas la taille qui compte !" },
+  { e: "pasteque", nom: "la pastèque", flotte: true, lvl: 3, why: "Même très grosse, la pastèque flotte : ce n'est pas la taille qui compte !" },
   { e: "🥕", nom: "la carotte", flotte: false, lvl: 3, why: "La carotte est un peu plus lourde que l'eau : elle coule." },
   { e: "🥔", nom: "la pomme de terre", flotte: false, lvl: 3, why: "Surprise : la pomme flotte, mais la pomme de terre coule !" },
 ];
-const PAIRES: { a: Obj; b: Obj; why: string }[] = [
+// Deux objets à comparer : a flotte, b coule. e : un emoji, ou un dessin de flotte_art.ts. aide : quoi regarder, quand la taille ne trompe
+// pas (sinon, l'aide 2 dit que le plus petit n'est pas forcément celui qui flotte).
+const P = (e: string, nom: string, flotte: boolean, s?: number): Obj => ({ e, nom, flotte, lvl: 3, why: "", ...(s ? { s } : {}) });
+export const PAIRES: { a: Obj; b: Obj; why: string; aide?: string }[] = [
   { a: { e: "🪵", nom: "la grosse bûche", flotte: true, lvl: 3, why: "", s: 1.3 }, b: { e: "🪨", nom: "le petit caillou", flotte: false, lvl: 3, why: "", s: 0.6 }, why: "Ce n'est pas la taille qui compte ! Le bois flotte, même très gros. La pierre coule, même toute petite." },
-  { a: { e: "⛵", nom: "la pâte à modeler en forme de bateau", flotte: true, lvl: 3, why: "" }, b: { e: "🟤", nom: "la pâte à modeler en boule", flotte: false, lvl: 3, why: "" }, why: "C'est la même pâte ! En boule, elle coule. En forme de bateau, elle pousse beaucoup d'eau, et elle flotte." },
+  { a: { e: "⛵", nom: "la pâte à modeler en forme de bateau", flotte: true, lvl: 3, why: "" }, b: { e: "🟤", nom: "la pâte à modeler en boule", flotte: false, lvl: 3, why: "" }, why: "C'est la même pâte ! En boule, elle coule. En forme de bateau, elle pousse beaucoup d'eau, et elle flotte.", aide: "C'est la même pâte à modeler. Regarde bien sa forme." },
   { a: { e: "🍎", nom: "la grosse pomme", flotte: true, lvl: 3, why: "", s: 1.25 }, b: { e: "🍇", nom: "le petit grain de raisin", flotte: false, lvl: 3, why: "", s: 0.6 }, why: "La grosse pomme flotte et le petit raisin coule : ce n'est pas la taille qui compte." },
   { a: { e: "🚢", nom: "le grand bateau en métal", flotte: true, lvl: 3, why: "", s: 1.3 }, b: { e: "🔑", nom: "la petite clé en métal", flotte: false, lvl: 3, why: "", s: 0.6 }, why: "Les deux sont en métal ! Mais le bateau est creux, rempli d'air : il flotte. La clé coule." },
+  // Livraison 6, lot 7 : dix paires de plus (le même objet, la même forme, la même matière, ou la taille qui trompe)
+  { a: P("🪣", "le seau vide", true), b: P("seau_cailloux", "le seau plein de cailloux", false), why: "C'est le même seau ! Vide, il est plein d'air : il flotte. Plein de cailloux, il est bien trop lourd : il coule.", aide: "C'est le même seau. Regarde bien ce qu'il y a dedans." },
+  { a: P("cuillere_bois", "la cuillère en bois", true), b: P("🥄", "la cuillère en métal", false), why: "Ce sont deux cuillères ! Celle en bois flotte, celle en métal coule : ce qui compte, c'est en quoi elles sont faites.", aide: "Ce sont deux cuillères. Regarde bien en quoi elles sont faites." },
+  { a: P("balle_tennis", "la balle de tennis", true), b: P("petanque", "la boule de pétanque", false), why: "Elles sont rondes toutes les deux ! La balle de tennis est pleine d'air : elle flotte. La boule de pétanque est en métal : elle coule.", aide: "Elles ont presque la même taille. Dans ta main, laquelle est la plus lourde ?" },
+  { a: P("🍊", "l'orange avec sa peau", true), b: P("orange_pelee", "l'orange sans sa peau", false), why: "La peau de l'orange est pleine de minuscules bulles d'air, comme une bouée. Sans elle, l'orange coule !", aide: "C'est la même orange. Dans sa peau, il y a plein de petites bulles d'air." },
+  { a: P("🍎", "la pomme", true), b: P("🥔", "la pomme de terre", false), why: "Elles ont presque la même taille ! La pomme contient de l'air : elle flotte. La pomme de terre n'en a presque pas : elle coule.", aide: "Elles ont presque la même taille. Dans ta main, laquelle est la plus lourde ?" },
+  { a: P("🍌", "la banane", true), b: P("🥕", "la carotte", false), why: "Elles sont longues toutes les deux ! Mais la banane est un peu plus légère que l'eau, et la carotte un peu plus lourde.", aide: "Là, c'est difficile à deviner ! Choisis, puis regarde bien dans l'eau." },
+  { a: P("pasteque", "la grosse pastèque", true, 1.3), b: P("🐚", "le petit coquillage", false, 0.6), why: "La grosse pastèque flotte, et le petit coquillage coule : ce n'est pas la taille qui compte." },
+  { a: P("🧊", "le gros morceau de glace", true, 1.3), b: P("🪙", "la petite pièce", false, 0.6), why: "La glace est un peu plus légère que l'eau : elle flotte, même en énorme morceau, comme un iceberg. La pièce est en métal : elle coule." },
+  { a: P("🏐", "le gros ballon", true, 1.3), b: P("💍", "la petite bague", false, 0.6), why: "Le ballon est plein d'air : même très gros, il flotte. La bague est en métal : même toute petite, elle coule." },
+  { a: P("🛟", "la bouée", true), b: P("⚓", "l'ancre", false), why: "La bouée est pleine d'air : elle reste sur l'eau, pour aider les nageurs. L'ancre est lourde : elle va au fond, pour retenir le bateau.", aide: "À quoi sert une bouée ? Et à quoi sert une ancre ?" },
 ];
 const recent: string[] = [];
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -62,11 +77,13 @@ const FEM = new Set(["la clé", "la feuille", "la plume", "la pièce", "l'ancre"
   "la bouée", "la citrouille", "la fleur", "la bague", "la boîte de conserve pleine", "la banane", "la pastèque", "la carotte", "la pomme de terre"]);
 const pron = (o: Obj) => (FEM.has(o.nom) ? "elle" : "il");
 const question = (o: Obj) => `${cap(o.nom)} : est-ce qu'${pron(o)} flotte, ou est-ce qu'${pron(o)} coule ?`;
-const lequel = (a: Obj, b: Obj) => `Lequel va flotter : ${a.nom}, ou ${b.nom} ?`;
+// « Laquelle », quand les deux sont au féminin
+const feminin = (o: Obj) => FEM.has(o.nom) || o.nom.startsWith("la ") || /^l'(orange|ancre)/.test(o.nom);
+const lequel = (a: Obj, b: Obj) => `${feminin(a) && feminin(b) ? "Laquelle" : "Lequel"} va flotter : ${a.nom}, ou ${b.nom} ?`;
 // Une explication qui commence par « Surprise : » (la pomme, le glaçon…) : on l'enlève quand la phrase le dit déjà
 // (« Surprise ! … ») ou quand l'enfant a trouvé (« Oui ! … »).
 const sansSurprise = (why: string) => why.replace(/^Surprise : (\S)/u, (_m, c: string) => c.toUpperCase());
-const surprise = (why: string) => `Surprise ! ${sansSurprise(why)} Touche ce qui s'est vraiment passé.`;
+const surprise = (why: string, comparer = false) => `Surprise ! ${sansSurprise(why)} Touche ce qui ${comparer ? "flotte" : "s'est vraiment passé"}.`;
 const bravo = (why: string) => `Oui ! ${sansSurprise(why)}`;
 const INDICE2 = { comparer: "Attention, ce n'est pas forcément le plus petit qui flotte !", predire: "Est-ce que c'est lourd ou léger pour sa taille ? Est-ce qu'il y a de l'air dedans ?" };
 // Livraison 4 : le bassin de verre d'Octave est dessiné (atelier : scripts/illustration/jeux_decouvertes.py). Les objets
@@ -89,7 +106,7 @@ export const flotte: ActivityModule<FlotteItem> = {
     if (level >= 3 && r.next() < 0.4) {
       const p = r.pick(PAIRES);
       const objs = r.shuffle([p.a, p.b]);
-      return { kind: "comparer", objs, target: p.a.e, choices: objs.map((o) => o.e), why: p.why, skill: "DECOUV.FLOTTE", difficulty: 1, form: "recit", guess: 1 / 2, level,
+      return { kind: "comparer", objs, target: p.a.e, choices: objs.map((o) => o.e), why: p.why, aide: p.aide, skill: "DECOUV.FLOTTE", difficulty: 1, form: "recit", guess: 1 / 2, level,
         prompt: lequel(objs[0], objs[1]) };
     }
     const pool = OBJETS.filter((o) => (level <= 1 ? o.lvl === 1 : level === 2 ? o.lvl <= 2 : o.lvl >= 2) && !recent.includes(o.e));
@@ -102,7 +119,7 @@ export const flotte: ActivityModule<FlotteItem> = {
 
   render(item, view) {
     const left = (i: number) => (item.objs.length === 1 ? 50 : 30 + 40 * i);
-    const objs = item.objs.map((o, i) => h("span", { class: "fobj", "data-o": o.e, style: `left:${left(i)}%;--s:${o.s ?? 1}`, html: `<span class="emo">${o.e}</span>` }));
+    const objs = item.objs.map((o, i) => h("span", { class: "fobj", "data-o": o.e, style: `left:${left(i)}%;--s:${o.s ?? 1}`, html: objetHTML(o.e) }));
     const basin = h("div", { class: "bassin verre", style: `--eau:${PC("eau", 0.44)};--sable:${PC("sable", 0.8)}`, "aria-hidden": "true",
       html: calque("activites/bassin-fond") }, ...objs);
     basin.insertAdjacentHTML("beforeend", calque("activites/bassin-devant", "devant"));
@@ -124,7 +141,7 @@ export const flotte: ActivityModule<FlotteItem> = {
     const row = h("div", { class: "choices" });
     const opts = item.kind === "predire"
       ? [{ id: "flotte", html: ICON_F, label: "Il flotte" }, { id: "coule", html: ICON_C, label: "Il coule" }].map((o) => ({ ...o, label: o.id === "flotte" ? `${cap(pron(item.objs[0]))} flotte` : `${cap(pron(item.objs[0]))} coule` }))
-      : item.objs.map((o) => ({ id: o.e, html: `<span class="emo">${o.e}</span>`, label: o.nom }));
+      : item.objs.map((o) => ({ id: o.e, html: objetHTML(o.e), label: o.nom }));
     for (const o of opts) {
       const b = h("button", { type: "button", class: "card pickcard labelled", "data-t": o.id, "aria-label": o.label, html: `${o.html}<span class="lab">${o.label}</span>` });
       b.addEventListener("click", async () => {
@@ -133,7 +150,7 @@ export const flotte: ActivityModule<FlotteItem> = {
         const ok = o.id === item.target;
         await drop();
         busy = false;
-        view.answer(ok, b, ok ? undefined : surprise(item.why));
+        view.answer(ok, b, ok ? undefined : surprise(item.why, item.kind === "comparer"));
       });
       row.appendChild(b);
     }
@@ -142,7 +159,7 @@ export const flotte: ActivityModule<FlotteItem> = {
 
   hint(item, step, view) {
     if (step === 1) return item.prompt;
-    if (step === 2) return INDICE2[item.kind];
+    if (step === 2) return item.aide ?? INDICE2[item.kind];
     if (step === 3) return item.why;
     const right = view.stage.querySelector<HTMLElement>(`[data-t="${item.target}"]`); if (right) glow(right);
     return "C'est celle qui brille.";
@@ -173,7 +190,7 @@ export function voiceLines(): { fam: string; text: string }[] {
   }
   for (const p of PAIRES) {
     add("consigne", lequel(p.a, p.b)); add("consigne", lequel(p.b, p.a));
-    add("indice", p.why); add("reussite", bravo(p.why)); add("erreur", surprise(p.why));
+    add("indice", p.why); add("reussite", bravo(p.why)); add("erreur", surprise(p.why, true)); if (p.aide) add("indice", p.aide);
     add("option", `${cap(p.a.nom)}.`); add("option", `${cap(p.b.nom)}.`);
   }
   return out;

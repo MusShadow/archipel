@@ -143,6 +143,7 @@ export const lis: ActivityModule<LisItem> = {
   lockedReason: "Lis et trouve s'ouvrira quand tu connaîtras quelques sons de plus.",
   startLevel: () => 1,
   identity: (it) => it.plain,
+  sorte: (it) => it.kind,
   // les mots lus : retenus d'une séance à l'autre (ctx.objets), pour lire d'abord ceux qu'il n'a pas lus depuis longtemps
   objets: (it) => it.vus,
 

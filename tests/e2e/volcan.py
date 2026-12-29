@@ -290,7 +290,7 @@ def play_round(page, prefix, mistake_at=1, monte_mode="doigt", max_steps=90, aid
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=CHROME, headless=True, args=["--autoplay-policy=no-user-gesture-required"])
-    for n, level in enumerate([1, 2, 3, 4, 5, 6]):
+    def manche(n, level):
         portrait = level == 4
         vp = {"width": 820, "height": 1180} if portrait else {"width": 1180, "height": 820}
         ctx = browser.new_context(viewport=vp, device_scale_factor=1, has_touch=False)
@@ -320,6 +320,14 @@ with sync_playwright() as pw:
         if page.locator(".sticker-big").count():
             shot(page, f"n{level}-gommette")
         ctx.close()
+    for n, level in enumerate([1, 2, 3, 4, 5, 6]):
+        manche(n, level)
+    # quatre sortes au premier niveau, six exercices : une partie peut en oublier une. On rejoue le premier niveau avec
+    # d'autres graines (fixes) jusqu'à les avoir toutes vues, au plus quatre fois.
+    for n in range(6, 10):
+        if all(k in kinds for k in ("intrus", "outil", "erreur")):
+            break
+        manche(n, 1)
     browser.close()
 
 print("types d'exercices vus :", kinds, "; volcan réveillé :", sorted(eveils), "; parties finies au soleil :", len(fins))

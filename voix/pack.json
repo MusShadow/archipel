@@ -1151,54 +1151,6 @@
 "per": 0.0,
 "spelling": null
 },
-"celle-ci c'est pour les familles d'instruments|.": {
-"h": "4a774c053c229780",
-"say": "Celle-ci, c'est pour les familles d'instruments.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les figures que tu as finies en comptant les points|.": {
-"h": "c9959ecbddc81063",
-"say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
-"per": 0.027,
-"spelling": null
-},
-"celle-ci c'est pour les instruments que tu as reconnus les yeux fermés|.": {
-"h": "eb9940ea598b0a5b",
-"say": "Celle-ci, c'est pour les instruments que tu as reconnu les yeux fermés.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les instruments que tu as retrouvés|.": {
-"h": "5ced86026ad9c75a",
-"say": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les moitiés que tu as dessinées|.": {
-"h": "e451603401ddea34",
-"say": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les moitiés que tu as retrouvées|.": {
-"h": "43396915dddb2b2d",
-"say": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les reflets que tu as trouvés dans l'eau|.": {
-"h": "8684b74c492faf2e",
-"say": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
-"per": 0.0,
-"spelling": null
-},
-"celle-ci c'est pour les sons que tu as bien écoutés|.": {
-"h": "42b16c7d0eb133ba",
-"say": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
-"per": 0.0,
-"spelling": null
-},
 "celle-ci c'est pour un arbre que tu as dessiné étape par étape|.": {
 "h": "4b3166d073e5e541",
 "say": "Celle-ci, c'est pour un arbre que tu as dessiné, étape par étape.",
@@ -3594,8 +3546,8 @@
 "spelling": null
 },
 "regarde une petite bouche qui sourit|.": {
-"h": "7b993ce24c0107bd",
-"say": "Regarde : une petite bouche qui sourit.",
+"h": "d34f0ad1889c8681",
+"say": "Regarde : une petite bouche qui souri.",
 "per": 0.0,
 "spelling": null
 },
@@ -4254,8 +4206,8 @@
 "spelling": null
 },
 "une petite bouche qui sourit|.": {
-"h": "bc35faa6956c79c5",
-"say": "Une petite bouche qui sourit.",
+"h": "d1ac071a39791502",
+"say": "Une petite bouche qui souri.",
 "per": 0.0,
 "spelling": null
 },
@@ -6731,6 +6683,12 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est l'image qui brille|.": {
+"h": "8d8dc30a046bcfb4",
+"say": "C'est l'image qui brille.",
+"per": 0.0,
+"spelling": null
+},
 "c'est la case juste après|.": {
 "h": "5c8b4cc2b75d486a",
 "say": "C'est la case juste après.",
@@ -6794,6 +6752,12 @@
 "c'est la plus petite des huit planètes|.": {
 "h": "fd7910f82dd130b3",
 "say": "C'est la plus petite des huit planètes.",
+"per": 0.0,
+"spelling": null
+},
+"c'est là que ça brille|.": {
+"h": "78ade7392ac5d12e",
+"say": "C'est là que ça brille.",
 "per": 0.0,
 "spelling": null
 },
@@ -13223,12 +13187,6 @@
 "per": 0.0,
 "spelling": null
 },
-"quatre|.": {
-"h": "33e1ed53faee1317",
-"say": "Quatre !",
-"per": 0.0,
-"spelling": null
-},
 "que fait-on d'abord|?": {
 "h": "2b7ad4c683a7c802",
 "say": "Que fait-on d'abord ?",
@@ -15617,6 +15575,12 @@
 "per": 0.0,
 "spelling": null
 },
+"un bonhomme de neige|.": {
+"h": "137b0ed2b376cf5a",
+"say": "Un bonhomme de neige.",
+"per": 0.0,
+"spelling": null
+},
 "un chapeau ne donne pas d'air pour respirer|.": {
 "h": "e705512e4ecbea99",
 "say": "Un chapeau ne donne pas d'air pour respirer.",
@@ -15797,12 +15761,6 @@
 "per": 0.0,
 "spelling": null
 },
-"un|.": {
-"h": "1628158c90329cae",
-"say": "Un…",
-"per": 0.0,
-"spelling": null
-},
 "une ampoule éclaire une pièce pas la lune|.": {
 "h": "af59d8d74b465449",
 "say": "Une ampoule éclaire une pièce, pas la Lune.",
@@ -15836,12 +15794,6 @@
 "une fusée très puissante emporte les astronautes dans l'espace|.": {
 "h": "7af8b356f6683c07",
 "say": "Une fusée, très puissante, emporte les astronautes dans l'espace.",
-"per": 0.0,
-"spelling": null
-},
-"une fusée|.": {
-"h": "102285bd053e1005",
-"say": "Une fusée.",
 "per": 0.0,
 "spelling": null
 },
@@ -16253,6 +16205,18 @@
 "per": 0.0,
 "spelling": null
 },
+"basile dit ce n'est pas grave avec un petit sourire|.": {
+"h": "ba33345a9aeb03d3",
+"say": "Basile dit ce n'est pas grave avec un petit sourire.",
+"per": 0.0,
+"spelling": null
+},
+"basile est malade il ne viendra pas|.": {
+"h": "5189a256eea4b7e4",
+"say": "Basile est malade : il ne viendra pas.",
+"per": 0.0,
+"spelling": null
+},
 "basile était dehors il n'a pas vu ce qui s'est passé|.": {
 "h": "79a67031e6e2b9a0",
 "say": "Basile était dehors, il n'a pas vu ce qui s'est passé.",
@@ -16475,12 +16439,6 @@
 "per": 0.0,
 "spelling": null
 },
-"c'est l'image qui brille|.": {
-"h": "8d8dc30a046bcfb4",
-"say": "C'est l'image qui brille.",
-"per": 0.0,
-"spelling": null
-},
 "c'est l'index|.": {
 "h": "5cdb2ded61c5b91a",
 "say": "C'est l'index.",
@@ -16562,12 +16520,6 @@
 "c'est là que c'est vraiment|.": {
 "h": "b008805b79aac9cb",
 "say": "C'est là que c'est vraiment.",
-"per": 0.0,
-"spelling": null
-},
-"c'est là que ça brille|.": {
-"h": "78ade7392ac5d12e",
-"say": "C'est là que ça brille.",
 "per": 0.0,
 "spelling": null
 },
@@ -18287,6 +18239,18 @@
 "per": 0.0,
 "spelling": null
 },
+"dans son cœur comment se sent-elle|?": {
+"h": "20641d39e0984fb9",
+"say": "Dans son cœur, comment se sent-elle ?",
+"per": 0.0,
+"spelling": null
+},
+"dans son cœur comment se sent-il|?": {
+"h": "8a32e769e129cfbb",
+"say": "Dans son cœur, comment se sent-il ?",
+"per": 0.0,
+"spelling": null
+},
 "dedans il y a ton cerveau|.": {
 "h": "418ee092c781ad85",
 "say": "Dedans, il y a ton cerveau.",
@@ -18327,6 +18291,12 @@
 "h": "28b42edb07bf9401",
 "say": "Donner un coup de pied dans les cubes ?",
 "per": 0.053,
+"spelling": null
+},
+"dring|.": {
+"h": "8ed9993e0082bb7a",
+"say": "Dring !",
+"per": 0.0,
 "spelling": null
 },
 "du chocolat ça se goûte|.": {
@@ -18377,6 +18347,12 @@
 "per": 0.0,
 "spelling": null
 },
+"elle aurait voulu que maman reste|.": {
+"h": "42a8c3eda8e23a7e",
+"say": "Elle aurait voulu que maman reste.",
+"per": 0.0,
+"spelling": null
+},
 "elle croit que c'est toujours dans la boîte|.": {
 "h": "667ab8642b868ef4",
 "say": "Elle croit que c'est toujours dans la boîte.",
@@ -18410,6 +18386,12 @@
 "elle dit bravo à son amie avec un sourire|.": {
 "h": "84c1bbe512c8def9",
 "say": "Elle dit bravo à son amie avec un sourire.",
+"per": 0.0,
+"spelling": null
+},
+"elle dit je suis prête avec un sourire mais sa voix tremble un peu|.": {
+"h": "3405942d94ef02b3",
+"say": "Elle dit je suis prête avec un sourire, mais sa voix tremble un peu.",
 "per": 0.0,
 "spelling": null
 },
@@ -18515,16 +18497,28 @@
 "per": 0.0,
 "spelling": null
 },
+"elle sourit mais dans son cœur elle a peur|.": {
+"h": "1b0729eae31018f4",
+"say": "Elle souri, mais dans son cœur, elle a peur.",
+"per": 0.0,
+"spelling": null
+},
 "elle sourit mais dans son cœur elle est déçue|.": {
-"h": "6ec5773c1f1b46cf",
-"say": "Elle sourit, mais dans son cœur, elle est déçue.",
+"h": "32fc610147f0a7b1",
+"say": "Elle souri, mais dans son cœur, elle est déçue.",
+"per": 0.0,
+"spelling": null
+},
+"elle sourit mais dans son cœur elle est triste|.": {
+"h": "8dce091ee4c922c7",
+"say": "Elle souri, mais dans son cœur, elle est triste.",
 "per": 0.0,
 "spelling": null
 },
 "elle sourit pour être gentille avec sa mamie|.": {
-"h": "20f50b80cca555df",
-"say": "Elle sourit pour être gentille avec sa mamie.",
-"per": 0.0,
+"h": "0bc48ef119700fe1",
+"say": "Elle souri pour être gentille avec sa mamie.",
+"per": 0.037,
 "spelling": null
 },
 "elle va dans l'estomac|.": {
@@ -18596,6 +18590,12 @@
 "elles sont blanches et très dures|.": {
 "h": "53e6a49e5013061a",
 "say": "Elles sont blanches, et très dures.",
+"per": 0.0,
+"spelling": null
+},
+"en riant mais ses jambes tremblent|.": {
+"h": "69a3f7f8ee770de5",
+"say": "en riant, mais ses jambes tremble.",
 "per": 0.0,
 "spelling": null
 },
@@ -18725,6 +18725,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il crie même pas peur|.": {
+"h": "bf783c59a2e6e555",
+"say": "Il crie même pas peur !",
+"per": 0.0,
+"spelling": null
+},
 "il croit que c'est toujours dans la boîte|.": {
 "h": "9feffe0fc6de577b",
 "say": "Il croit que c'est toujours dans la boîte.",
@@ -18746,6 +18752,12 @@
 "il dit pas grave|.": {
 "h": "7ad2fc4fc8b88e86",
 "say": "Il dit pas grave.",
+"per": 0.0,
+"spelling": null
+},
+"il dit vas-y avec un petit sourire|.": {
+"h": "8e2f7ecbf0587533",
+"say": "Il dit vas-y avec un petit sourire.",
 "per": 0.0,
 "spelling": null
 },
@@ -18960,14 +18972,32 @@
 "spelling": null
 },
 "il sourit mais dans son cœur il a peur|.": {
-"h": "8df3572b44416a06",
-"say": "Il sourit, mais dans son cœur, il a peur.",
+"h": "7cee0955b74c399d",
+"say": "Il souri, mais dans son cœur, il a peur.",
+"per": 0.0,
+"spelling": null
+},
+"il sourit mais dans son cœur il est déçu|.": {
+"h": "20ec7d074913b724",
+"say": "Il souri, mais dans son cœur, il est déçu.",
+"per": 0.0,
+"spelling": null
+},
+"il sourit mais dans son cœur il est en colère|.": {
+"h": "142a9a0063e4bcbd",
+"say": "Il souri, mais dans son cœur, il est en colère.",
 "per": 0.0,
 "spelling": null
 },
 "il sourit mais dans son cœur il est triste|.": {
-"h": "f788d2acbb2ff2c0",
-"say": "Il sourit, mais dans son cœur, il est triste.",
+"h": "d2750efb9ae5db2e",
+"say": "Il souri, mais dans son cœur, il est triste.",
+"per": 0.0,
+"spelling": null
+},
+"il sourit pour faire plaisir|.": {
+"h": "1f2f0231eff098fc",
+"say": "Il souri pour faire plaisir.",
 "per": 0.0,
 "spelling": null
 },
@@ -19109,6 +19139,12 @@
 "per": 0.0,
 "spelling": null
 },
+"kiki lui fait coucou avec un grand sourire|.": {
+"h": "f6c61a41998ccdf9",
+"say": "Kiki lui fait coucou avec un grand sourire.",
+"per": 0.0,
+"spelling": null
+},
 "kiki n'a pas vu qu'on avait déplacé sa balle|.": {
 "h": "0cbb22210df42b92",
 "say": "Kiki n'a pas vu qu'on avait déplacé sa balle.",
@@ -19137,6 +19173,12 @@
 "h": "969299d7e55c203e",
 "say": "Kiki ouvre une boîte… et un clown en sort d'un coup : boing !",
 "per": 0.032,
+"spelling": null
+},
+"kiki passe devant lui|.": {
+"h": "3893aa3e6336b29e",
+"say": "Kiki passe devant lui.",
+"per": 0.0,
 "spelling": null
 },
 "kiki préfère les trains aux nounours|.": {
@@ -20279,6 +20321,12 @@
 "per": 0.0,
 "spelling": null
 },
+"maman s'en va en voiture|.": {
+"h": "8b824a0826b8086a",
+"say": "Maman s'en va en voiture.",
+"per": 0.0,
+"spelling": null
+},
 "manger sa glace devant lui ou partager son goûter avec lui ou rire très fort|?": {
 "h": "652833e94842a3dd",
 "say": "Manger sa glace devant lui, ou partager son goûté avec lui, ou rire très fort ?",
@@ -20441,6 +20489,12 @@
 "per": 0.0,
 "spelling": null
 },
+"mona va chanter toute seule devant ses amis|.": {
+"h": "4e21908366c1b390",
+"say": "Mona va chanter toute seule devant ses amis.",
+"per": 0.0,
+"spelling": null
+},
 "montre avec quoi sur le visage ou sur la main|.": {
 "h": "044b6077f09522f3",
 "say": "Montre avec quoi, sur le visage ou sur la main.",
@@ -20474,6 +20528,12 @@
 "octave arrive|.": {
 "h": "0fb156caaa30d666",
 "say": "Octave arrive.",
+"per": 0.0,
+"spelling": null
+},
+"octave attend basile pour jouer au ballon|.": {
+"h": "0d970d81ce0e7b38",
+"say": "Octave attend Basile pour jouer au ballon.",
 "per": 0.0,
 "spelling": null
 },
@@ -20625,6 +20685,12 @@
 "h": "e96c99805e35f15d",
 "say": "Octave range son doudou dans le tiroir, puis il sort jouer dehors.",
 "per": 0.0,
+"spelling": null
+},
+"octave répond soigne-toi bien avec un sourire|.": {
+"h": "efa3e3af37483d2a",
+"say": "Octave répond soigne-toi bien avec un sourire.",
+"per": 0.207,
 "spelling": null
 },
 "octave revient|.": {
@@ -21257,6 +21323,12 @@
 "per": 0.0,
 "spelling": null
 },
+"pico a une toute petite sœur|.": {
+"h": "2a86a8127c3110c3",
+"say": "Pico a une toute petite sœur.",
+"per": 0.0,
+"spelling": null
+},
 "pico aime les vers de terre même si toi tu préfères peut-être autre chose|.": {
 "h": "a445e74b3b4f0bee",
 "say": "Pico aime les vers de terre, même si toi, tu préfères peut-être autre chose.",
@@ -21269,9 +21341,21 @@
 "per": 0.0,
 "spelling": null
 },
+"pico attend son tour au toboggan|.": {
+"h": "2858fe0f41b7b990",
+"say": "Pico attend son tour au toboggan.",
+"per": 0.0,
+"spelling": null
+},
 "pico le hérisson adore les vers de terre|.": {
 "h": "ccafc9ac0c7bdfec",
 "say": "Pico le hérisson adore les vers de terre !",
+"per": 0.0,
+"spelling": null
+},
+"pico le pose sans le regarder et part jouer|.": {
+"h": "eae1b03f50167259",
+"say": "Pico le pose sans le regarder, et part jouer.",
 "per": 0.0,
 "spelling": null
 },
@@ -21317,9 +21401,21 @@
 "per": 0.05,
 "spelling": null
 },
+"plume a fait un beau dessin pour pico|.": {
+"h": "8713a1a539aaedf5",
+"say": "Plume a fait un beau dessin pour Pico.",
+"per": 0.0,
+"spelling": null
+},
 "plume aime le nectar des fleurs même si toi tu préfères peut-être autre chose|.": {
 "h": "777b65616ed8f603",
 "say": "Plume aime le nectar des fleurs, même si toi, tu préfères peut-être autre chose.",
+"per": 0.0,
+"spelling": null
+},
+"plume dit ce n'est rien avec un sourire|.": {
+"h": "0b2fa282e7d26da2",
+"say": "Plume dit ce n'est rien avec un sourire.",
 "per": 0.0,
 "spelling": null
 },
@@ -21492,8 +21588,8 @@
 "spelling": null
 },
 "quand on est content on sourit très fort et on lève les bras en l'air|.": {
-"h": "ebd79fa994c939c5",
-"say": "Quand on est content, on sourit très fort, et on lève les bras en l'air !",
+"h": "eba80d47796f4975",
+"say": "Quand on est content, on souri très fort, et on lève les bras en l'air !",
 "per": 0.0,
 "spelling": null
 },
@@ -21605,6 +21701,12 @@
 "per": 0.0,
 "spelling": null
 },
+"rico a mangé le gâteau de basile sans lui demander|.": {
+"h": "20c2a68e78c0b861",
+"say": "Rico a mangé le gâteau de Basile sans lui demander.",
+"per": 0.0,
+"spelling": null
+},
 "rico arrive|.": {
 "h": "73920cbf694c8bc9",
 "say": "Rico arrive.",
@@ -21615,6 +21717,12 @@
 "h": "d2734c492bbb7559",
 "say": "Rico est en colère : sa tour est tombée.",
 "per": 0.0,
+"spelling": null
+},
+"rico est tout en haut du grand toboggan|.": {
+"h": "1e7a4061602a7045",
+"say": "Rico est tout en haut du grand toboggan.",
+"per": 0.048,
 "spelling": null
 },
 "rico était dehors il n'a pas vu ce qui s'est passé|.": {
@@ -22331,6 +22439,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tout le monde la regarde et personne ne regarde pico|.": {
+"h": "5be615ccdba972e7",
+"say": "Tout le monde la regarde, et personne ne regarde Pico.",
+"per": 0.0,
+"spelling": null
+},
 "toute la peau sent aussi le chaud le froid et ce qui pique|.": {
 "h": "ba13729a23b3beed",
 "say": "Toute la peau sent aussi le chô, le froi et ce qui pique.",
@@ -22400,12 +22514,6 @@
 "un bonhomme de neige c'est tout froid|.": {
 "h": "015ec05ee5653d84",
 "say": "Un bonhomme de neige, c'est tout froi.",
-"per": 0.0,
-"spelling": null
-},
-"un bonhomme de neige|.": {
-"h": "137b0ed2b376cf5a",
-"say": "Un bonhomme de neige.",
 "per": 0.0,
 "spelling": null
 },
@@ -23567,6 +23675,66 @@
 "per": 0.062,
 "spelling": null
 },
+"à des ballons|.": {
+"h": "d2457c8bb0e0f060",
+"say": "À des ballons.",
+"per": 0.0,
+"spelling": null
+},
+"à des briques|.": {
+"h": "1fe7f49cdb416ef0",
+"say": "À des briques.",
+"per": 0.0,
+"spelling": null
+},
+"à des cordes|.": {
+"h": "1a4428e1b9a3f325",
+"say": "À des cordes.",
+"per": 0.0,
+"spelling": null
+},
+"à des coussins|.": {
+"h": "5bac35d82f6aab93",
+"say": "À des coussins !",
+"per": 0.0,
+"spelling": null
+},
+"à des crayons rangés|.": {
+"h": "4e513fdebafc2d56",
+"say": "À des crayons rangés.",
+"per": 0.0,
+"spelling": null
+},
+"à des crayons|.": {
+"h": "2b8a8aef17825b87",
+"say": "À des crayons.",
+"per": 0.0,
+"spelling": null
+},
+"à des étoiles|.": {
+"h": "f728c25ef1cd77e2",
+"say": "À des étoiles.",
+"per": 0.0,
+"spelling": null
+},
+"à des nuages|.": {
+"h": "e73c9b6399833a1c",
+"say": "À des nuages.",
+"per": 0.0,
+"spelling": null
+},
+"à des roues|.": {
+"h": "ebf69ac3f934fbda",
+"say": "À des roues.",
+"per": 0.0,
+"spelling": null
+},
+"à midi en plein soleil|.": {
+"h": "3db95bacb82ea16b",
+"say": "À midi, en plein soleil.",
+"per": 0.0,
+"spelling": null
+},
 "a|.": {
 "h": "a833215e242dd3a1",
 "say": "a !",
@@ -23639,9 +23807,21 @@
 "per": 0.0,
 "spelling": null
 },
+"arroser les plantes|.": {
+"h": "1af99cf156e9fe98",
+"say": "Arroser les plantes.",
+"per": 0.0,
+"spelling": null
+},
 "asie|.": {
 "h": "ef3cc83d7f099247",
 "say": "Asie",
+"per": 0.0,
+"spelling": null
+},
+"au milieu|.": {
+"h": "8e1eb02bd0fd83cf",
+"say": "Au milieu.",
 "per": 0.0,
 "spelling": null
 },
@@ -23660,6 +23840,18 @@
 "avant le grand départ j'ai trois petits jeux pour mieux te connaître|.": {
 "h": "1cc3e7cc93758d30",
 "say": "Avant le grand départ, j'ai trois petits jeux pour mieux te connaître.",
+"per": 0.0,
+"spelling": null
+},
+"avec l'eau de pluie|.": {
+"h": "61c90ddcdc6e214c",
+"say": "Avec l'eau de pluie !",
+"per": 0.0,
+"spelling": null
+},
+"avec le tuyau|.": {
+"h": "26338386c7254b7e",
+"say": "Avec le tuyau.",
 "per": 0.0,
 "spelling": null
 },
@@ -24224,6 +24416,12 @@
 "ça va mieux|?": {
 "h": "a3d146d709d35196",
 "say": "Ça va mieux ?",
+"per": 0.0,
+"spelling": null
+},
+"ça|,": {
+"h": "d4b25d1a97904e19",
+"say": "Ça,",
 "per": 0.0,
 "spelling": null
 },
@@ -24929,6 +25127,18 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour les familles d'instruments|.": {
+"h": "4a774c053c229780",
+"say": "Celle-ci, c'est pour les familles d'instruments.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les figures que tu as finies en comptant les points|.": {
+"h": "c9959ecbddc81063",
+"say": "Celle-ci, c'est pour les figures que tu as finies en comptant les points.",
+"per": 0.027,
+"spelling": null
+},
 "celle-ci c'est pour les grilles que tu as remplies|.": {
 "h": "4955e55eb60fb3c2",
 "say": "Celle-ci, c'est pour les grilles que tu as remplies.",
@@ -24941,9 +25151,33 @@
 "per": 0.0,
 "spelling": null
 },
+"celle-ci c'est pour les instruments que tu as reconnus les yeux fermés|.": {
+"h": "eb9940ea598b0a5b",
+"say": "Celle-ci, c'est pour les instruments que tu as reconnu les yeux fermés.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les instruments que tu as retrouvés|.": {
+"h": "5ced86026ad9c75a",
+"say": "Celle-ci, c'est pour les instruments que tu as retrouvés.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les lettres que tu as tracées avec mona|.": {
 "h": "cc51fae658799853",
 "say": "Celle-ci, c'est pour les lettres que tu as tracées avec Mona.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les moitiés que tu as dessinées|.": {
+"h": "e451603401ddea34",
+"say": "Celle-ci, c'est pour les moitiés que tu as dessinées.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les moitiés que tu as retrouvées|.": {
+"h": "43396915dddb2b2d",
+"say": "Celle-ci, c'est pour les moitiés que tu as retrouvées.",
 "per": 0.0,
 "spelling": null
 },
@@ -24983,6 +25217,12 @@
 "per": 0.025,
 "spelling": null
 },
+"celle-ci c'est pour les reflets que tu as trouvés dans l'eau|.": {
+"h": "8684b74c492faf2e",
+"say": "Celle-ci, c'est pour les reflets que tu as trouvés dans l'eau.",
+"per": 0.0,
+"spelling": null
+},
 "celle-ci c'est pour les rimes que tu as entendues|.": {
 "h": "61b4b3c30e846f22",
 "say": "Celle-ci, c'est pour les rimes que tu as entendues.",
@@ -24992,6 +25232,12 @@
 "celle-ci c'est pour les solides que tu as reconnus|.": {
 "h": "77a7b940bd7eba74",
 "say": "Celle-ci, c'est pour les solides que tu as reconnu.",
+"per": 0.0,
+"spelling": null
+},
+"celle-ci c'est pour les sons que tu as bien écoutés|.": {
+"h": "42b16c7d0eb133ba",
+"say": "Celle-ci, c'est pour les sons que tu as bien écoutés.",
 "per": 0.0,
 "spelling": null
 },
@@ -25313,6 +25559,24 @@
 "per": 0.0,
 "spelling": null
 },
+"comme de la laine|.": {
+"h": "a0aae4502ee98fb8",
+"say": "Comme de la laine.",
+"per": 0.0,
+"spelling": null
+},
+"comme du pain|.": {
+"h": "f3aff5f4e5818605",
+"say": "Comme du pain.",
+"per": 0.0,
+"spelling": null
+},
+"comme du verre|.": {
+"h": "eb940e926367e298",
+"say": "Comme du verre !",
+"per": 0.0,
+"spelling": null
+},
 "comme une vraie informaticienne|": {
 "h": "8cec8805c2b6e5cf",
 "say": "comme une vraie informaticienne",
@@ -25397,9 +25661,39 @@
 "per": 0.0,
 "spelling": null
 },
+"dans l'évier|.": {
+"h": "f9cd6105a987d370",
+"say": "Dans l'évier.",
+"per": 0.0,
+"spelling": null
+},
+"dans la grille|.": {
+"h": "c293af09ef749ecc",
+"say": "Dans la grille.",
+"per": 0.0,
+"spelling": null
+},
+"dans les toilettes|.": {
+"h": "90d7b4fd624b0638",
+"say": "Dans les toilettes.",
+"per": 0.0,
+"spelling": null
+},
 "dans un trou en bas|.": {
 "h": "bd4d194803462770",
 "say": "Dans un trou, en bas.",
+"per": 0.0,
+"spelling": null
+},
+"dans une bouteille|.": {
+"h": "1d32e50f70d30a3e",
+"say": "Dans une bouteille.",
+"per": 0.0,
+"spelling": null
+},
+"dans une poubelle|.": {
+"h": "91bdb6735c553322",
+"say": "Dans une poubelle !",
 "per": 0.0,
 "spelling": null
 },
@@ -25575,6 +25869,12 @@
 "h": "67d8aac0f3005175",
 "say": "Des pièces de puzzle.",
 "per": 0.077,
+"spelling": null
+},
+"des plumes|.": {
+"h": "2c22ac48382ed156",
+"say": "Des plumes.",
+"per": 0.0,
 "spelling": null
 },
 "des poissons|.": {
@@ -25832,6 +26132,18 @@
 "du chocolat chaud|.": {
 "h": "c66bc4a2d31cdbad",
 "say": "Du chocolat chô.",
+"per": 0.0,
+"spelling": null
+},
+"du côté noir|.": {
+"h": "30eceaea7415b0ad",
+"say": "Du côté noir.",
+"per": 0.0,
+"spelling": null
+},
+"du côté rouge|.": {
+"h": "fa518629068b0300",
+"say": "Du côté rouge !",
 "per": 0.0,
 "spelling": null
 },
@@ -26492,6 +26804,12 @@
 "je le laisse couler|.": {
 "h": "5ccfc8bbd63a85e8",
 "say": "Je le laisse couler.",
+"per": 0.0,
+"spelling": null
+},
+"je le laisse sur le sable|.": {
+"h": "646efc0fe46bc258",
+"say": "Je le laisse sur le sable.",
 "per": 0.0,
 "spelling": null
 },
@@ -27521,6 +27839,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la vider dans l'évier|.": {
+"h": "59acad66dadd8fdf",
+"say": "La vider dans l'évier.",
+"per": 0.0,
+"spelling": null
+},
 "la vis|.": {
 "h": "2fa009ae411a8004",
 "say": "la visse",
@@ -27947,6 +28271,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le grand bouton|.": {
+"h": "8c479d8db0a955c3",
+"say": "Le grand bouton.",
+"per": 0.0,
+"spelling": null
+},
 "le grand château d'eau|.": {
 "h": "a0b6216f4f68b3fb",
 "say": "Le grand château d'eau.",
@@ -28208,6 +28538,12 @@
 "le pérou|.": {
 "h": "62c3949a6301432d",
 "say": "le Pérou",
+"per": 0.0,
+"spelling": null
+},
+"le petit bouton|.": {
+"h": "010e80779132f288",
+"say": "Le petit bouton.",
 "per": 0.0,
 "spelling": null
 },
@@ -29495,6 +29831,18 @@
 "per": 0.0,
 "spelling": null
 },
+"on le laisse goutter|.": {
+"h": "402097f99b5e242f",
+"say": "On le laisse goutter.",
+"per": 0.0,
+"spelling": null
+},
+"on le répare|.": {
+"h": "e83ea44ec0a89ebc",
+"say": "On le répare !",
+"per": 0.0,
+"spelling": null
+},
 "on ne la boit pas|.": {
 "h": "72917d1a363b4c37",
 "say": "On ne la boit pas.",
@@ -30257,6 +30605,18 @@
 "per": 0.0,
 "spelling": null
 },
+"quand il est plein|.": {
+"h": "89f48895fa89a76d",
+"say": "Quand il est plein.",
+"per": 0.0,
+"spelling": null
+},
+"quand il est presque vide|.": {
+"h": "b8987d749a6bb32a",
+"say": "Quand il est presque vide.",
+"per": 0.0,
+"spelling": null
+},
 "quand|.": {
 "h": "2b0f1b08e1e03fbb",
 "say": "quand",
@@ -30296,6 +30656,12 @@
 "quatre heures|.": {
 "h": "326ee1c2e5f31480",
 "say": "Quatre heures.",
+"per": 0.0,
+"spelling": null
+},
+"quatre|.": {
+"h": "33e1ed53faee1317",
+"say": "Quatre !",
 "per": 0.0,
 "spelling": null
 },
@@ -30398,6 +30764,12 @@
 "regarde bien les autres|.": {
 "h": "790e37240f2ed1ff",
 "say": "Regarde bien les autres.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien sa forme|.": {
+"h": "7b50ad50eb27c31a",
+"say": "Regarde bien sa forme.",
 "per": 0.0,
 "spelling": null
 },
@@ -30800,6 +31172,12 @@
 "super tu as pris ton temps|.": {
 "h": "6bff141fe456df46",
 "say": "Super, tu as pris ton temps.",
+"per": 0.0,
+"spelling": null
+},
+"sur le dessus|.": {
+"h": "6abe85494e870de3",
+"say": "Sur le dessu.",
 "per": 0.0,
 "spelling": null
 },
@@ -31883,6 +32261,12 @@
 "per": 0.0,
 "spelling": null
 },
+"un lac|.": {
+"h": "4c2d4d051007955e",
+"say": "Un lac.",
+"per": 0.0,
+"spelling": null
+},
 "un marteau spécial|.": {
 "h": "59549f03b05827ea",
 "say": "Un marteau spécial.",
@@ -31898,6 +32282,18 @@
 "un masque de carnaval|.": {
 "h": "8f31cc98da31ed40",
 "say": "Un masque de carnaval.",
+"per": 0.0,
+"spelling": null
+},
+"un tunnel|.": {
+"h": "b6a8c944a0f8d5dc",
+"say": "Un tunnel !",
+"per": 0.0,
+"spelling": null
+},
+"un|.": {
+"h": "1628158c90329cae",
+"say": "Un…",
 "per": 0.0,
 "spelling": null
 },
@@ -32207,6 +32603,18 @@
 "per": 0.0,
 "spelling": "zion"
 },
+"à de grosses cordes|.": {
+"h": "484107a632ee1064",
+"say": "À de grosses cordes !",
+"per": 0.0,
+"spelling": null
+},
+"à des crayons rangés dans leur boîte|.": {
+"h": "6e8da54eac7addf2",
+"say": "À des crayons rangés dans leur boîte !",
+"per": 0.0,
+"spelling": null
+},
 "à l'usine on fait des bulles on enlève les saletés et on chasse les microbes l'eau devient bonne à boire|.": {
 "h": "58bf49f342f54083",
 "say": "À l'usine, on fait des bulles, on enlève les saletés et on chasse les microbes, l'eau devient bonne à boire.",
@@ -32235,6 +32643,48 @@
 "h": "36750fe292e50eb4",
 "say": "À la maison, on l'ouvre, et l'eau coule !",
 "per": 0.0,
+"spelling": null
+},
+"à la plage tu as fini ton goûter|.": {
+"h": "aeae7bd8c486bf26",
+"say": "À la plage, tu as fini ton goûté.",
+"per": 0.0,
+"spelling": null
+},
+"à la poubelle|.": {
+"h": "2f2d876dbb041236",
+"say": "À la poubelle !",
+"per": 0.0,
+"spelling": null
+},
+"à midi il fait si chaud qu'une partie de l'eau s'envole en vapeur|.": {
+"h": "2f6d432fe1228f89",
+"say": "À midi, il fait si chô qu'une partie de l'eau s'envole en vapeur !",
+"per": 0.0,
+"spelling": null
+},
+"à quoi ressemble-t-elle|?": {
+"h": "1f3f0682bf63a415",
+"say": "À quoi ressemble-t-elle ?",
+"per": 0.0,
+"spelling": null
+},
+"à quoi ressemblent-elles|?": {
+"h": "b3dea57d2cb3b96e",
+"say": "À quoi ressemble-t-elles ?",
+"per": 0.0,
+"spelling": null
+},
+"à quoi sert une bouée|?": {
+"h": "3095d10e458be95c",
+"say": "À quoi sert une bouée ?",
+"per": 0.0,
+"spelling": null
+},
+"à table quelle serviette fait le moins de déchets|?": {
+"h": "157edfaf3942e279",
+"say": "À table, quelle serviette fait le moins de déchets ?",
+"per": 0.036,
 "spelling": null
 },
 "à toi d'essayer|.": {
@@ -32429,6 +32879,12 @@
 "per": 0.0,
 "spelling": null
 },
+"après la fête tous ces gobelets vont à la poubelle|.": {
+"h": "4ac9368a98216a87",
+"say": "Après la fête, tous ces gobelets vont à la poubelle.",
+"per": 0.0,
+"spelling": null
+},
 "après le bain l'eau sale part dans les égouts|.": {
 "h": "0a68f0d52d139b01",
 "say": "Après le bain, l'eau sale part dans les égouts.",
@@ -32438,6 +32894,12 @@
 "as-tu déjà goûté l'eau de la mer|?": {
 "h": "6e5f7c558a8f61fb",
 "say": "As-tu déjà goûté l'eau de la mer ?",
+"per": 0.0,
+"spelling": null
+},
+"attends|.": {
+"h": "3c65c72abd60ce4b",
+"say": "Attends !",
 "per": 0.0,
 "spelling": null
 },
@@ -32471,6 +32933,12 @@
 "per": 0.0,
 "spelling": null
 },
+"au bout de ce tuyau il y a un robinet|.": {
+"h": "e8da16c27e89c446",
+"say": "Au bout de ce tuyau, il y a un robinet !",
+"per": 0.0,
+"spelling": null
+},
 "au bout le papier et le carton tombent dans leur caisse et un souffle d'air pousse le plastique dans la sienne|.": {
 "h": "3a73cae580387516",
 "say": "Au bout, le papier et le carton tombe dans leur caisse, et un souffle d'air pousse le plastique dans la sienne.",
@@ -32501,10 +32969,40 @@
 "per": 0.0,
 "spelling": null
 },
+"au dos de la feuille elle sert deux fois|.": {
+"h": "6f4f662a6ede487d",
+"say": "Au dos de la feuille : elle sert deux fois !",
+"per": 0.0,
+"spelling": null
+},
+"au dos de la feuille|.": {
+"h": "99a9646b5bb3e343",
+"say": "Au dos de la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"au fond de la mer la lave fait de grosses boules de pierre l'une sur l'autre|.": {
+"h": "f0bb1e650dc14763",
+"say": "Au fond de la mer, la lave fait de grosses boules de pierre, l'une sur l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"au fond de la mer la lave refroidit d'un seul coup|.": {
+"h": "b40a53227e5ccabf",
+"say": "Au fond de la mer, la lave refroidit d'un seul coup.",
+"per": 0.0,
+"spelling": null
+},
 "au kamtchatka en russie des volcans fument au milieu de la neige et des forêts|.": {
 "h": "d3d5eca77badeecf",
 "say": "Au Kamtchatka, en Russie, des volcans fument au milieu de la neige et des forêts.",
 "per": 0.022,
+"spelling": null
+},
+"au milieu la lave reste au chaud très longtemps|.": {
+"h": "04524711e0995916",
+"say": "Au milieu, la lave reste au chô très longtemps.",
+"per": 0.04,
 "spelling": null
 },
 "au soleil la neige fond et l'eau coule vers le bas|.": {
@@ -32699,6 +33197,12 @@
 "per": 0.0,
 "spelling": null
 },
+"avec quoi boire pour faire moins de déchets|?": {
+"h": "7a24d5d92256ce0c",
+"say": "Avec quoi boire, pour faire moins de déchets ?",
+"per": 0.0,
+"spelling": null
+},
 "avec quoi en casse-t-elle un petit morceau|?": {
 "h": "c303a26e6643b499",
 "say": "Avec quoi en casse-t-elle un petit morceau ?",
@@ -32708,6 +33212,12 @@
 "avec quoi fait-on le compost|?": {
 "h": "84b356486708e0b9",
 "say": "Avec quoi fait-on le compost ?",
+"per": 0.0,
+"spelling": null
+},
+"avec un carton des ciseaux et de la peinture on peut fabriquer un jouet|.": {
+"h": "ef9a0540faa67d50",
+"say": "Avec un carton, des ciseaux et de la peinture, on peut fabriquer un jouet.",
 "per": 0.0,
 "spelling": null
 },
@@ -32780,6 +33290,18 @@
 "basile a fait la cuisine|.": {
 "h": "3e2cc2d4a47b9b9f",
 "say": "Basile a fait la cuisine.",
+"per": 0.0,
+"spelling": null
+},
+"basile achète des pommes|.": {
+"h": "af4ac02f39f422c8",
+"say": "Basile achète des pommes.",
+"per": 0.0,
+"spelling": null
+},
+"basile n'a pas très faim|.": {
+"h": "1991137158ab6e81",
+"say": "Basile n'a pas très faim.",
 "per": 0.0,
 "spelling": null
 },
@@ -32939,9 +33461,39 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est du tissu comme les habits|.": {
+"h": "af7b34f89c3efdae",
+"say": "C'est du tissu, comme les habits.",
+"per": 0.0,
+"spelling": null
+},
+"c'est l'air frais qui la refroidit|.": {
+"h": "e81c2c0e28afb4d0",
+"say": "C'est l'air frais qui la refroidit.",
+"per": 0.0,
+"spelling": null
+},
 "c'est l'éruption le magma sort par le cratère|.": {
 "h": "138f4589eedf2b69",
 "say": "C'est l'éruption : le magma sort par le cratère.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la fête|.": {
+"h": "c81765bd7b6f970f",
+"say": "C'est la fête !",
+"per": 0.0,
+"spelling": null
+},
+"c'est la même orange|.": {
+"h": "303c03df77e6c363",
+"say": "C'est la même orange.",
+"per": 0.0,
+"spelling": null
+},
+"c'est la même pâte à modeler|.": {
+"h": "04d058396e9c7fd0",
+"say": "C'est la même pâte à modeler.",
 "per": 0.0,
 "spelling": null
 },
@@ -33029,9 +33581,33 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est le même seau|.": {
+"h": "58784bce2620d353",
+"say": "C'est le même seau !",
+"per": 0.0,
+"spelling": null
+},
+"c'est long rond et tout tordu|.": {
+"h": "be38dc4814ccfa60",
+"say": "C'est long, rond et tout tordu.",
+"per": 0.0,
+"spelling": null
+},
 "c'est pour ça qu'on trie bien|.": {
 "h": "14df4c736c192902",
 "say": "C'est pour ça qu'on trie bien !",
+"per": 0.0,
+"spelling": null
+},
+"c'est tout lisse et on peut presque se voir dedans|.": {
+"h": "9f649896e2bdc4a5",
+"say": "C'est tout lisse, et on peut presque se voir dedans.",
+"per": 0.0,
+"spelling": null
+},
+"c'est un gros objet électrique|.": {
+"h": "40bb1712bdbc5edd",
+"say": "C'est un gros objet électrique.",
 "per": 0.0,
 "spelling": null
 },
@@ -33383,9 +33959,33 @@
 "per": 0.0,
 "spelling": null
 },
+"ce drap est propre mais il est tout troué|.": {
+"h": "45a8d4c01a5954bc",
+"say": "Ce drap est propre, mais il est tout troué.",
+"per": 0.043,
+"spelling": null
+},
+"ce grand carton peut encore servir à jouer|.": {
+"h": "8025f98725e14662",
+"say": "Ce grand carton peut encore servir à jouer.",
+"per": 0.0,
+"spelling": null
+},
+"ce grille-pain est cassé et on ne peut plus le réparer|.": {
+"h": "8bb353d8db1d20d7",
+"say": "Ce grille-pain est cassé, et on ne peut plus le réparer.",
+"per": 0.0,
+"spelling": null
+},
 "ce jouet est cassé|.": {
 "h": "f6b6098c0c6d92a9",
 "say": "Ce jouet est cassé.",
+"per": 0.0,
+"spelling": null
+},
+"ce magasin reprend les petits appareils électriques|.": {
+"h": "5a18acd211196260",
+"say": "Ce magasin reprend les petits appareils électriques.",
 "per": 0.0,
 "spelling": null
 },
@@ -33455,6 +34055,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ce sont deux cuillères|.": {
+"h": "023c7e352ad884f7",
+"say": "Ce sont deux cuillères !",
+"per": 0.0,
+"spelling": null
+},
 "ce sont les éboueurs leur métier c'est de ramasser nos poubelles|.": {
 "h": "045201c3604f51c0",
 "say": "Ce sont les éboueurs, leur métier, c'est de ramasser nos poubelles.",
@@ -33467,9 +34073,27 @@
 "per": 0.0,
 "spelling": null
 },
+"ce vieux matelas est tout abîmé|.": {
+"h": "38b9647e3ffe87a5",
+"say": "Ce vieux matelas est tout abîmé.",
+"per": 0.1,
+"spelling": null
+},
+"ce vieux téléphone ne marche plus|.": {
+"h": "65415f246b373aa7",
+"say": "Ce vieux téléphone ne marche plus.",
+"per": 0.0,
+"spelling": null
+},
 "ce volcan-là explose très fort|.": {
 "h": "fe68f4be44db6ca8",
 "say": "Ce volcan-là explose très fort.",
+"per": 0.0,
+"spelling": null
+},
+"celle en bois flotte celle en métal coule ce qui compte c'est en quoi elles sont faites|.": {
+"h": "52cfe085cfd2edc3",
+"say": "Celle en bois flotte, celle en métal coule : ce qui compte, c'est en quoi elles sont faites.",
 "per": 0.0,
 "spelling": null
 },
@@ -33509,15 +34133,33 @@
 "per": 0.0,
 "spelling": null
 },
+"certains tunnels de lave sont si grands qu'on peut marcher dedans|.": {
+"h": "5463f7ea93b183ba",
+"say": "Certains tunnels de lave sont si grands qu'on peut marcher dedans.",
+"per": 0.0,
+"spelling": null
+},
 "ces bouteilles neuves sont faites avec des déchets recyclés|.": {
 "h": "4beccc858c3fa417",
 "say": "Ces bouteilles neuves sont faites avec des déchets recyclés.",
 "per": 0.0,
 "spelling": null
 },
+"ces chaussures sont trop petites|.": {
+"h": "99f88f105642bc67",
+"say": "Ces chaussures sont trop petites.",
+"per": 0.0,
+"spelling": null
+},
+"ces colonnes de pierre s'appellent des orgues|.": {
+"h": "be81375130b15c54",
+"say": "Ces colonnes de pierre s'appellent des orgues.",
+"per": 0.0,
+"spelling": null
+},
 "ces déchets ne servent plus à rien on les entasse loin des maisons|.": {
-"h": "ce61fa9ccd09c23f",
-"say": "Ces déchets ne servent plus à rien : on les entasse, loin des maisons.",
+"h": "4afe6c7791c42b71",
+"say": "Ces déchets ne serve plus à rien : on les entasse, loin des maisons.",
 "per": 0.0,
 "spelling": null
 },
@@ -33545,6 +34187,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cette ampoule ne marche plus|.": {
+"h": "f5d4ee9ddb101f63",
+"say": "Cette ampoule ne marche plus.",
+"per": 0.0,
+"spelling": null
+},
 "cette caisse c'est pour le métal|.": {
 "h": "16a75ea35ccfc9a9",
 "say": "Cette caisse, c'est pour le métal.",
@@ -33563,9 +34211,39 @@
 "per": 0.0,
 "spelling": null
 },
+"cette coulée est rouge d'un côté et noire de l'autre|.": {
+"h": "9c8ead7f7477386e",
+"say": "Cette coulée est rouge d'un côté, et noire de l'autre.",
+"per": 0.0,
+"spelling": null
+},
+"cette eau peut encore servir les plantes ont soif|.": {
+"h": "af7cde5cdef23b5c",
+"say": "Cette eau peut encore servir : les plantes ont soif.",
+"per": 0.0,
+"spelling": null
+},
+"cette grande boîte en carton est vide|.": {
+"h": "c3002367d8602053",
+"say": "Cette grande boîte en carton est vide.",
+"per": 0.0,
+"spelling": null
+},
 "cette nuit il a gelé très fort|.": {
 "h": "07fa167befc0e17e",
 "say": "Cette nuit, il a gelé très fort.",
+"per": 0.0,
+"spelling": null
+},
+"cette pierre s'appelle l'obsidienne|.": {
+"h": "5246bc76fb09d1f8",
+"say": "Cette pierre s'appelle l'obsidienne.",
+"per": 0.0,
+"spelling": null
+},
+"cette vieille télé ne marche plus|.": {
+"h": "4323eb436c6ebed9",
+"say": "Cette vieille télé ne marche plus.",
 "per": 0.0,
 "spelling": null
 },
@@ -33593,6 +34271,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche ce qui peut servir pour un autre cadeau|.": {
+"h": "634a6967641cdf8e",
+"say": "Cherche ce qui peut servir pour un autre cadeau.",
+"per": 0.0,
+"spelling": null
+},
 "cherche ce qui se lave et sert encore|.": {
 "h": "50c6786b13f657ef",
 "say": "Cherche ce qui se lave et sert encore.",
@@ -33608,6 +34292,18 @@
 "cherche ce qui vole|.": {
 "h": "180b43cd6d6e0042",
 "say": "Cherche ce qui vole.",
+"per": 0.0,
+"spelling": null
+},
+"cherche celle qui passe à la machine à laver|.": {
+"h": "853a4c6d93a4f997",
+"say": "Cherche celle qui passe à la machine à laver.",
+"per": 0.0,
+"spelling": null
+},
+"cherche celles qu'on peut remplir encore et encore|.": {
+"h": "a245bcb3bc2897c2",
+"say": "Cherche celles qu'on peut remplir encore et encore.",
 "per": 0.0,
 "spelling": null
 },
@@ -33641,9 +34337,27 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche l'autre bouton|.": {
+"h": "52f7871fa120bfb1",
+"say": "Cherche l'autre bouton.",
+"per": 0.0,
+"spelling": null
+},
 "cherche l'eau qui arrive sans emballage|.": {
 "h": "ace22031009539c2",
 "say": "Cherche l'eau qui arrive sans emballage.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'eau qui tombe du ciel|.": {
+"h": "3fae2eb0ef50afc7",
+"say": "Cherche l'eau qui tombe du ciel.",
+"per": 0.0,
+"spelling": null
+},
+"cherche l'endroit qui touche l'air frais|.": {
+"h": "3a38fd65f4837f47",
+"say": "Cherche l'endroit qui touche l'air frais.",
 "per": 0.0,
 "spelling": null
 },
@@ -33656,6 +34370,12 @@
 "cherche la personne avec un gilet orange qui brille dans la nuit|.": {
 "h": "d84a7f8e88e89521",
 "say": "Cherche la personne avec un gilet orange, qui brille dans la nuit.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le côté qui brille|.": {
+"h": "f929269ba894f2c0",
+"say": "Cherche le côté qui brille !",
 "per": 0.0,
 "spelling": null
 },
@@ -33749,6 +34469,12 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche quelque chose de lisse qui brille|.": {
+"h": "a0dc2226db25058f",
+"say": "Cherche quelque chose de lisse, qui brille.",
+"per": 0.0,
+"spelling": null
+},
 "cherche quelque chose de très solide|.": {
 "h": "d673e286c14bfbe4",
 "say": "Cherche quelque chose de très solide.",
@@ -33779,9 +34505,21 @@
 "per": 0.0,
 "spelling": null
 },
+"choisis puis regarde bien dans l'eau|.": {
+"h": "59ca8539b06ee983",
+"say": "Choisis, puis regarde bien dans l'eau.",
+"per": 0.048,
+"spelling": null
+},
 "comme plume|.": {
 "h": "689d40f7ff821873",
 "say": "Comme Plume !",
+"per": 0.0,
+"spelling": null
+},
+"comment arroser les plantes sans ouvrir le robinet|?": {
+"h": "138ebb88d4bf37ce",
+"say": "Comment arroser les plantes sans ouvrir le robinet ?",
 "per": 0.0,
 "spelling": null
 },
@@ -33851,6 +34589,18 @@
 "per": 0.0,
 "spelling": null
 },
+"dans du papier|.": {
+"h": "09456979e6b86a31",
+"say": "Dans du papier.",
+"per": 0.0,
+"spelling": null
+},
+"dans du plastique|.": {
+"h": "424115b95d2d1025",
+"say": "Dans du plastique.",
+"per": 0.0,
+"spelling": null
+},
 "dans l'eau la lave refroidit tout de suite et devient de la pierre|.": {
 "h": "8a6759a81265e3f8",
 "say": "Dans l'eau, la lave refroidit tout de suite, et devient de la pierre.",
@@ -33866,6 +34616,12 @@
 "dans la poubelle|.": {
 "h": "6a8d58fe9efaec35",
 "say": "Dans la poubelle !",
+"per": 0.0,
+"spelling": null
+},
+"dans la rue tu as fini ta brique de jus|.": {
+"h": "3fbf65a459079c17",
+"say": "Dans la rue, tu as fini ta brique de jû.",
 "per": 0.0,
 "spelling": null
 },
@@ -33989,15 +34745,51 @@
 "per": 0.0,
 "spelling": null
 },
+"dans quoi pour faire moins de déchets|?": {
+"h": "a0e5758225683810",
+"say": "Dans quoi, pour faire moins de déchets ?",
+"per": 0.0,
+"spelling": null
+},
+"dans sa peau il y a plein de petites bulles d'air|.": {
+"h": "35e6e46374905cf2",
+"say": "Dans sa peau, il y a plein de petites bulles d'air.",
+"per": 0.0,
+"spelling": null
+},
 "dans son nom on entend le mot volcan|.": {
 "h": "c855ddbbf46f9327",
 "say": "Dans son nom, on entend le mot volcan !",
 "per": 0.0,
 "spelling": null
 },
+"dans ta main laquelle est la plus lourde|?": {
+"h": "b65d82134de16cda",
+"say": "Dans ta main, laquelle est la plus lourde ?",
+"per": 0.0,
+"spelling": null
+},
+"dans un joli tissu il servira encore pour un autre cadeau|.": {
+"h": "9ea2c730aede7322",
+"say": "Dans un joli tissu : il servira encore pour un autre cadeau !",
+"per": 0.0,
+"spelling": null
+},
+"dans un tissu|.": {
+"h": "28c30bb627d6afaa",
+"say": "Dans un tissu.",
+"per": 0.0,
+"spelling": null
+},
 "de la mer au nuage du nuage au robinet et du robinet à la mer|.": {
 "h": "9edfb278c85e8548",
 "say": "De la mer au nuage, du nuage au robinet, et du robinet à la mer.",
+"per": 0.0,
+"spelling": null
+},
+"de la neige|?": {
+"h": "3862a19b74162a7d",
+"say": "De la neige ?",
 "per": 0.0,
 "spelling": null
 },
@@ -34010,6 +34802,12 @@
 "de minuscules bactéries mangent la saleté|.": {
 "h": "7915352b9e12423f",
 "say": "De minuscules bactéries mangent la saleté.",
+"per": 0.0,
+"spelling": null
+},
+"de quel côté est-elle la plus chaude|?": {
+"h": "ac61189c708225a1",
+"say": "De quel côté est-elle la plus chaude ?",
 "per": 0.0,
 "spelling": null
 },
@@ -34103,6 +34901,18 @@
 "per": 0.0,
 "spelling": null
 },
+"des plumes|?": {
+"h": "72d3ffd22b86467c",
+"say": "Des plumes ?",
+"per": 0.0,
+"spelling": null
+},
+"dessous la lave est encore rouge et brûlante|.": {
+"h": "ee2c6e516239f2c8",
+"say": "Dessous, la lave est encore rouge et brûlante !",
+"per": 0.0,
+"spelling": null
+},
 "du chocolat chaud ce serait bien mais non c'est de l'eau chaude qui jaillit|.": {
 "h": "43947de40a3c1479",
 "say": "Du chocolat chô, ce serait bien… mais non : c'est de l'eau chaude qui jaillit !",
@@ -34178,6 +34988,12 @@
 "elle devient toute dure|.": {
 "h": "50bb2fd40b41eeed",
 "say": "Elle devient toute dure !",
+"per": 0.0,
+"spelling": null
+},
+"elle devient une pierre noire qui brille comme quoi|?": {
+"h": "cb1cb518c4c82a45",
+"say": "Elle devient une pierre noire qui brille… comme quoi ?",
 "per": 0.0,
 "spelling": null
 },
@@ -34319,15 +35135,63 @@
 "per": 0.0,
 "spelling": null
 },
+"elles ont presque la même taille|.": {
+"h": "bffe43bb8e5eb9a4",
+"say": "Elles ont presque la même taille !",
+"per": 0.0,
+"spelling": null
+},
+"elles se rechargent|.": {
+"h": "22ce209ad93a5499",
+"say": "Elles se rechargent.",
+"per": 0.1,
+"spelling": null
+},
+"elles servent une fois|.": {
+"h": "ad4ab7e6a2e59f8d",
+"say": "Elles serve une fois.",
+"per": 0.091,
+"spelling": null
+},
 "elles sont bien trop grandes pour la poubelle|.": {
 "h": "51a0ba609344bf52",
 "say": "Elles sont bien trop grandes pour la poubelle.",
 "per": 0.0,
 "spelling": null
 },
+"elles sont longues toutes droites et rangées côte à côte|.": {
+"h": "d9baa99388f1d199",
+"say": "Elles sont longues, toutes droites, et rangées côte à côte.",
+"per": 0.0,
+"spelling": null
+},
+"elles sont longues toutes les deux|.": {
+"h": "3224eb947552c900",
+"say": "Elles sont longues toutes les deux !",
+"per": 0.0,
+"spelling": null
+},
+"elles sont rondes toutes les deux|.": {
+"h": "dc7a72d083aa220e",
+"say": "Elles sont rondes toutes les deux !",
+"per": 0.0,
+"spelling": null
+},
+"elles vont au même endroit que les habits|.": {
+"h": "005b4cd8bb08b936",
+"say": "Elles vont au même endroit que les habits.",
+"per": 0.0,
+"spelling": null
+},
 "en boule elle coule|.": {
 "h": "0a3c85b9d63a957f",
 "say": "En boule, elle coule.",
+"per": 0.0,
+"spelling": null
+},
+"en été quand vaut-il mieux arroser le jardin|?": {
+"h": "060dc5fdfe9bd7da",
+"say": "En été, quand vaut-il mieux arroser le jardin ?",
 "per": 0.0,
 "spelling": null
 },
@@ -34349,6 +35213,12 @@
 "per": 0.0,
 "spelling": null
 },
+"en refroidissant l'huile colle aux tuyaux|.": {
+"h": "7d543ff7c84e3477",
+"say": "En refroidissant, l'huile colle aux tuyaux.",
+"per": 0.0,
+"spelling": null
+},
 "en refroidissant la lave devient dure c'est de la pierre comme l'eau qui gèle devient de la glace|.": {
 "h": "5fb2f0d56d5c3dda",
 "say": "En refroidissant, la lave devient dure : c'est de la pierre, comme l'eau qui gèle devient de la glace.",
@@ -34361,6 +35231,18 @@
 "per": 0.0,
 "spelling": null
 },
+"en refroidissant la lave devient sombre puis toute noire|.": {
+"h": "60bfa251088e7940",
+"say": "En refroidissant, la lave devient sombre, puis toute noire.",
+"per": 0.0,
+"spelling": null
+},
+"en refroidissant tout doucement cette lave s'est fendue en grandes colonnes|.": {
+"h": "14bc6a28de8285c0",
+"say": "En refroidissant tout doucement, cette lave s'est fendue en grandes colonnes.",
+"per": 0.0,
+"spelling": null
+},
 "en route pour le volcan|.": {
 "h": "561040063edfe6fd",
 "say": "En route pour le volcan !",
@@ -34370,6 +35252,12 @@
 "en touchant le miroir froid elle change|.": {
 "h": "69271a9e0fd1380f",
 "say": "En touchant le miroir froi, elle change !",
+"per": 0.0,
+"spelling": null
+},
+"en une journée elles rempliraient dix grands seaux|.": {
+"h": "c86097e13e9480c9",
+"say": "En une journée, elles rempliraient di grands seaux.",
 "per": 0.0,
 "spelling": null
 },
@@ -34457,6 +35345,12 @@
 "per": 0.059,
 "spelling": null
 },
+"et à quoi sert une ancre|?": {
+"h": "fbf7bfae73afe1ce",
+"say": "Et à quoi sert une ancre ?",
+"per": 0.0,
+"spelling": null
+},
 "et celle-ci que fait-elle dans l'eau|?": {
 "h": "b5c725e63821809a",
 "say": "Et celle-ci, que fait-elle dans l'eau ?",
@@ -34466,6 +35360,18 @@
 "et certains volcans sont endormis depuis très longtemps|.": {
 "h": "1077f27f87e6eb13",
 "say": "Et certains volcans sont endormis depuis très longtemps…",
+"per": 0.0,
+"spelling": null
+},
+"et dessous c'est tout vide|.": {
+"h": "fc385ee2128929ac",
+"say": "Et dessous, c'est tout vide !",
+"per": 0.0,
+"spelling": null
+},
+"et quand elle sera toute cassée on la recyclera|.": {
+"h": "d25e78c700384923",
+"say": "Et quand elle sera toute cassée, on la recyclera.",
 "per": 0.0,
 "spelling": null
 },
@@ -34601,6 +35507,12 @@
 "per": 0.0,
 "spelling": null
 },
+"gobelets à jeter|.": {
+"h": "1bf729e9675ec01c",
+"say": "Gobelets à jeter.",
+"per": 0.091,
+"spelling": null
+},
 "gourde de compote|.": {
 "h": "72d411060ac3bcec",
 "say": "Gourde de compote.",
@@ -34610,6 +35522,12 @@
 "gourde|.": {
 "h": "b8b12cee9bea4ae6",
 "say": "Gourde.",
+"per": 0.0,
+"spelling": null
+},
+"goutte après goutte ça fait beaucoup d'eau|.": {
+"h": "2cac085ab1657764",
+"say": "Goutte après goutte, ça fait beaucoup d'eau.",
 "per": 0.0,
 "spelling": null
 },
@@ -34643,6 +35561,12 @@
 "per": 0.0,
 "spelling": null
 },
+"ici la lave est partie dessous c'est tout vide|.": {
+"h": "95dc66115a158d93",
+"say": "Ici, la lave est partie : dessous, c'est tout vide !",
+"per": 0.0,
+"spelling": null
+},
 "ici le volcan chauffe l'eau|.": {
 "h": "8822fd7fdaa5e1ef",
 "say": "Ici, le volcan chauffe l'eau.",
@@ -34664,6 +35588,12 @@
 "il arrive dans la nappe l'eau cachée sous la terre|.": {
 "h": "4c476edda4826d3b",
 "say": "Il arrive dans la nappe, l'eau cachée sous la terre.",
+"per": 0.0,
+"spelling": null
+},
+"il arrose les plantes la même eau sert deux fois|.": {
+"h": "ae6cb857be5740ca",
+"say": "Il arrose les plantes, la même eau sert deux fois !",
 "per": 0.0,
 "spelling": null
 },
@@ -34706,6 +35636,18 @@
 "il est au japon touche le drapeau du japon|.": {
 "h": "51a9ac2190cf0dff",
 "say": "Il est au Japon : touche le drapeau du Japon.",
+"per": 0.0,
+"spelling": null
+},
+"il est bien trop gros pour la poubelle|.": {
+"h": "68a890d0f5675364",
+"say": "Il est bien trop gros pour la poubelle.",
+"per": 0.0,
+"spelling": null
+},
+"il est bien trop gros|.": {
+"h": "6f84c88a82c59251",
+"say": "Il est bien trop gros !",
 "per": 0.0,
 "spelling": null
 },
@@ -34847,6 +35789,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il la met dans une bouteille pour la déchetterie dans les tuyaux elle ferait un gros bouchon|.": {
+"h": "f207b1288dcefc52",
+"say": "Il la met dans une bouteille, pour la déchetterie : dans les tuyaux, elle ferait un gros bouchon.",
+"per": 0.0,
+"spelling": null
+},
 "il les lâche dans la caisse du métal|.": {
 "h": "f252d1d5993ff455",
 "say": "Il les lâche dans la caisse du métal.",
@@ -34868,6 +35816,12 @@
 "il manque une étape dans le voyage de ploc|.": {
 "h": "4571abb766b95732",
 "say": "Il manque une étape dans le voyage de Ploc.",
+"per": 0.0,
+"spelling": null
+},
+"il n'y a pas d'oiseau ici|.": {
+"h": "7fb8f9dce9f728fa",
+"say": "Il n'y a pas d'oiseau ici !",
 "per": 0.0,
 "spelling": null
 },
@@ -34907,6 +35861,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il y a de l'eau qui tombe du ciel|.": {
+"h": "0f36a7fc8f33b653",
+"say": "Il y a de l'eau qui tombe du ciel…",
+"per": 0.0,
+"spelling": null
+},
 "il y a des volcans partout dans le monde au japon en italie en france|.": {
 "h": "738c090b183bbe7d",
 "say": "Il y a des volcans partout dans le monde : au Japon, en Italie, en France…",
@@ -34917,6 +35877,18 @@
 "h": "327dcfb292738191",
 "say": "Il y a des volcans rouges, qui laissent couler leur lave, et des volcans gris, qui explosent en lançant des cendres.",
 "per": 0.049,
+"spelling": null
+},
+"il y a juste un peu de terre dedans quelqu'un d'autre en a besoin|.": {
+"h": "c39d9a6c01b83f37",
+"say": "Il y a juste un peu de terre dedans, quelqu'un d'autre en a besoin.",
+"per": 0.0,
+"spelling": null
+},
+"il y a très longtemps on en faisait des couteaux|.": {
+"h": "61d6327f7695b1e9",
+"say": "Il y a très longtemps, on en faisait des couteaux.",
+"per": 0.0,
 "spelling": null
 },
 "ils deviennent du compost une terre très bonne pour les plantes|.": {
@@ -35423,6 +36395,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'ancre est lourde elle va au fond pour retenir le bateau|.": {
+"h": "a7cf9e204761b200",
+"say": "L'ancre est lourde : elle va au fond, pour retenir le bateau.",
+"per": 0.0,
+"spelling": null
+},
 "l'ancre|,": {
 "h": "c1f68592954b7c52",
 "say": "L'ancre :",
@@ -35609,6 +36587,12 @@
 "per": 0.0,
 "spelling": null
 },
+"l'huile colle aux tuyaux et les bouche|.": {
+"h": "67671025c9e16796",
+"say": "L'huile colle aux tuyaux et les bouche.",
+"per": 0.05,
+"spelling": null
+},
 "l'indonésie est le pays qui a le plus de volcans réveillés au monde|.": {
 "h": "bd9640013e1cbfa1",
 "say": "L'Indonésie est le pays qui a le plus de volcans réveillés au monde !",
@@ -35627,9 +36611,33 @@
 "per": 0.0,
 "spelling": null
 },
+"l'orange avec sa peau|,": {
+"h": "b1967ce62f53cabb",
+"say": "l'orange avec sa peau,",
+"per": 0.0,
+"spelling": null
+},
+"l'orange avec sa peau|.": {
+"h": "7d0f879aa2e37fc7",
+"say": "L'orange avec sa peau.",
+"per": 0.0,
+"spelling": null
+},
 "l'orange flotte grâce à sa peau pleine de minuscules bulles d'air|.": {
 "h": "74b3aabb24961f68",
 "say": "L'orange flotte grâce à sa peau, pleine de minuscules bulles d'air.",
+"per": 0.0,
+"spelling": null
+},
+"l'orange sans sa peau|,": {
+"h": "afd920cf823b6106",
+"say": "l'orange sans sa peau,",
+"per": 0.0,
+"spelling": null
+},
+"l'orange sans sa peau|.": {
+"h": "6703f44202e0db2c",
+"say": "L'orange sans sa peau.",
 "per": 0.0,
 "spelling": null
 },
@@ -35670,14 +36678,20 @@
 "spelling": null
 },
 "la balle de tennis est pleine d'air elle flotte|.": {
-"h": "2eee95cc59c1b85e",
-"say": "La balle de tennis est pleine d'air : elle flotte.",
+"h": "b05807898df02adc",
+"say": "La balle de tennisse est pleine d'air : elle flotte.",
 "per": 0.0,
 "spelling": null
 },
 "la balle de tennis|,": {
 "h": "c98f648222d19686",
 "say": "La balle de tennisse :",
+"per": 0.0,
+"spelling": null
+},
+"la balle de tennis|.": {
+"h": "b7d4d64a3fa7d79d",
+"say": "La balle de tennisse.",
 "per": 0.0,
 "spelling": null
 },
@@ -35714,6 +36728,12 @@
 "la barquette de fraises|.": {
 "h": "1860915168985b93",
 "say": "La barquette de fraises.",
+"per": 0.0,
+"spelling": null
+},
+"la barquette et le plastique finissent à la poubelle dès qu'on rentre à la maison|.": {
+"h": "ae611bad49eb0c7b",
+"say": "La barquette et le plastique finissent à la poubelle dès qu'on rentre à la maison.",
 "per": 0.0,
 "spelling": null
 },
@@ -35885,9 +36905,33 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouée est pleine d'air elle reste sur l'eau pour aider les nageurs|.": {
+"h": "523f6cc8bdb5e722",
+"say": "La bouée est pleine d'air : elle reste sur l'eau, pour aider les nageurs.",
+"per": 0.0,
+"spelling": null
+},
 "la bouée|,": {
 "h": "134dbdeff0df6958",
 "say": "La bouée :",
+"per": 0.0,
+"spelling": null
+},
+"la boule de pétanque est en métal elle coule|.": {
+"h": "b16619564368ff10",
+"say": "La boule de pétanque est en métal : elle coule.",
+"per": 0.0,
+"spelling": null
+},
+"la boule de pétanque|,": {
+"h": "8351ad52dfcc10d6",
+"say": "la boule de pétanque,",
+"per": 0.0,
+"spelling": null
+},
+"la boule de pétanque|.": {
+"h": "074affe024d936fb",
+"say": "La boule de pétanque.",
 "per": 0.0,
 "spelling": null
 },
@@ -36035,6 +37079,12 @@
 "per": 0.0,
 "spelling": null
 },
+"là c'est difficile à deviner|.": {
+"h": "dc73490b20583bff",
+"say": "Là, c'est difficile à deviner !",
+"per": 0.0,
+"spelling": null
+},
 "la canette est en métal|.": {
 "h": "95e175501ec16a0e",
 "say": "La canette est en métal.",
@@ -36074,6 +37124,12 @@
 "la carotte est un peu plus lourde que l'eau elle coule|.": {
 "h": "774dbbe87b3fdb23",
 "say": "La carotte est un peu plus lourde que l'eau : elle coule.",
+"per": 0.0,
+"spelling": null
+},
+"la carotte|.": {
+"h": "7deb4270c5d01851",
+"say": "La carotte.",
 "per": 0.0,
 "spelling": null
 },
@@ -36173,9 +37229,33 @@
 "per": 0.0,
 "spelling": null
 },
+"la croûte est restée en haut et dessous il n'y a plus rien|.": {
+"h": "2c8f2ebb07077470",
+"say": "La croûte est restée en haut, et dessous, il n'y a plus rien.",
+"per": 0.0,
+"spelling": null
+},
+"la cuillère en bois|,": {
+"h": "06518b945cbefb0a",
+"say": "la cuillère en bois,",
+"per": 0.0,
+"spelling": null
+},
+"la cuillère en bois|.": {
+"h": "c97c7a57760fc643",
+"say": "La cuillère en bois.",
+"per": 0.0,
+"spelling": null
+},
 "la cuillère en métal|,": {
 "h": "ff929a2591569a2a",
 "say": "La cuillère en métal :",
+"per": 0.0,
+"spelling": null
+},
+"la cuillère en métal|.": {
+"h": "c2c5d8fdc6129bc6",
+"say": "La cuillère en métal.",
 "per": 0.0,
 "spelling": null
 },
@@ -36257,6 +37337,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la fumée s'envole mais la croûte de pierre reste|.": {
+"h": "9d2507af4750fdff",
+"say": "La fumée s'envole, mais la croûte de pierre reste.",
+"per": 0.0,
+"spelling": null
+},
 "la fumée s'envole mais la lave est lourde en refroidissant elle devient dure|.": {
 "h": "84f0da00ed619877",
 "say": "La fumée s'envole, mais la lave est lourde : en refroidissant, elle devient dure.",
@@ -36266,6 +37352,12 @@
 "la glace est un peu plus légère que l'eau alors le glaçon flotte|.": {
 "h": "648b798f6be73a4f",
 "say": "La glace est un peu plus légère que l'eau, alors le glaçon flotte !",
+"per": 0.0,
+"spelling": null
+},
+"la glace est un peu plus légère que l'eau elle flotte même en énorme morceau comme un iceberg|.": {
+"h": "564c7be46e56566f",
+"say": "La glace est un peu plus légère que l'eau : elle flotte, même en énorme morceau, comme un iceberg.",
 "per": 0.0,
 "spelling": null
 },
@@ -36311,6 +37403,24 @@
 "per": 0.0,
 "spelling": null
 },
+"la grosse pastèque flotte et le petit coquillage coule ce n'est pas la taille qui compte|.": {
+"h": "d72310b15e6d1f74",
+"say": "La grosse pastèque flotte, et le petit coquillage coule : ce n'est pas la taille qui compte.",
+"per": 0.0,
+"spelling": null
+},
+"la grosse pastèque|,": {
+"h": "fb7c2f002cf0899b",
+"say": "la grosse pastèque,",
+"per": 0.0,
+"spelling": null
+},
+"la grosse pastèque|.": {
+"h": "ab547710963b515d",
+"say": "La grosse pastèque.",
+"per": 0.0,
+"spelling": null
+},
 "la grosse pomme flotte et le petit raisin coule ce n'est pas la taille qui compte|.": {
 "h": "0261b8a4de4276dd",
 "say": "La grosse pomme flotte et le petit raisin coule : ce n'est pas la taille qui compte.",
@@ -36335,15 +37445,39 @@
 "per": 0.1,
 "spelling": null
 },
+"la laine est toute douce et elle ne brille pas|.": {
+"h": "85e1f55a46bdcb69",
+"say": "La laine est toute douce, et elle ne brille pas.",
+"per": 0.0,
+"spelling": null
+},
+"la lampe de basile a besoin de piles|.": {
+"h": "886edee84cf917da",
+"say": "La lampe de Basile a besoin de piles.",
+"per": 0.0,
+"spelling": null
+},
 "la lave a coulé jusqu'à la mer|.": {
 "h": "f8f2d478a7738517",
 "say": "La lave a coulé jusqu'à la mer.",
 "per": 0.0,
 "spelling": null
 },
+"la lave a coulé sous sa croûte dure puis elle est partie|.": {
+"h": "3bb45f6c391c970e",
+"say": "La lave a coulé sous sa croûte dure, puis elle est partie.",
+"per": 0.0,
+"spelling": null
+},
 "la lave a refroidi elle est devenue de la pierre noire et l'île a grandi dans la mer|.": {
 "h": "b44fd3dd55fd9d50",
 "say": "La lave a refroidi : elle est devenue de la pierre noire, et l'ile a grandi dans la mer.",
+"per": 0.0,
+"spelling": null
+},
+"la lave brûlante arrive dans la mer|.": {
+"h": "c3df1d9bcf8dc8fd",
+"say": "La lave brûlante arrive dans la mer.",
 "per": 0.0,
 "spelling": null
 },
@@ -36380,6 +37514,12 @@
 "la lave ce sont les rivières orange qui coulent sur le volcan|.": {
 "h": "372f14eec00ba439",
 "say": "La lave, ce sont les rivières orange qui coulent sur le volcan.",
+"per": 0.0,
+"spelling": null
+},
+"la lave commence à refroidir|.": {
+"h": "d17370a322ba5dbd",
+"say": "La lave commence à refroidir.",
 "per": 0.0,
 "spelling": null
 },
@@ -36557,6 +37697,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la mer l'emporterait et un poisson pourrait le manger|.": {
+"h": "0ed3fb4cbd9bd5fc",
+"say": "La mer l'emporterait, et un poisson pourrait le manger.",
+"per": 0.0,
+"spelling": null
+},
 "la neige c'est quand il fait froid|.": {
 "h": "6c8bd4998ff387ea",
 "say": "La neige, c'est quand il fait froi !",
@@ -36677,6 +37823,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la peau de l'orange est pleine de minuscules bulles d'air comme une bouée|.": {
+"h": "517648aef84e3436",
+"say": "La peau de l'orange est pleine de minuscules bulles d'air, comme une bouée.",
+"per": 0.0,
+"spelling": null
+},
 "la peinture est dangereuse pour la nature elle ne va pas dans la poubelle|.": {
 "h": "6b491f8ba0e5dbf3",
 "say": "La peinture est dangereuse pour la nature : elle ne va pas dans la poubelle.",
@@ -36689,6 +37841,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la petite bague|,": {
+"h": "c295899ab43a559e",
+"say": "la petite bague,",
+"per": 0.0,
+"spelling": null
+},
+"la petite bague|.": {
+"h": "f940dc64a48094a8",
+"say": "La petite bague.",
+"per": 0.0,
+"spelling": null
+},
 "la petite clé en métal|,": {
 "h": "ac8f9929edd887d2",
 "say": "la petite clé en métal,",
@@ -36698,6 +37862,18 @@
 "la petite clé en métal|.": {
 "h": "82988adcd2264b57",
 "say": "La petite clé en métal.",
+"per": 0.0,
+"spelling": null
+},
+"la petite pièce|,": {
+"h": "d853edc0d4f3e5df",
+"say": "la petite pièce,",
+"per": 0.0,
+"spelling": null
+},
+"la petite pièce|.": {
+"h": "313b3b9faac245a7",
+"say": "La petite pièce.",
 "per": 0.0,
 "spelling": null
 },
@@ -36743,15 +37919,39 @@
 "per": 0.0,
 "spelling": null
 },
+"la pomme a déjà une peau pour la protéger|.": {
+"h": "0098c2e90b24325f",
+"say": "La pomme a déjà une peau pour la protéger !",
+"per": 0.0,
+"spelling": null
+},
+"la pomme contient de l'air elle flotte|.": {
+"h": "fcb1d3f50f9c4192",
+"say": "La pomme contient de l'air : elle flotte.",
+"per": 0.0,
+"spelling": null
+},
 "la pomme contient un peu d'air alors elle flotte|.": {
 "h": "2401ec3cd25b5064",
 "say": "La pomme contient un peu d'air, alors elle flotte !",
 "per": 0.077,
 "spelling": null
 },
+"la pomme de terre n'en a presque pas elle coule|.": {
+"h": "e178e4b7734eb1f2",
+"say": "La pomme de terre n'en a presque pas, elle coule.",
+"per": 0.0,
+"spelling": null
+},
 "la pomme de terre|,": {
 "h": "4b49858b13d7e83c",
 "say": "La pomme de terre :",
+"per": 0.0,
+"spelling": null
+},
+"la pomme de terre|.": {
+"h": "988fba0e234017ab",
+"say": "La pomme de terre.",
 "per": 0.0,
 "spelling": null
 },
@@ -36797,6 +37997,18 @@
 "per": 0.0,
 "spelling": null
 },
+"la serviette en papier ne sert qu'une fois puis on la jette|.": {
+"h": "b3c681cdb0af00c2",
+"say": "La serviette en papier ne sert qu'une fois, puis on la jette.",
+"per": 0.0,
+"spelling": null
+},
+"la serviette en tissu se lave et sert encore et encore|.": {
+"h": "ce1ea3d4281f4f0b",
+"say": "La serviette en tissu se lave, et sert encore et encore !",
+"per": 0.0,
+"spelling": null
+},
 "la station d'épuration a nettoyé l'eau sale|.": {
 "h": "983676f3aa8d7e76",
 "say": "La station d'épuration a nettoyé l'eau sale.",
@@ -36824,6 +38036,12 @@
 "la tasse cassée|.": {
 "h": "5189f06e388646c3",
 "say": "La tasse cassée.",
+"per": 0.0,
+"spelling": null
+},
+"la télé va à la déchetterie on récupère le métal et le plastique qu'il y a dedans|.": {
+"h": "3ad4598ee285c6e7",
+"say": "La télé va à la déchetterie : on récupère le métal et le plastique qu'il y a dedans.",
 "per": 0.0,
 "spelling": null
 },
@@ -36911,6 +38129,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la vieille huile va à la déchetterie dans l'évier elle boucherait les tuyaux|.": {
+"h": "7ecb52872051f489",
+"say": "La vieille huile va à la déchetterie : dans l'évier, elle boucherait les tuyaux.",
+"per": 0.0,
+"spelling": null
+},
 "la vis est en métal elle coule|.": {
 "h": "99879b2d29d643e3",
 "say": "La visse est en métal : elle coule.",
@@ -36956,6 +38180,12 @@
 "là-haut il fait froid|.": {
 "h": "2ff22a71be3594f4",
 "say": "Là-haut, il fait froi.",
+"per": 0.0,
+"spelling": null
+},
+"laquelle va flotter|,": {
+"h": "05c11b9cb67544c7",
+"say": "Laquelle va flotter :",
 "per": 0.0,
 "spelling": null
 },
@@ -37034,6 +38264,12 @@
 "le ballon crevé|.": {
 "h": "5f9a474fecac9ce2",
 "say": "Le ballon crevé.",
+"per": 0.0,
+"spelling": null
+},
+"le ballon est plein d'air même très gros il flotte|.": {
+"h": "4f8b7151a249f664",
+"say": "Le ballon est plein d'air : même très gros, il flotte.",
 "per": 0.0,
 "spelling": null
 },
@@ -37361,6 +38597,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le côté noir a déjà refroidi|.": {
+"h": "e63a8f07ea7fd12c",
+"say": "Le côté noir a déjà refroidi.",
+"per": 0.0,
+"spelling": null
+},
 "le coton-tige bouche les tuyaux|.": {
 "h": "8d2c0d1c9eea5a0f",
 "say": "Le coton-tige bouche les tuyaux.",
@@ -37448,6 +38690,12 @@
 "le crayon usé|.": {
 "h": "3b44f0fe94859037",
 "say": "Le crayon usé.",
+"per": 0.0,
+"spelling": null
+},
+"le drap va dans la borne à vêtements même troué son tissu peut servir de chiffon|.": {
+"h": "c69f901de3c1ae06",
+"say": "Le drap va dans la borne à vêtements, même troué, son tissu peut servir de chiffon.",
 "per": 0.0,
 "spelling": null
 },
@@ -37655,6 +38903,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le grand c'est pour le caca|.": {
+"h": "187e0116bc4e704f",
+"say": "Le grand, c'est pour le caca !",
+"per": 0.0,
+"spelling": null
+},
 "le grand tour de ploc|.": {
 "h": "588d9fddec85fe44",
 "say": "Le grand tour de Ploc !",
@@ -37679,10 +38933,34 @@
 "per": 0.0,
 "spelling": null
 },
+"le gros ballon|,": {
+"h": "27319b7bb9a325aa",
+"say": "le gros ballon,",
+"per": 0.0,
+"spelling": null
+},
+"le gros ballon|.": {
+"h": "1853342422f246c7",
+"say": "Le gros ballon.",
+"per": 0.0,
+"spelling": null
+},
 "le gros bouton vert est juste à côté d'octave|.": {
 "h": "ad41594921ec66b7",
 "say": "Le gros bouton vert est juste à côté d'Octave.",
 "per": 0.036,
+"spelling": null
+},
+"le gros morceau de glace|,": {
+"h": "8b49ba63e0f3b11b",
+"say": "le gros morceau de glace,",
+"per": 0.0,
+"spelling": null
+},
+"le gros morceau de glace|.": {
+"h": "e4c5b722ffcf992a",
+"say": "Le gros morceau de glace.",
+"per": 0.0,
 "spelling": null
 },
 "le jeter|.": {
@@ -37769,9 +39047,27 @@
 "per": 0.0,
 "spelling": null
 },
+"le magasin reprend les petits appareils cassés ils seront recyclés|.": {
+"h": "5233e3b1f42486be",
+"say": "Le magasin reprend les petits appareils cassés, ils seront recyclés.",
+"per": 0.0,
+"spelling": null
+},
 "le magasin reprend les piles usées|.": {
 "h": "2e945ecc25380aa7",
 "say": "Le magasin reprend les piles usées.",
+"per": 0.0,
+"spelling": null
+},
+"le magasin reprend les vieilles ampoules elles seront recyclées|.": {
+"h": "629ec66de17f4785",
+"say": "Le magasin reprend les vieilles ampoules, elles seront recyclées.",
+"per": 0.0,
+"spelling": null
+},
+"le magasin reprend les vieux téléphones on récupère les métaux qu'il y a dedans|.": {
+"h": "ef2f9b01ad8208e7",
+"say": "Le magasin reprend les vieux téléphones, on récupère les métaux qu'il y a dedans.",
 "per": 0.0,
 "spelling": null
 },
@@ -37863,6 +39159,12 @@
 "h": "fb5810b0e3bc9bde",
 "say": "Le masque à gaze nettoie l'air : il peut respirer sans tousser.",
 "per": 0.0,
+"spelling": null
+},
+"le matelas va à la déchetterie avec les gros objets|.": {
+"h": "a6e8719a1d60062b",
+"say": "Le matelas va à la déchetterie, avec les gros objets.",
+"per": 0.03,
 "spelling": null
 },
 "le meilleur déchet c'est celui qu'on ne fait pas|.": {
@@ -38009,6 +39311,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le pain ne brille pas et il est plein de trous|.": {
+"h": "f0c566d09d12162c",
+"say": "Le pain ne brille pas, et il est plein de trous.",
+"per": 0.0,
+"spelling": null
+},
 "le pain|,": {
 "h": "4ad62623204bc415",
 "say": "Le pain :",
@@ -38018,6 +39326,12 @@
 "le papier redevient du papier|.": {
 "h": "ec39b5ecf96227bf",
 "say": "Le papier redevient du papier.",
+"per": 0.0,
+"spelling": null
+},
+"le papier se déchire quand on ouvre le cadeau il ne sert qu'une fois|.": {
+"h": "67cf738bc9af58f3",
+"say": "Le papier se déchire quand on ouvre le cadeau : il ne sert qu'une fois.",
 "per": 0.0,
 "spelling": null
 },
@@ -38051,6 +39365,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le petit bouton il fait couler deux fois moins d'eau|.": {
+"h": "51dbd6d017a925c7",
+"say": "Le petit bouton : il fait couler deux fois moins d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "le petit caillou|,": {
 "h": "d50f8b8811ba3f72",
 "say": "le petit caillou,",
@@ -38061,6 +39381,18 @@
 "h": "393bf1a0e2f7c01e",
 "say": "Le petit caillou.",
 "per": 0.0,
+"spelling": null
+},
+"le petit coquillage|,": {
+"h": "42b96a73b077cc37",
+"say": "le petit coquillage,",
+"per": 0.0,
+"spelling": null
+},
+"le petit coquillage|.": {
+"h": "892e5d263e782772",
+"say": "Le petit coquillage.",
+"per": 0.077,
 "spelling": null
 },
 "le petit grain de raisin|,": {
@@ -38339,6 +39671,12 @@
 "per": 0.034,
 "spelling": null
 },
+"le robinet est fermé mais il goutte encore|.": {
+"h": "4321bf9b9ee3c08e",
+"say": "Le robinet est fermé, mais il goutte encore.",
+"per": 0.0,
+"spelling": null
+},
 "le sable des volcans c'est de la lave refroidie émiettée en tout petits grains|.": {
 "h": "1d4c7ff2d6367323",
 "say": "Le sable des volcans, c'est de la lave refroidie, émiettée en tout petits grains.",
@@ -38387,6 +39725,18 @@
 "per": 0.0,
 "spelling": null
 },
+"le seau plein de cailloux|,": {
+"h": "f761ed113d541896",
+"say": "le seau plein de cailloux,",
+"per": 0.0,
+"spelling": null
+},
+"le seau plein de cailloux|.": {
+"h": "f981c1a7fda6a7d4",
+"say": "Le seau plein de cailloux.",
+"per": 0.0,
+"spelling": null
+},
 "le seau vide est creux comme un bateau il flotte|.": {
 "h": "d2d7d9b152b425a7",
 "say": "Le seau vide est creux, comme un bateau : il flotte.",
@@ -38399,6 +39749,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le seau vide|.": {
+"h": "5466148c132cdf19",
+"say": "Le seau vide.",
+"per": 0.0,
+"spelling": null
+},
 "le sismomètre sent la terre trembler et dessine des zigzags|.": {
 "h": "50bf5441882ff5c3",
 "say": "Le sismomètre sent la terre trembler, et dessine des zigzags.",
@@ -38408,6 +39764,12 @@
 "le soir la flaque a disparu|.": {
 "h": "54227a7400110e28",
 "say": "Le soir, la flaque a disparu.",
+"per": 0.0,
+"spelling": null
+},
+"le soir quand il fait plus frais l'eau a le temps d'aller jusqu'aux racines|.": {
+"h": "a8c0f5d7964a5793",
+"say": "Le soir, quand il fait plus frais, l'eau a le temps d'aller jusqu'aux racines.",
 "per": 0.0,
 "spelling": null
 },
@@ -38504,6 +39866,12 @@
 "le vélo on le fabrique avec des canettes|.": {
 "h": "35402abc3cd9fb11",
 "say": "Le vélo, on le fabrique avec des canettes.",
+"per": 0.0,
+"spelling": null
+},
+"le vent et les vagues emportent ce qui traîne sur le sable|.": {
+"h": "61c194281168919f",
+"say": "Le vent et les vagues emportent ce qui traîne sur le sable.",
 "per": 0.0,
 "spelling": null
 },
@@ -38855,6 +40223,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les chaussures vont dans la borne à vêtements attachées deux par deux un autre enfant pourra les porter|.": {
+"h": "b88ad1b3e23fc248",
+"say": "Les chaussures vont dans la borne à vêtements, attachées deux par deux, un autre enfant pourra les porter.",
+"per": 0.0,
+"spelling": null
+},
 "les coquilles d'œuf sont des restes de cuisine|.": {
 "h": "0fa5c62fd2196192",
 "say": "Les coquilles d'œuffe sont des restes de cuisine.",
@@ -39047,6 +40421,12 @@
 "per": 0.0,
 "spelling": null
 },
+"les piles qui se rechargent servent encore et encore|.": {
+"h": "6caa15b22b360e61",
+"say": "Les piles qui se rechargent serve encore et encore !",
+"per": 0.107,
+"spelling": null
+},
 "les piles usées ne vont dans aucune poubelle de la maison|.": {
 "h": "2b957ffb7f97f71d",
 "say": "Les piles usées ne vont dans aucune poubelle de la maison.",
@@ -39068,6 +40448,12 @@
 "les poissons vivent dans la rivière pas dans la station|.": {
 "h": "b286f528013d4553",
 "say": "Les poissons vivent dans la rivière, pas dans la station !",
+"per": 0.0,
+"spelling": null
+},
+"les pommes sans emballage leur peau les protège déjà|.": {
+"h": "43bd62d59ed15b38",
+"say": "Les pommes sans emballage : leur peau les protège déjà !",
 "per": 0.0,
 "spelling": null
 },
@@ -39117,6 +40503,12 @@
 "h": "978922f50691c9d4",
 "say": "Les restes de pâtes.",
 "per": 0.0,
+"spelling": null
+},
+"les verres se lavent et servent encore à la prochaine fête|.": {
+"h": "390061e672081e79",
+"say": "Les verres se lavent, et serve encore à la prochaine fête !",
+"per": 0.031,
 "spelling": null
 },
 "les vêtements ne sont pas des emballages pas dans le bac jaune|.": {
@@ -39173,6 +40565,12 @@
 "per": 0.0,
 "spelling": null
 },
+"lesquelles font le moins de déchets|?": {
+"h": "eba0d7d7244640a2",
+"say": "Lesquelles font le moins de déchets ?",
+"per": 0.0,
+"spelling": null
+},
 "lesquels|?": {
 "h": "b8766212ea4ad889",
 "say": "Lesquels ?",
@@ -39212,6 +40610,12 @@
 "maintenant touche le camion|.": {
 "h": "63f04c26a1704742",
 "say": "Maintenant, touche le camion !",
+"per": 0.0,
+"spelling": null
+},
+"mais la banane est un peu plus légère que l'eau et la carotte un peu plus lourde|.": {
+"h": "09a6f68f4687ce79",
+"say": "Mais la banane est un peu plus légère que l'eau, et la carotte un peu plus lourde.",
 "per": 0.0,
 "spelling": null
 },
@@ -39260,6 +40664,12 @@
 "mets ton doigt sur le soleil et monte tout en haut du ciel|.": {
 "h": "f9f279d15cfd2b1b",
 "say": "Mets ton doigt sur le soleil, et monte tout en haut du ciel.",
+"per": 0.0,
+"spelling": null
+},
+"mieux vaut attendre qu'il soit plein|.": {
+"h": "327498341292318c",
+"say": "Mieux vaut attendre qu'il soit plein.",
 "per": 0.0,
 "spelling": null
 },
@@ -39359,6 +40769,24 @@
 "per": 0.0,
 "spelling": null
 },
+"non pas avec le verre une ampoule n'est pas une bouteille|.": {
+"h": "7b7f17c961e1ba75",
+"say": "Non, pas avec le verre : une ampoule n'est pas une bouteille.",
+"per": 0.0,
+"spelling": null
+},
+"non pas dans la poubelle dans une télé il y a beaucoup de choses à recycler|.": {
+"h": "d01792bff4078b39",
+"say": "Non, pas dans la poubelle : dans une télé, il y a beaucoup de choses à recycler.",
+"per": 0.0,
+"spelling": null
+},
+"non pas dans la poubelle elles peuvent encore servir|.": {
+"h": "eb7f1a6b57ab438f",
+"say": "Non, pas dans la poubelle : elles peuvent encore servir.",
+"per": 0.0,
+"spelling": null
+},
 "non pas dans la poubelle la peinture abîme la nature|.": {
 "h": "5f34dbc4a59f33ce",
 "say": "Non, pas dans la poubelle : la peinture abîme la nature.",
@@ -39377,10 +40805,22 @@
 "per": 0.0,
 "spelling": null
 },
+"non pas dans la poubelle un appareil électrique se recycle|.": {
+"h": "2b62f80f30314421",
+"say": "Non, pas dans la poubelle : un appareil électrique se recycle.",
+"per": 0.0,
+"spelling": null
+},
 "non regarde bien|.": {
 "h": "ec2ee9892888b868",
 "say": "Non, regarde bien.",
 "per": 0.0,
+"spelling": null
+},
+"non une bouteille pleine d'huile ne va pas dans le bac jaune|.": {
+"h": "4fff9a1240ceb451",
+"say": "Non, une bouteille pleine d'huile ne va pas dans le bac jaune.",
+"per": 0.061,
 "spelling": null
 },
 "non une lingette ne se recycle pas elle va dans la poubelle|.": {
@@ -39395,9 +40835,33 @@
 "per": 0.0,
 "spelling": null
 },
+"octave a fait des frites|.": {
+"h": "c5e4330e4a8123bc",
+"say": "Octave a fait des frites.",
+"per": 0.0,
+"spelling": null
+},
+"octave a fini de faire des frites|.": {
+"h": "96d067d5c59a048e",
+"say": "Octave a fini de faire des frites.",
+"per": 0.0,
+"spelling": null
+},
+"octave a lavé ses carottes dans une bassine d'eau|.": {
+"h": "3743d112919aee3f",
+"say": "Octave a lavé ses carottes dans une bassine d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "octave a raison|.": {
 "h": "0e67f346b52ce44a",
 "say": "Octave a raison.",
+"per": 0.0,
+"spelling": null
+},
+"octave emballe un cadeau|.": {
+"h": "1c8d2aa6dca268c0",
+"say": "Octave emballe un cadeau.",
 "per": 0.0,
 "spelling": null
 },
@@ -39509,9 +40973,21 @@
 "per": 0.0,
 "spelling": null
 },
+"oh là là toute cette eau pour un petit pipi|.": {
+"h": "5f9cecee9459cf21",
+"say": "Oh là là, toute cette eau pour un petit pipi !",
+"per": 0.0,
+"spelling": null
+},
 "oh non pas froide du tout|.": {
 "h": "4151cd47fc6b4df9",
 "say": "Oh non, pas froide du tout !",
+"per": 0.0,
+"spelling": null
+},
+"oh non|.": {
+"h": "4a098d228f460b7a",
+"say": "Oh non !",
 "per": 0.0,
 "spelling": null
 },
@@ -39536,6 +41012,12 @@
 "on fait la vaisselle avec ploc il devient tout sale|.": {
 "h": "28520531dd185773",
 "say": "On fait la vaisselle avec Ploc : il devient tout sale !",
+"per": 0.0,
+"spelling": null
+},
+"on ferme le robinet et on le rouvre pour rincer|.": {
+"h": "aaac87be462e3671",
+"say": "On ferme le robinet, et on le rouvre pour rincer.",
 "per": 0.0,
 "spelling": null
 },
@@ -39593,15 +41075,57 @@
 "per": 0.0,
 "spelling": null
 },
+"on l'appelle la lave cordée|.": {
+"h": "25656760b6bd05b4",
+"say": "On l'appelle la lave cordée.",
+"per": 0.125,
+"spelling": null
+},
+"on la garde dans un grand tonneau|.": {
+"h": "7d3ab79fd3ad69db",
+"say": "On la garde dans un grand tonneau.",
+"per": 0.0,
+"spelling": null
+},
+"on la met dans une bouteille bien fermée|.": {
+"h": "5eea0c0e49383a99",
+"say": "On la met dans une bouteille bien fermée.",
+"per": 0.0,
+"spelling": null
+},
 "on la pompe tout en haut de la colline|.": {
 "h": "bf6d8921f9b2c935",
 "say": "On la pompe tout en haut de la colline.",
 "per": 0.0,
 "spelling": null
 },
+"on la rapporte là où on achète les ampoules|.": {
+"h": "31bd51b63dfa6024",
+"say": "On la rapporte là où on achète les ampoules.",
+"per": 0.0,
+"spelling": null
+},
+"on le ferme pendant qu'on frotte et on le rouvre pour rincer|.": {
+"h": "cee443a65b16ac34",
+"say": "On le ferme pendant qu'on frotte, et on le rouvre pour rincer.",
+"per": 0.0,
+"spelling": null
+},
 "on le ferme pendant qu'on se brosse les dents l'eau ne coule pas pour rien|.": {
 "h": "d192405234ea724a",
 "say": "On le ferme pendant qu'on se brosse les dents, l'eau ne coule pas pour rien.",
+"per": 0.0,
+"spelling": null
+},
+"on le rapporte là où on achète les grille-pain|.": {
+"h": "4e40edd96c22719c",
+"say": "On le rapporte là où on achète les grille-pain.",
+"per": 0.0,
+"spelling": null
+},
+"on le rapporte là où on achète les téléphones|.": {
+"h": "02b5c2309e166a8f",
+"say": "On le rapporte là où on achète les téléphones.",
 "per": 0.0,
 "spelling": null
 },
@@ -39683,6 +41207,12 @@
 "per": 0.0,
 "spelling": null
 },
+"où apporte-t-on la vieille huile|?": {
+"h": "aa61cdb9067b11f8",
+"say": "Où apporte-t-on la vieille huile ?",
+"per": 0.059,
+"spelling": null
+},
 "où arrive-t-elle|?": {
 "h": "72824291810f437e",
 "say": "Où arrive-t-elle ?",
@@ -39692,6 +41222,12 @@
 "où arrive-t-il|?": {
 "h": "e43b014019a9a76f",
 "say": "Où arrive-t-il ?",
+"per": 0.0,
+"spelling": null
+},
+"où devient-elle noire en premier|?": {
+"h": "d93983c289694b6f",
+"say": "Où devient-elle noire en premier ?",
 "per": 0.0,
 "spelling": null
 },
@@ -39731,6 +41267,12 @@
 "per": 0.0,
 "spelling": null
 },
+"où fais-tu ton prochain dessin pour faire moins de déchets|?": {
+"h": "d709ec6e9e0f5e5d",
+"say": "Où fais-tu ton prochain dessin, pour faire moins de déchets ?",
+"per": 0.0,
+"spelling": null
+},
 "où faut-il la jeter|?": {
 "h": "035027fbddbf818f",
 "say": "Où faut-il la jeter ?",
@@ -39743,10 +41285,76 @@
 "per": 0.0,
 "spelling": null
 },
+"ou l'ancre|?": {
+"h": "25784527f43985eb",
+"say": "ou l'ancre ?",
+"per": 0.0,
+"spelling": null
+},
+"où l'apporte-t-on|?": {
+"h": "abb7885ca22a9080",
+"say": "Où l'apporte-t-on ?",
+"per": 0.077,
+"spelling": null
+},
 "où l'emporte-t-on|?": {
 "h": "d0540dfc8ed61902",
 "say": "Où l'emporte-t-on ?",
 "per": 0.077,
+"spelling": null
+},
+"ou l'orange avec sa peau|?": {
+"h": "802a64e6c3c74a25",
+"say": "ou l'orange avec sa peau ?",
+"per": 0.0,
+"spelling": null
+},
+"ou l'orange sans sa peau|?": {
+"h": "f61b82963a174378",
+"say": "ou l'orange sans sa peau ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la balle de tennis|?": {
+"h": "6c08c19b61b75701",
+"say": "ou la balle de tennisse ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la banane|?": {
+"h": "207d258cc1ea73c0",
+"say": "ou la banane ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la bouée|?": {
+"h": "5befdcf7d3ee9cda",
+"say": "ou la bouée ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la boule de pétanque|?": {
+"h": "e09d65c53145a96c",
+"say": "ou la boule de pétanque ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la carotte|?": {
+"h": "335e9e31d7c06902",
+"say": "ou la carotte ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la cuillère en bois|?": {
+"h": "80d75c754d029d80",
+"say": "ou la cuillère en bois ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la cuillère en métal|?": {
+"h": "d4afa8ad0fd3f684",
+"say": "ou la cuillère en métal ?",
+"per": 0.0,
 "spelling": null
 },
 "ou la grosse bûche|?": {
@@ -39755,9 +41363,21 @@
 "per": 0.0,
 "spelling": null
 },
+"ou la grosse pastèque|?": {
+"h": "aee52a4e29552337",
+"say": "ou la grosse pastèque ?",
+"per": 0.0,
+"spelling": null
+},
 "ou la grosse pomme|?": {
 "h": "093f2a24f2531bba",
 "say": "ou la grosse pomme ?",
+"per": 0.0,
+"spelling": null
+},
+"où la jettes-tu|?": {
+"h": "bfa46bcb0979e2a9",
+"say": "Où la jettes-tu ?",
 "per": 0.0,
 "spelling": null
 },
@@ -39773,10 +41393,40 @@
 "per": 0.0,
 "spelling": null
 },
+"ou la petite bague|?": {
+"h": "9ac7ebaf1740b61d",
+"say": "ou la petite bague ?",
+"per": 0.0,
+"spelling": null
+},
 "ou la petite clé en métal|?": {
 "h": "9441f3bee2fe1ab7",
 "say": "ou la petite clé en métal ?",
 "per": 0.0,
+"spelling": null
+},
+"ou la petite pièce|?": {
+"h": "931b7c4b04e5acdd",
+"say": "ou la petite pièce ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la pomme de terre|?": {
+"h": "f4fafcaa67f74f00",
+"say": "ou la pomme de terre ?",
+"per": 0.0,
+"spelling": null
+},
+"ou la pomme|?": {
+"h": "42f23d87f0cefe87",
+"say": "ou la pomme ?",
+"per": 0.0,
+"spelling": null
+},
+"où la rapporte-t-on|?": {
+"h": "b858b09a698f64fa",
+"say": "Où la rapporte-t-on ?",
+"per": 0.091,
 "spelling": null
 },
 "où le camion emporte-t-il ces déchets|?": {
@@ -39791,9 +41441,27 @@
 "per": 0.0,
 "spelling": null
 },
+"ou le gros ballon|?": {
+"h": "b8276b6fbcda3d18",
+"say": "ou le gros ballon ?",
+"per": 0.0,
+"spelling": null
+},
+"ou le gros morceau de glace|?": {
+"h": "0d4c8fabcf6d0447",
+"say": "ou le gros morceau de glace ?",
+"per": 0.0,
+"spelling": null
+},
 "ou le petit caillou|?": {
 "h": "3c30381aa7cb0189",
 "say": "ou le petit caillou ?",
+"per": 0.0,
+"spelling": null
+},
+"ou le petit coquillage|?": {
+"h": "4eb9d1267b35a012",
+"say": "ou le petit coquillage ?",
 "per": 0.0,
 "spelling": null
 },
@@ -39803,10 +41471,34 @@
 "per": 0.0,
 "spelling": null
 },
+"où le rapporte-t-on|?": {
+"h": "95bd2726beeae9cf",
+"say": "Où le rapporte-t-on ?",
+"per": 0.091,
+"spelling": null
+},
+"ou le seau plein de cailloux|?": {
+"h": "4b8f639b652faa3d",
+"say": "ou le seau plein de cailloux ?",
+"per": 0.0,
+"spelling": null
+},
+"ou le seau vide|?": {
+"h": "9a7eb12bc24d314b",
+"say": "ou le seau vide ?",
+"per": 0.125,
+"spelling": null
+},
 "où les apporte-t-on pour qu'un autre enfant les porte|?": {
 "h": "3260bdb7a130134f",
 "say": "Où les apporte-t-on, pour qu'un autre enfant les porte ?",
 "per": 0.0,
+"spelling": null
+},
+"où les apporte-t-on|?": {
+"h": "10fbfcd687eff1e2",
+"say": "Où les apporte-t-on ?",
+"per": 0.091,
 "spelling": null
 },
 "où les rapporte-t-on|?": {
@@ -39899,6 +41591,18 @@
 "per": 0.0,
 "spelling": null
 },
+"par cette grille l'eau de pluie peut aller jusqu'à la rivière|.": {
+"h": "f36705b232e1b01c",
+"say": "Par cette grille, l'eau de pluie peut aller jusqu'à la rivière.",
+"per": 0.0,
+"spelling": null
+},
+"par la grille la pluie pourrait l'emporter jusqu'à la rivière puis jusqu'à la mer|.": {
+"h": "aea5a47936ddf50e",
+"say": "Par la grille, la pluie pourrait l'emporter jusqu'à la rivière, puis jusqu'à la mer.",
+"per": 0.0,
+"spelling": null
+},
 "par où la lave sort-elle du volcan|?": {
 "h": "8a6001cb98c49d1b",
 "say": "Par où la lave sort-elle du volcan ?",
@@ -39908,6 +41612,12 @@
 "par où le magma monte-t-il|?": {
 "h": "b2589cf84e05ef8a",
 "say": "Par où le magma monte-t-il ?",
+"per": 0.0,
+"spelling": null
+},
+"parfois la lave refroidit très très vite|.": {
+"h": "7e95d5265925982d",
+"say": "Parfois, la lave refroidit très, très vite.",
 "per": 0.0,
 "spelling": null
 },
@@ -39959,9 +41669,33 @@
 "per": 0.0,
 "spelling": null
 },
+"pendant qu'on frotte on n'a pas besoin d'eau|.": {
+"h": "60a003f9cd72bd81",
+"say": "Pendant qu'on frotte, on n'a pas besoin d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "pendant qu'on se brosse les dents on n'a pas besoin d'eau|.": {
 "h": "54177f9516268ffc",
 "say": "Pendant qu'on se brosse les dents, on n'a pas besoin d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"pendant que tu frottes avec le savon que fais-tu du robinet|?": {
+"h": "b2a67359fffa0124",
+"say": "Pendant que tu frottes avec le savon, que fais-tu du robinet ?",
+"per": 0.0,
+"spelling": null
+},
+"pense à l'eau de la casserole quand elle bout|.": {
+"h": "e8236190aee973a1",
+"say": "Pense à l'eau de la casserole, quand elle bout.",
+"per": 0.0,
+"spelling": null
+},
+"pense à l'eau qui bout|.": {
+"h": "828a28964a8bd889",
+"say": "Pense à l'eau qui bout.",
 "per": 0.0,
 "spelling": null
 },
@@ -40035,6 +41769,18 @@
 "h": "de375b79154e62e6",
 "say": "Plastique.",
 "per": 0.0,
+"spelling": null
+},
+"plein de cailloux il est bien trop lourd il coule|.": {
+"h": "f6e9e1553f6f0e8e",
+"say": "Plein de cailloux, il est bien trop lourd, il coule.",
+"per": 0.0,
+"spelling": null
+},
+"plic ploc|.": {
+"h": "5b9aa253cac680df",
+"say": "Plic, ploc…",
+"per": 0.083,
 "spelling": null
 },
 "ploc a besoin de toi pour garder l'eau propre et ne pas la gaspiller|.": {
@@ -40211,6 +41957,18 @@
 "per": 0.0,
 "spelling": null
 },
+"pour un pipi il ne faut pas beaucoup d'eau|.": {
+"h": "1b1680fcc40c9d48",
+"say": "Pour un pipi, il ne faut pas beaucoup d'eau.",
+"per": 0.0,
+"spelling": null
+},
+"pour une assiette ou pour toute la vaisselle il lui faut presque autant d'eau|.": {
+"h": "8e48a28381e918e1",
+"say": "Pour une assiette ou pour toute la vaisselle, il lui faut presque autant d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "pourquoi|?": {
 "h": "d968320f9545f64e",
 "say": "Pourquoi ?",
@@ -40250,6 +42008,12 @@
 "puzzle|.": {
 "h": "3de83c8df6671f20",
 "say": "Puzzle.",
+"per": 0.0,
+"spelling": null
+},
+"qu'est-ce qu'on en fait pour faire moins de déchets|?": {
+"h": "2f69eda47de089e0",
+"say": "Qu'est-ce qu'on en fait, pour faire moins de déchets ?",
 "per": 0.0,
 "spelling": null
 },
@@ -40313,6 +42077,24 @@
 "per": 0.0,
 "spelling": null
 },
+"quand ces piles sont vides il faut en racheter d'autres|.": {
+"h": "c9dfaf21132b9732",
+"say": "Quand ces piles sont vides, il faut en racheter d'autres.",
+"per": 0.0,
+"spelling": null
+},
+"quand il est bien plein on lave tout en une seule fois|.": {
+"h": "75d02d1d0ffebe0f",
+"say": "Quand il est bien plein : on lave tout en une seule fois !",
+"per": 0.033,
+"spelling": null
+},
+"quand il fait très chaud l'eau s'envole en vapeur|.": {
+"h": "f94efa4ae6f32d18",
+"say": "Quand il fait très chô, l'eau s'envole en vapeur.",
+"per": 0.0,
+"spelling": null
+},
 "quand il fait très froid les gouttes gèlent avant de tomber|.": {
 "h": "2e46afab63030642",
 "say": "Quand il fait très froi, les gouttes gèle avant de tomber.",
@@ -40335,6 +42117,12 @@
 "h": "5280b4325786cc09",
 "say": "Quand il monte et qu'il sort par le cratère, c'est l'éruption !",
 "per": 0.028,
+"spelling": null
+},
+"quand il pleut l'eau de la rue coule par les grilles et elle peut aller jusqu'à la rivière|.": {
+"h": "da91cd79259e12b8",
+"say": "Quand il pleut, l'eau de la rue coule par les grilles, et elle peut aller jusqu'à la rivière.",
+"per": 0.0,
 "spelling": null
 },
 "quand l'eau ne bouge plus la saleté descend tout doucement|.": {
@@ -40377,6 +42165,12 @@
 "h": "8c273bf0bf8d866a",
 "say": "Quand le volcan explose, il lance de la poussière de roche, toute grise.",
 "per": 0.0,
+"spelling": null
+},
+"quand met-on en marche le lave-vaisselle|?": {
+"h": "0c36ee67c67389ee",
+"say": "Quand met-on en marche le lave-vaisselle ?",
+"per": 0.045,
 "spelling": null
 },
 "quand un volcan se réveille ils préviennent tout le monde|.": {
@@ -40439,6 +42233,12 @@
 "per": 0.0,
 "spelling": null
 },
+"que fais-tu de l'emballage|?": {
+"h": "4163f4cddb25628a",
+"say": "Que fais-tu de l'emballage ?",
+"per": 0.0,
+"spelling": null
+},
 "que fais-tu du robinet|?": {
 "h": "87959f5683c8febb",
 "say": "Que fais-tu du robinet ?",
@@ -40460,6 +42260,12 @@
 "que fait-elle ensuite|?": {
 "h": "8032176f1008dfb9",
 "say": "Que fait-elle ensuite ?",
+"per": 0.0,
+"spelling": null
+},
+"que fait-il de la vieille huile|?": {
+"h": "b5592df522351507",
+"say": "Que fait-il de la vieille huile ?",
 "per": 0.0,
 "spelling": null
 },
@@ -40499,9 +42305,27 @@
 "per": 0.0,
 "spelling": null
 },
+"que met-il dans son assiette pour ne rien jeter|?": {
+"h": "543b5ef18b1d1f12",
+"say": "Que met-il dans son assiette, pour ne rien jeter ?",
+"per": 0.0,
+"spelling": null
+},
+"que peut-il faire de cette eau pour ne pas la gaspiller|?": {
+"h": "4a448f9673b0fa5e",
+"say": "Que peut-il faire de cette eau, pour ne pas la gaspiller ?",
+"per": 0.0,
+"spelling": null
+},
 "que peut-on fabriquer avec|?": {
 "h": "0579d193834b8616",
 "say": "Que peut-on fabriquer avec ?",
+"per": 0.0,
+"spelling": null
+},
+"que reste-t-il|?": {
+"h": "c35ab500be38156b",
+"say": "Que reste-t-il ?",
 "per": 0.0,
 "spelling": null
 },
@@ -40577,15 +42401,33 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde bien ce qu'il y a dedans|.": {
+"h": "37c4795feae10b00",
+"say": "Regarde bien ce qu'il y a dedans.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien ce volcan|.": {
 "h": "611bb3fac3dfb9a8",
 "say": "Regarde bien ce volcan.",
 "per": 0.0,
 "spelling": null
 },
+"regarde bien cette pierre est toute ronde|.": {
+"h": "1e5e33f73beed67d",
+"say": "Regarde bien : cette pierre est toute ronde.",
+"per": 0.0,
+"spelling": null
+},
 "regarde bien dans le ciel dans le nuage de cendres|.": {
 "h": "2827565fd62987aa",
 "say": "Regarde bien dans le ciel, dans le nuage de cendres.",
+"per": 0.0,
+"spelling": null
+},
+"regarde bien en quoi elles sont faites|.": {
+"h": "0b01ec7de37f4335",
+"say": "Regarde bien en quoi elles sont faites.",
 "per": 0.0,
 "spelling": null
 },
@@ -40637,6 +42479,12 @@
 "per": 0.037,
 "spelling": null
 },
+"regarde c'est tout rond et ça s'empile|.": {
+"h": "16f29e5c8af2e5ff",
+"say": "Regarde : c'est tout rond, et ça s'empile.",
+"per": 0.0,
+"spelling": null
+},
 "regarde ça brille ici|.": {
 "h": "96f00ccf6292a537",
 "say": "Regarde, ça brille ici.",
@@ -40661,9 +42509,45 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde ces pierres sont longues et toutes droites|.": {
+"h": "184ca8f08942a768",
+"say": "Regarde : ces pierres sont longues et toutes droites.",
+"per": 0.0,
+"spelling": null
+},
+"regarde ces pierres sont toutes droites|.": {
+"h": "3dc61098cf9d5078",
+"say": "Regarde : ces pierres sont toutes droites.",
+"per": 0.0,
+"spelling": null
+},
+"regarde cette lave refroidie sa peau s'est plissée en avançant|.": {
+"h": "2e66fad1e04012c1",
+"say": "Regarde cette lave refroidie : sa peau s'est plissée en avançant.",
+"per": 0.0,
+"spelling": null
+},
+"regarde ici la pierre est pleine de plis|.": {
+"h": "5b8f1856fc537761",
+"say": "Regarde : ici, la pierre est pleine de plis.",
+"per": 0.0,
+"spelling": null
+},
+"regarde ici tout est rond et tordu|.": {
+"h": "10eacb668e8d2d6b",
+"say": "Regarde : ici, tout est rond et tordu.",
+"per": 0.0,
+"spelling": null
+},
 "regarde je te montre le chemin|.": {
 "h": "efeb45ab00039f58",
 "say": "Regarde : je te montre le chemin.",
+"per": 0.0,
+"spelling": null
+},
+"regarde l'autre côté de ta feuille il est encore tout blanc|.": {
+"h": "2c5fec35c128a3be",
+"say": "Regarde l'autre côté de ta feuille : il est encore tout blanc.",
 "per": 0.0,
 "spelling": null
 },
@@ -40691,6 +42575,18 @@
 "per": 0.0,
 "spelling": null
 },
+"s'il a encore faim il pourra en reprendre|.": {
+"h": "09c84d83e86a46e6",
+"say": "S'il a encore faim, il pourra en reprendre.",
+"per": 0.0,
+"spelling": null
+},
+"s'il en met une montagne il ne pourra pas tout manger et il faudra jeter le reste|.": {
+"h": "1127bf6e52dcb4e5",
+"say": "S'il en met une montagne, il ne pourra pas tout manger, et il faudra jeter le reste.",
+"per": 0.0,
+"spelling": null
+},
 "sac en plastique|.": {
 "h": "184569f9fd309608",
 "say": "Sac en plastique.",
@@ -40703,10 +42599,34 @@
 "per": 0.125,
 "spelling": null
 },
+"sans elle l'orange coule|.": {
+"h": "323c16b2c5975ccc",
+"say": "Sans elle, l'orange coule !",
+"per": 0.0,
+"spelling": null
+},
+"sans emballage|.": {
+"h": "327623456b2179e6",
+"say": "Sans emballage.",
+"per": 0.0,
+"spelling": null
+},
 "sans rien elle se brûlerait les doigts|.": {
 "h": "cfaf20ce7d50246b",
 "say": "Sans rien, elle se brûlerait les doigts !",
 "per": 0.0,
+"spelling": null
+},
+"serviette en tissu|.": {
+"h": "cdfb13469318ef9b",
+"say": "Serviette en tissu.",
+"per": 0.0,
+"spelling": null
+},
+"serviettes en papier|.": {
+"h": "758cf49ea928b203",
+"say": "Serviettes en papier.",
+"per": 0.071,
 "spelling": null
 },
 "ses petits trous sont pleins d'air elle est très légère|.": {
@@ -40724,6 +42644,12 @@
 "si on peut la boire|.": {
 "h": "f0b81373809a861c",
 "say": "Si, on peut la boire !",
+"per": 0.0,
+"spelling": null
+},
+"sinon le vent et les vagues l'emporteraient dans la mer chez les poissons|.": {
+"h": "f9f3fe2aa28064df",
+"say": "Sinon, le vent et les vagues l'emporteraient dans la mer, chez les poissons.",
 "per": 0.0,
 "spelling": null
 },
@@ -40799,6 +42725,24 @@
 "per": 0.0,
 "spelling": null
 },
+"sur le dessus au contact de l'air une croûte noire se forme|.": {
+"h": "8a7e47f5c3f9072e",
+"say": "Sur le dessu : au contact de l'air, une croûte noire se forme.",
+"per": 0.027,
+"spelling": null
+},
+"sur quel bouton appuies-tu|?": {
+"h": "2587df6b73fdf17d",
+"say": "Sur quel bouton appuies-tu ?",
+"per": 0.0,
+"spelling": null
+},
+"sur une feuille neuve|.": {
+"h": "c19bc3d815fe449d",
+"say": "Sur une feuille neuve.",
+"per": 0.0,
+"spelling": null
+},
 "surprise elle flotte|.": {
 "h": "1b86d7c48a97f410",
 "say": "Surprise : elle flotte !",
@@ -40835,6 +42779,12 @@
 "per": 0.0,
 "spelling": null
 },
+"surtout pas dans l'évier|.": {
+"h": "47b9481f34dd6042",
+"say": "Surtout pas dans l'évier !",
+"per": 0.0,
+"spelling": null
+},
 "surtout pas pieds nus le sol est brûlant|.": {
 "h": "1abf8679a6a2dac7",
 "say": "Surtout pas pieds nus, le sol est brûlant !",
@@ -40844,6 +42794,18 @@
 "surtout pas|.": {
 "h": "67ef0d608fba856e",
 "say": "Surtout pas !",
+"per": 0.0,
+"spelling": null
+},
+"tant qu'elle est brûlante la lave brille|.": {
+"h": "9709188a6ff39366",
+"say": "Tant qu'elle est brûlante, la lave brille.",
+"per": 0.0,
+"spelling": null
+},
+"touche ce qui flotte|.": {
+"h": "bb3c0239f4fff0d0",
+"say": "Touche ce qui flotte.",
 "per": 0.0,
 "spelling": null
 },
@@ -41015,6 +42977,18 @@
 "per": 0.0,
 "spelling": null
 },
+"toute cette eau pour une seule assiette|.": {
+"h": "3b32c98eade61ae4",
+"say": "Toute cette eau pour une seule assiette !",
+"per": 0.0,
+"spelling": null
+},
+"toutes ces gouttes perdues|.": {
+"h": "2d3e74bbf10166da",
+"say": "Toutes ces gouttes perdues !",
+"per": 0.0,
+"spelling": null
+},
 "toutes les rivières finissent par arriver au même endroit tout en bas|.": {
 "h": "4c7edd27f409cdd6",
 "say": "Toutes les rivières finissent par arriver au même endroit, tout en bas.",
@@ -41033,6 +43007,18 @@
 "per": 0.0,
 "spelling": null
 },
+"tu as dessiné d'un côté de la feuille|.": {
+"h": "87e70474f3aa38f4",
+"say": "Tu as dessiné d'un côté de la feuille.",
+"per": 0.0,
+"spelling": null
+},
+"tu as fait pipi|.": {
+"h": "e5076768abb94e17",
+"say": "Tu as fait pipi.",
+"per": 0.0,
+"spelling": null
+},
 "tu connais toutes les poubelles|.": {
 "h": "8b22f3a114163b8b",
 "say": "Tu connais toutes les poubelles !",
@@ -41045,6 +43031,12 @@
 "per": 0.0,
 "spelling": null
 },
+"tu te laves les mains|.": {
+"h": "7287ecdfb4be1368",
+"say": "Tu te laves les mains.",
+"per": 0.0,
+"spelling": null
+},
 "un adulte fait chauffer de l'eau dans une casserole très fort|.": {
 "h": "58445079477a7538",
 "say": "Un adulte fait chauffer de l'eau dans une casserole, très fort.",
@@ -41054,6 +43046,12 @@
 "un appareil mesure la chaleur sans toucher|.": {
 "h": "71e34a64694dc4d5",
 "say": "Un appareil mesure la chaleur, sans toucher.",
+"per": 0.0,
+"spelling": null
+},
+"un ballon c'est tout lisse|.": {
+"h": "a8471b57eb749cef",
+"say": "Un ballon, c'est tout lisse !",
 "per": 0.0,
 "spelling": null
 },
@@ -41087,6 +43085,12 @@
 "per": 0.0,
 "spelling": null
 },
+"un crayon est long et fin|.": {
+"h": "8bbc46cbb9f747a9",
+"say": "Un crayon est long et fin !",
+"per": 0.0,
+"spelling": null
+},
 "un déchet c'est ce qu'on ne peut plus utiliser un emballage vide un mouchoir sale|.": {
 "h": "21a58b4e1344dfe2",
 "say": "Un déchet, c'est ce qu'on ne peut plus utiliser, un emballage vide, un mouchoir sale…",
@@ -41097,6 +43101,12 @@
 "h": "e51f7f38aa4e5627",
 "say": "Un déchet, c'est ce qu'on ne peut plus utiliser.",
 "per": 0.0,
+"spelling": null
+},
+"un drap n'est pas un emballage pas dans le bac jaune|.": {
+"h": "9a5aa51cc8153dd1",
+"say": "Un drap n'est pas un emballage : pas dans le bac jaune.",
+"per": 0.034,
 "spelling": null
 },
 "un énorme nuage de cendres grises monte dans le ciel|.": {
@@ -41135,6 +43145,12 @@
 "per": 0.0,
 "spelling": null
 },
+"un lac c'est plein d'eau|.": {
+"h": "99306c90a9e73984",
+"say": "Un lac, c'est plein d'eau.",
+"per": 0.0,
+"spelling": null
+},
 "un manchot sur la lave|?": {
 "h": "bf753d6da88afec4",
 "say": "Un manchô sur la lave ?",
@@ -41147,10 +43163,28 @@
 "per": 0.0,
 "spelling": null
 },
+"un matelas dans le bac jaune|?": {
+"h": "f24bce51ad61b783",
+"say": "Un matelas dans le bac jaune ?",
+"per": 0.062,
+"spelling": null
+},
 "un nounours dans la cheminée|?": {
 "h": "b6c32f62576dd087",
 "say": "Un nounourse dans la cheminée ?",
 "per": 0.059,
+"spelling": null
+},
+"un nuage de vapeur la lave est si chaude que l'eau de mer se met à bouillir|.": {
+"h": "e1d5161dab2a9241",
+"say": "Un nuage de vapeur : la lave est si chaude que l'eau de mer se met à bouillir !",
+"per": 0.0,
+"spelling": null
+},
+"un nuage est tout rond et tout léger|.": {
+"h": "95b3b7d63b9f0787",
+"say": "Un nuage est tout rond et tout léger !",
+"per": 0.0,
 "spelling": null
 },
 "un œuf frais coule au fond de l'eau|.": {
@@ -41159,10 +43193,28 @@
 "per": 0.0,
 "spelling": null
 },
+"un petit peu et il en reprend s'il a encore faim rien à jeter|.": {
+"h": "ce6382c734eb43f1",
+"say": "Un petit peu, et il en reprend s'il a encore faim : rien à jeter !",
+"per": 0.0,
+"spelling": null
+},
+"un petit peu|.": {
+"h": "9ab147fe43e780f2",
+"say": "Un petit peu.",
+"per": 0.0,
+"spelling": null
+},
 "un poisson dans la poche de magma|?": {
 "h": "4459e8e858a4347a",
 "say": "Un poisson dans la poche de magma ?",
 "per": 0.0,
+"spelling": null
+},
+"un robinet qui goutte peut remplir dix grands seaux en une seule journée|.": {
+"h": "6e56e3f9bb812b69",
+"say": "Un robinet qui goutte peut remplir di grands seaux en une seule journée.",
+"per": 0.025,
 "spelling": null
 },
 "un short ne protège pas de la chaleur de la lave|.": {
@@ -41213,6 +43265,12 @@
 "per": 0.0,
 "spelling": null
 },
+"une brique a des coins bien droits|.": {
+"h": "e2981269e9dc22fb",
+"say": "Une brique a des coins bien droits !",
+"per": 0.0,
+"spelling": null
+},
 "une casquette protège du soleil pas des pierres|.": {
 "h": "964fb527c2b0b95f",
 "say": "Une casquette protège du soleil, pas des pierres !",
@@ -41237,10 +43295,34 @@
 "per": 0.0,
 "spelling": null
 },
+"une étoile a des pointes|.": {
+"h": "1ea54deddefc04c0",
+"say": "Une étoile a des pointes !",
+"per": 0.0,
+"spelling": null
+},
+"une feuille a deux côtés|.": {
+"h": "f03286ab977514c4",
+"say": "Une feuille a deux côtés !",
+"per": 0.0,
+"spelling": null
+},
 "une fois triés nos déchets ont une nouvelle vie une bouteille peut devenir un pull une canette un vélo|.": {
 "h": "23213a5a9ac4ef34",
 "say": "Une fois triés, nos déchets ont une nouvelle vie : une bouteille peut devenir un pull, une canette un vélo !",
 "per": 0.034,
+"spelling": null
+},
+"une fusée pour jouer|.": {
+"h": "175b1e4a0e8c23c0",
+"say": "Une fusée pour jouer !",
+"per": 0.0,
+"spelling": null
+},
+"une fusée|.": {
+"h": "102285bd053e1005",
+"say": "Une fusée.",
+"per": 0.0,
 "spelling": null
 },
 "une glace dans le cratère|?": {
@@ -41267,6 +43349,12 @@
 "per": 0.0,
 "spelling": null
 },
+"une montagne|.": {
+"h": "467967eadd57cce7",
+"say": "Une montagne.",
+"per": 0.0,
+"spelling": null
+},
 "une plume est bien trop douce|.": {
 "h": "7d72fdd68924d344",
 "say": "Une plume est bien trop douce !",
@@ -41285,9 +43373,27 @@
 "per": 0.0,
 "spelling": null
 },
+"une roue est ronde|.": {
+"h": "95466c3d4d58ac91",
+"say": "Une roue est ronde !",
+"per": 0.0,
+"spelling": null
+},
 "usine du verre|.": {
 "h": "a603a71604bfdae0",
 "say": "Usine du verre.",
+"per": 0.0,
+"spelling": null
+},
+"verres à laver|.": {
+"h": "ec35c26184e1aa6f",
+"say": "Verres à laver.",
+"per": 0.111,
+"spelling": null
+},
+"vide il est plein d'air il flotte|.": {
+"h": "e9bb53cdcfa2e7ec",
+"say": "Vide, il est plein d'air : il flotte.",
 "per": 0.0,
 "spelling": null
 },
@@ -42606,8 +44712,8 @@
 "spelling": null
 },
 "cherche d'abord ceux qui ne savent pas voler|.": {
-"h": "a11f263766f709f8",
-"say": "Cherche d'abord ceux qui ne savent pas voler.",
+"h": "95f33cd190c8e216",
+"say": "Cherche d'abord ceux qui ne save pas voler.",
 "per": 0.0,
 "spelling": null
 },
@@ -42708,8 +44814,8 @@
 "spelling": null
 },
 "cherche d'abord ceux qui savent voler|.": {
-"h": "99556c081073e684",
-"say": "Cherche d'abord ceux qui savent voler.",
+"h": "3ac5a1b41325127e",
+"say": "Cherche d'abord ceux qui save voler.",
 "per": 0.0,
 "spelling": null
 },
@@ -44228,6 +46334,12 @@
 "l'éléphant est un animal|.": {
 "h": "36ba6e202fc5f029",
 "say": "L'éléphant est un animal.",
+"per": 0.0,
+"spelling": null
+},
+"l'éléphant|.": {
+"h": "1a1147069649a8fd",
+"say": "L'éléphant.",
 "per": 0.0,
 "spelling": null
 },
@@ -49128,8 +51240,8 @@
 "spelling": null
 },
 "voilà ceux qui ne savent pas voler|.": {
-"h": "333efe7b195feab8",
-"say": "Voilà ceux qui ne savent pas voler.",
+"h": "9014c775d292966d",
+"say": "Voilà ceux qui ne save pas voler.",
 "per": 0.0,
 "spelling": null
 },
@@ -49230,8 +51342,8 @@
 "spelling": null
 },
 "voilà ceux qui savent voler|.": {
-"h": "517c2ba7b9d780e3",
-"say": "Voilà ceux qui savent voler.",
+"h": "a42163d86da2523c",
+"say": "Voilà ceux qui save voler.",
 "per": 0.0,
 "spelling": null
 },
@@ -50002,12 +52114,6 @@
 "say": "ca…",
 "per": 0.0,
 "spelling": "ca"
-},
-"ça|,": {
-"h": "d4b25d1a97904e19",
-"say": "Ça,",
-"per": 0.0,
-"spelling": null
 },
 "cabane commence par|,": {
 "h": "9e5cbeba53dcc83e",
@@ -57965,12 +60071,6 @@
 "per": 0.0,
 "spelling": null
 },
-"regarde bien sa forme|.": {
-"h": "7b50ad50eb27c31a",
-"say": "Regarde bien sa forme.",
-"per": 0.0,
-"spelling": null
-},
 "regarde celles qui restent|.": {
 "h": "900cbfdd744e86c1",
 "say": "Regarde celles qui restent.",
@@ -59369,6 +61469,18 @@
 "per": 0.0,
 "spelling": null
 },
+"0 et 4 ça fait 4|.": {
+"h": "e202b3e4b8fbff91",
+"say": "zéro et quatre, ça fait quatre.",
+"per": 0.0,
+"spelling": null
+},
+"0 et 5 ça fait 5|.": {
+"h": "42ace18b67c09109",
+"say": "zéro et cinq, ça fait cinq.",
+"per": 0.0,
+"spelling": null
+},
 "0|": {
 "h": "8323337d33564d3c",
 "say": "zéro",
@@ -60240,8 +62352,8 @@
 "spelling": null
 },
 "4|,": {
-"h": "96e9da5c69f91fce",
-"say": "quatre :",
+"h": "4bdedbed7ba37897",
+"say": "quatre,",
 "per": 0.0,
 "spelling": null
 },
@@ -60456,8 +62568,8 @@
 "spelling": null
 },
 "5|,": {
-"h": "60456a31140ebc99",
-"say": "cinq :",
+"h": "a6436a0aef09a8e6",
+"say": "cinq,",
 "per": 0.0,
 "spelling": null
 },
@@ -60648,8 +62760,8 @@
 "spelling": null
 },
 "6|,": {
-"h": "b21eff7826a401b0",
-"say": "sisse :",
+"h": "19651ffeb1eec662",
+"say": "sisse,",
 "per": 0.0,
 "spelling": null
 },
@@ -60816,8 +62928,8 @@
 "spelling": null
 },
 "7|,": {
-"h": "eeb13e74491965f7",
-"say": "sept :",
+"h": "a7a6b8a624e7fb5c",
+"say": "sept,",
 "per": 0.0,
 "spelling": null
 },
@@ -60918,8 +63030,8 @@
 "spelling": null
 },
 "8|,": {
-"h": "a6d3c98852a1d1a4",
-"say": "huite :",
+"h": "bda2db581662f675",
+"say": "huite,",
 "per": 0.0,
 "spelling": null
 },
@@ -61014,8 +63126,8 @@
 "spelling": null
 },
 "9|,": {
-"h": "68eab839045c9ce6",
-"say": "neuf :",
+"h": "8d6c7eb82b0a913d",
+"say": "neuf,",
 "per": 0.0,
 "spelling": null
 },
@@ -62051,15 +64163,93 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est au début de l'histoire|.": {
+"h": "a247fa67eb645c8f",
+"say": "c'est au début de l'histoire.",
+"per": 0.0,
+"spelling": null
+},
 "c'est comme sur un dé|.": {
 "h": "fb673a7cf410cbb1",
 "say": "c'est comme sur un dé.",
 "per": 0.0,
 "spelling": null
 },
+"c'est d'un seul côté|.": {
+"h": "ad5e2df600b75528",
+"say": "c'est d'un seul côté.",
+"per": 0.0,
+"spelling": null
+},
+"c'est dans un seul panier|.": {
+"h": "825edb0c3ad9076a",
+"say": "c'est dans un seul panier.",
+"per": 0.0,
+"spelling": null
+},
 "c'est déjà dans la maison|.": {
 "h": "048d9f57a74d60e4",
 "say": "c'est déjà dans la maison.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 0|.": {
+"h": "25d671f796bbbb41",
+"say": "c'est juste après le zéro.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 1|.": {
+"h": "d540fe8cfd86a947",
+"say": "c'est juste après le un.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 2|.": {
+"h": "05be99a31a7ed3c6",
+"say": "c'est juste après le deux.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 3|.": {
+"h": "4da7df570555def7",
+"say": "c'est juste après le trois.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 4|.": {
+"h": "17afaac0a7fd7905",
+"say": "c'est juste après le quatre.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 5|.": {
+"h": "61779e7d8230fd30",
+"say": "c'est juste après le cinq.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 6|.": {
+"h": "c3e71dce08c3167e",
+"say": "c'est juste après le sisse.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 7|.": {
+"h": "18fe69b06795234f",
+"say": "c'est juste après le sept.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 8|.": {
+"h": "ce0b97ac2367fde5",
+"say": "c'est juste après le huite.",
+"per": 0.0,
+"spelling": null
+},
+"c'est juste après le 9|.": {
+"h": "4036175f2d9452df",
+"say": "c'est juste après le neuf.",
 "per": 0.0,
 "spelling": null
 },
@@ -62117,15 +64307,69 @@
 "per": 0.0,
 "spelling": null
 },
+"c'est le gâteau de kiki|.": {
+"h": "c5809a84ddbe8d0a",
+"say": "c'est le gâteau de Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le gâteau de mona|.": {
+"h": "79d52318f74bb129",
+"say": "c'est le gâteau de Mona.",
+"per": 0.0,
+"spelling": null
+},
 "c'est le nénuphar qui brille|.": {
 "h": "f55da9e532651d6a",
 "say": "C'est le nénuphar qui brille.",
 "per": 0.0,
 "spelling": null
 },
+"c'est le nombre de biscuits que kiki croque|.": {
+"h": "59dc32313ada6d79",
+"say": "c'est le nombre de biscuits que Kiki croque.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le nombre de grenouilles qui arrivent|.": {
+"h": "469f057cfb6eb79e",
+"say": "c'est le nombre de grenouilles qui arrivent.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le nombre de grenouilles qui plongent|.": {
+"h": "561b80cb8a7110a5",
+"say": "c'est le nombre de grenouilles qui plongent.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le nombre de pommes qu'il cueille|.": {
+"h": "7bf87ac3fa80dbf5",
+"say": "c'est le nombre de pommes qu'il cueille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est le nombre de pommes qu'il donne|.": {
+"h": "5bf9b89f19fe1bcb",
+"say": "c'est le nombre de pommes qu'il donne.",
+"per": 0.0,
+"spelling": null
+},
 "c'est le panier qui brille|.": {
 "h": "9bae4d4d4f8c1491",
 "say": "C'est le panier qui brille.",
+"per": 0.0,
+"spelling": null
+},
+"c'est pour tout le monde|.": {
+"h": "2c1fc8466eb16b22",
+"say": "c'est pour tout le monde.",
+"per": 0.0,
+"spelling": null
+},
+"c'est sur un seul nénuphar|.": {
+"h": "80fd55af68e3df9a",
+"say": "c'est sur un seul nénuphar.",
 "per": 0.0,
 "spelling": null
 },
@@ -62669,6 +64913,36 @@
 "per": 0.0,
 "spelling": null
 },
+"ce sont les gâteaux de kiki|.": {
+"h": "5a31fe84306e1b8b",
+"say": "ce sont les gâteaux de Kiki.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont les gâteaux de mona|.": {
+"h": "1a76ee0d12cf91e1",
+"say": "ce sont les gâteaux de Mona.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont tous les biscuits|.": {
+"h": "26bf943196e1ea8a",
+"say": "ce sont tous les biscuits.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont tous les bonbons|.": {
+"h": "6c5c50283897aadd",
+"say": "ce sont tous les bonbons.",
+"per": 0.0,
+"spelling": null
+},
+"ce sont tous les gâteaux|.": {
+"h": "4744a215ece055e1",
+"say": "ce sont tous les gâteaux.",
+"per": 0.0,
+"spelling": null
+},
 "chacun a 1 biscuit c'est juste|.": {
 "h": "48bb384d999ef42d",
 "say": "Chacun a un biscuit, c'est juste.",
@@ -62975,9 +65249,21 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le 1|,": {
+"h": "25184c61fd7b6fb0",
+"say": "Cherche le un :",
+"per": 0.143,
+"spelling": null
+},
 "cherche le 10 compte depuis le 0 en montrant chaque nénuphar|.": {
 "h": "7afe2337e4b53ceb",
 "say": "Cherche le disse : compte depuis le zéro, en montrant chaque nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le 10|,": {
+"h": "6d4b9244ad40ff75",
+"say": "Cherche le disse :",
 "per": 0.0,
 "spelling": null
 },
@@ -62987,9 +65273,21 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le 2|,": {
+"h": "a0c8b8cbe8235741",
+"say": "Cherche le deux :",
+"per": 0.0,
+"spelling": null
+},
 "cherche le 3 compte depuis le 0 en montrant chaque nénuphar|.": {
 "h": "f35e4233c4ff1271",
 "say": "Cherche le trois, compte depuis le zéro, en montrant chaque nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le 3|,": {
+"h": "c71880f0a792b1d8",
+"say": "Cherche le trois :",
 "per": 0.0,
 "spelling": null
 },
@@ -62999,9 +65297,21 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le 4|,": {
+"h": "3abecfa4759203ef",
+"say": "Cherche le quatre :",
+"per": 0.0,
+"spelling": null
+},
 "cherche le 5 compte depuis le 0 en montrant chaque nénuphar|.": {
 "h": "68ce37880b2053f7",
 "say": "Cherche le cinq : compte depuis le zéro, en montrant chaque nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le 5|,": {
+"h": "6408d5c15c530e49",
+"say": "Cherche le cinq :",
 "per": 0.0,
 "spelling": null
 },
@@ -63011,9 +65321,21 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le 6|,": {
+"h": "580a9475e5a385d8",
+"say": "Cherche le sisse :",
+"per": 0.0,
+"spelling": null
+},
 "cherche le 7 compte depuis le 0 en montrant chaque nénuphar|.": {
 "h": "706ae43a74ab3792",
 "say": "Cherche le sept, compte depuis le zéro, en montrant chaque nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le 7|,": {
+"h": "d30500c054a3b830",
+"say": "Cherche le sept :",
 "per": 0.0,
 "spelling": null
 },
@@ -63023,9 +65345,21 @@
 "per": 0.0,
 "spelling": null
 },
+"cherche le 8|,": {
+"h": "2416ff79cb5d1b2c",
+"say": "Cherche le huite :",
+"per": 0.0,
+"spelling": null
+},
 "cherche le 9 compte depuis le 0 en montrant chaque nénuphar|.": {
 "h": "e8a29b402ca9dcc2",
 "say": "Cherche le neuf : compte depuis le zéro, en montrant chaque nénuphar.",
+"per": 0.0,
+"spelling": null
+},
+"cherche le 9|,": {
+"h": "f564357cc827a795",
+"say": "Cherche le neuf :",
 "per": 0.0,
 "spelling": null
 },
@@ -63419,6 +65753,12 @@
 "per": 0.0,
 "spelling": null
 },
+"compte depuis le 0|,": {
+"h": "867e6bcfcc273bc8",
+"say": "compte depuis le zéro,",
+"per": 0.0,
+"spelling": null
+},
 "compte encore les oranges une par une puis écris le nombre|.": {
 "h": "7d8cd6b46749c8b9",
 "say": "Compte encore les oranges, une par une, puis écris le nombre.",
@@ -63458,6 +65798,12 @@
 "compte les bonds avec ton doigt un|.": {
 "h": "8081a3a3e5002ae0",
 "say": "Compte les bonds avec ton doigt, un.",
+"per": 0.0,
+"spelling": null
+},
+"compte les bonds avec ton doigt|,": {
+"h": "362cdf3a19ef4826",
+"say": "Compte les bonds avec ton doigt :",
 "per": 0.0,
 "spelling": null
 },
@@ -63785,6 +66131,12 @@
 "per": 0.0,
 "spelling": null
 },
+"dans le panier bleu|,": {
+"h": "5794e866add69bc9",
+"say": "Dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
 "dans le panier orange il y en a 10|.": {
 "h": "1a18bb1af4cbfe26",
 "say": "Dans le panier orange, il y en a disse.",
@@ -63851,6 +66203,12 @@
 "per": 0.0,
 "spelling": null
 },
+"dans le panier orange|,": {
+"h": "18076728ce671eef",
+"say": "Dans le panier orange,",
+"per": 0.0,
+"spelling": null
+},
 "de 2 en 2 0 2 4|.": {
 "h": "8054be69c661e450",
 "say": "De deux en deux, zéro, deux, quatre…",
@@ -63863,9 +66221,27 @@
 "per": 0.0,
 "spelling": null
 },
+"de 2 en 2|,": {
+"h": "550f8723e2402a17",
+"say": "De deux en deux :",
+"per": 0.0,
+"spelling": null
+},
 "de l'autre côté il y en a autant|.": {
 "h": "f57e45004589d790",
 "say": "De l'autre côté, il y en a autant.",
+"per": 0.0,
+"spelling": null
+},
+"de l'autre côté|,": {
+"h": "4cf636533e453d6d",
+"say": "De l'autre côté,",
+"per": 0.0,
+"spelling": null
+},
+"deux|,": {
+"h": "ab5511739e8be7e4",
+"say": "deux,",
 "per": 0.0,
 "spelling": null
 },
@@ -64070,6 +66446,12 @@
 "elle fait 4 bonds en avant|.": {
 "h": "fccc94649536246c",
 "say": "Elle fait quatre bonds en avant.",
+"per": 0.0,
+"spelling": null
+},
+"en montrant chaque nénuphar|.": {
+"h": "8ccfe920cc742eca",
+"say": "en montrant chaque nénuphar.",
 "per": 0.0,
 "spelling": null
 },
@@ -64598,6 +66980,12 @@
 "et encore 4 bonds|,": {
 "h": "8783a92d6ceaf3ec",
 "say": "et encore quatre bonds,",
+"per": 0.0,
+"spelling": null
+},
+"et juste après|,": {
+"h": "7d9962b5501673cd",
+"say": "et juste après :",
 "per": 0.0,
 "spelling": null
 },
@@ -66827,6 +69215,60 @@
 "per": 0.0,
 "spelling": null
 },
+"il y en a 10|.": {
+"h": "8793302cd3bef279",
+"say": "il y en a disse.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 2|.": {
+"h": "4b494d11fbf6b0f9",
+"say": "il y en a deux.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 3|.": {
+"h": "022d368e828bf93f",
+"say": "il y en a trois.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 4|.": {
+"h": "36c92175fd643c67",
+"say": "il y en a quatre.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 5|.": {
+"h": "7a99795fffe474f9",
+"say": "il y en a cinq.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 6|.": {
+"h": "76d5cab742576071",
+"say": "il y en a sisse.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 7|.": {
+"h": "c735e4999d406694",
+"say": "il y en a sept.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 8|.": {
+"h": "41f26d79fad40669",
+"say": "il y en a huite.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a 9|.": {
+"h": "2b01bac6cade0b42",
+"say": "il y en a neuf.",
+"per": 0.0,
+"spelling": null
+},
 "il y en a assez dans le panier pour en redonner un à chacun|.": {
 "h": "c63fc8a790103afc",
 "say": "Il y en a assez dans le panier pour en redonner un à chacun !",
@@ -66839,6 +69281,12 @@
 "per": 0.0,
 "spelling": null
 },
+"il y en a autant|.": {
+"h": "227e3ffca6fc402b",
+"say": "il y en a autant.",
+"per": 0.0,
+"spelling": null
+},
 "il y en a moins que ça|.": {
 "h": "de8278993e63836c",
 "say": "Il y en a moins que ça.",
@@ -66848,6 +69296,18 @@
 "il y en a plus que ça|.": {
 "h": "0ba13cb8800c3b49",
 "say": "Il y en a plus que ça.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a un|.": {
+"h": "375e6df5fde43868",
+"say": "il y en a un.",
+"per": 0.0,
+"spelling": null
+},
+"il y en a une|.": {
+"h": "fd2f463b1d3f3b78",
+"say": "il y en a une.",
 "per": 0.0,
 "spelling": null
 },
@@ -67049,6 +69509,12 @@
 "per": 0.0,
 "spelling": null
 },
+"la grenouille arrive sur le 0|.": {
+"h": "3c7ccf56082de819",
+"say": "La grenouille arrive sur le zéro.",
+"per": 0.0,
+"spelling": null
+},
 "la grenouille arrive sur le 1|.": {
 "h": "83a949e54ab7baa8",
 "say": "La grenouille arrive sur le un.",
@@ -67175,6 +69641,48 @@
 "per": 0.0,
 "spelling": null
 },
+"la grenouille recule de 2 en 2 en partant du 10|.": {
+"h": "64677059baa8f5a1",
+"say": "La grenouille recule de deux en deux, en partant du disse.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 4|.": {
+"h": "5b4bef7a33f947a4",
+"say": "La grenouille recule de deux en deux, en partant du quatre.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 5|.": {
+"h": "5391cfe67f16ccf3",
+"say": "La grenouille recule de deux en deux, en partant du cinq.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 6|.": {
+"h": "7f72e16d9dcbb2cd",
+"say": "La grenouille recule de deux en deux, en partant du sisse.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 7|.": {
+"h": "7a3fac3e7ad92b59",
+"say": "La grenouille recule de deux en deux, en partant du sept.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 8|.": {
+"h": "85e1d93045b124c8",
+"say": "La grenouille recule de deux en deux, en partant du huite.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille recule de 2 en 2 en partant du 9|.": {
+"h": "1ebcd70a845bb8f4",
+"say": "La grenouille recule de deux en deux, en partant du neuf.",
+"per": 0.0,
+"spelling": null
+},
 "la grenouille saute de 2 en 2 en partant du 0|.": {
 "h": "4a6f21f2974d9d01",
 "say": "La grenouille saute de deux en deux, en partant du zéro.",
@@ -67184,6 +69692,36 @@
 "la grenouille saute de 2 en 2 en partant du 1|.": {
 "h": "14997d14c6859655",
 "say": "La grenouille saute de deux en deux, en partant du un.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille saute de 2 en 2 en partant du 2|.": {
+"h": "731bc89c3565f2e5",
+"say": "La grenouille saute de deux en deux, en partant du deux.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille saute de 2 en 2 en partant du 3|.": {
+"h": "8541963ac6bd81e9",
+"say": "La grenouille saute de deux en deux, en partant du trois.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille saute de 2 en 2 en partant du 4|.": {
+"h": "c4d5bb69d67c4454",
+"say": "La grenouille saute de deux en deux, en partant du quatre.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille saute de 2 en 2 en partant du 5|.": {
+"h": "8bb021c543402304",
+"say": "La grenouille saute de deux en deux, en partant du cinq.",
+"per": 0.0,
+"spelling": null
+},
+"la grenouille saute de 2 en 2 en partant du 6|.": {
+"h": "bf51139fe1441817",
+"say": "La grenouille saute de deux en deux, en partant du sisse.",
 "per": 0.0,
 "spelling": null
 },
@@ -67235,6 +69773,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 1|,": {
+"h": "b7de1b175fd5e1d4",
+"say": "Le un,",
+"per": 0.0,
+"spelling": null
+},
 "le 1|.": {
 "h": "4fbcbe3bf246c3da",
 "say": "le un !",
@@ -67244,6 +69788,12 @@
 "le 10 c'est juste après le 9|.": {
 "h": "ac45721689767568",
 "say": "Le disse, c'est juste après le neuf.",
+"per": 0.0,
+"spelling": null
+},
+"le 10|,": {
+"h": "64dcd6727f518a6c",
+"say": "Le disse,",
 "per": 0.0,
 "spelling": null
 },
@@ -67313,6 +69863,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 2|,": {
+"h": "7805555a83a9dea9",
+"say": "Le deux,",
+"per": 0.0,
+"spelling": null
+},
 "le 2|.": {
 "h": "57d509d6ff981016",
 "say": "le deux !",
@@ -67343,6 +69899,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 3|,": {
+"h": "01d157e87c3918e4",
+"say": "Le trois,",
+"per": 0.0,
+"spelling": null
+},
 "le 3|.": {
 "h": "1d6f25fcf83dd11d",
 "say": "le trois !",
@@ -67352,6 +69914,12 @@
 "le 4 c'est juste après le 3|.": {
 "h": "5ebacafd7f2a9b0e",
 "say": "Le quatre, c'est juste après le trois.",
+"per": 0.0,
+"spelling": null
+},
+"le 4|,": {
+"h": "5c9584c7ecd171ad",
+"say": "Le quatre,",
 "per": 0.0,
 "spelling": null
 },
@@ -67367,6 +69935,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 5|,": {
+"h": "41a72233505c6cd9",
+"say": "Le cinq,",
+"per": 0.0,
+"spelling": null
+},
 "le 5|.": {
 "h": "4fc3ec0c1881c455",
 "say": "le cinq !",
@@ -67376,6 +69950,12 @@
 "le 6 c'est juste après le 5|.": {
 "h": "a24794ac8f817134",
 "say": "Le sisse, c'est juste après le cinq.",
+"per": 0.0,
+"spelling": null
+},
+"le 6|,": {
+"h": "43594ed6420eaa74",
+"say": "Le sisse,",
 "per": 0.0,
 "spelling": null
 },
@@ -67391,6 +69971,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 7|,": {
+"h": "51c3ba1c7dbb5330",
+"say": "Le sept,",
+"per": 0.0,
+"spelling": null
+},
 "le 7|.": {
 "h": "abb3e81da7b51dab",
 "say": "le sept !",
@@ -67403,6 +69989,12 @@
 "per": 0.0,
 "spelling": null
 },
+"le 8|,": {
+"h": "f73026973662afb3",
+"say": "Le huite,",
+"per": 0.0,
+"spelling": null
+},
 "le 8|.": {
 "h": "9c9497510759d3bd",
 "say": "le huite !",
@@ -67412,6 +70004,12 @@
 "le 9 c'est juste après le 8|.": {
 "h": "87bda90bca8369d0",
 "say": "Le neuf, c'est juste après le huite.",
+"per": 0.0,
+"spelling": null
+},
+"le 9|,": {
+"h": "719d5e4f59b2f62a",
+"say": "Le neuf,",
 "per": 0.0,
 "spelling": null
 },
@@ -68024,6 +70622,12 @@
 "lis les nombres juste avant et juste après 8|?": {
 "h": "c9070d96463a3d12",
 "say": "Lis les nombres juste avant et juste après, huite… ?…",
+"per": 0.0,
+"spelling": null
+},
+"lis les nombres juste avant|": {
+"h": "e6b9ceecd7f86557",
+"say": "Lis les nombres juste avant",
 "per": 0.0,
 "spelling": null
 },
@@ -72953,6 +75557,12 @@
 "per": 0.0,
 "spelling": null
 },
+"trois|,": {
+"h": "eb490c1de00743f9",
+"say": "trois,",
+"per": 0.0,
+"spelling": null
+},
 "trouve une autre façon|.": {
 "h": "e6dd6e19ede0f70c",
 "say": "Trouve une autre façon.",
@@ -73184,6 +75794,12 @@
 "un seul dans le panier bleu|,": {
 "h": "49ea33167f87aefe",
 "say": "un seul dans le panier bleu,",
+"per": 0.0,
+"spelling": null
+},
+"un|,": {
+"h": "379192ae6af0cbd6",
+"say": "un,",
 "per": 0.0,
 "spelling": null
 },

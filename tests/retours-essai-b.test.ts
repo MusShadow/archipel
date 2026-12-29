@@ -15,6 +15,7 @@ const { GOURMANDISES, partage, voiceLines: partageLignes } = await import("../sr
 const dechets = await import("../src/activities/dechets");
 const { DART } = await import("../src/activities/dechets_art");
 const { imageImagier } = await import("../src/imagier");
+const { ELEMENTS } = await import("../src/illustrations");
 
 const { makeTri, THINGS } = _triData;
 const NATIONAL = { papiers: "jaune", cuisine: "marron", couleurs: "nationales" } as const;
@@ -96,7 +97,8 @@ function manches<I>(mod: { generate: (lv: number, ctx: any) => I; objets?: (it: 
 describe("flotte ou coule, le marché, le goûter : plus d'objets, à tour de rôle", () => {
   test("flotte ou coule : 37 objets, chacun son image et sa phrase ; une expérience nouvelle à chaque fois", () => {
     expect(OBJETS.length).toBeGreaterThanOrEqual(37);
-    for (const o of OBJETS) expect(imageImagier(o.e)).toBeTruthy();
+    // (une image de l'imagier, ou un dessin de l'atelier : la balle de tennis, la pastèque entière)
+    for (const o of OBJETS) expect([o.nom, !!(imageImagier(o.e) ?? ELEMENTS[`flotte/${o.e}`])]).toEqual([o.nom, true]);
     // le pronom suit le nom : « La bouée : est-ce qu'elle flotte… », « Le marteau : est-ce qu'il flotte… »
     const lignes = new Set(flotteLignes().map((x) => x.text));
     for (const o of OBJETS) {

@@ -1,8 +1,9 @@
 // Île des Nombres — « Les nénuphars » : la grenouille saute sur la ligne des nombres de 0 à 10.
-// Repérer un nombre, trouver celui qui manque, avancer, reculer, puis sauter de 2 en 2.
+// Repérer un nombre, trouver celui qui manque, avancer, reculer, puis sauter de 2 en 2 (depuis le 0, le 1 ou le 2 au début, puis, quand
+// l'enfant est à l'aise, depuis n'importe quel nombre, et enfin en reculant : livraison 6, lot 7).
 // Livraison 2 : étang, nénuphars et grenouille redessinés dans l'atelier (l'appli écrit les nombres par-dessus).
 import { image, imgHTML, srcDe } from "../design/dessins";
-import type { ActivityModule, Item, View } from "../host";
+import type { ActivityModule, Ctx, Item, View } from "../host";
 import { sfx } from "../services";
 import { glow, h, sleep } from "../ui";
 
@@ -11,6 +12,19 @@ interface PadItem extends Item { kind: Kind; start: number; steps: number; strid
 
 const MAX = 10;
 const bonds = (n: number) => `${n} bond${n > 1 ? "s" : ""}`;
+/** Les sauts de 2 en 2 possibles, de deux à quatre bonds : le départ, le nombre de bonds, et le sens (2 ou -2). */
+export const DEUX_EN_DEUX: { start: number; steps: number; stride: 2 | -2 }[] = [2, -2].flatMap((stride) =>
+  Array.from({ length: MAX + 1 }, (_, start) => start).flatMap((start) => [2, 3, 4].map((steps) => ({ start, steps, stride: stride as 2 | -2 })))
+    .filter((b) => b.start + b.stride * b.steps >= 0 && b.start + b.stride * b.steps <= MAX));
+/** Où en est l'enfant dans les sauts de 2 en 2 : il en a fait assez, et le moteur pense qu'il réussirait à peu près une fois sur deux un
+ *  saut de cette difficulté (1,3 depuis le 0 ; 2 en reculant). D'après la simulation, un enfant qui réussit sept fois sur dix part
+ *  d'ailleurs vers son douzième saut ; celui qui n'en réussit que quatre sur dix reste aux sauts du début. */
+const DUR = { zero: 1.3, ailleurs: 1.6, arriere: 2 };
+const aLAise = (ctx: Ctx, n: number, d: number) => { const s = ctx.profile.skills["NUM.LIGNE.BONDS"]; return !!s && s.n >= n && s.theta >= d; };
+const phraseBonds = (b: { start: number; steps: number; stride: number }) => `La grenouille ${b.stride > 0 ? "saute" : "recule"} de 2 en 2, en partant du ${b.start}. Où arrive-t-elle après ${bonds(b.steps)} ?`;
+/** L'aide 2 : le début de la suite, jamais l'arrivée. */
+const debutBonds = (b: { start: number; steps: number; stride: number }) => `De 2 en 2 : ${Array.from({ length: Math.min(3, b.steps) }, (_, i) => b.start + i * b.stride).join(", ")}…`;
+const suiteBonds = (b: { start: number; steps: number; stride: number }) => `Oui ! ${Array.from({ length: b.steps + 1 }, (_, i) => b.start + b.stride * i).join(", ")} : la grenouille arrive sur le ${b.start + b.stride * b.steps}.`;
 
 export const nenuphars: ActivityModule<PadItem> = {
   id: "nenuphars", title: "Les nénuphars", domain: "nombres", island: "nombres", host: "basile",
@@ -43,10 +57,9 @@ export const nenuphars: ActivityModule<PadItem> = {
       const steps = r.int(1, 3), start = r.int(steps + 1, MAX);
       return { kind, start, steps, stride: 1, target: start - steps, choices: [], skill: "NUM.LIGNE.MOINS", difficulty: 0.7 + 0.1 * steps, form: "image", guess: 1 / 11, level, prompt: `La grenouille est sur le ${start}. Elle fait ${bonds(steps)} en arrière. Touche le nénuphar où elle arrive.` };
     }
-    const steps = r.int(2, 4), start = r.next() < 0.7 ? 0 : 1;
-    const target = Math.min(MAX, start + 2 * steps);
-    const n = (target - start) / 2;
-    return { kind, start, steps: n, stride: 2, target, choices: [], skill: "NUM.LIGNE.BONDS", difficulty: 1.3 + (start ? 0.3 : 0), form: "image", guess: 1 / 11, level, prompt: `La grenouille saute de 2 en 2, en partant du ${start}. Où arrive-t-elle après ${bonds(n)} ?` };
+    const arriere = aLAise(ctx, 10, DUR.arriere) && r.next() < 0.4, loin = arriere || (aLAise(ctx, 4, DUR.zero) && r.next() < 0.7);
+    const b = r.pick(DEUX_EN_DEUX.filter((x) => (arriere ? x.stride < 0 : x.stride > 0 && (loin ? x.start > 2 : x.start <= 2))));
+    return { kind, ...b, target: b.start + b.stride * b.steps, choices: [], skill: "NUM.LIGNE.BONDS", difficulty: arriere ? DUR.arriere : b.start === 0 ? DUR.zero : DUR.ailleurs, form: "image", guess: 1 / 11, level, prompt: phraseBonds(b) };
   },
 
   render(item, view) {
@@ -125,7 +138,7 @@ export const nenuphars: ActivityModule<PadItem> = {
     const path: number[] = [];
     const dir = item.kind === "moins" ? -1 : 1;
     for (let i = 1; i <= item.steps; i++) path.push(item.start + dir * i * item.stride);
-    if (step === 2) return item.kind === "bonds" ? `De 2 en 2 : ${[item.start, ...path.slice(0, 2)].join(", ")}…` : `Compte les bonds avec ton doigt : ${Array.from({ length: item.steps }, (_, i) => ["un", "deux", "trois", "quatre"][i]).join(", ")}.`;
+    if (step === 2) return item.kind === "bonds" ? debutBonds(item) : `Compte les bonds avec ton doigt : ${Array.from({ length: item.steps }, (_, i) => ["un", "deux", "trois", "quatre"][i]).join(", ")}.`;
     if (step === 3) { path.slice(0, -1).forEach((n) => { const p = pad(n); if (p) glow(p); }); return "Les nénuphars qui brillent sont les premiers bonds. Encore un !"; }
     const p = pad(item.target); if (p) glow(p);
     return `La grenouille arrive sur le ${item.target}.`;
@@ -136,8 +149,7 @@ export const nenuphars: ActivityModule<PadItem> = {
     if (item.kind === "manque") return `Oui, c'est ${item.target} !`;
     if (item.kind === "plus") return `Oui ! ${item.start} et encore ${bonds(item.steps)}, ça fait ${item.target}.`;
     if (item.kind === "moins") return `Oui ! ${item.start}, puis ${bonds(item.steps)} en arrière : ${item.target}.`;
-    const seq = Array.from({ length: item.steps + 1 }, (_, i) => item.start + 2 * i);
-    return `Oui ! ${seq.join(", ")} : la grenouille arrive sur le ${item.target}.`;
+    return suiteBonds(item);
   },
 
   sticker(summary) {
@@ -148,10 +160,16 @@ export const nenuphars: ActivityModule<PadItem> = {
   tip(item) {
     if (item.kind === "repere") return "demandez-lui de compter à voix haute en montrant chaque nénuphar.";
     if (item.kind === "manque") return "récitez ensemble la suite des nombres jusqu'au point d'interrogation.";
-    if (item.kind === "bonds") return "comptez de 2 en 2 en chuchotant le nombre sauté : 0, (1), 2, (3), 4…";
+    if (item.kind === "bonds") return item.stride < 0 ? "reculez de 2 en 2 en chuchotant le nombre sauté : 10, (9), 8, (7), 6…" : "comptez de 2 en 2 en chuchotant le nombre sauté : 0, (1), 2, (3), 4…";
     return "comptez les bonds sur vos doigts, sans recompter depuis le début : « 3… 4, 5 ».";
   },
 };
+
+// Toutes les phrases des sauts de 2 en 2 (pour la voix naturelle) : le hasard des séances simulées n'en verrait qu'une partie.
+export const voiceLines = (): { fam: string; text: string }[] => DEUX_EN_DEUX.flatMap((b) => [
+  { fam: "nenuphars:consigne", text: phraseBonds(b) }, { fam: "nenuphars:indice", text: debutBonds(b) }, { fam: "nenuphars:reussite", text: suiteBonds(b) },
+  { fam: "nenuphars:indice", text: `La grenouille arrive sur le ${b.start + b.stride * b.steps}.` },
+]);
 
 // Gommette de la grenouille, dans la matière de l'atelier (livraison 2).
 export const frogStickerSVG = () => imgHTML("gommettes/grenouille", "gommette", "display:block;width:100%;height:100%;object-fit:contain");

@@ -1,7 +1,7 @@
 {
- "clips": 12943,
- "octets": 94809699,
- "minutes": 369.3,
+ "clips": 13379,
+ "octets": 98415783,
+ "minutes": 383.5,
  "a_revoir": [
   {
    "key": "dos|.",
@@ -50,6 +50,12 @@
    "say": "Touche le honnze.",
    "heard": "Touche le 11.",
    "per": 0.25
+  },
+  {
+   "key": "octave répond soigne-toi bien avec un sourire|.",
+   "say": "Octave répond soigne-toi bien avec un sourire.",
+   "heard": "Octave répond<unk> Soigne-toi bien avec un sourire.<unk>",
+   "per": 0.207
   },
   {
    "key": "beurk surtout pas|.",

@@ -220,7 +220,64 @@ const GESTES_Q: { id: string; scene: string; d: number; prompt: string; clue: st
     why: "Une douche rapide utilise bien moins d'eau qu'un grand bain.", target: "douche",
     opts: { douche: { art: "🚿", label: "Une douche rapide" }, bain: { art: "🛁", label: "Un grand bain" } },
     retry: { bain: "Un grand bain, il faut le remplir tout entier : ça fait beaucoup d'eau !" } },
+  // Livraison 6, lot 7 : dix gestes de plus (sources dans le README)
+  { id: "fuite", scene: "robinet_goutte", d: 0.4, prompt: "Plic, ploc… Le robinet est fermé, mais il goutte encore. Que fait-on ?",
+    clue: "Goutte après goutte, ça fait beaucoup d'eau.",
+    why: "On le répare ! Un robinet qui goutte peut remplir dix grands seaux en une seule journée.", target: "reparer",
+    opts: { reparer: { art: "🔧", label: "On le répare" }, laisser: { art: "robinet_goutte", label: "On le laisse goutter" } },
+    retry: { laisser: "Toutes ces gouttes perdues ! En une journée, elles rempliraient dix grands seaux." } },
+  { id: "arroser", scene: "🌻", d: 0.7, prompt: "En été, quand vaut-il mieux arroser le jardin ?",
+    clue: "Quand il fait très chaud, l'eau s'envole en vapeur.",
+    why: "Le soir, quand il fait plus frais : l'eau a le temps d'aller jusqu'aux racines.", target: "soir",
+    opts: { soir: { art: "soir", label: "Le soir" }, midi: { art: "midi", label: "À midi, en plein soleil" } },
+    retry: { midi: "À midi, il fait si chaud qu'une partie de l'eau s'envole en vapeur !" } },
+  { id: "pluie", scene: "🪴", d: 0.6, prompt: "Comment arroser les plantes sans ouvrir le robinet ?",
+    clue: "Il y a de l'eau qui tombe du ciel…",
+    why: "Avec l'eau de pluie ! On la garde dans un grand tonneau.", target: "tonneau",
+    opts: { tonneau: { art: "tonneau", label: "Avec l'eau de pluie" }, tuyau: { art: "tuyau", label: "Avec le tuyau" } },
+    retry: { tuyau: "Au bout de ce tuyau, il y a un robinet ! Cherche l'eau qui tombe du ciel." } },
+  { id: "legumes", scene: "bassine", d: 0.6, prompt: "Octave a lavé ses carottes dans une bassine d'eau. Que peut-il faire de cette eau, pour ne pas la gaspiller ?",
+    clue: "Il y a juste un peu de terre dedans : quelqu'un d'autre en a besoin.",
+    why: "Il arrose les plantes : la même eau sert deux fois !", target: "plantes",
+    opts: { plantes: { art: "arroser", label: "Arroser les plantes" }, evier: { art: "evier", label: "La vider dans l'évier" } },
+    retry: { evier: "Attends ! Cette eau peut encore servir : les plantes ont soif." } },
+  { id: "plage", scene: "🏖️", d: 0.2, prompt: "À la plage, tu as fini ton goûter. Que fais-tu de l'emballage ?",
+    clue: "Le vent et les vagues emportent ce qui traîne sur le sable.",
+    why: "À la poubelle ! Sinon, le vent et les vagues l'emporteraient dans la mer, chez les poissons.", target: "poubelle",
+    opts: { poubelle: { art: "🗑️", label: "La poubelle" }, sable: { art: "plage_papier", label: "Je le laisse sur le sable" } },
+    retry: { sable: "Oh non ! La mer l'emporterait, et un poisson pourrait le manger." } },
+  { id: "huile", scene: "frites", d: 0.8, prompt: "Octave a fini de faire des frites. Que fait-il de la vieille huile ?",
+    clue: "En refroidissant, l'huile colle aux tuyaux.",
+    why: "Il la met dans une bouteille, pour la déchetterie : dans les tuyaux, elle ferait un gros bouchon.", target: "bouteille",
+    opts: { bouteille: { art: "bouteille_huile", label: "Dans une bouteille" }, evier: { art: "evier", label: "Dans l'évier" }, toilettes: { art: "🚽", label: "Dans les toilettes" } },
+    retry: { evier: "Surtout pas ! L'huile colle aux tuyaux et les bouche.", toilettes: "Surtout pas ! L'huile colle aux tuyaux et les bouche." } },
+  { id: "chasse", scene: "🚽", d: 0.3, prompt: "Tu as fait pipi. Sur quel bouton appuies-tu ?",
+    clue: "Pour un pipi, il ne faut pas beaucoup d'eau.",
+    why: "Le petit bouton : il fait couler deux fois moins d'eau. Le grand, c'est pour le caca !", target: "petit",
+    opts: { petit: { art: "bouton_petit", label: "Le petit bouton" }, grand: { art: "bouton_grand", label: "Le grand bouton" } },
+    retry: { grand: "Oh là là, toute cette eau pour un petit pipi ! Cherche l'autre bouton." } },
+  { id: "vaisselle", scene: "🍽️", d: 0.5, prompt: "Quand met-on en marche le lave-vaisselle ?",
+    clue: "Pour une assiette ou pour toute la vaisselle, il lui faut presque autant d'eau.",
+    why: "Quand il est bien plein : on lave tout en une seule fois !", target: "plein",
+    opts: { plein: { art: "lave_plein", label: "Quand il est plein" }, vide: { art: "lave_vide", label: "Quand il est presque vide" } },
+    retry: { vide: "Toute cette eau pour une seule assiette ! Mieux vaut attendre qu'il soit plein." } },
+  { id: "savon", scene: "🧼", d: 0.2, prompt: "Tu te laves les mains. Pendant que tu frottes avec le savon, que fais-tu du robinet ?",
+    clue: "Pendant qu'on frotte, on n'a pas besoin d'eau.",
+    why: "On le ferme pendant qu'on frotte, et on le rouvre pour rincer.", target: "ferme",
+    opts: { ferme: { art: "robinet_ferme", label: "Je le ferme" }, ouvert: { art: "robinet_ouvert", label: "Je le laisse couler" } },
+    retry: { ouvert: "Oh, toute cette eau qui coule pour rien ! On ferme le robinet, et on le rouvre pour rincer." } },
+  { id: "rue", scene: "🧃", d: 0.5, prompt: "Dans la rue, tu as fini ta brique de jus. Où la jettes-tu ?",
+    clue: "Quand il pleut, l'eau de la rue coule par les grilles, et elle peut aller jusqu'à la rivière.",
+    why: "Dans une poubelle ! Par la grille, la pluie pourrait l'emporter jusqu'à la rivière, puis jusqu'à la mer.", target: "poubelle",
+    opts: { poubelle: { art: "🗑️", label: "Dans une poubelle" }, grille: { art: "grille_rue", label: "Dans la grille" } },
+    retry: { grille: "Surtout pas ! Par cette grille, l'eau de pluie peut aller jusqu'à la rivière." } },
 ];
+
+// L'astuce du parent, quand elle ne parle pas de l'eau à économiser.
+const SALLE_DE_BAINS = "à la maison, montrez la poubelle de la salle de bains : les lingettes et les cotons-tiges vont là.";
+const PLAQUE = "en promenade, regardez les grilles au bord du trottoir : certaines villes y écrivent « Ici commence la mer ».";
+const ASTUCES_GESTES: Record<string, string> = { lingette: SALLE_DE_BAINS, toilettes: SALLE_DE_BAINS, plage: PLAQUE, rue: PLAQUE,
+  huile: "laissez refroidir l'huile de friture, versez-la dans une bouteille fermée, et déposez-la ensemble à la déchetterie." };
 
 // ---------- Présentations des chapitres (une fois par séance, tant que c'est nouveau) ----------
 export const INTROS: Record<string, { text: string; art: string }> = {
@@ -492,7 +549,7 @@ export const goutte: ActivityModule<GoutteItem> = {
       case "station": case "qui": return "certaines stations d'épuration se visitent lors de journées portes ouvertes.";
       case "ou": return "montrez une plaque d'égout dans la rue : en dessous coulent les eaux usées des maisons.";
       case "tour": return "regardez ensemble une histoire animée sur le cycle de l'eau, par exemple « Le cycle de l'eau » (8 minutes, pour la maternelle).";
-      default: return "à la maison, montrez la poubelle de la salle de bains : les lingettes et les cotons-tiges vont là.";
+      default: return ASTUCES_GESTES[item.key.slice(6)] ?? "avec un verre sous un robinet qui goutte, comptez ensemble le temps qu'il met à se remplir (et arrosez une plante avec).";
     }
   },
 };

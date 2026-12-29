@@ -406,7 +406,7 @@ async function partieApresPartie(m: Module, n: number, regle: boolean, parcours?
   }
   return { hier, sortes: Object.entries(prevu).map(([sorte, part]) => ({ sorte, part, reste: (vu[sorte] ?? 0) / tot, differents: differents[sorte].size })) };
 }
-const RECENTES = ["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"], ANCIENNES = ["dechets", "flotte", "goutte", "nenuphars", "theatre", "volcan"];
+const RECENTES = ["calendrier", "cassetetes", "corps", "defis", "espace", "horloge", "miroir", "orchestre"], ANCIENNES = ["chants", "dechets", "flotte", "goutte", "lis", "nenuphars", "theatre", "volcan"];
 test("partie après partie, dans les activités de la livraison 6, chaque sorte d'exercice garde la place que son niveau lui donne", async () => {
   const { ACTIVITIES } = await import("../src/activities"); expect(ACTIVITIES.filter((m) => m.sorte).map((m) => m.id).sort()).toEqual([...RECENTES, ...ANCIENNES].sort());
   for (const m of ACTIVITIES.filter((m) => RECENTES.includes(m.id))) for (const [n, parcours] of [[m.maxLevel, undefined], [3, undefined], [1, "premiers"], [2, "premiers"]] as const) {
@@ -416,7 +416,7 @@ test("partie après partie, dans les activités de la livraison 6, chaque sorte 
     expect([m.id, n, parcours, "revenus du lendemain", hier]).toEqual([m.id, n, parcours, "revenus du lendemain", 0]);
   }
 }, 60000);
-test("dans six activités plus anciennes aussi, à chaque niveau : sans la règle, une sorte s'effaçait ; et rien ne revient du lendemain plus qu'avant", async () => {
+test("dans huit activités plus anciennes aussi, à chaque niveau : sans la règle, une sorte s'effaçait ; et rien ne revient du lendemain plus qu'avant", async () => {
   const { ACTIVITIES } = await import("../src/activities"), effacees: string[] = [];
   for (const m of ACTIVITIES.filter((m) => ANCIENNES.includes(m.id))) for (let n = 1; n <= m.maxLevel; n++) {
     const avec = await partieApresPartie(m, n, true, undefined, 120), sans = await partieApresPartie(m, n, false, undefined, 120);
@@ -435,3 +435,14 @@ test("l'astuce du parent : jamais un « ? » ou un « : » seul au début d'une 
 });
 
 withDom("après ces tests, la vraie voix est remise : les fichiers suivants s'en servent", () => { expect([speech.say, speech.stop]).toEqual([vraieVoix.say, vraieVoix.stop]); });
+
+// Tous les fichiers de tests tournent dans le même processus : un fichier qui garde l'écran simulé empêche les suivants de le prendre, et
+// leurs tests d'écran sont sautés sans bruit (constaté le 29 décembre 2026 : soixante-trois tests sautés).
+test("chaque fichier de tests rend l'écran simulé qu'il a pris", async () => {
+  const { readdirSync, readFileSync } = await import("node:fs"), { join } = await import("node:path"); let n = 0;
+  for (const f of readdirSync(import.meta.dir).filter((x) => x.endsWith(".test.ts"))) {
+    const code = readFileSync(join(import.meta.dir, f), "utf8"); if (!code.includes("GlobalRegistrator" + ".register(")) continue;
+    n++; expect([f, /afterAll\(\(\) => \w+\?\.unregister\(\)\)|await GlobalRegistrator\.unregister\(\)/.test(code)]).toEqual([f, true]);
+  }
+  expect(n).toBeGreaterThan(20);
+});

@@ -73,7 +73,7 @@ describe("générateurs d'exercices", () => {
               expect(it.target).toBeGreaterThanOrEqual(0); expect(it.target).toBeLessThanOrEqual(10);
               if (it.kind === "plus") expect(it.target).toBe(it.start + it.steps);
               if (it.kind === "moins") expect(it.target).toBe(it.start - it.steps);
-              if (it.kind === "bonds") expect(it.target).toBe(it.start + 2 * it.steps);
+              if (it.kind === "bonds") { expect(Math.abs(it.stride)).toBe(2); expect(it.target).toBe(it.start + it.stride * it.steps); }
             }
             if (mod.id === "bip") {
               expect(shortestOk(it)).toBe(true);

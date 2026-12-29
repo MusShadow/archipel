@@ -93,6 +93,15 @@ const CACHEES: { who: Who; e: string; s: string; emo: Emo; not: Emo[]; jeu: stri
   { who: "kiki", e: "🎲", s: "Kiki a perdu au jeu. Elle dit « bravo » à son amie avec un sourire. Mais dans son cœur, comment se sent-elle ?", emo: "decu", not: ["joie", "peur"], jeu: "cache-jeu" },
   { who: "rico", e: "💉", s: "Rico va chez le docteur pour un vaccin. Il ne pleure pas et il dit que tout va bien. Mais dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"], jeu: "cache-vaccin" },
   { who: "octave", e: "🎂", s: "Octave n'est pas invité à l'anniversaire de son copain. Il dit « pas grave ». Mais dans son cœur, comment se sent-il ?", emo: "triste", not: ["joie", "surprise"], jeu: "cache-anniversaire" },
+  // Livraison 6, lot 7 : huit histoires de plus (cinq, c'était trop peu : la même revenait une partie sur deux)
+  { who: "pico", e: "🧺", s: "Pico a une toute petite sœur. Tout le monde la regarde, et personne ne regarde Pico. Il sourit pour faire plaisir. Mais dans son cœur, comment se sent-il ?", emo: "triste", not: ["joie", "surprise"], jeu: "cache-bebe" },
+  { who: "mona", e: "🎤", s: "Mona va chanter toute seule devant ses amis. Elle dit « je suis prête » avec un sourire, mais sa voix tremble un peu. Dans son cœur, comment se sent-elle ?", emo: "peur", not: ["joie", "colere"], jeu: "cache-chanson" },
+  { who: "basile", e: "🧁", s: "Rico a mangé le gâteau de Basile sans lui demander. Basile dit « ce n'est pas grave » avec un petit sourire. Mais dans son cœur, comment se sent-il ?", emo: "colere", not: ["joie", "peur"], jeu: "cache-gateau" },
+  { who: "kiki", e: "🚗", s: "Maman s'en va en voiture. Kiki lui fait coucou avec un grand sourire. Elle aurait voulu que maman reste. Dans son cœur, comment se sent-elle ?", emo: "triste", not: ["joie", "surprise"], jeu: "cache-maman" },
+  { who: "rico", e: "🛝", s: "Rico est tout en haut du grand toboggan. Il crie « même pas peur ! » en riant, mais ses jambes tremblent. Dans son cœur, comment se sent-il ?", emo: "peur", not: ["joie", "colere"], jeu: "cache-toboggan" },
+  { who: "octave", e: "☎️", s: "Octave attend Basile pour jouer au ballon. Dring ! Basile est malade : il ne viendra pas. Octave répond « soigne-toi bien » avec un sourire. Mais dans son cœur, comment se sent-il ?", emo: "decu", not: ["joie", "peur"], jeu: "cache-telephone" },
+  { who: "plume", e: "🖼️", s: "Plume a fait un beau dessin pour Pico. Pico le pose sans le regarder, et part jouer. Plume dit « ce n'est rien » avec un sourire. Mais dans son cœur, comment se sent-elle ?", emo: "triste", not: ["joie", "surprise"], jeu: "cache-dessin" },
+  { who: "pico", e: "🛝", s: "Pico attend son tour au toboggan. Kiki passe devant lui. Il dit « vas-y » avec un petit sourire. Mais dans son cœur, comment se sent-il ?", emo: "colere", not: ["joie", "peur"], jeu: "cache-tour" },
 ];
 
 // Les phrases des exercices « visage » (lot C) : Pico en entier, plus seulement son visage.

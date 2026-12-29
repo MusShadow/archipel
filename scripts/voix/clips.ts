@@ -23,16 +23,16 @@ const packOf = (src: string) => ISLAND[src.split(":")[0]] ?? "commun";
 const COUPE = /\s+(?=(?:ou|et|est sur)\s)/u, COUPE_LIS = /\s+(?=(?:ou|et|est sur|est sous|est dans)\s)/u;
 const fragments = (clause: string, f = "") => clause.split(f.startsWith("lis:") ? COUPE_LIS : COUPE);
 
-interface Clip { key: string; text: string; packs: Set<string>; fams: Set<string> }
+interface Clip { key: string; text: string; fams: Set<string> }
 const clips = new Map<string, Clip>();
 function addClip(text: string, final: boolean, src: string) {
   const toks = tokenize(text);
   if (!toks.length) return;
   const key = keyOf(final ? finalize(toks) : toks);
-  const c = clips.get(key) ?? { key, text, packs: new Set<string>(), fams: new Set<string>() };
+  const c = clips.get(key) ?? { key, text, fams: new Set<string>() };
   // Même clé, plusieurs écritures : on garde celle qui s'exclame (« Oui ! » plutôt que « Oui. »).
   if (/!/.test(text) && !/!/.test(c.text)) c.text = text;
-  c.packs.add(packOf(src)); c.fams.add(src);
+  c.fams.add(src);
   clips.set(key, c);
 }
 
@@ -104,20 +104,30 @@ const OUT = process.env.OUT ?? join(root, "voix/clips.json");
 const previous: { key: string; text: string; say: string; pack: string; words: number; fams: string[] }[] = (() => {
   try { return process.env.KEEP === "0" ? [] : JSON.parse(readFileSync(OUT, "utf8")); } catch { return []; }
 })();
-// Sauf pour les activités qui donnent la liste complète de leurs phrases (voiceLines) : un clip absent y est périmé.
+const avant = new Map(previous.map((c) => [c.key, c]));
+// Sauf pour les activités qui donnent la liste complète de leurs phrases (voiceLines) : un clip absent y est périmé, à moins que la
+// phrase se dise encore, entière (sa famille est passée « en morceaux » par le hasard du tirage) : l'enregistrement d'une traite reste.
+// (Une famille mise en morceaux exprès, elle, ne garde pas ses phrases entières : l'appli les préférerait.)
+const encoreDites = new Set(units.filter((u) => !EN_MORCEAUX.test(u.src[0])).flatMap((u) => u.sents.map(keyFinal)));
 const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:", "chiffres:", "ecrire:", "sons:", "corps:", "espace:", "horloge:", "calendrier:", "miroir:", "orchestre:", "cassetetes:", "defis:"];
-const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && !c.fams.every((f) => COMPLETE.some((x) => f.startsWith(x)))
+const complete = (f: string) => COMPLETE.some((x) => f.startsWith(x));
+const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && (encoreDites.has(c.key) || !c.fams.every(complete))
   && !c.fams.some((f) => syllabeSeule(c.text, f))
   // les anciennes phrases des « visages » du théâtre (lot C : Pico en entier) : remplacées
   && !(c.fams.every((f) => f.startsWith("theatre:")) && /^(Touche le visage|Oui, ce visage|Ce visage-là|Cherche celui qui|Un visage)/.test(c.text))
   // les anciennes phrases du jeu des syllabes qui finissaient par une syllabe sans pause (« Touche u. ») : remplacées
   // (seulement les phrases finies : « Togo commence par : » et « go : », en suspens, sont de vrais morceaux)
   && !(c.fams.some(familleSyllabes) && c.key.endsWith("|.") && c.text.trim().split(/\s+/).length > 1 && seule(c.text.replace(/[\s.!?,:;…«»]+$/u, "").split(/\s+/).pop()!)));
+// Les familles d'une phrase : celles de cet inventaire, et celles d'avant, que le hasard n'a peut-être pas retrouvées cette fois.
+const familles = (c: Clip) => [...new Set([...c.fams, ...(avant.get(c.key)?.fams ?? []).filter((f) => !complete(f))])].sort();
+// Une phrase dite sur deux îles va dans le paquet commun, et y reste. L'île est celle d'aujourd'hui, pas le nom de l'ancien paquet : une
+// activité qui change d'île emmène ses phrases.
+const paquet = (c: Clip) => { const p = new Set(familles(c).map(packOf)); return p.size === 1 && avant.get(c.key)?.pack !== "commun" ? [...p][0] : "commun"; };
 const out = [...kept.map((c) => ({ ...c })), ...[...clips.values()].map((c) => ({
   key: c.key, text: c.text, say: spoken(c.text),
-  pack: c.packs.size === 1 ? [...c.packs][0] : "commun",
+  pack: paquet(c),
   words: c.key.split("|")[0].split(" ").length,
-  fams: [...c.fams].sort(),
+  fams: familles(c),
 }))].sort((a, b) => a.pack.localeCompare(b.pack) || a.key.localeCompare(b.key, "fr"));
 writeFileSync(OUT, JSON.stringify(out, null, 1));
 if (kept.length) console.log(`${kept.length} clips gardés de la liste précédente (phrases rares pas tirées cette fois)`);

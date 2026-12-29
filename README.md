@@ -978,6 +978,75 @@ sur les tracés de l'essai (page `#essai-trace`).
   aide) ; parcours `tests/e2e/defis.py` (au doigt, en paysage et en portrait, avec des exercices tirés au hasard à chaque niveau).
 - Pour les tests de bout en bout : `__archipelTest.defis = [{ kind: "maison", n: 5 }]` impose les prochains exercices.
 
+### Lot 7, 1re partie : de nouveaux exercices là où il en manquait
+
+À la demande du propriétaire (24 décembre 2026), avant les métiers :
+
+- **La règle des sortes sur « Les chants de Mona » et « Lis et trouve »** (`sorte`, `src/host.ts`) : la sorte d'exercice qui a peu
+  d'exercices différents perdait sa place au fil des parties. Mesuré en simulation (une partie par jour, de la treizième à la
+  quarante-cinquième) :
+
+  | Activité, niveau | Sorte | Part prévue | Avant | Avec la règle |
+  | --- | --- | --- | --- | --- |
+  | Les chants de Mona, 4 | le début des mots | 71 % | 33 % | 61 % |
+  | Lis et trouve, 3 | un mot seul | 19 % | 7 % | 15 % |
+  | Lis et trouve, 4 | « dans » | 20 % | 6 % | 19 % |
+
+  « Les sons de Mona » restent sans cette règle, exprès : elle y ralentirait l'apprentissage des sons (voir « Lot 6, 1re partie »).
+- **Cinquante-deux nouvelles questions, et vingt-quatre sauts de 2 en 2 de plus**, dans les sept sortes qui revenaient au bout de deux
+  parties environ :
+
+  | Activité | Sorte | Avant | Maintenant | Le même revient après (en moyenne) |
+  | --- | --- | --- | --- | --- |
+  | Le théâtre de Pico | l'émotion cachée derrière un sourire | 5 | 13 | 4,7 parties |
+  | Le voyage des déchets | faire moins de déchets | 6 | 14 | 3,7 |
+  | Le voyage des déchets | ce qui ne va dans aucune poubelle | 6 | 14 | 3,4 |
+  | Le voyage de la goutte | les bons gestes avec l'eau | 4 | 14 | 3,6 |
+  | Flotte ou coule ? | comparer deux objets | 4 | 14 | 6 |
+  | Les nénuphars | les sauts de 2 en 2 | 6 | 9, puis 30 | 2,6, puis 8 |
+  | Le volcan d'Octave | la lave qui refroidit | 8 | 16 | 4 |
+
+- **Au théâtre**, huit petites histoires jouées sur la scène : la petite sœur que tout le monde regarde, le micro, la voiture de maman
+  qui s'en va, le grand toboggan… Triste et déçu ne sont jamais proposés ensemble : trop proches.
+- **Une seule réponse se défend.** Quand un objet a deux bons endroits (le magasin et la déchetterie reprennent tous deux une ampoule),
+  l'autre n'est jamais proposé comme une erreur. Quand deux gestes se défendent, la question dit pourquoi on choisit (« pour faire moins
+  de déchets »). L'image ne donne pas la réponse : le jardin a la même fleur à midi et le soir. L'ampoule dessinée est une LED : les
+  anciennes, à filament ou halogènes, vont dans le bac gris (l'astuce le dit au parent).
+- **Comparer deux objets** : l'un flotte, l'autre coule, comme quand ils sont seuls dans le bassin. L'aide dit quoi regarder pour ces
+  deux-là : ce qu'il y a dedans, en quoi c'est fait, lequel est le plus lourd dans la main.
+- **Les nénuphars** : « de 2 en 2 » part d'abord du 0, du 1 ou du 2 (neuf sauts) ; ensuite de n'importe quel nombre, puis en reculant
+  (trente sauts), quand l'enfant en réussit assez. D'après la simulation, celui qui réussit sept fois sur dix part d'ailleurs vers son
+  douzième saut ; celui qui réussit quatre fois sur dix reste aux sauts du début.
+- Images : cinquante-huit dessins de l'atelier (`dechets_art.ts`, `goutte_art.ts`, `volcan_art.ts`, `flotte_art.ts`) et cinq images de
+  l'imagier. Voix : 436 clips nouveaux, et quelques mots que la voix disait mal, corrigés (`voix/prononciation.json`) : « tennis »
+  perdait son s, « ressemblent-elles » sa liaison. Couverture : 100 %.
+- Au passage, dans la fabrication de la voix (`scripts/voix/clips.ts`) : une phrase partagée par deux îles reste dans le paquet commun ;
+  une activité qui change d'île emmène ses phrases ; une phrase déjà enregistrée d'une traite ne repasse pas en morceaux au hasard d'un
+  inventaire. Une phrase des casse-têtes n'avait pas d'enregistrement (« La girafe. », quand on touche une image déjà rangée) : ajoutée.
+- Faits vérifiés :
+  - où vont les objets : [ADEME, bien jeter](https://agirpourlatransition.ademe.fr/particuliers/reduire-dechets/bien-jeter/actions-gestion-dechets) ;
+    l'huile de friture : [consoGlobe](https://www.consoglobe.com/dans-quelle-poubelle-jeter), et ce qu'elle fait dans les tuyaux :
+    [État de Genève](https://www.ge.ch/taxonomy/term/4013/) ;
+  - les ampoules se rapportent en magasin : [ministère de l'Écologie](https://www.ecologie.gouv.fr/je-veux-savoir-faire-mes-ampoules-et-tubes) ;
+    mais pas les anciennes, à filament ou halogènes : [INRS](https://inrs.fr/dam/inrs/CataloguePapier/DMT/TI-TP-12.pdf) ;
+  - l'eau de la maison : [ADEME, comment économiser l'eau](https://agirpourlatransition.ademe.fr/particuliers/maison/economies-denergie-deau/secheresses-comment-economiser-leau)
+    (un robinet qui goutte perd jusqu'à des centaines de litres par jour ; arroser quand il fait frais),
+    [Futura](https://www.futura-sciences.com/planete/questions-reponses/eau-economiser-eau-chez-soi-4141/) (la chasse d'eau à deux boutons :
+    3 ou 6 litres),
+    [le dossier du gouvernement](https://www.info.gouv.fr/grand-dossier/preservons-notre-ressource-en-eau) (l'eau de pluie),
+    [ADEME](https://agirpourlatransition.ademe.fr/particuliers/economiser/eau/conseils-economie-eau-maison) ; les grilles de la rue, dont
+    l'eau peut aller jusqu'à la rivière, puis à la mer : [Futura, « Ici commence la mer »](https://www.futura-sciences.com/maison/definitions/batiment-regard-eaux-pluviales-10886/) ;
+  - la lave : le service des parcs américains, [lave cordée et tunnels](https://www.nps.gov/articles/000/lava-flow-forms.htm) ; l'USGS,
+    [ses formes, dont les coussins](https://pubs.usgs.gov/gip/volc/nature.html), [l'eau de mer qu'elle fait bouillir](https://www.usgs.gov/observatories/hvo/lava-entering-ocean),
+    [l'obsidienne et les outils](https://www.usgs.gov/observatories/yvo/news/yellowstones-tool-making-lava-flows) ; les orgues : Larousse et
+    Futura (« orgues basaltiques ») ;
+  - l'orange qui coule sans sa peau : [une expérience à refaire à la maison](https://archive.fleet.org.au/blog/sinking-oranges/).
+- Tests : `tests/nouveaux_exercices.test.ts` (assez d'exercices par sorte ; le même qui ne revient qu'après trois parties au moins en
+  moyenne, sauf les neuf premiers sauts de 2 en 2 ; chaque dessin ; chaque question avec sa bonne réponse et ses fausses, écrites à la main et relues une à une ; les aides qui
+  suivent la vraie suite, dans les deux sens ; les sauts difficiles réservés à qui réussit) ; `tests/hote.test.ts` (la règle sur huit
+  activités plus anciennes) ; `tests/theatre-anime.test.ts` et le parcours `theatre` (les treize scènes, où chacun regarde ce que
+  l'histoire raconte).
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant

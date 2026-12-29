@@ -46,7 +46,7 @@ describe("chaque exercice du théâtre a sa scène", () => {
   test("toutes les situations : les onze « Comment se sent… ? », l'aide, l'émotion cachée, les goûts, « où va-t-il chercher ? », la boîte", () => {
     expect(TS.PIECES_THEATRE.cause.length).toBe(11);
     expect(TS.PIECES_THEATRE.aider.length).toBe(6);
-    expect(TS.PIECES_THEATRE.cachee.length).toBe(5);
+    expect(TS.PIECES_THEATRE.cachee.length).toBe(13);
     expect(TS.PIECES_THEATRE.desir.length).toBe(7);
     for (const jeu of JEUX) {
       const it = impose(jeu);
@@ -80,10 +80,27 @@ describe("chaque exercice du théâtre a sa scène", () => {
         if (p === "heros") continue;
         noms.add(p.nom);
         expect(p.svg && p.svg.length > 20, `${jeu} : ${p.nom}`).toBe(true);
+        // un accessoire que l'imagier n'a pas serait vide ou écrit en lettres (sauf le « ? » de la boîte)
+        expect(p.nom === "question" || !p.svg!.includes("<text"), `${jeu} : « ${p.nom} » n'a pas d'image`).toBe(true);
         for (const m of p.svg!.matchAll(href)) expect(existsSync(join(root, "public", m[1])), `${jeu} : ${m[1]}`).toBe(true);
       }
       for (const g of [...sp.gestes, ...(sp.apres ?? [])]) expect(noms.has(g.p), `${jeu} : geste de « ${g.p} »`).toBe(true);
     }
+  });
+
+  test("chacun est bien sur la scène ; dans l'émotion cachée, on regarde ce que l'histoire raconte, la voiture s'en va, le gâteau est mangé", () => {
+    const scene = (jeu: string) => TS.spectacle(role(impose(jeu)))!;
+    for (const jeu of JEUX) { const x = scene(jeu).heros.x; expect(x >= 40 && x <= 240, `${jeu} : le héros est en ${x}`).toBe(true); }
+    type S = ReturnType<typeof scene>;
+    const piece = (s: S, nom: string) => s.pieces.find((p) => p !== "heros" && p.nom === nom) as { svg?: string; pivot?: [number, number] };
+    const fin = (s: S, nom: string, cle: "x" | "o") => s.gestes.filter((g) => g.p === nom && g.vers[cle] !== undefined).at(-1)?.vers[cle];
+    // Kiki, Mona et Plume sont dessinées de profil, tournées vers la droite : « scale(-1 1) » les tourne vers la gauche
+    const versLaGauche = (s: S, nom: string) => /^<g transform="translate\([\d.]+ 0\) scale\(-1 1\)">/.test(piece(s, nom).svg!);
+    const maman = scene("cache-maman"); expect([maman.heros.flip, fin(maman, "voiture", "x")! < -100]).toEqual([true, true]);
+    const bebe = scene("cache-bebe"); expect([versLaGauche(bebe, "mona"), fin(bebe, "mona", "x"), fin(bebe, "basile", "x")]).toEqual([true, 0, 0]);
+    expect(versLaGauche(scene("cache-toboggan"), "mona")).toBe(true); expect(versLaGauche(scene("cache-tour"), "kiki")).toBe(false);
+    const gateau = scene("cache-gateau"); expect([fin(gateau, "gateau", "o"), fin(gateau, "rico", "x")! > 60]).toEqual([0, true]);
+    const fete = scene("cache-anniversaire"); expect([fin(fete, "pico", "x"), fin(fete, "mona", "x")]).toEqual([0, 0]);
   });
 
   test("la durée : la situation tient pendant que Plume la raconte ; la fin, pendant qu'elle félicite (4 s au plus, attendues)", () => {

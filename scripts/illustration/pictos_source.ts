@@ -8,6 +8,7 @@ import { ART } from "../../src/activities/goutte_art";
 import { DART, RUE, rueTrace } from "../../src/activities/dechets_art";
 import { TART } from "../../src/activities/tri_art";
 import { VART } from "../../src/activities/volcan_art";
+import { FART } from "../../src/activities/flotte_art";
 import { PICTO } from "../../src/activities/syllabes";
 import { CONTINENTS, continentPath } from "../../src/flags";
 
@@ -30,6 +31,7 @@ for (const [id, corps] of Object.entries(ART)) out[`goutte/${id}`] = carre(`gout
 for (const [id, corps] of Object.entries(DART)) out[`dechets/${id}`] = carre(`dechets/${id}`, corps);
 for (const [id, corps] of Object.entries(TART)) out[`tri/${id}`] = carre(`tri/${id}`, corps);
 for (const [id, corps] of Object.entries(VART)) out[`volcan/${id}`] = carre(`volcan/${id}`, corps);
+for (const [id, corps] of Object.entries(FART)) out[`flotte/${id}`] = carre(`flotte/${id}`, corps);
 // les mots du jeu des syllabes sans image juste dans l'imagier : le tipi et le domino (pas d'emoji), et midi (l'horloge
 // de l'imagier n'a ni chiffres ni graduations ; Plume dit « une horloge qui montre midi »)
 for (const id of ["tipi", "domino", "midi"]) out[`mots/${id}`] = carre(`mots/${id}`, PICTO[id]);

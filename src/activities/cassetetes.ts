@@ -686,7 +686,7 @@ export function voiceLines(): { text: string; fam: string }[] {
   dit("vrai", ph.vrai, ph.vraiMaintenant, ph.imagine, ph.vraiPetit, ph.rangeOui({}, "monte"), EN_VRAI.flatMap((e) => e.tailles.slice(1).map(([id]) => ph.vraiNon(CHOSE[id].nom))));
   for (const d of DUOS) dit("ensemble", ph.histoire, `Oui ! ${d.lien}`, [...d.aides], [d.a, d.b].flatMap((id) => [ph.ensemble(MOITIES[id].nom), ph.ca(MOITIES[id].nom)]));
   dit("boites", ph.prends, ph.boiteBrille, ph.boitesOui);
-  for (const [a, b] of [...DEUX_FAMILLES.facile, ...DEUX_FAMILLES.proche]) for (const [f, g] of [[a, b], [b, a]] as const) dit("boites", ph.boites(f, g), ph.boite(f), pourBoite(f, g).flatMap((c) => [estDe(c, f), ph.autreBoite(c.id, f)]));
+  for (const [a, b] of [...DEUX_FAMILLES.facile, ...DEUX_FAMILLES.proche]) for (const [f, g] of [[a, b], [b, a]] as const) dit("boites", ph.boites(f, g), ph.boite(f), pourBoite(f, g).flatMap((c) => [estDe(c, f), ph.autreBoite(c.id, f), `${Maj(c.nom)}.`]));
   dit("intrus", ph.intrus, ph.disLeNom, ph.ouIntrus, ph.intrusBrille);
   for (const x of INTRUS) dit("intrus", ph.lesAutres(x.trois), ph.trois_(x.trois), pourBoite(x.trois, x.intrus).map((c) => estDe(c, x.trois)), pourBoite(x.intrus, x.trois).map((c) => `Oui ! ${estDe(c, x.intrus)}`));
   dit("balance", textes(ph.peser), ph.monte, ph.descend, ph.regle, ph.regleLeger, textes(ph.quelPlateau), textes(ph.bonPlateau), ph.regardeBalance, ph.porte, ph.grandPasLourd, ph.difficile, ph.onPese, ph.cadeauMonte, ph.cadeauDescend, textes(ph.chercheCadeau), ph.cadeauBrille, A_PESER.map((x) => `Oui ! ${ph.cest(x.nom, x.pl)}`));

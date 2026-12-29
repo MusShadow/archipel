@@ -78,6 +78,9 @@ const efface = (p: string, de: number, ms = 300): Geste => ({ p, de, a: de + ms,
 // Marcher jusqu'à x (un décalage), en se dandinant ; porter un objet en marchant (sans tourner avec).
 const marche = (p: string, de: number, a: number, x: number, pas = 420): Geste => ({ p, de, a, vers: { x }, courbe: "lin", vague: { r: 2.5, y: 1.6, periode: pas } });
 const porte = (p: string, de: number, a: number, x: number, pas = 420): Geste => ({ p, de, a, vers: { x }, courbe: "lin", vague: { y: 1.6, periode: pas } });
+// Un tout petit dans un panier : on ne voit que ce qui dépasse du bord (bord : sa hauteur dans la scène).
+const dansLePanier = (nom: string, x: number, bord: number, figurine: string, ht: number): Piece =>
+  ({ nom, svg: `<defs><clipPath id="bord-${nom}"><rect x="${x - 40}" y="${bord - 60}" width="80" height="60"/></clipPath></defs><g clip-path="url(#bord-${nom})">${figurineSVG(figurine, x, bord + ht * 0.36, ht)}</g>`, pivot: [x, bord], etat: undefined });
 const fenetre = (x: number): Piece => objet("fenetre", "🪟", x, 50, 30, { centre: true });
 // Une bulle de pensée (sa petite queue en bas à gauche) et ce qu'elle contient, qui paraissent ensemble.
 const bulle = (x: number, y: number, taille = 42, etat: Partial<Etat> = { o: 0, s: 0.4 }): Piece =>
@@ -371,6 +374,71 @@ const CACHEES: Record<string, () => Brouillon> = {
     objet("ballon1", "🎈", 206, 96, 20, { etat: { x: -240 } }), objet("ballon2", "🎈", 140, 96, 20, { etat: { x: -215 } }),
     "heros",
   ], gestes: [marche("pico", 300, 2300, 0), porte("ballon1", 300, 2300, 0), marche("mona", 600, 2500, 0), porte("ballon2", 600, 2500, 0)] }),
+  // Livraison 6, lot 7. La petite sœur dort dans son panier ; Mona et Basile arrivent, et ne regardent qu'elle.
+  "cache-bebe": () => ({ fond: "maison", heros: { x: 58 }, pieces: [
+    fenetre(112), "heros", ami("basile", 142, { etat: { x: 170 } }), ami("mona", 232, { flip: true }),
+    objet("panier", "🧺", 188, 141, 36), dansLePanier("bebe", 188, 119, "figurines/pico-neutre", 44),
+    pense("coeur1", "❤", 168, 82, 12), pense("coeur2", "❤", 206, 78, 14),
+  ], gestes: [
+    marche("mona", 200, 1300, 0), marche("basile", 400, 1700, 0),
+    { p: "bebe", de: 1300, a: 3800, vers: { y: 0 }, courbe: "lin", vague: { r: 3, y: 1, periode: 700 } },
+    parait("coeur1", 1900), parait("coeur2", 2200),
+  ] }),
+  // Le micro est prêt, ses amis s'installent ; Mona tremble un tout petit peu.
+  "cache-chanson": () => ({ fond: "maison", heros: { x: 84 }, pieces: [
+    "heros",
+    { nom: "pied", svg: `<path d="M126 104V138M114 138.5H138" fill="none" stroke="#5B4A63" stroke-width="3.2" stroke-linecap="round"/>`, pivot: [126, 138] },
+    objet("micro", "🎤", 122, 96, 24, { centre: true }),
+    ami("pico", 186, { etat: { x: 110 } }), ami("rico", 212, { y: 126, ht: 62, etat: { x: 110 } }), ami("basile", 242, { etat: { x: 110 } }),
+  ], gestes: [
+    marche("pico", 200, 1200, 0), marche("rico", 350, 1350, 0), marche("basile", 500, 1500, 0),
+    { p: "heros", de: 1900, a: 4000, vers: { r: 0 }, courbe: "lin", vague: { r: 1.4, periode: 170 } },
+  ] }),
+  // Rico arrive, prend le gâteau, le mange, et s'en va.
+  "cache-gateau": () => ({ fond: "maison", heros: { x: 82 }, pieces: [
+    fenetre(150), "heros", ami("rico", 196), objet("gateau", "🧁", 140, 139, 26),
+  ], gestes: [
+    marche("rico", 200, 1300, 0), { p: "gateau", de: 1450, a: 1900, vers: { x: 38, y: -24 }, courbe: "sortie" },
+    { p: "gateau", de: 2000, a: 2500, vers: { s: 0.25, o: 0 }, courbe: "entree" },
+    { p: "rico", de: 1950, a: 2550, vers: { r: 0 }, courbe: "lin", vague: { r: 3, periode: 240 } },
+    marche("rico", 2850, 3950, 110),
+  ] }),
+  // La voiture s'en va ; Kiki fait coucou de la main.
+  "cache-maman": () => ({ fond: "jour", heros: { x: 204, flip: true }, pieces: [
+    objet("maison", "🏠", 250, 134, 44), "heros", objet("voiture", "🚗", 112, 139, 50), pense("coucou", "👋", 178, 70, 20),
+  ], gestes: [
+    parait("coucou", 500), { p: "coucou", de: 880, a: 3900, vers: { r: 0 }, courbe: "lin", vague: { r: 14, periode: 520 } },
+    { p: "voiture", de: 1100, a: 3500, vers: { x: -160 }, courbe: "entree", vague: { y: 0.8, periode: 260 } },
+  ] }),
+  // Tout en haut du toboggan, Rico tremble un peu ; en bas, ses amis l'attendent.
+  "cache-toboggan": () => ({ fond: "jour", heros: { x: 110, y: 85 }, pieces: [
+    "heros", objet("toboggan", "🛝", 142, 141, 86), ami("pico", 208), ami("mona", 244, { flip: true }),
+  ], gestes: [
+    marche("pico", 200, 1200, 0), marche("mona", 400, 1400, 0),
+    { p: "heros", de: 1500, a: 4000, vers: { r: 0 }, courbe: "lin", vague: { r: 1.6, periode: 170 } },
+  ] }),
+  // Il pense à leur partie de ballon ; le téléphone sonne : plus de partie.
+  "cache-telephone": () => ({ fond: "maison", heros: { x: 100 }, pieces: [
+    fenetre(222), "heros", objet("telephone", "☎️", 192, 140, 34, { pivot: [192, 140] }),
+    bulle(136, 54, 42), pense("partie", "⚽", 139, 51, 18), pense("non", "❌", 139, 51, 16),
+  ], gestes: [
+    parait("bulle", 200), parait("partie", 320),
+    { p: "telephone", de: 1300, a: 2100, vers: { r: 0 }, courbe: "lin", vague: { r: 6, periode: 110 } },
+    { p: "telephone", de: 2350, a: 3150, vers: { r: 0 }, courbe: "lin", vague: { r: 6, periode: 110 } },
+    parait("non", 3500, 400, "rebond"),
+  ] }),
+  // Plume tend son dessin ; Pico le pose par terre et part avec son ballon.
+  "cache-dessin": () => ({ fond: "maison", heros: { x: 74 }, pieces: [
+    fenetre(222), "heros", objet("dessin", "🖼", 122, 100, 30, { centre: true }), ami("pico", 188), objet("ballon", "⚽", 214, 137, 16, { etat: { x: 110 } }),
+  ], gestes: [
+    marche("pico", 200, 1300, 0), porte("ballon", 200, 1300, 0),
+    { p: "dessin", de: 1500, a: 2100, vers: { x: 34 }, courbe: "doux" }, { p: "dessin", de: 2300, a: 2700, vers: { x: 28, y: 25, r: 8 }, courbe: "chute" },
+    marche("pico", 2900, 4000, 110), porte("ballon", 2900, 4000, 110),
+  ] }),
+  // Pico attend devant le toboggan ; Kiki arrive de derrière et lui passe devant.
+  "cache-tour": () => ({ fond: "jour", heros: { x: 104 }, pieces: [
+    objet("toboggan", "🛝", 226, 141, 60), "heros", ami("kiki", 164, { y: 134, ht: 70, etat: { x: -200 } }),
+  ], gestes: [marche("kiki", 700, 2700, 0)] }),
 };
 
 // ---------------------------------------------------------------------------------------------------------------------
