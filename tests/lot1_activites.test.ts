@@ -367,6 +367,150 @@ describe("le tracé dans une activité", () => {
     expect(s.planche.enDemo).toBe(true);
     expect(s.aide(4)).toBe(PHRASES_TRACE.aide4("Mona"));
   });
+  // Validation finale de la livraison 6 (retour du propriétaire, 29 décembre) : un bouton pour refaire l'écriture quand le
+  // geste est raté.
+  const boutonRefaire = (stage: HTMLElement) => stage.querySelector<HTMLButtonElement>(".tr-refaire")!;
+  withDom("« Recommencer » efface l'encre et remontre le geste : ni erreur, ni aide ; la lettre refaite est réussie", () => {
+    const { stage, view, reponses, dit } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    const g = glyphe("N")!;
+    tracer(view, zone, g, { hote: "Mona", guide: "fort", demo: true });
+    const el = poser(stage), s = seanceDe(stage)!, b = boutonRefaire(stage);
+    expect(b.getAttribute("aria-label")).toBe("Recommencer");
+    // le premier trait est bon ; le deuxième est raté, mais assez près du modèle pour rester
+    trait(el, traitDe(g, 0));
+    trait(el, ([[30, 14], [48, 50], [60, 52]] as Pt[]).map(ecran));
+    expect(s.planche.encre).toHaveLength(2);
+    expect(s.planche.faits).toEqual([true, false]);
+    s.planche.arreterDemo();
+    b.click();
+    expect(s.planche.encre).toEqual([]);
+    expect(s.planche.faits).toEqual([false, false]);
+    expect(s.planche.enDemo).toBe(true); // le crayon remontre toute la lettre
+    expect(dit[dit.length - 1]).toBe(PHRASES_TRACE.recommence("Mona"));
+    expect(reponses).toEqual([]);
+    expect((view as { hintStep(): number }).hintStep()).toBe(0);
+    trait(el, traitDe(g, 0)); trait(el, traitDe(g, 1));
+    expect(reponses).toEqual([{ ok: true, retry: undefined }]);
+    // la lettre est réussie : le bouton ne fait plus rien
+    const n = dit.length;
+    b.click();
+    expect(dit).toHaveLength(n);
+    expect(s.planche.encre).toHaveLength(2);
+  });
+  withDom("« Recommencer » sur une lettre en révision (sans démonstration) : la feuille est blanche, à l'enfant de se souvenir", () => {
+    const { stage, view, dit } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    const g = glyphe("E")!;
+    tracer(view, zone, g, { hote: "Basile", guide: "leger" });
+    const el = poser(stage), s = seanceDe(stage)!;
+    trait(el, traitDe(g, 0));
+    boutonRefaire(stage).click();
+    expect(s.planche.encre).toEqual([]);
+    expect(s.planche.enDemo).toBe(false);
+    expect(s.planche.actif).toBe(true);
+    expect(dit).toEqual([PHRASES_TRACE.recommenceSeul]);
+  });
+  withDom("le doigt levé au coin du V, puis plus rien : Mona dit de continuer (le trait n'est pourtant pas fini)", async () => {
+    const { stage, view, dit } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    const vrai = globalThis.setTimeout, g = glyphe("V")!;
+    globalThis.setTimeout = ((f: () => void, ms = 0, ...a: never[]) => vrai(f, ms / 100, ...a)) as never; // cent fois plus vite
+    try {
+      tracer(view, zone, g, { hote: "Mona", guide: "fort" });
+      const el = poser(stage), t = traitDe(g, 0);
+      trait(el, t.slice(0, Math.floor(t.length / 2) + 1));
+      await new Promise((r) => vrai(r, 120));
+      expect(dit).toEqual([PHRASES_TRACE.continue]);
+    } finally { globalThis.setTimeout = vrai; }
+  });
+  withDom("la relance ne coupe jamais Plume : elle attend la fin de la phrase demandée ; une aide demandée l'annule", async () => {
+    const { speech } = await import("../src/services");
+    const vrai = globalThis.setTimeout, g = glyphe("V")!, parle = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(speech), "parle")!;
+    globalThis.setTimeout = ((f: () => void, ms = 0, ...a: never[]) => vrai(f, ms / 100, ...a)) as never;
+    let enCours = true;
+    Object.defineProperty(speech, "parle", { configurable: true, get: () => enCours });
+    try {
+      const { stage, view, dit } = scene();
+      const zone = document.createElement("div"); stage.appendChild(zone);
+      const s = tracer(view, zone, g, { hote: "Mona", guide: "fort" });
+      const el = poser(stage), t = traitDe(g, 0), jambe = t.slice(0, Math.floor(t.length / 2) + 1);
+      trait(el, jambe);
+      await new Promise((r) => vrai(r, 150));
+      expect(dit).toEqual([]); // l'enfant réécoute la consigne : on la laisse finir
+      enCours = false;
+      await new Promise((r) => vrai(r, 60));
+      expect(dit).toEqual([PHRASES_TRACE.continue]);
+      dit.length = 0; s.suivant(g);
+      trait(el, jambe); expect(s.aide(1)).toBe(PHRASES_TRACE.aide1);
+      await new Promise((r) => vrai(r, 120));
+      expect(dit).toEqual([]);
+    } finally { globalThis.setTimeout = vrai; delete (speech as unknown as Record<string, unknown>).parle; expect(Object.getOwnPropertyDescriptor(Object.getPrototypeOf(speech), "parle")).toEqual(parle); }
+  });
+  // Relecture indépendante (deuxième passage) : un S en cinq bouts, tout à l'encre, n'était jamais fini, et Plume disait qu'il
+  // manquait un trait.
+  const couper = (t: Pt[], n: number) => Array.from({ length: n }, (_, i) => t.slice(Math.round((i * (t.length - 1)) / n), Math.round(((i + 1) * (t.length - 1)) / n) + 1));
+  withDom("une lettre faite en petits bouts : on montre le geste sans compter d'erreur ; la deuxième fois, elle est acceptée", () => {
+    const { stage, view, dit, reponses } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    const g = glyphe("S")!, s = tracer(view, zone, g, { hote: "Mona", guide: "fort" });
+    const el = poser(stage), bouts = couper(traitDe(g, 0), 5);
+    bouts.forEach((b, i) => { expect(dit).toEqual([]); trait(el, b); expect(s.planche.encre).toHaveLength(i < 4 ? i + 1 : 0); });
+    expect(dit).toEqual([PHRASES_TRACE.bouts("Mona")]);
+    expect(s.planche.enDemo).toBe(true);
+    expect([s.fini, reponses.length]).toEqual([false, 0]);
+    for (const b of bouts) trait(el, b);
+    expect(s.fini).toBe(true);
+    expect(reponses.map((r) => r.ok)).toEqual([true]);
+  });
+  withDom("seuls les traits faits en petits bouts sont à refaire : les barres du E restent", () => {
+    const { stage, view, dit, reponses } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    const g = glyphe("E")!, s = tracer(view, zone, g, { hote: "Mona", guide: "fort" });
+    const el = poser(stage);
+    for (const b of couper(traitDe(g, 0), 6)) trait(el, b);
+    expect(dit).toEqual([]); // il reste les barres : on ne dit rien tant qu'il manque un trait
+    for (const i of [1, 2, 3]) trait(el, traitDe(g, i));
+    expect(dit).toEqual([PHRASES_TRACE.bouts("Mona")]);
+    expect(s.planche.faits).toEqual([false, true, true, true]);
+    expect(s.planche.encre).toHaveLength(3);
+    trait(el, traitDe(g, 0));
+    expect(s.fini).toBe(true);
+    expect(reponses.map((r) => r.ok)).toEqual([true]);
+  });
+  withDom("« Recommencer » repart de zéro : les traits trop loin d'avant ne comptent plus", () => {
+    const { stage, view, reponses } = scene();
+    const zone = document.createElement("div"); stage.appendChild(zone);
+    tracer(view, zone, glyphe("I")!, { hote: "Mona", guide: "fort" });
+    const el = poser(stage), loin: Pt[] = [[8, 100], [20, 104], [30, 108]];
+    trait(el, loin); trait(el, loin);
+    boutonRefaire(stage).click();
+    trait(el, loin); trait(el, loin);
+    expect(reponses).toEqual([]);
+  });
+  withDom("le bouton est là pour tout ce qui se trace : une lettre, une lettre attachée, un mot, le prénom, un chiffre ; le prénom ne reprend que la lettre en cours", () => {
+    const { stage, view, reponses } = scene();
+    const base = { level: 1, prompt: "", guide: "fort", demo: false } as const;
+    for (const it of [{ kind: "tracer", cible: "N" }, { kind: "cursive", cible: "e" }, { kind: "mot", cible: "lune" }]) {
+      stage.replaceChildren();
+      ecrire.render({ ...base, ...it } as never, view);
+      expect({ it: it.kind, n: stage.querySelectorAll(".tr-refaire").length }).toEqual({ it: it.kind, n: 1 });
+    }
+    stage.replaceChildren();
+    chiffres.render({ ...base, kind: "tracer", n: 12, fruit: "poire" } as never, view);
+    expect(stage.querySelectorAll(".tr-refaire")).toHaveLength(1);
+    stage.replaceChildren();
+    ecrire.render({ ...base, kind: "prenom", cible: "prenom", texte: "LOU", caracteres: ["L", "O", "U"] } as never, view);
+    const el = poser(stage), l = glyphe("L")!;
+    trait(el, traitDe(l, 0)); trait(el, traitDe(l, 1));
+    expect(seanceDe(stage)!.glyphe.id).toBe("O"); // la première lettre est faite
+    trait(el, traitDe(glyphe("O")!, 0).slice(0, 40));
+    boutonRefaire(stage).click();
+    expect(seanceDe(stage)!.glyphe.id).toBe("O");
+    expect(seanceDe(stage)!.planche.encre).toEqual([]);
+    expect(stage.querySelectorAll(".ec-case.fait")).toHaveLength(1);
+    expect(reponses).toEqual([]);
+  });
   withDom("une activité rendue : la planche, la consigne, et les aides passent par la séance de tracé", () => {
     const { stage, view } = scene();
     const it = ecrire.generate(1, ctx(4) as never);

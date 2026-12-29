@@ -1,7 +1,7 @@
 // Île des Énigmes — « Le chemin de Bip » : programmer un petit robot avec des flèches, puis trouver le bug.
 import type { Rng } from "../core";
 import { calqueSVG, image, imgHTML, srcDe, vignette } from "../design/dessins";
-import type { ActivityModule, Item, View } from "../host";
+import type { ActivityModule, Ctx, Item, View } from "../host";
 import { sfx } from "../services";
 import { glow, h, icon, sleep } from "../ui";
 
@@ -59,6 +59,14 @@ const describe = (p: Dir[]) => {
   return parts.join(", puis ");
 };
 
+const CONSIGNE: Record<Kind, string> = {
+  prog: "Aide Bip à aller jusqu'à l'étoile. Ajoute des flèches, puis appuie sur le bouton vert pour le faire avancer.",
+  debug: "Oh non, une flèche du programme de Bip se trompe ! Fais avancer Bip dans ta tête, et touche la flèche qui n'est pas bonne.",
+};
+const BONNE = "Celle-là est bonne. Fais avancer Bip flèche par flèche, et regarde où il se trompe.";
+const RATE = { bump: "Oups, Bip s'est cogné ! Regarde où, et change la flèche.", loin: "Bip ne s'est pas arrêté sur l'étoile. Ajoute ou enlève une flèche." };
+const commence = (p: Dir[]) => `Commence par ${describe(p)}.`, programme = (p: Dir[]) => `Le programme, c'est : ${describe(p)}. Appuie sur le bouton vert.`;
+
 function puzzle(level: number, r: Rng): { cols: number; rows: number; start: number; goal: number; rocks: number[]; solution: Dir[] } {
   const cols = 5, rows = level >= 4 ? 5 : 4;
   for (let tries = 0; tries < 400; tries++) {
@@ -99,7 +107,7 @@ export const bip: ActivityModule<BipItem> = {
     const p = puzzle(debug ? 3 : level, r);
     if (!debug) {
       return { kind: "prog", ...p, program: [], target: "goal", choices: [], fixes: {}, skill: "ENIG.PROGRAMMES", difficulty: -0.4 + 0.25 * p.solution.length + 0.2 * turns(p.solution), form: "manipulation", guess: 0, level,
-        prompt: "Aide Bip à aller jusqu'à l'étoile. Ajoute des flèches, puis appuie sur le bouton vert pour le faire avancer." };
+        prompt: CONSIGNE.prog };
     }
     const program = p.solution.slice();
     const i = r.int(0, program.length - 1);
@@ -114,7 +122,7 @@ export const bip: ActivityModule<BipItem> = {
       }
     });
     return { kind: "debug", ...p, program, target: String(i), choices: program.map((_, k) => String(k)), fixes, skill: "ENIG.DEBUG", difficulty: 1.2 + 0.05 * program.length, form: "symbole", guess: 1 / program.length, level,
-      prompt: "Oh non, une flèche du programme de Bip se trompe ! Fais avancer Bip dans ta tête, et touche la flèche qui n'est pas bonne." };
+      prompt: CONSIGNE.debug };
   },
 
   render(item, view) {
@@ -156,7 +164,7 @@ export const bip: ActivityModule<BipItem> = {
           const fix = item.fixes[String(k)];
           const ok = !!fix;
           if (ok) { const fixed = item.program.slice(); fixed[k] = fix; b.innerHTML = arrowHTML(fix, "#1E7A50"); await run(fixed); }
-          view.answer(ok, b, ok ? undefined : "Celle-là est bonne. Fais avancer Bip flèche par flèche, et regarde où il se trompe.");
+          view.answer(ok, b, ok ? undefined : BONNE);
         });
         slots.appendChild(b);
       });
@@ -188,7 +196,7 @@ export const bip: ActivityModule<BipItem> = {
       const res = await run(prog);
       running = false;
       if (res === "ok") view.answer(true, go);
-      else view.answer(false, go, res === "bump" ? "Oups, Bip s'est cogné ! Regarde où, et change la flèche." : "Bip ne s'est pas arrêté sur l'étoile. Ajoute ou enlève une flèche.");
+      else view.answer(false, go, res === "bump" ? RATE.bump : RATE.loin);
     });
     pad.append(undo, go);
     view.stage.appendChild(pad);
@@ -209,11 +217,11 @@ export const bip: ActivityModule<BipItem> = {
       const el = view.stage.querySelector<HTMLElement>(`[data-t="${item.target}"]`); if (el) glow(el);
       return "C'est la flèche qui brille qui se trompe.";
     }
-    if (step === 2) return `Commence par ${describe(item.solution.slice(0, item.solution.findIndex((d) => d !== item.solution[0]) === -1 ? item.solution.length : item.solution.findIndex((d) => d !== item.solution[0])))}.`;
+    if (step === 2) { const tourne = item.solution.findIndex((d) => d !== item.solution[0]); return commence(tourne < 0 ? item.solution : item.solution.slice(0, tourne)); }
     if (step === 3) { pathCells.forEach((pc) => cell(pc)?.classList.add("path")); return "Les cases en pointillés montrent le chemin. Compte-les."; }
     (view.stage.querySelector(".bipgrid") as any)?._fill?.(item.solution);
     const go = view.stage.querySelector<HTMLElement>(".round.ok"); if (go) glow(go);
-    return `Le programme, c'est : ${describe(item.solution)}. Appuie sur le bouton vert.`;
+    return programme(item.solution);
   },
 
   success(item) {
@@ -234,3 +242,27 @@ export const bip: ActivityModule<BipItem> = {
 
 // La gommette : Bip dessiné (atelier : scripts/illustration/personnages.py), dans sa pastille lilas.
 export const bipStickerSVG = () => `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="38" r="33" fill="#E6DAC4"/><circle cx="35" cy="35" r="33" fill="#fff" stroke="#E4D9C5" stroke-width="1.5"/><circle cx="35" cy="35" r="27" fill="#E6DEFA"/>${image("bip-content") ? calqueSVG("bip-content", 7.8, 1.6, 0.225) : `<g transform="translate(15 13) scale(0.67)">${BIP.replace('style="display:block;width:100%;height:100%"', 'width="60" height="60"')}</g>`}</svg>`;
+
+/** Toutes les phrases de l'activité (pour la voix naturelle) : un programme se dit morceau par morceau, au début, au milieu ou à la fin. */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string | null | undefined) => { if (text && !vu.has(text)) { vu.add(text); out.push({ fam: `bip:${fam}`, text }); } };
+  const vue = { stage: { querySelector: () => null, querySelectorAll: () => [] } } as unknown as View;
+  for (const kind of ["prog", "debug"] as const) {
+    const it = { kind, cols: 5, rows: 5, start: 0, goal: 1, rocks: [], solution: ["droite"], program: [], target: "0", choices: [], fixes: {}, prompt: CONSIGNE[kind] } as unknown as BipItem;
+    add("consigne", it.prompt); add("reussite", bip.success!(it));
+    for (const s of [2, 3, 4]) add("indice", bip.hint(it, s, vue));
+    add("gommette", bip.sticker({ items: 5, firstTry: 5, helped: 0, errors: 0, last: it, learned: [] }, {} as Ctx).reason);
+  }
+  for (const t of [BONNE, RATE.bump, RATE.loin]) add("erreur", t);
+  // une grille de cinq cases : quatre flèches de suite au plus dans la même direction
+  const suite = (d: Dir, n: number) => Array<Dir>(n).fill(d);
+  DIRS.forEach((d, i) => {
+    const autre = DIRS[(i + 1) % 4];
+    for (let n = 1; n <= 4; n++) {
+      add("indice", commence(suite(d, n)));
+      for (const p of [suite(d, n), [...suite(d, n), autre], [autre, ...suite(d, n)], [autre, ...suite(d, n), autre]]) add("indice", programme(p));
+    }
+  });
+  return out;
+}

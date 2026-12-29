@@ -514,6 +514,26 @@ describe("ce que l'enfant voit et entend", () => {
       expect(p.sons?.i).toBeUndefined();
     } finally { window.matchMedia = media; app.data = avant; }
   });
+  withDom("la leçon : « Recommencer » pendant la quatrième aide rend la lettre à l'enfant ; elle n'est notée que quand elle est faite", async () => {
+    const { app } = await import("../src/app"), { defaultData } = await import("../src/services"), { seanceDe } = await import("../src/activities/trace_commun");
+    const avant = app.data; app.data = defaultData();
+    const media = window.matchMedia; window.matchMedia = (() => ({ matches: true, addEventListener() {}, removeEventListener() {} })) as never;
+    try {
+      const p = profil(0), dits: string[] = [];
+      const sc = sons.ouverture!(ctx(p, 1), async (t: string) => { dits.push(t); })!;
+      document.body.replaceChildren(sc.el);
+      for (const n of [1, 2, 3, 4]) sc.indice!(n);
+      expect(seanceDe(sc.el)!.planche.enDemo).toBe(true);
+      sc.el.querySelector<HTMLElement>(".tr-refaire")!.click(); // « On recommence ! Regarde Mona, puis à toi. »
+      await new Promise((r) => setTimeout(r, 2500)); // la nouvelle démonstration est finie : on attend l'enfant
+      expect(p.sons?.a?.vu).toBeUndefined();
+      expect(sc.texte).toContain("⟨a⟩");
+      expect(seanceDe(sc.el)!.fini).toBe(false);
+      sc.indice!(4); // l'aide, laissée finir, trace la lettre comme avant
+      for (let i = 0; i < 60 && !p.sons?.a?.vu; i++) await new Promise((r) => setTimeout(r, 100));
+      expect(p.sons?.a?.vu).toBeGreaterThan(0);
+    } finally { window.matchMedia = media; app.data = avant; }
+  });
   test("après l'exercice, le suivi du son avance : montré, retrouvé, ou recule après une erreur", () => {
     const p = profil(0), c = ctx(p, 1);
     const it = (kind: string, cible: string) => ({ kind, cible }) as never;

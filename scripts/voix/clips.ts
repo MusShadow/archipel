@@ -109,7 +109,8 @@ const avant = new Map(previous.map((c) => [c.key, c]));
 // phrase se dise encore, entière (sa famille est passée « en morceaux » par le hasard du tirage) : l'enregistrement d'une traite reste.
 // (Une famille mise en morceaux exprès, elle, ne garde pas ses phrases entières : l'appli les préférerait.)
 const encoreDites = new Set(units.filter((u) => !EN_MORCEAUX.test(u.src[0])).flatMap((u) => u.sents.map(keyFinal)));
-const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:", "chiffres:", "ecrire:", "sons:", "corps:", "espace:", "horloge:", "calendrier:", "miroir:", "orchestre:", "cassetetes:", "defis:", "metiers:"];
+const COMPLETE = ["goutte:", "volcan:", "tri:", "dechets:", "partage:", "marche:", "flotte:", "chiffres:", "ecrire:", "sons:", "corps:", "espace:", "horloge:", "calendrier:", "miroir:", "orchestre:", "cassetetes:", "defis:", "metiers:",
+  "atelierdrapeaux:", "drapeau:", "chants:", "syllabes:", "bip:", "formes:", "motifs:"];
 const complete = (f: string) => COMPLETE.some((x) => f.startsWith(x));
 const kept = previous.filter((c) => !clips.has(c.key) && !FAUTIVES.has(c.key) && (encoreDites.has(c.key) || !c.fams.every(complete))
   && !c.fams.some((f) => syllabeSeule(c.text, f))

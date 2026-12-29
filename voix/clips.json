@@ -971,7 +971,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:trouver-non-1"
+   "miroir:erreur"
   ]
  },
  {
@@ -991,7 +991,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:trouver-non-1"
+   "miroir:erreur"
   ]
  },
  {
@@ -1061,7 +1061,7 @@
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "miroir:erreur"
+   "miroir:trouver-non-2"
   ]
  },
  {
@@ -1071,7 +1071,7 @@
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "miroir:trouver-non-1"
+   "miroir:erreur"
   ]
  },
  {
@@ -1121,7 +1121,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:trouver-non-2"
+   "miroir:erreur"
   ]
  },
  {
@@ -1151,7 +1151,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:erreur"
+   "miroir:trouver-non-2"
   ]
  },
  {
@@ -1181,7 +1181,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:trouver-non-1"
+   "miroir:erreur"
   ]
  },
  {
@@ -1331,7 +1331,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:trouver-non-1"
+   "miroir:erreur"
   ]
  },
  {
@@ -1351,7 +1351,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:erreur"
+   "miroir:trouver-non-1"
   ]
  },
  {
@@ -1401,7 +1401,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:erreur"
+   "miroir:trouver-non-1"
   ]
  },
  {
@@ -1431,8 +1431,7 @@
   "pack": "atelier",
   "words": 4,
   "fams": [
-   "orchestre:ca",
-   "orchestre:erreur"
+   "orchestre:ca"
   ]
  },
  {
@@ -1624,7 +1623,7 @@
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "miroir:reflet-non"
+   "miroir:erreur"
   ]
  },
  {
@@ -1634,7 +1633,7 @@
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "miroir:reflet-non"
+   "miroir:erreur"
   ]
  },
  {
@@ -1664,7 +1663,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:erreur"
+   "miroir:reflet-non"
   ]
  },
  {
@@ -1694,7 +1693,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:erreur"
+   "miroir:reflet-non"
   ]
  },
  {
@@ -1724,7 +1723,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:reflet-non"
+   "miroir:erreur"
   ]
  },
  {
@@ -1734,7 +1733,7 @@
   "pack": "atelier",
   "words": 7,
   "fams": [
-   "miroir:erreur"
+   "miroir:reflet-non"
   ]
  },
  {
@@ -1744,7 +1743,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:reflet-non"
+   "miroir:erreur"
   ]
  },
  {
@@ -1754,7 +1753,7 @@
   "pack": "atelier",
   "words": 6,
   "fams": [
-   "miroir:reflet-non"
+   "miroir:erreur"
   ]
  },
  {
@@ -8113,7 +8112,6 @@
   "pack": "atelier",
   "words": 3,
   "fams": [
-   "orchestre:consigne",
    "orchestre:indice"
   ]
  },
@@ -8167,7 +8165,7 @@
   "words": 3,
   "fams": [
    "orchestre:consigne",
-   "orchestre:voici"
+   "orchestre:indice"
   ]
  },
  {
@@ -10390,7 +10388,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "calendrier:reussite"
+   "calendrier:suite-oui-mois"
   ]
  },
  {
@@ -10400,7 +10398,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "calendrier:suite-oui-mois"
+   "calendrier:reussite"
   ]
  },
  {
@@ -10410,7 +10408,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "calendrier:suite-oui-mois"
+   "calendrier:reussite"
   ]
  },
  {
@@ -10470,7 +10468,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "calendrier:reussite"
+   "calendrier:suite-oui-mois"
   ]
  },
  {
@@ -10682,7 +10680,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "calendrier:suite-oui-mois"
+   "calendrier:reussite"
   ]
  },
  {
@@ -11001,6 +10999,7 @@
   "pack": "ciel",
   "words": 10,
   "fams": [
+   "calendrier:erreur",
    "calendrier:jours-date"
   ]
  },
@@ -11650,8 +11649,7 @@
   "words": 3,
   "fams": [
    "calendrier:date-cest",
-   "calendrier:erreur",
-   "calendrier:reussite"
+   "calendrier:erreur"
   ]
  },
  {
@@ -11913,8 +11911,7 @@
   "words": 5,
   "fams": [
    "calendrier:date-cest",
-   "calendrier:erreur",
-   "calendrier:reussite"
+   "calendrier:erreur"
   ]
  },
  {
@@ -12009,8 +12006,7 @@
   "words": 3,
   "fams": [
    "calendrier:date-cest",
-   "calendrier:erreur",
-   "calendrier:reussite"
+   "calendrier:erreur"
   ]
  },
  {
@@ -12643,8 +12639,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-erreur-b",
-   "horloge:erreur"
+   "horloge:chiffres-erreur-b"
   ]
  },
  {
@@ -13470,7 +13465,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-erreur-b"
+   "horloge:chiffres-erreur-b",
+   "horloge:erreur"
   ]
  },
  {
@@ -13502,8 +13498,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-erreur-b",
-   "horloge:erreur"
+   "horloge:chiffres-erreur-b"
   ]
  },
  {
@@ -13667,7 +13662,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-erreur-a"
+   "horloge:chiffres-erreur-a",
+   "horloge:erreur"
   ]
  },
  {
@@ -13956,8 +13952,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-erreur-b",
-   "horloge:erreur"
+   "horloge:chiffres-erreur-b"
   ]
  },
  {
@@ -14260,8 +14255,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -14324,8 +14318,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -14335,7 +14328,8 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -14388,7 +14382,8 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -14680,7 +14675,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:indice"
+   "horloge:ou-quart"
   ]
  },
  {
@@ -14720,7 +14715,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:indice"
+   "horloge:ou-quart"
   ]
  },
  {
@@ -14760,7 +14755,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:ou-quart"
+   "horloge:indice"
   ]
  },
  {
@@ -14810,7 +14805,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:ou-quart"
+   "horloge:indice"
   ]
  },
  {
@@ -14830,7 +14825,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:ou-quart"
+   "horloge:indice"
   ]
  },
  {
@@ -14850,7 +14845,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:ou-quart"
+   "horloge:indice"
   ]
  },
  {
@@ -14890,7 +14885,7 @@
   "pack": "ciel",
   "words": 11,
   "fams": [
-   "horloge:indice"
+   "horloge:ou-quart"
   ]
  },
  {
@@ -15214,7 +15209,8 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche"
+   "calendrier:date-cherche",
+   "calendrier:erreur"
   ]
  },
  {
@@ -15245,7 +15241,8 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche"
+   "calendrier:date-cherche",
+   "calendrier:erreur"
   ]
  },
  {
@@ -15296,8 +15293,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15369,8 +15365,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15390,7 +15385,8 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche"
+   "calendrier:date-cherche",
+   "calendrier:erreur"
   ]
  },
  {
@@ -15400,8 +15396,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15422,8 +15417,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15506,8 +15500,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15559,8 +15552,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15603,8 +15595,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15624,8 +15615,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche",
-   "calendrier:erreur"
+   "calendrier:date-cherche"
   ]
  },
  {
@@ -15635,7 +15625,8 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-cherche"
+   "calendrier:date-cherche",
+   "calendrier:erreur"
   ]
  },
  {
@@ -15783,8 +15774,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -15847,7 +15837,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -15857,7 +15848,8 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -15910,8 +15902,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -15964,8 +15955,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -16018,7 +16008,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -16061,8 +16052,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -16072,8 +16062,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart",
-   "horloge:erreur"
+   "horloge:cherche-quart"
   ]
  },
  {
@@ -16127,8 +16116,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:cherche-demie",
-   "horloge:erreur"
+   "horloge:cherche-demie"
   ]
  },
  {
@@ -16149,7 +16137,8 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:cherche-quart"
+   "horloge:cherche-quart",
+   "horloge:erreur"
   ]
  },
  {
@@ -17476,7 +17465,6 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -17741,6 +17729,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
+   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -17819,7 +17808,6 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -17975,6 +17963,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
+   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -17986,7 +17975,6 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -18248,6 +18236,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
+   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -18307,7 +18296,6 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:indice",
    "horloge:oui-quart",
    "horloge:reussite"
   ]
@@ -20454,6 +20442,7 @@
   "words": 8,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20500,7 +20489,6 @@
   "words": 8,
   "fams": [
    "horloge:consigne",
-   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20571,6 +20559,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-demie"
   ]
  },
@@ -20582,6 +20571,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20661,6 +20651,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-demie"
   ]
  },
@@ -20708,6 +20699,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-demie"
   ]
  },
@@ -20731,7 +20723,6 @@
   "words": 8,
   "fams": [
    "horloge:consigne",
-   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20778,7 +20769,6 @@
   "words": 8,
   "fams": [
    "horloge:consigne",
-   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20802,7 +20792,6 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
-   "horloge:erreur",
    "horloge:regler-demie"
   ]
  },
@@ -20813,7 +20802,6 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:consigne",
    "horloge:regler-quart"
   ]
  },
@@ -20825,7 +20813,6 @@
   "words": 8,
   "fams": [
    "horloge:consigne",
-   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20849,6 +20836,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-demie"
   ]
  },
@@ -20859,7 +20847,6 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:consigne",
    "horloge:regler-quart"
   ]
  },
@@ -20951,6 +20938,7 @@
   "words": 7,
   "fams": [
    "horloge:consigne",
+   "horloge:erreur",
    "horloge:regler-quart"
   ]
  },
@@ -20961,7 +20949,6 @@
   "pack": "ciel",
   "words": 8,
   "fams": [
-   "horloge:consigne",
    "horloge:regler-quart"
   ]
  },
@@ -21064,7 +21051,7 @@
   "pack": "ciel",
   "words": 12,
   "fams": [
-   "horloge:mets-demie"
+   "horloge:indice"
   ]
  },
  {
@@ -21074,7 +21061,7 @@
   "pack": "ciel",
   "words": 12,
   "fams": [
-   "horloge:mets-demie"
+   "horloge:indice"
   ]
  },
  {
@@ -21528,8 +21515,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -21574,7 +21560,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21584,8 +21571,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:chiffres-composer-b"
   ]
  },
  {
@@ -21608,8 +21594,7 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:consigne"
   ]
  },
  {
@@ -21641,7 +21626,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-b"
+   "horloge:chiffres-composer-b",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21652,7 +21639,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-a",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21663,8 +21651,7 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-a",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:consigne"
   ]
  },
  {
@@ -21696,7 +21683,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21707,7 +21696,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-a",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21718,8 +21708,7 @@
   "words": 6,
   "fams": [
    "horloge:composer",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:consigne"
   ]
  },
  {
@@ -21742,7 +21731,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-a",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21752,9 +21742,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -21764,7 +21752,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21775,8 +21765,7 @@
   "words": 6,
   "fams": [
    "horloge:composer",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:consigne"
   ]
  },
  {
@@ -21798,9 +21787,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -21846,7 +21833,8 @@
   "words": 6,
   "fams": [
    "horloge:composer",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21868,9 +21856,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-b",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-b"
   ]
  },
  {
@@ -21881,7 +21867,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21892,7 +21879,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21902,9 +21890,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "horloge:chiffres-composer-b",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-b"
   ]
  },
  {
@@ -21914,7 +21900,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21924,9 +21912,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -21936,7 +21922,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21947,7 +21935,8 @@
   "words": 6,
   "fams": [
    "horloge:composer",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21957,8 +21946,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -21968,7 +21956,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -21990,9 +21980,7 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a",
-   "horloge:consigne",
-   "horloge:erreur"
+   "horloge:chiffres-composer-a"
   ]
  },
  {
@@ -22002,7 +21990,9 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-a"
+   "horloge:chiffres-composer-a",
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -22013,7 +22003,8 @@
   "words": 6,
   "fams": [
    "horloge:composer",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -22058,7 +22049,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -22090,7 +22082,8 @@
   "pack": "ciel",
   "words": 7,
   "fams": [
-   "horloge:chiffres-composer-b"
+   "horloge:chiffres-composer-b",
+   "horloge:consigne"
   ]
  },
  {
@@ -22111,7 +22104,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -22122,7 +22116,8 @@
   "words": 7,
   "fams": [
    "horloge:chiffres-composer-b",
-   "horloge:consigne"
+   "horloge:consigne",
+   "horloge:erreur"
   ]
  },
  {
@@ -23251,7 +23246,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "calendrier:consigne"
+   "calendrier:suite-mois"
   ]
  },
  {
@@ -23261,7 +23256,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "calendrier:suite-mois"
+   "calendrier:consigne"
   ]
  },
  {
@@ -23271,7 +23266,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "calendrier:suite-mois"
+   "calendrier:consigne"
   ]
  },
  {
@@ -23311,7 +23306,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "calendrier:consigne"
+   "calendrier:suite-mois"
   ]
  },
  {
@@ -23361,7 +23356,7 @@
   "pack": "ciel",
   "words": 6,
   "fams": [
-   "calendrier:suite-mois"
+   "calendrier:consigne"
   ]
  },
  {
@@ -23901,7 +23896,7 @@
   "pack": "ciel",
   "words": 8,
   "fams": [
-   "calendrier:ranger-mois"
+   "calendrier:consigne"
   ]
  },
  {
@@ -24112,7 +24107,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24243,7 +24239,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24253,7 +24250,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24284,7 +24282,8 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24345,7 +24344,6 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:consigne",
    "calendrier:date-regarde"
   ]
  },
@@ -24520,7 +24518,6 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:consigne",
    "calendrier:date-regarde"
   ]
  },
@@ -24575,7 +24572,6 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:consigne",
    "calendrier:date-regarde"
   ]
  },
@@ -24737,7 +24733,8 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24789,8 +24786,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide",
-   "horloge:erreur"
+   "horloge:chiffres-aide"
   ]
  },
  {
@@ -24800,8 +24796,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide",
-   "horloge:erreur"
+   "horloge:chiffres-aide"
   ]
  },
  {
@@ -24811,8 +24806,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide",
-   "horloge:erreur"
+   "horloge:chiffres-aide"
   ]
  },
  {
@@ -24822,8 +24816,7 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide",
-   "horloge:erreur"
+   "horloge:chiffres-aide"
   ]
  },
  {
@@ -24843,7 +24836,8 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24873,7 +24867,8 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -24903,7 +24898,8 @@
   "pack": "ciel",
   "words": 4,
   "fams": [
-   "horloge:chiffres-aide"
+   "horloge:chiffres-aide",
+   "horloge:erreur"
   ]
  },
  {
@@ -25201,7 +25197,7 @@
   "pack": "ciel",
   "words": 8,
   "fams": [
-   "horloge:consigne"
+   "horloge:trouver-quart"
   ]
  },
  {
@@ -25251,7 +25247,7 @@
   "pack": "ciel",
   "words": 9,
   "fams": [
-   "horloge:trouver-quart"
+   "horloge:consigne"
   ]
  },
  {
@@ -25291,7 +25287,7 @@
   "pack": "ciel",
   "words": 9,
   "fams": [
-   "horloge:trouver-quart"
+   "horloge:consigne"
   ]
  },
  {
@@ -25361,7 +25357,7 @@
   "pack": "ciel",
   "words": 8,
   "fams": [
-   "horloge:consigne"
+   "horloge:trouver-quart"
   ]
  },
  {
@@ -25411,7 +25407,7 @@
   "pack": "ciel",
   "words": 9,
   "fams": [
-   "horloge:trouver-quart"
+   "horloge:consigne"
   ]
  },
  {
@@ -25521,7 +25517,7 @@
   "pack": "ciel",
   "words": 8,
   "fams": [
-   "horloge:trouver-quart"
+   "horloge:consigne"
   ]
  },
  {
@@ -25571,7 +25567,7 @@
   "pack": "ciel",
   "words": 9,
   "fams": [
-   "horloge:consigne"
+   "horloge:trouver-quart"
   ]
  },
  {
@@ -25811,7 +25807,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:consigne"
+   "calendrier:date-touche"
   ]
  },
  {
@@ -26451,7 +26447,7 @@
   "pack": "ciel",
   "words": 5,
   "fams": [
-   "calendrier:consigne"
+   "calendrier:date-touche"
   ]
  },
  {
@@ -26461,7 +26457,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:date-touche"
+   "calendrier:consigne"
   ]
  },
  {
@@ -26531,7 +26527,7 @@
   "pack": "ciel",
   "words": 3,
   "fams": [
-   "calendrier:consigne"
+   "calendrier:date-touche"
   ]
  },
  {
@@ -39380,6 +39376,7 @@
    "sons:consigne",
    "sons:erreur",
    "sons:lecon",
+   "sons:rendu",
    "sons:reussite"
   ]
  },
@@ -42061,6 +42058,7 @@
   "words": 4,
   "fams": [
    "cassetetes:ensemble",
+   "cassetetes:erreur",
    "goutte:erreur"
   ]
  },
@@ -42072,7 +42070,6 @@
   "words": 4,
   "fams": [
    "cassetetes:ensemble",
-   "cassetetes:erreur",
    "goutte:erreur"
   ]
  },
@@ -42398,6 +42395,7 @@
   "words": 4,
   "fams": [
    "atelierdrapeaux:indice",
+   "chants:indice",
    "chiffres:indice",
    "drapeau:indice",
    "miroir:aide",
@@ -44420,6 +44418,17 @@
   ]
  },
  {
+  "key": "commence au point vert|.",
+  "text": "Commence au point vert.",
+  "say": "Commence au point vert.",
+  "pack": "commun",
+  "words": 4,
+  "fams": [
+   "chiffres:rendu",
+   "ecrire:consigne"
+  ]
+ },
+ {
   "key": "compte-les|.",
   "text": "Compte-les.",
   "say": "Compte-les.",
@@ -46039,6 +46048,17 @@
   "words": 6,
   "fams": [
    "options"
+  ]
+ },
+ {
+  "key": "fais chaque trait sans lever ton doigt|.",
+  "text": "Fais chaque trait, sans lever ton doigt.",
+  "say": "Fais chaque trait, sans lever ton doigt.",
+  "pack": "commun",
+  "words": 7,
+  "fams": [
+   "chiffres:trace",
+   "ecrire:trace"
   ]
  },
  {
@@ -48704,8 +48724,7 @@
   "pack": "commun",
   "words": 2,
   "fams": [
-   "options",
-   "orchestre:nom"
+   "options"
   ]
  },
  {
@@ -49382,8 +49401,7 @@
   "pack": "commun",
   "words": 2,
   "fams": [
-   "options",
-   "orchestre:nom"
+   "options"
   ]
  },
  {
@@ -49393,7 +49411,8 @@
   "pack": "commun",
   "words": 2,
   "fams": [
-   "options"
+   "options",
+   "orchestre:nom"
   ]
  },
  {
@@ -52424,6 +52443,17 @@
   ]
  },
  {
+  "key": "on recommence|.",
+  "text": "On recommence !",
+  "say": "On recommence !",
+  "pack": "commun",
+  "words": 2,
+  "fams": [
+   "chiffres:rendu",
+   "ecrire:rendu"
+  ]
+ },
+ {
   "key": "on repart en voyage plus tard|.",
   "text": "On repart en voyage plus tard !",
   "say": "On repart en voyage plus tard !",
@@ -53810,6 +53840,8 @@
   "pack": "commun",
   "words": 1,
   "fams": [
+   "chiffres:trace",
+   "ecrire:trace",
    "hote"
   ]
  },
@@ -62135,7 +62167,6 @@
   "pack": "decouvertes",
   "words": 14,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
    "metiers:lieux"
   ]
@@ -62233,7 +62264,6 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -65171,7 +65201,7 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -65181,7 +65211,7 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -65221,7 +65251,7 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -65431,7 +65461,7 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -65451,7 +65481,7 @@
   "pack": "decouvertes",
   "words": 9,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -65481,7 +65511,7 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
-   "tri:indice"
+   "dechets:indice"
   ]
  },
  {
@@ -66039,8 +66069,7 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -66185,6 +66214,7 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
+   "metiers:erreur",
    "metiers:indice",
    "metiers:outils",
    "metiers:reussite"
@@ -66248,7 +66278,6 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "metiers:erreur",
    "metiers:gens",
    "metiers:indice"
   ]
@@ -67113,6 +67142,17 @@
   ]
  },
  {
+  "key": "la boîte à chaussures est en carton|.",
+  "text": "La boîte à chaussures est en carton.",
+  "say": "La boîte à chaussures est en carton.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "la boîte à chaussures est un emballage en carton elle se recycle|.",
   "text": "La boîte à chaussures est un emballage en carton : elle se recycle !",
   "say": "La boîte à chaussures est un emballage en carton : elle se recycle !",
@@ -67121,6 +67161,16 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "la boîte à chaussures va dans la caisse du papier et du carton|.",
+  "text": "La boîte à chaussures va dans la caisse du papier et du carton.",
+  "say": "La boîte à chaussures va dans la caisse du papier et du carton.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "dechets:indice"
   ]
  },
  {
@@ -67140,7 +67190,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -67155,6 +67205,17 @@
   ]
  },
  {
+  "key": "la boîte à œufs est en carton|.",
+  "text": "La boîte à œufs est en carton.",
+  "say": "La boîte à œufs est en carton.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "la boîte à œufs est un emballage en carton elle se recycle|.",
   "text": "La boîte à œufs est un emballage en carton : elle se recycle !",
   "say": "La boîte à œufs est un emballage en carton : elle se recycle !",
@@ -67163,6 +67224,16 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "la boîte à œufs va dans la caisse du papier et du carton|.",
+  "text": "La boîte à œufs va dans la caisse du papier et du carton.",
+  "say": "La boîte à œufs va dans la caisse du papier et du carton.",
+  "pack": "decouvertes",
+  "words": 13,
+  "fams": [
+   "dechets:indice"
   ]
  },
  {
@@ -67182,7 +67253,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -67516,6 +67587,17 @@
   ]
  },
  {
+  "key": "la bouteille de lait est en plastique|.",
+  "text": "La bouteille de lait est en plastique.",
+  "say": "La bouteille de lait est en plastique.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "la bouteille de lait est un emballage en plastique elle se recycle|.",
   "text": "La bouteille de lait est un emballage en plastique : elle se recycle !",
   "say": "La bouteille de lait est un emballage en plastique : elle se recycle !",
@@ -67524,6 +67606,16 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "la bouteille de lait va dans la caisse du plastique|.",
+  "text": "La bouteille de lait va dans la caisse du plastique.",
+  "say": "La bouteille de lait va dans la caisse du plastique.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "dechets:indice"
   ]
  },
  {
@@ -67543,7 +67635,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -68194,9 +68286,7 @@
   "pack": "decouvertes",
   "words": 11,
   "fams": [
-   "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -69487,6 +69577,7 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
+   "metiers:erreur",
    "metiers:indice",
    "metiers:outils",
    "metiers:reussite"
@@ -69667,8 +69758,7 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -69967,8 +70057,7 @@
   "words": 8,
   "fams": [
    "metiers:erreur",
-   "metiers:gens",
-   "metiers:indice"
+   "metiers:gens"
   ]
  },
  {
@@ -70777,6 +70866,7 @@
   "pack": "decouvertes",
   "words": 6,
   "fams": [
+   "metiers:erreur",
    "metiers:indice",
    "metiers:outils",
    "metiers:reussite"
@@ -71300,7 +71390,6 @@
   "pack": "decouvertes",
   "words": 14,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
    "metiers:lieux"
   ]
@@ -71926,8 +72015,7 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -72391,7 +72479,8 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils"
+   "metiers:outils",
+   "metiers:reussite"
   ]
  },
  {
@@ -72980,6 +73069,17 @@
   ]
  },
  {
+  "key": "le flacon de ketchup est en plastique|.",
+  "text": "Le flacon de ketchup est en plastique.",
+  "say": "Le flacon de ketchup est en plastique.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "le flacon de ketchup est un emballage en plastique il se recycle|.",
   "text": "Le flacon de ketchup est un emballage en plastique : il se recycle !",
   "say": "Le flacon de ketchup est un emballage en plastique : il se recycle !",
@@ -72988,6 +73088,16 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "le flacon de ketchup va dans la caisse du plastique|.",
+  "text": "Le flacon de ketchup va dans la caisse du plastique.",
+  "say": "Le flacon de ketchup va dans la caisse du plastique.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "dechets:indice"
   ]
  },
  {
@@ -73007,7 +73117,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -73052,6 +73162,17 @@
   ]
  },
  {
+  "key": "le flacon de shampoing est en plastique|.",
+  "text": "Le flacon de shampoing est en plastique.",
+  "say": "Le flacon de shampoing est en plastique.",
+  "pack": "decouvertes",
+  "words": 7,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "le flacon de shampoing est un emballage en plastique il se recycle|.",
   "text": "Le flacon de shampoing est un emballage en plastique : il se recycle !",
   "say": "Le flacon de shampoing est un emballage en plastique : il se recycle !",
@@ -73060,6 +73181,16 @@
   "fams": [
    "tri:erreur",
    "tri:indice"
+  ]
+ },
+ {
+  "key": "le flacon de shampoing va dans la caisse du plastique|.",
+  "text": "Le flacon de shampoing va dans la caisse du plastique.",
+  "say": "Le flacon de shampoing va dans la caisse du plastique.",
+  "pack": "decouvertes",
+  "words": 10,
+  "fams": [
+   "dechets:indice"
   ]
  },
  {
@@ -73079,7 +73210,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -73621,6 +73752,27 @@
   ]
  },
  {
+  "key": "le magazine est en papier|.",
+  "text": "Le magazine est en papier.",
+  "say": "Le magazine est en papier.",
+  "pack": "decouvertes",
+  "words": 5,
+  "fams": [
+   "dechets:erreur",
+   "dechets:indice"
+  ]
+ },
+ {
+  "key": "le magazine va dans la caisse du papier et du carton|.",
+  "text": "Le magazine va dans la caisse du papier et du carton.",
+  "say": "Le magazine va dans la caisse du papier et du carton.",
+  "pack": "decouvertes",
+  "words": 11,
+  "fams": [
+   "dechets:indice"
+  ]
+ },
+ {
   "key": "le magazine va dans le bac bleu|.",
   "text": "Le magazine va dans le bac bleu.",
   "say": "Le magazine va dans le bac bleu.",
@@ -73647,7 +73799,7 @@
   "pack": "decouvertes",
   "words": 2,
   "fams": [
-   "tri:rendu"
+   "dechets:rendu"
   ]
  },
  {
@@ -73796,8 +73948,7 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -74643,7 +74794,8 @@
   "fams": [
    "metiers:erreur",
    "metiers:indice",
-   "metiers:outils"
+   "metiers:outils",
+   "metiers:reussite"
   ]
  },
  {
@@ -75206,10 +75358,8 @@
   "pack": "decouvertes",
   "words": 10,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
-   "metiers:outils",
-   "metiers:reussite"
+   "metiers:outils"
   ]
  },
  {
@@ -75517,7 +75667,6 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
    "metiers:outils",
    "metiers:reussite"
@@ -75873,7 +76022,6 @@
   "pack": "decouvertes",
   "words": 11,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
    "metiers:lieux"
   ]
@@ -75997,7 +76145,6 @@
   "pack": "decouvertes",
   "words": 10,
   "fams": [
-   "metiers:erreur",
    "metiers:indice",
    "metiers:outils",
    "metiers:reussite"
@@ -78693,7 +78840,6 @@
   "pack": "decouvertes",
   "words": 5,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -78748,7 +78894,6 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -79037,7 +79182,6 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -79143,6 +79287,7 @@
   "pack": "decouvertes",
   "words": 10,
   "fams": [
+   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -79303,6 +79448,7 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
+   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -79344,7 +79490,6 @@
   "pack": "decouvertes",
   "words": 6,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -81795,6 +81940,7 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
+   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -81897,7 +82043,6 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
-   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -81940,7 +82085,6 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
-   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -82116,7 +82260,6 @@
   "pack": "decouvertes",
   "words": 8,
   "fams": [
-   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -82544,7 +82687,6 @@
   "pack": "decouvertes",
   "words": 7,
   "fams": [
-   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -85148,7 +85290,6 @@
   "pack": "decouvertes",
   "words": 4,
   "fams": [
-   "metiers:erreur",
    "metiers:etapes"
   ]
  },
@@ -86857,6 +86998,7 @@
   "pack": "decouvertes",
   "words": 3,
   "fams": [
+   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -87885,6 +88027,7 @@
   "pack": "decouvertes",
   "words": 3,
   "fams": [
+   "metiers:consigne",
    "metiers:outils"
   ]
  },
@@ -88145,9 +88288,29 @@
   ]
  },
  {
+  "key": "1 flèche vers la droite|.",
+  "text": "1 flèche vers la droite.",
+  "say": "une flèche vers la droite.",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
   "key": "1 flèche vers la gauche|,",
   "text": "1 flèche vers la gauche,",
   "say": "une flèche vers la gauche,",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
+  "key": "1 flèche vers la gauche|.",
+  "text": "1 flèche vers la gauche.",
+  "say": "une flèche vers la gauche.",
   "pack": "enigmes",
   "words": 5,
   "fams": [
@@ -88165,9 +88328,29 @@
   ]
  },
  {
+  "key": "1 flèche vers le bas|.",
+  "text": "1 flèche vers le bas.",
+  "say": "une flèche vers le bas.",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
   "key": "1 flèche vers le haut|,",
   "text": "1 flèche vers le haut,",
   "say": "une flèche vers le haut,",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
+  "key": "1 flèche vers le haut|.",
+  "text": "1 flèche vers le haut.",
+  "say": "une flèche vers le haut.",
   "pack": "enigmes",
   "words": 5,
   "fams": [
@@ -88345,9 +88528,29 @@
   ]
  },
  {
+  "key": "4 flèches vers la droite|.",
+  "text": "4 flèches vers la droite.",
+  "say": "quatre flèches vers la droite.",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
   "key": "4 flèches vers la gauche|,",
   "text": "4 flèches vers la gauche,",
   "say": "quatre flèches vers la gauche,",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
+  "key": "4 flèches vers la gauche|.",
+  "text": "4 flèches vers la gauche.",
+  "say": "quatre flèches vers la gauche.",
   "pack": "enigmes",
   "words": 5,
   "fams": [
@@ -88365,9 +88568,29 @@
   ]
  },
  {
+  "key": "4 flèches vers le bas|.",
+  "text": "4 flèches vers le bas.",
+  "say": "quatre flèches vers le bas.",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
   "key": "4 flèches vers le haut|,",
   "text": "4 flèches vers le haut,",
   "say": "quatre flèches vers le haut,",
+  "pack": "enigmes",
+  "words": 5,
+  "fams": [
+   "bip:indice"
+  ]
+ },
+ {
+  "key": "4 flèches vers le haut|.",
+  "text": "4 flèches vers le haut.",
+  "say": "quatre flèches vers le haut.",
   "pack": "enigmes",
   "words": 5,
   "fams": [
@@ -89200,8 +89423,7 @@
   "pack": "enigmes",
   "words": 3,
   "fams": [
-   "cassetetes:ensemble",
-   "cassetetes:erreur"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -89242,8 +89464,7 @@
   "pack": "enigmes",
   "words": 4,
   "fams": [
-   "cassetetes:ensemble",
-   "cassetetes:erreur"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -89284,8 +89505,7 @@
   "words": 4,
   "fams": [
    "cassetetes:ensemble",
-   "cassetetes:erreur",
-   "formes:erreur"
+   "cassetetes:erreur"
   ]
  },
  {
@@ -89362,8 +89582,7 @@
   "words": 4,
   "fams": [
    "cassetetes:ensemble",
-   "cassetetes:erreur",
-   "formes:erreur"
+   "cassetetes:erreur"
   ]
  },
  {
@@ -89427,8 +89646,7 @@
   "pack": "enigmes",
   "words": 4,
   "fams": [
-   "cassetetes:ensemble",
-   "cassetetes:erreur"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -89459,7 +89677,8 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:ensemble",
+   "cassetetes:erreur"
   ]
  },
  {
@@ -89740,7 +89959,8 @@
   "pack": "enigmes",
   "words": 4,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:ensemble",
+   "cassetetes:erreur"
   ]
  },
  {
@@ -90508,16 +90728,6 @@
   ]
  },
  {
-  "key": "combien de côtés a cette forme|?",
-  "text": "Combien de côtés a cette forme ?",
-  "say": "Combien de côtés a cette forme ?",
-  "pack": "enigmes",
-  "words": 6,
-  "fams": [
-   "formes:consigne"
-  ]
- },
- {
   "key": "combien de côtés a l'hexagone|?",
   "text": "Combien de côtés a l'hexagone ?",
   "say": "Combien de côtés a l'hexagone ?",
@@ -91219,6 +91429,7 @@
   "pack": "enigmes",
   "words": 10,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:vrai"
   ]
  },
@@ -91428,7 +91639,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:ranger"
+   "cassetetes:etape"
   ]
  },
  {
@@ -91472,9 +91683,9 @@
   ]
  },
  {
-  "key": "étoile bleu|,",
-  "text": "étoile bleu,",
-  "say": "étoile bleu,",
+  "key": "étoile bleue|,",
+  "text": "étoile bleue,",
+  "say": "étoile bleue,",
   "pack": "enigmes",
   "words": 2,
   "fams": [
@@ -91482,9 +91693,9 @@
   ]
  },
  {
-  "key": "étoile bleu|?",
-  "text": "étoile bleu ?",
-  "say": "étoile bleu ?",
+  "key": "étoile bleue|?",
+  "text": "étoile bleue ?",
+  "say": "étoile bleue ?",
   "pack": "enigmes",
   "words": 2,
   "fams": [
@@ -91532,9 +91743,9 @@
   ]
  },
  {
-  "key": "étoile vert|,",
-  "text": "étoile vert,",
-  "say": "étoile vert,",
+  "key": "étoile verte|,",
+  "text": "étoile verte,",
+  "say": "étoile verte,",
   "pack": "enigmes",
   "words": 2,
   "fams": [
@@ -91542,9 +91753,9 @@
   ]
  },
  {
-  "key": "étoile vert|?",
-  "text": "étoile vert ?",
-  "say": "étoile vert ?",
+  "key": "étoile verte|?",
+  "text": "étoile verte ?",
+  "say": "étoile verte ?",
   "pack": "enigmes",
   "words": 2,
   "fams": [
@@ -91709,6 +91920,7 @@
   "pack": "enigmes",
   "words": 3,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -92246,6 +92458,7 @@
   "pack": "enigmes",
   "words": 9,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:grille"
   ]
  },
@@ -92311,6 +92524,7 @@
   "pack": "enigmes",
   "words": 9,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:grille"
   ]
  },
@@ -92716,6 +92930,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:ranger"
   ]
  },
@@ -92791,8 +93006,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -92859,6 +93073,7 @@
   "words": 4,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -92870,9 +93085,7 @@
   "words": 4,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -92882,8 +93095,7 @@
   "pack": "enigmes",
   "words": 2,
   "fams": [
-   "cassetetes:boites",
-   "cassetetes:erreur"
+   "cassetetes:boites"
   ]
  },
  {
@@ -92945,8 +93157,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -92958,7 +93169,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -92980,7 +93192,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93023,7 +93236,8 @@
   "pack": "enigmes",
   "words": 2,
   "fams": [
-   "cassetetes:boites"
+   "cassetetes:boites",
+   "cassetetes:erreur"
   ]
  },
  {
@@ -93064,7 +93278,9 @@
   "words": 4,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus"
+   "cassetetes:erreur",
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93419,7 +93635,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93440,8 +93657,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -93452,7 +93668,6 @@
   "words": 6,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -93475,6 +93690,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -93487,8 +93703,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -93529,8 +93744,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93541,7 +93756,6 @@
   "words": 6,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -93552,8 +93766,7 @@
   "pack": "enigmes",
   "words": 3,
   "fams": [
-   "cassetetes:boites",
-   "cassetetes:erreur"
+   "cassetetes:boites"
   ]
  },
  {
@@ -93574,6 +93787,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -93586,7 +93800,9 @@
   "words": 6,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus"
+   "cassetetes:erreur",
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93608,7 +93824,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93628,8 +93845,7 @@
   "pack": "enigmes",
   "words": 3,
   "fams": [
-   "cassetetes:boites",
-   "cassetetes:erreur"
+   "cassetetes:boites"
   ]
  },
  {
@@ -93650,9 +93866,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -93674,7 +93888,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -93880,7 +94095,6 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -93985,7 +94199,6 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -94041,7 +94254,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -94052,8 +94266,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -94075,8 +94289,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -94118,8 +94331,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -94131,7 +94343,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -94152,6 +94365,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -94194,7 +94408,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94205,7 +94418,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94259,7 +94471,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94270,6 +94481,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94310,6 +94522,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94341,6 +94554,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -94393,7 +94607,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94436,7 +94649,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94468,7 +94680,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94479,6 +94690,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94519,7 +94731,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94532,7 +94743,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -94578,6 +94790,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -94591,8 +94804,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -94723,8 +94935,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -94880,8 +95092,7 @@
   "pack": "enigmes",
   "words": 3,
   "fams": [
-   "cassetetes:boites",
-   "cassetetes:erreur"
+   "cassetetes:boites"
   ]
  },
  {
@@ -94903,8 +95114,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -94924,7 +95134,6 @@
   "pack": "enigmes",
   "words": 5,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94955,6 +95164,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94965,7 +95175,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94976,7 +95185,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -94987,6 +95195,7 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95008,7 +95217,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95019,7 +95227,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95030,7 +95237,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95041,6 +95247,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95114,9 +95321,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -95147,6 +95352,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95197,7 +95403,6 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95208,6 +95413,7 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95228,6 +95434,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95259,7 +95466,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95270,6 +95476,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95322,7 +95529,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95343,6 +95551,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -95355,7 +95564,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95396,7 +95606,9 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus"
+   "cassetetes:erreur",
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95408,8 +95620,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -95421,8 +95632,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -95498,7 +95708,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95529,8 +95740,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -95541,7 +95751,6 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -95583,8 +95792,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95698,9 +95907,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -95767,8 +95974,7 @@
   "pack": "enigmes",
   "words": 4,
   "fams": [
-   "cassetetes:boites",
-   "cassetetes:erreur"
+   "cassetetes:boites"
   ]
  },
  {
@@ -95809,6 +96015,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -95821,7 +96028,8 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -95852,7 +96060,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95903,6 +96110,7 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95913,7 +96121,6 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95924,6 +96131,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95934,6 +96142,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95944,6 +96153,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95964,7 +96174,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95975,7 +96184,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -95986,7 +96194,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96116,6 +96323,7 @@
   "pack": "enigmes",
   "words": 5,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96126,7 +96334,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96137,7 +96344,6 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96189,7 +96395,6 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96211,6 +96416,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96241,6 +96447,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96251,7 +96458,6 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96272,6 +96478,7 @@
   "pack": "enigmes",
   "words": 7,
   "fams": [
+   "cassetetes:erreur",
    "cassetetes:indices"
   ]
  },
@@ -96303,9 +96510,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -96436,8 +96641,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
-   "cassetetes:intrus"
+   "cassetetes:intrus",
+   "cassetetes:reussite"
   ]
  },
  {
@@ -96721,7 +96926,6 @@
   "words": 6,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -96774,7 +96978,6 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -96817,6 +97020,7 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus"
   ]
  },
@@ -96829,8 +97033,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -96945,8 +97148,7 @@
   "fams": [
    "cassetetes:boites",
    "cassetetes:erreur",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:intrus"
   ]
  },
  {
@@ -97129,6 +97331,7 @@
   "words": 7,
   "fams": [
    "cassetetes:boites",
+   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -97164,8 +97367,8 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:intrus",
-   "cassetetes:reussite"
+   "cassetetes:erreur",
+   "cassetetes:intrus"
   ]
  },
  {
@@ -97504,7 +97707,6 @@
   "words": 5,
   "fams": [
    "cassetetes:boites",
-   "cassetetes:erreur",
    "cassetetes:intrus",
    "cassetetes:reussite"
   ]
@@ -97961,46 +98163,6 @@
   ]
  },
  {
-  "key": "oui 3 côtés|.",
-  "text": "Oui, 3 côtés !",
-  "say": "Oui, trois côtés !",
-  "pack": "enigmes",
-  "words": 3,
-  "fams": [
-   "formes:reussite"
-  ]
- },
- {
-  "key": "oui 4 côtés|.",
-  "text": "Oui, 4 côtés !",
-  "say": "Oui, quatre côtés !",
-  "pack": "enigmes",
-  "words": 3,
-  "fams": [
-   "formes:reussite"
-  ]
- },
- {
-  "key": "oui 5 côtés|.",
-  "text": "Oui, 5 côtés !",
-  "say": "Oui, cinq côtés !",
-  "pack": "enigmes",
-  "words": 3,
-  "fams": [
-   "formes:reussite"
-  ]
- },
- {
-  "key": "oui 6 côtés|.",
-  "text": "Oui, 6 côtés !",
-  "say": "Oui, six côtés !",
-  "pack": "enigmes",
-  "words": 3,
-  "fams": [
-   "formes:reussite"
-  ]
- },
- {
   "key": "oui c'est lui|.",
   "text": "Oui, c'est lui !",
   "say": "Oui, c'est lui !",
@@ -98092,9 +98254,9 @@
   ]
  },
  {
-  "key": "oui étoile bleu|.",
-  "text": "Oui, étoile bleu !",
-  "say": "Oui, étoile bleu !",
+  "key": "oui étoile bleue|.",
+  "text": "Oui, étoile bleue !",
+  "say": "Oui, étoile bleue !",
   "pack": "enigmes",
   "words": 3,
   "fams": [
@@ -98122,9 +98284,9 @@
   ]
  },
  {
-  "key": "oui étoile vert|.",
-  "text": "Oui, étoile vert !",
-  "say": "Oui, étoile vert !",
+  "key": "oui étoile verte|.",
+  "text": "Oui, étoile verte !",
+  "say": "Oui, étoile verte !",
   "pack": "enigmes",
   "words": 3,
   "fams": [
@@ -98429,6 +98591,16 @@
   "words": 15,
   "fams": [
    "formes:indice"
+  ]
+ },
+ {
+  "key": "posée sur sa base|,",
+  "text": "posée sur sa base,",
+  "say": "posée sur sa base,",
+  "pack": "enigmes",
+  "words": 4,
+  "fams": [
+   "formes:consigne"
   ]
  },
  {
@@ -98772,6 +98944,16 @@
   ]
  },
  {
+  "key": "puis on la pose sur la feuille|.",
+  "text": "puis on la pose sur la feuille.",
+  "say": "puis on la pose sur la feuille.",
+  "pack": "enigmes",
+  "words": 7,
+  "fams": [
+   "formes:consigne"
+  ]
+ },
+ {
   "key": "puis on le pose sur la feuille|.",
   "text": "puis on le pose sur la feuille.",
   "say": "puis on le pose sur la feuille.",
@@ -98978,7 +99160,7 @@
   "pack": "enigmes",
   "words": 5,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:consigne"
   ]
  },
  {
@@ -99018,7 +99200,7 @@
   "pack": "enigmes",
   "words": 5,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -99058,7 +99240,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -99128,7 +99310,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:consigne"
   ]
  },
  {
@@ -99148,7 +99330,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:consigne"
   ]
  },
  {
@@ -99168,7 +99350,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:consigne"
   ]
  },
  {
@@ -99198,7 +99380,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -99228,7 +99410,7 @@
   "pack": "enigmes",
   "words": 8,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -99288,7 +99470,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:ensemble"
+   "cassetetes:consigne"
   ]
  },
  {
@@ -99318,7 +99500,7 @@
   "pack": "enigmes",
   "words": 6,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ensemble"
   ]
  },
  {
@@ -99649,6 +99831,16 @@
   "words": 2,
   "fams": [
    "motifs:indice"
+  ]
+ },
+ {
+  "key": "quelle trace laisse-t-elle|?",
+  "text": "Quelle trace laisse-t-elle ?",
+  "say": "Quelle trace laisse-t-elle ?",
+  "pack": "enigmes",
+  "words": 3,
+  "fams": [
+   "formes:consigne"
   ]
  },
  {
@@ -100288,7 +100480,7 @@
   "pack": "enigmes",
   "words": 11,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ranger"
   ]
  },
  {
@@ -100308,7 +100500,7 @@
   "pack": "enigmes",
   "words": 9,
   "fams": [
-   "cassetetes:consigne"
+   "cassetetes:ranger"
   ]
  },
  {
@@ -104383,16 +104575,6 @@
   "fams": [
    "sons:aide",
    "sons:reussite"
-  ]
- },
- {
-  "key": "commence au point vert|.",
-  "text": "Commence au point vert.",
-  "say": "Commence au point vert.",
-  "pack": "mots",
-  "words": 4,
-  "fams": [
-   "ecrire:consigne"
   ]
  },
  {
@@ -108646,6 +108828,16 @@
   "key": "et gâteau|.",
   "text": "et gâteau.",
   "say": "et gâteau.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "chants:erreur"
+  ]
+ },
+ {
+  "key": "et girafe|.",
+  "text": "et girafe.",
+  "say": "et girafe.",
   "pack": "mots",
   "words": 2,
   "fams": [
@@ -116802,17 +116994,6 @@
   ]
  },
  {
-  "key": "qu'est-ce qui rime avec serpent|,",
-  "text": "Qu'est-ce qui rime avec serpent :",
-  "say": "Qu'est-ce qui rime avec serpent :",
-  "pack": "mots",
-  "words": 5,
-  "fams": [
-   "chants:consigne",
-   "chants:indice"
-  ]
- },
- {
   "key": "qu'est-ce qui rime avec souris|,",
   "text": "Qu'est-ce qui rime avec souris :",
   "say": "Qu'est-ce qui rime avec souris :",
@@ -117321,6 +117502,16 @@
   ]
  },
  {
+  "key": "regarde mona puis à toi|.",
+  "text": "Regarde Mona, puis à toi.",
+  "say": "Regarde Mona, puis à toi.",
+  "pack": "mots",
+  "words": 5,
+  "fams": [
+   "ecrire:rendu"
+  ]
+ },
+ {
   "key": "regarde mona puis recommence|.",
   "text": "Regarde Mona, puis recommence.",
   "say": "Regarde Mona, puis recommence.",
@@ -117338,6 +117529,16 @@
   "words": 6,
   "fams": [
    "ecrire:indice"
+  ]
+ },
+ {
+  "key": "regarde mona|.",
+  "text": "Regarde Mona.",
+  "say": "Regarde Mona.",
+  "pack": "mots",
+  "words": 2,
+  "fams": [
+   "ecrire:trace"
   ]
  },
  {
@@ -122245,6 +122446,16 @@
   ]
  },
  {
+  "key": "7 et 0 ça fait 7|.",
+  "text": "7 et 0, ça fait 7.",
+  "say": "sept et zéro, ça fait sept.",
+  "pack": "nombres",
+  "words": 6,
+  "fams": [
+   "defis:rendu"
+  ]
+ },
+ {
   "key": "7 et 1 ça fait 8|.",
   "text": "7 et 1, ça fait 8.",
   "say": "sept et un, ça fait huit.",
@@ -122893,7 +123104,7 @@
   "pack": "nombres",
   "words": 4,
   "fams": [
-   "defis:doubles"
+   "defis:consigne"
   ]
  },
  {
@@ -123603,7 +123814,7 @@
   "pack": "nombres",
   "words": 4,
   "fams": [
-   "defis:consigne"
+   "defis:decomposer"
   ]
  },
  {
@@ -125699,16 +125910,6 @@
   ]
  },
  {
-  "key": "ce sont les gâteaux de kiki|.",
-  "text": "ce sont les gâteaux de Kiki.",
-  "say": "ce sont les gâteaux de Kiki.",
-  "pack": "nombres",
-  "words": 6,
-  "fams": [
-   "defis:erreur"
-  ]
- },
- {
   "key": "ce sont les gâteaux de mona|.",
   "text": "ce sont les gâteaux de Mona.",
   "say": "ce sont les gâteaux de Mona.",
@@ -126847,8 +127048,7 @@
   "pack": "nombres",
   "words": 5,
   "fams": [
-   "defis:consigne",
-   "defis:doubles"
+   "defis:consigne"
   ]
  },
  {
@@ -126918,7 +127118,8 @@
   "pack": "nombres",
   "words": 5,
   "fams": [
-   "defis:consigne"
+   "defis:consigne",
+   "defis:decomposer"
   ]
  },
  {
@@ -129099,7 +129300,6 @@
   "pack": "nombres",
   "words": 4,
   "fams": [
-   "defis:erreur",
    "defis:histoires"
   ]
  },
@@ -129574,7 +129774,8 @@
   "pack": "nombres",
   "words": 6,
   "fams": [
-   "defis:consigne"
+   "defis:consigne",
+   "defis:decomposer"
   ]
  },
  {
@@ -129674,8 +129875,7 @@
   "pack": "nombres",
   "words": 7,
   "fams": [
-   "defis:consigne",
-   "defis:doubles"
+   "defis:consigne"
   ]
  },
  {
@@ -132798,7 +132998,8 @@
   "pack": "nombres",
   "words": 6,
   "fams": [
-   "defis:comparer"
+   "defis:comparer",
+   "defis:erreur"
   ]
  },
  {
@@ -132839,8 +133040,7 @@
   "pack": "nombres",
   "words": 6,
   "fams": [
-   "defis:comparer",
-   "defis:erreur"
+   "defis:comparer"
   ]
  },
  {
@@ -132932,16 +133132,6 @@
   "words": 6,
   "fams": [
    "marche:indice"
-  ]
- },
- {
-  "key": "il y en a 10|.",
-  "text": "il y en a 10.",
-  "say": "il y en a dix.",
-  "pack": "nombres",
-  "words": 5,
-  "fams": [
-   "defis:erreur"
   ]
  },
  {
@@ -142510,7 +142700,7 @@
   "pack": "nombres",
   "words": 8,
   "fams": [
-   "defis:consigne"
+   "defis:decomposer"
   ]
  },
  {
@@ -142534,6 +142724,16 @@
   ]
  },
  {
+  "key": "regarde basile puis à toi|.",
+  "text": "Regarde Basile, puis à toi.",
+  "say": "Regarde Basile, puis à toi.",
+  "pack": "nombres",
+  "words": 5,
+  "fams": [
+   "chiffres:rendu"
+  ]
+ },
+ {
   "key": "regarde basile puis recommence|.",
   "text": "Regarde Basile, puis recommence.",
   "say": "Regarde Basile, puis recommence.",
@@ -142551,6 +142751,16 @@
   "words": 6,
   "fams": [
    "chiffres:indice"
+  ]
+ },
+ {
+  "key": "regarde basile|.",
+  "text": "Regarde Basile.",
+  "say": "Regarde Basile.",
+  "pack": "nombres",
+  "words": 2,
+  "fams": [
+   "chiffres:trace"
   ]
  },
  {
@@ -143659,7 +143869,8 @@
   "pack": "nombres",
   "words": 4,
   "fams": [
-   "defis:comparer"
+   "defis:comparer",
+   "defis:indice"
   ]
  },
  {
@@ -144165,7 +144376,8 @@
   "pack": "nombres",
   "words": 5,
   "fams": [
-   "defis:comparer"
+   "defis:comparer",
+   "defis:erreur"
   ]
  },
  {
@@ -144311,7 +144523,8 @@
   "pack": "nombres",
   "words": 5,
   "fams": [
-   "defis:consigne"
+   "defis:consigne",
+   "defis:decomposer"
   ]
  },
  {
@@ -145789,11 +146002,51 @@
   ]
  },
  {
+  "key": "celui-là c'est le drapeau de l'italie|.",
+  "text": "Celui-là, c'est le drapeau de l'Italie !",
+  "say": "Celui-là, c'est le drapeau de l'Italie !",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la belgique|.",
+  "text": "Celui-là, c'est le drapeau de la Belgique !",
+  "say": "Celui-là, c'est le drapeau de la Belgique !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la bulgarie|.",
+  "text": "Celui-là, c'est le drapeau de la Bulgarie !",
+  "say": "Celui-là, c'est le drapeau de la Bulgarie !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
   "key": "celui-là c'est le drapeau de la côte d'ivoire|.",
   "text": "Celui-là, c'est le drapeau de la Côte d'Ivoire !",
   "say": "Celui-là, c'est le drapeau de la Côte d'Ivoire !",
   "pack": "port",
   "words": 8,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la france|.",
+  "text": "Celui-là, c'est le drapeau de la France !",
+  "say": "Celui-là, c'est le drapeau de la France !",
+  "pack": "port",
+  "words": 7,
   "fams": [
    "atelierdrapeaux:erreur"
   ]
@@ -145809,11 +146062,61 @@
   ]
  },
  {
+  "key": "celui-là c'est le drapeau de la hongrie|.",
+  "text": "Celui-là, c'est le drapeau de la Hongrie !",
+  "say": "Celui-là, c'est le drapeau de la Hongrie !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la lituanie|.",
+  "text": "Celui-là, c'est le drapeau de la Lituanie !",
+  "say": "Celui-là, c'est le drapeau de la Lituanie !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
   "key": "celui-là c'est le drapeau de la pologne|.",
   "text": "Celui-là, c'est le drapeau de la Pologne !",
   "say": "Celui-là, c'est le drapeau de la Pologne !",
   "pack": "port",
   "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la roumanie|.",
+  "text": "Celui-là, c'est le drapeau de la Roumanie !",
+  "say": "Celui-là, c'est le drapeau de la Roumanie !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau de la russie|.",
+  "text": "Celui-là, c'est le drapeau de la Russie !",
+  "say": "Celui-là, c'est le drapeau de la Russie !",
+  "pack": "port",
+  "words": 7,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "celui-là c'est le drapeau des pays-bas|.",
+  "text": "Celui-là, c'est le drapeau des Pays-Bas !",
+  "say": "Celui-là, c'est le drapeau des Pays-Bas !",
+  "pack": "port",
+  "words": 6,
   "fams": [
    "atelierdrapeaux:erreur"
   ]
@@ -145839,9 +146142,9 @@
   ]
  },
  {
-  "key": "cherche afrique|,",
-  "text": "Cherche Afrique,",
-  "say": "Cherche Afrique,",
+  "key": "cherche l'afrique|,",
+  "text": "Cherche l'Afrique,",
+  "say": "Cherche l'Afrique,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -145849,9 +146152,9 @@
   ]
  },
  {
-  "key": "cherche amérique du nord|,",
-  "text": "Cherche Amérique du Nord,",
-  "say": "Cherche Amérique du Nord,",
+  "key": "cherche l'amérique du nord|,",
+  "text": "Cherche l'Amérique du Nord,",
+  "say": "Cherche l'Amérique du Nord,",
   "pack": "port",
   "words": 4,
   "fams": [
@@ -145859,9 +146162,9 @@
   ]
  },
  {
-  "key": "cherche amérique du sud|,",
-  "text": "Cherche Amérique du Sud,",
-  "say": "Cherche Amérique du Sud,",
+  "key": "cherche l'amérique du sud|,",
+  "text": "Cherche l'Amérique du Sud,",
+  "say": "Cherche l'Amérique du Sud,",
   "pack": "port",
   "words": 4,
   "fams": [
@@ -145869,9 +146172,9 @@
   ]
  },
  {
-  "key": "cherche asie|,",
-  "text": "Cherche Asie,",
-  "say": "Cherche Asie,",
+  "key": "cherche l'asie|,",
+  "text": "Cherche l'Asie,",
+  "say": "Cherche l'Asie,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -145879,9 +146182,9 @@
   ]
  },
  {
-  "key": "cherche europe|,",
-  "text": "Cherche Europe,",
-  "say": "Cherche Europe,",
+  "key": "cherche l'europe|,",
+  "text": "Cherche l'Europe,",
+  "say": "Cherche l'Europe,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -145889,9 +146192,9 @@
   ]
  },
  {
-  "key": "cherche océanie|,",
-  "text": "Cherche Océanie,",
-  "say": "Cherche Océanie,",
+  "key": "cherche l'océanie|,",
+  "text": "Cherche l'Océanie,",
+  "say": "Cherche l'Océanie,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -146570,6 +146873,16 @@
   ]
  },
  {
+  "key": "et en asie|.",
+  "text": "et en Asie.",
+  "say": "et en Asie.",
+  "pack": "port",
+  "words": 3,
+  "fams": [
+   "drapeau:indice"
+  ]
+ },
+ {
   "key": "et jaune|,",
   "text": "et jaune,",
   "say": "et jaune,",
@@ -146670,9 +146983,29 @@
   ]
  },
  {
+  "key": "il ne reste que la bande de droite|,",
+  "text": "Il ne reste que la bande de droite :",
+  "say": "Il ne reste que la bande de droite :",
+  "pack": "port",
+  "words": 8,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
   "key": "il ne reste que la bande de gauche|,",
   "text": "Il ne reste que la bande de gauche :",
   "say": "Il ne reste que la bande de gauche :",
+  "pack": "port",
+  "words": 8,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "il ne reste que la bande du bas|,",
+  "text": "Il ne reste que la bande du bas :",
+  "say": "Il ne reste que la bande du bas :",
   "pack": "port",
   "words": 8,
   "fams": [
@@ -146690,11 +147023,31 @@
   ]
  },
  {
+  "key": "il ne reste que la bande du milieu|,",
+  "text": "Il ne reste que la bande du milieu :",
+  "say": "Il ne reste que la bande du milieu :",
+  "pack": "port",
+  "words": 8,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
   "key": "il ressemble beaucoup mais à l'envers|.",
   "text": "Il ressemble beaucoup, mais à l'envers.",
   "say": "Il ressemble beaucoup, mais à l'envers.",
   "pack": "port",
   "words": 6,
+  "fams": [
+   "atelierdrapeaux:erreur"
+  ]
+ },
+ {
+  "key": "il ressemble beaucoup mais une couleur change|.",
+  "text": "Il ressemble beaucoup, mais une couleur change.",
+  "say": "Il ressemble beaucoup, mais une couleur change.",
+  "pack": "port",
+  "words": 7,
   "fams": [
    "atelierdrapeaux:erreur"
   ]
@@ -146869,9 +147222,9 @@
   ]
  },
  {
-  "key": "la bande de gauche est bleu|.",
-  "text": "La bande de gauche est bleu.",
-  "say": "La bande de gauche est bleu.",
+  "key": "la bande de droite est orange|.",
+  "text": "La bande de droite est orange.",
+  "say": "La bande de droite est orange.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146879,9 +147232,39 @@
   ]
  },
  {
-  "key": "la bande de gauche est noir|.",
-  "text": "La bande de gauche est noir.",
-  "say": "La bande de gauche est noir.",
+  "key": "la bande de droite est rouge|.",
+  "text": "La bande de droite est rouge.",
+  "say": "La bande de droite est rouge.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande de droite est verte|.",
+  "text": "La bande de droite est verte.",
+  "say": "La bande de droite est verte.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande de gauche est bleue|.",
+  "text": "La bande de gauche est bleue.",
+  "say": "La bande de gauche est bleue.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande de gauche est noire|.",
+  "text": "La bande de gauche est noire.",
+  "say": "La bande de gauche est noire.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146909,9 +147292,9 @@
   ]
  },
  {
-  "key": "la bande de gauche est vert|.",
-  "text": "La bande de gauche est vert.",
-  "say": "La bande de gauche est vert.",
+  "key": "la bande de gauche est verte|.",
+  "text": "La bande de gauche est verte.",
+  "say": "La bande de gauche est verte.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146919,9 +147302,9 @@
   ]
  },
  {
-  "key": "la bande du haut est blanc|.",
-  "text": "La bande du haut est blanc.",
-  "say": "La bande du haut est blanc.",
+  "key": "la bande du bas est blanche|.",
+  "text": "La bande du bas est blanche.",
+  "say": "La bande du bas est blanche.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146929,9 +147312,59 @@
   ]
  },
  {
-  "key": "la bande du haut est bleu|.",
-  "text": "La bande du haut est bleu.",
-  "say": "La bande du haut est bleu.",
+  "key": "la bande du bas est bleue|.",
+  "text": "La bande du bas est bleue.",
+  "say": "La bande du bas est bleue.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du bas est jaune|.",
+  "text": "La bande du bas est jaune.",
+  "say": "La bande du bas est jaune.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du bas est rouge|.",
+  "text": "La bande du bas est rouge.",
+  "say": "La bande du bas est rouge.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du bas est verte|.",
+  "text": "La bande du bas est verte.",
+  "say": "La bande du bas est verte.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du haut est blanche|.",
+  "text": "La bande du haut est blanche.",
+  "say": "La bande du haut est blanche.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du haut est bleue|.",
+  "text": "La bande du haut est bleue.",
+  "say": "La bande du haut est bleue.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146949,9 +147382,9 @@
   ]
  },
  {
-  "key": "la bande du haut est noir|.",
-  "text": "La bande du haut est noir.",
-  "say": "La bande du haut est noir.",
+  "key": "la bande du haut est noire|.",
+  "text": "La bande du haut est noire.",
+  "say": "La bande du haut est noire.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -146969,9 +147402,59 @@
   ]
  },
  {
-  "key": "la bande du haut est vert|.",
-  "text": "La bande du haut est vert.",
-  "say": "La bande du haut est vert.",
+  "key": "la bande du haut est verte|.",
+  "text": "La bande du haut est verte.",
+  "say": "La bande du haut est verte.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du milieu est blanche|.",
+  "text": "La bande du milieu est blanche.",
+  "say": "La bande du milieu est blanche.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du milieu est bleue|.",
+  "text": "La bande du milieu est bleue.",
+  "say": "La bande du milieu est bleue.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du milieu est jaune|.",
+  "text": "La bande du milieu est jaune.",
+  "say": "La bande du milieu est jaune.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du milieu est rouge|.",
+  "text": "La bande du milieu est rouge.",
+  "say": "La bande du milieu est rouge.",
+  "pack": "port",
+  "words": 6,
+  "fams": [
+   "atelierdrapeaux:indice"
+  ]
+ },
+ {
+  "key": "la bande du milieu est verte|.",
+  "text": "La bande du milieu est verte.",
+  "say": "La bande du milieu est verte.",
   "pack": "port",
   "words": 6,
   "fams": [
@@ -147133,14 +147616,23 @@
   ]
  },
  {
-  "key": "la russie est en europe|.",
-  "text": "La Russie est en Europe.",
-  "say": "La Russie est en Europe.",
+  "key": "la russie est en europe et en asie|.",
+  "text": "La Russie est en Europe et en Asie.",
+  "say": "La Russie est en Europe et en Asie.",
+  "pack": "port",
+  "words": 8,
+  "fams": [
+   "drapeau:reussite"
+  ]
+ },
+ {
+  "key": "la russie est en europe|",
+  "text": "la Russie est en Europe",
+  "say": "la Russie est en Europe",
   "pack": "port",
   "words": 5,
   "fams": [
-   "drapeau:indice",
-   "drapeau:reussite"
+   "drapeau:indice"
   ]
  },
  {
@@ -148964,41 +149456,41 @@
   ]
  },
  {
-  "key": "où se trouve les états-unis|?",
-  "text": "Où se trouve les États-Unis ?",
-  "say": "Où se trouve les États-Unis ?",
-  "pack": "port",
-  "words": 5,
-  "fams": [
-   "drapeau:consigne"
-  ]
- },
- {
-  "key": "où se trouve les palaos|?",
-  "text": "Où se trouve les Palaos ?",
-  "say": "Où se trouve les Palaos ?",
-  "pack": "port",
-  "words": 5,
-  "fams": [
-   "drapeau:consigne"
-  ]
- },
- {
-  "key": "où se trouve les pays-bas|?",
-  "text": "Où se trouve les Pays-Bas ?",
-  "say": "Où se trouve les Pays-Bas ?",
-  "pack": "port",
-  "words": 5,
-  "fams": [
-   "drapeau:consigne"
-  ]
- },
- {
   "key": "où se trouve monaco|?",
   "text": "Où se trouve Monaco ?",
   "say": "Où se trouve Monaco ?",
   "pack": "port",
   "words": 4,
+  "fams": [
+   "drapeau:consigne"
+  ]
+ },
+ {
+  "key": "où se trouvent les états-unis|?",
+  "text": "Où se trouvent les États-Unis ?",
+  "say": "Où se trouvent les États-Unis ?",
+  "pack": "port",
+  "words": 5,
+  "fams": [
+   "drapeau:consigne"
+  ]
+ },
+ {
+  "key": "où se trouvent les palaos|?",
+  "text": "Où se trouvent les Palaos ?",
+  "say": "Où se trouvent les Palaos ?",
+  "pack": "port",
+  "words": 5,
+  "fams": [
+   "drapeau:consigne"
+  ]
+ },
+ {
+  "key": "où se trouvent les pays-bas|?",
+  "text": "Où se trouvent les Pays-Bas ?",
+  "say": "Où se trouvent les Pays-Bas ?",
+  "pack": "port",
+  "words": 5,
   "fams": [
    "drapeau:consigne"
   ]
@@ -150176,9 +150668,9 @@
   ]
  },
  {
-  "key": "touche afrique|,",
-  "text": "Touche Afrique,",
-  "say": "Touche Afrique,",
+  "key": "touche l'afrique|,",
+  "text": "Touche l'Afrique,",
+  "say": "Touche l'Afrique,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -150186,9 +150678,9 @@
   ]
  },
  {
-  "key": "touche amérique du nord|,",
-  "text": "Touche Amérique du Nord,",
-  "say": "Touche Amérique du Nord,",
+  "key": "touche l'amérique du nord|,",
+  "text": "Touche l'Amérique du Nord,",
+  "say": "Touche l'Amérique du Nord,",
   "pack": "port",
   "words": 4,
   "fams": [
@@ -150196,9 +150688,9 @@
   ]
  },
  {
-  "key": "touche amérique du sud|,",
-  "text": "Touche Amérique du Sud,",
-  "say": "Touche Amérique du Sud,",
+  "key": "touche l'amérique du sud|,",
+  "text": "Touche l'Amérique du Sud,",
+  "say": "Touche l'Amérique du Sud,",
   "pack": "port",
   "words": 4,
   "fams": [
@@ -150206,9 +150698,9 @@
   ]
  },
  {
-  "key": "touche asie|,",
-  "text": "Touche Asie,",
-  "say": "Touche Asie,",
+  "key": "touche l'asie|,",
+  "text": "Touche l'Asie,",
+  "say": "Touche l'Asie,",
   "pack": "port",
   "words": 2,
   "fams": [
@@ -150216,13 +150708,33 @@
   ]
  },
  {
-  "key": "touche europe|,",
-  "text": "Touche Europe,",
-  "say": "Touche Europe,",
+  "key": "touche l'europe|,",
+  "text": "Touche l'Europe,",
+  "say": "Touche l'Europe,",
   "pack": "port",
   "words": 2,
   "fams": [
    "drapeau:indice"
+  ]
+ },
+ {
+  "key": "touche l'océanie|,",
+  "text": "Touche l'Océanie,",
+  "say": "Touche l'Océanie,",
+  "pack": "port",
+  "words": 2,
+  "fams": [
+   "drapeau:indice"
+  ]
+ },
+ {
+  "key": "touche l'orange qui brille|,",
+  "text": "touche l'orange qui brille,",
+  "say": "touche l'orange qui brille,",
+  "pack": "port",
+  "words": 4,
+  "fams": [
+   "atelierdrapeaux:indice"
   ]
  },
  {
@@ -150269,16 +150781,6 @@
   "key": "touche le noir qui brille|,",
   "text": "touche le noir qui brille,",
   "say": "touche le noir qui brille,",
-  "pack": "port",
-  "words": 5,
-  "fams": [
-   "atelierdrapeaux:indice"
-  ]
- },
- {
-  "key": "touche le orange qui brille|,",
-  "text": "touche le orange qui brille,",
-  "say": "touche le orange qui brille,",
   "pack": "port",
   "words": 5,
   "fams": [
@@ -150486,13 +150988,13 @@
   ]
  },
  {
-  "key": "touche océanie|,",
-  "text": "Touche Océanie,",
-  "say": "Touche Océanie,",
+  "key": "touche leur continent sur la carte|.",
+  "text": "Touche leur continent sur la carte.",
+  "say": "Touche leur continent sur la carte.",
   "pack": "port",
-  "words": 2,
+  "words": 6,
   "fams": [
-   "drapeau:indice"
+   "drapeau:consigne"
   ]
  },
  {

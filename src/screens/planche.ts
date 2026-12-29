@@ -1,11 +1,12 @@
 // Planche de tracé (livraison 6, lot 1) : une lettre ou un chiffre en grand, à suivre au doigt. Le modèle est peint
 // comme une lettre de pochoir (un corps clair et large), le trait à faire porte des petits points, un point vert là où
 // il commence et une flèche dans son sens ; l'encre de l'enfant se pose par-dessus. Chaque trait levé est corrigé
-// (src/traces.ts) : un trait du modèle couvert devient plein ; un trait trop loin s'efface doucement, sans gronder.
+// (src/traces.ts) : un trait du modèle couvert devient plein, morceau par morceau (le doigt levé au coin du N, le point vert
+// attend à ce coin) ; un trait trop loin s'efface doucement, sans gronder.
 // La planche ne parle pas : l'activité qui l'emploie dit ce qu'il faut (onTrait).
 import { primD } from "../drawings";
 import { Doigt, type InfoDoigt, type Pt, type TraitDoigt } from "../doigt";
-import { depart, distanceAuModele, echantillon, noter, pointLe, precisionTrait, type Glyphe, type NoteTrace } from "../traces";
+import { depart, distanceAuModele, echantillon, noter, precisionTrait, reperes, type Glyphe, type NoteTrace } from "../traces";
 import { h } from "../ui";
 
 export type Guide = "fort" | "leger" | "aucun";
@@ -16,6 +17,8 @@ export interface EvenementTrait {
   note: NoteTrace | null;
   /** traits du modèle faits par ce trait */
   nouveaux: number[];
+  /** un morceau de plus est fait, même si le trait entier ne l'est pas encore (le doigt levé au coin du N) */
+  avance: boolean;
   /** tous les traits du modèle sont faits */
   fini: boolean;
 }
@@ -60,6 +63,8 @@ export class PlancheTrace {
   /** tous les traits posés, même ceux qui se sont effacés ou ont été annulés (pour l'essai) */
   tous: { trait: TraitDoigt; loin: boolean; annule?: boolean }[] = [];
   faits: boolean[] = [];
+  /** les morceaux déjà faits de chaque trait (entre deux coins : la barre penchée du N, puis sa montée) */
+  morceaux: boolean[][] = [];
   /** l'ordre dans lequel les traits du modèle ont été faits */
   ordre: number[] = [];
   note: NoteTrace | null = null;
@@ -127,6 +132,7 @@ export class PlancheTrace {
     }
     this.encre = []; this.tous = []; this.ordre = []; this.note = null;
     this.faits = g.prims.map(() => false);
+    this.morceaux = g.prims.map((p) => (g.cursive ? [false] : echantillon(p).morceaux.map(() => false)));
     this.doigt.lacher(); this.enCours = null;
     this.dessinerModele();
     this.repeindre();
@@ -137,6 +143,19 @@ export class PlancheTrace {
   retirerDernier() { if (this.encre.pop()) this.repeindre(); }
   /** Efface l'encre et recommence le caractère. */
   effacer() { if (this.glyphe) this.montrer(this.glyphe, this.guide); }
+  /** Des traits ont été faits en petits bouts : leur encre s'efface, celle des traits réussis reste. */
+  effacerReste() {
+    const g = this.glyphe;
+    if (!g) return;
+    this.encre = this.encre.filter((t) => {
+      // le trait du modèle que cette encre longe le mieux
+      const parts = g.prims.map((p) => precisionTrait({ ...g, prims: [p] }, t.pts, this.tolEff));
+      return this.faits[parts.indexOf(Math.max(...parts))];
+    });
+    this.morceaux = this.morceaux.map((l, i) => (this.faits[i] ? l : l.map(() => false)));
+    this.repeindre();
+    this.dessinerModele();
+  }
   /** La planche ne prend plus l'encre, même après une démonstration en cours (le caractère est réussi, par exemple). */
   desactiver() { this.actif = false; if (this.actifAvantDemo !== null) this.actifAvantDemo = false; }
   /** Une démonstration est-elle en cours ? */
@@ -149,6 +168,18 @@ export class PlancheTrace {
   }
   /** Le prochain trait à faire, dans l'ordre du modèle. */
   prochain(): number { return this.faits.findIndex((f) => !f); }
+  /** Où reprendre : au début du prochain trait, ou de son premier morceau pas encore fait (au coin où le doigt s'est levé). */
+  private reprise(): { pt: Pt; dir: Pt } | null {
+    const k = this.prochain();
+    return k < 0 || !this.glyphe ? null : depart(this.glyphe.prims[k], Math.max(0, this.morceaux[k]?.findIndex((f) => !f) ?? 0));
+  }
+  /** Les morceaux d'un trait déjà faits (ou pas), en chemins à dessiner. */
+  private cheminsDe(i: number, faits: boolean): string[] {
+    const p = this.glyphe!.prims[i], l = this.morceaux[i] ?? [];
+    if (p.t === "dot" || l.length < 2) return this.faits[i] === faits ? [primD(p)] : [];
+    const e = echantillon(p);
+    return e.morceaux.filter((_, j) => (this.faits[i] || l[j]) === faits).map(([a, b]) => `M${e.pts.slice(a, b + 1).map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L")}`);
+  }
 
   private dessinerModele() {
     const g = this.glyphe;
@@ -170,19 +201,20 @@ export class PlancheTrace {
     }
     // sans guide, les traits faits ne se peignent pas : ils montreraient le modèle
     if (this.guide !== "aucun") {
-      const fg = svg(g.prims.map((p, i) => (!this.faits[i] ? "" : p.t === "dot" ? `<circle cx="${p.x}" cy="${p.y}" r="3.4" fill="${this.couleurFait}"/>` : `<path d="${primD(p)}" stroke="${this.couleurFait}"/>`)).join(""));
+      const fg = svg(g.prims.map((p, i) => (p.t === "dot" ? (this.faits[i] ? `<circle cx="${p.x}" cy="${p.y}" r="3.4" fill="${this.couleurFait}"/>` : "")
+        : this.cheminsDe(i, true).map((d) => `<path d="${d}" stroke="${this.couleurFait}"/>`).join(""))).join(""));
       if (g.cursive) fg.setAttribute("stroke-width", String(Math.round(this.largeurEncre() * 1.7 * 10) / 10));
       faits.appendChild(fg);
     }
     if (this.guide === "fort") {
-      points.appendChild(svg(g.prims.map((p, i) => (this.faits[i] || p.t === "dot" ? "" : `<path class="${i === k ? "pl-courant" : ""}" d="${primD(p)}"/>`)).join("")));
+      points.appendChild(svg(g.prims.map((p, i) => (p.t === "dot" ? "" : this.cheminsDe(i, false).map((d) => `<path class="${i === k ? "pl-courant" : ""}" d="${d}"/>`).join(""))).join("")));
     }
     if (k >= 0 && this.guide !== "aucun") {
       const p = g.prims[k];
       if (p.t === "dot") aide.appendChild(svg(`<circle class="pl-depart" cx="${p.x}" cy="${p.y}" r="3.6"/>`));
       else {
-        const d = depart(p), e = echantillon(p);
-        const fleches = this.guide === "fort" && e.longueur >= 14 ? (e.longueur > 60 ? [0.3, 0.7] : [0.55]).map((u) => fleche(pointLe(p, e.ferme ? u * 0.85 : u))).join("") : "";
+        const d = this.reprise()!;
+        const fleches = this.guide === "fort" ? reperes(p, g.cursive, this.morceaux[k]).map(fleche).join("") : "";
         aide.appendChild(svg(`${fleches}<circle class="pl-depart" cx="${d.pt[0]}" cy="${d.pt[1]}" r="4"/>`));
       }
     }
@@ -190,10 +222,10 @@ export class PlancheTrace {
 
   // ---------- Démonstration : un crayon suit les traits à faire, dans l'ordre ----------
   // Pendant la démonstration, la planche ne prend pas l'encre ; à la fin, elle reprend l'état d'avant. Une nouvelle
-  // démonstration, un autre caractère ou « effacer » arrêtent celle en cours (jeton).
-  async demo(seulement?: number[]): Promise<void> {
+  // démonstration, un autre caractère ou « effacer » arrêtent celle en cours (jeton). Rend vrai si elle est allée au bout.
+  async demo(seulement?: number[]): Promise<boolean> {
     const g = this.glyphe;
-    if (!g) return;
+    if (!g) return false;
     const avant = this.actifAvantDemo ?? this.actif;
     this.arreterDemo();
     const jeton = this.jeton;
@@ -203,7 +235,7 @@ export class PlancheTrace {
     const demo = this.couches.demo;
     const aFaire = g.prims.map((_, i) => i).filter((i) => (seulement ? seulement.includes(i) : !this.faits[i]));
     for (const i of aFaire) {
-      if (!vivant()) return;
+      if (!vivant()) return false;
       const p = g.prims[i];
       const pts = echantillon(p).pts;
       const trace = document.createElementNS(NS, "path");
@@ -213,7 +245,7 @@ export class PlancheTrace {
         // sans animation : le trait entier apparaît, un instant
         trace.setAttribute("d", p.t === "dot" ? `M${p.x} ${p.y} L${p.x + 0.01} ${p.y}` : primD(p));
         await attendre(650);
-        if (!vivant()) return;
+        if (!vivant()) return false;
         continue;
       }
       const crayon = document.createElementNS(NS, "circle");
@@ -233,12 +265,14 @@ export class PlancheTrace {
         requestAnimationFrame(tick);
       });
       crayon.remove();
-      if (!vivant()) return;
+      if (!vivant()) return false;
       await attendre(200);
     }
-    if (!vivant()) return;
+    if (!vivant()) return false;
     await attendre(350);
-    if (vivant()) this.arreterDemo();
+    if (!vivant()) return false;
+    this.arreterDemo();
+    return true;
   }
 
   // ---------- Le doigt ----------
@@ -277,9 +311,9 @@ export class PlancheTrace {
     if (precisionTrait(g, actuel.pts, tol) < SEUIL_LOIN) return true;
     const p0 = actuel.pts[0];
     if (actuel.pts.some((q) => Math.hypot(q[0] - p0[0], q[1] - p0[1]) >= IMMOBILE)) return false;
-    const k = this.prochain();
-    if (k < 0) return false;
-    const dep = depart(g.prims[k]).pt, pres = (q: Pt) => Math.hypot(q[0] - dep[0], q[1] - dep[1]) <= tol * 1.6;
+    const dep = this.reprise()?.pt;
+    if (!dep) return false;
+    const pres = (q: Pt) => Math.hypot(q[0] - dep[0], q[1] - dep[1]) <= tol * 1.6;
     return pres(p) && !pres(actuel.pts[0]);
   }
   private leve(t: TraitDoigt) {
@@ -289,7 +323,7 @@ export class PlancheTrace {
       // écriture libre : l'encre reste, sans note (on lira le nombre à la fin)
       this.tous.push({ trait: t, loin: false });
       this.encre.push(t);
-      this.onTrait?.({ trait: t, loin: false, note: null, nouveaux: [], fini: false });
+      this.onTrait?.({ trait: t, loin: false, note: null, nouveaux: [], avance: false, fini: false });
       return;
     }
     const morceaux = this.utile ? this.utile(t.pts) : [t.pts], poids = (morceaux ?? []).reduce((n, m) => n + m.length, 0);
@@ -298,17 +332,19 @@ export class PlancheTrace {
     if (loin) {
       // trop loin du modèle : il s'efface doucement
       setTimeout(() => this.repeindre(), 250);
-      this.onTrait?.({ trait: t, loin, note: this.note, nouveaux: [], fini: false });
+      this.onTrait?.({ trait: t, loin, note: this.note, nouveaux: [], avance: false, fini: false });
       return;
     }
     this.encre.push(t);
     const note = noter(g, this.encre.flatMap((x) => (this.utile ? this.utile(x.pts) ?? [] : [x.pts])), this.tolEff, this.need);
     this.note = note;
     const nouveaux: number[] = [];
-    note.faits.forEach((f, i) => { if (f && !this.faits[i]) { this.faits[i] = true; this.ordre.push(i); nouveaux.push(i); } });
-    if (nouveaux.length) this.dessinerModele();
+    let avance = false;
+    note.faits.forEach((f, i) => { if (f && !this.faits[i]) { this.faits[i] = true; this.ordre.push(i); nouveaux.push(i); avance = true; } });
+    note.morceaux.forEach((l, i) => l.forEach((f, j) => { if (f && !this.morceaux[i][j]) { this.morceaux[i][j] = true; avance = true; } }));
+    if (avance) this.dessinerModele();
     const fini = this.faits.every(Boolean);
-    this.onTrait?.({ trait: t, loin: false, note, nouveaux, fini });
+    this.onTrait?.({ trait: t, loin: false, note, nouveaux, avance, fini });
   }
 
   // ---------- L'encre ----------

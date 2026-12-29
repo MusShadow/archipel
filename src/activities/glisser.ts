@@ -31,7 +31,7 @@ export function sortBoard(view: View, o: SortOpts): SortBoard {
     });
     zoneEl.set(z.id, el); row.appendChild(el);
   }
-  const tray = h("div", { class: `panel tbasket${o.trayCls ? ` ${o.trayCls}` : ""}` }, o.head ? h("span", { class: "twho", html: o.head }) : null);
+  const tray = h("div", { class: `panel tbasket n${o.things.length}${o.trayCls ? ` ${o.trayCls}` : ""}` }, o.head ? h("span", { class: "twho", html: o.head }) : null);
   const thingEl = new Map<string, HTMLElement>();
   const art = new Map(o.things.map((t) => [t.id, t.art]));
   const name = new Map(o.things.map((t) => [t.id, t.name]));

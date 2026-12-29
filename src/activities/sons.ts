@@ -264,9 +264,10 @@ function lecon(neufs: string[], ctx: Ctx, dire: (t: string) => Promise<void>): S
       if (occupe || !seance) return PHRASES_SONS.leconAide(neufs[i]);
       etape = Math.min(4, etape + 1);
       if (etape < 4) return seance.aide(etape);
-      // quatrième aide : le crayon trace la lettre, et la leçon continue
+      // quatrième aide : le crayon trace la lettre jusqu'au bout, et la leçon continue (« Recommencer » pendant ce temps : la
+      // lettre est à l'enfant, on l'attend)
       const s = seance, texte = s.aide(3), etait = i;
-      void s.planche.demo().then(() => { if (!s.fini && i === etait) { s.fini = true; s.planche.desactiver(); void apres(); } });
+      void s.planche.demo().then((finie) => { if (finie && !s.fini && i === etait) { s.fini = true; s.planche.desactiver(); void apres(); } });
       return texte;
     },
   };

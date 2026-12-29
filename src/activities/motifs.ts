@@ -2,7 +2,7 @@
 // puis remplir un tableau à double entrée (une forme par ligne, une couleur par colonne).
 import type { Rng } from "../core";
 import { vignette } from "../design/dessins";
-import type { ActivityModule, Item } from "../host";
+import type { ActivityModule, Ctx, Item, View } from "../host";
 import { shapeSVG, type Shape2D } from "../shapes";
 import { glow, h } from "../ui";
 import { emojiStickerSVG } from "./chants";
@@ -14,8 +14,17 @@ interface MotifItem extends Item { kind: Kind; seq: (Tok | null)[]; cols?: numbe
 export const COLORS: Record<string, string> = { rouge: "#E5483B", bleu: "#3D8BEA", jaune: "#FFC145", vert: "#34B37A" };
 export const SHAPES: Shape2D[] = ["cercle", "carre", "triangle", "etoile", "coeur"];
 const SAY_SHAPE: Partial<Record<Shape2D, string>> = { cercle: "rond", carre: "carré", triangle: "triangle", etoile: "étoile", coeur: "cœur" };
+const PAS_LUI = "Celui-là est bien à sa place. Dis la suite à voix haute pour trouver l'erreur.";
+const regarde = (t: Tok) => `${sayTok(t)} ? Regarde bien ce qui se répète.`;
+const CONSIGNE: Record<Kind, string> = {
+  suite: "Qu'est-ce qui vient à la place du point d'interrogation ?", trou: "Il manque un morceau dans la suite. Lequel ?",
+  erreur: "Rico s'est trompé dans sa suite ! Touche ce qui n'est pas à sa place.",
+  matrice: "Dans chaque ligne, une seule forme. Dans chaque colonne, une seule couleur. Qu'est-ce qui manque ?",
+};
 const key = (t: Tok) => `${t.s}-${t.c}`;
-const sayTok = (t: Tok) => `${SAY_SHAPE[t.s]} ${t.c}`;
+/** « rond vert », « étoile verte » */
+const ACCORD: Record<string, string> = { bleu: "bleue", vert: "verte" };
+const sayTok = (t: Tok) => `${SAY_SHAPE[t.s]} ${t.s === "etoile" ? ACCORD[t.c] ?? t.c : t.c}`;
 // Livraison 4 : chaque motif est une perle en bois laqué (atelier : scripts/illustration/jeux_enigmes.py), enfilée sur
 // un cordon ; le tableau à double entrée est un plateau en bois à alvéoles.
 const tokHTML = (t: Tok) => vignette(`activites/perle-${t.s}-${t.c}`, "perle");
@@ -65,7 +74,7 @@ export const motifs: ActivityModule<MotifItem> = {
       const dis = [{ s: right.s, c: r.pick(colors.filter((c) => c !== right.c)) }, { s: r.pick(shapes.filter((s) => s !== right.s)), c: right.c }];
       const all = [right, ...dis];
       return { kind, seq, cols: n, target: key(right), choices: r.shuffle(all.map(key)), toks: Object.fromEntries(all.map((t) => [key(t), t])), unit: n,
-        skill: "ENIG.MATRICES", difficulty: 1.3, form: "image", guess: 1 / 3, level, prompt: "Dans chaque ligne, une seule forme. Dans chaque colonne, une seule couleur. Qu'est-ce qui manque ?" };
+        skill: "ENIG.MATRICES", difficulty: 1.3, form: "image", guess: 1 / 3, level, prompt: CONSIGNE.matrice };
     }
     const unit = unitFor(Math.min(level, 4), r);
     const reps = unit.length <= 2 ? 4 : 3;
@@ -75,7 +84,7 @@ export const motifs: ActivityModule<MotifItem> = {
       const seq: (Tok | null)[] = [...full.slice(0, -1), null];
       const all = [right, ...distract(right, unit, r)];
       return { kind, seq, target: key(right), choices: r.shuffle(all.map(key)), toks: Object.fromEntries(all.map((t) => [key(t), t])), unit: unit.length,
-        skill: "ENIG.MOTIFS", difficulty: level <= 1 ? -0.4 : 0.1 + 0.1 * unit.length, form: "image", guess: 1 / 3, level, prompt: "Qu'est-ce qui vient à la place du point d'interrogation ?" };
+        skill: "ENIG.MOTIFS", difficulty: level <= 1 ? -0.4 : 0.1 + 0.1 * unit.length, form: "image", guess: 1 / 3, level, prompt: CONSIGNE.suite };
     }
     if (kind === "trou") {
       const hole = r.int(unit.length, full.length - 2);
@@ -83,13 +92,13 @@ export const motifs: ActivityModule<MotifItem> = {
       const seq: (Tok | null)[] = full.map((t, i) => (i === hole ? null : t));
       const all = [right, ...distract(right, unit, r)];
       return { kind, seq, target: key(right), choices: r.shuffle(all.map(key)), toks: Object.fromEntries(all.map((t) => [key(t), t])), unit: unit.length,
-        skill: "ENIG.MOTIFS", difficulty: 0.6 + 0.1 * unit.length, form: "image", guess: 1 / 3, level, prompt: "Il manque un morceau dans la suite. Lequel ?" };
+        skill: "ENIG.MOTIFS", difficulty: 0.6 + 0.1 * unit.length, form: "image", guess: 1 / 3, level, prompt: CONSIGNE.trou };
     }
     const bad = r.int(unit.length, full.length - 1);
     const wrong = distract(full[bad], unit, r)[0];
     const seq: (Tok | null)[] = full.map((t, i) => (i === bad ? wrong : t));
     return { kind: "erreur", seq, target: String(bad), choices: seq.map((_, i) => String(i)), toks: {}, unit: unit.length,
-      skill: "ENIG.MOTIFS", difficulty: 0.5 + 0.1 * unit.length, form: "image", guess: 1 / seq.length, level, prompt: "Rico s'est trompé dans sa suite ! Touche ce qui n'est pas à sa place." };
+      skill: "ENIG.MOTIFS", difficulty: 0.5 + 0.1 * unit.length, form: "image", guess: 1 / seq.length, level, prompt: CONSIGNE.erreur };
   },
 
   render(item, view) {
@@ -102,7 +111,7 @@ export const motifs: ActivityModule<MotifItem> = {
       const cell = item.kind === "erreur"
         ? h("button", { type: "button", class: "tok", "data-t": String(i), "data-i": i, "aria-label": `${sayTok(t!)}`, html: tokHTML(t!) })
         : h("div", { class: `tok${t ? "" : " hole"}`, "data-i": i, html: t ? tokHTML(t) : '<span class="title">?</span>' });
-      if (item.kind === "erreur") cell.addEventListener("click", () => view.answer(String(i) === item.target, cell, String(i) === item.target ? undefined : "Celui-là est bien à sa place. Dis la suite à voix haute pour trouver l'erreur."));
+      if (item.kind === "erreur") cell.addEventListener("click", () => view.answer(String(i) === item.target, cell, String(i) === item.target ? undefined : PAS_LUI));
       if (isGrid) { seqEl.appendChild(cell); return; }
       if (i % item.unit === 0) { unite = h("div", { class: "motif-unite" }); seqEl.appendChild(unite); }
       unite!.appendChild(cell);
@@ -112,7 +121,7 @@ export const motifs: ActivityModule<MotifItem> = {
     const row = h("div", { class: "choices" });
     for (const c of item.choices) {
       const b = h("button", { type: "button", class: "card pickcard tokcard", "data-t": c, "aria-label": sayTok(item.toks[c]), html: tokHTML(item.toks[c]) });
-      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : `${sayTok(item.toks[c])} ? Regarde bien ce qui se répète.`));
+      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : regarde(item.toks[c])));
       row.appendChild(b);
     }
     view.stage.appendChild(row);
@@ -153,3 +162,22 @@ export const motifs: ActivityModule<MotifItem> = {
     return "à la maison : faites des colliers de perles ou des suites de couverts (fourchette, cuillère, fourchette…).";
   },
 };
+
+/** Toutes les phrases de l'activité, pour chaque perle (pour la voix naturelle) : le hasard d'un inventaire en oublie. */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string | null | undefined) => { if (text && !vu.has(text)) { vu.add(text); out.push({ fam: `motifs:${fam}`, text }); } };
+  const vue = { stage: { querySelector: () => null, querySelectorAll: () => [] } } as unknown as View;
+  const perles = SHAPES.flatMap((s) => Object.keys(COLORS).map((c) => ({ s, c })));
+  for (const kind of ["suite", "trou", "erreur", "matrice"] as const) perles.forEach((t, i) => {
+    // la suite se dit à voix haute, perle après perle : chacune en tête et plus loin (la voix en recolle les morceaux)
+    const seq = [t, perles[(i + 7) % perles.length], perles[(i + 14) % perles.length], null];
+    const it = { kind, seq, cols: 2, unit: 3, target: key(t), choices: [], toks: { [key(t)]: t }, prompt: CONSIGNE[kind] } as unknown as MotifItem;
+    add("consigne", it.prompt); add("reussite", motifs.success!(it));
+    for (const s of [2, 3, 4]) add("indice", motifs.hint(it, s, vue));
+    if (kind !== "erreur") add("erreur", regarde(t));
+  });
+  add("erreur", PAS_LUI);
+  for (const last of [null, { kind: "matrice" }] as unknown as Item[]) add("gommette", motifs.sticker({ items: 6, firstTry: 6, helped: 0, errors: 0, last, learned: [] }, {} as Ctx).reason);
+  return out;
+}

@@ -59,9 +59,10 @@ font-family:var(--police-titre);font-weight:700;font-size:max(13px,calc(var(--u)
 .cn-tampon{max-height:100%}
 .cn-fl svg{object-fit:contain}
 .cn-fl svg{display:block;width:100%;height:100%}
-.cn-couverture{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--esp-3)}
+.cn-couverture{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--esp-2)}
 .cn-titre{font:var(--texte-titre);color:var(--ile-port-fonce);text-align:center;line-height:1.1}
-.cn-avatar{width:max(110px,calc(var(--u) * 168));aspect-ratio:1}
+/* (la place des grandes oreilles du lapin, qui dépassent de son rond : elles cachaient le titre) */
+.cn-avatar{width:max(110px,calc(var(--u) * 168));aspect-ratio:1;margin-top:max(20px,calc(var(--u) * 34))}
 .cn-nom{font:var(--texte-titre);color:var(--encre);line-height:1}
 .cn-mondrapeau{width:max(118px,calc(var(--u) * 140));aspect-ratio:94/64;border:none;background:none;padding:0;cursor:pointer;filter:drop-shadow(0 2px 3px rgba(39,48,67,.2))}
 .cn-comptes{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--esp-3)}

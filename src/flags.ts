@@ -219,7 +219,8 @@ export function flagSVG(code: string, label = true): string {
     + `<rect x="0.75" y="0.75" width="${W - 1.5}" height="${f2(h - 1.5)}" fill="none" stroke="#D8CDB8" stroke-width="1.5"/></svg>`;
 }
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-export const isIn = (fl: FlagDef) => `${cap(fl.the)} ${fl.plural ? "sont" : "est"} en ${CONTINENTS.find((c) => c.id === fl.cont[0])!.label}.`;
+/** « La France est en Europe. » ; la Russie, qu'on peut toucher des deux côtés : « en Europe et en Asie ». */
+export const isIn = (fl: FlagDef) => `${cap(fl.the)} ${fl.plural ? "sont" : "est"} ${fl.cont.map((k) => `en ${CONTINENTS.find((c) => c.id === k)!.label}`).join(" et ")}.`;
 
 // ---------- Carte du monde simplifiée (équirectangulaire, 1000 × 500) ----------
 export const project = (lon: number, lat: number): [number, number] => [((lon + 180) / 360) * 1000, ((85 - lat) / 145) * 500];

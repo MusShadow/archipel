@@ -274,6 +274,8 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .tbasket{gap:max(8px,calc(var(--u) * 18));flex-wrap:wrap;max-width:94vw;min-height:max(100px,calc(var(--u) * 160))}
 .twho{display:block;width:max(52px,calc(var(--u) * 84));height:max(52px,calc(var(--u) * 84));flex:0 0 auto;margin-right:max(4px,calc(var(--u) * 10))}
 .titem{display:block;width:max(72px,min(14vw,15.5vh));height:max(72px,min(14vw,15.5vh));padding:max(4px,calc(var(--u) * 8));border-radius:20px;cursor:grab;touch-action:none;transition:transform .15s,opacity .15s,background .2s}
+/* sept déchets en paysage : un peu plus petits (104 px sur un iPad mini), pour tenir sur une seule ligne */
+@media (orientation:landscape){.tbasket.n7 .titem{width:min(14vw,15.5vh,9.2vw);height:min(14vw,15.5vh,9.2vw)}}
 .titem svg{pointer-events:none}
 .titem.selected{background:#FFF4CC;box-shadow:0 0 0 max(3px,calc(var(--u) * 5)) var(--yellow);transform:scale(1.06)}
 .titem.lifted{opacity:.25}
@@ -365,6 +367,7 @@ button.tok{cursor:pointer;border-color:var(--line)}
 .stars{color:#E0A400;font-size:16px;letter-spacing:2px;line-height:1}
 .doneic{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center}
 @media (orientation:portrait){
+  .drawpick .actcard{width:max(130px,calc(var(--u) * 180))} /* quatre par rangée : les treize cartes tiennent sans défiler */
   .drawwrap{flex-direction:column}
   .board{width:min(92vw,calc(100vh - var(--btn) * 2 - 330px))}
   .drawtools{flex-direction:row;flex-wrap:wrap;max-width:92vw;justify-content:center}

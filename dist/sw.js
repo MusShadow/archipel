@@ -1,8 +1,8 @@
-// Service worker d'Archipel 2 (version 1b9879604c) : garde l'appli disponible sans Internet.
+// Service worker d'Archipel 2 (version 68412206e5) : garde l'appli disponible sans Internet.
 // Le code de l'appli passe d'abord par le réseau (pour recevoir les mises à jour), sinon par la copie gardée.
 // La voix naturelle de Plume (index et paquets audio, noms à empreinte) est gardée à part, d'une version à l'autre :
 // seuls les fichiers nouveaux sont téléchargés. Les polices sont embarquées et gardées de même : aucun appel extérieur.
-const CACHE = "archipel2-1b9879604c";
+const CACHE = "archipel2-68412206e5";
 const VOIX = "archipel2-voix";
 // Illustrations, imagier et sons des instruments : adresses à empreinte (?v=…), gardées à part d'une version à l'autre,
 // comme la voix.
@@ -14,7 +14,7 @@ const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", 
 const POLICES_CACHE = "archipel2-polices";
 const POLICES = ["./polices/andika-latin-400-normal.woff2?v=dd6bb7266c","./polices/andika-latin-700-normal.woff2?v=61c90acb5f","./polices/baloo-2-latin-600-normal.woff2?v=ffc22b431d","./polices/baloo-2-latin-700-normal.woff2?v=8e7ffc9b99","./polices/baloo-2-latin-800-normal.woff2?v=3e36c57e37","./polices/inter-latin-400-normal.woff2?v=8909904ab6","./polices/inter-latin-600-normal.woff2?v=f9a06e79cd","./polices/inter-latin-700-normal.woff2?v=6f56409fd3"];
 const POLICES_TOUTES = ["./polices/andika-latin-400-normal.woff2?v=dd6bb7266c","./polices/andika-latin-700-normal.woff2?v=61c90acb5f","./polices/andika-latin-ext-400-normal.woff2?v=3b5fd6ac2e","./polices/andika-latin-ext-700-normal.woff2?v=60bde176a3","./polices/baloo-2-latin-600-normal.woff2?v=ffc22b431d","./polices/baloo-2-latin-700-normal.woff2?v=8e7ffc9b99","./polices/baloo-2-latin-800-normal.woff2?v=3e36c57e37","./polices/baloo-2-latin-ext-600-normal.woff2?v=1a41005685","./polices/baloo-2-latin-ext-700-normal.woff2?v=c813752d17","./polices/baloo-2-latin-ext-800-normal.woff2?v=d73eb61f07","./polices/inter-latin-400-normal.woff2?v=8909904ab6","./polices/inter-latin-600-normal.woff2?v=f9a06e79cd","./polices/inter-latin-700-normal.woff2?v=6f56409fd3","./polices/inter-latin-ext-400-normal.woff2?v=6744a7f509","./polices/inter-latin-ext-600-normal.woff2?v=e4bdf67b0c","./polices/inter-latin-ext-700-normal.woff2?v=143f9504f1"];
-const VOIX_FILES = ["./voix/atelier-edefc312be.mp3","./voix/ciel-d3d4afc2fe.mp3","./voix/coeur-7d04d2c944.mp3","./voix/commun-461063d4b8.mp3","./voix/decouvertes-6690db74bd.mp3","./voix/enigmes-9eb3c7be56.mp3","./voix/index-5a2fa5d988.json","./voix/mots-794d08f1f4.mp3","./voix/nombres-e7566f065d.mp3","./voix/port-c26b5e5a25.mp3"];
+const VOIX_FILES = ["./voix/atelier-edefc312be.mp3","./voix/ciel-d3d4afc2fe.mp3","./voix/coeur-7d04d2c944.mp3","./voix/commun-b13bb07436.mp3","./voix/decouvertes-d69247acfc.mp3","./voix/enigmes-61dcc72de5.mp3","./voix/index-171b1d644c.json","./voix/mots-27028dd8d9.mp3","./voix/nombres-919d88c5d5.mp3","./voix/port-0613d502ae.mp3"];
 
 // Garde les fichiers qui manquent, six à la fois.
 const keepAll = async (name, files) => {

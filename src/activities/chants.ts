@@ -4,7 +4,7 @@ import { urlImage } from "../images";
 // Île des Mots — « Les chants de Mona » : frapper les syllabes, trouver la rime, entendre le début d'un mot.
 // Activité orale : l'enfant ne lit pas, il écoute le mot et regarde l'image.
 import type { Rng } from "../core";
-import type { ActivityModule, Item, View } from "../host";
+import type { ActivityModule, Ctx, Item, View } from "../host";
 import { SOUND_WORDS, emoji, type SoundWord } from "../lexique";
 import { sfx } from "../services";
 import { esc, glow, h, icon } from "../ui";
@@ -23,26 +23,33 @@ const fresh = (pool: SoundWord[], rng: Rng) => {
 const groupOf = (key: "rime" | "debut" | "son", w: SoundWord) => SOUND_WORDS.filter((x) => x !== w && x[key] !== null && x[key] === w[key]);
 const naming = (words: string[]) => words.length > 1 ? `${words.slice(0, -1).join(", ")} ou ${words[words.length - 1]}` : words[0];
 const morceaux = (n: number) => `${n} morceau${n > 1 ? "x" : ""}`;
+/** Ce que Mona demande, et ce qu'elle dit d'une mauvaise réponse. */
+const CONSIGNE = {
+  frappe: (w: string) => `Écoute : ${w}. Tape sur le tambour pour chaque morceau du mot, puis touche la coche.`,
+  rime: (w: string, choix: string[]) => `Qu'est-ce qui rime avec ${w} : ${naming(choix)} ?`,
+  debut: (w: string, choix: string[]) => `Qu'est-ce qui commence comme ${w} : ${naming(choix)} ?`,
+  son: (w: string, choix: string[]) => `Qu'est-ce qui commence par le même son que ${w} : ${naming(choix)} ?`,
+};
+const pasPareil = (kind: Kind, choisi: string, w: string) => `${choisi}… et ${w}. Écoute bien : ${kind === "rime" ? "la fin" : "le début"} n'est pas pareil.`;
+const tape = (n: number, w: SoundWord) => `Tu as tapé ${n} fois. Écoute : ${w.say.join("… ")}.`;
 
 function frappe(level: number, rng: Rng): ChantItem {
   const pool = SOUND_WORDS.filter((w) => w.n > 0 && (level <= 1 ? w.n <= 2 : true));
   const word = fresh(pool, rng);
   return { kind: "frappe", word, target: word.n, choices: [], skill: "LECT.PHONO.SYLLABES", difficulty: word.n <= 2 ? -0.6 : 0.1 + 0.2 * (word.n - 3), form: "manipulation", guess: 0.25, level,
-    prompt: `Écoute : ${word.w}. Tape sur le tambour pour chaque morceau du mot, puis touche la coche.` };
+    prompt: CONSIGNE.frappe(word.w) };
 }
 
-function choice(kind: "rime" | "debut" | "son", level: number, rng: Rng, tricky = false, nc = 3): ChantItem {
-  const keyOk = (w: SoundWord) => {
-    const mates = groupOf(kind, w);
-    if (kind === "son") return w.son !== null && mates.some((m) => m.debut !== w.debut);
-    if (kind === "debut") return mates.some((m) => m.rime !== w.rime);
-    return mates.length > 0;
-  };
-  const word = fresh(SOUND_WORDS.filter(keyOk), rng);
-  let mates = groupOf(kind, word);
-  if (kind === "son") mates = mates.filter((m) => m.debut !== word.debut);
-  if (kind === "debut") mates = mates.filter((m) => m.rime !== word.rime);
-  const right = rng.pick(mates);
+type Oreille = "rime" | "debut" | "son";
+/** Les mots qui vont avec celui-là : même rime ; même syllabe au début, sans rimer ; même premier son, sans la même syllabe. */
+function amis(kind: Oreille, w: SoundWord): SoundWord[] {
+  if (kind === "son" && w.son === null) return [];
+  return groupOf(kind, w).filter((m) => (kind === "son" ? m.debut !== w.debut : kind === "debut" ? m.rime !== w.rime : true));
+}
+
+function choice(kind: Oreille, level: number, rng: Rng, tricky = false, nc = 3): ChantItem {
+  const word = fresh(SOUND_WORDS.filter((w) => amis(kind, w).length > 0), rng);
+  const right = rng.pick(amis(kind, word));
   const others = SOUND_WORDS.filter((x) => x !== word && x[kind] !== word[kind] && x.rime !== right.rime && (kind === "rime" || x.son !== word.son));
   // Distracteur « piège » pour la rime : un mot qui commence comme la cible mais ne rime pas.
   const traps = tricky ? others.filter((x) => x.debut === word.debut || x.son === word.son) : [];
@@ -51,9 +58,7 @@ function choice(kind: "rime" | "debut" | "son", level: number, rng: Rng, tricky 
   const choices = rng.shuffle([right, ...dis]).map((x) => x.w);
   const skill = kind === "rime" ? "LECT.PHONO.RIME" : kind === "debut" ? "LECT.PHONO.ATTAQUE" : "LECT.PHONO.PHONEME";
   const difficulty = kind === "rime" ? (tricky ? 0.5 : 0) : kind === "debut" ? 0.4 : 0.9;
-  const prompt = kind === "rime" ? `Qu'est-ce qui rime avec ${word.w} : ${naming(choices)} ?`
-    : kind === "debut" ? `Qu'est-ce qui commence comme ${word.w} : ${naming(choices)} ?`
-      : `Qu'est-ce qui commence par le même son que ${word.w} : ${naming(choices)} ?`;
+  const prompt = CONSIGNE[kind](word.w, choices);
   return { kind, word, target: right.w, choices, tricky, skill, difficulty, form: "image", guess: 1 / nc, level, prompt };
 }
 
@@ -88,7 +93,7 @@ export const chants: ActivityModule<ChantItem> = {
     for (const c of item.choices) {
       const w = BY[c];
       const b = h("button", { type: "button", class: "card pickcard", "data-t": c, "data-say": c, "aria-label": c, html: emoji(w.e) });
-      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : `${c}… et ${item.word.w}. Écoute bien : ${item.kind === "rime" ? "la fin" : "le début"} n'est pas pareil.`));
+      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : pasPareil(item.kind, c, item.word.w)));
       row.appendChild(b);
     }
     view.stage.appendChild(row);
@@ -167,7 +172,7 @@ function renderDrum(item: ChantItem, view: View) {
   ok.addEventListener("click", () => {
     if (count === 0) return;
     const right = count === item.word.n;
-    view.answer(right, ok, right ? undefined : `Tu as tapé ${count} fois. Écoute : ${item.word.say.join("… ")}.`);
+    view.answer(right, ok, right ? undefined : tape(count, item.word));
     if (!right) { count = 0; setTimeout(draw, 600); }
   });
   draw();
@@ -184,3 +189,40 @@ export const emojiStickerSVG = (e: string, tint: string) => {
   const motif = im ? `<image href="${urlImage(im.fichier)}" x="14" y="14" width="42" height="42"/>` : `<text x="35" y="45" text-anchor="middle" style="font-size:30px">${esc(e)}</text>`;
   return `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="39" r="33" fill="#E6DAC4" opacity=".8"/><circle cx="35" cy="35" r="33" fill="#FFFDF8" stroke="#E2CBA6" stroke-width="1.5"/><circle cx="35" cy="35" r="27" fill="${tint}"/>${motif}</svg>`;
 };
+
+/** Toutes les phrases de l'activité (pour la voix naturelle) : chaque mot à frapper, chaque paire de mots, et chaque mot à
+ *  toutes les places d'une question (la voix en recolle les morceaux). Le hasard d'un inventaire en oublie. */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string | null | undefined) => { if (text && !vu.has(text)) { vu.add(text); out.push({ fam: `chants:${fam}`, text }); } };
+  // l'aide 3 écarte une mauvaise carte et la nomme : une fausse carte, pour chaque mot
+  const vue = (ecartee?: string) => ({ stage: { querySelector: () => null, querySelectorAll: () => (ecartee ? [{ dataset: { t: ecartee }, style: {} }] : []) } }) as unknown as View;
+  const N = SOUND_WORDS.length, mot = (i: number) => SOUND_WORDS[(i + N) % N].w;
+  for (const w of SOUND_WORDS.filter((x) => x.n > 0)) {
+    const it = { kind: "frappe", word: w, target: w.n, choices: [], prompt: CONSIGNE.frappe(w.w) } as unknown as ChantItem;
+    add("consigne", it.prompt); add("reussite", chants.success!(it));
+    for (const s of [2, 3, 4]) add("indice", chants.hint(it, s, vue()));
+    for (let n = 1; n <= 6; n++) if (n !== w.n) add("erreur", tape(n, w));
+  }
+  for (const kind of ["rime", "debut", "son"] as const) {
+    for (const w of SOUND_WORDS) for (const ami of amis(kind, w)) {
+      const it = { kind, word: w, target: ami.w, choices: [ami.w], prompt: "" } as unknown as ChantItem;
+      add("reussite", chants.success!(it)); add("indice", chants.hint(it, 4, vue()));
+    }
+    // chaque mot au début, au milieu et à la fin des trois réponses, et avec deux réponses seulement
+    SOUND_WORDS.forEach((w, i) => {
+      if (!amis(kind, w).length) return;
+      for (const d of [1, 2]) {
+        const choices = d === 1 ? [mot(i + 1), mot(i + 2), mot(i + 3)] : [mot(i + 1), mot(i + 2)];
+        const it = { kind, word: w, target: choices[0], choices, prompt: CONSIGNE[kind](w.w, choices) } as unknown as ChantItem;
+        add("consigne", it.prompt); add("indice", chants.hint(it, 2, vue())); add("indice", chants.hint(it, 3, vue(mot(i + 2)))); add("indice", chants.hint(it, 3, vue()));
+      }
+    });
+    SOUND_WORDS.forEach((w, i) => {
+      add("consigne", CONSIGNE[kind]("chat", [w.w, mot(i + 1), mot(i + 2)])); add("erreur", pasPareil(kind, w.w, mot(i + 1)));
+      add("indice", chants.hint({ kind, word: SOUND_WORDS[0], target: mot(i + 1), choices: [w.w, mot(i + 1), mot(i + 2)], prompt: CONSIGNE[kind]("chat", [w.w, mot(i + 1)]) } as unknown as ChantItem, 3, vue(w.w)));
+    });
+  }
+  for (const last of [null, { kind: "frappe", word: SOUND_WORDS[0] }, { kind: "rime", word: SOUND_WORDS[0] }] as unknown as Item[]) add("gommette", chants.sticker({ items: 6, firstTry: 6, helped: 0, errors: 0, last, learned: [] }, {} as Ctx).reason);
+  return out;
+}

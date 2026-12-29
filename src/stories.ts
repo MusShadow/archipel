@@ -14,6 +14,7 @@ export const HEROES: { id: string; nom: string; qui: string }[] = [
   { id: "rico", nom: "Rico", qui: "Rico, un raton laveur malin (il)" },
   { id: "kiki", nom: "Kiki", qui: "Kiki, un caméléon artiste (elle)" },
   { id: "pico", nom: "Pico", qui: "Pico, un hérisson calme et doux (il)" },
+  { id: "nova", nom: "Nova", qui: "Nova, une chouette qui regarde les étoiles (elle)" },
 ];
 export const THEMES = ["la mer", "la forêt", "l'espace", "les dinosaures", "la cuisine", "les pirates", "la ferme", "la neige", "un anniversaire", "un voyage en bateau"];
 export const LENGTHS = [{ id: 3, label: "Très courte (3 phrases)" }, { id: 5, label: "Courte (5 phrases)" }, { id: 8, label: "Plus longue (8 phrases)" }];

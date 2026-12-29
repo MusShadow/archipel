@@ -3,7 +3,8 @@ import { DEFIS } from "../src/content";
 import { DRAWINGS, primPolylines, samplePrims, scoreStep } from "../src/drawings";
 import { META } from "../src/activities";
 import { SKILLS } from "../src/core";
-import { buildPrompt, decodableWord, difficultWords, graphemes, parseStory, requestStory } from "../src/stories";
+import { ilesV2 } from "../src/iles";
+import { HEROES, buildPrompt, decodableWord, difficultWords, graphemes, parseStory, requestStory } from "../src/stories";
 import { knownSet } from "../src/content";
 
 describe("dessins pas à pas", () => {
@@ -57,6 +58,11 @@ describe("histoires sur mesure", () => {
     expect(system).toContain("a, i, o, u, é");
     expect(user).toContain("Mona");
     expect(user).toContain("5 phrases");
+  });
+  test("l'hôte de chaque île peut être le héros d'une histoire", () => {
+    const hotes = [...new Set(Object.values(ilesV2()).map((i) => i.hote))].sort();
+    expect(HEROES.map((x) => x.id).sort()).toEqual(hotes); // (Nova, arrivée avec l'île du Ciel, avait été oubliée)
+    for (const x of HEROES) expect(buildPrompt({ k: 5, theme: "la mer", hero: x.id, phrases: 3 }).user).toContain(`Héros : ${x.nom}`);
   });
   test("lecture d'une réponse JSON, même entourée de texte", () => {
     const st = parseStory('Voici : {"titre":"Mona et la lune","emoji":"🐳","phrases":["Mona nage.","Mona voit la lune."],"images":["🐳","🌙"],"question":{"texte":"Que voit Mona ?","choix":["la lune","un vélo","un ami"],"bonne":0}} Bonne lecture !', { k: 11, theme: "la mer", hero: "mona" });

@@ -203,6 +203,21 @@ déplacement d'adresse (les icônes et les service workers en dépendent). Sur l
 Archipel 2, vérifier le Suivi, garder une copie de la sauvegarde dans Notes, ressaisir la clé des histoires et
 réenregistrer le studio voix, puis, après quelques semaines, retirer l'icône de la v1 de l'écran d'accueil.
 
+## Livraison 6 : nouveaux contenus, et sa validation finale (29 décembre 2026)
+
+La refonte s'arrête à la livraison 5. Les sept lots de la livraison 6 (douze activités nouvelles ou refaites, l'île du Ciel) se suivent dans
+`PROJECT_CONTEXT.md` (sections 4, 7 et 9) et le README (« Livraison 6 »). Sa validation finale :
+
+| Fait | Où |
+|---|---|
+| Cinq retours du propriétaire : recommencer un tracé, l'ordre des traits de l'école, les dessins qui attendent tous leurs traits, plus d'objets à trier, plus aucune phrase sans sa voix | README, « Validation finale (livraison 6) » |
+| Accessibilité : 112 écrans au crible d'axe-core (56 en paysage, les mêmes en portrait), aucun défaut ; toutes les images passées en revue à l'œil | `tests/e2e/accessibilite.py`, `docs/design/audit-visuel.md` |
+| Performances : 59 à 60 images par seconde partout | `tests/e2e/performances.py` |
+| Voix : la liste complète des phrases de chaque activité, et une visite de tous les écrans avec le vrai pack | `voiceLines()` de chaque activité, `tests/voix.test.ts`, `tests/e2e/voix_ecrans.py`, `scripts/voix/parties.ts` |
+| Relecture indépendante, deux passages : huit défauts, tous corrigés et testés | le README |
+
+Reste, comme à la livraison 5 : l'essai avec l'enfant sur l'iPad.
+
 ## Organisation
 
 Six rôles, un seul propriétaire à la fois sur chaque partie du code ; le contrôle est confié à un agent qui n'a pas écrit ce qu'il vérifie.

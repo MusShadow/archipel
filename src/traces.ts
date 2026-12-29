@@ -4,11 +4,17 @@
 // Repère : un carré de 0 à 100 ; un caractère va de y = 12 (haut) à y = 88 (bas), les accents au-dessus, la cédille
 // en dessous. Chaque trait est un chemin (commandes absolues M, L, Q, C) parcouru dans le sens où on le trace ; un point
 // (le tréma) se valide d'un simple toucher.
-// Capitales (Éduscol, « la forme des lettres ») : pas de sens imposé, des traits tracés de haut en bas ; les ronds
-// partent du haut et tournent vers la gauche (le C et le G partent en haut à droite). Exceptions : le petit trait du 1
-// monte, le côté droit du U remonte, l'accent circonflexe monte puis descend. Chiffres : le 1 avec son petit trait, le 7
-// sans barre (D27). Le sens est montré pour les capitales et les chiffres, sans être exigé (D26) ; il sera compté pour
-// la cursive.
+// L'ordre et le sens des capitales et des chiffres (revus à la validation finale de la livraison 6) suivent la planche des
+// « ductus » de l'Éducation nationale (« Modèles d'écriture scolaire », DGESCO, juin 2013, page 21) : on commence en haut
+// à gauche, le trait debout d'abord ; les ronds partent du haut et tournent vers la gauche ; et le doigt ne se lève pas
+// pour rien : après son trait debout, le N descend puis remonte ; le M descend, remonte et redescend ; le V et le W
+// descendent et remontent ; le Z se fait d'un seul trait. Là où l'école montre aussi un autre ordre, on a gardé le nôtre :
+// le A en deux traits qui descendent de sa pointe (« la forme des lettres », Éduscol, 2015), le E avec ses trois barres de
+// haut en bas (séquence « lettres capitales », Éduscol), le H avec ses deux traits debout d'abord, le X en commençant à
+// gauche, le K dont les deux obliques se rejoignent au milieu du trait debout, le 5 avec son chapeau à la fin.
+// Le 1 a son petit trait, le 7 n'a pas de barre (D27). Le sens est montré pour les capitales et les chiffres, jamais exigé
+// (D26) : lever le doigt à chaque coin, ou tracer tous les traits de haut en bas, reste juste et sans remarque. Il compte
+// pour la cursive.
 import { primPolylines, resamplePolyline, type Prim, type Pt } from "./drawings";
 
 export interface Glyphe {
@@ -43,10 +49,10 @@ const BASE: Record<string, Prim[]> = {
   H: [P("M28 12 L28 88"), P("M72 12 L72 88"), P("M28 50 L72 50")],
   I: [P("M50 12 L50 88")],
   J: [P("M62 12 L62 66 C62 80 56 88 46 88 C37 88 31 82 30 74")],
-  K: [P("M30 12 L30 88"), P("M70 12 L30 54"), P("M42 45 L72 88")],
+  K: [P("M30 12 L30 88"), P("M70 12 L30 50 L72 88")],
   L: [P("M34 12 L34 88"), P("M34 88 L70 88")],
-  M: [P("M22 12 L22 88"), P("M22 12 L50 62"), P("M78 12 L50 62"), P("M78 12 L78 88")],
-  N: [P("M28 12 L28 88"), P("M28 12 L72 88"), P("M72 12 L72 88")],
+  M: [P("M22 12 L22 88"), P("M22 12 L50 62 L78 12 L78 88")],
+  N: [P("M28 12 L28 88"), P("M28 12 L72 88 L72 12")],
   O: [P(ROND)],
   P: [P("M32 12 L32 88"), P("M32 12 C52 12 70 16 70 32 C70 48 52 52 32 52")],
   Q: [P(ROND), P("M56 68 L78 90")],
@@ -54,11 +60,11 @@ const BASE: Record<string, Prim[]> = {
   S: [P("M71 24 C66 16 58 12 49 12 C36 12 28 19 28 30 C28 42 38 46 50 50 C64 54 73 59 73 70 C73 82 63 88 50 88 C39 88 30 84 26 76")],
   T: [P("M50 12 L50 88"), P("M26 12 L74 12")],
   U: [P("M28 12 L28 62 C28 78 37 88 50 88 C63 88 72 78 72 62 L72 12")],
-  V: [P("M24 12 L50 88"), P("M76 12 L50 88")],
-  W: [P("M14 12 L31 88"), P("M50 12 L31 88"), P("M50 12 L69 88"), P("M86 12 L69 88")],
+  V: [P("M24 12 L50 88 L76 12")],
+  W: [P("M14 12 L31 88 L50 12 L69 88 L86 12")],
   X: [P("M26 12 L74 88"), P("M74 12 L26 88")],
   Y: [P("M26 12 L50 50"), P("M74 12 L50 50"), P("M50 50 L50 88")],
-  Z: [P("M28 12 L72 12"), P("M72 12 L28 88"), P("M28 88 L72 88")],
+  Z: [P("M28 12 L72 12 L28 88 L72 88")],
 };
 // Accents et cédille des prénoms (au-dessus du caractère, ou dessous pour la cédille).
 const AIGU = P("M57 1 L46 9"), GRAVE = P("M43 1 L54 9"), CIRCONFLEXE = P("M41 9 L50 1 L59 9");
@@ -174,10 +180,10 @@ export function echantillon(p: Prim): Echantillon {
   cacheEch.set(p, e);
   return e;
 }
-/** Début du trait, et direction au départ (pour la flèche et le point vert). */
-export function depart(p: Prim): { pt: Pt; dir: Pt } {
-  const { pts } = echantillon(p);
-  const a = pts[0], b = pts[Math.min(pts.length - 1, 3)] ?? a;
+/** Début du trait (ou de son morceau `j`, entre deux coins), et direction au départ (pour la flèche et le point vert). */
+export function depart(p: Prim, j = 0): { pt: Pt; dir: Pt } {
+  const { pts, morceaux } = echantillon(p), i = j ? morceaux[j]?.[0] ?? 0 : 0;
+  const a = pts[i], b = pts[Math.min(pts.length - 1, i + 3)] ?? a;
   const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
   return { pt: a, dir: [(b[0] - a[0]) / l, (b[1] - a[1]) / l] };
 }
@@ -190,6 +196,17 @@ export function pointLe(p: Prim, u: number): { pt: Pt; dir: Pt } {
   return { pt: a, dir: [(b[0] - a[0]) / l, (b[1] - a[1]) / l] };
 }
 
+/** Où poser les flèches d'un trait : une sur chaque morceau s'il a des coins (la fin du N descend, puis remonte), sauf ceux que
+ *  l'enfant a déjà faits ; sinon une, ou deux s'il est long. */
+export function reperes(p: Prim, cursive = false, faits: readonly boolean[] = []): { pt: Pt; dir: Pt }[] {
+  const e = echantillon(p);
+  if (e.point || e.longueur < 14) return [];
+  if (!cursive && !e.ferme && e.morceaux.length > 1) {
+    return e.morceaux.filter(([a, b], j) => !faits[j] && (b - a) * 1.5 >= 14).map(([a, b]) => pointLe(p, (a + (b - a) * 0.55) / (e.pts.length - 1)));
+  }
+  return (e.longueur > 60 ? [0.3, 0.7] : [0.55]).map((u) => pointLe(p, e.ferme ? u * 0.85 : u));
+}
+
 // ---------- Correction ----------
 // Les rayons, en part de la tolérance `tol` (unités du repère) : un point du modèle est couvert si l'encre passe à
 // moins de COUVRE × tol (7,2 unités à la tolérance 9 ; le corps pâle de la lettre fait 6 unités de chaque côté) ;
@@ -197,8 +214,10 @@ export function pointLe(p: Prim, u: number): { pt: Pt; dir: Pt } {
 export const RAYONS = { COUVRE: 0.8, SUR: 1.35 } as const;
 /** Un trait d'encre plus court (en unités) est un toucher : il ne valide qu'un point (le tréma), pas un trait. */
 export const TOUCHER = 4;
-/** Le plus long morceau d'un trait laissé sans encre : au plus 15 % de sa longueur (6 unités au moins). */
-export const TROU = { PART: 0.15, MIN: 6 } as const;
+/** Le plus long bout d'un trait laissé sans encre : au plus 15 % de sa longueur (6 unités au moins) ; pour un trait à coins (la
+ *  fin du N, le M), de chacun de ses morceaux : sinon un M écrit sur le N passait. Et jamais plus de 18 unités, sauf en
+ *  cursive : sinon un S ou un 6 écrits en miroir passaient. */
+export const TROU = { PART: 0.15, MIN: 6, MAX: 18 } as const;
 /** Un trait fermé (O, 0, 8) se couvre à 85 % au moins : un C sur le O, ou un 3 sur le 8, ne suffit pas. */
 export const NEED_FERME = 0.85;
 /** Un trait d'encre doit suivre le trait du modèle sur au moins 40 % (des hachures en travers ne le font pas). */
@@ -216,8 +235,14 @@ export interface NoteTrace {
   rappel: number[];
   /** le plus long morceau de chaque trait laissé sans encre (en unités ; un trait fermé, comme le O, en fait le tour) */
   trou: number[];
-  /** pour chaque trait, la plus grande part couverte par un seul trait d'encre (0 à 1) */
+  /** pour chaque trait, la plus grande part couverte par un seul trait d'encre (0 à 1) ; pour un trait à coins (le M),
+   *  celle de son morceau le moins bien suivi : lever le doigt à chaque coin ne gêne pas */
   suivi: number[];
+  /** pour chaque trait, l'encre le couvre-t-elle, même posée en petits bouts (le doigt s'est levé souvent) ? */
+  couverts: boolean[];
+  /** pour chaque trait, ses morceaux déjà faits (un seul, sauf pour un trait à coins) : le doigt levé au coin du N, la barre
+   *  penchée est faite et la montée reste à faire */
+  morceaux: boolean[][];
   /** part de l'encre posée sur le modèle (0 à 1) */
   precision: number;
   /** pour chaque trait : 1 dans le bon sens, -1 à l'envers, 0 si on ne sait pas (pas assez d'encre dessus) */
@@ -253,42 +278,49 @@ export const encreDe = (trait: Pt[]): Pt[] => (trait.length === 1 ? trait.slice(
  * Le sens dans lequel l'encre parcourt un trait du modèle. On prend le trait d'encre qui couvre le plus ce trait du
  * modèle (l'encre d'un autre trait qui passe par là, comme les deux ventres du B qui se rejoignent, ne compte pas), et
  * on suit son avancée le long du trait (pour un trait fermé, comme le O, en faisant le tour), d'un point d'encre au
- * suivant. 1 : dans le sens du modèle, -1 : à l'envers, 0 : on ne sait pas.
+ * suivant. Un trait à coins (le V, la fin du N) se lit morceau par morceau, et les morceaux s'ajoutent : le V fait en
+ * deux traits qui descendent n'est pas « à l'envers » ; fait de droite à gauche, il l'est.
+ * 1 : dans le sens du modèle, -1 : à l'envers, 0 : on ne sait pas.
  */
 export function sensSur(p: Prim, traits: Pt[][], tol: number): number {
   const e = echantillon(p);
   if (e.point || e.pts.length < 3 || !traits.length) return 0;
   const n = e.pts.length - 1;
-  // le trait d'encre principal de ce trait du modèle
-  let principal: Pt[] | null = null, couvre = 0;
-  for (const t of traits) {
-    const enc = encreDe(t);
-    const c = e.pts.filter((q) => proche(q, enc, tol * 0.8)).length / e.pts.length;
-    if (c > couvre) { couvre = c; principal = enc; }
-  }
-  if (!principal || couvre < 0.3) return 0;
-  let avance = 0, total = 0, compte = 0;
-  // les suites de points d'encre posés sur ce trait, l'une après l'autre
-  let suite: number[] = [];
-  const finir = () => {
-    let a = 0, tt = 0;
-    for (let k = 1; k < suite.length; k++) {
-      let du = (suite[k] - suite[k - 1]) / n;
-      if (e.ferme) { if (du > 0.5) du -= 1; else if (du < -0.5) du += 1; }
-      // un saut trop grand (l'encre passe d'une branche à l'autre, au croisement du 8) ne compte pas
-      if (Math.abs(du) < 0.12) { a += du; tt += Math.abs(du); }
+  const morceaux: [number, number][] = e.ferme || e.morceaux.length < 2 ? [[0, n]] : e.morceaux;
+  const encres = traits.map(encreDe);
+  let avance = 0, total = 0, compte = 0, couvreMax = 0;
+  for (const [de, a] of morceaux) {
+    const pts = e.pts.slice(de, a + 1);
+    // le trait d'encre principal de ce morceau
+    let principal: Pt[] | null = null, couvre = 0;
+    for (const enc of encres) {
+      const c = pts.filter((q) => proche(q, enc, tol * 0.8)).length / pts.length;
+      if (c > couvre) { couvre = c; principal = enc; }
     }
-    // une suite qui ne fait que toucher un bout du trait ne compte pas
-    if (tt >= 0.2) { avance += a; total += tt; compte += suite.length; }
-    suite = [];
-  };
-  for (const q of principal) {
-    const [i, d] = plusProche(q, e.pts);
-    if (d > tol) { finir(); continue; }
-    suite.push(i);
+    couvreMax = Math.max(couvreMax, couvre);
+    if (!principal || couvre < 0.3) continue;
+    // les suites de points d'encre posés sur ce morceau, l'une après l'autre
+    let suite: number[] = [];
+    const finir = () => {
+      let av = 0, tt = 0;
+      for (let k = 1; k < suite.length; k++) {
+        let du = (suite[k] - suite[k - 1]) / n;
+        if (e.ferme) { if (du > 0.5) du -= 1; else if (du < -0.5) du += 1; }
+        // un saut trop grand (l'encre passe d'une branche à l'autre, au croisement du 8) ne compte pas
+        if (Math.abs(du) < 0.12) { av += du; tt += Math.abs(du); }
+      }
+      // une suite qui ne fait que toucher un bout du morceau ne compte pas
+      if (tt >= (0.2 * (a - de)) / n) { avance += av; total += tt; compte += suite.length; }
+      suite = [];
+    };
+    for (const q of principal) {
+      const [i, d] = plusProche(q, e.pts);
+      if (d > tol || i < de || i > a) { finir(); continue; }
+      suite.push(i);
+    }
+    finir();
   }
-  finir();
-  if (compte < 6 || total < 0.2) return 0;
+  if (couvreMax < 0.3 || compte < 6 || total < 0.2) return 0;
   return Math.max(-1, Math.min(1, avance / total));
 }
 
@@ -502,16 +534,28 @@ export function noter(g: Glyphe, traits: Pt[][], tol: number, need: number): Not
   const couvertures = ech.map((e) => e.pts.map((q) => (e.point ? proche(q, encrePoints, tol * POINT.RAYON) : proche(q, encreLongue, rc))));
   const rappel = couvertures.map((c) => (c.length ? c.filter(Boolean).length / c.length : 0));
   const trou = ech.map((e, i) => (e.point ? 0 : plusLongTrou(couvertures[i], e.ferme)));
-  const suivi = ech.map((e) => (e.point ? 1 : Math.max(0, ...longs.map((t) => e.pts.filter((q) => proche(q, t, rc)).length / Math.max(1, e.pts.length)))));
+  // Un trait à coins se note morceau par morceau : chacun assez couvert, sans grand trou, suivi par un trait d'encre (lever le
+  // doigt à chaque coin est juste). La cursive, elle, se fait sans lever le doigt, et un trait fermé n'a ni début ni fin : on
+  // les note d'un bloc.
+  const note1 = (i: number, a: number, b: number, longueur: number, besoin: number) => {
+    const c = couvertures[i].slice(a, b + 1), pts = ech[i].pts.slice(a, b + 1);
+    const suivi = Math.max(0, ...longs.map((t) => pts.filter((q) => proche(q, t, rc)).length / Math.max(1, pts.length)));
+    const couvert = c.filter(Boolean).length / Math.max(1, c.length) >= besoin && plusLongTrou(c, ech[i].ferme) <= Math.max(TROU.MIN, Math.min(g.cursive ? Infinity : TROU.MAX, TROU.PART * longueur));
+    return { suivi, couvert, ok: couvert && suivi >= SUIVI_MIN };
+  };
+  const notes = ech.map((e, i) => (e.point ? [{ suivi: 1, couvert: rappel[i] > 0, ok: rappel[i] > 0 }]
+    : g.cursive || e.ferme ? [note1(i, 0, e.pts.length - 1, e.longueur, e.ferme ? Math.max(need, NEED_FERME) : need)]
+    : e.morceaux.map(([a, b]) => note1(i, a, b, (b - a) * 1.5, need))));
+  const suivi = notes.map((l) => Math.min(...l.map((x) => x.suivi)));
   const tout = ech.flatMap((e) => e.pts);
   const precision = encre.length ? encre.filter((q) => proche(q, tout, tol * RAYONS.SUR)).length / encre.length : 0;
-  // chaque morceau d'un trait (entre deux coins) doit être couvert : le 1 sans son petit trait ne passe pas
-  const morceauxOk = ech.map((e, i) => e.morceaux.every(([a, b]) => {
+  // (en cursive aussi, chaque morceau entre deux coins doit être couvert)
+  const couverts = ech.map((e, i) => notes[i].every((x) => x.couvert) && (e.point || rappel[i] >= need) && (!g.cursive || e.morceaux.every(([a, b]) => {
     const c = couvertures[i].slice(a, b + 1);
     return c.filter(Boolean).length / Math.max(1, c.length) >= need;
-  }));
-  const faits = ech.map((e, i) => (e.point ? rappel[i] > 0
-    : rappel[i] >= (e.ferme ? Math.max(need, NEED_FERME) : need) && morceauxOk[i] && trou[i] <= Math.max(TROU.MIN, TROU.PART * e.longueur) && suivi[i] >= SUIVI_MIN));
+  })));
+  const morceaux = notes.map((l) => l.map((x) => x.ok));
+  const faits = ech.map((_, i) => morceaux[i].every(Boolean) && couverts[i]);
   // cursive : le sens se lit morceau par morceau, et la rotation des ronds, sur l'encre alignée sur le modèle ; ces
   // contrôles coûtent (un alignement par trait d'encre) : seulement quand tous les traits sont faits (avant, le sens
   // approché par les bouts de l'encre suffit à la page d'essai)
@@ -534,8 +578,10 @@ export function noter(g: Glyphe, traits: Pt[][], tol: number, need: number): Not
   const surplus = Math.max(0, ...longs.map((t) => longueurDe(t) / Math.max(6, tout.filter((q) => proche(q, t, rc)).length * 1.5)));
   // l'encre (rééchantillonnée tous les 1) qui sort du modèle, trait d'encre par trait d'encre
   const hors = Math.max(0, ...longs.map((t) => t.filter((q) => !proche(q, tout, tol * RAYONS.SUR)).length));
-  return { rappel, trou, suivi, precision, sens, faits, surplus, hors, ...(tourne ? { tourne } : {}) };
+  return { rappel, trou, suivi, couverts, morceaux, precision, sens, faits, surplus, hors, ...(tourne ? { tourne } : {}) };
 }
+/** Tout le modèle est à l'encre, mais des traits ont été faits en petits bouts, le doigt levé en chemin. */
+export const enPetitsBouts = (n: NoteTrace) => n.couverts.every(Boolean) && !n.faits.every(Boolean);
 /** Le tracé est réussi : chaque trait fait, l'encre posée sur le modèle, sans gribouillis. */
 export const reussi = (n: NoteTrace, precisionMin = PRECISION_MIN) => n.faits.every(Boolean) && raison(n, precisionMin) === null;
 /**

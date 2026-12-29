@@ -5,7 +5,7 @@ import { CLES } from "../identite";
 import { app } from "../app";
 import { applyEvidence, newSkill, stepStaircase } from "../core";
 import { DESSIN_PREMIERS_PAS, premiersPas } from "../parcours";
-import { DRAWINGS, DRAWING_BY_ID, drawingStickerSVG, drawingSVG, primD, primPolylines, primSVG, scoreStep, type Drawing, type Prim, type Pt } from "../drawings";
+import { DRAWINGS, DRAWING_BY_ID, drawingStickerSVG, drawingSVG, etapeDessin, NIVEAUX_DESSIN, primD, primPolylines, primSVG, suiteDuTrait, type Drawing, type Prim, type Pt } from "../drawings";
 import { Doigt } from "../doigt";
 import { habillerEcran, type StickerSpec } from "../host";
 import { boutonRond, ruban } from "../design/composants";
@@ -17,6 +17,7 @@ import { burst, dots, h, icon, medallion, roundBtn, sleep, wobble } from "../ui"
 import { sheet } from "./common";
 
 const pick = <T,>(a: readonly T[]) => a[Math.floor(Math.random() * a.length)];
+const reduit = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 export const PENS = ["#273043", "#E5483B", "#FF7F50", "#FFC145", "#34B37A", "#1FA9B5", "#3D8BEA", "#8C6BE0", "#E85D9A", "#8B5A2B"];
 const FILLS = ["#E5483B", "#FF9F6E", "#FFD45C", "#7ED39B", "#6FCFDA", "#7FB0F0", "#B39BEB", "#F29BC4", "#C8935F", "#FFFFFF"];
 
@@ -255,11 +256,14 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
   const plafond = premiersPas(p) ? DESSIN_PREMIERS_PAS : 3, garde = p.stairs.dessin, plusHaut = garde && garde.level > plafond ? garde : null;
   const stair = plusHaut ? { level: plafond, up: 0, down: 0 } : garde ?? { level: 1, up: 0, down: 0 };
   const level = Math.max(1, Math.min(plafond, stair.level));
-  const tol = level === 1 ? 7 : level === 2 ? 8 : 10;
-  const need = level === 1 ? 0.8 : level === 2 ? 0.75 : 0.68;
+  const marge = NIVEAUX_DESSIN[level as 1 | 2 | 3];
   const t0 = Date.now();
   let alive = true, stepIdx = -1, misses = 0, stepMisses = 0, hintsUsed = 0, autoHelps = 0, recorded = false;
   let stepStrokes: Stroke[] = [];
+  // les traits de l'étape déjà dessinés (un œil sur deux) : leur guide s'efface, il ne montre plus que ce qui manque
+  let faits: boolean[] = [], force: "fort" | "leger" | "aucun" = "aucun";
+  let relancee = false; // Plume a déjà dit de continuer, à cette étape
+  let passe = false; // l'étape vient d'être réussie : on passe à la suivante
   let nudge = 0;
 
   const board = new Board();
@@ -300,22 +304,34 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
   }
 
   function showGuide(strength: "fort" | "leger" | "aucun") {
-    const s = d.steps[stepIdx];
+    const prims = d.steps[stepIdx].prims.filter((_, i) => !faits[i]);
+    force = strength;
     guideG.replaceChildren(); startG.replaceChildren();
     guideG.setAttribute("opacity", strength === "fort" ? "1" : strength === "leger" ? "0.3" : "0");
-    guideG.appendChild(svgEl(s.prims.map((x) => (x.t === "dot" ? `<circle class="target" cx="${x.x}" cy="${x.y}" r="3.2"/>` : `<path d="${primD(x)}"/>`)).join("")));
+    guideG.appendChild(svgEl(prims.map((x) => (x.t === "dot" ? `<circle class="target" cx="${x.x}" cy="${x.y}" r="3.2"/>` : `<path d="${primD(x)}"/>`)).join("")));
     // Un point vert indique où commencer chaque trait.
-    startG.appendChild(svgEl(s.prims.filter((x) => x.t !== "dot").map((x) => { const st = firstPoint(x); return `<circle class="startdot" cx="${st[0]}" cy="${st[1]}" r="2.3"/>`; }).join("")));
+    startG.appendChild(svgEl(prims.filter((x) => x.t !== "dot").map((x) => { const st = firstPoint(x); return `<circle class="startdot" cx="${st[0]}" cy="${st[1]}" r="2.3"/>`; }).join("")));
   }
   async function demo() {
-    const s = d.steps[stepIdx];
     demoG.replaceChildren();
-    const g = svgEl(s.prims.map((x) => primSVG(x)).join(""));
+    // (une aide au milieu de l'étape ne remontre que les traits qui manquent)
+    const g = svgEl(d.steps[stepIdx].prims.filter((_, i) => !faits[i]).map((x) => primSVG(x)).join(""));
     demoG.appendChild(g);
+    // un trait à la fois : les suivants attendent leur tour
+    const traits = Array.from(g.children) as SVGGeometryElement[];
+    for (const el of traits) el.style.visibility = "hidden";
+    if (reduit()) {
+      // « Réduire les animations » : chaque trait apparaît entier, l'un après l'autre, sans crayon qui glisse
+      for (const el of traits) { if (!alive) return; el.style.visibility = ""; await sleep(650); }
+      await sleep(350);
+      demoG.replaceChildren();
+      return;
+    }
     const pencil = svgEl(`<circle r="2.6" fill="#FF7F50" stroke="#fff" stroke-width="0.8"/>`);
     demoG.appendChild(pencil);
-    for (const el of Array.from(g.children) as SVGGeometryElement[]) {
+    for (const el of traits) {
       if (!alive) return;
+      el.style.visibility = "";
       if (el.tagName === "circle") { el.style.opacity = "0"; el.animate?.([{ opacity: 0, transform: "scale(.2)" }, { opacity: 1, transform: "scale(1)" }], { duration: 350, fill: "forwards" }); el.style.opacity = "1"; await sleep(380); continue; }
       const L = el.getTotalLength?.() ?? 0;
       if (!L) continue;
@@ -345,7 +361,7 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
 
   async function nextStep() {
     stepIdx++;
-    stepStrokes = []; stepMisses = 0;
+    stepStrokes = []; stepMisses = 0; faits = []; passe = false; relancee = false;
     if (stepIdx >= d.steps.length) return finish();
     dotsHost.replaceChildren(dots(d.steps.length, stepIdx));
     // Crochet pour les tests de bout en bout (inexistant en usage normal).
@@ -363,29 +379,45 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
 
   board.onStrokeStart = () => { window.clearTimeout(nudge); };
   board.onStrokeEnd = (s) => {
-    if (stepIdx < 0 || stepIdx >= d.steps.length) return;
+    if (stepIdx < 0 || stepIdx >= d.steps.length || passe) return;
     stepStrokes.push(s);
-    const prims = d.steps[stepIdx].prims;
-    const all = scoreStep(prims, stepStrokes.map((x) => x.pts), tol);
-    const last = scoreStep(prims, [s.pts], tol);
-    if (all.recall >= need && all.precision >= 0.55) { stepDone(); return; }
-    if (last.precision < 0.35) {
-      // Trait trop loin du modèle : il s'efface doucement, sans gronder.
-      stepStrokes = stepStrokes.filter((x) => x !== s);
-      setTimeout(() => board.removeStroke(s), 250);
+    // Un trait trop loin du modèle s'efface doucement, sans gronder ; un trait en trop aussi, quand tout est dessiné.
+    const e = suiteDuTrait(d.steps[stepIdx].prims, stepStrokes.map((x) => x.pts), marge), loin = e.effaces.map((i) => stepStrokes[i]);
+    if (loin.length) {
+      stepStrokes = stepStrokes.filter((x) => !loin.includes(x));
+      setTimeout(() => loin.forEach((x) => board.removeStroke(x)), 250);
+    }
+    if (e.finie) { stepDone(); return; }
+    majGuide(e.faits);
+    if (loin.length) {
       misses++; stepMisses++;
       sfx.soft();
       if (stepMisses >= 3) { help(true); return; }
       say(level === 1 ? "Essaie de passer sur les petits points." : "Regarde bien où Kiki a dessiné, et essaie encore.");
       return;
     }
-    window.clearTimeout(nudge);
-    nudge = window.setTimeout(() => { if (alive && stepIdx < d.steps.length) say("Continue, il manque encore un morceau."); }, 3500);
+    if (!relancee) relancer(3500);
   };
+  // « Continue… » : une fois par étape, et jamais par-dessus ce que Plume est en train de dire
+  function relancer(ms: number) {
+    window.clearTimeout(nudge);
+    nudge = window.setTimeout(() => {
+      if (!alive || passe || !board.enabled || stepIdx >= d.steps.length) return;
+      if (speech.parle) { relancer(1500); return; }
+      relancee = true;
+      say("Continue, il manque encore un morceau.");
+    }, ms);
+  }
+  // Un œil est fait : son guide s'efface, celui de l'autre reste. Une étape ouverte garde toujours un guide.
+  function majGuide(neufs: boolean[]) {
+    if (neufs.join() === faits.join()) return;
+    faits = neufs;
+    showGuide(force);
+  }
 
   function stepDone() {
     window.clearTimeout(nudge);
-    board.enabled = false;
+    board.enabled = false; passe = true;
     sfx.hop();
     guideG.replaceChildren(); startG.replaceChildren();
     if (stepIdx === d.steps.length - 1) { nextStep(); return; }
@@ -393,14 +425,16 @@ function drawLesson(d: Drawing, back: (sticker?: StickerSpec) => void) {
   }
 
   function undo() {
+    if (passe) return; // l'étape est réussie, la suivante arrive : son dernier trait reste
     const s = stepStrokes.pop();
-    if (s) { board.removeStroke(s); sfx.tap(); }
+    if (s) { board.removeStroke(s); sfx.tap(); majGuide(etapeDessin(d.steps[stepIdx].prims, stepStrokes.map((x) => x.pts), marge).faits); }
     else if (stepIdx >= d.steps.length) board.undoFill();
   }
 
   async function help(auto: boolean) {
     if (stepIdx < 0 || stepIdx >= d.steps.length || !board.enabled) return;
     if (auto) autoHelps++; else hintsUsed++;
+    window.clearTimeout(nudge);
     board.enabled = false;
     showGuide("fort");
     say(auto ? "Je te remontre. Regarde bien où passe le crayon." : `Regarde : ${d.steps[stepIdx].say.charAt(0).toLowerCase()}${d.steps[stepIdx].say.slice(1)}`);

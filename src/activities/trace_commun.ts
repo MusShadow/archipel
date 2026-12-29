@@ -9,14 +9,19 @@
 //   et, comme le dit Éduscol, les points, barres et accents se font après le mot entier (sinon, un essai) ;
 // - un trait loin du modèle s'efface sans compter ; au troisième de suite, c'est un essai, et le crayon remontre ;
 // - un gribouillis, ou de l'encre qui sort du modèle, quand tous les traits sont faits : un essai, on recommence ;
-// - la tolérance garde au moins TOL_MIN_PX à l'écran (une petite lettre, un mot sur une planche étroite).
+// - une lettre toute à l'encre, mais faite en petits bouts : l'hôte montre le geste d'un seul trait, sans erreur, et l'enfant
+//   refait ces traits-là ; la deuxième fois, elle est acceptée comme elle est (un enfant de trois ans lève souvent le doigt) ;
+// - la relance (« Continue… ») vient une fois par lettre, et jamais par-dessus ce que Plume est en train de dire ;
+// - la tolérance garde au moins TOL_MIN_PX à l'écran (une petite lettre, un mot sur une planche étroite) ;
+// - à côté de la planche, le bouton « Recommencer » (validation finale, retour du propriétaire) : l'enfant qui a raté son
+//   geste efface la lettre et la refait quand il veut. Ce n'est ni une erreur ni une aide. Quand l'exercice commence par
+//   une démonstration, le crayon la refait aussi ; sinon (lettre en révision), c'est à l'enfant de se souvenir du geste.
 import type { View } from "../host";
 import { PlancheTrace, type EvenementTrait, type Guide } from "../screens/planche";
-import { sfx } from "../services";
+import { sfx, speech } from "../services";
 import { primD as primDe } from "../drawings";
-import { noter, raison, raisonCursive, reussi, reussiCursive, type Glyphe } from "../traces";
-import { sleep } from "../ui";
-import { h } from "../ui";
+import { enPetitsBouts, noter, raison, raisonCursive, reussi, reussiCursive, type Glyphe } from "../traces";
+import { h, icon, sleep } from "../ui";
 
 export type Hote = "Mona" | "Basile";
 /** La tolérance d'une activité ne descend pas sous 30 px à l'écran (la marge d'un doigt d'enfant) [hypothèse]. */
@@ -29,6 +34,7 @@ export const PHRASES_TRACE = {
   loin: "Regarde bien le modèle, et essaie encore.",
   remontre: "Je te remontre. Regarde bien où passe le crayon.",
   continue: "Continue, il manque encore un trait.",
+  bouts: (hote: Hote) => `Presque ! Fais chaque trait, sans lever ton doigt. Regarde ${hote}.`,
   envers: (hote: Hote) => `C'est bien ! Regarde où ${hote} commence ce trait.`,
   enversCursive: (hote: Hote) => `En lettres attachées, on part du point vert. Regarde ${hote}, puis recommence.`,
   rondCursive: (hote: Hote) => `Ton rond tourne dans l'autre sens. Regarde ${hote}, puis recommence.`,
@@ -41,6 +47,8 @@ export const PHRASES_TRACE = {
   aide2: (hote: Hote) => `Regarde ${hote} tracer le trait suivant.`, // sans « il » ni « elle » : Mona est « elle », Basile « il »
   aide3: "Regarde bien, puis fais pareil.",
   aide4: (hote: Hote) => `Suis le crayon de ${hote} avec ton doigt.`,
+  recommence: (hote: Hote) => `On recommence ! Regarde ${hote}, puis à toi.`,
+  recommenceSeul: "On recommence ! Commence au point vert.",
 } as const;
 
 export interface OptionsTrace {
@@ -64,6 +72,8 @@ export interface SeanceTrace {
   suivant(g: Glyphe, o?: Partial<OptionsTrace>): void;
   /** les aides de Plume (1 à 4) : ce qu'elle dit */
   aide(etape: number): string;
+  /** l'enfant efface sa lettre et la refait (le bouton « Recommencer ») */
+  recommencer(): void;
   fini: boolean;
 }
 
@@ -80,8 +90,12 @@ export function tracer(view: View, zone: HTMLElement, g: Glyphe, o: OptionsTrace
   const planche = new PlancheTrace({ label: o.label ?? "Le modèle à tracer avec le doigt" });
   planche.tracerPendantDemo = true;
   planche.tolMinPx = TOL_MIN_PX;
-  zone.appendChild(planche.el);
+  const refaire = h("button", { type: "button", class: "round tr-refaire", "aria-label": "Recommencer", html: icon("refaire", "#273043", 2.6) });
+  refaire.addEventListener("click", () => seance.recommencer());
+  zone.appendChild(h("div", { class: "tr-plan" }, planche.el, refaire));
   let loinDeSuite = 0, relance: ReturnType<typeof setTimeout> | null = null, relanceDite = false;
+  // la lettre a déjà été faite en petits bouts : la prochaine fois, on l'accepte
+  let boutsVus = false;
   // les traits faits à l'envers déjà remontrés par le crayon (capitales et chiffres)
   const remontres = new Set<number>();
   let opts = o;
@@ -89,6 +103,7 @@ export function tracer(view: View, zone: HTMLElement, g: Glyphe, o: OptionsTrace
     planche, glyphe: g, hote: o.hote, guide: o.guide, fini: false,
     suivant(g2, o2 = {}) { opts = { ...opts, ...o2 }; montrer(g2); },
     aide(etape) {
+      arreterRelance();
       const reste = seance.glyphe.prims.map((_, i) => i).filter((i) => !planche.faits[i]);
       if (etape <= 1) {
         // le point vert grossit (en 300 ms) et le reste jusqu'au caractère suivant ; rien ne clignote
@@ -100,11 +115,31 @@ export function tracer(view: View, zone: HTMLElement, g: Glyphe, o: OptionsTrace
       void planche.demo(reste);
       return etape === 3 ? PHRASES_TRACE.aide3 : PHRASES_TRACE.aide4(seance.hote);
     },
+    recommencer() {
+      if (seance.fini) return; // la lettre est réussie : la suite arrive
+      sfx.tap();
+      arreterRelance();
+      loinDeSuite = 0; relanceDite = false; remontres.clear();
+      planche.effacer();
+      planche.actif = true;
+      void view.say(opts.demo ? PHRASES_TRACE.recommence(seance.hote) : PHRASES_TRACE.recommenceSeul);
+      if (opts.demo) void planche.demo();
+    },
   };
   const arreterRelance = () => { if (relance) clearTimeout(relance); relance = null; };
+  const relancer = (ms: number) => {
+    arreterRelance();
+    relance = setTimeout(() => {
+      relance = null;
+      if (!planche.el.isConnected || seance.fini || planche.enDemo) return;
+      if (speech.parle) { relancer(1500); return; } // (l'enfant vient de demander la consigne : on la laisse finir)
+      relanceDite = true;
+      void view.say(PHRASES_TRACE.continue);
+    }, ms);
+  };
   function montrer(g2: Glyphe) {
     arreterRelance();
-    seance.glyphe = g2; seance.guide = opts.guide; seance.fini = false; loinDeSuite = 0; relanceDite = false;
+    seance.glyphe = g2; seance.guide = opts.guide; seance.fini = false; loinDeSuite = 0; relanceDite = false; boutsVus = false;
     remontres.clear();
     planche.el.classList.remove("tr-allume");
     planche.tol = opts.tol ?? g2.tol ?? 9;
@@ -131,9 +166,19 @@ export function tracer(view: View, zone: HTMLElement, g: Glyphe, o: OptionsTrace
       return;
     }
     loinDeSuite = 0;
-    const g2 = seance.glyphe, n = ev.note!;
-    if (ev.nouveaux.length) sfx.hop();
-    if (!ev.fini) {
+    const g2 = seance.glyphe, bouts = !ev.fini && enPetitsBouts(ev.note!);
+    if (ev.avance) sfx.hop();
+    if (bouts && !boutsVus) {
+      boutsVus = true;
+      arreterRelance();
+      sfx.soft();
+      planche.effacerReste();
+      void view.say(PHRASES_TRACE.bouts(seance.hote));
+      void planche.demo(g2.prims.map((_, i) => i).filter((i) => !planche.faits[i]));
+      return;
+    }
+    const n = bouts ? { ...ev.note!, faits: ev.note!.faits.map(() => true) } : ev.note!;
+    if (!ev.fini && !bouts) {
       // capitale ou chiffre : un trait fait à l'envers passe ; le crayon montre où il commence, sans erreur
       const envers = !g2.cursive && ev.nouveaux.find((i) => n.sens[i] < -0.4);
       if (envers !== undefined && envers !== false) {
@@ -141,15 +186,8 @@ export function tracer(view: View, zone: HTMLElement, g: Glyphe, o: OptionsTrace
         void view.say(PHRASES_TRACE.envers(seance.hote));
         void planche.demo([envers]);
       }
-      if (!relanceDite && ev.nouveaux.length) {
-        arreterRelance();
-        relance = setTimeout(() => {
-          relance = null;
-          if (!planche.el.isConnected || seance.fini || planche.enDemo) return;
-          relanceDite = true;
-          void view.say(PHRASES_TRACE.continue);
-        }, 5000);
-      }
+      // (même si le trait n'est fait qu'à moitié : le doigt s'est levé en chemin)
+      if (!relanceDite) relancer(5000);
       return;
     }
     arreterRelance();
@@ -207,7 +245,18 @@ export const TRACE_CSS = `
 .tr-zone{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;gap:max(10px,calc(var(--u) * 20));container-type:size}
 .tr-zone .planche{width:min(100cqw,100cqh);max-width:100%;max-height:100%}
 .tr-zone.tr-mot .planche{width:min(100cqw, calc(100cqh * var(--forme, 2)));height:auto}
-.tr-zone.tr-deux .planche{width:min(48cqw,100cqh)}
+/* la planche et son bouton « Recommencer » : à côté d'elle quand la place est en largeur, dessous quand elle est en hauteur */
+.tr-plan{--ec:max(10px,calc(var(--u) * 20));--rb:max(78px,var(--btn));width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--ec)}
+.tr-plan .tr-refaire{width:var(--rb);height:var(--rb)}
+.tr-zone .tr-plan .planche{flex:none;max-height:none;width:min(100cqw, calc(100cqh - var(--rb) - var(--ec)))}
+.tr-zone.tr-mot .tr-plan .planche{width:min(100cqw, calc((100cqh - var(--rb) - var(--ec)) * var(--forme, 2)))}
+@container (min-aspect-ratio: 6/5){
+  .tr-plan{flex-direction:row}
+  .tr-plan::before{content:"";flex:none;width:var(--rb)}
+  .tr-zone .tr-plan .planche{width:min(calc(100cqw - 2 * (var(--rb) + var(--ec))),100cqh)}
+  .tr-zone.tr-mot .tr-plan::before{display:none}
+  .tr-zone.tr-mot .tr-plan .planche{width:min(calc(100cqw - var(--rb) - var(--ec)), calc(100cqh * var(--forme, 2)))}
+}
 .planche .pl-depart{transform-box:fill-box;transform-origin:center;transition:transform .3s ease-out}
 .planche.tr-allume .pl-depart{transform:scale(1.5)}
 @media (prefers-reduced-motion:reduce){.planche .pl-depart{transition:none}}

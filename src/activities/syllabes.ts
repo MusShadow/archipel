@@ -13,6 +13,19 @@ interface SylItem extends Item { kind: Kind; target: string; word?: Word; choice
 const CUE_WORD: Record<string, string> = { m: "moto", l: "lama", r: "radio", s: "sofa", p: "piano", t: "tipi", f: "fumé", v: "vélo", n: "numéro", d: "domino" };
 const say = (s: string) => SAY_SYL[s.toLowerCase()] ?? s.toLowerCase();
 const sylLine = (syl: string[]) => syl.map(say).join(", ");
+/** Ce que Mona demande, et ce qu'elle dit d'une mauvaise réponse. */
+const CONSIGNE = {
+  ecoute: (s: string) => `Écoute bien : ${say(s)}. Touche : ${say(s)}.`,
+  fabrique: (s: string) => `Fabrique ${say(s)} avec deux lettres.`,
+  mot: (w: Word) => `Écoute : ${sylLine(w.syl)}. ${w.w}. Range les morceaux pour écrire ${w.w}.`,
+  lire: "Lis ce mot dans ta tête ou tout haut, puis touche la bonne image.",
+};
+const RATE = {
+  ecoute: (s: string, cible: string) => `Ça, c'est : ${say(s)}. Écoute : ${say(cible)}.`,
+  fabrique: (s: string, cible: string) => `Tu as fabriqué : ${say(s)}. On cherche : ${say(cible)}.`,
+  mot: (w: Word) => `Écoute bien : ${sylLine(w.syl)}.`,
+  lire: (w: string) => `Ça, c'est ${NAMED[w] ?? `un ${w}`}. Relis le mot.`,
+};
 
 // Pictogrammes : le sens du mot, pour lire puis vérifier qu'on a compris. Livraison 4 bis : à l'écran, chaque mot
 // prend son image de l'imagier (la même que dans les autres jeux) ; le tipi et le domino, qui n'ont pas d'emoji, ont
@@ -130,7 +143,7 @@ export const syllabes: ActivityModule<SylItem> = {
       const similar = pool.filter((s) => s !== target && s.length > 1 && (s[0] === target[0] || s.slice(1) === target.slice(1)));
       const others = pool.filter((s) => s !== target && !similar.includes(s));
       const ordered = level === 2 ? r.shuffle(similar).concat(r.shuffle(others)) : r.shuffle(others).concat(r.shuffle(similar));
-      return { kind: "ecoute", target, choices: r.shuffle([target, ...ordered.slice(0, n - 1)]), skill: "LECT.SYL.ECOUTE", difficulty: level === 1 ? -0.2 : 0.2, form: "symbole", guess: 1 / n, level, prompt: `Écoute bien : ${say(target)}. Touche : ${say(target)}.` };
+      return { kind: "ecoute", target, choices: r.shuffle([target, ...ordered.slice(0, n - 1)]), skill: "LECT.SYL.ECOUTE", difficulty: level === 1 ? -0.2 : 0.2, form: "symbole", guess: 1 / n, level, prompt: CONSIGNE.ecoute(target) };
     }
     if (level === 3) {
       // Fabriquer une syllabe : une consonne, une voyelle.
@@ -138,7 +151,7 @@ export const syllabes: ActivityModule<SylItem> = {
       const c = r.pick(cons), v = r.pick(vows), target = c + v;
       const cTiles = r.shuffle([c, ...r.shuffle(cons.filter((x) => x !== c)).slice(0, 2)]);
       const vTiles = r.shuffle([v, ...r.shuffle(vows.filter((x) => x !== v)).slice(0, 2)]);
-      return { kind: "fabrique", target, choices: [], tiles: cTiles, vowels: vTiles, skill: "LECT.SYL.FABRIQUE", difficulty: 0.5, form: "manipulation", guess: 0, level, prompt: `Fabrique ${say(target)} avec deux lettres.` };
+      return { kind: "fabrique", target, choices: [], tiles: cTiles, vowels: vTiles, skill: "LECT.SYL.FABRIQUE", difficulty: 0.5, form: "manipulation", guess: 0, level, prompt: CONSIGNE.fabrique(target) };
     }
     const words = wordsFor(ctx);
     if (level === 4) {
@@ -146,14 +159,14 @@ export const syllabes: ActivityModule<SylItem> = {
       const word = r.pick(words);
       const lower = word.syl.map((x) => x.toLowerCase());
       const extra = r.shuffle(knownSyllables(ctx).filter((s) => !lower.includes(s))).slice(0, word.syl.length >= 3 ? 1 : 2);
-      return { kind: "mot", target: word.w, word, choices: [], tiles: r.shuffle([...word.syl, ...extra]), skill: "LECT.MOT.FABRIQUE", difficulty: word.syl.length >= 3 ? 1.2 : 0.9, form: "manipulation", guess: 0, level, prompt: `Écoute : ${sylLine(word.syl)}. ${word.w}. Range les morceaux pour écrire ${word.w}.` };
+      return { kind: "mot", target: word.w, word, choices: [], tiles: r.shuffle([...word.syl, ...extra]), skill: "LECT.MOT.FABRIQUE", difficulty: word.syl.length >= 3 ? 1.2 : 0.9, form: "manipulation", guess: 0, level, prompt: CONSIGNE.mot(word) };
     }
     // Lire un mot seul, puis montrer l'image qui va avec : on vérifie qu'il a compris ce qu'il a lu.
     const withPicture = (w: Word) => !!PICTO[w.w];
     const pool = words.filter(withPicture).length >= 3 ? words.filter(withPicture) : WORDS.filter(withPicture);
     const word = r.pick(pool);
     const dis = r.shuffle(Object.keys(PICTO).filter((k) => k !== word.w)).slice(0, 2);
-    return { kind: "lire", target: word.w, word, choices: r.shuffle([word.w, ...dis]), skill: "LECT.MOT.LIRE", difficulty: 1.5, form: "symbole", guess: 1 / 3, level, prompt: "Lis ce mot dans ta tête ou tout haut, puis touche la bonne image." };
+    return { kind: "lire", target: word.w, word, choices: r.shuffle([word.w, ...dis]), skill: "LECT.MOT.LIRE", difficulty: 1.5, form: "symbole", guess: 1 / 3, level, prompt: CONSIGNE.lire };
   },
 
   render(item, view) {
@@ -161,7 +174,7 @@ export const syllabes: ActivityModule<SylItem> = {
       const row = h("div", { class: "choices" });
       for (const s of item.choices) {
         const b = h("button", { type: "button", class: "tile reading", "data-t": s, "aria-label": s, style: "min-width:max(96px,calc(var(--u) * 170));height:max(84px,calc(var(--u) * 140));font-size:max(40px,calc(var(--u) * 76))" }, s);
-        b.addEventListener("click", () => view.answer(s === item.target, b, s === item.target ? undefined : `Ça, c'est : ${say(s)}. Écoute : ${say(item.target)}.`));
+        b.addEventListener("click", () => view.answer(s === item.target, b, s === item.target ? undefined : RATE.ecoute(s, item.target)));
         row.appendChild(b);
       }
       view.stage.appendChild(row);
@@ -171,7 +184,7 @@ export const syllabes: ActivityModule<SylItem> = {
       const b = slotBuilder(view, 2, [item.tiles!, item.vowels!], (built, el) => {
         const got = built.join("");
         const ok = got === item.target;
-        view.answer(ok, el, ok ? undefined : `Tu as fabriqué : ${say(got)}. On cherche : ${say(item.target)}.`);
+        view.answer(ok, el, ok ? undefined : RATE.fabrique(got, item.target));
         if (!ok) setTimeout(() => b.reset(), 900);
       });
       builders.set(item, b);
@@ -184,7 +197,7 @@ export const syllabes: ActivityModule<SylItem> = {
       const b = slotBuilder(view, w.syl.length, [item.tiles!], (built, el) => {
         const got = built.join("");
         const ok = got === w.syl.join("");
-        view.answer(ok, el, ok ? undefined : `Écoute bien : ${sylLine(w.syl)}.`);
+        view.answer(ok, el, ok ? undefined : RATE.mot(w));
         if (!ok) setTimeout(() => b.reset(), 900);
       });
       builders.set(item, b);
@@ -195,7 +208,7 @@ export const syllabes: ActivityModule<SylItem> = {
     const row = h("div", { class: "choices" });
     for (const c of item.choices) {
       const b = h("button", { type: "button", class: "card", "data-t": c, "aria-label": "Une image", style: "width:max(110px,calc(var(--u) * 200));height:max(96px,calc(var(--u) * 170))", html: pictureOf(c) });
-      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : `Ça, c'est ${NAMED[c] ?? `un ${c}`}. Relis le mot.`));
+      b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : RATE.lire(c)));
       row.appendChild(b);
     }
     view.stage.appendChild(row);
@@ -268,4 +281,26 @@ export function syllableStickerSVG(text: string) {
   const size = text.length > 5 ? 15 : text.length > 3 ? 19 : 24;
   const safe = text.replace(/[<>&"]/g, "");
   return `<svg viewBox="0 0 72 72" aria-hidden="true" style="display:block;width:100%;height:100%"><circle cx="37" cy="38" r="33" fill="#E6DAC4"/><circle cx="35" cy="35" r="33" fill="#fff" stroke="#E4D9C5" stroke-width="1.5"/><circle cx="35" cy="35" r="27" fill="#FFE0D3"/><text x="35" y="${(35 + size / 3).toFixed(1)}" text-anchor="middle" style="font-family:Andika,ui-rounded,system-ui,sans-serif;font-size:${size}px;fill:#273043">${safe}</text></svg>`;
+}
+
+/** Toutes les phrases de l'activité (pour la voix naturelle), pour chaque syllabe et chaque mot : le hasard d'un inventaire en oublie. */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string | null | undefined) => { if (text && !vu.has(text)) { vu.add(text); out.push({ fam: `syllabes:${fam}`, text }); } };
+  const vue = { stage: { querySelector: () => null, querySelectorAll: () => [] } } as unknown as View;
+  const voir = (it: Partial<SylItem>) => {
+    const x = { choices: [], ...it } as SylItem;
+    add("consigne", x.prompt); add("reussite", syllabes.success!(x));
+    for (const s of [1, 2, 3, 4]) add("indice", syllabes.hint(x, s, vue));
+  };
+  const formees = SYL_CONSONANTS.flatMap((c) => SYL_VOWELS.map((v) => c + v)), toutes = [...SYL_VOWELS, ...formees];
+  toutes.forEach((s, i) => { voir({ kind: "ecoute", target: s, prompt: CONSIGNE.ecoute(s) }); add("erreur", RATE.ecoute(s, toutes[(i + 1) % toutes.length])); });
+  formees.forEach((s, i) => { voir({ kind: "fabrique", target: s, prompt: CONSIGNE.fabrique(s) }); add("erreur", RATE.fabrique(s, formees[(i + 1) % formees.length])); });
+  for (const w of WORDS) {
+    voir({ kind: "mot", target: w.w, word: w, prompt: CONSIGNE.mot(w) }); add("erreur", RATE.mot(w));
+    if (PICTO[w.w]) voir({ kind: "lire", target: w.w, word: w, prompt: CONSIGNE.lire });
+  }
+  for (const w of Object.keys(PICTO)) add("erreur", RATE.lire(w));
+  for (const last of [null, { kind: "lire", target: "moto" }, { kind: "mot", target: "moto" }] as unknown as Item[]) add("gommette", syllabes.sticker({ items: 6, firstTry: 6, helped: 0, errors: 0, last, learned: [] }, {} as Ctx).reason);
+  return out;
 }

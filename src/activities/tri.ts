@@ -112,20 +112,23 @@ const goesTo = (t: Thing, b: Bin) => `${cap(t.nom)} ${t.plur ? "vont" : "va"} da
 const showMe = (t: Thing) => `Je te montre où ${t.plur ? "vont" : "va"} ${t.nom}.`;
 
 // ---------- Les niveaux ----------
+// n : le nombre de déchets à trier par exercice. Validation finale de la livraison 6 (retour du propriétaire) : un ou deux
+// de plus à chaque niveau (quatre au premier, sept au dernier ; avant, de trois à cinq). Les pièges restent aussi peu
+// nombreux qu'avant : il n'y en a que neuf, ils reviendraient deux fois dans la même séance.
 interface Lvl { chap: string; cats: Cat[]; n: number; need: Cat[]; traps: number; d: number; prompt: string }
 const ALL: Cat[] = ["emballages", "papiers", "verre", "cuisine", "reste"];
 const LEVELS: Lvl[] = [
-  { chap: EMBALLAGES, cats: ["emballages", "reste"], n: 3, need: ["emballages", "reste"], traps: 0, d: -0.4,
+  { chap: EMBALLAGES, cats: ["emballages", "reste"], n: 4, need: ["emballages", "reste"], traps: 0, d: -0.4,
     prompt: "Aide Basile à trier ses déchets : glisse chacun dans la bonne poubelle !" },
-  { chap: VERRE, cats: ["emballages", "verre", "reste"], n: 3, need: ["verre"], traps: 0, d: -0.1,
+  { chap: VERRE, cats: ["emballages", "verre", "reste"], n: 5, need: ["verre"], traps: 0, d: -0.1,
     prompt: "Il y a aussi du verre ! Glisse chaque déchet dans la bonne poubelle." },
-  { chap: CUISINE, cats: ["emballages", "verre", "cuisine", "reste"], n: 4, need: ["cuisine", "cuisine"], traps: 0, d: 0.2,
+  { chap: CUISINE, cats: ["emballages", "verre", "cuisine", "reste"], n: 5, need: ["cuisine", "cuisine"], traps: 0, d: 0.2,
     prompt: "Basile a fait la cuisine. Trie ses déchets, et les restes de cuisine aussi !" },
-  { chap: PAPIERS, cats: ALL, n: 4, need: ["papiers", "papiers"], traps: 0, d: 0.3,
+  { chap: PAPIERS, cats: ALL, n: 6, need: ["papiers", "papiers"], traps: 0, d: 0.3,
     prompt: "Voici des papiers, avec les emballages. Glisse chaque déchet dans la bonne poubelle." },
-  { chap: PIEGES, cats: ALL, n: 4, need: [], traps: 2, d: 0.9,
+  { chap: PIEGES, cats: ALL, n: 6, need: [], traps: 2, d: 0.9,
     prompt: "Attention aux pièges ! Glisse chaque déchet dans la bonne poubelle." },
-  { chap: EXPERT, cats: ALL, n: 5, need: [], traps: 1, d: 1.0,
+  { chap: EXPERT, cats: ALL, n: 7, need: [], traps: 1, d: 1.0,
     prompt: "Le grand tri de Basile ! Glisse chaque déchet dans la bonne poubelle." },
 ];
 const WIN = "Tout est bien trié : Basile est ravi !";
@@ -209,8 +212,8 @@ function marionnetteBasile(bins: Bin[]): HTMLElement {
 }
 
 // vus : quand chaque déchet a été montré pour la dernière fois (ctx.objets, gardé d'une séance à l'autre). On tire
-// parmi le tiers des déchets possibles que l'enfant n'a pas vus depuis le plus longtemps : chacun revient le moins
-// souvent possible, sans que l'ordre devienne prévisible.
+// d'abord parmi les déchets possibles que l'enfant n'a encore jamais vus, puis parmi le sixième qu'il n'a pas vu depuis
+// le plus longtemps : chacun revient le moins souvent possible, sans que l'ordre devienne prévisible.
 export function makeTri(lv: number, r: { next: () => number; pick: <T>(a: T[]) => T; shuffle: <T>(a: T[]) => T[] }, t: TriSettings, vus?: Record<string, number>): TriItem {
   const L = LEVELS[Math.max(0, Math.min(LEVELS.length - 1, lv - 1))];
   const bins = binsFor(t);
@@ -222,7 +225,8 @@ export function makeTri(lv: number, r: { next: () => number; pick: <T>(a: T[]) =
     if (!c.length) return;
     if (!vus) { chosen.push(c[0]); return; }
     c.sort((a, b) => (vus[a.id] ?? 0) - (vus[b.id] ?? 0)); // tri stable : à égalité, l'ordre du hasard
-    chosen.push(c[Math.floor(r.next() * Math.min(c.length, Math.max(2, Math.ceil(c.length / 3))))]);
+    const jamais = c.filter((x) => !vus[x.id]).length;
+    chosen.push(c[Math.floor(r.next() * (jamais || Math.min(c.length, Math.max(2, Math.ceil(c.length / 6)))))]);
   };
   for (let k = 0; k < L.traps; k++) take(THINGS.filter((x) => x.trap));
   for (const c of L.need) take(THINGS.filter((x) => x.cat === c && !x.trap));

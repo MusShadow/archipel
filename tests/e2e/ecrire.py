@@ -4,6 +4,9 @@ au doigt, comme sur l'iPad Pro 11 (paysage 1194 × 834, portrait 834 × 1194), a
 - une capitale suivie au doigt pendant que le crayon de Mona la montre : réussie ;
 - une capitale dont un trait est fait à l'envers : réussie du premier coup, Mona remontre le geste (aucune erreur notée) ;
   le O d'un seul trait fait à l'envers aussi : Mona le remontre, puis il est réussi ;
+- « Recommencer » : une lettre ratée s'efface, le crayon la remontre, l'enfant la refait, sans erreur ni aide notée ;
+- un S fait en cinq petits bouts : Mona montre le geste d'un seul trait, sans erreur ; d'un seul geste, il est réussi ;
+- le doigt levé au coin du N : ce qui est fait devient plein, le point vert attend au coin ;
 - une lettre attachée faite à l'envers : un essai (Plume le dit), puis réussie dans le bon sens ;
 - le prénom (niveau 4) : lettre après lettre, la bande avance ; le prénom n'est jamais dit ;
 - une lettre en trois écritures : la bonne minuscule ; un mot en lettres attachées, sur une planche plus large ;
@@ -17,7 +20,7 @@ La voix de l'appareil est simulée : chaque phrase dure __dureeVoix ms.
 
 Usage : python3 tests/e2e/ecrire.py [dist/index.html] [dossier_captures]
 """
-import os, sys, json, time
+import math, os, sys, json, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -175,6 +178,54 @@ with sync_playwright() as p:
     auditer(page, "J'écris, une lettre en trois écritures (paysage)")
     page.click('[data-t="a"]')
     check(suivant(page, 4, "retrouver"), "la bonne minuscule est trouvée")
+    ctx.close()
+
+    # ---------- « Recommencer » (validation finale) : le N, dans l'ordre de l'école ----------
+    ctx, page, cdp = ouvrir(browser, "ecrire", 2, [{"kind": "tracer", "cible": "N"}])
+    it = attendre(page, 1)
+    t = page.evaluate(TRAITS_JS)
+    haut, bas = min(y for tr in t for _, y in tr), max(y for tr in t for _, y in tr)
+    check(len(t) == 2 and t[1][-1][1] < haut + 12 and t[1][-1][0] > t[1][0][0] + 40 and max(y for _, y in t[1]) > bas - 25, "le N : le trait debout, puis le trait penché qui descend et le trait debout qui remonte, sans lever le doigt")
+    toucher(cdp, t[0]); page.wait_for_timeout(60)
+    # le deuxième trait est raté : il s'arrête à mi-chemin, un peu de travers
+    toucher(cdp, [(x + 6 * k / 12, y) for k, (x, y) in enumerate(t[1][:12])]); page.wait_for_timeout(200)
+    check(page.locator(".stage .pl-faits path").count() == 1, "le trait debout est fait, le reste est raté")
+    b = page.locator(".stage .tr-refaire").bounding_box()
+    check(b["width"] >= 78 and b["height"] >= 78, f"le bouton « Recommencer » est grand comme un doigt d'enfant ({b['width']:.0f} × {b['height']:.0f} px)")
+    page.screenshot(path=str(OUT / "ecrire-recommencer-paysage.png"))
+    # (Chrome ignore un appui simulé qui suit un trait de moins d'une demi-seconde : il y voit la fin d'un défilement)
+    page.wait_for_timeout(700)
+    page.touchscreen.tap(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+    page.wait_for_timeout(300)
+    encre = "() => { const c = document.querySelector('.stage .pl-encre'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; for (let i = 3; i < d.length; i += 4) if (d[i]) return true; return false; }"
+    check(page.locator(".stage .pl-faits path").count() == 0 and not page.evaluate(encre), "la feuille est blanche")
+    check(any(x.startswith("On recommence !") for x in dits(page)), "Plume dit qu'on recommence")
+    check(page.locator(".stage .pl-demo path").count() > 0, "le crayon de Mona remontre le geste")
+    check(page.evaluate("() => window.__archipelTest.n") == 1, "c'est toujours la même lettre")
+    # le doigt levé au coin, en bas à droite : la barre est pleine, le point vert et la flèche attendent là
+    coin = max(range(len(t[1])), key=lambda k: t[1][k][1])
+    toucher(cdp, t[0]); page.wait_for_timeout(60); toucher(cdp, t[1][:coin + 1]); page.wait_for_timeout(200)
+    b = page.locator(".stage .pl-depart").bounding_box()
+    check(math.hypot(b["x"] + b["width"] / 2 - t[1][coin][0], b["y"] + b["height"] / 2 - t[1][coin][1]) < 15 and page.locator(".stage .pl-fleche").count() == 1 and page.locator(".stage .pl-faits path").count() == 2,
+          "le doigt levé au coin du N : la barre penchée est pleine, le point vert et une flèche montrent où remonter")
+    page.screenshot(path=str(OUT / "ecrire-coin-paysage.png"))
+    toucher(cdp, t[1][coin:])
+    check(suivant(page, 1, "N"), "le N refait est réussi")
+    log = [e for e in journal(page) if e.get("skill") == "ECRIT.CAPITALES"]
+    check(len(log) == 1 and log[0]["correct"] and log[0].get("hints", 0) == 0, f"recommencer n'est ni une erreur ni une aide ({log})")
+    ctx.close()
+
+    # ---------- Une lettre en petits bouts (relecture indépendante) ----------
+    ctx, page, cdp = ouvrir(browser, "ecrire", 3, [{"kind": "tracer", "cible": "S"}])
+    it = attendre(page, 1)
+    t = page.evaluate(TRAITS_JS)[0]; k = (len(t) - 1) / 5
+    for i in range(5): toucher(cdp, t[round(i * k):round((i + 1) * k) + 1]); page.wait_for_timeout(120)
+    page.wait_for_timeout(250)
+    check(any("sans lever ton doigt" in x for x in dits(page)) and page.locator(".stage .pl-demo path").count() > 0 and not page.evaluate(encre), "le S en cinq petits bouts : la feuille redevient blanche, Mona montre le geste d'un seul trait")
+    toucher(cdp, t)
+    check(suivant(page, 1, "S"), "le S refait d'un seul geste est réussi")
+    log = [e for e in journal(page) if e.get("skill") == "ECRIT.CAPITALES"]
+    check(len(log) == 1 and log[0]["correct"] and log[0].get("hints", 0) == 0, f"ce n'est pas une erreur ({log})")
     ctx.close()
 
     # ---------- La cursive et un mot (paysage), le prénom ----------

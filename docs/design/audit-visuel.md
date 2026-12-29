@@ -201,3 +201,23 @@ déjà progressé : le Suivi montre ses pastilles à chaque état.
 Une exception, voulue : le zoom à deux doigts reste bloqué (`user-scalable=no`), car un enfant de 4 ans qui zoome
 par accident ne sait pas revenir ; le Zoom de l'iPad (Réglages › Accessibilité › Zoom) marche toujours.
 
+## Validation finale (livraison 6)
+
+Les 112 images du parcours d'accessibilité (`CAPTURES=<dossier> bash scripts/e2e.sh accessibilite`), passées en revue à l'œil le 29 décembre
+2026. Ce qui n'allait pas, et sa correction :
+
+| Écran | Constat | Correction |
+|---|---|---|
+| Carnet | les oreilles du lapin (elles dépassent de son rond) cachaient le titre de la couverture | la place des oreilles au-dessus du rond |
+| Carnet | une rubrique encore vide avait une pastille blanche à côté de son « 0 » | le portrait de Plume, comme sur l'onglet |
+| Dessine pas à pas, en portrait | trois cartes par rangée : la dernière, seule, sous le bord de l'écran | quatre par rangée, tout tient sans défiler |
+| Espace parent, Histoires | sept héros : Nova, arrivée avec l'île du Ciel, manquait | huit héros ; un test compare la liste aux hôtes des îles |
+
+![Les écrans de la livraison 6, iPad en paysage](captures/apres-12-livraison6-paysage.webp)
+
+*Livraison 6 : l'île du Ciel, les activités nouvelles ou refaites (au premier niveau), le choix des dessins et le carnet, iPad 11 pouces en paysage
+(1194 × 834), profil « Lou ».*
+
+![Les mêmes écrans, iPad en portrait](captures/apres-13-livraison6-portrait.webp)
+
+*Livraison 6 : les mêmes écrans en portrait (834 × 1194).*

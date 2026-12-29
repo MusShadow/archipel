@@ -844,7 +844,7 @@ async function enPartie(v: object, jouer: (e: { dits: string[]; item: Item; $: (
   for (const x of Object.keys(EXPERT)) p.skills[x] = { theta: 0.5, n: 10, firstSeen: 1, lastSeen: 2, forms: ["image"], streak: 1, nextReview: 9e12, delayedSuccess: false };
   p.stairs.cassetetes = { level: 6, up: 0, down: 0 }; app.data.profiles = [p]; app.data.activeId = p.id; app.startSession();
   (speech as { say: unknown }).say = async (t: string) => { if (t) dits.push(t); }; (speech as { stop: unknown }).stop = () => {};
-  (globalThis as any).__archipelTest = { cassetetes: [v], exercices: 1, scenes: false, onItem: (it: Item) => { item = it; } };
+  (globalThis as any).__archipelTest = { graine: 7, cassetetes: [v], exercices: 1, scenes: false, onItem: (it: Item) => { item = it; } }; // (graine fixe : une grille au hasard n'a pas toujours l'image à répéter sur la ligne)
   const { el, cleanup } = activityScreen(cassetetes as never, () => {}); document.body.replaceChildren(el);
   const $ = (q: string) => el.querySelector<HTMLElement>(q)!, calme = async () => { for (let n = -1; n !== dits.length;) { n = dits.length; await attendre(520); } };
   try { expect(await jusqua(() => !!item && !!$(".stage").children.length)).toBe(true); await calme(); await jouer({ dits, item, $, t: (id) => $(`.stage [data-t="${id}"]`), calme, plume: async () => { $('[aria-label="Demander un indice à Plume"]').click(); await calme(); } }); }

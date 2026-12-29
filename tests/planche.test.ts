@@ -165,6 +165,45 @@ describe("la planche de tracé", () => {
     expect(p.ordre).toEqual([0, 1]);
     p.detruire();
   });
+  // Relecture indépendante (29 décembre) : le N, le M, le V, le W, le Z et le K ne lèvent plus le doigt à leurs coins ; l'enfant
+  // qui le lève quand même doit voir ce qui est fait, et où reprendre.
+  withDom("le doigt levé à un coin (le N, la barre penchée faite) : ce morceau devient plein, le point vert et la flèche attendent au coin", () => {
+    const p = new PlancheTrace(); poser(p);
+    const evs: { nouveaux: number[]; avance: boolean; fini: boolean }[] = [];
+    p.onTrait = (e) => evs.push({ nouveaux: e.nouveaux, avance: e.avance, fini: e.fini });
+    p.montrer(glyphe("N")!, "fort"); p.actif = true;
+    const depart = () => { const c = p.el.querySelector(".pl-depart")!; return [Number(c.getAttribute("cx")), Number(c.getAttribute("cy"))].map((n) => Math.round(n)); };
+    const fleches = () => p.el.querySelectorAll(".pl-fleche").length;
+    trait(p.el, traitDuModele("N", 0));
+    expect(depart()).toEqual([28, 12]);
+    expect(fleches()).toBe(2);
+    const fin = traitDuModele("N", 1), [barre, montee] = echantillon(glyphe("N")!.prims[1]).morceaux.map(([a, b]) => fin.slice(a, b + 1));
+    trait(p.el, barre);
+    expect(p.faits).toEqual([true, false]);
+    expect(p.morceaux).toEqual([[true], [true, false]]);
+    // en bas à droite (à une unité près) : c'est là qu'on remonte
+    expect(Math.hypot(depart()[0] - 72, depart()[1] - 88)).toBeLessThan(1.5);
+    expect(fleches()).toBe(1);
+    expect(p.el.querySelectorAll(".pl-faits path")).toHaveLength(2);
+    expect(p.el.querySelectorAll(".pl-points path")).toHaveLength(1);
+    trait(p.el, montee);
+    expect(p.faits).toEqual([true, true]);
+    expect(evs).toEqual([{ nouveaux: [0], avance: true, fini: false }, { nouveaux: [], avance: true, fini: false }, { nouveaux: [1], avance: true, fini: true }]);
+    p.effacer();
+    expect(p.morceaux).toEqual([[false], [false, false]]);
+    expect(depart()).toEqual([28, 12]);
+  });
+  withDom("la moitié d'un trait sans coin ne fait rien avancer ; le guide léger montre aussi le coin, sans flèche", () => {
+    const p = new PlancheTrace(); poser(p);
+    p.montrer(glyphe("V")!, "leger"); p.actif = true;
+    const v = traitDuModele("V", 0), [descente] = echantillon(glyphe("V")!.prims[0]).morceaux;
+    trait(p.el, v.slice(0, Math.floor(descente[1] / 2)));
+    expect(p.morceaux).toEqual([[false, false]]);
+    trait(p.el, v.slice(0, descente[1] + 1));
+    expect(p.morceaux).toEqual([[true, false]]);
+    expect(Math.abs(Number(p.el.querySelector(".pl-depart")!.getAttribute("cy")) - 88)).toBeLessThan(1.5);
+    expect(p.el.querySelectorAll(".pl-fleche")).toHaveLength(0);
+  });
   withDom("un trait loin du modèle ne compte pas (il s'efface) ; l'ordre des traits n'est pas imposé", () => {
     const p = new PlancheTrace();
     poser(p); p.actif = true;
@@ -314,6 +353,14 @@ describe("la planche de tracé", () => {
     await d;
     expect(p.actif).toBe(false);
     p.detruire();
+  });
+  withDom("la démonstration dit si elle est allée au bout", async () => {
+    const p = new PlancheTrace(); poser(p);
+    p.montrer(glyphe("I")!, "fort"); p.actif = true;
+    const coupee = p.demo();
+    p.effacer();
+    expect(await coupee).toBe(false);
+    expect(await p.demo()).toBe(true);
   });
   withDom("la démonstration : un autre caractère ou « effacer » l'arrêtent sans laisser de crayon ; la planche reprend son état", async () => {
     const p = new PlancheTrace();

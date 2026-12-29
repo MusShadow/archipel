@@ -1,8 +1,8 @@
 import { describe, expect, test } from "bun:test";
 import { primPolylines, type Pt } from "../src/drawings";
 import {
-  CAPITALES, CARACTERES_PRENOM, LISTE_CHIFFRES, depart, distanceAuModele, echantillon, glyphe, noter, precisionTrait,
-  prenomEnCapitales, raison, reconnaitre, reussi, sensSur,
+  CAPITALES, CARACTERES_PRENOM, LISTE_CHIFFRES, depart, distanceAuModele, echantillon, enPetitsBouts, glyphe, noter, precisionTrait,
+  prenomEnCapitales, raison, reconnaitre, reperes, reussi, sensSur,
 } from "../src/traces";
 
 // Livraison 6, lot 1 : les modèles des lettres et des chiffres à tracer au doigt, et la correction d'un tracé.
@@ -202,6 +202,118 @@ describe("la correction", () => {
     expect(distanceAuModele(g, [28, 40])).toBeLessThan(2);
     expect(distanceAuModele(g, [50, 90])).toBeGreaterThan(15);
     expect(distanceAuModele(g, [28, 24], [1, 2])).toBeGreaterThan(15); // le premier trait n'est plus à faire
+  });
+});
+
+// Validation finale de la livraison 6 (retour du propriétaire, 29 décembre : « l'ordre d'écriture du N est contre-intuitif ») :
+// l'ordre et le sens des traits, d'après la planche des « ductus » de l'Éducation nationale (« Modèles d'écriture
+// scolaire », DGESCO, juin 2013, page 21), et, là où l'école montre aussi un autre ordre, celui qu'on a gardé.
+describe("l'ordre et le sens des traits", () => {
+  const FLECHES: Record<string, string> = { "0,-1": "↑", "0,1": "↓", "1,0": "→", "-1,0": "←", "1,1": "↘", "-1,1": "↙", "1,-1": "↗", "-1,-1": "↖" };
+  const signe = (v: number) => (Math.abs(v) < 6 ? 0 : Math.sign(v));
+  const fleche = (a: Pt, b: Pt) => FLECHES[`${signe(b[0] - a[0])},${signe(b[1] - a[1])}`];
+  /** Les gestes d'un trait droit ou à coins : une flèche par morceau. */
+  const gestes = (c: string) => glyphe(c)!.prims.map((p) => { const e = echantillon(p); return e.morceaux.map(([a, b]) => fleche(e.pts[a], e.pts[b])).join(""); });
+  const bouts = (c: string, k: number) => { const pts = echantillon(glyphe(c)!.prims[k]).pts; return { de: pts[0], a: pts[pts.length - 1] }; };
+
+  test("les lettres aux traits droits : chaque trait dans l'ordre et dans le sens de l'école", () => {
+    const attendu: Record<string, string[]> = {
+      A: ["↙", "↘", "→"], E: ["↓", "→", "→", "→"], F: ["↓", "→", "→"], H: ["↓", "↓", "→"], I: ["↓"], K: ["↓", "↙↘"], L: ["↓", "→"],
+      M: ["↓", "↘↗↓"], N: ["↓", "↘↑"], T: ["↓", "→"], V: ["↘↗"], W: ["↘↗↘↗"], X: ["↘", "↙"], Y: ["↘", "↙", "↓"], Z: ["→↙→"],
+      "1": ["↗↓"], "4": ["↙→", "↓"], "7": ["→↙"],
+    };
+    for (const [c, g] of Object.entries(attendu)) expect({ c, g: gestes(c) }).toEqual({ c, g });
+  });
+  test("le N : le trait debout, puis, sans lever le doigt, le trait penché et le trait debout qui remonte", () => {
+    expect(glyphe("N")!.prims).toHaveLength(2);
+    const { de, a } = bouts("N", 1);
+    expect(de).toEqual(bouts("N", 0).de); // il repart d'en haut, à gauche
+    expect(a[0]).toBeGreaterThan(65); expect(a[1]).toBeLessThan(15); // et il finit en haut, à droite
+  });
+  test("les barres du E et du F se font de haut en bas ; la barre du H en dernier ; le trait debout du T d'abord", () => {
+    expect(glyphe("E")!.prims.slice(1).map((p) => depart(p).pt[1])).toEqual([12, 50, 88]);
+    expect(glyphe("F")!.prims.slice(1).map((p) => depart(p).pt[1])).toEqual([12, 50]);
+    expect(gestes("H")[2]).toBe("→"); expect(bouts("H", 0).de[0]).toBeLessThan(bouts("H", 1).de[0]);
+    expect(gestes("T")[0]).toBe("↓");
+  });
+  test("les lettres rondes : le trait debout d'abord, les ventres de haut en bas, les ronds vers la gauche", () => {
+    for (const c of ["B", "D", "P", "R"]) {
+      expect({ c, debout: gestes(c)[0] }).toEqual({ c, debout: "↓" });
+      const { de, a } = bouts(c, 1);
+      expect({ c, haut: de[1] < 13, descend: a[1] > de[1] + 30 }).toEqual({ c, haut: true, descend: true });
+    }
+    expect(bouts("B", 2).de[1]).toBeGreaterThan(bouts("B", 1).de[1]); // le petit ventre du haut, puis celui du bas
+    expect(bouts("R", 2).a).toEqual([72, 88]);
+    for (const c of ["C", "G", "S"]) { const { de } = bouts(c, 0); expect({ c, droite: de[0] > 65, haut: de[1] < 30 }).toEqual({ c, droite: true, haut: true }); }
+    for (const c of ["C", "G", "O", "Q", "S", "0", "6", "8", "9"]) {
+      const pts = echantillon(glyphe(c)!.prims[0]).pts;
+      expect({ c, gauche: pts[14][0] < pts[0][0] }).toEqual({ c, gauche: true });
+    }
+    for (const c of ["2", "3"]) { const pts = echantillon(glyphe(c)!.prims[0]).pts; expect({ c, droite: pts[14][0] > pts[0][0] }).toEqual({ c, droite: true }); }
+    expect(bouts("U", 0).de[0]).toBeLessThan(bouts("U", 0).a[0]); // de gauche à droite
+    expect(bouts("J", 0).a[0]).toBeLessThan(bouts("J", 0).de[0]); // le crochet du J tourne vers la gauche
+  });
+  test("lever le doigt à chaque coin, ou tracer tous les traits de haut en bas, reste juste et sans remarque", () => {
+    for (const c of ["K", "M", "N", "V", "W", "Z", "1", "4", "7"]) {
+      const g = glyphe(c)!;
+      const coupes = g.prims.map((p) => { const e = echantillon(p); return e.morceaux.map(([a, b]) => e.pts.slice(a, b + 1)); });
+      const leves = coupes.flat();
+      const descendants = leves.map((t) => (t[0][1] > t[t.length - 1][1] + 5 ? t.slice().reverse() : t));
+      for (const [facon, encre] of [["levés", leves], ["de haut en bas", descendants]] as const) {
+        const n = noter(g, trembler([...encre], 1, c.charCodeAt(0)), TOL, NEED);
+        expect({ c, facon, ok: reussi(n), envers: n.sens.some((x) => x < -0.4) }).toEqual({ c, facon, ok: true, envers: false });
+      }
+    }
+  });
+  test("de droite à gauche, sans lever le doigt : réussi, et l'envers est repéré (le crayon remontre, sans erreur)", () => {
+    for (const c of ["V", "W", "Z"]) {
+      const n = noter(glyphe(c)!, envers(encreModele(c)), TOL, NEED);
+      expect({ c, ok: reussi(n), envers: n.sens[0] < -0.8 }).toEqual({ c, ok: true, envers: true });
+    }
+  });
+  test("un morceau oublié : la lettre n'est pas finie (le N sans son dernier trait, le M sans sa pointe, le V à moitié)", () => {
+    for (const c of ["K", "M", "N", "V", "W", "Z"]) {
+      const g = glyphe(c)!, k = g.prims.length - 1, e = echantillon(g.prims[k]);
+      e.morceaux.forEach((_, sans) => {
+        const encre = [...encreModele(c).slice(0, k), ...e.morceaux.filter((_, j) => j !== sans).map(([a, b]) => e.pts.slice(a, b + 1))];
+        expect({ c, sans, ok: reussi(noter(g, encre, TOL, NEED)) }).toEqual({ c, sans, ok: false });
+      });
+    }
+  });
+  test("un trait à coins se note morceau par morceau : un M écrit sur le N ne passe pas", () => {
+    const n = glyphe("N")!, m = echantillon(glyphe("M")!.prims[1]).pts, etroit = m.map(([x, y]) => [28 + ((x - 22) * 44) / 56, y] as Pt);
+    const debout = echantillon(n.prims[0]).pts as Pt[], note = noter(n, [debout, etroit], 9, 0.75);
+    expect(note.faits).toEqual([true, false]);
+    expect(note.morceaux[1]).toEqual([false, true]); // la barre penchée du N n'est pas faite ; le trait debout de droite, si
+    // la barre penchée seule, puis la montée : l'une après l'autre
+    const [a, b] = echantillon(n.prims[1]).morceaux.map(([i, j]) => echantillon(n.prims[1]).pts.slice(i, j + 1) as Pt[]);
+    expect(noter(n, [debout, a], 9, 0.75).morceaux).toEqual([[true], [true, false]]);
+    expect(noter(n, [debout, a, b], 9, 0.75).faits).toEqual([true, true]);
+  });
+  test("tout à l'encre mais en petits bouts : couvert, pas fait ; un C sur le O, une moitié de S : pas couverts", () => {
+    const s = glyphe("S")!, pts = echantillon(s.prims[0]).pts as Pt[], bouts = Array.from({ length: 6 }, (_, i) => pts.slice(Math.round((i * (pts.length - 1)) / 6), Math.round(((i + 1) * (pts.length - 1)) / 6) + 1));
+    const n = noter(s, bouts, 9, 0.75);
+    expect([n.couverts, n.faits, enPetitsBouts(n), reussi(n)]).toEqual([[true], [false], true, false]);
+    expect(enPetitsBouts(noter(s, [pts], 9, 0.75))).toBe(false); // d'un seul geste : c'est fait
+    expect(enPetitsBouts(noter(s, bouts.slice(0, 4), 9, 0.75))).toBe(false);
+    expect(noter(glyphe("O")!, [echantillon(glyphe("C")!.prims[0]).pts as Pt[]], 9, 0.75).couverts).toEqual([false]);
+    // des touchers le long du trait ne le couvrent pas
+    expect(noter(s, pts.filter((_, i) => i % 4 === 0).map((p) => [p] as Pt[]), 9, 0.75).couverts).toEqual([false]);
+  });
+  test("écrits en miroir sur leur modèle, le S, le 6, le N, le Z, le J, le C, le 3 et le 7 ne passent pas", () => {
+    for (const c of ["S", "6", "N", "Z", "J", "C", "G", "L", "E", "R", "3", "7", "9", "4"]) {
+      const g = glyphe(c)!, traits = g.prims.map((p) => echantillon(p).pts), xs = traits.flat().map((q) => q[0]), bords = Math.min(...xs) + Math.max(...xs);
+      const miroir = traits.map((t) => t.map(([x, y]) => [bords - x, y] as Pt)).filter((t) => precisionTrait(g, t, 9) >= 0.35);
+      expect({ c, reussi: reussi(noter(g, miroir, 9, 0.75)) }).toEqual({ c, reussi: false });
+    }
+  });
+  test("une flèche montre le sens de chaque morceau : la fin du N descend, puis remonte", () => {
+    const sens = (c: string, k: number) => reperes(glyphe(c)!.prims[k]).map(({ dir }) => fleche([0, 0], [dir[0] * 20, dir[1] * 20]));
+    expect(sens("N", 1)).toEqual(["↘", "↑"]);
+    expect(sens("M", 1)).toEqual(["↘", "↗", "↓"]);
+    expect(sens("Z", 0)).toEqual(["→", "↙", "→"]);
+    expect(sens("I", 0)).toEqual(["↓", "↓"]); // un long trait droit : deux flèches, comme avant
+    for (const c of TOUS) for (const p of glyphe(c)!.prims) for (const { pt } of reperes(p)) expect(distanceAuModele(glyphe(c)!, pt)).toBeLessThan(0.1);
   });
 });
 

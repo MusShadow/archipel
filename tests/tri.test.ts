@@ -63,6 +63,16 @@ describe("le grand tri", () => {
     }
   });
 
+  test("plus de déchets sur le tapis (validation finale de la livraison 6) : de quatre à sept, un peu plus à chaque niveau", () => {
+    expect(LEVELS.map((l) => l.n)).toEqual([4, 5, 5, 6, 6, 7]);
+    // chaque niveau montre ce qu'il apprend : un déchet au moins du nouveau bac (deux pour la cuisine et les papiers)
+    const r = makeRng(8);
+    const cat = (id: string) => THINGS.find((t) => t.id === id)!.cat;
+    for (const [lv, c, k] of [[2, "verre", 1], [3, "cuisine", 2], [4, "papiers", 2]] as const) for (let n = 0; n < 60; n++) {
+      expect(makeTri(lv, r, defaultTri()).things.filter((id) => cat(id) === c).length).toBeGreaterThanOrEqual(k);
+    }
+  });
+
   test("tous les chapitres et toutes les compétences sortent", () => {
     const items: TriItem[] = [];
     for (let level = 1; level <= tri.maxLevel; level++) for (let n = 0; n < 200; n++) items.push(tri.generate(level, ctx));

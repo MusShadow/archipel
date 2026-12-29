@@ -25619,6 +25619,12 @@
 "per": 0.0,
 "spelling": null
 },
+"commence au point vert|.": {
+"h": "3f65459fc69f93be",
+"say": "Commence au point vert.",
+"per": 0.0,
+"spelling": null
+},
 "compte-les|.": {
 "h": "e5f90da34ee29116",
 "say": "Compte-les.",
@@ -26492,6 +26498,12 @@
 "faire semblant de ne rien voir|.": {
 "h": "3b6b45fd4c9a004c",
 "say": "Faire semblant de ne rien voir.",
+"per": 0.0,
+"spelling": null
+},
+"fais chaque trait sans lever ton doigt|.": {
+"h": "9246703917f18640",
+"say": "Fais chaque trait, sans lever ton doigt.",
 "per": 0.0,
 "spelling": null
 },
@@ -29942,6 +29954,12 @@
 "on prépare le voyage avec les drapeaux du monde|.": {
 "h": "7a6af980e4c1b7d4",
 "say": "On prépare le voyage avec les drapeaux du monde.",
+"per": 0.0,
+"spelling": null
+},
+"on recommence|.": {
+"h": "137583a6b8831383",
+"say": "On recommence !",
 "per": 0.0,
 "spelling": null
 },
@@ -38165,9 +38183,21 @@
 "per": 0.0,
 "spelling": null
 },
+"la boîte à chaussures est en carton|.": {
+"h": "18cb7dd0c8a0decb",
+"say": "La boîte à chaussures est en carton.",
+"per": 0.0,
+"spelling": null
+},
 "la boîte à chaussures est un emballage en carton elle se recycle|.": {
 "h": "9eb9d5655fcc985a",
 "say": "La boîte à chaussures est un emballage en carton : elle se recycle !",
+"per": 0.0,
+"spelling": null
+},
+"la boîte à chaussures va dans la caisse du papier et du carton|.": {
+"h": "29af279db1bfed29",
+"say": "La boîte à chaussures va dans la caisse du papier et du carton.",
 "per": 0.0,
 "spelling": null
 },
@@ -38189,10 +38219,22 @@
 "per": 0.0,
 "spelling": null
 },
+"la boîte à œufs est en carton|.": {
+"h": "84364a4fb1f43be4",
+"say": "La boîte à eux est en carton.",
+"per": 0.059,
+"spelling": null
+},
 "la boîte à œufs est un emballage en carton elle se recycle|.": {
 "h": "d5c82866f4e7dbda",
 "say": "La boîte à eux est un emballage en carton : elle se recycle !",
 "per": 0.029,
+"spelling": null
+},
+"la boîte à œufs va dans la caisse du papier et du carton|.": {
+"h": "301982864bb5c2e0",
+"say": "La boîte à eux va dans la caisse du papier et du carton.",
+"per": 0.0,
 "spelling": null
 },
 "la boîte à œufs va dans le bac jaune|.": {
@@ -38393,9 +38435,21 @@
 "per": 0.0,
 "spelling": null
 },
+"la bouteille de lait est en plastique|.": {
+"h": "09951d559b4f4d9c",
+"say": "La bouteille de lait est en plastique.",
+"per": 0.0,
+"spelling": null
+},
 "la bouteille de lait est un emballage en plastique elle se recycle|.": {
 "h": "34fe912c86832697",
 "say": "La bouteille de lait est un emballage en plastique : elle se recycle !",
+"per": 0.0,
+"spelling": null
+},
+"la bouteille de lait va dans la caisse du plastique|.": {
+"h": "8a4f2a7de673a3f2",
+"say": "La bouteille de lait va dans la caisse du plastique.",
 "per": 0.0,
 "spelling": null
 },
@@ -41513,9 +41567,21 @@
 "per": 0.0,
 "spelling": null
 },
+"le flacon de ketchup est en plastique|.": {
+"h": "2b33d9efc870dfa7",
+"say": "Le flacon de ketchup est en plastique.",
+"per": 0.0,
+"spelling": null
+},
 "le flacon de ketchup est un emballage en plastique il se recycle|.": {
 "h": "22c3e78b52bf9646",
 "say": "Le flacon de ketchup est un emballage en plastique : il se recycle !",
+"per": 0.0,
+"spelling": null
+},
+"le flacon de ketchup va dans la caisse du plastique|.": {
+"h": "8c66b798920334e0",
+"say": "Le flacon de ketchup va dans la caisse du plastique.",
 "per": 0.0,
 "spelling": null
 },
@@ -41555,10 +41621,22 @@
 "per": 0.0,
 "spelling": null
 },
+"le flacon de shampoing est en plastique|.": {
+"h": "43abbb9f03ecd31d",
+"say": "Le flacon de shampoing est en plastique.",
+"per": 0.0,
+"spelling": null
+},
 "le flacon de shampoing est un emballage en plastique il se recycle|.": {
 "h": "6bf6fbd8ed0a6ea5",
 "say": "Le flacon de shampoing est un emballage en plastique : il se recycle !",
 "per": 0.024,
+"spelling": null
+},
+"le flacon de shampoing va dans la caisse du plastique|.": {
+"h": "7e166a014548d1f4",
+"say": "Le flacon de shampoing va dans la caisse du plastique.",
+"per": 0.0,
 "spelling": null
 },
 "le flacon de shampoing va dans le bac jaune|.": {
@@ -41882,6 +41960,18 @@
 "le magazine est en papier il se recycle|.": {
 "h": "4aef867e7e7dbf11",
 "say": "Le magazine est en papier, il se recycle !",
+"per": 0.0,
+"spelling": null
+},
+"le magazine est en papier|.": {
+"h": "1e76e6eeda86ac7e",
+"say": "Le magazine est en papier.",
+"per": 0.0,
+"spelling": null
+},
+"le magazine va dans la caisse du papier et du carton|.": {
+"h": "9bfbbb70ed608ee0",
+"say": "Le magazine va dans la caisse du papier et du carton.",
 "per": 0.0,
 "spelling": null
 },
@@ -50345,9 +50435,21 @@
 "per": 0.0,
 "spelling": null
 },
+"1 flèche vers la droite|.": {
+"h": "d9d70acbd9e96619",
+"say": "une flèche vers la droite.",
+"per": 0.0,
+"spelling": null
+},
 "1 flèche vers la gauche|,": {
 "h": "2694506debe14b44",
 "say": "une flèche vers la gauche,",
+"per": 0.0,
+"spelling": null
+},
+"1 flèche vers la gauche|.": {
+"h": "621d9e99d82b335e",
+"say": "une flèche vers la gauche.",
 "per": 0.0,
 "spelling": null
 },
@@ -50357,9 +50459,21 @@
 "per": 0.0,
 "spelling": null
 },
+"1 flèche vers le bas|.": {
+"h": "0479daf66ef1857b",
+"say": "une flèche vers le bas.",
+"per": 0.0,
+"spelling": null
+},
 "1 flèche vers le haut|,": {
 "h": "5ebb915a9cbb8fb3",
 "say": "une flèche vers le haut,",
+"per": 0.0,
+"spelling": null
+},
+"1 flèche vers le haut|.": {
+"h": "1591c3fd11d99914",
+"say": "une flèche vers le haut.",
 "per": 0.0,
 "spelling": null
 },
@@ -50465,9 +50579,21 @@
 "per": 0.0,
 "spelling": null
 },
+"4 flèches vers la droite|.": {
+"h": "6b13d55c631babc2",
+"say": "quatre flèches vers la droite.",
+"per": 0.0,
+"spelling": null
+},
 "4 flèches vers la gauche|,": {
 "h": "7383cbc35dd25334",
 "say": "quatre flèches vers la gauche,",
+"per": 0.0,
+"spelling": null
+},
+"4 flèches vers la gauche|.": {
+"h": "7784159874cf8889",
+"say": "quatre flèches vers la gauche.",
 "per": 0.0,
 "spelling": null
 },
@@ -50477,9 +50603,21 @@
 "per": 0.0,
 "spelling": null
 },
+"4 flèches vers le bas|.": {
+"h": "5abb6158e562a972",
+"say": "quatre flèches vers le bas.",
+"per": 0.0,
+"spelling": null
+},
 "4 flèches vers le haut|,": {
 "h": "2acf56b548f7fdeb",
 "say": "quatre flèches vers le haut,",
+"per": 0.0,
+"spelling": null
+},
+"4 flèches vers le haut|.": {
+"h": "cf59f4c0b53e5ea3",
+"say": "quatre flèches vers le haut.",
 "per": 0.0,
 "spelling": null
 },
@@ -51731,12 +51869,6 @@
 "per": 0.0,
 "spelling": null
 },
-"combien de côtés a cette forme|?": {
-"h": "9f49a96205d20fbf",
-"say": "Combien de côtés a cette forme ?",
-"per": 0.0,
-"spelling": null
-},
 "combien de côtés a l'hexagone|?": {
 "h": "0d86bb8e6a605c1f",
 "say": "Combien de côtés a l'hexagone ?",
@@ -52301,15 +52433,15 @@
 "per": 0.0,
 "spelling": null
 },
-"étoile bleu|,": {
-"h": "ced8a13e4274716a",
-"say": "étoile bleu,",
+"étoile bleue|,": {
+"h": "052ca8239bb3556c",
+"say": "étoile bleue,",
 "per": 0.0,
 "spelling": null
 },
-"étoile bleu|?": {
-"h": "836a5045c6bd50fd",
-"say": "étoile bleu ?",
+"étoile bleue|?": {
+"h": "e5e0771309940fce",
+"say": "étoile bleue ?",
 "per": 0.0,
 "spelling": null
 },
@@ -52337,16 +52469,16 @@
 "per": 0.0,
 "spelling": null
 },
-"étoile vert|,": {
-"h": "13f0b20a5dd2ec69",
-"say": "étoile vert,",
-"per": 0.083,
+"étoile verte|,": {
+"h": "44c18a570aa2b99e",
+"say": "étoile verte,",
+"per": 0.0,
 "spelling": null
 },
-"étoile vert|?": {
-"h": "366e7b4275586f53",
-"say": "étoile vert ?",
-"per": 0.083,
+"étoile verte|?": {
+"h": "0f48585b60631bd6",
+"say": "étoile verte ?",
+"per": 0.0,
 "spelling": null
 },
 "fais avancer bip dans ta tête et touche la flèche qui n'est pas bonne|.": {
@@ -55925,30 +56057,6 @@
 "per": 0.0,
 "spelling": null
 },
-"oui 3 côtés|.": {
-"h": "0d6c26ac5c712897",
-"say": "Oui, trois côtés !",
-"per": 0.0,
-"spelling": null
-},
-"oui 4 côtés|.": {
-"h": "ec986fc97fb56c23",
-"say": "Oui, quatre côtés !",
-"per": 0.0,
-"spelling": null
-},
-"oui 5 côtés|.": {
-"h": "ede86fb457584908",
-"say": "Oui, cinq côtés !",
-"per": 0.0,
-"spelling": null
-},
-"oui 6 côtés|.": {
-"h": "742cc3c30331e4de",
-"say": "Oui, si côtés !",
-"per": 0.0,
-"spelling": null
-},
 "oui c'est lui|.": {
 "h": "3a6c871226a14c72",
 "say": "Oui, c'est lui !",
@@ -56003,9 +56111,9 @@
 "per": 0.0,
 "spelling": null
 },
-"oui étoile bleu|.": {
-"h": "a875ad4fc39d1024",
-"say": "Oui, étoile bleu !",
+"oui étoile bleue|.": {
+"h": "49a3ae4bef0c10f1",
+"say": "Oui, étoile bleue !",
 "per": 0.0,
 "spelling": null
 },
@@ -56021,10 +56129,10 @@
 "per": 0.0,
 "spelling": null
 },
-"oui étoile vert|.": {
-"h": "9f10b4dff1fc0a4f",
-"say": "Oui, étoile vert !",
-"per": 0.1,
+"oui étoile verte|.": {
+"h": "3462373eaf04d219",
+"say": "Oui, étoile verte !",
+"per": 0.0,
 "spelling": null
 },
 "oui l'étoile plein de branches pointues|.": {
@@ -56204,6 +56312,12 @@
 "pose ton doigt sur un coin puis suis chaque côté en comptant un deux trois|.": {
 "h": "27c8ae357aa0e805",
 "say": "Pose ton doigt sur un coin, puis suis chaque côté en comptant, un, deux, trois…",
+"per": 0.0,
+"spelling": null
+},
+"posée sur sa base|,": {
+"h": "2e9762136ed0ff6e",
+"say": "posée sur sa base,",
 "per": 0.0,
 "spelling": null
 },
@@ -56408,6 +56522,12 @@
 "puis 4 flèches vers le haut|.": {
 "h": "cebfc4305aa85f68",
 "say": "puis quatre flèches vers le haut.",
+"per": 0.0,
+"spelling": null
+},
+"puis on la pose sur la feuille|.": {
+"h": "7576a136710d0253",
+"say": "puis on la pose sur la feuille.",
 "per": 0.0,
 "spelling": null
 },
@@ -56936,6 +57056,12 @@
 "quelle forme|?": {
 "h": "299447f4c862b931",
 "say": "quelle forme ?",
+"per": 0.0,
+"spelling": null
+},
+"quelle trace laisse-t-elle|?": {
+"h": "bf867447ed9cd0cf",
+"say": "Quelle trace laisse-t-elle ?",
 "per": 0.0,
 "spelling": null
 },
@@ -59693,12 +59819,6 @@
 "per": 0.0,
 "spelling": null
 },
-"commence au point vert|.": {
-"h": "3f65459fc69f93be",
-"say": "Commence au point vert.",
-"per": 0.0,
-"spelling": null
-},
 "compte avec tes doigts|.": {
 "h": "cb2307bcf3533e9c",
 "say": "Compte avec tes doigts.",
@@ -62048,6 +62168,12 @@
 "et gâteau|.": {
 "h": "46799a9da6e2d661",
 "say": "et gâteau.",
+"per": 0.0,
+"spelling": null
+},
+"et girafe|.": {
+"h": "a946cd7f03673c40",
+"say": "et girafe.",
 "per": 0.0,
 "spelling": null
 },
@@ -66545,12 +66671,6 @@
 "per": 0.071,
 "spelling": null
 },
-"qu'est-ce qui rime avec serpent|,": {
-"h": "92dd1996f4e0d4c3",
-"say": "Qu'est-ce qui rimme avec serpent :",
-"per": 0.0,
-"spelling": null
-},
 "qu'est-ce qui rime avec souris|,": {
 "h": "126e6e1529c88445",
 "say": "Qu'est-ce qui rimme avec souri :",
@@ -66839,6 +66959,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde mona puis à toi|.": {
+"h": "f52f1954eddf2d93",
+"say": "Regarde Mona, puis à toi.",
+"per": 0.0,
+"spelling": null
+},
 "regarde mona puis recommence|.": {
 "h": "ac4c60f4b705aed2",
 "say": "Regarde Mona, puis recommence.",
@@ -66849,6 +66975,12 @@
 "h": "9d9acf754b56ebe0",
 "say": "Regarde Mona tracer le trait suivant.",
 "per": 0.0,
+"spelling": null
+},
+"regarde mona|.": {
+"h": "88bec48302125dc1",
+"say": "Regarde Mona.",
+"per": 0.071,
 "spelling": null
 },
 "regarde où mona commence ce trait|.": {
@@ -69647,6 +69779,12 @@
 "per": 0.0,
 "spelling": null
 },
+"7 et 0 ça fait 7|.": {
+"h": "cbce802807d55367",
+"say": "sète et zéro, ça fait sept.",
+"per": 0.0,
+"spelling": null
+},
 "7 et 1 ça fait 8|.": {
 "h": "baf7a92021c0a249",
 "say": "sète et un, ça fait huite.",
@@ -71672,12 +71810,6 @@
 "ça fait 9|.": {
 "h": "adddc79ae90b3677",
 "say": "ça fait neuf.",
-"per": 0.0,
-"spelling": null
-},
-"ce sont les gâteaux de kiki|.": {
-"h": "5a31fe84306e1b8b",
-"say": "ce sont les gâteaux de Kiki.",
 "per": 0.0,
 "spelling": null
 },
@@ -75974,12 +76106,6 @@
 "il y a une seule pomme|.": {
 "h": "ec05cb45e598a840",
 "say": "Il y a une seule pomme.",
-"per": 0.0,
-"spelling": null
-},
-"il y en a 10|.": {
-"h": "8793302cd3bef279",
-"say": "il y en a disse.",
 "per": 0.0,
 "spelling": null
 },
@@ -81713,6 +81839,12 @@
 "per": 0.0,
 "spelling": null
 },
+"regarde basile puis à toi|.": {
+"h": "e22241fbc1d0af9f",
+"say": "Regarde Basile, puis à toi.",
+"per": 0.0,
+"spelling": null
+},
 "regarde basile puis recommence|.": {
 "h": "5d0c2d34d8967a52",
 "say": "Regarde Basile, puis recommence.",
@@ -81722,6 +81854,12 @@
 "regarde basile tracer le trait suivant|.": {
 "h": "4bcd41d7afa81852",
 "say": "Regarde Basile tracer le trait suivant.",
+"per": 0.0,
+"spelling": null
+},
+"regarde basile|.": {
+"h": "3fa512a1d79f37e9",
+"say": "Regarde Basile.",
 "per": 0.0,
 "spelling": null
 },
@@ -83645,9 +83783,33 @@
 "per": 0.0,
 "spelling": null
 },
+"celui-là c'est le drapeau de l'italie|.": {
+"h": "5825f113a2d6415b",
+"say": "Celui-là, c'est le drapeau de l'Italie !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la belgique|.": {
+"h": "980edc3ca9938604",
+"say": "Celui-là, c'est le drapeau de la Belgique !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la bulgarie|.": {
+"h": "fb2d75f3fb875534",
+"say": "Celui-là, c'est le drapeau de la Bulgarie !",
+"per": 0.0,
+"spelling": null
+},
 "celui-là c'est le drapeau de la côte d'ivoire|.": {
 "h": "a21fd09c9a593e0e",
 "say": "Celui-là, c'est le drapeau de la Côte d'Ivoire !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la france|.": {
+"h": "f13e4de444fba0dc",
+"say": "Celui-là, c'est le drapeau de la France !",
 "per": 0.0,
 "spelling": null
 },
@@ -83657,9 +83819,39 @@
 "per": 0.0,
 "spelling": null
 },
+"celui-là c'est le drapeau de la hongrie|.": {
+"h": "b9313686fd982467",
+"say": "Celui-là, c'est le drapeau de la Hongrie !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la lituanie|.": {
+"h": "d9a8dd9dd84dfd1d",
+"say": "Celui-là, c'est le drapeau de la Lituanie !",
+"per": 0.0,
+"spelling": null
+},
 "celui-là c'est le drapeau de la pologne|.": {
 "h": "24e824b023701381",
 "say": "Celui-là, c'est le drapeau de la Pologne !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la roumanie|.": {
+"h": "bde270635a468fbc",
+"say": "Celui-là, c'est le drapeau de la Roumanie !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau de la russie|.": {
+"h": "a46fed6f5a7d610f",
+"say": "Celui-là, c'est le drapeau de la Russie !",
+"per": 0.0,
+"spelling": null
+},
+"celui-là c'est le drapeau des pays-bas|.": {
+"h": "36d9c8bd10b58b54",
+"say": "Celui-là, c'est le drapeau des Pays-Bas !",
 "per": 0.0,
 "spelling": null
 },
@@ -83675,39 +83867,39 @@
 "per": 0.0,
 "spelling": null
 },
-"cherche afrique|,": {
-"h": "eb03098f0b53344a",
-"say": "Cherche Afrique,",
+"cherche l'afrique|,": {
+"h": "00f7a298483f2a39",
+"say": "Cherche l'Afrique,",
 "per": 0.0,
 "spelling": null
 },
-"cherche amérique du nord|,": {
-"h": "0aa267b00fe44303",
-"say": "Cherche Amérique du Nord,",
+"cherche l'amérique du nord|,": {
+"h": "8328a3d05bdab2e8",
+"say": "Cherche l'Amérique du Nord,",
 "per": 0.0,
 "spelling": null
 },
-"cherche amérique du sud|,": {
-"h": "0a2eaf06d90a8350",
-"say": "Cherche Amérique du Sud,",
+"cherche l'amérique du sud|,": {
+"h": "06d908977bd00e00",
+"say": "Cherche l'Amérique du Sud,",
 "per": 0.0,
 "spelling": null
 },
-"cherche asie|,": {
-"h": "67d845dfe2ddfd7f",
-"say": "Cherche Asie,",
+"cherche l'asie|,": {
+"h": "4a8afa7fd62f4b2b",
+"say": "Cherche l'Asie,",
 "per": 0.0,
 "spelling": null
 },
-"cherche europe|,": {
-"h": "8147974500f4e5ae",
-"say": "Cherche Europe,",
+"cherche l'europe|,": {
+"h": "81ae938d60d7d071",
+"say": "Cherche l'Europe,",
 "per": 0.0,
 "spelling": null
 },
-"cherche océanie|,": {
-"h": "46c7cd887e113062",
-"say": "Cherche Océanie,",
+"cherche l'océanie|,": {
+"h": "cb4e69c254cd572d",
+"say": "Cherche l'Océanie,",
 "per": 0.0,
 "spelling": null
 },
@@ -84113,6 +84305,12 @@
 "per": 0.0,
 "spelling": null
 },
+"et en asie|.": {
+"h": "843973234c60dcda",
+"say": "et en Asie.",
+"per": 0.0,
+"spelling": null
+},
 "et jaune|,": {
 "h": "2fe7d456b8443593",
 "say": "et jaune,",
@@ -84173,9 +84371,21 @@
 "per": 0.0,
 "spelling": null
 },
+"il ne reste que la bande de droite|,": {
+"h": "0a4dc94c2c0a0155",
+"say": "Il ne reste que la bande de droite :",
+"per": 0.0,
+"spelling": null
+},
 "il ne reste que la bande de gauche|,": {
 "h": "acb980e271d03176",
 "say": "Il ne reste que la bande de gauche :",
+"per": 0.0,
+"spelling": null
+},
+"il ne reste que la bande du bas|,": {
+"h": "38e0de90d4572e54",
+"say": "Il ne reste que la bande du bas :",
 "per": 0.0,
 "spelling": null
 },
@@ -84185,9 +84395,21 @@
 "per": 0.0,
 "spelling": null
 },
+"il ne reste que la bande du milieu|,": {
+"h": "22e1504a54ed6678",
+"say": "Il ne reste que la bande du milieu :",
+"per": 0.0,
+"spelling": null
+},
 "il ressemble beaucoup mais à l'envers|.": {
 "h": "1ee900c5e7159bff",
 "say": "Il ressemble beaucoup, mais à l'envers.",
+"per": 0.0,
+"spelling": null
+},
+"il ressemble beaucoup mais une couleur change|.": {
+"h": "e77f986cc796930e",
+"say": "Il ressemble beaucoup, mais une couleur change.",
 "per": 0.0,
 "spelling": null
 },
@@ -84287,15 +84509,33 @@
 "per": 0.0,
 "spelling": null
 },
-"la bande de gauche est bleu|.": {
-"h": "041a964be8342e5c",
-"say": "La bande de gauche est bleu.",
+"la bande de droite est orange|.": {
+"h": "03533177485fff47",
+"say": "La bande de droite est orange.",
 "per": 0.0,
 "spelling": null
 },
-"la bande de gauche est noir|.": {
-"h": "602bdb1dccf0f22d",
-"say": "La bande de gauche est noir.",
+"la bande de droite est rouge|.": {
+"h": "bc6302dc2676e2d5",
+"say": "La bande de droite est rouge.",
+"per": 0.0,
+"spelling": null
+},
+"la bande de droite est verte|.": {
+"h": "adf9933b56d5c517",
+"say": "La bande de droite est verte.",
+"per": 0.0,
+"spelling": null
+},
+"la bande de gauche est bleue|.": {
+"h": "b87f29407c6abb9c",
+"say": "La bande de gauche est bleue.",
+"per": 0.0,
+"spelling": null
+},
+"la bande de gauche est noire|.": {
+"h": "2e197abc59e410a0",
+"say": "La bande de gauche est noire.",
 "per": 0.0,
 "spelling": null
 },
@@ -84311,21 +84551,51 @@
 "per": 0.0,
 "spelling": null
 },
-"la bande de gauche est vert|.": {
-"h": "fcc8810c3a334ee5",
-"say": "La bande de gauche est vert.",
-"per": 0.071,
-"spelling": null
-},
-"la bande du haut est blanc|.": {
-"h": "90b8bdc71d33e189",
-"say": "La bande du haut est blanc.",
+"la bande de gauche est verte|.": {
+"h": "bb645ee92c36d607",
+"say": "La bande de gauche est verte.",
 "per": 0.0,
 "spelling": null
 },
-"la bande du haut est bleu|.": {
-"h": "76dd8e686b8a96cf",
-"say": "La bande du haut est bleu.",
+"la bande du bas est blanche|.": {
+"h": "c5f6c74331129699",
+"say": "La bande du bas est blanche.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du bas est bleue|.": {
+"h": "527cb8378e12e821",
+"say": "La bande du bas est bleue.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du bas est jaune|.": {
+"h": "53f7d14bc2bee9eb",
+"say": "La bande du bas est jaune.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du bas est rouge|.": {
+"h": "20b3274a9ca7535c",
+"say": "La bande du bas est rouge.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du bas est verte|.": {
+"h": "a683c648d672e859",
+"say": "La bande du bas est verte.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du haut est blanche|.": {
+"h": "4e6efc9a334a21f6",
+"say": "La bande du haut est blanche.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du haut est bleue|.": {
+"h": "beb344c4d0521dbc",
+"say": "La bande du haut est bleue.",
 "per": 0.0,
 "spelling": null
 },
@@ -84335,9 +84605,9 @@
 "per": 0.0,
 "spelling": null
 },
-"la bande du haut est noir|.": {
-"h": "350d163da5d98ef1",
-"say": "La bande du haut est noir.",
+"la bande du haut est noire|.": {
+"h": "f5a72744b965b856",
+"say": "La bande du haut est noire.",
 "per": 0.0,
 "spelling": null
 },
@@ -84347,10 +84617,40 @@
 "per": 0.0,
 "spelling": null
 },
-"la bande du haut est vert|.": {
-"h": "4ead218d662784e0",
-"say": "La bande du haut est vert.",
-"per": 0.077,
+"la bande du haut est verte|.": {
+"h": "24d5815a02927121",
+"say": "La bande du haut est verte.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du milieu est blanche|.": {
+"h": "08b0e8e66c752229",
+"say": "La bande du milieu est blanche.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du milieu est bleue|.": {
+"h": "13277d8e87c85ae9",
+"say": "La bande du milieu est bleue.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du milieu est jaune|.": {
+"h": "2c8fe698ba2c014f",
+"say": "La bande du milieu est jaune.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du milieu est rouge|.": {
+"h": "ce30f9adafefe169",
+"say": "La bande du milieu est rouge.",
+"per": 0.0,
+"spelling": null
+},
+"la bande du milieu est verte|.": {
+"h": "d1f4d6009ccced58",
+"say": "La bande du milieu est verte.",
+"per": 0.0,
 "spelling": null
 },
 "la belgique est en europe|.": {
@@ -84437,9 +84737,15 @@
 "per": 0.0,
 "spelling": null
 },
-"la russie est en europe|.": {
-"h": "bf0b34f5c7b357af",
-"say": "La Russie est en Europe.",
+"la russie est en europe et en asie|.": {
+"h": "e21ace533e0813bb",
+"say": "La Russie est en Europe et en Asie.",
+"per": 0.0,
+"spelling": null
+},
+"la russie est en europe|": {
+"h": "65d0e0f4476b6fd1",
+"say": "la Russie est en Europe",
 "per": 0.0,
 "spelling": null
 },
@@ -85517,27 +85823,27 @@
 "per": 0.0,
 "spelling": null
 },
-"où se trouve les états-unis|?": {
+"où se trouve monaco|?": {
+"h": "498d50eaa6709887",
+"say": "Où se trouve Monaco ?",
+"per": 0.0,
+"spelling": null
+},
+"où se trouvent les états-unis|?": {
 "h": "871d5f05a29e03cd",
 "say": "Où se trouve les États-Unis ?",
 "per": 0.0,
 "spelling": null
 },
-"où se trouve les palaos|?": {
+"où se trouvent les palaos|?": {
 "h": "39224696bba4fc86",
 "say": "Où se trouve les Palaos ?",
 "per": 0.0,
 "spelling": null
 },
-"où se trouve les pays-bas|?": {
+"où se trouvent les pays-bas|?": {
 "h": "ee530296fba3df30",
 "say": "Où se trouve les Pays-Bas ?",
-"per": 0.0,
-"spelling": null
-},
-"où se trouve monaco|?": {
-"h": "498d50eaa6709887",
-"say": "Où se trouve Monaco ?",
 "per": 0.0,
 "spelling": null
 },
@@ -86243,33 +86549,45 @@
 "per": 0.0,
 "spelling": null
 },
-"touche afrique|,": {
-"h": "822da3af5cefce52",
-"say": "Touche Afrique,",
-"per": 0.083,
-"spelling": null
-},
-"touche amérique du nord|,": {
-"h": "4d8f71837e023a8a",
-"say": "Touche Amérique du Nord,",
+"touche l'afrique|,": {
+"h": "87a6e6417231db79",
+"say": "Touche l'Afrique,",
 "per": 0.0,
 "spelling": null
 },
-"touche amérique du sud|,": {
-"h": "fa7474b656369005",
-"say": "Touche Amérique du Sud,",
+"touche l'amérique du nord|,": {
+"h": "fce87b1b7843bdb7",
+"say": "Touche l'Amérique du Nord,",
 "per": 0.0,
 "spelling": null
 },
-"touche asie|,": {
-"h": "269cbe889ed54d4e",
-"say": "Touche Asie,",
+"touche l'amérique du sud|,": {
+"h": "f3207e3764bc5a55",
+"say": "Touche l'Amérique du Sud,",
 "per": 0.0,
 "spelling": null
 },
-"touche europe|,": {
-"h": "4d56047114973363",
-"say": "Touche Europe,",
+"touche l'asie|,": {
+"h": "10afcad1b984a698",
+"say": "Touche l'Asie,",
+"per": 0.0,
+"spelling": null
+},
+"touche l'europe|,": {
+"h": "658f1da17e7522d6",
+"say": "Touche l'Europe,",
+"per": 0.0,
+"spelling": null
+},
+"touche l'océanie|,": {
+"h": "2780bc9861bfae6b",
+"say": "Touche l'Océanie,",
+"per": 0.0,
+"spelling": null
+},
+"touche l'orange qui brille|,": {
+"h": "850352bda2af4e4c",
+"say": "touche l'orange qui brille,",
 "per": 0.0,
 "spelling": null
 },
@@ -86301,12 +86619,6 @@
 "h": "9de9fa95650e4a96",
 "say": "touche le noir qui brille,",
 "per": 0.0,
-"spelling": null
-},
-"touche le orange qui brille|,": {
-"h": "af295223aed48c10",
-"say": "touche le orange qui brille,",
-"per": 0.067,
 "spelling": null
 },
 "touche le rouge qui brille|,": {
@@ -86429,9 +86741,9 @@
 "per": 0.0,
 "spelling": null
 },
-"touche océanie|,": {
-"h": "d329ebca38770f85",
-"say": "Touche Océanie,",
+"touche leur continent sur la carte|.": {
+"h": "9077de987805d3ed",
+"say": "Touche leur continent sur la carte.",
 "per": 0.0,
 "spelling": null
 },

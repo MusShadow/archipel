@@ -145,6 +145,12 @@ describe("carnet qu'on feuillette", () => {
       (ecran.querySelector('.cn-onglet[data-rubrique="passeport"]') as HTMLElement).click();
       expect(ecran.querySelectorAll(".cn-tampon").length).toBe(1);
       expect((ecran.querySelector(".cn-tourner.suiv") as HTMLElement).style.visibility).toBe("hidden");
+      // un carnet tout neuf : chaque compteur de la couverture a son image, même à zéro (validation finale)
+      Object.assign((app as any).data.profiles[0], { stickers: [], flags: {} });
+      carnetScreen(() => {});
+      const comptes = Array.from(shown[1].querySelectorAll(".cn-compte"));
+      expect(comptes.map((c) => c.textContent)).toEqual(["0", "0", "0"]);
+      for (const c of comptes) expect(c.querySelector(".cn-compte-img")!.innerHTML.length).toBeGreaterThan(20);
     } finally {
       (app as any).show = show;
     }

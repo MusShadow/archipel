@@ -125,13 +125,19 @@ export const MATIERE: Record<string, { crate: string; line: string }> = {
   bouteille: { crate: "plastique", line: "La bouteille est en plastique." },
   yaourt: { crate: "plastique", line: "Le pot de yaourt est en plastique." },
   film: { crate: "plastique", line: "Le film est en plastique." },
+  lait: { crate: "plastique", line: "La bouteille de lait est en plastique." },
+  shampoing: { crate: "plastique", line: "Le flacon de shampoing est en plastique." },
+  ketchup: { crate: "plastique", line: "Le flacon de ketchup est en plastique." },
   canette: { crate: "metal", line: "La canette est en métal." },
   conserve: { crate: "metal", line: "La boîte de conserve est en métal." },
   couvercle: { crate: "metal", line: "Le couvercle est en métal." },
   carton: { crate: "papier", line: "La boîte de céréales est en carton." },
   pizza: { crate: "papier", line: "La boîte à pizza est en carton." },
+  boite_oeufs: { crate: "papier", line: "La boîte à œufs est en carton." },
+  chaussures: { crate: "papier", line: "La boîte à chaussures est en carton." },
   journal: { crate: "papier", line: "Le journal est en papier." },
   prospectus: { crate: "papier", line: "Le prospectus est en papier." },
+  magazine: { crate: "papier", line: "Le magazine est en papier." },
 };
 export const TAPIS = {
   prompt: "Au centre de tri, le tapis roulant apporte les emballages. Glisse chacun dans la bonne caisse !",
@@ -350,11 +356,14 @@ export function routeItem(r: Rng, s: TriSettings, binId?: string): DechetsItem {
     opts: Object.fromEntries(choices.map((c) => [c, { art: c, label: PLACES[c].label }])), scene: [`${BAC}${b.id}`, "camion", Q], labels: [b.label, "Camion", Q],
     prompt: t.prompt, clue: t.clue, why: t.why, win: t.why, retry: Object.fromEntries(choices.filter((c) => c !== target).map((c) => [c, PLACES[c].cest])) });
 }
+/** Ce que le tapis apporte : six objets (quatre jusqu'à la validation finale de la livraison 6), un au moins pour chaque
+ *  caisse, trois au plus pour la même. */
+export const TAPIS_N = 6;
 export function tapisItem(r: Rng): DechetsItem {
   const pool = Object.keys(MATIERE);
   const things: string[] = [];
   for (const c of r.shuffle(Object.keys(CRATES))) things.push(r.pick(pool.filter((id) => MATIERE[id].crate === c)));
-  things.push(r.pick(pool.filter((id) => !things.includes(id))));
+  while (things.length < TAPIS_N) things.push(r.pick(pool.filter((id) => !things.includes(id) && things.filter((x) => MATIERE[x].crate === MATIERE[id].crate).length < 3)));
   const order = r.shuffle(things);
   return base({ kind: "tapis", key: `tapis:${[...order].sort().join(",")}`, chap: CENTRE, d: 0.3, things: order, answers: Object.fromEntries(order.map((id) => [id, MATIERE[id].crate])),
     prompt: TAPIS.prompt, win: TAPIS.win, guess: Math.pow(1 / 3, order.length) } as any);

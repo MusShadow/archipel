@@ -1,5 +1,7 @@
 // Dessins à apprendre pas à pas : chaque dessin est une suite d'étapes (un ou deux traits par étape),
 // dans un repère 0–100. Les traits servent à la fois de modèle, de démonstration animée et de guide de correction.
+// À la taille d'un doigt d'enfant (validation finale de la livraison 6) : deux yeux sont à 16 unités l'un de l'autre au
+// moins, une bouche fait 14 unités de large au moins (10 unités font 46 px sur la planche d'un iPad mini en paysage).
 
 export type Prim =
   | { t: "path"; d: string } // commandes absolues M, L, Q, C, Z
@@ -37,7 +39,7 @@ export const DRAWINGS: Drawing[] = [
       S("Un rayon à gauche, et un rayon à droite.", P("M27 50 L14 50"), P("M73 50 L86 50")),
       S("Deux petits rayons en biais, en haut.", P("M34 34 L25 25"), P("M66 34 L75 25")),
       S("Et deux en bas.", P("M34 66 L25 75"), P("M66 66 L75 75")),
-      S("Deux points pour les yeux.", D(44, 46), D(56, 46)),
+      S("Deux points pour les yeux.", D(42, 45), D(58, 45)),
       S("Et un grand sourire !", P("M42 54 Q50 62 58 54")),
     ],
   },
@@ -80,26 +82,26 @@ export const DRAWINGS: Drawing[] = [
     steps: [
       S("Un grand ovale pour le corps.", E(45, 50, 26, 16)),
       S("Un triangle pour la queue.", P("M71 50 L88 36 L88 64 Z")),
-      S("Un point pour l'œil.", D(30, 46)),
+      S("Un point pour l'œil.", D(31, 45)),
       S("Une nageoire sur le dos.", P("M38 35 Q46 23 56 36")),
-      S("Une petite bouche qui sourit.", P("M21 55 Q24 58 28 55")),
-      S("Des écailles, comme des petites lunes.", P("M44 45 Q49 50 44 55"), P("M53 45 Q58 50 53 55")),
-      S("Et des bulles !", C(13, 31, 3), C(8, 20, 2.2)),
+      S("Une petite bouche qui sourit.", P("M21 54 Q27 62 35 56")),
+      S("Des écailles, comme des petites lunes.", P("M44 42 Q52 50 44 58"), P("M56 42 Q64 50 56 58")),
+      S("Et des bulles !", C(15, 29, 5), C(9, 14, 4)),
     ],
   },
   {
     id: "chat", nom: "le chat", un: "un chat", e: "🐱", stars: 2, colors: {},
     steps: [
-      S("Un rond pour la tête.", C(50, 36, 16)),
-      S("Une oreille pointue.", P("M37 27 L36 12 L46 21")),
-      S("L'autre oreille.", P("M54 21 L64 12 L63 27")),
-      S("Deux points pour les yeux.", D(44, 34), D(56, 34)),
-      S("Le nez, et la bouche en forme de vague.", D(50, 39), P("M44 43 Q47 47 50 42 Q53 47 56 43")),
-      S("Les moustaches d'un côté.", P("M40 40 L26 37"), P("M40 43 L26 46")),
-      S("Les moustaches de l'autre côté.", P("M60 40 L74 37"), P("M60 43 L74 46")),
-      S("Le corps, comme une grosse poire.", P("M41 49 Q28 70 36 90 L64 90 Q72 70 59 49")),
-      S("Une longue queue qui remonte.", P("M64 86 Q86 86 82 66 Q80 56 87 52")),
-      S("Et deux pattes devant.", P("M45 90 L45 80"), P("M55 90 L55 80")),
+      S("Un rond pour la tête.", C(50, 34, 19)),
+      S("Une oreille pointue.", P("M34 23 L32 5 L45 15.5")),
+      S("L'autre oreille.", P("M55 15.5 L68 5 L66 23")),
+      S("Deux points pour les yeux.", D(42, 30), D(58, 30)),
+      S("Le nez, et la bouche en forme de vague.", D(50, 35), P("M40 43 Q45 50 50 43 Q55 50 60 43")),
+      S("Les moustaches d'un côté.", P("M36 36 L16 31"), P("M36 41 L16 46")),
+      S("Les moustaches de l'autre côté.", P("M64 36 L84 31"), P("M64 41 L84 46")),
+      S("Le corps, comme une grosse poire.", P("M39 50 Q26 72 34 94 L66 94 Q74 72 61 50")),
+      S("Une longue queue qui remonte.", P("M67 90 Q90 90 85 70 Q82 60 91 55")),
+      S("Et deux pattes devant.", P("M44 94 L44 81"), P("M56 94 L56 81")),
     ],
   },
   {
@@ -110,31 +112,31 @@ export const DRAWINGS: Drawing[] = [
       S("Une grande voile en triangle.", P("M53 18 L53 58 L80 58 Z")),
       S("Une petite voile de l'autre côté.", P("M47 26 L47 58 L28 58 Z")),
       S("Un petit drapeau en haut du mât.", P("M50 10 L40 14 L50 18")),
-      S("Deux hublots ronds.", C(38, 70, 3), C(62, 70, 3)),
+      S("Deux hublots ronds.", C(38, 70, 4.5), C(62, 70, 4.5)),
       S("Et les vagues.", P("M8 85 Q15 79 22 85 Q29 91 36 85 Q43 79 50 85 Q57 91 64 85 Q71 79 78 85 Q85 91 92 85")),
     ],
   },
   {
     id: "escargot", nom: "l'escargot", un: "un escargot", e: "🐌", stars: 2, colors: {},
     steps: [
-      S("Le corps de l'escargot, tout allongé.", P("M14 78 Q14 72 24 72 L66 72 Q72 72 74 64 L76 52 Q77 46 82 46 Q88 46 88 52 L86 66 Q84 78 70 78 Z")),
-      S("La coquille : une spirale qui tourne, tourne, tourne…", P(spiral(45, 50, 2, 21, 1.75))),
-      S("Deux antennes.", P("M79 47 L75 34"), P("M86 47 L90 34")),
-      S("Une petite boule au bout de chaque antenne.", D(75, 32), D(90, 32)),
-      S("Un œil et un sourire.", D(83, 53), P("M79 59 Q83 62 86 59")),
+      S("Le corps de l'escargot, tout allongé.", P("M6 89 Q6 80 18 80 L58 80 Q66 80 67 70 L67 48 Q67 34 80 34 Q94 34 94 48 L92 72 Q90 89 72 89 Z")),
+      S("La coquille : une spirale qui tourne, tourne, tourne…", P(spiral(38, 55, 2, 24, 1.75))),
+      S("Deux antennes.", P("M75 35 L69 17"), P("M86 35 L92 17")),
+      S("Une petite boule au bout de chaque antenne.", D(68, 14), D(93, 14)),
+      S("Un œil et un sourire.", D(81, 47), P("M73 57 Q81 66 89 57")),
     ],
   },
   {
     id: "lapin", nom: "le lapin", un: "un lapin", e: "🐰", stars: 2, colors: {},
     steps: [
-      S("Un rond pour la tête.", C(50, 52, 15)),
-      S("Une grande oreille.", E(43, 24, 5, 14)),
-      S("L'autre grande oreille.", E(57, 24, 5, 14)),
-      S("Deux points pour les yeux.", D(45, 49), D(55, 49)),
-      S("Un petit nez, et la bouche.", D(50, 55), P("M46 59 Q50 63 54 59")),
-      S("Les moustaches.", P("M44 56 L31 54"), P("M56 56 L69 54")),
-      S("Le corps, un ovale sous la tête.", E(50, 79, 13, 12)),
-      S("Et une petite queue toute ronde.", C(65, 85, 4)),
+      S("Un rond pour la tête.", C(50, 53, 20)),
+      S("Une grande oreille.", E(40, 19, 6, 16)),
+      S("L'autre grande oreille.", E(60, 19, 6, 16)),
+      S("Deux points pour les yeux.", D(42, 48), D(58, 48)),
+      S("Un petit nez, et la bouche.", D(50, 55), P("M41 61 Q50 71 59 61")),
+      S("Les moustaches.", P("M37 57 L18 54"), P("M63 57 L82 54")),
+      S("Le corps, un ovale sous la tête.", E(50, 85, 18, 12)),
+      S("Et une petite queue toute ronde.", C(73, 89, 5)),
     ],
   },
   {
@@ -158,7 +160,7 @@ export const DRAWINGS: Drawing[] = [
       S("L'autre roue.", C(72, 70, 9)),
       S("Une fenêtre.", P("M39 50 L44 42 L49 42 L49 50 Z")),
       S("L'autre fenêtre.", P("M53 50 L53 42 L63 42 L69 50 Z")),
-      S("Un phare et une poignée.", D(86, 58), P("M53 57 L59 57")),
+      S("Un phare et une poignée.", D(86, 58), P("M51 58 L62 58")),
       S("Et la route.", P("M4 79 L96 79")),
     ],
   },
@@ -267,4 +269,125 @@ export function scoreStep(prims: Prim[], strokes: Pt[][], tol: number): { recall
   const covered = lines.filter((g) => near(g, ink, tol * 0.8)).length + dots.filter((g) => near(g, ink, tol)).length;
   const precision = ink.filter((c) => near(c, guide, tol * 1.35)).length / ink.length;
   return { recall: covered / guide.length, precision };
+}
+
+// ---------- Une étape à plusieurs traits (validation finale de la livraison 6) ----------
+// Deux yeux, un nez et une bouche, trois pommes : l'étape attend que TOUS ses traits soient dessinés, dans n'importe quel
+// ordre. Mesurer la couverture de l'étape entière ne suffisait pas : les yeux du lapin sont si proches qu'un seul couvrait
+// les deux, et la bouche, bien plus longue que le nez, faisait presque tout à elle seule.
+export interface NiveauDessin { tol: number; need: number }
+/** La marge du doigt et la part de chaque trait à couvrir, par niveau. */
+export const NIVEAUX_DESSIN: Record<1 | 2 | 3, NiveauDessin> = { 1: { tol: 7, need: 0.8 }, 2: { tol: 8, need: 0.75 }, 3: { tol: 10, need: 0.68 } };
+export interface EtapeDessin {
+  /** pour chaque trait du modèle : est-il dessiné ? */
+  faits: boolean[];
+  finie: boolean;
+  /** tout est dessiné, mais trop d'encre est à côté : le trait de l'enfant à effacer (son rang) */
+  aRetirer?: number;
+}
+/** Part de l'encre d'une étape posée sur le modèle, au moins, pour qu'elle soit finie ; sous LOIN, un trait est trop loin. */
+const PRECISION_ETAPE = 0.55, LOIN = 0.35;
+/** Deux traits de l'enfant répondent à deux traits du modèle quand ils sont rangés pareil : écartés dans le même sens, d'au
+ *  moins cette part de l'écart du modèle (un œil repassé deux fois ne fait pas deux yeux). */
+const ECART_MIN = 0.5;
+/** Un seul trait de l'enfant vaut plusieurs lignes (deux antennes faites en V) s'il est aussi long que cette part d'elles. */
+const LONG_MIN = 0.7;
+/** Une ligne demande un trait à sa taille (la moitié au moins) : une tache posée au milieu de la petite bouche la couvrirait
+ *  toute. Un trait bien plat, ou le seul de son étape, peut être plus petit (un tiers). */
+const TAILLE = { MIN: 0.5, PLAT: 0.35, EPAISSEUR: 0.5 } as const;
+/** Près d'une ligne (le nez au-dessus de la bouche), un trait allongé comme elle est cette ligne, jamais le point : au moins
+ *  cette part de sa longueur, et pas plus épais que cela. */
+const COMME_LIGNE = { LONG: 0.6, EPAISSEUR: 0.7 } as const;
+
+const d2 = (a: Pt, b: Pt) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2;
+const milieu = (pts: Pt[]): Pt => [pts.reduce((s, q) => s + q[0], 0) / pts.length, pts.reduce((s, q) => s + q[1], 0) / pts.length];
+/** La longueur et l'épaisseur d'un trait, mesurées dans son propre sens (une moustache penchée est longue et fine). */
+function dimensions(pts: Pt[]): { long: number; epais: number } {
+  const [cx, cy] = milieu(pts);
+  let xx = 0, yy = 0, xy = 0;
+  for (const [x, y] of pts) { xx += (x - cx) ** 2; yy += (y - cy) ** 2; xy += (x - cx) * (y - cy); }
+  const a = 0.5 * Math.atan2(2 * xy, xx - yy), c = Math.cos(a), s = Math.sin(a);
+  const etendue = (l: number[]) => Math.max(...l) - Math.min(...l);
+  const u = etendue(pts.map(([x, y]) => x * c + y * s)), v = etendue(pts.map(([x, y]) => y * c - x * s));
+  return { long: Math.max(u, v), epais: Math.min(u, v) };
+}
+export function etapeDessin(prims: Prim[], strokes: Pt[][], { tol, need }: NiveauDessin): EtapeDessin {
+  const rien = prims.map(() => false);
+  if (!strokes.length) return { faits: rien, finie: false };
+  const modele = prims.map((p) => samplePrims([p], 1.5)), tailles = modele.map(dimensions);
+  const encre = strokes.map((s) => (s.length === 1 ? s : resample(s, 1)));
+  const dist = (q: Pt, set: Pt[]) => Math.sqrt(Math.min(...set.map((m) => d2(q, m))));
+  const point = (i: number) => prims[i].t === "dot";
+  // le trait i du modèle est-il couvert par cette encre ? (mêmes marges que scoreStep)
+  const couvert = (i: number, pts: Pt[]) => {
+    if (!pts.length) return false;
+    if (!point(i)) {
+      const { long, epais } = dimensions(pts), part = long / tailles[i].long;
+      if (part < TAILLE.PLAT || (part < TAILLE.MIN && prims.length > 1 && epais > TAILLE.EPAISSEUR * long)) return false;
+    }
+    const m = point(i) ? tol : tol * 0.8;
+    return modele[i].filter((g) => dist(g, pts) <= m).length / modele[i].length >= need;
+  };
+  let faits: boolean[];
+  if (prims.length === 1) faits = [couvert(0, encre.flat())];
+  else {
+    const lignes = prims.map((_, i) => i).filter((i) => !point(i));
+    // la bouche dessinée trop haut, ou repassée, ne fait pas le nez : ce trait n'est pas pour ce point
+    const pasPour = (i: number, pts: Pt[]) => {
+      if (!point(i)) return false;
+      const { long, epais } = dimensions(pts);
+      return epais <= COMME_LIGNE.EPAISSEUR * long && lignes.some((j) => dist(modele[i][0], modele[j]) < tailles[j].long && long >= COMME_LIGNE.LONG * tailles[j].long);
+    };
+    // 1. chaque trait de l'enfant va au trait du modèle dont il est le plus proche ; un long trait qui suit plusieurs
+    //    lignes se partage entre elles, point par point
+    const parts: Pt[][] = prims.map(() => []);
+    const longueurs = prims.map((p) => primPolylines(p).reduce((s, poly) => s + longueurTrait(poly), 0));
+    encre.forEach((pts) => {
+      const suivies = lignes.filter((i) => modele[i].filter((g) => dist(g, pts) <= tol * 0.8).length >= 0.5 * modele[i].length);
+      if (suivies.length > 1 && longueurTrait(pts) >= LONG_MIN * suivies.reduce((s, i) => s + longueurs[i], 0)) {
+        for (const q of pts) parts[suivies.reduce((a, b) => (dist(q, modele[b]) < dist(q, modele[a]) ? b : a))].push(q);
+        return;
+      }
+      const moy = prims.map((_, i) => (pasPour(i, pts) ? Infinity : pts.reduce((s, q) => s + dist(q, modele[i]), 0) / pts.length));
+      parts[moy.indexOf(Math.min(...moy))].push(...pts);
+    });
+    faits = prims.map((_, i) => couvert(i, parts[i]));
+    // 2. des traits un peu à côté (un œil au milieu, l'autre à droite) : autant de traits que de morceaux, rangés pareil
+    if (!faits.every(Boolean) && strokes.length >= prims.length) {
+      const centres = modele.map(milieu), centresE = encre.map(milieu);
+      const range = (i: number, a: number, j: number, b: number) => {
+        const v: Pt = [centres[j][0] - centres[i][0], centres[j][1] - centres[i][1]], w: Pt = [centresE[b][0] - centresE[a][0], centresE[b][1] - centresE[a][1]];
+        return v[0] * w[0] + v[1] * w[1] >= ECART_MIN * (v[0] ** 2 + v[1] ** 2);
+      };
+      const peut = prims.map((_, i) => encre.map((pts) => !pasPour(i, pts) && couvert(i, pts)));
+      const choisir = (i: number, pris: number[]): boolean => i === prims.length
+        || encre.some((_, a) => !pris.includes(a) && peut[i][a] && pris.every((b, j) => range(j, b, i, a)) && choisir(i + 1, [...pris, a]));
+      if (choisir(0, [])) faits = prims.map(() => true);
+    }
+  }
+  if (!faits.every(Boolean)) return { faits, finie: false };
+  const { precision } = scoreStep(prims, strokes, tol);
+  if (precision >= PRECISION_ETAPE) return { faits, finie: true };
+  // tout est dessiné, mais trop d'encre est à côté : on efface le trait le moins bien posé, puis l'enfant continue
+  const notes = strokes.map((s) => scoreStep(prims, [s], tol).precision);
+  return { faits, finie: false, aRetirer: notes.indexOf(Math.min(...notes)) };
+}
+/** Le doigt se lève : ce que devient l'étape. Le dernier trait, s'il est trop loin du modèle, s'efface ; quand tout est dessiné
+ *  mais noyé dans trop d'encre, le trait le moins bien posé aussi, et on rejuge ce qui reste, jusqu'à ce que l'étape soit
+ *  finie ou qu'un trait manque pour de bon : une étape ouverte a toujours un trait à montrer. */
+export function suiteDuTrait(prims: Prim[], strokes: Pt[][], niveau: NiveauDessin): { faits: boolean[]; finie: boolean; effaces: number[] } {
+  const effaces: number[] = [], dernier = strokes.length - 1;
+  for (;;) {
+    const reste = strokes.map((_, i) => i).filter((i) => !effaces.includes(i));
+    const e = etapeDessin(prims, reste.map((i) => strokes[i]), niveau);
+    if (e.finie) return { faits: e.faits, finie: true, effaces };
+    if (reste.includes(dernier) && scoreStep(prims, [strokes[dernier]], niveau.tol).precision < LOIN) effaces.push(dernier);
+    else if (e.aRetirer !== undefined) effaces.push(reste[e.aRetirer]);
+    else return { faits: e.faits, finie: false, effaces };
+  }
+}
+function longueurTrait(pts: Pt[]): number {
+  let l = 0;
+  for (let i = 1; i < pts.length; i++) l += Math.sqrt(d2(pts[i], pts[i - 1]));
+  return l;
 }

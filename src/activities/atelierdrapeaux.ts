@@ -10,6 +10,9 @@ import { flagStickerSVG } from "./drapeau";
 export type Col = "bleu" | "blanc" | "rouge" | "vert" | "jaune" | "noir" | "orange";
 export const COL: Record<Col, string> = { bleu: "#1F5FB8", blanc: "#FFFFFF", rouge: "#E1323B", vert: "#169B57", jaune: "#FCD116", noir: "#1D1D1B", orange: "#F7891F" };
 export const COL_ORDER: Col[] = ["bleu", "blanc", "rouge", "vert", "jaune", "noir", "orange"];
+/** « La bande est blanche », et « touche l'orange ». */
+const ACCORD: Record<Col, string> = { bleu: "bleue", blanc: "blanche", rouge: "rouge", vert: "verte", jaune: "jaune", noir: "noire", orange: "orange" };
+const laCouleur = (c: Col) => (c === "orange" ? "l'orange" : `le ${c}`);
 interface Striped { code: string; dir: "v" | "h"; bands: Col[]; lvl: 1 | 2 | 3 }
 export const STRIPED: Striped[] = [
   { code: "FR", dir: "v", bands: ["bleu", "blanc", "rouge"], lvl: 1 },
@@ -80,17 +83,60 @@ function intrusVariants(s: Striped, r: Rng) {
   return r.shuffle(out).slice(0, 2);
 }
 
+// ---------- Ce que dit Plume ----------
 // Ce que Plume dit quand des bandes sont fausses (une, ou plusieurs) : ces phrases n'arrivent qu'après un coloriage
-// complet, que l'inventaire de la voix ne fait pas tout seul ; voiceLines() les lui donne.
+// complet, et ses aides (aideBande) parlent de la première bande qui n'est pas encore bonne : elles changent à mesure que
+// l'enfant colorie. L'inventaire de la voix, qui joue au hasard, ne les voyait pas toutes ; voiceLines() les donne toutes,
+// pour chaque drapeau et chaque bande (« Il ne reste que la bande de droite… » manquait depuis la première version).
 const BANDES_FAUSSES = {
   memoire: ["Une bande n'a pas la bonne couleur. Elle s'est effacée : essaie encore !", "Quelques bandes n'ont pas la bonne couleur. Elles se sont effacées : essaie encore !"],
   modele: ["Regarde bien le modèle : une bande n'a pas la bonne couleur.", "Regarde bien le modèle : quelques bandes n'ont pas la bonne couleur."],
 };
-export const voiceLines = () => [
-  ...[...BANDES_FAUSSES.memoire, ...BANDES_FAUSSES.modele].map((text) => ({ text, fam: "atelierdrapeaux:erreur" })),
-  { text: "Choisis d'abord une couleur, en bas.", fam: "atelierdrapeaux:rendu" },
-  ...Object.keys(COL).map((c) => ({ text: c, fam: "atelierdrapeaux:rendu" })),
-];
+const CHOISIS = "Choisis d'abord une couleur, en bas.";
+/** Les aides 2 à 4 pendant un coloriage, quand la bande k est la première à faire (ou à refaire). */
+export function aideBande(it: { kind: Kind; dir: "v" | "h"; bands: Col[] }, k: number, step: number): string {
+  const bande = where(it.dir, it.bands.length, k), c = it.bands[k];
+  if (step === 2 && it.kind === "memoire") return `Je te remontre le modèle. ${describe(it)}`;
+  if (step === 4) return `Il ne reste que ${bande} : touche ${laCouleur(c)} qui brille, puis la bande.`;
+  return `${cap(bande)} est ${ACCORD[c]}.${step === 3 ? " Touche la couleur qui brille, puis la bande." : ""}`;
+}
+const PAS_CELUI_LA = "Ce n'est pas celui-là. Regarde les deux qui restent.", QUI_BRILLE = "C'est celui qui brille.";
+const regarde = (code: string) => `Regarde bien le drapeau ${FLAG_BY_CODE[code].of}. Quand tu l'as bien en tête, touche la flèche : il va se cacher !`;
+const consigne = (kind: Kind, code: string) => {
+  const of = FLAG_BY_CODE[code].of;
+  return kind === "intrus" ? `Attention, des drapeaux sont à l'envers ou se trompent de couleur ! Touche le vrai drapeau ${of}.`
+    : `Colorie le drapeau ${of}${kind === "memoire" ? ", de mémoire !" : " comme le modèle."} Choisis une couleur, puis touche une bande.`;
+};
+const bravo = (kind: Kind, code: string) => (kind === "intrus" ? `Oui, c'est le vrai drapeau ${FLAG_BY_CODE[code].of} !` : `Bravo, c'est bien le drapeau ${FLAG_BY_CODE[code].of} !`);
+/** Un drapeau qui se ressemble à l'endroit et à l'envers (rouge, blanc, rouge) ne peut pas cacher d'intrus. */
+const symetrique = (s: Striped) => s.bands.join() === s.bands.slice().reverse().join();
+const GOMMETTES = { intrus: "Celle-ci, c'est parce que tu as reconnu les vrais drapeaux, même à l'envers.", colorier: "Celle-ci, c'est pour les drapeaux que tu as coloriés." };
+
+/** Toutes les phrases de l'activité, pour chaque drapeau, chaque bande et chaque aide (pour la voix naturelle). */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string) => { if (!vu.has(text)) { vu.add(text); out.push({ fam: `atelierdrapeaux:${fam}`, text }); } };
+  for (const t of [...BANDES_FAUSSES.memoire, ...BANDES_FAUSSES.modele]) add("erreur", t);
+  add("rendu", CHOISIS);
+  for (const c of COL_ORDER) add("rendu", c);
+  for (const s of STRIPED) {
+    // « comme le modèle » : aux deux premiers niveaux, avec leurs drapeaux seulement
+    for (const kind of s.lvl <= 2 ? (["modele", "memoire"] as const) : (["memoire"] as const)) {
+      add("consigne", consigne(kind, s.code)); add("reussite", bravo(kind, s.code));
+      s.bands.forEach((_, k) => { for (const step of [2, 3, 4]) add("indice", aideBande({ ...s, kind }, k, step)); });
+    }
+    add("intro", regarde(s.code));
+    if (symetrique(s)) continue;
+    add("consigne", consigne("intrus", s.code)); add("reussite", bravo("intrus", s.code)); add("indice", describe(s));
+    // les intrus : à l'envers, tourné, ou une couleur changée (toutes celles que le hasard peut choisir)
+    add("erreur", explain(s, { dir: s.dir, bands: s.bands.slice().reverse() }));
+    add("erreur", explain(s, { dir: s.dir === "v" ? "h" : "v", bands: s.bands }));
+    s.bands.forEach((_, i) => { for (const c of COL_ORDER) if (!s.bands.includes(c)) add("erreur", explain(s, { dir: s.dir, bands: s.bands.map((b, j) => (j === i ? c : b)) })); });
+  }
+  add("indice", PAS_CELUI_LA); add("indice", QUI_BRILLE);
+  for (const t of Object.values(GOMMETTES)) add("gommette", t);
+  return out;
+}
 
 export const atelierdrapeaux: ActivityModule<AtelierItem> = {
   id: "atelierdrapeaux", title: "L'atelier des drapeaux", domain: "voyages", island: "port", host: "plume",
@@ -107,27 +153,24 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
     const kind: Kind = level <= 2 ? "modele" : level === 3 ? "memoire" : r.next() < 0.55 ? "intrus" : "memoire";
     let s = flagPool(level, seen, r);
     if (kind === "intrus") {
-      while (new Set(s.bands).size === 1 || s.bands.join() === s.bands.slice().reverse().join()) s = r.pick(STRIPED.filter((x) => x.lvl <= 3));
+      while (symetrique(s)) s = r.pick(STRIPED);
       const vs = intrusVariants(s, r);
       const variants: AtelierItem["variants"] = { vrai: { dir: s.dir, bands: s.bands } };
       vs.forEach((v, i) => { variants[`faux${i}`] = v; });
-      const fl = FLAG_BY_CODE[s.code];
       return { kind, code: s.code, dir: s.dir, bands: s.bands, palette: [], target: "vrai", choices: r.shuffle(Object.keys(variants)), variants,
-        skill: "VOY.DRAPEAU.MIROIR", difficulty: 1.2, form: "image", guess: 1 / 3, level, prompt: `Attention, des drapeaux sont à l'envers ou se trompent de couleur ! Touche le vrai drapeau ${fl.of}.` };
+        skill: "VOY.DRAPEAU.MIROIR", difficulty: 1.2, form: "image", guess: 1 / 3, level, prompt: consigne(kind, s.code) };
     }
     const need = Array.from(new Set(s.bands));
     const extra = r.shuffle(COL_ORDER.filter((c) => !need.includes(c)));
     const palette = level <= 1 ? r.shuffle([...need, ...extra.slice(0, Math.max(1, 4 - need.length))]) : COL_ORDER.slice();
-    const fl = FLAG_BY_CODE[s.code];
     return { kind, code: s.code, dir: s.dir, bands: s.bands, palette, target: s.bands.join("-"), choices: [], variants: {},
       skill: "VOY.DRAPEAU.CONSTRUIRE", difficulty: kind === "memoire" ? 1 : level <= 1 ? -0.3 : 0.2, form: "manipulation", guess: 0, level,
-      prompt: kind === "memoire" ? `Colorie le drapeau ${fl.of}, de mémoire ! Choisis une couleur, puis touche une bande.` : `Colorie le drapeau ${fl.of} comme le modèle. Choisis une couleur, puis touche une bande.` };
+      prompt: consigne(kind, s.code) };
   },
 
   intro(item) {
     if (item.kind !== "memoire") return null;
-    const fl = FLAG_BY_CODE[item.code];
-    return { text: `Regarde bien le drapeau ${fl.of}. Quand tu l'as bien en tête, touche la flèche : il va se cacher !`, el: h("div", { class: "flagmodel big", html: stripedSVG(item.dir, item.bands) }) };
+    return { text: regarde(item.code), el: h("div", { class: "flagmodel big", html: stripedSVG(item.dir, item.bands) }) };
   },
 
   render(item, view) {
@@ -136,7 +179,7 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
       for (const c of item.choices) {
         const v = item.variants[c];
         const b = h("button", { type: "button", class: "card pickcard flagcard", "data-t": c, "aria-label": "Un drapeau", html: stripedSVG(v.dir, v.bands) });
-        b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : explain(item, c)));
+        b.addEventListener("click", () => view.answer(c === item.target, b, c === item.target ? undefined : explain(item, item.variants[c])));
         row.appendChild(b);
       }
       view.stage.appendChild(row);
@@ -160,7 +203,7 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
       const t = (e.target as Element).closest("[data-b]");
       if (!t) return;
       const i = Number(t.getAttribute("data-b"));
-      if (!pen) { view.say("Choisis d'abord une couleur, en bas."); glow(palette); setTimeout(() => glow(palette, false), 1600); return; }
+      if (!pen) { view.say(CHOISIS); glow(palette); setTimeout(() => glow(palette, false), 1600); return; }
       fill[i] = pen; sfx.tap(); draw();
       if (fill.every((f) => f)) check();
     });
@@ -194,9 +237,9 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
     if (item.kind === "intrus") {
       const cards = Array.from(view.stage.querySelectorAll<HTMLElement>("[data-t]"));
       if (step === 2) return describe(item);
-      if (step === 3) { const w = cards.find((c) => c.dataset.t !== item.target && c.style.opacity !== "0.25"); if (w) { w.style.opacity = "0.25"; w.style.pointerEvents = "none"; } return "Ce n'est pas celui-là. Regarde les deux qui restent."; }
+      if (step === 3) { const w = cards.find((c) => c.dataset.t !== item.target && c.style.opacity !== "0.25"); if (w) { w.style.opacity = "0.25"; w.style.pointerEvents = "none"; } return PAS_CELUI_LA; }
       const right = cards.find((c) => c.dataset.t === item.target); if (right) glow(right);
-      return "C'est celui qui brille.";
+      return QUI_BRILLE;
     }
     const frame = view.stage.querySelector<HTMLElement>(".flagpaint");
     const fill = (frame as any)?._fill as (Col | null)[] | undefined;
@@ -204,21 +247,17 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
     if (item.kind === "memoire" && model) { model.classList.remove("hidden"); setTimeout(() => model.classList.add("hidden"), step >= 3 ? 4000 : 2500); }
     const i = fill ? fill.findIndex((f, k) => f !== item.bands[k]) : 0;
     const k = Math.max(0, i);
-    if (step === 2) return item.kind === "memoire" ? `Je te remontre le modèle. ${describe(item)}` : `${cap(where(item.dir, item.bands.length, k))} est ${item.bands[k]}.`;
+    if (step === 2) return aideBande(item, k, 2);
     const sw = view.stage.querySelector<HTMLElement>(`.swatch[data-c="${item.bands[k]}"]`);
     if (sw) glow(sw);
     if (step === 4 && fill && frame) {
       item.bands.forEach((b, j) => { if (j !== k) fill[j] = b; });
       (frame as any)._draw?.();
-      return `Il ne reste que ${where(item.dir, item.bands.length, k)} : touche le ${item.bands[k]} qui brille, puis la bande.`;
     }
-    return `${cap(where(item.dir, item.bands.length, k))} est ${item.bands[k]}. Touche la couleur qui brille, puis la bande.`;
+    return aideBande(item, k, step);
   },
 
-  success(item) {
-    const fl = FLAG_BY_CODE[item.code];
-    return item.kind === "intrus" ? `Oui, c'est le vrai drapeau ${fl.of} !` : `Bravo, c'est bien le drapeau ${fl.of} !`;
-  },
+  success(item) { return bravo(item.kind, item.code); },
 
   onResult(item, firstTry, ctx) {
     // Un drapeau colorié entre aussi dans le passeport du carnet.
@@ -229,7 +268,7 @@ export const atelierdrapeaux: ActivityModule<AtelierItem> = {
   sticker(summary) {
     const it = summary.last as AtelierItem | null;
     const code = it?.code ?? "FR";
-    return { kind: "drapeau", ref: code, reason: it?.kind === "intrus" ? "Celle-ci, c'est parce que tu as reconnu les vrais drapeaux, même à l'envers." : "Celle-ci, c'est pour les drapeaux que tu as coloriés.", svg: flagStickerSVG(code) };
+    return { kind: "drapeau", ref: code, reason: it?.kind === "intrus" ? GOMMETTES.intrus : GOMMETTES.colorier, svg: flagStickerSVG(code) };
   },
 
   tip(item) {
@@ -243,13 +282,13 @@ function describe(item: { dir: "v" | "h"; bands: Col[] }) {
   const n = item.bands.length;
   return `${item.bands.map((b, i) => `${PLACE[item.dir][n][i] === "milieu" ? "au milieu" : `${PLACE[item.dir][n][i] === "haut" || PLACE[item.dir][n][i] === "bas" ? "en" : "à"} ${PLACE[item.dir][n][i]}`}, ${b}`).join(" ; ")}.`.replace(/^./, (c) => c.toUpperCase());
 }
-function explain(item: AtelierItem, c: string) {
-  const v = item.variants[c];
+/** Pourquoi ce drapeau (v) n'est pas le bon. Quand c'est le drapeau d'un autre pays (le bleu de la France changé en vert,
+ *  c'est l'Italie), Plume le nomme : il ne « se trompe » pas. */
+function explain(item: { dir: "v" | "h"; bands: Col[] }, v: { dir: "v" | "h"; bands: Col[] }) {
   if (v.dir !== item.dir) return "Celui-là a les bandes dans l'autre sens. Cherche encore !";
-  if (v.bands.join() === item.bands.slice().reverse().join()) {
-    const twin = STRIPED.find((s) => s.dir === v.dir && s.bands.join() === v.bands.join());
-    return twin ? `Celui-là, c'est le drapeau ${FLAG_BY_CODE[twin.code].of} ! Il ressemble beaucoup, mais à l'envers.` : "Celui-là est à l'envers, comme dans un miroir. Cherche encore !";
-  }
-  return "Celui-là a une couleur qui se trompe. Cherche encore !";
+  const envers = v.bands.join() === item.bands.slice().reverse().join();
+  const jumeau = STRIPED.find((s) => s.dir === v.dir && s.bands.join() === v.bands.join());
+  if (jumeau) return `Celui-là, c'est le drapeau ${FLAG_BY_CODE[jumeau.code].of} ! Il ressemble beaucoup, mais ${envers ? "à l'envers" : "une couleur change"}.`;
+  return envers ? "Celui-là est à l'envers, comme dans un miroir. Cherche encore !" : "Celui-là a une couleur qui se trompe. Cherche encore !";
 }
 export { BY_CODE as STRIPED_BY_CODE };

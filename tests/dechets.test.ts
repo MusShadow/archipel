@@ -56,8 +56,11 @@ describe("le voyage des déchets", () => {
 
   test("le centre de tri : une caisse par matière, chaque caisse sert", () => {
     for (const it of all.filter((x) => x.kind === "tapis")) {
-      expect(it.things!.length).toBe(4);
-      expect(new Set(Object.values(it.answers!))).toEqual(new Set(["plastique", "metal", "papier"]));
+      // six objets sur le tapis (validation finale de la livraison 6 : « un peu plus d'objets »), jamais deux fois le même
+      expect(new Set(it.things!).size).toBe(6);
+      const caisses = Object.values(it.answers!);
+      expect(new Set(caisses)).toEqual(new Set(["plastique", "metal", "papier"]));
+      for (const c of ["plastique", "metal", "papier"]) expect(caisses.filter((x) => x === c).length).toBeLessThanOrEqual(3);
       for (const id of it.things!) expect(it.answers![id]).toBe(MATIERE[id].crate);
     }
   });

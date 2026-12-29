@@ -36,7 +36,7 @@ des personnages et les émotions du théâtre de Pico, le carnet qu'on feuillett
 peints, les écrans à part dans le cadre des activités, l'espace parent harmonisé), **4** (animations et décor vivant)
 et **4 bis** (les derniers jeux dessinés).
 La vitrine cachée https://musshadow.github.io/archipel/v2/#vitrine montre les fondations en taille réelle.
-La **livraison 6** (nouveaux contenus) a ses sept lots ; sa validation finale reste à faire : voir sa section, après celles des lots F et G.
+La **livraison 6** (nouveaux contenus) est complète : ses sept lots, puis sa validation finale (voir sa section, après celles des lots F et G).
 (Les sections « Livraison 1 » à « Livraison 3 » plus bas racontent les livraisons de la v1.)
 
 Application éducative adaptative pour un enfant de 4 à 6 ans, pensée pour l'iPad.
@@ -313,14 +313,15 @@ métiers. Les sept sont faits (décembre 2026).
   (`tests/e2e/livraison2.py`).
 - **Les modèles** (`src/traces.ts`, sans DOM, testé) : les 26 capitales, les capitales accentuées d'un prénom
   (À Â Ä Ç É È Ê Ë Î Ï Ô Ö Ù Û Ü Ÿ), le trait d'union et les chiffres de 0 à 9, en traits rangés dans l'ordre où on
-  les fait. Les traits droits descendent, sauf le petit trait du 1 (il monte) et le côté droit du U (il remonte) ;
+  les fait (revus à la validation finale : le N, le M, le V, le W, le Z et le K ne lèvent plus le doigt à leurs coins). Les
+  traits droits descendent, sauf le petit trait du 1 et la fin du N, du V et du W (ils montent) et le côté droit du U ;
   les ronds partent du haut et tournent vers la gauche (le C et le G partent en haut à droite) ; le 1 a son petit
   trait, le 7 n'a pas de barre (D27). Une capitale fait 76 unités de haut dans un carré de 100.
 - **La correction** (la tolérance `tol` vaut 9 unités par défaut) : un point du modèle est couvert quand l'encre passe
   à moins de 0,8 × `tol` (7,2 unités ; le corps pâle de la lettre fait 6 unités de chaque côté). Un trait du modèle
-  est fait quand il est couvert à 75 % (85 % pour un trait fermé : O, 0, 8), chacun de ses morceaux entre deux coins
-  aussi (le petit trait du 1 et sa tige), sans morceau oublié de plus de 15 % de sa longueur, et suivi par un même
-  trait d'encre sur 40 % au moins. Un toucher (un trait d'encre de moins de 4 unités) ne fait aucun trait ; un point
+  est fait quand il est couvert à 75 % (85 % pour un trait fermé : O, 0, 8), sans bout oublié de plus de 15 % de sa
+  longueur (ni de plus de 18 unités, sauf en cursive), et suivi par un même trait d'encre sur 40 % au moins ; un trait à
+  coins (le petit trait du 1 et sa tige, la fin du N) se note morceau par morceau. Un toucher (un trait d'encre de moins de 4 unités) ne fait aucun trait ; un point
   du tréma se fait d'un toucher ou d'un petit trait (moins de 12 unités) posé à moins de 0,7 × `tol`. Le caractère est
   réussi quand tous ses traits sont faits, que la moitié de l'encre au moins est « sur le modèle » (à moins de
   1,35 × `tol`, 12 unités), qu'aucun trait d'encre n'en sort sur plus de 20 unités (un C fermé en O) et qu'aucun n'est
@@ -1108,6 +1109,78 @@ sur les tracés de l'essai (page `#essai-trace`).
   `tests/e2e/metiers.py` (au doigt, en paysage et en portrait, avec des exercices tirés au hasard à chaque niveau).
 - Pour les tests de bout en bout : `__archipelTest.metiers = [{ kind: "ordre", suite: "pain", n: 4 }]` impose les prochains exercices.
 
+### Validation finale (livraison 6)
+
+Cinq retours du propriétaire (29 décembre), puis un dernier passage sur toute l'appli, comme à la livraison 5.
+
+**Les cinq retours**
+
+- **Refaire une lettre ratée** : à côté de la planche (dessous, quand l'écran est en hauteur), un bouton rond « Recommencer » efface tout et
+  laisse l'enfant refaire son geste. Si l'exercice commençait par une démonstration, le crayon la refait ; sinon, c'est à l'enfant de se
+  souvenir. Ce n'est ni une erreur ni une aide : rien n'est compté. Il est partout où l'on suit un modèle : les capitales, les lettres
+  attachées, les mots, le prénom (la lettre en cours seulement), les chiffres, les lettres des « Sons de Mona ».
+- **Les dessins attendent tous leurs traits** (`etapeDessin` et `suiteDuTrait`, `src/drawings.ts`) : deux yeux, un nez et une bouche, trois
+  pommes se font dans n'importe quel ordre, et l'étape n'avance que quand tout y est. Avant, on mesurait la couverture de l'étape entière :
+  les yeux du lapin étaient si proches qu'un seul couvrait les deux, et sa bouche, bien plus longue que le nez, faisait presque tout à
+  elle seule ; douze étapes, dans sept dessins, pouvaient finir trop tôt. Maintenant, chaque trait de l'enfant va au trait du modèle le
+  plus proche (la bouche, même dessinée trop haut ou repassée, ne fait jamais le nez) ; le guide de ce qui est fait s'efface, celui de ce
+  qui manque reste, et l'aide de Plume ne remontre que ce qui manque. Quand tout est dessiné mais noyé dans trop d'encre, les traits en
+  trop s'effacent un par un : une étape ouverte a toujours un trait à montrer. Sept dessins ont aussi grandi à la taille d'un doigt (le
+  lapin, le chat, l'escargot, le poisson, les yeux du soleil, les hublots du bateau, la poignée de la voiture).
+- **L'ordre des traits, revu lettre par lettre** (`src/traces.ts`) avec la planche de l'Éducation nationale (page 21) : le N descend, puis
+  redescend et **remonte** sans lever le doigt ; le M, le V, le W et le Z ne lèvent plus le doigt à chaque coin ; les deux obliques du K se
+  font d'un seul geste. Une flèche sur chaque morceau montre le sens. Les autres capitales, les chiffres et les lettres attachées n'ont pas
+  changé. Le sens reste montré, jamais exigé : lever le doigt à un coin, ou tout tracer de haut en bas, reste juste ; ce qui est fait
+  devient plein, et le point vert attend au coin où le doigt s'est levé. En revanche, un M écrit sur le N, ou un S ou un 6 écrits en
+  miroir, ne passent plus (un bout du modèle laissé sans encre : 15 % de chaque morceau au plus, et jamais plus de 18 unités).
+  Là où l'école montre plusieurs façons, on a gardé la nôtre : le A en deux traits qui descendent de sa pointe, le H et ses deux traits
+  debout d'abord, le E et ses barres de haut en bas, le 5 avec son chapeau à la fin (la planche officielle met la barre d'abord).
+  Sources : [Modèles d'écriture scolaire, DGESCO, 2013](https://eduscol.education.gouv.fr/sites/default/files/document/documentaccompagnementpolicesdecaracterescursivesv2295059pdf-76290.pdf),
+  [La forme des lettres, Éduscol, 2015](https://eduscol.education.gouv.fr/sites/default/files/document/ressc1ecritureforme-lettres456435pdf-74256.pdf),
+  [séquence sur les capitales, Éduscol](https://eduscol.education.fr/document/68989/download).
+- **Plus d'objets à trier** : au grand tri, de quatre à sept déchets par exercice (avant, de trois à cinq) ; au centre de tri, six emballages
+  sur le tapis (avant, quatre), pris parmi seize (avant, dix). Une partie montre donc plus de la moitié des soixante déchets : ils
+  reviennent plus vite d'une partie à l'autre (un sur quatre environ, contre un sur dix). Le tirage prend d'abord ceux que l'enfant n'a
+  jamais vus, et les pièges ne sont pas plus nombreux.
+- **Aucune phrase sans sa voix** : « Il ne reste que la bande de droite… » n'était pas enregistrée. L'aide dépend des bandes déjà coloriées ;
+  l'inventaire, qui demandait de l'aide sur un drapeau vide, n'entendait que la première. L'atelier des drapeaux donne maintenant la liste
+  complète de ses phrases, et un test joue chaque drapeau bande après bande. Le même trou pouvait se cacher ailleurs : les vingt-neuf
+  activités écrivent toutes leur liste (26 904 phrases), et un test refuse toute phrase sans enregistrement ; hors des activités, un
+  nouveau parcours visite chaque écran avec le vrai pack de voix.
+
+**Trouvé et corrigé en chemin**
+
+- Plume parlait mal par endroits : « étoile vert » (« étoile verte »), « La bande de gauche est bleu », « Où se trouve les Pays-Bas ? »,
+  « On trempe la pyramide […] quelle trace laisse-t-il ? ». Dans « Quel objet a la forme d'un cube : … ? », la bonne réponse était toujours
+  dite la première : les noms suivent maintenant l'ordre des cartes. La Russie, qu'on peut toucher des deux côtés sur la carte, est « en
+  Europe et en Asie ». Au vrai drapeau à retrouver, une erreur qui montre un autre pays le nomme.
+- « Effacer mon dernier trait », touché juste après une étape réussie, enlevait un trait du dessin fini.
+- « Réduire les animations » : le crayon de Kiki glissait encore dans les dessins pas à pas ; chaque trait apparaît maintenant entier.
+- Dans la leçon des sons, l'aide 4 de Plume donnait la lettre pour faite même quand sa démonstration était interrompue.
+- Une lettre toute à l'encre mais faite en petits bouts (un S en cinq morceaux) restait ouverte pour toujours, sans que rien ne dise pourquoi.
+  Maintenant, la première fois, ces traits s'effacent, « Presque ! Fais chaque trait, sans lever ton doigt. », et l'hôte remontre, sans
+  erreur ; si l'enfant recommence pareil, la lettre passe.
+- « Continue, il manque encore un trait » (ou « un morceau », dans les dessins) se dit une fois par lettre ou par étape, jamais par-dessus une
+  phrase de Plume : il pouvait couper la consigne, et revenait après chaque trait d'un dessin.
+- Le carnet : les oreilles du lapin cachaient le titre de la couverture, et une rubrique encore vide avait une pastille blanche (Plume y attend
+  maintenant). Nova la chouette rejoint les héros des histoires sur mesure. En portrait, les treize cartes de « Dessine pas à pas » tiennent à
+  l'écran sans défiler.
+
+**Vérifié**
+
+- 1 185 tests unitaires (57 fichiers), rejoués aussi dans l'ordre de la CI ; les 35 parcours de bout en bout, tous rejoués sur la
+  version finale, dont deux nouveaux :
+  `tests/e2e/dessins.py` (chaque étape dans plusieurs ordres, un œil puis l'autre, la bouche avant le nez, un doigt qui tremble, la taille des
+  petits traits sur l'iPad mini) et `tests/e2e/voix_ecrans.py` (la carte, les îles, les douze dessins, le miroir libre, le drapeau de mon île, le
+  carnet, la fin de séance, le grand départ : chaque phrase a son enregistrement).
+- Voix : les 26 904 phrases des listes, et les 36 260 d'un inventaire tiré au hasard (graine 42), ont leur enregistrement ; de vraies parties
+  jouées au hasard dans les vingt-neuf activités (`scripts/voix/parties.ts`) n'en ont trouvé aucune sans. Quatre-vingt-dix clips nouveaux, tous
+  contrôlés par la reconnaissance vocale et par la mesure de leur fin.
+- Accessibilité : 112 écrans et 66 conseils de Plume, aucun défaut ; les 112 images passées en revue à l'œil
+  ([les écrans de la livraison 6](docs/design/audit-visuel.md)). Performances : 59 à 60 images par seconde partout.
+- Relecture indépendante, deux passages : huit défauts vérifiés dans Chrome, tous corrigés, avec un test chacun.
+- Pas vérifié : un vrai iPad, et l'écoute des nouveaux enregistrements par une oreille humaine.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -1169,6 +1242,8 @@ python3 tests/e2e/orchestre.py    # l'orchestre de Kiki au doigt : questions, ri
 python3 tests/e2e/cassetetes.py   # les casse-têtes de Rico au doigt : questions, gestes, balance mesurée, indices, scènes, aides, exercices au hasard, rotation (shots-cassetetes) ; SEUL=questions,doigt pour quelques parties
 python3 tests/e2e/defis.py        # les défis de Basile au doigt : paniers, façons de faire un nombre, histoires, assiettes, cueillette, aides, rotation (shots-defis) ; SEUL=questions,doigt pour quelques parties
 python3 tests/e2e/metiers.py      # les métiers d'Octave au doigt : questions, outils à rendre, histoires à ranger, 15, 17, 18 et 112 à composer, scènes, aides, exercices au hasard, rotation (shots-metiers) ; SEUL=questions,secours pour quelques parties
+python3 tests/e2e/dessins.py      # Dessine pas à pas au doigt : un œil puis l'autre, la bouche avant le nez, traits en trop effacés, les trois niveaux (shots-dessins)
+python3 tests/e2e/voix_ecrans.py  # la voix naturelle hors des activités : îles, dessins, miroir libre, drapeau, histoire, carnet, grand départ ; aucune phrase sans enregistrement
 python3 tests/e2e/ipad.py         # voix naturelle sur iPad simulé : session « playback », lecteur de secours, diagnostic
 python3 tests/e2e/retours.py      # biscuits glissés (souris et doigt), fêtes de réussite et captures de chaque scène (shots4)
 python3 tests/e2e/tri.py          # le grand tri, ses six niveaux, glisser ou toucher, réglages des poubelles (shots6)
@@ -1200,10 +1275,19 @@ python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par er
 python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille."   # voir ce que dit la voix, comparer deux écritures
 ```
 
-L'inventaire tire les exercices au hasard : `clips.ts` garde donc les clips de la liste précédente qui ne sont pas
-ressortis cette fois (`KEEP=0` pour repartir de zéro). Une activité peut aussi donner la liste complète de ses phrases
-(`voiceLines()` dans la goutte, le volcan, le grand tri, le voyage des déchets, les sons de Mona, Mon corps, l'horloge…), reprise telle quelle par
-l'inventaire.
+L'inventaire tire les exercices au hasard, et le hasard oublie : chaque activité donne donc la liste complète de ce qu'elle peut
+dire (`voiceLines()`), reprise telle quelle ; `tests/voix.test.ts` refuse une activité sans liste, et une phrase de la liste sans
+enregistrement. Une phrase qui dépend de l'état de la partie (« Il ne reste que la bande de droite… ») y va aussi : c'est
+celle-là qu'on oublie. Les clips de la liste précédente qui ne sont pas ressortis sont gardés, sauf ceux des activités dont la
+liste est sûre (`COMPLETE`, dans `clips.ts`) ; `KEEP=0` pour repartir de zéro.
+
+Pour chercher un trou (une phrase que la voix de l'appareil dirait) :
+
+```sh
+bun scripts/voix/parties.ts                 # un enfant imaginaire joue chaque activité au hasard (30 min) ; PARTIES, GESTES, GRAINE
+bun scripts/voix/parties.ts atelierdrapeaux # une seule activité
+python3 tests/e2e/voix_ecrans.py            # tout le reste : les écrans hors des activités, avec le vrai pack
+```
 
 `generer.py` reprend tels quels les clips du pack publié (voir `voix/pack.json`) et ne fabrique que les nouveaux.
 Prérequis et modèles : en tête du script (sherpa-onnx 1.13, ffmpeg, modèles téléchargés depuis les versions publiées
@@ -1240,7 +1324,7 @@ embarquées, gardées hors ligne par le service worker).
 | `src/activities/` | Une activité par fichier, toutes sur le même contrat `ActivityModule` |
 | `src/screens/` | Écrans de l'enfant (accueil, carte, coin calme, carnet, fin de séance, dessin, miroir, drapeau de mon île, histoires) et espace parent |
 | `src/shapes.ts` | Formes planes et solides (SVG) |
-| `src/drawings.ts` | Les dessins pas à pas (étapes, traits) et la correction d'un trait (couverture, précision) |
+| `src/drawings.ts` | Les dessins pas à pas (étapes, traits), la correction d'un trait (couverture, précision) et d'une étape entière (`suiteDuTrait` : ce qui est fait, ce qui s'efface, si c'est fini) |
 | `src/traces.ts` | Modèles des capitales et des chiffres (traits, ordre, sens), correction d'un tracé, lecture d'un chiffre écrit sans modèle (sans DOM, testé) |
 | `src/doigt.ts` | Brique « doigt » : une surface suit un seul doigt (points, temps, taille du contact), la paume écartée |
 | `src/screens/planche.ts`, `essai_trace.ts` | Planche de tracé (modèle, guide, démonstration) ; page cachée de l'essai du tracé (`#essai-trace`) |

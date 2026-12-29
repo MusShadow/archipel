@@ -58,9 +58,11 @@ describe("le grand tri : une soixantaine de déchets, qui reviennent le moins so
       for (const x of tous) n[x] = (n[x] ?? 0) + 1;
       pire = Math.max(pire, ...Object.values(n));
     }
-    // la deuxième séance reprend très peu de déchets de la première (au hasard : plus d'un sur trois)
-    expect(recouvre / 40).toBeLessThan(0.15);
-    expect(hasard / 40).toBeGreaterThan(0.25);
+    // la deuxième séance reprend peu de déchets de la première : un sur quatre environ (au hasard, près d'un sur deux).
+    // (Depuis la validation finale de la livraison 6, une séance en montre plus de trente sur soixante : au moins un sur
+    // cinq revient forcément.)
+    expect(recouvre / 40).toBeLessThan(0.3);
+    expect(hasard / 40).toBeGreaterThan(0.4);
     // en quatre séances, presque tous les déchets sont passés, et aucun plus de trois fois
     expect(distincts / 40).toBeGreaterThan(55);
     expect(pire).toBeLessThanOrEqual(4);

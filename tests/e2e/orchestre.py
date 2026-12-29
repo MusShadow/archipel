@@ -97,6 +97,11 @@ def suivant(page, n, quoi):
     except Exception:
         page.screenshot(path=str(OUT / f"echec-{quoi}.png")); return False
 dits = lambda page: page.evaluate("() => window.__spoken || []")
+def calme(page, sans=300, au_plus=3000):
+    """Attend que plus rien ne se dise ni ne se joue pendant « sans » millisecondes."""
+    n, tranquille, t = len(dits(page)), 0, 0
+    while tranquille < sans and t < au_plus:
+        page.wait_for_timeout(100); t += 100; m = len(dits(page)); tranquille = tranquille + 100 if m == n else 0; n = m
 def ecoute(page, attendu, ms=6000):
     """Attend que la suite des mots et des sons finisse par `attendu` ; rend ce qui a été dit sinon."""
     fin = time.time() + ms / 1000
@@ -332,6 +337,7 @@ with sync_playwright() as p:
                 attendre(page, k); ecoute(page, question); mesurer(page, f"{nom} ({vue})"); textes = []
                 for e in range(1, 5):
                     avant = len(dits(page)); page.click(".indice"); page.wait_for_timeout(450); textes.append(dits(page)[avant:][0] if dits(page)[avant:] else "")
+                    calme(page)  # (un son rejoué par cette aide, en retard sur une machine chargée, ne doit pas passer pour l'aide suivante)
                     if e == 1: mesurer(page, f"{nom} ({vue}), première aide")
                 attendues = 3 if nom in ("comparer", "son") else 4  # deux réponses : rien à écarter, la troisième aide montre déjà la bonne
                 check(len(set(textes)) == attendues and all(len(t) > 4 for t in textes), f"{nom} ({vue}) : {attendues} aides différentes{'' if len(set(textes)) == attendues else ' ' + str(textes)}")

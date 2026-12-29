@@ -21,6 +21,7 @@
 - Avec « Réduire les animations », aucune animation ne tourne sans fin sur ces écrans.
 
 Usage : python3 tests/e2e/accessibilite.py [dist/index.html] [rapport.json]
+        CAPTURES=<dossier> : garde aussi une image de chaque écran (112), pour les passer en revue à l'œil
 """
 import os, sys, json, time
 from pathlib import Path
@@ -29,6 +30,8 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "dist" / "index.html").resolve()
 RAPPORT = Path(sys.argv[2]) if len(sys.argv) > 2 else None
+CAPTURES = Path(os.environ["CAPTURES"]) if os.environ.get("CAPTURES") else None
+if CAPTURES: CAPTURES.mkdir(parents=True, exist_ok=True)
 AXE = (ROOT / "node_modules" / "axe-core" / "axe.min.js").read_text()
 CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 now = int(time.time() * 1000)
@@ -135,6 +138,7 @@ def auditer(page, nom, enfant=True, reduit=False):
         page.wait_for_selector(".garde-appui", state="detached", timeout=8000)
     c = page.evaluate(CIBLES) if enfant else {"petites": [], "recouvertes": [], "sansNom": page.evaluate(CIBLES)["sansNom"]}
     f = page.evaluate(SANS_FIN) if reduit else []
+    if CAPTURES: page.screenshot(path=str(CAPTURES / f"{len(resultats) + 1:03d} {nom}.png"))
     resultats.append({"ecran": nom, "violations": v, "petites": c["petites"], "recouvertes": c["recouvertes"], "sansNom": c["sansNom"], "sansFin": f})
     graves = [x for x in v if x["impact"] in ("serious", "critical")]
     check(not graves, f"{nom} : défauts graves {[(x['id'], x['n'], x['cibles'][:2]) for x in graves]}")

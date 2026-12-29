@@ -61,10 +61,10 @@ export function carnetScreen(back: () => void) {
       h("div", { class: "cn-avatar", html: compagnonHTML(p.avatar, p.color) }),
       h("div", { class: "cn-nom" }, p.name),
       monDrapeau,
-      h("div", { class: "cn-comptes" },
-        compteur(stickers[0] ? stickerArt(stickers[0].kind, stickers[0].ref) : "", stickers.length, stickers.length > 1 ? "gommettes" : "gommette"),
+      h("div", { class: "cn-comptes" }, // jamais une pastille vide : Plume garde la place de la première gommette, du premier drapeau
+        compteur(stickers[0] ? stickerArt(stickers[0].kind, stickers[0].ref) : portraitHTML("plume"), stickers.length, stickers.length > 1 ? "gommettes" : "gommette"),
         compteur(portraitHTML("kiki"), dessins.length, dessins.length > 1 ? "dessins" : "dessin"),
-        compteur(drapeaux[0] ? flagSVG(drapeaux[0], false) : "", drapeaux.length, drapeaux.length > 1 ? "drapeaux" : "drapeau"))) });
+        compteur(drapeaux[0] ? flagSVG(drapeaux[0], false) : portraitHTML("plume"), drapeaux.length, drapeaux.length > 1 ? "drapeaux" : "drapeau"))) });
   }
   // ---------- gommettes : neuf par page, collées de travers
   paquets(stickers, PAR_PAGE.gommettes).forEach((paquet, k) => {

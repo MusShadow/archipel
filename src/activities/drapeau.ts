@@ -57,6 +57,13 @@ function distractors(ctx: Ctx, target: string, n: number, sameCategory: boolean,
   return out;
 }
 
+const consigne = (kind: Kind, fl: FlagDef) => (kind === "lire" ? "Lis le nom du pays, puis touche son drapeau."
+  : kind === "carte" ? (fl.plural ? `Où se trouvent ${fl.the} ? Touche leur continent sur la carte.` : `Où se trouve ${fl.the} ? Touche son continent sur la carte.`)
+    : `${kind === "jumeaux" ? "Attention, deux drapeaux se ressemblent ! " : ""}Montre-moi le drapeau ${fl.of}.`);
+/** À la première rencontre d'un drapeau. */
+const voici = (fl: FlagDef) => `Voici le drapeau ${fl.of}. ${cap(fl.desc)}.`;
+/** Les pays qu'on cherche sur la carte : d'un seul continent, et la Russie (on accepte ses deux continents). */
+const surLaCarte = (f: FlagDef) => f.cont.length === 1 || f.code === "RU";
 function kindsFor(level: number, ctx: Ctx): Kind[] {
   const canRead = FLAGS.some((f) => readable(f, ctx.known) && stat(ctx.profile, f.code).seen > 0);
   const k: Kind[] = [];
@@ -94,7 +101,7 @@ export const drapeau: ActivityModule<FlagItem> = {
     const kind = ctx.rng.pick(kindsFor(level, ctx));
     if (kind === "lire") {
       const t = chooseTarget(ctx, false, (f) => readable(f, ctx.known));
-      return { kind, target: t.code, isNew: false, choices: ctx.rng.shuffle([t.code, ...distractors(ctx, t.code, 2, false)]), skill: "VOY.DRAPEAU.LIRE", difficulty: 0.8, form: "symbole", guess: 1 / 3, level, prompt: "Lis le nom du pays, puis touche son drapeau." };
+      return { kind, target: t.code, isNew: false, choices: ctx.rng.shuffle([t.code, ...distractors(ctx, t.code, 2, false)]), skill: "VOY.DRAPEAU.LIRE", difficulty: 0.8, form: "symbole", guess: 1 / 3, level, prompt: consigne(kind, FLAG_BY_CODE[t.code]) };
     }
     if (kind === "jumeaux") {
       const seenTw = TWINS.filter(([a, b]) => stat(ctx.profile, a).seen > 0 || stat(ctx.profile, b).seen > 0);
@@ -103,17 +110,17 @@ export const drapeau: ActivityModule<FlagItem> = {
       const other = target === pair[0] ? pair[1] : pair[0];
       const fl = FLAG_BY_CODE[target];
       const isNew = stat(ctx.profile, target).seen === 0;
-      return { kind, target, isNew, choices: ctx.rng.shuffle([target, other, ...distractors(ctx, target, 1, false, [other])]), skill: "VOY.DRAPEAU.JUMEAUX", difficulty: 1.2, form: "image", guess: 1 / 2, level, prompt: `Attention, deux drapeaux se ressemblent ! Montre-moi le drapeau ${fl.of}.` };
+      return { kind, target, isNew, choices: ctx.rng.shuffle([target, other, ...distractors(ctx, target, 1, false, [other])]), skill: "VOY.DRAPEAU.JUMEAUX", difficulty: 1.2, form: "image", guess: 1 / 2, level, prompt: consigne(kind, fl) };
     }
     if (kind === "carte") {
-      const t = chooseTarget(ctx, true, (f) => f.cont.length === 1 || f.code === "RU");
+      const t = chooseTarget(ctx, true, surLaCarte);
       const fl = FLAG_BY_CODE[t.code];
-      return { kind, target: t.code, isNew: false, choices: [], skill: "VOY.CARTE.CONTINENT", difficulty: 0.6, form: "image", guess: 1 / 6, level, prompt: `Où se trouve ${fl.the} ? Touche son continent sur la carte.` };
+      return { kind, target: t.code, isNew: false, choices: [], skill: "VOY.CARTE.CONTINENT", difficulty: 0.6, form: "image", guess: 1 / 6, level, prompt: consigne(kind, fl) };
     }
     const n = level <= 1 ? 1 : level === 2 ? 2 : 3;
     const t = chooseTarget(ctx, true);
     const fl = FLAG_BY_CODE[t.code];
-    return { kind: "ecoute", target: t.code, isNew: t.isNew, choices: ctx.rng.shuffle([t.code, ...distractors(ctx, t.code, n, level >= 4)]), skill: "VOY.DRAPEAU.ECOUTE", difficulty: -0.5 + 0.35 * (n - 1), form: "image", guess: 1 / (n + 1), level, prompt: `Montre-moi le drapeau ${fl.of}.` };
+    return { kind: "ecoute", target: t.code, isNew: t.isNew, choices: ctx.rng.shuffle([t.code, ...distractors(ctx, t.code, n, level >= 4)]), skill: "VOY.DRAPEAU.ECOUTE", difficulty: -0.5 + 0.35 * (n - 1), form: "image", guess: 1 / (n + 1), level, prompt: consigne("ecoute", fl) };
   },
 
   intro(item) {
@@ -123,7 +130,7 @@ export const drapeau: ActivityModule<FlagItem> = {
       h("div", { class: "title", style: "font-size:max(22px,calc(var(--u) * 34))" }, "Nouveau drapeau !"),
       h("div", { style: "width:min(46vw,calc(var(--u) * 420));height:min(30vw,calc(var(--u) * 280))", html: flagSVG(item.target) }),
       h("div", { class: "title", style: "font-size:max(26px,calc(var(--u) * 44))" }, fl.name));
-    return { text: `Voici le drapeau ${fl.of}. ${cap(fl.desc)}.`, el };
+    return { text: voici(fl), el };
   },
 
   render(item, view) {
@@ -152,9 +159,9 @@ export const drapeau: ActivityModule<FlagItem> = {
       const cont = CONTINENTS.find((c) => c.id === fl.cont[0])!;
       const shape = view.stage.querySelector<SVGElement>(`[data-cont="${cont.id}"]`);
       if (step === 1) return item.prompt;
-      if (step === 2) return `Petit indice : ${fl.the} ${fl.plural ? "sont" : "est"} en ${cont.label}.`;
+      if (step === 2) return `Petit indice : ${fl.the}${isIn(fl).slice(fl.the.length)}`;
       if (shape) shape.classList.add("hint-cont");
-      return step === 3 ? `Cherche ${cont.label}, je te la montre.` : `Touche ${cont.label}, qui brille.`;
+      return step === 3 ? `Cherche l'${cont.label}, je te la montre.` : `Touche l'${cont.label}, qui brille.`;
     }
     if (step === 1) return item.kind === "lire" ? `Ça commence par : « ${fl.syl![0]} ».` : item.prompt;
     if (step === 2) return item.kind === "lire" ? `Ça se lit « ${fl.name} ».` : `Le drapeau ${fl.of}, c'est ${fl.desc}.`;
@@ -233,3 +240,23 @@ function worldMap(item: FlagItem, view: View) {
   return wrap;
 }
 
+/** Toutes les phrases de l'activité, pour chaque drapeau (pour la voix naturelle) : le hasard d'un inventaire en oublie. */
+export function voiceLines(): { fam: string; text: string }[] {
+  const vu = new Set<string>(), out: { fam: string; text: string }[] = [];
+  const add = (fam: string, text: string | null | undefined) => { if (text && !vu.has(text)) { vu.add(text); out.push({ fam: `drapeau:${fam}`, text }); } };
+  const vue = { stage: { querySelector: () => null, querySelectorAll: () => [] } } as unknown as View;
+  const jumeaux = new Set(TWINS.flat());
+  for (const fl of FLAGS) {
+    const sortes: Kind[] = ["ecoute", ...(jumeaux.has(fl.code) ? ["jumeaux" as const] : []), ...(surLaCarte(fl) ? ["carte" as const] : []), ...(fl.syl ? ["lire" as const] : [])];
+    for (const kind of sortes) {
+      const it = { kind, target: fl.code, choices: [], isNew: kind !== "lire", prompt: consigne(kind, fl) } as unknown as FlagItem;
+      add("consigne", it.prompt); add("reussite", drapeau.success!(it));
+      for (const s of [1, 2, 3, 4]) add("indice", drapeau.hint(it, s, vue));
+    }
+    add("intro", voici(fl));
+    add("gommette", drapeau.sticker({ items: 6, firstTry: 6, helped: 0, errors: 0, last: null, learned: [fl.code] }, {} as Ctx).reason);
+  }
+  for (const c of CONTINENTS) add("erreur", `Ça, c'est l'${c.label}. Cherche encore !`);
+  for (const firstTry of [6, 0]) add("gommette", drapeau.sticker({ items: 6, firstTry, helped: 0, errors: 0, last: null, learned: [] }, {} as Ctx).reason);
+  return out;
+}

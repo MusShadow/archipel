@@ -42,6 +42,7 @@ export const ICON_PATHS: Record<string, string> = {
   back: '<path d="M19 12 H5 M11 6 L5 12 L11 18"/>',
   close: '<path d="M6 6 L18 18 M18 6 L6 18"/>',
   undo: '<path d="M9 7 L4 12 L9 17"/><path d="M4 12 H14 A6 6 0 0 1 14 24"/>',
+  refaire: '<path d="M19.4 13.2 A7.6 7.6 0 1 1 16.6 6"/><path d="M17.4 2.2 V6.7 H12.9"/>',
   plus: '<path d="M12 5 V19 M5 12 H19"/>',
   trash: '<path d="M5 7 H19 M10 7 V5 H14 V7 M7 7 L8 20 H16 L17 7"/>',
   map: '<path d="M3.5 6.5 L9 4.5 L15 6.5 L20.5 4.5 V17.5 L15 19.5 L9 17.5 L3.5 19.5 Z"/><path d="M9 4.5 V17.5 M15 6.5 V19.5"/>',

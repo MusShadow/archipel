@@ -5,6 +5,8 @@ import { ACTIVITIES, ISLAND_SPOKEN } from "../src/activities";
 import { createProfile } from "../src/app";
 import { DEFIS, PRAISE, PRAISE_AFTER_EFFORT, RETRY, knownSet } from "../src/content";
 import { makeRng } from "../src/core";
+import { DRAWINGS } from "../src/drawings";
+import { FLAGS, cap } from "../src/flags";
 import { CRATES } from "../src/activities/dechets";
 import { binsFor } from "../src/activities/tri";
 import { optionText, type Ctx } from "../src/host";
@@ -110,6 +112,35 @@ describe.skipIf(!indexFile)("pack de voix : couverture", () => {
     expect(covered(`Bonjour Léa ! Aujourd'hui, je te propose ${names[0]} ou ${names[2]}. Où veux-tu aller ?`, "Léa")).toBe(true);
     expect(covered("Le drapeau de l'île de Léa !", "Léa")).toBe(true);
     expect(covered(`Merci pour ce voyage, Léa ! Ton défi pour la maison : ${DEFIS.marche[0]}`, "Léa")).toBe(true);
+  });
+
+  // Validation finale de la livraison 6 : le hasard d'un inventaire oubliait des phrases rares (« Il ne reste que la bande de
+  // droite… »). Chaque activité écrit donc la liste complète de ce qu'elle peut dire, et tout doit être enregistré.
+  test("chaque activité donne la liste complète de ses phrases, et chacune a sa voix", async () => {
+    const sansListe: string[] = [], muettes: string[] = [];
+    let total = 0;
+    for (const { id } of ACTIVITIES) {
+      const { voiceLines } = await import(`../src/activities/${id}`) as { voiceLines?: () => { fam: string; text: string }[] };
+      if (!voiceLines) { sansListe.push(id); continue; }
+      const lignes = voiceLines();
+      total += lignes.length;
+      expect(lignes.length).toBeGreaterThan(50);
+      for (const x of lignes) { expect(x.fam.startsWith(`${id}:`)).toBe(true); if (!covered(x.text)) muettes.push(`${id} : ${x.text}`); }
+    }
+    expect(sansListe).toEqual([]);
+    expect(muettes).toEqual([]);
+    expect(total).toBeGreaterThan(25000);
+  });
+
+  test("hors des activités : chaque pays du passeport, chaque étape de chaque dessin", () => {
+    const texts = [...FLAGS.map((f) => cap(f.the)), ...DRAWINGS.flatMap((d) => [
+      `Qu'est-ce que tu veux dessiner avec Kiki ? Je te conseille ${d.nom}.`,
+      `Voici ${d.un} ! Regarde-le bien… Il va disparaître, et on va le dessiner ensemble, étape par étape.`,
+      `Tadaa ! Tu as dessiné ${d.un} ! Regarde, il ressemble au modèle. Tu veux le colorier ? Choisis une couleur, puis touche une partie de ton dessin.`,
+      `Ton dessin : ${d.nom}.`, `Celle-ci, c'est pour ${d.un} que tu as dessiné, étape par étape.`,
+      ...d.steps.flatMap((e) => [e.say, `Regarde : ${e.say.charAt(0).toLowerCase()}${e.say.slice(1)}`]),
+    ])];
+    expect(texts.filter((t) => !covered(t))).toEqual([]);
   });
 
   test("consignes, indices et réussites des activités, à tous les niveaux", () => {
