@@ -68,6 +68,7 @@ Règles qui en découlent, appliquées depuis le début [décision] :
 | `docs/design/guide-personnages.md` | Plume et les hôtes : signes, expressions, portraits | avant de toucher à un personnage |
 | `docs/design/audit-visuel.md` | état des lieux de la v1, captures avant et après, revue d'accessibilité de la livraison 5 | pour comparer un écran |
 | `docs/reprise-voix.md` | la voix naturelle : procédure pour ajouter ou changer des phrases, pièges | avant de changer une phrase de Plume |
+| `docs/voix-google.md` | l'essai d'une voix de Google Cloud (D42) : décisions, règles du 0 €, banc d'écoute, génération, reprise | avant tout appel à Google, ou si le propriétaire parle de la voix de Google |
 | `scripts/illustration/LISEZMOI.md` | l'atelier d'illustration : modules, prérequis, versions qui donnent les mêmes images | avant de créer ou changer une image |
 | `voix/prononciation.json` | les écritures que lit la voix à la place du texte (« pot deu ya-ourte ») | quand un mot est mal prononcé |
 | `.github/workflows/verifier.yml` (v2), `publier.yml` (main) | la vérification et la publication | avant de toucher à la CI |
@@ -83,6 +84,7 @@ lire ; un autre assistant ne le peut pas, il faut les exporter) :
 
 - « Archipel sur l'iPad — mode d'emploi » (installation, reprise des progrès de la v1, Accès guidé, sauvegarde,
   liste d'essai avec l'enfant) : https://claude.ai/artifact/SH4i56acbb6aTzi4ZGD7KY
+- Étude de la voix de Google Cloud (30 décembre : compte, tarifs, licence, risques), avec ses réponses : https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 - Plan de refonte, avec la section « Tes décisions » et les réponses du propriétaire : https://claude.ai/artifact/252A4r7Gdzv7b8MhCFVPdx
 - Plan de la livraison 6, avec ses réponses et la section « Décisions du 19 décembre » : https://claude.ai/artifact/SoXmJAE733uJ3spGKD9dkC ;
   écoute des sons des lettres en vraie voix (essai du lot 2, validé) : https://claude.ai/artifact/EW3gAV8qZxRsUEKqg62nBR
@@ -162,6 +164,10 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 
 Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 558 clips en 10 fichiers (107,3 Mo) ;
 1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
+
+Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 64 tests en Python, et 8 de
+plus quand les outils de la voix sont installés), types vérifiés. Aucun écran, aucune image, aucune phrase, aucun son ne change : les parcours de
+bout en bout n'ont pas été rejoués.
 
 Qualité au 30 décembre 2026 (validation finale de la livraison 6) : 1 185 tests unitaires (57 fichiers), types vérifiés, rejoués aussi dans
 l'ordre de la CI ; les 35 parcours de bout en bout, dont `dessins` et `voix_ecrans`, nouveaux, tous passés sur la version finale (`orchestre`
@@ -251,6 +257,8 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 ### 2.3 Envisagé, pas fait
 
 - L'essai complet avec l'enfant sur l'iPad (section 8.1).
+- Une voix de Google Cloud pour Plume (D42) : les outils sont prêts, rien n'a été envoyé à Google. Reste : le compte du propriétaire, le banc
+  d'écoute, son choix (`docs/voix-google.md`).
 - Un récapitulatif en images à la fin de la séance (noté dans `audit-visuel.md`, jamais priorisé).
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
@@ -294,7 +302,8 @@ sections 7 et 9 ; les sept lots et la validation finale sont faits.
 | 24 déc. | Après le lot 6, à la demande du propriétaire | chaque sorte d'exercice garde sa place aussi dans le théâtre, les déchets, la goutte, le volcan, flotte ou coule et les nénuphars | `f4a82d8` |
 | 29 déc. | Livraison 6, lot 7 (1re partie), à la demande du propriétaire | la même règle sur les chants de Mona et sur « Lis et trouve » ; cinquante-deux nouvelles questions et vingt-quatre sauts de 2 en 2 dans les sept sortes qui en avaient trop peu | `5dbdc39` |
 | 29 déc. | Livraison 6, lot 7 (2e partie) | « Les métiers d'Octave » : trente-trois métiers, en femme et en homme ; leurs outils, leurs lieux, leurs véhicules ; l'intrus, les chapeaux ; dans l'ordre ; qui appeler, et composer 15, 17, 18 ou 112 sur un téléphone pour de faux | `cfbc8d1` |
-| 29-30 déc. | Livraison 6, validation finale, avec cinq retours du propriétaire | un bouton pour recommencer un tracé ; l'ordre des traits revu avec la planche de l'Éducation nationale ; les dessins attendent les deux yeux, et le nez et la bouche dans n'importe quel ordre ; plus d'objets à trier ; plus aucune phrase sans sa voix (les drapeaux, puis toute l'appli) ; tout rejoué, une relecture indépendante en deux passages | le commit qui suit `cfbc8d1` |
+| 29-30 déc. | Livraison 6, validation finale, avec cinq retours du propriétaire | un bouton pour recommencer un tracé ; l'ordre des traits revu avec la planche de l'Éducation nationale ; les dessins attendent les deux yeux, et le nez et la bouche dans n'importe quel ordre ; plus d'objets à trier ; plus aucune phrase sans sa voix (les drapeaux, puis toute l'appli) ; tout rejoué, une relecture indépendante en deux passages | `32c2ff6` |
+| 30 déc. | Une autre voix pour Plume : les outils de l'essai (D42) | un deuxième moteur pour la voix (Google Cloud) à côté de Supertonic, un compteur qui tient les 0 €, un banc d'écoute à l'aveugle ; rien d'envoyé à Google, rien ne change dans l'appli | le commit qui suit `32c2ff6` |
 
 Presque toutes ces livraisons sont passées par une relecture indépendante (section 10), dont les constats ont été
 corrigés : voir leurs commits, et le README pour la livraison 5. Pas de trace écrite pour le lot C.
@@ -378,6 +387,8 @@ Ils font partie du contrat : ne pas les retirer.
 
 - `v1` : figée. `v2` : tout le travail se fait ici. `main` : publication seulement (workflow, `scripts/assembler.sh`,
   `tests/cohabitation.py`) [décision].
+- `compteur-google` : les caractères envoyés à Google pour la voix (D42), tenus par `scripts/voix/compteur.py`. Aucun code. À ne jamais
+  effacer, fusionner ni modifier à la main.
 - Chaque envoi sur `v1` ou `v2` lance « Vérifier » (`.github/workflows/verifier.yml`) : `bun install --frozen-lockfile`,
   `bun test`, `npx -p typescript@7.0.2 tsc --noEmit -p .`, `bun run build`, puis `git diff --exit-code -- dist`.
 - Quand « Vérifier » réussit, « Publier Archipel » (sur `main`) reconstruit les deux branches, vérifie leur `dist/`,
@@ -417,10 +428,11 @@ Installer, dans un environnement neuf :
 - Bun 1.4.4, puis `bun install --frozen-lockfile` ; TypeScript par `npx -p typescript@7.0.2` (ou installé globalement).
 - Parcours de bout en bout : `pip install playwright` et un Chrome récent. Les parcours ouvrent `/usr/bin/google-chrome`,
   ou le Chrome que donne la variable `CHROME`.
-- Voix : `pip install "sherpa-onnx==1.13.8" numpy soundfile espeakng-loader phonemizer-fork`, ffmpeg, et les deux modèles
-  nommés en tête de `scripts/voix/generer.py` (versions publiées de sherpa-onnx sur GitHub). Modèles et cache des clips
-  sont cherchés dans `/home/claude/voix/` (variables `VOIX_MODELES` et `VOIX_CACHE` pour un autre endroit) ;
-  `finales.py` reprend les mêmes réglages.
+- Voix : `bash scripts/voix/installer.sh` (sherpa-onnx 1.13.8, ffmpeg et les deux modèles nommés en tête de
+  `scripts/voix/generer.py`, pris dans les versions publiées de sherpa-onnx sur GitHub ; 2 minutes, relançable). Modèles et cache
+  des clips sont dans `/home/claude/voix/` (variables `VOIX_MODELES` et `VOIX_CACHE` pour un autre endroit) ; `finales.py` reprend
+  les mêmes réglages. La voix de Google (D42), elle, ne se fabrique que dans une session Claude Code ouverte dans l'environnement
+  « Archipel » : `docs/voix-google.md`.
 - Illustrations : `pip install "numpy==2.5.3" "opencv-python-headless==5.0.0.*" "pillow==12.3.0" playwright`, et Chrome.
 
 Dans l'environnement cloud de Claude (constaté pendant le projet) : le site publié n'est pas joignable (le proxy le
@@ -439,7 +451,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D1 | Appli web installable, un seul fichier, hors ligne, sur iPad | non documentées ici (voir la proposition de la v1) | [hypothèse sur le pourquoi : ni magasin d'applis ni compte, distribution gratuite] | service worker, tout est embarqué | figée |
 | D2 | Aucune dépendance d'exécution, pas de framework | bibliothèques d'interface | règle 1 du propriétaire | tout est écrit à la main (`src/ui.ts`) | figée |
 | D3 | Données seulement sur l'appareil ; sauvegarde par texte à copier | compte, synchronisation en ligne | aucune donnée de l'enfant envoyée | sauvegarde manuelle ; sur l'iPad, chaque icône a son stockage [hypothèse, section 8.2] | figée |
-| D4 | Voix naturelle enregistrée à l'avance (Supertonic 3, style F1, vitesse 0,9), voix de l'appareil en secours | Kokoro v1.0, Piper (« siwis », « upmc ») : moins nets en français ; voix de l'iPad seule | le propriétaire a choisi cette voix parmi trois essais [constaté] ; hors ligne | pack de 52,6 Mo ; chaque phrase nouvelle demande de refaire le pack | figée |
+| D4 | Voix naturelle enregistrée à l'avance (Supertonic 3, style F1, vitesse 0,9), voix de l'appareil en secours | Kokoro v1.0, Piper (« siwis », « upmc ») : moins nets en français ; voix de l'iPad seule | le propriétaire a choisi cette voix parmi trois essais [constaté] ; hors ligne | pack de 52,6 Mo ; chaque phrase nouvelle demande de refaire le pack | figée, sauf l'essai de D42 |
 | D5 | Le prénom n'est jamais dit par la voix naturelle, seulement affiché ; pour l'entendre, le parent l'enregistre dans le studio voix | enregistrer le prénom dans le pack | règle 2 : le pack est public | `elideName()` retire tous les prénoms des profils de ce que dit la voix | figée |
 | D6 | Histoires sur mesure par l'API Claude, avec la clé du parent, sans prénom ni âge | — | choix du propriétaire [constaté] ; seule exception réseau | clé gardée sur l'appareil ; les histoires sont lues par la voix de l'appareil | figée |
 | D7 | Refaire l'appli à côté de la v1 (même site, stockage séparé) | remplacer la v1 sur place | le propriétaire veut garder les deux applis utilisables [constaté] ; ne perdre ni progrès ni icône, pouvoir revenir | préfixes `archipel2`, branche `main` de publication, test de cohabitation | figée |
@@ -477,6 +489,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D39 | L'ordre et le sens des traits suivent la planche de l'Éducation nationale (DGESCO, 2013, p. 21) : le N, le M, le V, le W et le Z sans lever le doigt aux coins, les deux obliques du K d'un seul geste | l'ordre du lot 1 (un trait droit descend toujours, le doigt se lève à chaque coin) | demande du propriétaire le 29 déc. 2026 (« je trouve par exemple contreintuitif l'ordre d'écriture de N ») | là où l'école montre plusieurs façons, le choix du lot 1 reste (A, E, H ; le 5 garde son chapeau à la fin, la planche met la barre d'abord) [proposition] ; l'ordre reste montré, jamais exigé (D26) | active |
 | D40 | Un bouton « Recommencer » près de la planche où l'on trace (à côté en paysage, dessous en portrait) : la feuille redevient blanche et l'hôte remontre ; ni une erreur, ni une aide | s'en tenir à la feuille qui s'efface après un essai raté | demande du propriétaire le 29 déc. 2026 | `src/activities/trace_commun.ts` ; « J'écris avec Mona », « Les chiffres de Basile », la leçon des sons | active |
 | D41 | Plus d'objets à trier : de quatre à sept déchets au grand tri, six emballages sur le tapis du centre de tri | trois à cinq, et quatre | demande du propriétaire le 29 déc. 2026 | une partie montre plus de la moitié des soixante déchets : ils reviennent plus vite d'une partie à l'autre ; si l'enfant s'en lasse, en dessiner de nouveaux | active |
+| D42 | Essayer une voix de Google Cloud, à 0 € : seulement le gratuit de chaque mois, 90 % au plus. Banc d'écoute à l'aveugle d'abord ; tout le pack d'un coup ensuite. Fabrication dans une session Claude Code, environnement « Archipel », dont la clé est limitée à Text-to-Speech et jamais visible | rester à Supertonic sans comparer ; GitHub Actions sans clé (secours) ; la clé dans une conversation (elle y resterait) ; le PC du propriétaire ; la coupure automatique de la facturation (elle agit trop tard) | demande du propriétaire le 30 déc. 2026, qui lève D4 pour l'essai | `docs/voix-google.md` ; le compteur de caractères vit sur sa propre branche de GitHub, `compteur-google`, à ne jamais effacer ; Chirp 3 HD au banc mais pas dans l'appli pour l'instant (licence : IA générative et mineurs) ; la voix ne change que si elle le convainc à l'écoute, et D42 remplacera alors D4 | à l'essai |
 
 ---
 
@@ -1008,6 +1021,21 @@ cinq retours du propriétaire :
 - Vu en regardant les 112 images : les oreilles du lapin cachaient le titre du carnet, Nova manquait aux héros des histoires, une pastille vide
   sur la couverture du carnet, une carte de dessin seule en bas d'un écran à faire défiler. Corrigé.
 
+Puis les outils de l'essai de la voix de Google (30 décembre 2026, D42 ; mode d'emploi : `docs/voix-google.md`) :
+
+- `scripts/voix/generer.py` a un deuxième moteur, choisi par `VOIX_MOTEUR=google` ; sans cette variable, rien ne change (le pack publié,
+  réassemblé, est le même octet pour octet). `compteur.py`, `branche.py`, `voix_google.py` et `sauvegarde.py` n'utilisent que la bibliothèque
+  standard de Python : leurs tests (`test_google.py`) tournent dans la CI. `banc.py` et `banc.html` : le banc d'écoute. `installer.sh` installe tout
+  ce que demande la voix, empreintes vérifiées ; avec ces outils, `test_moteur.py` essaie le moteur et le banc de bout en bout.
+- Le compteur vit sur GitHub, branche `compteur-google`, à l'écart du code. Une série y réserve 20 000 caractères avant d'envoyer, et rend le reste
+  à la fin ; tout est automatique.
+- `tests/voix_google.test.ts` lance ces tests, refuse une clé de Google dans un fichier du dépôt, et une adresse de Google dans l'appli.
+- Répété avec un faux Google (`faux_google.py`) : le banc entier, puis le pack entier. Rien n'est encore parti chez le vrai.
+- Relecture indépendante, en trois passages : vingt-quatre constats, dont huit façons de dépasser le gratuit, presque toutes pour la même raison : le
+  compteur était un fichier du projet, et git pouvait le faire reculer (annuler un pack, régler un conflit d'un seul côté…). D'où sa propre
+  branche, et des tranches assez petites pour qu'une machine perdue ne bloque rien. Cette dernière version, écrite après le troisième passage, est
+  vérifiée par ses tests, dont des machines qui envoient, tombent et se doublent au hasard.
+
 Dette connue (rien de bloquant) :
 
 - « Les sons de Mona » n'ont pas la règle des sortes, exprès : au niveau 4, composer des mots tombe de 56 à 8 % des exercices, mais la règle
@@ -1196,6 +1224,9 @@ Dette connue (rien de bloquant) :
 
 Les sept lots sont faits, et la **validation finale** aussi (29 décembre, avec cinq retours du propriétaire).
 
+**Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : les outils sont prêts. Restent, chacun avec
+son accord : le banc d'écoute, son choix, puis tout le pack (`docs/voix-google.md`).
+
 Après la livraison 6, ordre proposé [proposition] :
 
 1. **Essai avec l'enfant** (8.1) et observation des points de 8.2, dont le lot G (la glace du volcan, « Touche-le »).
@@ -1246,7 +1277,7 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 1 185 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis, métiers) | environ 8 min |
+| `bun test` | 1 190 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis, métiers) | environ 8 min (une de plus avec les outils de la voix) |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
 | `bash scripts/e2e.sh` | les 35 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 160 min (dont `metiers` 15 min, `cassetetes` 18 min, `defis` 15 min, `vivant` 13 min, `temps` 15 min, `orchestre` 6 min, `miroir` 7 min, `voix_ecrans` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |
@@ -1272,6 +1303,8 @@ python3 scripts/voix/finales.py      # consonnes finales prononcées par erreur
 ```
 
 Puis committer `dist/`, `public/voix/` et `voix/` avec le code (`docs/reprise-voix.md`, étape 7).
+
+Tant que l'essai de la voix de Google (D42) n'est pas tranché, ces commandes fabriquent la voix actuelle, Supertonic, sans rien envoyer nulle part.
 
 L'inventaire joue au hasard : il ne suffit pas. Chaque activité écrit la liste **complète** de ses phrases (`voiceLines()`), déclarée dans
 `COMPLETE` (`scripts/voix/clips.ts`) : une phrase nouvelle s'y ajoute avec le code, surtout celles qui dépendent de l'état du jeu (la dernière
@@ -1303,6 +1336,8 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - Écrire un test avec une partie tirée au hasard sans graine : il échoue une fois sur mille, un jour, sans raison (`enPartie(…, graine)`).
 - Écrire une clé `archipel.…` ou un cache `archipel-…` : c'est le stockage de la v1.
 - Mettre un vrai prénom, une vraie sauvegarde ou une clé dans un test ou une capture : le dépôt est public.
+- Appeler Google à la main (`curl`…), assouplir le compteur, ou effacer sa branche `compteur-google` : le 0 € ne tient que par lui
+  (`docs/voix-google.md`).
 - Lancer les performances en même temps qu'autre chose : les mesures ne valent plus rien.
 - Sur l'iPad, Safari traite le son des pages comme un son d'ambiance : voir le README, « Sur l'iPad », avant de toucher
   à l'audio (`navigator.audioSession`, relance du son au toucher, lecteur de secours).
@@ -1340,6 +1375,8 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - Les alternatives étudiées pour la v1 (D1) : dans la proposition de la v1 (document externe), pas dans le dépôt.
 - La raison exacte du choix des marionnettes plutôt que des vidéos (D17) : non écrite.
 - Les tolérances du tracé sur le doigt d'un enfant (8.7).
+- La voix de Google (D42) : aucune n'a encore été écoutée. Pas vérifié non plus, faute d'appel réel : la clé dans le coffre de Claude, la
+  prononciation dictée, et que le gratuit du mois passe avant le crédit d'essai (`docs/voix-google.md`).
 
 ---
 

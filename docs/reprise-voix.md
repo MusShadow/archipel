@@ -6,6 +6,9 @@ Ce document permet de reprendre le projet dans une nouvelle conversation, sans r
 > valables pour Archipel 2. Mais dans la v2, les clés et caches s'appellent `archipel2.…` et `archipel2-…`
 > (`src/identite.ts`), la publication passe par la branche `v2` puis `main`, et l'état du projet est dans
 > `PROJECT_CONTEXT.md`, à la racine.
+>
+> Une voix de Google Cloud est à l'essai depuis le 30 décembre 2026 : voir `voix-google.md`. Tant que le propriétaire n'a pas
+> choisi, la voix de l'appli reste celle décrite ici.
 
 Le README décrit l'appli, les îles, l'organisation du code et les tests ; ici, seulement la voix de Plume.
 
@@ -54,9 +57,9 @@ Le README décrit l'appli, les îles, l'organisation du code et les tests ; ici,
 3. `bun scripts/voix/clips.ts` → `voix/clips.json` (clés, textes à dire, paquet de chaque clip).
 4. `python3 scripts/voix/generer.py` : reprend les clips du pack publié (`voix/pack.json`), fabrique les nouveaux,
    contrôle chacun par reconnaissance vocale et écrit `public/voix/` et `voix/rapport.json` (clips douteux).
-   Environnement : `pip install "sherpa-onnx==1.13.8" numpy soundfile espeakng-loader phonemizer-fork` (la
-   version 2 de sherpa-onnx n'a plus eSpeak intégré), ffmpeg, modèles dans `VOIX_MODELES` téléchargés depuis les
-   versions publiées de k2-fsa/sherpa-onnx sur GitHub (Hugging Face est bloqué depuis la machine de Claude).
+   Environnement : `bash scripts/voix/installer.sh` (sherpa-onnx 1.13.8, car la version 2 n'a plus eSpeak intégré ; ffmpeg ;
+   modèles dans `VOIX_MODELES`, téléchargés depuis les versions publiées de k2-fsa/sherpa-onnx sur GitHub : Hugging Face est
+   bloqué depuis la machine de Claude).
    Compter environ 1 s par clip ; en parallèle : `VOIX_PART=0/2` et `VOIX_PART=1/2`, puis une passe sans
    `VOIX_PART` pour assembler.
 5. Vérifier la couverture sur un inventaire tiré avec une autre graine (100 % en novembre 2026) :

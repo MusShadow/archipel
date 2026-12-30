@@ -1,0 +1,4 @@
+{
+ "_": "Mots dont on dicte la prononciation à la voix de Google, en alphabet phonétique (docs/voix-google.md) : « aiguille » : « eɡɥij ». Les défauts de Supertonic, eux, sont corrigés dans prononciation.json. Vide avant le banc d'écoute : on ne corrige que ce qui sonne faux.",
+ "dictees": {}
+}

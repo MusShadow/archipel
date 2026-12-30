@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+# Tests du moteur Google de generer.py et du banc d'écoute (banc.py), de bout en bout : un petit dépôt, un « GitHub » local, un faux Google,
+# une fausse reconnaissance vocale. Rien ne sort de la machine : aucune requête ne peut partir vers le vrai Google (voir LANCEUR).
+# Il leur faut les outils de la voix (installer.sh) ; sans eux, comme dans la CI, ils le disent et s'arrêtent là.
+#   python3 scripts/voix/test_moteur.py        (une minute ; à lancer avant toute vraie génération)
+import base64, datetime, json, os, re, shutil, subprocess, sys, tempfile, threading, unittest, zlib
+sys.dont_write_bytecode = True
+ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.abspath(os.path.join(ICI, "../..")); sys.path.insert(0, ICI)
+try: import numpy as np, espeakng_loader, phonemizer
+except ImportError: np = None
+if np is None or not shutil.which("ffmpeg"):
+    print("Outils de la voix absents (bash scripts/voix/installer.sh) : le moteur Google et le banc d'écoute ne sont pas testés ici."); sys.exit(0)
+from branche import Branche
+from compteur import NOM, NOTICE, Compteur
+from faux_google import FauxGoogle, SR, texte_dit
+
+# Lance generer.py ou banc.py comme en vrai, à quatre choses près : la date est fixe, toute requête va au faux Google, le débit n'attend
+# pas, et sherpa_onnx est remplacé. Une reconnaissance vocale sourde (rien d'entendu) fait refaire chaque clip autant qu'il est permis.
+LANCEUR = r'''
+import datetime, hashlib, os, runpy, sys, types, urllib.request
+sys.dont_write_bytecode = True
+racine, faux, script = sys.argv[1:4]; sys.argv = [script, *sys.argv[4:]]; sys.path.insert(0, f"{racine}/scripts/voix")
+import numpy as np, compteur, voix_google as vg
+assert compteur.RACINE == os.path.realpath(racine)
+compteur.courant = lambda: compteur.Compteur(maintenant=lambda: datetime.datetime(2026, 12, 15, 12, tzinfo=datetime.timezone.utc))
+compteur.PLAFOND["chirp3-hd"], compteur.TRANCHE = int(os.environ.get("ESSAI_PLAFOND", "900000")), int(os.environ.get("ESSAI_TRANCHE", "20000"))
+vg.PAR_MINUTE = 10 ** 6
+class Detour:
+    local = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    def open(self, r, timeout):
+        assert r.full_url.startswith(vg.URL)
+        return self.local.open(urllib.request.Request(faux + r.full_url.removeprefix(vg.URL), data=r.data, headers=dict(r.header_items())), timeout=timeout)
+init = vg.Google.__init__
+def __init__(self, *a, **k): init(self, *a, **k); self._ouvreur, self.dormir = Detour(), lambda s: None
+vg.Google.__init__ = __init__
+s = sys.modules["sherpa_onnx"] = types.ModuleType("sherpa_onnx")
+class Souple:
+    def __init__(self, *a, **k): pass
+s.OfflineTtsSupertonicModelConfig = s.OfflineTtsModelConfig = s.OfflineTtsConfig = s.GenerationConfig = Souple
+class Tts(Souple):
+    n = 0
+    def generate(self, texte, gc):
+        Tts.n += 1; t = np.arange(4410 * max(2, len(texte) // 3)); return types.SimpleNamespace(sample_rate=44100, samples=0.3 * np.sin(t * (0.02 + Tts.n / 5000)))
+s.OfflineTts = Tts
+class Asr:
+    @classmethod
+    def from_transducer(cls, **k): return cls()
+    def create_stream(self): return types.SimpleNamespace(accept_waveform=lambda sr, y: None, result=types.SimpleNamespace(text=""))
+    def decode_stream(self, flux): pass
+s.OfflineRecognizer = Asr
+if script == "banc.py":
+    import banc
+    banc.VOIX = [banc.VOIX[0], banc.VOIX[3], banc.VOIX[5]]
+    try: banc.main()
+    except (compteur.Refus, vg.Panne) as e: sys.exit(f"Arrêt. {e}")
+else: runpy.run_path(f"{racine}/scripts/voix/{script}", run_name="__main__")
+'''
+
+
+def son(voix, contenu, debit):
+    """Un son par texte et par voix, toujours le même, sauf chez Chirp (une petite variation de longueur)."""
+    n = int(SR * 0.05 * max(4, len(texte_dit(contenu))) / debit) + (int.from_bytes(os.urandom(2), "big") // 20 if "Chirp" in voix else 0)
+    return (8000 * np.sin(np.arange(n) * (0.03 + zlib.crc32((voix + contenu).encode()) % 1000 / 25000))).astype("<i2").tobytes()
+
+
+class Atelier(unittest.TestCase):
+    """Un petit dépôt avec son « GitHub », et un faux Google."""
+    VOIX = "fr-FR-Chirp3-HD-Leda"
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory(); self.addCleanup(d.cleanup); self.dossier = os.path.realpath(d.name)
+        self.google = FauxGoogle(0, son); threading.Thread(target=self.google.serve_forever, args=(0.02,), daemon=True).start()
+        self.addCleanup(self.google.server_close); self.addCleanup(self.google.shutdown)
+        self.git(self.dossier, "init", "-q", "--bare", "-b", "v2", "distant.git"); self.n = 0
+        a = self.session("a"); shutil.copytree(ICI, f"{a}/scripts/voix", ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copytree(f"{RACINE}/voix", f"{a}/voix", ignore=shutil.ignore_patterns("inventaire.json", "clips.json", "pack.json", "rapport.json"))
+        self.ecrire(f"{a}/voix/pack.json", {}); self.ecrire(f"{a}/voix/clips.json", self.clips())
+        self.garnir(a); self.pousser(a); Compteur(Branche(NOM, a), f"{self.dossier}/journal").recreer(neuf=True)
+        self.google.heure = datetime.datetime(2026, 12, 15, 12, tzinfo=datetime.timezone.utc).timestamp()
+
+    def garnir(self, a): pass
+    def clips(self): return []
+    def ecrire(self, chemin, d):
+        with open(chemin, "w", encoding="utf-8") as f: json.dump(d, f, ensure_ascii=False)
+    def lire(self, chemin):
+        with open(chemin, encoding="utf-8") as f: return json.load(f)
+
+    def git(self, ou, *a): return subprocess.run(["git", "-C", os.path.join(self.dossier, ou), *a], check=True, capture_output=True, text=True, env={**os.environ, "GIT_CONFIG_GLOBAL": "/dev/null"}).stdout
+    def pousser(self, ou): self.git(ou, "add", "-A"); self.git(ou, "commit", "-q", "--allow-empty", "-m", "essai"); self.git(ou, "push", "-q", "origin", "HEAD:v2")
+
+    def session(self, nom):
+        """Une machine neuve : sa copie du dépôt, son cache vide."""
+        ou = f"{self.dossier}/{nom}"; self.git(self.dossier, "clone", "-q", "distant.git", nom)
+        for k, v in (("user.name", "essai"), ("user.email", "essai@exemple.fr"), ("commit.gpgsign", "false")): self.git(ou, "config", k, v)
+        if os.listdir(ou) == [".git"]: self.git(ou, "checkout", "-q", "-b", "v2")
+        return ou
+
+    def lancer(self, ou, script, *options, code=0, **env):
+        env = {"VOIX_MOTEUR": "google", "VOIX_GOOGLE": self.VOIX, "VOIX_DEBIT": "0.95", "VOIX_CONTROLE": "0", "VOIX_BANC": f"{ou}-banc", "VOIX_CACHE": f"{ou}-cache", "VOIX_GOOGLE_ESSAI": "", **env}
+        r = subprocess.run([sys.executable, "-c", LANCEUR, ou, self.google.url, script, *options], cwd=ou, capture_output=True, text=True, timeout=170,
+                           env={**{k: v for k, v in os.environ.items() if not k.startswith("VOIX_")}, "GIT_CONFIG_GLOBAL": "/dev/null", **{k: v for k, v in env.items() if v is not None}})
+        self.assertEqual(r.returncode, code, r.stdout + r.stderr); return r.stdout + r.stderr
+
+    def compte(self):
+        """Le compteur, tel que GitHub le garde : (séries, encore ouvertes, caractères, appels)."""
+        noms = [f for f in self.git("distant.git", "ls-tree", "--name-only", NOM).split() if f != NOTICE]; series = [json.loads(self.git("distant.git", "show", f"{NOM}:{f}")) for f in noms]
+        x = [y for s in series for y in s["familles"].values()]; return len(series), sum(not s["clos"] for s in series), sum(y["envoye"] for y in x), sum(y["requetes"] for y in x)
+
+    def recu(self): return sum(len(c) for _v, c, _code in self.google.recus), len(self.google.recus)
+    def index(self, ou): return self.lire(f"{ou}/public/voix/" + next(f for f in os.listdir(f"{ou}/public/voix") if f.startswith("index-")))
+
+
+class LePack(Atelier):
+    def clips(self):
+        tous = self.lire(f"{RACINE}/voix/clips.json")
+        voulus = [c for c in tous if c["say"] in ("⟨m⟩", "ba", "an", "pu !", "Les coquilles d'œuf.", "Touche la petite aiguille.")]
+        return voulus + [c for c in tous if c["words"] > 3 and "œuf" not in c["say"] and "aiguille" not in c["say"]][:44]
+
+    def test_du_premier_essai_au_lot_suivant(self):
+        a = f"{self.dossier}/a"; n = len(self.clips()) - 1; caracteres = sum(len(c["say"]) for c in self.clips() if not c["say"].startswith("⟨"))
+        sortie = self.lancer(a, "generer.py"); self.assertIn(f"{n} clips à faire sur {n + 1}", sortie); self.assertIn("Essai à blanc", sortie)
+        self.assertIn("Attendre le mois suivant", self.lancer(a, "generer.py", "--envoyer", code=1, ESSAI_PLAFOND=str(caracteres + 500)))  # tout, ou rien ce mois-ci
+        self.assertEqual((self.google.recus, self.google.entetes, self.compte()), ([], [], (0, 0, 0, 0)))
+        self.assertIn("Série finie : 0 clips de plus", self.lancer(a, "generer.py", "--envoyer", code=3, VOIX_MINUTES="0"))
+        self.google.pannes = [200] * 45 + [403]  # l'accès est coupé dans le deuxième paquet de quarante
+        sortie = self.lancer(a, "generer.py", "--envoyer", code=1, ESSAI_TRANCHE="500"); self.assertIn("Google refuse (403)", sortie); self.assertIn("« pack », chirp3-hd", sortie)
+        self.assertEqual(self.compte(), (1, 0, *self.recu()), "close au caractère près, même sur une panne"); self.google.pannes = []
+        sortie = self.lancer(a, "generer.py", "--envoyer"); self.assertIn("Pack de Google terminé", sortie); self.assertIn(f"{n - 40}/{n - 40} clips", sortie)
+        faits = [c for _v, c, code in self.google.recus if code == 200]
+        self.assertEqual(sorted(faits), sorted(set(faits)), "chaque phrase n'est demandée qu'une fois")
+        self.assertEqual(self.compte(), (2, 0, *self.recu())); self.assertGreaterEqual(self.recu()[0], caracteres)
+        index = self.index(a); self.assertEqual((index["voix"], index["vitesse"], len(index["clips"])), ("Google Cloud · Chirp3-HD-Leda", 0.95, n + 1))
+        # Une machine neuve, au lot suivant : les clips publiés sont repris tels quels, seuls les nouveaux partent.
+        self.pousser(a); b = self.session("b"); nouveaux = [c for c in self.lire(f"{RACINE}/voix/clips.json") if c["words"] > 3][300:303]
+        self.ecrire(f"{b}/voix/clips.json", self.clips() + nouveaux); avant = len(self.google.recus)
+        self.lancer(b, "generer.py", "--envoyer"); self.assertEqual(sorted(c for _v, c, _code in self.google.recus[avant:]), sorted(c["say"] for c in nouveaux))
+        self.assertEqual(self.compte(), (3, 0, *self.recu()))
+        self.assertEqual([k for k in index["clips"] if self.octets(a, index, k) != self.octets(b, self.index(b), k)], [])
+
+    def octets(self, ou, index, cle):
+        paquet, debut, longueur, _ms = index["clips"][cle]
+        with open(f"{ou}/public/voix/{index['paquets'][paquet]['nom']}", "rb") as f: f.seek(debut); return f.read(longueur)
+
+    def test_un_mot_dicte_et_une_balise_refusee(self):
+        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/prononciation-google.json", {"dictees": {"œuf": "œf", "aiguille": "eɡɥij", "zèbre": "zɛbʁ"}})
+        self.google.refuser = lambda voix, contenu: "aiguille</phoneme>" in contenu
+        sortie = self.lancer(a, "generer.py"); self.assertRegex(sortie, "« œuf » dicté dans 1 clips"); self.assertRegex(sortie, "« zèbre » dicté dans 0 clips")
+        self.google.pannes = [200] * 49 + [403]
+        self.lancer(a, "generer.py", "--envoyer", code=1); self.google.pannes = []; self.lancer(a, "generer.py", "--envoyer"); self.lancer(a, "generer.py", "--envoyer")
+        self.assertEqual(sum("aiguille</phoneme>" in c for _v, c, _code in self.google.recus), 1, "un refus n'est jamais redemandé")
+        pack = {m["say"]: m["spelling"] for m in self.lire(f"{a}/voix/pack.json").values()}
+        self.assertEqual((pack.get("Touche la petite aiguille.", "absente"), pack.get('<speak>Les coquilles <phoneme alphabet="ipa" ph="dœf">d\'œuf</phoneme>.</speak>')), (None, "dictée"))
+
+    def test_une_reconnaissance_vocale_qui_n_entend_rien(self):
+        # Trois prises par écriture, une seconde écriture dictée pour une syllabe, et un petit lot reste sous le pire annoncé. Une phrase dont on
+        # dicte un mot reste dictée : le contrôle devine, il ne décide pas de revenir au texte normal.
+        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] in ("ba", "Touche la petite aiguille.", "Les coquilles d'œuf.")])
+        self.ecrire(f"{a}/voix/prononciation-google.json", {"dictees": {"œuf": "œf"}})
+        sortie = self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertLess(self.recu()[0], int(re.search(r"([\d ]+) au pire", sortie).group(1).replace(" ", "")))
+        recus = [c for _v, c, _code in self.google.recus]
+        self.assertEqual({c: recus.count(c) for c in recus}, {"Je dis": 1, "ba": 3, '<speak><phoneme alphabet="ipa" ph="ba">ba</phoneme></speak>': 3, "Touche la petite aiguille.": 3,
+                                                              '<speak>Les coquilles <phoneme alphabet="ipa" ph="dœf">d\'œuf</phoneme>.</speak>': 3})
+        self.assertEqual(len(self.lire(f"{a}/voix/rapport.json")["a_revoir"]), 3)
+        self.google.recus.clear(); self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertEqual(self.google.recus, [])
+
+    def test_une_voix_toujours_pareille_n_est_pas_redemandee(self):
+        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] == "Touche la petite aiguille."])
+        self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1", VOIX_GOOGLE="fr-FR-Wavenet-F"); self.assertEqual(len(self.google.recus), 2)
+
+    def test_sans_github(self):
+        a = f"{self.dossier}/a"; self.git("a", "remote", "set-url", "origin", f"{self.dossier}/nulle-part.git")
+        for options in ((), ("--envoyer",)): self.assertRegex(self.lancer(a, "generer.py", *options, code=1), r"^Arrêt\. GitHub ne répond pas")
+        self.assertEqual(self.google.entetes, [])
+
+    def test_avant_un_long_arret(self):
+        a = f"{self.dossier}/a"; self.google.pannes = [200] * 45 + [403]; self.lancer(a, "generer.py", "--envoyer", code=1); self.google.pannes = []
+        for combien in (40, 0): self.assertIn(f"{combien} clips mis à l'abri", self.lancer(a, "generer.py", "--abri"))
+        b = self.session("b"); n = len(self.clips()) - 1
+        sortie = self.lancer(b, "generer.py"); self.assertIn("40 clips repris de la branche voix-google-en-cours", sortie); self.assertIn(f"{n - 40} clips à faire", sortie)
+        self.assertIn("Pack de Google terminé", self.lancer(b, "generer.py", "--envoyer")); self.assertEqual((len(self.index(b)["clips"]), self.compte()), (n + 1, (2, 0, *self.recu())))
+
+    def test_les_oublis(self):
+        a = f"{self.dossier}/a"
+        self.assertIn("il manque VOIX_MOTEUR=google", self.lancer(a, "generer.py", "--envoyer", code=1, VOIX_MOTEUR=None))
+        for oubli in ("VOIX_GOOGLE", "VOIX_DEBIT"): self.assertIn("Il manque la voix ou son débit", self.lancer(a, "generer.py", "--envoyer", code=1, **{oubli: None}))
+        self.assertIn("Voix refusée", self.lancer(a, "generer.py", code=1, VOIX_GOOGLE="fr-FR-Polyglot-1"))
+        for options in (("--envoie",), ("--abri", "--envoyer")): self.assertIn("Arrêt. Options", self.lancer(a, "generer.py", *options, code=1))
+        self.assertEqual((self.google.recus, os.path.exists(f"{a}/public")), ([], False))
+
+
+class LeBanc(Atelier):
+    def clips(self): return self.lire(f"{RACINE}/voix/clips.json")
+    def garnir(self, a): os.symlink(f"{RACINE}/public", f"{a}/public")
+
+    def test_a_l_aveugle_de_bout_en_bout(self):
+        a = f"{self.dossier}/a"; self.google.refuser = lambda voix, contenu: "Chirp" in voix and "<phoneme" in contenu
+        self.assertIn("Essai à blanc", self.lancer(a, "banc.py")); self.assertIn("pas assez de gratuit ce mois-ci pour chirp3-hd.", self.lancer(a, "banc.py", "--envoyer", code=1, ESSAI_PLAFOND="2000")); self.assertEqual(self.google.entetes, [])
+        self.google.pannes = [400]; self.assertRegex(self.lancer(a, "banc.py", "--envoyer", code=1), r"^Vrai Google[^$]*\nArrêt\. Google refuse \(400\)[^\n]*Au centre de tri[^\n]*\n$"); self.google.pannes = []
+        sortie = self.lancer(a, "banc.py", "--envoyer"); self.assertEqual(self.compte(), (2, 0, *self.recu())); noms = re.compile(r"chirp|leda|studio|wavenet|neural|supertonic|google cloud", re.I)
+        montre = sortie[sortie.index("À donner avec la page"):]; self.assertNotRegex(montre, noms); self.assertNotRegex(sortie, "(?i)refus|envoyés|comptés|restants")
+        page = open_texte(f"{a}-banc/page.html"); mesures = open_texte(f"{a}-banc/mesures.json")
+        for texte in (mesures, re.sub(r"[A-Za-z0-9+/=]{40,}", "", page)): self.assertFalse(re.search(r"(?i)fr-FR|leda|studio-|wavenet|supertonic", texte), "un nom de voix se lit")
+        self.assertEqual({k for m in json.loads(mesures).values() for k in m}, {"phrases"}, "ni variation, ni débit, ni refus")
+        d = json.loads(re.search(r"^const D = (.*);$", page, re.M).group(1).replace("<\\/", "</")); cle = self.lire(f"{a}-banc/cle.json")
+        self.assertEqual((d["lettres"], len(d["phrases"]), len(d["prises"])), (list("ABCD"), 26, 11))
+        lettre = {c["voix"]: l for l, c in cle.items()}; leda, actuelle = lettre[self.VOIX], next(l for v, l in lettre.items() if v.startswith("Supertonic"))
+        for p in d["phrases"]:
+            self.assertTrue(all(p["sons"].values()) and all(p["dictees"].values()), "aucune lame grisée")
+            if p["dictee"]:  # la balise refusée, et la voix actuelle, rejouent le texte normal : rien ne les distingue à l'écran
+                self.assertEqual([l for l in "ABCD" if p["dictees"][l] == p["sons"][l]], sorted((leda, actuelle)), p["texte"])
+        for p in d["prises"]: self.assertEqual({l: len(x) for l, x in p["sons"].items()}, dict.fromkeys("ABCD", 4))
+        # La voix actuelle : le clip publié, pas une copie réencodée.
+        index = self.index(a); paquet, debut, longueur, _ms = index["clips"][next(c["key"] for c in self.clips() if c["say"] == "ba")]
+        with open(f"{a}/public/voix/{index['paquets'][paquet]['nom']}", "rb") as f: f.seek(debut); self.assertTrue(base64.b64decode(next(p for p in d["phrases"] if p["texte"] == "ba")["sons"][actuelle]) == f.read(longueur))
+        # Relancer ne redemande rien, refus compris, et garde les lettres.
+        avant = len(self.google.recus); self.lancer(a, "banc.py", "--envoyer"); self.assertEqual((len(self.google.recus), {l: c["voix"] for l, c in self.lire(f"{a}-banc/cle.json").items()}), (avant, {l: c["voix"] for l, c in cle.items()}))
+        # Après son choix, même sur une autre machine : la page suffit.
+        montree = self.lancer(a, "banc.py", "--cle"); self.assertRegex(montree, rf"{leda} = {self.VOIX} .*refusée 18"); self.assertRegex(montree, rf"{lettre['fr-FR-Wavenet-F']} = fr-FR-Wavenet-F .*± 0.0 %.*toujours pareille")
+        self.assertEqual(self.lancer(a, "banc.py", f"--cle={a}-banc/page.html", VOIX_BANC=f"{self.dossier}/ailleurs"), montree)
+        self.assertIn("Arrêt. Options", self.lancer(a, "banc.py", "--envoyer", "--cle", code=1))
+
+
+def open_texte(chemin):
+    with open(chemin, encoding="utf-8") as f: return f.read()
+
+
+if __name__ == "__main__":
+    unittest.main()

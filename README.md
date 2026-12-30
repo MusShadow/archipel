@@ -1181,6 +1181,24 @@ Cinq retours du propriétaire (29 décembre), puis un dernier passage sur toute 
 - Relecture indépendante, deux passages : huit défauts vérifiés dans Chrome, tous corrigés, avec un test chacun.
 - Pas vérifié : un vrai iPad, et l'écoute des nouveaux enregistrements par une oreille humaine.
 
+## Une autre voix pour Plume ? Les outils de l'essai (30 décembre 2026)
+
+Le propriétaire veut essayer une voix de Google Cloud, à 0 €. **Rien ne change dans l'appli** : même voix, même pack, et l'iPad n'appelle
+jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
+
+- **Un deuxième moteur** pour `scripts/voix/generer.py` (`VOIX_MOTEUR=google`), à côté de Supertonic, qui reste celui par défaut. Même contrôle par
+  reconnaissance vocale, même pack, même découpage par île ; les clips déjà publiés avec la même voix sont repris, jamais redemandés.
+- **Un compteur de caractères** (`scripts/voix/compteur.py`) : jamais plus de 90 % du gratuit du mois, et rien ne part sans une tranche déjà
+  réservée sur GitHub. Il a sa propre branche, `compteur-google`, à l'écart du code : aucune commande git sur le projet ne le fait reculer. **Ne pas
+  l'effacer.** Il se tient à jour tout seul. Sans l'option `--envoyer`, tout est un essai à blanc.
+- **Un banc d'écoute à l'aveugle** (`scripts/voix/banc.py`) : 26 phrases de l'appli, six voix de Google et la voix actuelle, de A à G.
+- **Aucune clé** dans le dépôt ni dans la session qui fabrique la voix, et seules les phrases de `voix/clips.json` peuvent partir.
+- **Vérifié** : 64 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 8 tests de bout en bout du
+  moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
+  moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
+  vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. **Pas encore vérifié** : un
+  vrai appel à Google, qui se fera dans la session du banc d'écoute.
+
 ## Retours de test sur iPad (novembre 2026)
 
 - **Fêtes de réussite** (`src/fete.ts`) : après chaque bonne réponse, un grand message coloré avec le prénom de l'enfant
@@ -1290,10 +1308,11 @@ python3 tests/e2e/voix_ecrans.py            # tout le reste : les écrans hors d
 ```
 
 `generer.py` reprend tels quels les clips du pack publié (voir `voix/pack.json`) et ne fabrique que les nouveaux.
-Prérequis et modèles : en tête du script (sherpa-onnx 1.13, ffmpeg, modèles téléchargés depuis les versions publiées
-de sherpa-onnx sur GitHub). Chaque clip est contrôlé par une reconnaissance vocale qui compare les sons attendus et
+Prérequis et modèles : `bash scripts/voix/installer.sh` les installe (sherpa-onnx 1.13, ffmpeg, modèles téléchargés depuis les
+versions publiées de sherpa-onnx sur GitHub, empreintes vérifiées). Chaque clip est contrôlé par une reconnaissance vocale qui compare les sons attendus et
 entendus ; un clip raté est refait, et ceux qui restent douteux sont listés dans `voix/rapport.json`.
 Les écritures des syllabes dites seules (« pu », « sue »…) sont dans `voix/prononciation.json`.
+L'essai d'une voix de Google Cloud a son mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
 
 ### Illustrations, imagier et vitrine (v2)
 
@@ -1351,7 +1370,7 @@ embarquées, gardées hors ligne par le service worker).
 | `src/stories.ts` | Histoires sur mesure : demande à Claude, lecture de la réponse, repérage des mots difficiles |
 | `src/services.ts` | Stockage local, voix (pack de voix naturelle, synthèse de l'appareil en secours), sons synthétisés, sons des instruments et concert |
 | `src/voix.ts` | Voix naturelle, partie texte (sans DOM, testée) : mots et clés, prénom retiré, plan de lecture en clips, débit |
-| `scripts/voix/` | Inventaire des phrases, liste des clips, génération et contrôle du pack de voix |
+| `scripts/voix/` | Inventaire des phrases, liste des clips, génération et contrôle du pack de voix ; l'essai de la voix de Google (`docs/voix-google.md`) |
 | `public/voix/` | Le pack de voix publié : index et paquets audio (noms à empreinte) |
 | `src/design/` | Système de design de la v2 : jetons (couleurs, textes, espacements, ombres, mouvements) et composants album |
 | `src/iles.ts` | Écrans d'île extensibles : quartiers, six emplacements, lieux et étiquettes |

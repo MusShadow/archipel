@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quelle voix pour Plume ?</title>
+<meta name="banc" content="%SECRET%">
+<!-- Modèle de la page d'écoute : banc.py y met les sons, les polices et Plume. Les sept lames ont les couleurs des îles. -->
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 700; src: url(data:font/woff2;base64,%BALOO%) format("woff2"); }
+@font-face { font-family: Andika; font-weight: 400; src: url(data:font/woff2;base64,%ANDIKA%) format("woff2"); }
+:root { --mer: #DDF1F4; --creux: #C3E4E9; --encre: #1F2A3D; --douce: #48566B; --trait: #9CC9D1; --action: #12737B; --sur-action: #FFFFFF; }
+@media (prefers-color-scheme: dark) { :root { --mer: #0F2C38; --creux: #1A4150; --encre: #EAF5F7; --douce: #A9C6CE; --trait: #37606E; --action: #7FD3DC; --sur-action: #0B2530; } }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; background: var(--mer); color: var(--encre); font: 400 17px/1.5 Andika, system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+button, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; }
+.page { max-width: 620px; min-height: 100dvh; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 16px max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; }
+
+header { display: flex; align-items: center; gap: 12px; }
+header img { width: 64px; height: 64px; object-fit: contain; flex: none; }
+@media (prefers-color-scheme: dark) { header img { padding: 5px; border-radius: 50%; background: #DDF1F4; } }
+h1 { margin: 0; font: 700 25px/1.1 "Baloo 2", system-ui, sans-serif; text-wrap: balance; }
+.mode-d-emploi { margin: 10px 0 0; color: var(--douce); }
+
+/* Les lames restent à la même place d'une phrase à l'autre : c'est le texte qui grandit vers le haut. */
+.scene { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px 0 14px; }
+.scene.bilan { justify-content: flex-start; }
+.repere { display: flex; justify-content: space-between; gap: 12px; margin: 0; color: var(--douce); }
+.phrase { margin: 6px 0 18px; font-size: clamp(23px, 6.6vw, 32px); line-height: 1.35; text-wrap: pretty; min-height: 2.7em; display: flex; align-items: center; }
+.phrase.longue { font-size: clamp(20px, 5.4vw, 25px); }
+
+.choix { display: flex; margin: 0 0 18px; border: 2px solid var(--trait); border-radius: 10px; overflow: hidden; }
+.choix button { flex: 1; min-height: 44px; padding: 4px 6px; border: 0; background: none; line-height: 1.2; }
+.choix button + button { border-left: 2px solid var(--trait); }
+.choix button[aria-pressed="true"] { background: var(--encre); color: var(--mer); }
+
+/* Le carillon : une lame par voix, de la plus longue à la plus courte. Elle se remplit pendant que la voix parle. */
+.carillon { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; margin: 0; padding: 0; list-style: none; }
+.lame { position: relative; width: 100%; height: calc(172px - var(--n) * 9px); padding: 0; border: 0; border-radius: 9px 9px 5px 5px; overflow: hidden; background: var(--couleur); color: #FFFFFF; font: 700 25px/1 "Baloo 2", system-ui, sans-serif; }
+.lame::before { content: ""; position: absolute; left: 50%; top: 13px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: rgba(255, 255, 255, .55); }
+.lame::after { content: ""; position: absolute; inset: 0; background: rgba(8, 20, 34, .34); transform: scaleY(var(--avance, 0)); transform-origin: bottom; }
+.lame span { position: absolute; left: 0; right: 0; bottom: 14px; z-index: 1; }
+.lame.joue { box-shadow: 0 0 0 3px var(--mer), 0 0 0 6px var(--couleur); }
+.lame:disabled { cursor: default; }
+.prises { position: absolute; z-index: 1; left: 0; right: 0; top: 34px; display: grid; gap: 5px; justify-items: center; }
+.prises i { width: 14px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .45); }
+.prises i.faite { background: #FFFFFF; }
+.coeur { width: 100%; height: 46px; margin-top: 4px; padding: 0; border: 0; background: none; color: var(--douce); }
+.coeur svg { width: 26px; height: 26px; display: block; margin: auto; fill: none; stroke: currentColor; stroke-width: 2.2; }
+.coeur[aria-pressed="true"] { color: var(--encre); }
+.coeur[aria-pressed="true"] svg { fill: currentColor; }
+
+.a-la-suite { align-self: flex-start; margin-top: 8px; min-height: 44px; padding: 6px 2px; border: 0; background: none; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--trait); }
+nav { display: grid; grid-template-columns: 1fr 1.5fr; gap: 10px; }
+nav button, .copier { min-height: 54px; border-radius: 12px; border: 2px solid var(--trait); background: none; font: 700 19px/1.1 "Baloo 2", system-ui, sans-serif; }
+nav button.suite, .copier { border-color: var(--action); background: var(--action); color: var(--sur-action); }
+nav button:disabled { opacity: .4; cursor: default; }
+.vers-notes { width: 100%; min-height: 44px; margin-top: 6px; border: 0; background: none; color: var(--douce); }
+
+h2 { margin: 0 0 4px; font: 700 23px/1.2 "Baloo 2", system-ui, sans-serif; }
+.bilan .lame { height: calc(44px + var(--part) * 130px); }
+.bilan .lame::before { display: none; }
+.bilan .nombre { display: block; text-align: center; font: 700 20px/1.6 "Baloo 2", system-ui, sans-serif; }
+textarea { width: 100%; min-height: 104px; margin: 6px 0 14px; padding: 12px; border: 2px solid var(--trait); border-radius: 10px; background: transparent; }
+label { display: block; margin-top: 22px; }
+.copier { width: 100%; }
+.dit { min-height: 1.5em; margin: 10px 0 0; color: var(--douce); }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: no-preference) { .lame.joue { animation: tinte .28s ease-out; } @keyframes tinte { 30% { transform: translateY(3px); } } }
+@media (min-width: 560px) { body { font-size: 18px; } .carillon { gap: 10px; } h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <header><img src="data:image/webp;base64,%PLUME%" alt=""><h1>Quelle voix pour Plume ?</h1></header>
+  <p class="mode-d-emploi" id="mode">Sept voix mélangées, dont celle d'aujourd'hui. Touche une lame pour l'écouter, et donne un cœur à toutes celles qui te plaisent.</p>
+
+  <section class="scene" id="ecoute" aria-live="polite">
+    <p class="repere"><span id="groupe"></span><span id="ou"></span></p>
+    <p class="phrase" id="phrase"></p>
+    <div class="choix" id="choix" hidden><button type="button" data-d="0">Texte normal</button><button type="button" data-d="1">Prononciation dictée</button></div>
+    <ul class="carillon" id="carillon"></ul>
+    <button type="button" class="a-la-suite" id="tout">Écouter les sept à la suite</button>
+  </section>
+
+  <section class="scene bilan" id="notes" hidden>
+    <h2>Tes cœurs</h2>
+    <p class="repere" id="resume"></p>
+    <ul class="carillon" id="barres"></ul>
+    <label for="mot">Un mot sur une voix ?</label>
+    <textarea id="mot" placeholder="La C est trop rapide, la E avale les fins de mots…"></textarea>
+    <button type="button" class="copier" id="copier">Copier mes notes</button>
+    <p class="dit" id="dit" role="status"></p>
+  </section>
+
+  <nav><button type="button" id="avant">Avant</button><button type="button" class="suite" id="apres">Phrase suivante</button></nav>
+  <button type="button" class="vers-notes" id="vers">Voir mes notes</button>
+</main>
+<script>
+const D = /*DONNEES*/null;
+const COULEURS = ["#236EC5", "#BB4816", "#12737B", "#7959C6", "#007D4B", "#976100", "#BC3C77"];
+const COEUR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.6 3.5 9.4A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.5c0 6.2-8.5 11.1-8.5 11.1Z"/></svg>';
+const $ = (id) => document.getElementById(id);
+const ECRANS = [...D.phrases.map((p) => ({ ...p, prises: false })), ...D.prises.map((p) => ({ groupe: "La même phrase, quatre fois", texte: p.texte, sons: p.sons, prises: true }))];
+const CLE = `banc-plume-${D.banc}`;
+let etat = { i: 0, coeurs: {}, mot: "" }, dictee = false, aux = false;
+try { etat = { ...etat, ...JSON.parse(localStorage.getItem(CLE) ?? "{}") }; } catch { /* page ouverte sans mémoire : les notes durent le temps de la visite */ }
+const garder = () => { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch { /* idem */ } };
+
+// ---------- Son ----------
+let ctx = null, source = null, tour = 0;
+const tampons = new Map();
+async function decoder(b64) {
+  if (!tampons.has(b64)) tampons.set(b64, ctx.decodeAudioData(Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)).buffer));
+  return tampons.get(b64);
+}
+function taire() {
+  tour++;
+  try { source?.stop(); } catch { /* déjà fini */ }
+  source = null;
+  for (const l of document.querySelectorAll(".lame")) { l.classList.remove("joue"); l.style.removeProperty("--avance"); l.querySelectorAll(".prises i").forEach((i) => i.classList.remove("faite")); }
+}
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+async function dire(b64, lame, t) {
+  const son = await decoder(b64);
+  if (t !== tour) return;
+  const debut = ctx.currentTime;
+  source = ctx.createBufferSource(); source.buffer = son; source.connect(ctx.destination); source.start();
+  const fini = new Promise((r) => { source.onended = r; });
+  (function avancer() {
+    if (t !== tour) return;
+    const p = Math.min(1, (ctx.currentTime - debut) / son.duration);
+    lame.style.setProperty("--avance", p); if (p < 1) requestAnimationFrame(avancer);
+  })();
+  await fini;
+}
+const sonsDe = (e, l) => (e.prises ? e.sons[l] : [(dictee && e.dictee ? e.dictees : e.sons)[l]]);
+async function jouer(l, t) {
+  const lame = document.querySelector(`#carillon .lame[data-l="${l}"]`), sons = sonsDe(ECRANS[etat.i], l);
+  lame.classList.add("joue");
+  for (let k = 0; k < sons.length && t === tour; k++) {
+    if (k) await attendre(380);
+    if (t !== tour) return;
+    await dire(sons[k], lame, t);
+    if (t === tour) lame.querySelectorAll(".prises i")[k]?.classList.add("faite");
+  }
+  if (t === tour) { lame.classList.remove("joue"); lame.style.removeProperty("--avance"); }
+}
+function preparer() {
+  // Sans cela, un iPhone ou un iPad en mode silencieux coupe le son des pages (même réglage que dans l'appli).
+  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { /* ancien Safari */ }
+  ctx ??= new (window.AudioContext ?? window.webkitAudioContext)(); if (ctx.state !== "running") void ctx.resume();
+}
+async function toutes() {
+  preparer(); taire(); const t = tour;
+  for (const l of D.lettres) { if (t !== tour) return; await jouer(l, t); await attendre(450); }
+}
+
+// ---------- Écrans ----------
+const aimees = (i) => etat.coeurs[i] ?? [];
+const totaux = () => Object.fromEntries(D.lettres.map((l) => [l, Object.values(etat.coeurs).filter((x) => x.includes(l)).length]));
+function lame(l, n, dedans = "") { return `<button type="button" class="lame" data-l="${l}" style="--n:${n};--couleur:${COULEURS[n]}">${dedans}<span>${l}</span></button>`; }
+function montrer() {
+  taire();
+  $("ecoute").hidden = aux; $("notes").hidden = !aux; $("mode").hidden = aux || etat.i > 0;
+  $("vers").textContent = aux ? "Revenir aux phrases" : "Voir mes notes"; $("avant").parentElement.hidden = aux;
+  if (aux) return bilan();
+  const e = ECRANS[etat.i];
+  $("groupe").textContent = e.groupe; $("ou").textContent = `${etat.i + 1} sur ${ECRANS.length}`;
+  $("phrase").textContent = `« ${e.texte} »`; $("phrase").classList.toggle("longue", e.texte.length > 60);
+  $("choix").hidden = !e.dictee;
+  for (const b of $("choix").children) b.setAttribute("aria-pressed", String((b.dataset.d === "1") === dictee));
+  $("carillon").innerHTML = D.lettres.map((l, n) => {
+    const sons = sonsDe(e, l), coups = e.prises ? `<div class="prises">${sons.map(() => "<i></i>").join("")}</div>` : "";
+    return `<li>${lame(l, n, coups).replace("<button", `<button aria-label="Écouter la voix ${l}"`)}<button type="button" class="coeur" data-c="${l}" aria-label="J'aime la voix ${l}" aria-pressed="${aimees(etat.i).includes(l)}">${COEUR}</button></li>`;
+  }).join("");
+  $("avant").disabled = etat.i === 0;
+  $("apres").textContent = etat.i === ECRANS.length - 1 ? "Mes notes" : "Phrase suivante";
+}
+function bilan() {
+  const t = totaux(), max = Math.max(1, ...Object.values(t)), vues = Object.values(etat.coeurs).filter((x) => x.length).length;
+  $("resume").textContent = vues ? `Cœurs donnés sur ${vues} phrase${vues > 1 ? "s" : ""}, sur ${ECRANS.length}.` : "Aucun cœur pour l'instant : reviens aux phrases et touche les cœurs sous les lames.";
+  $("barres").innerHTML = D.lettres.map((l, n) => `<li><span class="nombre">${t[l]}</span>${lame(l, n).replace("<button", '<button tabindex="-1" disabled').replace("--n:", `--part:${t[l] / max};--n:`)}</li>`).join("");
+  $("mot").value = etat.mot; $("dit").textContent = "";
+}
+function aller(i) { etat.i = Math.max(0, Math.min(ECRANS.length - 1, i)); dictee = false; garder(); montrer(); }
+function texteDesNotes() {
+  const t = totaux(), par = Object.entries(etat.coeurs).filter(([, x]) => x.length).map(([i, x]) => `- ${ECRANS[i].texte}${ECRANS[i].prises ? " (quatre fois)" : ""} : ${[...x].sort().join(", ")}`);
+  return [`Banc d'écoute de Plume. Cœurs : ${D.lettres.map((l) => `${l} ${t[l]}`).join(", ")}.`, etat.mot.trim() && `Remarques : ${etat.mot.trim()}`, par.length && `Par phrase :\n${par.join("\n")}`].filter(Boolean).join("\n");
+}
+
+$("carillon").addEventListener("click", (ev) => {
+  const l = ev.target.closest(".lame"), c = ev.target.closest(".coeur");
+  if (l) { const encore = l.classList.contains("joue"); preparer(); taire(); if (!encore) void jouer(l.dataset.l, tour); }
+  if (c) {
+    const x = new Set(aimees(etat.i)); x.has(c.dataset.c) ? x.delete(c.dataset.c) : x.add(c.dataset.c);
+    etat.coeurs[etat.i] = [...x]; c.setAttribute("aria-pressed", String(x.has(c.dataset.c))); garder();
+  }
+});
+$("choix").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) { dictee = b.dataset.d === "1"; montrer(); } });
+$("tout").addEventListener("click", () => void toutes());
+$("avant").addEventListener("click", () => aller(etat.i - 1));
+$("apres").addEventListener("click", () => { if (etat.i === ECRANS.length - 1) { aux = true; montrer(); } else aller(etat.i + 1); scrollTo(0, 0); });
+$("vers").addEventListener("click", () => { aux = !aux; montrer(); scrollTo(0, 0); });
+$("mot").addEventListener("input", () => { etat.mot = $("mot").value; garder(); });
+$("copier").addEventListener("click", async () => {
+  const texte = texteDesNotes();
+  try { await navigator.clipboard.writeText(texte); }
+  catch { const z = $("mot"), avant = z.value; z.value = texte; z.select(); const ok = document.execCommand("copy"); z.value = avant; if (!ok) { z.value = texte; z.select(); $("dit").textContent = "La copie est bloquée ici : le texte est sélectionné, copie-le à la main."; return; } }
+  $("dit").textContent = "Notes copiées. Colle-les dans ta conversation avec Claude.";
+});
+addEventListener("keydown", (ev) => {
+  if (aux || ev.target.matches("textarea") || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  const l = ev.key.toUpperCase();
+  if (D.lettres.includes(l)) document.querySelector(`#carillon .lame[data-l="${l}"]`)?.click();
+  else if (ev.key === "ArrowRight") $("apres").click();
+  else if (ev.key === "ArrowLeft" && etat.i) $("avant").click();
+});
+montrer();
+</script>
+</body>
+</html>
