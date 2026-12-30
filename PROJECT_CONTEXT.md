@@ -165,7 +165,7 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 558 clips en 10 fichiers (107,3 Mo) ;
 1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
 
-Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 66 tests en Python, et 16 de
+Avec les outils de l'essai de la voix de Google (30 décembre) : 1 191 tests unitaires (58 fichiers ; l'un d'eux lance 66 tests en Python, et 17 de
 plus quand les outils de la voix sont installés), types vérifiés. Aucun écran, aucune image, aucune phrase, aucun son ne change : les parcours de
 bout en bout n'ont pas été rejoués.
 
@@ -1282,7 +1282,7 @@ Durées mesurées le 9 décembre 2026 dans l'environnement cloud de Claude (le 1
 | Commande | Ce qu'elle vérifie | Durée |
 | --- | --- | --- |
 | `bun install --frozen-lockfile` | dépendances de développement | quelques secondes |
-| `bun test` | 1 190 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis, métiers) | environ 8 min (une de plus avec les outils de la voix) |
+| `bun test` | 1 191 tests unitaires (moteur, contenus, voix, activités, données, tracé, sons, corps, espace, temps, miroir, orchestre, casse-têtes, défis, métiers) | environ 8 min (une de plus avec les outils de la voix) |
 | `tsc --noEmit -p .` (la CI : `npx -p typescript@7.0.2 tsc --noEmit -p .`) | types | environ 1 s |
 | `bun run build` puis `git status` | `dist/` à jour (à committer) | environ 1 s |
 | `bash scripts/e2e.sh` | les 35 parcours de bout en bout, l'un après l'autre (ouvrent `dist/index.html` : construire avant) | environ 160 min (dont `metiers` 15 min, `cassetetes` 18 min, `defis` 15 min, `vivant` 13 min, `temps` 15 min, `orchestre` 6 min, `miroir` 7 min, `voix_ecrans` 6 min, `espace` 9 min, `corps` 8 min, `intrus` 8 min, `jeux` 5 min et `sons` 4 min) |

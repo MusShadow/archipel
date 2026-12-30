@@ -175,6 +175,15 @@ class LePack(Atelier):
         self.assertEqual(len(self.lire(f"{a}/voix/rapport.json")["a_revoir"]), 3)
         self.google.recus.clear(); self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertEqual(self.google.recus, [])
 
+    def test_les_memes_mots_ecrits_autrement(self):
+        # La reconnaissance vocale écrit à sa façon des mots bien entendus : ils comptent pour justes. Un autre nombre, non.
+        justes = {"Cherche le onze.": "Cherche le 11.", "Août, c'est en été.": "Aout, c'est en été.", "Voilà le tee-shirt en entier.": "Voilà le t-shirt en entier.", "C'est le dix-sept.": "C'est le 17.",
+                  "Il est vingt heures quarante.": "Il est 20h40.", "Touche le soixante et onze.": "Touche le 71.", "Touche le quatre-vingt-onze.": "Touche le 91.", "Quatre-vingts.": "80."}
+        faux = {"Cherche le onze.": "Cherche le 12.", "C'est le dix-sept.": "C'est le 16.", "Touche le soixante et onze.": "Touche le 61.", "Touche la petite aiguille.": "Touche la petite anguille."}
+        code = "import json, sys; sys.path.insert(0, sys.argv.pop(1)); paires = json.loads(sys.argv.pop(1)); import generer as g; print(json.dumps([round(g.per(g.expected_of(a), b), 2) for a, b in paires]))"
+        notes = lambda d: json.loads(subprocess.run([sys.executable, "-c", code, ICI, json.dumps(list(d.items()))], capture_output=True, text=True, check=True, env={k: v for k, v in os.environ.items() if not k.startswith("VOIX_")}).stdout)
+        self.assertEqual(dict(zip(justes, notes(justes))), dict.fromkeys(justes, 0.0)); self.assertGreater(min(notes(faux)), 0.08)
+
     def test_un_silence_ou_une_syllabe_jamais_entendue_se_redemande(self):
         a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] == "an"]); vides = []
         self.google.parler = lambda voix, contenu, debit: vides.append(contenu) or (b"\x20\x02" * 4000 if contenu == "an" and len(vides) < 3 else son(voix, contenu, debit))  # un souffle, à 0,017

@@ -193,9 +193,10 @@ _UN = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize 
 def _mots(n, feminin=False):
     un = "une" if feminin else "un"
     if n < 20: return un if n == 1 else _UN[n]
-    if n > 59: return str(n)
-    d, u = ["vingt", "trente", "quarante", "cinquante"][n // 10 - 2], n % 10
-    return d if not u else f"{d} et {un}" if u == 1 else f"{d}-{_UN[u]}"
+    if n > 99: return str(n)
+    d, u = (["vingt", "trente", "quarante", "cinquante", "soixante"][n // 10 - 2], n % 10) if n < 70 else ("soixante", n - 60) if n < 80 else ("quatre-vingt", n - 80)
+    if not u: return d + "s" * (n == 80)
+    return d + (" et " if u in (1, 11) and n < 80 else "-") + (un if u == 1 else _UN[u])
 HEURE = re.compile(r"\b(\d{1,2}) ?(?:heures?|h)(?: ?(\d{1,2}))?\b")
 def lectures(t):
     m = HEURE.search(t)
@@ -205,9 +206,14 @@ def lectures(t):
     lues = [dit(h) if not mn else f"{dit(h)} {_mots(mn)}"] + ([f"{dit(h)} et quart"] if mn == 15 else [f"{dit(h)} et demie"] if mn == 30 else [f"{dit(h % 24 + 1)} moins le quart"] if mn == 45 else [])
     return [t[: m.start()] + x + y for x in lues for y in lectures(t[m.end():])]
 
+def relue(t):
+    """Ce que la reconnaissance a entendu, écrit comme le texte de l'appli : « le 11 » → « le onze », « Aout » → « Août »."""
+    t = re.sub(r"\b\d{1,2}\b", lambda m: _mots(int(m[0])), t)
+    return fix_text(re.sub(r"\bt-shirt", "tee-shirt", re.sub(r"\b([Aa])out\b", r"\1oût", t)))
+
 def per(expected_ph, heard_text):
     r = canon(expected_ph)
-    return min(dist(r, canon(phon(x)) if x else "") for x in lectures(heard_text)) / max(1, len(r))
+    return min(dist(r, canon(phon(y)) if y else "") for x in lectures(heard_text) for y in {x, relue(x)}) / max(1, len(r))
 
 _carrier = None
 def carrier():
