@@ -1196,7 +1196,7 @@ jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs
 - **Une syllabe muette ne passe plus pour bonne** : au vrai, Chirp 3 HD ne dit souvent rien quand une syllabe est seule. Un tel son est reconnu,
   redemandé, et signalé « à revoir » s'il reste muet.
 - **Aucune clé** dans le dépôt ni dans la session qui fabrique la voix, et seules les phrases de `voix/clips.json` peuvent partir.
-- **Vérifié** : 66 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 22 tests de bout en bout du
+- **Vérifié** : 66 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 23 tests de bout en bout du
   moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
   moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
   vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. Au vrai, deux écoutes : la clé

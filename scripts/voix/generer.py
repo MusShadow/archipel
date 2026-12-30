@@ -381,18 +381,20 @@ def mal_entendu(clip, per): return per > (0.2 if clip["words"] <= 2 else 0.15)
 
 _oreille2 = None
 def deuxieme_ecoute(clip, mp3):
-    """(nombre de fautes, ce que la deuxième oreille a écrit) ; (0, None) pour une syllabe : seule, elle ne lui dit rien."""
+    """(nombre de fautes, ce que la deuxième oreille a écrit). Elle écoute chaque clip après une phrase du pack bien dite, et, s'il y a des fautes, après
+    « Ça commence par : » : une syllabe toute seule ne lui dirait rien."""
     global _oreille2
-    if se_dicte(clip): return 0, None
     if _oreille2 is None:
         try: _oreille2 = oreille.Oreille(sherpa(), MODELS, THREADS, sons_ecrits)
         except FileNotFoundError: raise compteur.Refus("Il manque la deuxième oreille : bash scripts/voix/installer.sh, puis relancer la même commande.") from None
-        for c in json.load(open(os.path.join(ROOT, "voix/clips.json"), encoding="utf-8")):
-            m = None if son_de(c) or not 4 <= c["words"] <= 7 else cached(c, None)
-            if m and not m["per"] and 1000 < m["ms"] < 1800 and _oreille2.commencer_par(_oreille2.lire(f"{CACHE}/{m['h']}.mp3"), attendus_ecrits(c)): break
+        clips = [c for c in json.load(open(os.path.join(ROOT, "voix/clips.json"), encoding="utf-8")) if not son_de(c)]
+        for debuts in ([c for c in clips if 4 <= c["words"] <= 7], [c for c in clips if c["say"] == "Ça commence par :"]):
+            for c in debuts:
+                m = cached(c, None)
+                if m and not m["per"] and 700 < m["ms"] < 1800 and _oreille2.commencer_par(_oreille2.lire(f"{CACHE}/{m['h']}.mp3"), attendus_ecrits(c)): break
     return _oreille2.ecouter(_oreille2.lire(mp3), attendus_ecrits(clip))
 
-def sons_ecrits(t): return canon(phon(relue(t)))
+def sons_ecrits(t): return canon(IPA.get(t) or phon(relue(t)))
 def attendus_ecrits(clip):
     seul = IPA.get(clip["say"].strip(" .,!?…").lower())
     return canon(seul) if seul else oreille.attendus(clip["say"], lambda t: canon(phon(fix_text(t))))
@@ -425,7 +427,7 @@ def make_google(clip, prises=3, refaire=False, refuse=None):
             if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte, trou, fautes, lu)
             if score <= assez and not sa_note[1] and fautes <= tolere: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
-        if best and (best[1] <= assez or not se_dicte(clip)): break
+        if best and (best[1] <= assez and best[7] <= tolere or not se_dicte(clip)): break
     sa_note, score, heard, y, sr, texte, trou, fautes, lu = best
     if ancien and not refuse and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"], ancien.get("blanc", 0), ancien.get("fautes", 0)) <= sa_note:
         json.dump({**ancien, "prises": prises}, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)

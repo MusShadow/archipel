@@ -45,7 +45,7 @@ class Oreille:
         d = os.path.join(modeles, MODELE)
         if not os.path.isdir(d): raise FileNotFoundError(d)
         self.asr = sherpa.OfflineRecognizer.from_omnilingual_asr_ctc(model=f"{d}/model.int8.onnx", tokens=f"{d}/tokens.txt", num_threads=fils)
-        self.sons_de, self.debut, self.sons_du_debut = functools.lru_cache(20000)(sons_de), None, ""
+        self.sons_de, self.debuts = functools.lru_cache(20000)(sons_de), []
 
     @staticmethod
     def lire(mp3):
@@ -54,18 +54,23 @@ class Oreille:
         p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", "-" if ou else mp3, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, **ou)
         return np.frombuffer(p.stdout, dtype=np.float32)
 
-    def ecrire(self, x):
+    def ecrire(self, x, debut=None):
         blanc = lambda s: np.zeros(int(16000 * s), np.float32); f = self.asr.create_stream()
-        f.accept_waveform(16000, np.concatenate([blanc(0.1), *([self.debut, blanc(0.2)] if self.debut is not None else []), x, blanc(0.15)])); self.asr.decode_stream(f)
+        f.accept_waveform(16000, np.concatenate([blanc(0.1), *([debut, blanc(0.2)] if debut is not None else []), x, blanc(0.15)])); self.asr.decode_stream(f)
         return f.result.text.strip()
 
     def commencer_par(self, x, attendus):
-        """La phrase dite avant chaque clip. Refusée si elle n'est pas entendue sans faute."""
-        self.debut, self.sons_du_debut = None, ""; juste = not fautes(attendus, self.ecrire(x), self.sons_de)
-        if juste: self.debut, self.sons_du_debut = x, attendus
+        """Une phrase dite avant chaque clip (la deuxième ne sert qu'aux clips mal entendus après la première). Refusée si elle n'est pas
+        entendue sans faute."""
+        juste = not fautes(attendus, self.ecrire(x), self.sons_de)
+        if juste: self.debuts.append((x, attendus))
         return juste
 
     def ecouter(self, x, attendus):
-        """(nombre de fautes, ce qu'elle a écrit)"""
-        lu = self.ecrire(x); n = fautes(self.sons_du_debut + attendus, lu, self.sons_de)
-        return n, lu
+        """(nombre de fautes, ce qu'elle a écrit), au mieux"""
+        mieux = None
+        for debut, sons in self.debuts or [(None, "")]:
+            lu = self.ecrire(x, debut); n = fautes(sons + attendus, lu, self.sons_de)
+            if mieux is None or n < mieux[0]: mieux = n, lu
+            if not n: break
+        return mieux

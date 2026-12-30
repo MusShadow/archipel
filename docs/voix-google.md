@@ -161,7 +161,7 @@ python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pou
   Bien dite d'abord, au bon rythme ensuite.
 - **La deuxième oreille** (`oreille.py`) écrit lettre à lettre ce qu'elle entend, là où la première devine : « tchat » pour « chat », que la première
   écrivait « chat ». Elle n'écrit pas les nombres, et se trompe un peu : une faute dans une phrase ne compte pas, deux la font
-  redemander. Les mots qu'elle entend de travers presque à chaque fois sont listés à la fin de `--ecoute` : les faire entendre au propriétaire, et dicter
+  redemander. Une syllabe seule, elle l'écoute après « Ça commence par : » : c'est elle qui a trouvé « lo » dit « L, O », et « bot » dit « botte ». Les mots qu'elle entend de travers presque à chaque fois sont listés à la fin de `--ecoute` : les faire entendre au propriétaire, et dicter
   ceux que la voix dit vraiment mal.
 - **Le ronflement est enlevé** (`sans_grondement`), pour couper le silence au bon endroit.
 - **Les phrases que le propriétaire refuse** : sa page d'écoute les donne (« - Le texte  [sa clé] »). Les mettre dans un fichier, une par ligne, puis
@@ -222,8 +222,11 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
   et le redemande ; s'il ne reste que cela, le clip est « à revoir ».
 - Une syllabe, ou un mot d'un ou deux sons (« an », « os »), peut aussi être lu comme des lettres : `generer.py` essaie trois fois le texte normal, puis
   trois fois la prononciation dictée.
-- L'alphabet phonétique que Google donne pour le français n'a ni le « y » de yaourt (`j`), ni le « ui » d'aiguille (`ɥ`), ni `w`, `ɲ` ou `ŋ`. Le banc
-  dira ce qu'elle en fait. Son « g » est la lettre ordinaire, pas le `ɡ` phonétique : le script s'en charge.
+- L'alphabet phonétique que Google donne pour le français n'a ni le « y » de yaourt (`j`), ni le « ui » d'aiguille (`ɥ`), ni `w`, `ɲ` ou `ŋ`. Le `w` marche
+  quand même : seul, « güiro » se disait « guiro » ; dicté, il se dit « gwiro » (mesuré sur le son). Son « g » est la lettre ordinaire, pas le `ɡ`
+  phonétique : le script s'en charge.
+- Des mots que la deuxième oreille écrit mal, mais que la voix dit bien : « plie » (« pis » une fois sur deux : le « l » y est très court, et le dicter n'y
+  change rien), « sac à dos », « tee-shirt », « didgeridoo », « essaie », « tambour ».
 - Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe.
 - Chirp 3 HD change à chaque prise : ± 12 % de durée, à nombre de sons et de pauses égal (3 842 phrases). Un clip n'est fait qu'une fois, mais d'une phrase à
   l'autre le rythme change.

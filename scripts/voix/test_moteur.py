@@ -278,6 +278,15 @@ class LePack(Atelier):
         self.deux_phrases(b, *[1.5] * 6); self.outil(b, "--envoyer"); self.outil(b, "--ecoute"); self.outil(b, "--reprise", "--envoyer"); self.assertEqual(self.demandes().count(dite), 6)
         revoir = self.lire(f"{b}/voix/rapport.json")["a_revoir"]; self.assertEqual([(f["key"], f["fautes"] > 1) for f in revoir], [(dite, True)]); self.assertTrue(revoir[0]["lu"].endswith("touche la tetite anguille"))
 
+    def test_une_syllabe_lue_comme_des_lettres_se_reprend(self):
+        # « lo », dit « L, O » en 0,6 seconde : la reconnaissance vocale n'a rien vu, la deuxième oreille lit « elle hau ». Dictée, la syllabe est bien dite.
+        a, dictee = f"{self.dossier}/a", '<speak><phoneme alphabet="ipa" ph="lo">lo</phoneme></speak>'; lues = json.dumps([["ça commence par", 0.8, 1.2], ["elle hau", 0.5, 0.8], ["lo", 0.2, 0.5]])
+        self.deux_phrases(a); self.ecrire(f"{a}/voix/clips.json", [{"key": t, "say": t, "text": t, "words": n, "pack": "commun", "fams": []} for t, n in (("Ça commence par :", 3), ("lo", 1))])
+        self.google.parler = lambda voix, contenu, debit: (8000 * np.sin(np.arange(int(SR * {"lo": 0.6, dictee: 0.3}.get(contenu, 0.9))) * 0.06)).astype("<i2").tobytes()
+        self.outil(a, "--envoyer", ESSAI_LU=lues); self.assertEqual(sorted(self.demandes()), ["lo", "Ça commence par :"]); self.assertAlmostEqual(self.duree(a, "lo"), 600, delta=40)
+        self.assertIn("1 à reprendre", self.outil(a, "--ecoute", ESSAI_LU=lues)); self.outil(a, "--reprise", "--envoyer", ESSAI_LU=lues)
+        self.assertEqual(self.demandes(), ["lo"] * 5 + [dictee]); self.assertAlmostEqual(self.duree(a, "lo"), 300, delta=40); self.assertEqual(self.lire(f"{a}/voix/rapport.json")["a_revoir"], [])
+
     def test_les_fautes_de_la_deuxieme_oreille(self):
         # Les sons d'un texte sont ici ses lettres, une consonne finale restant muette. Un nombre, qu'elle n'écrit pas, n'est jamais une faute.
         import oreille
