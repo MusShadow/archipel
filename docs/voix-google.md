@@ -211,7 +211,7 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 - Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe.
 - Chirp 3 HD change à chaque prise, la préférée autant que les autres : ± 19 % de durée en moyenne, silences mis à part. « Ça, c'est Vénus. » a
   duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme change. À côté de la voix actuelle, Sulafat n'est
-  presque jamais plus rapide (une prise sur 31, de 12 %). Elle est plus lente sur les petites phrases (× 1,4 à 1,6 sous deux secondes), et au même
+  presque jamais plus rapide (deux prises sur 31, de 12 % au plus). Elle est plus lente sur les petites phrases (× 1,4 à 1,6 sous deux secondes), et au même
   rythme au-delà de trois.
 - Elle retombe aussi, parfois, sur exactement le même son. `voix_google.py` ne croit donc une voix toujours pareille (et ne cesse de lui redemander un
   clip raté) qu'après dix phrases différentes redites à l'identique.
