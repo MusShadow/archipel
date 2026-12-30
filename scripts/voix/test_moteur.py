@@ -130,6 +130,7 @@ class LePack(Atelier):
         self.assertEqual(sorted(faits), sorted(set(faits)), "chaque phrase n'est demandée qu'une fois")
         self.assertEqual(self.compte(), (2, 0, *self.recu())); self.assertGreaterEqual(self.recu()[0], caracteres)
         index = self.index(a); self.assertEqual((index["voix"], index["vitesse"], len(index["clips"])), ("Google Cloud · Chirp3-HD-Leda", 0.95, n + 1))
+        self.assertIn("0 clips mis à l'abri", self.lancer(a, "generer.py", "--abri"))  # le pack les porte déjà
         # Une machine neuve, au lot suivant : les clips publiés sont repris tels quels, seuls les nouveaux partent.
         self.pousser(a); b = self.session("b"); nouveaux = [c for c in self.lire(f"{RACINE}/voix/clips.json") if c["words"] > 3][300:303]
         self.ecrire(f"{b}/voix/clips.json", self.clips() + nouveaux); avant = len(self.google.recus)
