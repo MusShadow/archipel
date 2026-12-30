@@ -160,8 +160,8 @@ python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pou
   autant de sons et de pauses (`ALLURE`, `VITE`, `LENT`), ou coupée d'un blanc en pleine phrase (`BLANC`), elle est redemandée, trois prises au plus.
   Bien dite d'abord, au bon rythme ensuite.
 - **La deuxième oreille** (`oreille.py`) écrit lettre à lettre ce qu'elle entend, là où la première devine : « tchat » pour « chat », que la première
-  écrivait « chat ». Elle n'écrit pas les nombres, et se trompe un peu : une faute dans une phrase ne compte pas, deux la font
-  redemander. Une syllabe seule, elle l'écoute après « Ça commence par : » : c'est elle qui a trouvé « lo » dit « L, O », et « bot » dit « botte ». Les mots qu'elle entend de travers presque à chaque fois sont listés à la fin de `--ecoute` : les faire entendre au propriétaire, et dicter
+  écrivait « chat ». Elle n'écrit pas les nombres, et se trompe un peu : une faute dans une phrase ne compte pas (sauf là où
+  l'enfant fabrique des syllabes), deux la font redemander. Une syllabe seule, elle l'écoute après « Ça commence par : » : c'est elle qui a trouvé « lo » dit « L, O », et « bot » dit « botte ». Les mots qu'elle entend de travers presque à chaque fois sont listés à la fin de `--ecoute` : les faire entendre au propriétaire, et dicter
   ceux que la voix dit vraiment mal.
 - **Le ronflement est enlevé** (`sans_grondement`), pour couper le silence au bon endroit.
 - **Les phrases que le propriétaire refuse** : sa page d'écoute les donne (« - Le texte  [sa clé] »). Les mettre dans un fichier, une par ligne, puis

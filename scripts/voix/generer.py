@@ -399,7 +399,10 @@ def attendus_ecrits(clip):
     seul = IPA.get(clip["say"].strip(" .,!?…").lower())
     return canon(seul) if seul else oreille.attendus(clip["say"], lambda t: canon(phon(fix_text(t))))
 
-def permises(clip): return int(len(canon(expected_of(clip["say"]))) > 8)  # fautes que la deuxième oreille fait toute seule : une dans une phrase, aucune dans un petit clip
+def permises(clip):
+    """Les fautes que la deuxième oreille fait toute seule : une dans une phrase, aucune dans un petit clip ni là où l'enfant fabrique des syllabes
+    (« Fabrique mu avec deux lettres. »)."""
+    return int(len(canon(expected_of(clip["say"]))) > 8 and not any(f.startswith("syllabes") for f in clip["fams"]))
 
 def make_google(clip, prises=3, refaire=False, refuse=None):
     """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal ou trouve trop rapide
