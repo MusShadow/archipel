@@ -165,7 +165,7 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 558 clips en 10 fichiers (107,3 Mo) ;
 1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
 
-Avec les outils de l'essai de la voix de Google (30 décembre) : 1 191 tests unitaires (58 fichiers ; l'un d'eux lance 66 tests en Python, et 17 de
+Avec les outils de l'essai de la voix de Google (30 décembre) : 1 191 tests unitaires (58 fichiers ; l'un d'eux lance 66 tests en Python, et 18 de
 plus quand les outils de la voix sont installés), types vérifiés. Aucun écran, aucune image, aucune phrase, aucun son ne change : les parcours de
 bout en bout n'ont pas été rejoués.
 
@@ -1032,8 +1032,8 @@ Puis les outils de l'essai de la voix de Google (30 décembre 2026, D42 ; mode d
 - Répété avec un faux Google (`faux_google.py`) : le banc entier, puis le pack entier. Au vrai, deux écoutes : la seconde (`VOIX_TOUR=2`) compare la
   préférée de la première aux onze autres voix de femme de sa famille. Elles ont montré deux défauts, corrigés avec leurs tests : une syllabe muette
   pouvait entrer dans le pack, et une voix passait pour « toujours pareille » après un seul son identique.
-- La fabrication du pack en a montré trois autres, corrigés de même : l'allure change d'une prise à l'autre (`allure`, `--reprise`), la voix inspire une fois sur
-  deux avant de parler (`bords`), et un clip refait ne remplaçait pas l'ancien dans la sauvegarde.
+- La fabrication du pack en a montré d'autres, corrigés de même : le rythme change d'une prise à l'autre (`allure`, `blanc`, `--reprise`) ; un ronflement à
+  18 Hz, inaudible, cachait où la phrase commence (`sans_grondement`) ; un clip refait ne remplaçait pas l'ancien dans la sauvegarde.
 - `temoins.py` : avant chaque lot, vingt phrases du pack sont redites, et leur timbre comparé, pour savoir si Google a changé sa voix.
 - Dans l'appli, seul le nom de la voix change (espace parent, `nomDeVoix`) : il vient du pack.
 - Relecture indépendante, en trois passages : vingt-quatre constats, dont huit façons de dépasser le gratuit, presque toutes pour la même raison : le

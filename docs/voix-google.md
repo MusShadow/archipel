@@ -155,9 +155,10 @@ python3 scripts/voix/generer.py --reprise             # essai à blanc de la sec
 python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pour ceux-là, et la meilleure des six reste ; code 3 : relancer
 ```
 
-- **Chaque prise est jugée deux fois** : par la reconnaissance vocale, et à sa durée. Plus d'un quart trop rapide ou presque un tiers trop lente pour
-  autant de sons et de pauses (`ALLURE`, `VITE`, `LENT`), elle est redemandée, trois prises au plus. Bien dite d'abord, à la bonne allure ensuite.
-- **Le souffle d'avant la phrase est coupé** (`bords`) : une fois sur deux, Sulafat inspire avant de parler, et Plume répondrait avec un temps de retard.
+- **Chaque prise est jugée deux fois** : par la reconnaissance vocale, et à son rythme. Un quart trop rapide ou presque un tiers trop lente pour
+  autant de sons et de pauses (`ALLURE`, `VITE`, `LENT`), ou coupée d'un blanc en pleine phrase (`BLANC`), elle est redemandée, trois prises au plus.
+  Bien dite d'abord, au bon rythme ensuite.
+- **Le ronflement est enlevé** (`sans_grondement`), pour couper le silence au bon endroit.
 
 - Si le pire ne tient pas dans ce qu'il reste du mois, il refuse de commencer.
 - Enchaîner les séries : une session sans activité est mise en pause au bout de quelques minutes, et sa machine peut ensuite être effacée.
@@ -167,9 +168,9 @@ python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pou
   committé n'est à l'abri nulle part : `--abri` le met aussi. Un clip refait depuis y remplace l'ancien.
 - Ensuite, comme pour un pack de Supertonic : `voix/rapport.json` (clips « à revoir »), `finales.py`, la couverture à 100 %, les tests
   (`PROJECT_CONTEXT.md`, 10.4).
-- Le pack fera environ 130 Mo d'un coup, au lieu de 107 : Sulafat parle plus lentement sur les petites phrases (estimé sur 48 prises). Si l'envoi
-  est refusé parce qu'il est trop gros, le faire en plusieurs commits, `[skip ci]` sauf le dernier. **Un seul pack complet dans l'historique** : le
-  dépôt pèse déjà près de 800 Mo, et GitHub conseille 1 Go au plus pour un site publié. Écouter et corriger avant de committer.
+- Le pack fera environ 105 Mo d'un coup, comme celui de Supertonic (estimé sur 3 842 phrases). Si l'envoi est refusé parce qu'il est trop gros, le
+  faire en plusieurs commits, `[skip ci]` sauf le dernier. **Un seul pack complet dans l'historique** : le dépôt pèse déjà
+  près de 800 Mo, et GitHub conseille 1 Go au plus pour un site publié. Écouter et corriger avant de committer.
 
 ## Étape 3 : le jour où la voix change
 
@@ -179,7 +180,7 @@ voix. Reste, dans le même commit que le pack et avec l'accord du propriétaire 
 - le README (« Voix naturelle », « Licences et crédits ») : citer Google, et dire que ces clips ne sont pas libres de droits et ne doivent servir ni à
   créer un modèle semblable aux siens, ni à un produit concurrent (conditions de Google, §17) ;
 - `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2, 7 et 9. `docs/reprise-voix.md` ;
-- iPad : il télécharge le pack une fois (environ 130 Mo), à faire hors d'une séance de jeu.
+- iPad : il télécharge le pack une fois (environ 105 Mo), à faire hors d'une séance de jeu.
 
 ## Étape 4 : les lots suivants
 
@@ -217,12 +218,15 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 - L'alphabet phonétique que Google donne pour le français n'a ni le « y » de yaourt (`j`), ni le « ui » d'aiguille (`ɥ`), ni `w`, `ɲ` ou `ŋ`. Le banc
   dira ce qu'elle en fait. Son « g » est la lettre ordinaire, pas le `ɡ` phonétique : le script s'en charge.
 - Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe.
-- Chirp 3 HD change à chaque prise, la préférée autant que les autres : ± 19 % de durée en moyenne, silences mis à part. « Ça, c'est Vénus. » a
-  duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme change. À côté de la voix actuelle, Sulafat n'est
-  presque jamais plus rapide (deux prises sur 31, de 12 % au plus). Elle est plus lente sur les petites phrases (× 1,4 à 1,6 sous deux secondes), et au même
-  rythme au-delà de trois.
-- **Une fois sur deux, elle inspire avant de parler** : un souffle à 35 décibels sous la voix, puis un blanc, un tiers de seconde en tout et jusqu'à
-  0,8 (mesuré sur 2 215 prises). `generer.py` coupe cela, et garde les consonnes finales, faibles elles aussi mais toutes proches (« sept »).
+- Chirp 3 HD change à chaque prise : ± 12 % de durée, à nombre de sons et de pauses égal (3 842 phrases). Un clip n'est fait qu'une fois, mais d'une phrase à
+  l'autre le rythme change.
+- À côté de Supertonic (débit 0,9), sur les mêmes phrases, Sulafat (débit 0,96) prend le même temps en tout, réparti autrement : 71 millièmes de seconde
+  par son au lieu de 86, et des pauses plus longues (0,37 seconde pour une virgule au lieu de 0,19). Une phrase de moins d'une seconde dure 8 % de plus, une
+  phrase de plus de quatre secondes 18 % de moins.
+- **Un ronflement à 18 Hz sous tous les sons** (mesuré sur 1 800 prises), qu'aucune oreille n'entend, mais que l'ordinateur prenait pour de la voix : avec
+  lui, une phrase sur trois commençait par un blanc de 0,2 à 0,7 seconde, et Plume aurait répondu en retard. `generer.py` l'enlève avant de couper : la voix
+  part alors en un centième de seconde. Toute durée mesurée sans l'enlever est fausse.
+- Avant une question, elle inspire parfois (4 fois sur 1 000), un souffle très faible puis un blanc : coupé aussi (`bords`).
 - Elle retombe aussi, parfois, sur exactement le même son. `voix_google.py` ne croit donc une voix toujours pareille (et ne cesse de lui redemander un
   clip raté) qu'après dix phrases différentes redites à l'identique.
 - Google change ses voix : le 27 janvier 2025, les voix françaises A à E sont devenues F et G. Les clips déjà faits ne bougent pas.

@@ -195,14 +195,14 @@ class LePack(Atelier):
         self.assertEqual([c for _v, c, _code in self.google.recus if c != "Je dis"], ["an"] * 3 + ['<speak><phoneme alphabet="ipa" ph="ɑ̃">an</phoneme></speak>'] * 3)
         self.assertEqual(len(self.lire(f"{b}/voix/rapport.json")["a_revoir"]), 1)
 
-    def test_elle_inspire_avant_de_parler(self):
-        # Un souffle très faible, un blanc, la phrase, puis le « t » de « sept », faible lui aussi, juste après sa petite coupure : seul le souffle part.
-        # Un bruit perdu loin après la phrase part aussi.
+    def test_le_silence_d_avant_et_d_apres_la_phrase(self):
+        # Un ronflement à 18 Hz sous tout le son, qu'on n'entend pas ; un souffle très faible, un blanc, la phrase, puis le « t » de « sept », faible lui
+        # aussi, juste après sa petite coupure : seule la phrase reste, avec son « t ».
+        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] == "Touche la petite aiguille."])
         ton = lambda secondes, force: force * np.sin(np.arange(int(SR * secondes)) * 0.06); blanc = lambda secondes: np.zeros(int(SR * secondes))
-        for nom, fin, attendu in (("a", [blanc(0.1), ton(0.03, 400)], 1130), ("b", [blanc(0.3), ton(0.05, 200)], 1000)):
-            ou = f"{self.dossier}/a" if nom == "a" else self.session(nom); self.ecrire(f"{ou}/voix/clips.json", [c for c in self.clips() if c["say"] == "Touche la petite aiguille."])
-            x = np.concatenate([ton(0.15, 200), blanc(0.25), ton(1.0, 9000), *fin]).astype("<i2").tobytes(); self.google.parler = lambda voix, contenu, debit: x
-            self.lancer(ou, "generer.py", "--envoyer"); self.assertAlmostEqual(self.le_clip(ou)[0], attendu, delta=70)
+        x = np.concatenate([blanc(0.3), ton(0.15, 200), blanc(0.25), ton(1.0, 9000), blanc(0.1), ton(0.03, 400), blanc(0.4)]); x += 300 * np.sin(2 * np.pi * 18 * np.arange(len(x)) / SR)
+        self.google.parler = lambda voix, contenu, debit: x.astype("<i2").tobytes()
+        self.lancer(a, "generer.py", "--envoyer"); self.assertAlmostEqual(self.le_clip(a)[0], 1130, delta=70)
 
     def test_une_voix_toujours_pareille_n_est_pas_redemandee(self):
         # Rien n'est entendu : chaque clip est refait. Dix phrases redites à l'identique, et les suivantes ne sont plus demandées qu'une fois.
@@ -219,26 +219,36 @@ class LePack(Atelier):
     def le_clip(self, ou): return next(iter(self.index(ou)["clips"].values()))[3], [f.get("allure") for f in self.lire(f"{ou}/voix/rapport.json")["a_revoir"]]
 
     def test_une_allure_trop_rapide_ou_trop_lente_se_redemande(self):
-        # « Touche la petite aiguille. » prend d'habitude 1,8 seconde à la voix de Plume.
+        # « Touche la petite aiguille. » prend d'habitude 1,3 seconde à la voix de Plume.
         dite = "Touche la petite aiguille."; a, b, c = f"{self.dossier}/a", self.session("b"), self.session("c")
         for ou in (a, b, c): self.ecrire(f"{ou}/voix/clips.json", [x for x in self.clips() if x["say"] == dite])
-        self.durer(0.9, 3.2, 1.7); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
-        ms, revoir = self.le_clip(a); self.assertAlmostEqual(ms, 1700, delta=40); self.assertEqual(revoir, []); self.assertEqual(self.index(a)["voix"], "Google Cloud · Chirp3-HD-Sulafat")
+        self.durer(0.7, 2.4, 1.3); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
+        ms, revoir = self.le_clip(a); self.assertAlmostEqual(ms, 1300, delta=40); self.assertEqual(revoir, []); self.assertEqual(self.index(a)["voix"], "Google Cloud · Chirp3-HD-Sulafat")
         # Trois prises hors des bornes : la moins loin reste, et le clip est à revoir. Une autre voix n'a pas d'allure connue : une prise suffit.
-        self.durer(0.6, 1.0, 0.8); self.lancer(b, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
-        ms, revoir = self.le_clip(b); self.assertAlmostEqual(ms, 1000, delta=40); self.assertEqual(len(revoir), 1); self.assertTrue(0.5 < revoir[0] < 0.65)
+        self.durer(0.5, 0.8, 0.6); self.lancer(b, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
+        ms, revoir = self.le_clip(b); self.assertAlmostEqual(ms, 800, delta=40); self.assertEqual(len(revoir), 1); self.assertTrue(0.55 < revoir[0] < 0.7)
         self.durer(0.6); self.lancer(c, "generer.py", "--envoyer"); self.assertEqual(self.demandes(), [dite])
+
+    def test_un_blanc_en_pleine_phrase_se_redemande(self):
+        # « Touche la petite… aiguille. » : une demi-seconde de blanc sans virgule. Dans « Ça, c'est la guitare électrique. », le blanc de la virgule est normal.
+        ton = lambda secondes: 9000 * np.sin(np.arange(int(SR * secondes)) * 0.06); coupee = lambda blanc: np.concatenate([ton(0.6), np.zeros(int(SR * blanc)), ton(0.4)]).astype("<i2").tobytes()
+        for nom, dite, blancs, prises, garde in (("a", "Touche la petite aiguille.", [0.6, 0.45, 0.1], 3, 1100), ("b", "Touche la petite aiguille.", [0.6, 0.45, 0.5], 3, 1450), ("c", "Ça, c'est la guitare électrique.", [0.6], 1, 1600)):
+            ou = f"{self.dossier}/a" if nom == "a" else self.session(nom); self.ecrire(f"{ou}/voix/clips.json", [x for x in self.lire(f"{RACINE}/voix/clips.json") if x["say"] == dite])
+            suite = list(blancs); self.google.parler = lambda voix, contenu, debit: coupee(suite.pop(0))
+            self.lancer(ou, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * prises)
+            index, revoir = self.index(ou)["clips"], self.lire(f"{ou}/voix/rapport.json")["a_revoir"]; self.assertAlmostEqual(next(iter(index.values()))[3], garde, delta=40)
+            self.assertEqual([(400 < f["blanc"] < 500, "allure" in f) for f in revoir], [(True, False)] if nom == "b" else [])
 
     def test_la_reprise_donne_une_seconde_chance(self):
         dite = "Touche la petite aiguille."; a = f"{self.dossier}/a"; reprise = lambda *o, **env: self.lancer(a, "generer.py", "--reprise", *o, **{**self.LA_SIENNE, **env})
         self.ecrire(f"{a}/voix/clips.json", [x for x in self.clips() if x["say"] in (dite, "Les coquilles d'œuf.")])
-        self.google.parler = lambda voix, contenu, debit, suite=[0.6, 1.0, 0.8]: (8000 * np.sin(np.arange(int(SR * (suite.pop(0) if contenu == dite else 1.4))) * 0.06)).astype("<i2").tobytes()
+        self.google.parler = lambda voix, contenu, debit, suite=[0.5, 0.8, 0.6]: (8000 * np.sin(np.arange(int(SR * (suite.pop(0) if contenu == dite else 1.0))) * 0.06)).astype("<i2").tobytes()
         self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(sorted(self.demandes()), ["Les coquilles d'œuf."] + [dite] * 3)
         sortie = reprise(); self.assertIn("1 clips à reprendre sur 2", sortie); self.assertIn("Essai à blanc", sortie); self.assertEqual(self.demandes(), [])
         # Le clip mis à l'abri avant la reprise est remplacé par le nouveau, pas seulement ajouté.
         self.assertIn("2 clips mis à l'abri", self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE))
-        self.durer(4, 1.7); self.assertIn("Pack de Google terminé", reprise("--envoyer")); self.assertEqual(self.demandes(), [dite] * 2, "les trois premières prises sont déjà là")
-        ms = {k: v[3] for k, v in self.index(a)["clips"].items()}; self.assertAlmostEqual(ms["touche la petite aiguille|."], 1700, delta=40); self.assertEqual(self.lire(f"{a}/voix/rapport.json")["a_revoir"], [])
+        self.durer(4, 1.3); self.assertIn("Pack de Google terminé", reprise("--envoyer")); self.assertEqual(self.demandes(), [dite] * 2, "les trois premières prises sont déjà là")
+        ms = {k: v[3] for k, v in self.index(a)["clips"].items()}; self.assertAlmostEqual(ms["touche la petite aiguille|."], 1300, delta=40); self.assertEqual(self.lire(f"{a}/voix/rapport.json")["a_revoir"], [])
         self.assertIn("1 clips mis à l'abri", self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE)); self.assertEqual(self.compte()[:2], (2, 0))
 
     def test_la_reprise_s_arrete_a_six_prises_et_ne_touche_pas_au_pack_publie(self):
@@ -252,9 +262,9 @@ class LePack(Atelier):
 
     def test_la_reprise_sur_une_autre_machine_garde_l_ancien_clip_s_il_est_meilleur(self):
         dite = "Touche la petite aiguille."; a, seul = f"{self.dossier}/a", [x for x in self.clips() if x["say"] == dite]; self.ecrire(f"{a}/voix/clips.json", seul)
-        self.durer(0.6, 1.1, 0.8); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE)
+        self.durer(0.5, 0.8, 0.6); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE)
         b = self.session("b"); self.ecrire(f"{b}/voix/clips.json", seul); self.demandes()  # les prises de la première machine n'y sont pas
-        self.durer(*[0.6] * 6); self.lancer(b, "generer.py", "--reprise", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 6); self.assertAlmostEqual(self.le_clip(b)[0], 1100, delta=40)
+        self.durer(*[0.5] * 6); self.lancer(b, "generer.py", "--reprise", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 6); self.assertAlmostEqual(self.le_clip(b)[0], 800, delta=40)
         self.assertIn("0 clips à reprendre", self.lancer(b, "generer.py", "--reprise", "--envoyer", **self.LA_SIENNE)); self.assertEqual(self.demandes(), [])
 
     def test_sans_github(self):

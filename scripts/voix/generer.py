@@ -39,14 +39,14 @@ VOICE = {"engine": "supertonic-3-int8", "sid": 0, "speed": 0.9, "steps": 8, "lan
 NOM_VOIX = "Supertonic 3 · F1"
 # La voix de Plume (décision D42) et son débit, puis son allure : la durée habituelle d'un clip, en millisecondes, mesurée sur le pack. Un départ,
 # tant par son, tant par virgule (celle de « Ça, c'est… » s'entend à peine), tant par autre pause. Les trois se changent ensemble.
-CHOISIE, DEBIT, ALLURE = "fr-FR-Chirp3-HD-Sulafat", 0.96, {"depart": 490, "son": 73.5, "Ça,": 160, ",": 340, "pause": 585}
+CHOISIE, DEBIT, ALLURE = "fr-FR-Chirp3-HD-Sulafat", 0.96, {"depart": 232, "son": 71.3, "Ça,": 182, ",": 368, "pause": 493}
 MOTEUR = os.environ.get("VOIX_MOTEUR", "google")
 if MOTEUR == "google":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import compteur, sauvegarde, temoins, voix_google
     if bool(os.environ.get("VOIX_GOOGLE")) != bool(os.environ.get("VOIX_DEBIT")):
         sys.exit("Arrêt. VOIX_GOOGLE et VOIX_DEBIT vont ensemble, les mêmes à chaque commande (sinon tout serait redemandé). Sans eux : la voix de Plume.")
-    VOICE = {"engine": "google", "voix": os.environ.get("VOIX_GOOGLE") or CHOISIE, "debit": float(os.environ.get("VOIX_DEBIT") or DEBIT), "post": 3}
+    VOICE = {"engine": "google", "voix": os.environ.get("VOIX_GOOGLE") or CHOISIE, "debit": float(os.environ.get("VOIX_DEBIT") or DEBIT), "post": 4}
     try: compteur.famille(VOICE["voix"])  # une voix sans gratuit est refusée tout de suite
     except compteur.Refus as e: sys.exit(f"Arrêt. {e}")
     NOM_VOIX = "Google Cloud · " + VOICE["voix"].removeprefix("fr-FR-")
@@ -100,21 +100,26 @@ def synth(text, origine=None, prise=0):
     a = tts().generate(text, gc)
     return np.array(a.samples, dtype=np.float32), a.sample_rate
 
+def sans_grondement(x, sr):
+    """Chirp 3 HD met sous tous ses sons un ronflement à 18 Hz. Personne ne l'entend, mais il cache où la phrase commence et où elle finit : Plume
+    répondrait un tiers de seconde trop tard. Tout ce qui est plus grave que la voix s'en va."""
+    hz = np.fft.rfftfreq(len(x), 1 / sr)
+    return np.fft.irfft(np.fft.rfft(x) * np.clip((hz - 70) / 40, 0, 1), len(x)).astype(np.float32)
+
 def bords(db, th):
-    """La première et la dernière trame de voix (trames de 10 ms). Une fois sur deux, Chirp 3 HD inspire avant de parler : un souffle très faible, puis
-    un blanc, jusqu'à 0,6 seconde. Gardé, il ferait répondre Plume en retard, et traîner les phrases recollées. À la fin, un petit bruit tout proche
-    est la consonne de « sept » ou de « droite » : il reste."""
+    """La première et la dernière trame de voix (trames de 10 ms). Avant une question, Chirp 3 HD inspire parfois : un souffle très faible, puis un
+    blanc. Il s'en va aussi."""
     on = np.where(db > th)[0]
-    if MOTEUR != "google" or not len(on): return on[[0, -1]] if len(on) else None
-    bouts = np.split(on, np.where(np.diff(on) > 8)[0] + 1)
-    faible = lambda bout: db[bout].max() < db.max() - 25
-    while len(bouts) > 1 and faible(bouts[0]): del bouts[0]
-    while len(bouts) > 1 and faible(bouts[-1]) and bouts[-1][0] - bouts[-2][-1] > 20: del bouts[-1]
-    return bouts[0][0], bouts[-1][-1]
+    if MOTEUR == "google" and len(on):
+        bouts = np.split(on, np.where(np.diff(on) > 8)[0] + 1)
+        while len(bouts) > 1 and db[bouts[0]].max() < db.max() - 25: del bouts[0]
+        on = np.concatenate(bouts)
+    return on[[0, -1]] if len(on) else None
 
 def post(x, sr):
     # Silences coupés au début et à la fin, niveau sonore égal d'un clip à l'autre.
     if not len(x): return x
+    if MOTEUR == "google": x = sans_grondement(x, sr)
     f = int(sr * 0.01)
     n = max(1, len(x) // f)
     rms = np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1) + 1e-12)
@@ -343,17 +348,25 @@ def empreinte_google(clip):
     return hashlib.sha1(json.dumps([VOICE, texte_google(clip), se_dicte(clip)], ensure_ascii=False).encode()).hexdigest()[:16]
 
 # Chirp 3 HD ne dit pas toutes ses phrases à la même allure : « Ça, c'est la guitare électrique. » en 1,2 seconde, puis « Voici la trompette. »
-# en 2,2. Hors de ces bornes (1 : l'allure habituelle de la voix choisie), la prise est redemandée comme si elle était mal dite.
-VITE, LENT = 0.75, 1.3
+# en 2,2. Hors de ces bornes (1 : l'allure habituelle de la voix choisie), la prise est redemandée comme si elle était mal dite. Un blanc trop long
+# (en millisecondes) au milieu d'une phrase sans ponctuation aussi : « C'est l'après… midi. »
+VITE, LENT, BLANC = 0.75, 1.3, 350
 def allure(clip, ms, attendus=None):
     """Durée d'un clip, comparée à l'habitude de la voix choisie : 0,5 pour deux fois trop vite. 1 quand cela n'a pas de sens (syllabe, autre voix)."""
     if MOTEUR != "google" or (VOICE["voix"], VOICE["debit"]) != (CHOISIE, DEBIT) or son_de(clip) or se_dicte(clip): return 1.0
     dit = clip["say"].rstrip(" .!?…"); ca, virgules, pauses = dit.startswith("Ça,"), dit.count(","), len(re.findall(r"[:;.!?…]", dit))
     return ms / (ALLURE["depart"] + ALLURE["son"] * len(canon(attendus or expected_of(clip["say"]))) + ALLURE["Ça,"] * ca + ALLURE[","] * (virgules - ca) + ALLURE["pause"] * pauses)
 
-def ecart_d_allure(clip, ms, attendus=None):
+def blanc(clip, x, sr):
+    """Le plus long blanc d'une phrase dite d'un trait, en millisecondes. 0 quand elle a une virgule ou une autre pause : il est normal."""
+    if MOTEUR != "google" or re.search(r"[,:;.!?…–—]", clip["say"].rstrip(" .!?…")): return 0
+    f = int(sr * 0.01); n = len(x) // f
+    db = 20 * np.log10(np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1)) + 1e-9)
+    return 10 * int(np.diff(np.where(db > db.max() - 30)[0]).max(initial=1) - 1)
+
+def ecart_d_allure(clip, ms, trou, attendus=None):
     a = allure(clip, ms, attendus)
-    return max(0.0, VITE - a, a - LENT)
+    return max(0.0, VITE - a, a - LENT, (trou - BLANC) / 1000)
 
 def mal_entendu(clip, per): return per > (0.2 if clip["words"] <= 2 else 0.15)
 
@@ -366,7 +379,7 @@ def make_google(clip, prises=3, refaire=False):
     if ancien and not refaire: return ancien
     expected, short = expected_of(clip["say"]), clip["words"] <= 2
     assez, best = 0.3 if est_syllabe(clip) else 0.15 if short else 0.08, None
-    note = lambda score, rang, ms: (max(score + 0.1 * rang, assez), ecart_d_allure(clip, ms, expected), score)
+    note = lambda score, rang, ms, trou: (max(score + 0.1 * rang, assez), ecart_d_allure(clip, ms, trou, expected), score)
     for rang, texte in enumerate(ecritures_google(clip)):
         for prise in range(prises):
             if prise and google().toujours_pareil(): break
@@ -375,17 +388,17 @@ def make_google(clip, prises=3, refaire=False):
             y = post(x, sr)
             score, heard = (1.0, "(silence)") if muet(x) else check(y, sr, clip["say"], short, expected)
             if rien_entendu(heard, short): score = 1.0
-            sa_note = note(score, rang, 1000 * len(y) / sr)
-            if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte)
+            trou = blanc(clip, y, sr); sa_note = note(score, rang, 1000 * len(y) / sr, trou)
+            if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte, trou)
             if score <= assez and not sa_note[1]: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
         if best and (best[1] <= assez or not se_dicte(clip)): break
-    sa_note, score, heard, y, sr, texte = best
-    if ancien and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"]) <= sa_note:
+    sa_note, score, heard, y, sr, texte, trou = best
+    if ancien and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"], ancien.get("blanc", 0)) <= sa_note:
         json.dump({**ancien, "prises": prises}, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
         return ancien
     encode(y, sr, mp3)
-    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises}
+    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises, "blanc": trou}
     json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
     return meta
 
@@ -394,6 +407,7 @@ MARGE = 2000  # la phrase porteuse, et de quoi refaire plusieurs fois les clips 
 def plan_google(clips):
     """Ce qu'il reste à demander à Google. Probable : 10 % de reprises, un mot dicté dans un clip délicat sur quatre. Pire : 30 %, et dans tous."""
     a_faire = [c for c in clips if not son_de(c) and not cached(c, None)]
+    a_faire.sort(key=lambda c: google().deja_fait(texte_google(c)))  # d'abord ce que Google n'a jamais dit : une série est courte, et le reste ne l'attend pas
     base = sum(len(texte_google(c)) for c in a_faire if not google().deja_fait(texte_google(c)))
     delicats = sum(len(c["say"]) <= 4 or any(rx.search(c["say"]) for rx, _ in FIXES) for c in a_faire)
     return a_faire, base, int((base + delicats / 4 * BALISE) * 1.1), int((base + delicats * BALISE) * 1.3) + MARGE if a_faire else 0
@@ -409,7 +423,7 @@ def plan_reprise(clips):
     deja, a_faire, base, pire = publies(), [], 0, 0
     for c in clips:
         m = None if son_de(c) else cached(c, None)
-        if not m or m["h"] in deja or m.get("prises", 0) >= REPRISES or not (mal_entendu(c, m["per"]) or ecart_d_allure(c, m["ms"])): continue
+        if not m or m["h"] in deja or m.get("prises", 0) >= REPRISES or not (mal_entendu(c, m["per"]) or ecart_d_allure(c, m["ms"], m.get("blanc", 0))): continue
         a_faire.append(c); base += len(texte_google(c))
         pire += sum(len(t) for t in ecritures_google(c)[:2 if se_dicte(c) else 1] for p in range(REPRISES) if not google().deja_fait(t, p))
     return a_faire, base, min(2 * base, pire), pire + MARGE if a_faire else 0
@@ -625,8 +639,8 @@ def build(clips, metas):
             data = open(f"{CACHE}/{m['h']}.mp3", "rb").read()
             index["clips"][c["key"]] = [pi, len(blob), len(data), m["ms"]]
             blob += data; total_ms += m["ms"]
-            vite = ecart_d_allure(c, m["ms"])
-            if vite or mal_entendu(c, m["per"]): flagged.append({"key": c["key"], "say": m["say"], "heard": m["heard"], "per": m["per"], **({"allure": round(allure(c, m["ms"]), 2)} if vite else {})})
+            a, trou = allure(c, m["ms"]), m.get("blanc", 0); rythme = {**({} if VITE <= a <= LENT else {"allure": round(a, 2)}), **({"blanc": trou} if trou > BLANC else {})}
+            if rythme or mal_entendu(c, m["per"]): flagged.append({"key": c["key"], "say": m["say"], "heard": m["heard"], "per": m["per"], **rythme})
         # Un paquet est une suite de MP3 complets, mis bout à bout : c'est encore un flux MP3 valable.
         name = f"{p}-{hashlib.sha1(bytes(blob)).hexdigest()[:10]}.mp3"
         open(os.path.join(out, name), "wb").write(bytes(blob))
