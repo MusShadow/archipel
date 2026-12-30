@@ -1191,13 +1191,16 @@ jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs
 - **Un compteur de caractères** (`scripts/voix/compteur.py`) : jamais plus de 90 % du gratuit du mois, et rien ne part sans une tranche déjà
   réservée sur GitHub. Il a sa propre branche, `compteur-google`, à l'écart du code : aucune commande git sur le projet ne le fait reculer. **Ne pas
   l'effacer.** Il se tient à jour tout seul. Sans l'option `--envoyer`, tout est un essai à blanc.
-- **Un banc d'écoute à l'aveugle** (`scripts/voix/banc.py`) : 26 phrases de l'appli, six voix de Google et la voix actuelle, de A à G.
+- **Un banc d'écoute à l'aveugle** (`scripts/voix/banc.py`) : 26 phrases de l'appli, six voix de Google et la voix actuelle, de A à G. Une deuxième
+  écoute (`VOIX_TOUR=2`) compare la préférée aux onze autres voix de femme de sa famille.
+- **Une syllabe muette ne passe plus pour bonne** : au vrai, Chirp 3 HD ne dit souvent rien quand une syllabe est seule. Un tel son est reconnu,
+  redemandé, et signalé « à revoir » s'il reste muet.
 - **Aucune clé** dans le dépôt ni dans la session qui fabrique la voix, et seules les phrases de `voix/clips.json` peuvent partir.
-- **Vérifié** : 64 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 8 tests de bout en bout du
+- **Vérifié** : 65 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 10 tests de bout en bout du
   moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
   moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
-  vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. **Pas encore vérifié** : un
-  vrai appel à Google, qui se fera dans la session du banc d'écoute.
+  vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. Au vrai, deux écoutes : la clé
+  et la prononciation dictée marchent. **Pas encore vérifié** : la facture de Google, à 0 €, que le propriétaire regarde avant le pack.
 
 ## Retours de test sur iPad (novembre 2026)
 

@@ -118,6 +118,11 @@ def post(x, sr):
         y[:fade] *= np.linspace(0, 1, fade); y[-fade:] *= np.linspace(1, 0, fade)
     return y
 
+def muet(x):
+    """Chirp 3 HD rend souvent un souffle au lieu d'une syllabe seule (docs/voix-google.md), jamais au lieu d'une phrase au banc du 30 décembre 2026.
+    Un souffle n'y dépassait pas 0,03 ; une voix, jamais moins de 0,24. À mesurer sur le son brut : post() monterait le souffle au niveau d'une voix."""
+    return not len(x) or float(np.max(np.abs(x))) < 0.1
+
 def encode(x, sr, path):
     p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
                         "-af", f"aresample={SR_OUT}", "-ac", "1", "-c:a", "libmp3lame", "-b:a", BITRATE, path], input=x.astype(np.float32).tobytes())
@@ -209,6 +214,10 @@ def check(y, sr, say, short, expected_ph):
     heard = transcribe(y, sr)
     return per(expected_ph, heard), heard
 
+def rien_entendu(heard, short):
+    """Rien après « Je dis ». Pour « an », l'erreur ne serait que d'un son sur cinq, et le clip passerait pour bon."""
+    return bool(short and heard) and per("ʒədi", heard) == 0
+
 def expected_of(say):
     # Les sons attendus : ceux du texte corrigé (eSpeak avale aussi les consonnes finales que les corrections rétablissent,
     # « nounours » → « nounourse ») ; sinon le contrôle trouverait juste ce qui ne l'est pas.
@@ -292,19 +301,23 @@ DICTEES = json.load(open(os.path.join(ROOT, "voix/prononciation-google.json"), e
 
 def est_syllabe(clip): return clip["words"] == 1 and clip["say"].strip(" .,!?…:;").lower() in ALT
 
+def se_dicte(clip):
+    """Une syllabe, ou un mot aussi court (« an », « os ») : Google peut les lire comme des lettres, ou ne rien dire."""
+    return est_syllabe(clip) or clip["words"] == 1 and len(canon(expected_of(clip["say"]))) <= 2
+
 def texte_google(clip):
     """Ce qu'on demande d'abord à Google : la phrase, avec ses mots dictés s'il y en a."""
     return voix_google.dicter(clip["say"], voix_google.mots_dictes(clip["say"], DICTEES))
 
 def ecritures_google(clip):
-    """Les écritures à essayer, dans l'ordre. Une syllabe seule peut être lue comme une lettre : en second, sa prononciation est dictée.
+    """Les écritures à essayer, dans l'ordre. Pour une syllabe ou un mot aussi court, en second : la prononciation dictée.
     Si Google refuse une balise, il reste le texte normal, toujours là en dernier (refusé, lui, il arrête tout)."""
     out, tok = [texte_google(clip)], clip["say"].strip(" .,!?…:;")
-    if est_syllabe(clip): out.append(voix_google.dicter(clip["say"], {tok: IPA.get(tok.lower()) or phon(tok).replace(" ", "")}))
+    if se_dicte(clip): out.append(voix_google.dicter(clip["say"], {tok: IPA.get(tok.lower()) or phon(tok).replace(" ", "")}))
     return list(dict.fromkeys(out + [clip["say"]]))
 
 def empreinte_google(clip):
-    return hashlib.sha1(json.dumps([VOICE, texte_google(clip), est_syllabe(clip)], ensure_ascii=False).encode()).hexdigest()[:16]
+    return hashlib.sha1(json.dumps([VOICE, texte_google(clip), se_dicte(clip)], ensure_ascii=False).encode()).hexdigest()[:16]
 
 def make_google(clip, prises=3):
     """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal."""
@@ -319,11 +332,12 @@ def make_google(clip, prises=3):
             try: x, sr = synth(texte, clip["say"], prise)
             except voix_google.TexteRefuse as e: print(f"refusé par Google : {e}", flush=True); break
             y = post(x, sr)
-            score, heard = check(y, sr, clip["say"], short, expected)
+            score, heard = (1.0, "(silence)") if muet(x) else check(y, sr, clip["say"], short, expected)
+            if rien_entendu(heard, short): score = 1.0
             if best is None or score + 0.1 * rang < best[0] + 0.1 * best[5] - 1e-9: best = (score, heard, y, sr, texte, rang)
             if score <= assez: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
-        if best and (best[0] <= assez or not est_syllabe(clip)): break
+        if best and (best[0] <= assez or not se_dicte(clip)): break
     score, heard, y, sr, texte, rang = best
     encode(y, sr, mp3)
     meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None}

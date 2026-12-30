@@ -1,7 +1,8 @@
 # La voix de Plume avec Google Cloud : mode d'emploi
 
-> **Au 30 décembre 2026 : à l'essai.** Les outils sont écrits, et répétés avec un faux Google sur la machine. Rien n'a été envoyé au
-> vrai, et la voix de l'appli reste Supertonic (décision D4). La suite : le banc d'écoute, puis le choix du propriétaire.
+> **Au 30 décembre 2026 : à l'essai.** La clé marche. La première écoute est faite : sa préférée est Chirp 3 HD Sulafat. La deuxième la compare aux
+> onze autres voix de femme de Chirp 3 HD, et attend ses cœurs (page privée : https://claude.ai/artifact/EWLcJ8gG1goRx54SpBkHvo). La voix de l'appli
+> reste Supertonic (décision D4) jusqu'à son choix, puis son accord pour le pack.
 > L'étude (compte, tarifs, licence, risques) et ses réponses sont dans un document privé du compte claude.ai du propriétaire :
 > https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 
@@ -67,7 +68,7 @@ La session travaille directement sur `v2` :
 ```sh
 git fetch origin v2 && git checkout -B v2 origin/v2
 bash scripts/voix/installer.sh               # reconnaissance vocale, Supertonic, ffmpeg : 2 minutes la première fois
-python3 scripts/voix/test_google.py && python3 scripts/voix/test_moteur.py   # les garde-fous tiennent-ils ici ? Une minute, avec un faux Google
+python3 scripts/voix/test_google.py && python3 scripts/voix/test_moteur.py   # les garde-fous tiennent-ils ici ? Deux minutes, avec un faux Google
 python3 scripts/voix/voix_google.py controle # la clé marche-t-elle ? Gratuit : c'est la liste des voix
 python3 scripts/voix/compteur.py             # ce qui est déjà compté ce mois-ci
 ```
@@ -111,9 +112,26 @@ Dire avec le tableau :
 - Selon la famille, sans nommer de lettre : le prix au-delà du gratuit (par million de caractères : 4 $ pour WaveNet, 16 $ pour Neural2, 30 $
   pour Chirp 3 HD, 160 $ pour Studio, le 30 décembre 2026) et la réserve de licence de Chirp 3 HD.
 
-**Avant l'étape 2, la facture.** Le propriétaire regarde Facturation › Rapports, chez Google, jusqu'à y voir les 16 000 caractères du banc : cela peut
-prendre plus d'un jour, et un coût de 0,00 sans ces caractères ne prouve rien. Le coût doit être de 0,00 et le crédit d'essai intact. Sinon, on
-s'arrête là.
+### La deuxième écoute
+
+La première ne comparait que trois des quatorze voix de femme de Chirp 3 HD. `VOIX_TOUR=2` compare la préférée (`PREFEREE`, dans `banc.py`) aux onze
+autres, sur douze phrases, surtout des syllabes : l'appli apprend à lire. Mêmes règles, même aveugle, un dossier à part (`banc-2`).
+
+```sh
+VOIX_TOUR=2 python3 scripts/voix/banc.py             # 13 363 caractères au plus, moins ce que la première écoute a déjà fait
+VOIX_TOUR=2 python3 scripts/voix/banc.py --envoyer
+VOIX_TOUR=2 python3 scripts/voix/banc.py --cle       # après son choix
+```
+
+- Sur cette page, chaque version d'une phrase a ses cœurs. Un mot aimé seulement avec sa prononciation dictée va dans
+  `voix/prononciation-google.json` avant le pack.
+- La préférée est redite quatre fois, pour mesurer si elle change. L'écran ne le montre pas : cela la trahirait.
+- Un son muet est redemandé, dix prises au plus. La page écrit quelles voix n'ont toujours rien dit : toutes sont de la même famille, cela n'en
+  trahit aucune.
+
+**Avant l'étape 2, la facture.** Le propriétaire regarde Facturation › Rapports, chez Google, jusqu'à y voir les 26 000 caractères des deux écoutes :
+cela peut prendre plus d'un jour, et un coût de 0,00 sans ces caractères ne prouve rien. Le coût doit être de 0,00 et le crédit d'essai intact.
+Sinon, on s'arrête là.
 
 Si la machine de la session a été effacée avant son choix, rien n'est perdu : la page publiée contient la clé, illisible à l'œil nu. Enregistrer sa
 source dans un fichier, puis `banc.py --cle=page.html`.
@@ -180,11 +198,19 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 
 ## Ce qu'on sait de la voix de Google
 
-- Elle peut lire une syllabe seule comme une lettre (« an », « pu », « vé »). `generer.py` essaie le texte normal, puis la prononciation dictée.
+- **Chirp 3 HD ne dit souvent rien quand une syllabe est seule** : un souffle à la place de « ba », « an », « pu ! », « mo. » ou « vé ! », dans 28
+  premières prises sur 70 en texte normal et 12 sur 70 en prononciation dictée (quatorze voix). Jamais ailleurs, « sept » et « cent » compris (0 sur
+  212). Le pire est « an » : 11 voix sur 14 en texte normal. `generer.py` reconnaît ce souffle sur le son brut (`muet`), ne le garde jamais pour bon
+  et le redemande ; s'il ne reste que cela, le clip est « à revoir ».
+- Une syllabe, ou un mot d'un ou deux sons (« an », « os »), peut aussi être lu comme des lettres : `generer.py` essaie trois fois le texte normal, puis
+  trois fois la prononciation dictée.
 - L'alphabet phonétique que Google donne pour le français n'a ni le « y » de yaourt (`j`), ni le « ui » d'aiguille (`ɥ`), ni `w`, `ɲ` ou `ŋ`. Le banc
   dira ce qu'elle en fait. Son « g » est la lettre ordinaire, pas le `ɡ` phonétique : le script s'en charge.
-- Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe. Elle change sans doute un peu à chaque
-  prise : le banc le mesure.
+- Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe.
+- Chirp 3 HD change à chaque prise, la préférée autant que les autres : ± 19 % de durée en moyenne, silences mis à part. « Ça, c'est Vénus. » a
+  duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme peut donc surprendre.
+- Elle retombe aussi, parfois, sur exactement le même son. `voix_google.py` ne croit donc une voix toujours pareille (et ne cesse de lui redemander un
+  clip raté) qu'après dix phrases différentes redites à l'identique.
 - Google change ses voix : le 27 janvier 2025, les voix françaises A à E sont devenues F et G. Les clips déjà faits ne bougent pas.
 - Les sons des lettres restent les enregistrements SIWIS (D23).
 
@@ -197,7 +223,7 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 | `scripts/voix/voix_google.py` | l'appel à Google, son cache, le débit, la prononciation dictée |
 | `scripts/voix/generer.py` | le pack, avec l'un ou l'autre moteur |
 | `scripts/voix/sauvegarde.py` | les clips mis à l'abri (`generer.py --abri`) |
-| `scripts/voix/banc.py`, `banc.html` | le banc d'écoute et sa page |
+| `scripts/voix/banc.py`, `banc.html` | le banc d'écoute et sa page ; `VOIX_TOUR=2`, la deuxième écoute |
 | `scripts/voix/faux_google.py` | un faux Google, pour les tests et les répétitions |
 | `scripts/voix/test_google.py` | les tests du compteur, de l'appel et de la sauvegarde, dont des centaines de séries tirées au hasard ; lancés aussi par `bun test` (`tests/voix_google.test.ts`) et par la CI |
 | `scripts/voix/test_moteur.py` | les tests du moteur et du banc, de bout en bout ; il leur faut les outils de la voix, que la CI n'a pas |

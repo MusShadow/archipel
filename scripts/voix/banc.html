@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quelle voix pour Plume ?</title>
+<meta name="claude:search" content="Banc d'écoute à l'aveugle : plusieurs voix de synthèse, cachées derrière des lettres, lisent les mêmes phrases d'une appli pour enfants. On touche une lame de carillon pour écouter une voix, on donne un cœur à celles qui plaisent, puis on copie ses notes.">
 <meta name="banc" content="%SECRET%">
-<!-- Modèle de la page d'écoute : banc.py y met les sons, les polices et Plume. Les sept lames ont les couleurs des îles. -->
+<!-- Modèle de la page d'écoute : banc.py y met les sons, les polices et Plume. Les sept premières lames ont les couleurs des îles. -->
 <style>
 @font-face { font-family: "Baloo 2"; font-weight: 700; src: url(data:font/woff2;base64,%BALOO%) format("woff2"); }
 @font-face { font-family: Andika; font-weight: 400; src: url(data:font/woff2;base64,%ANDIKA%) format("woff2"); }
@@ -36,12 +37,15 @@ h1 { margin: 0; font: 700 25px/1.1 "Baloo 2", system-ui, sans-serif; text-wrap: 
 .choix button + button { border-left: 2px solid var(--trait); }
 .choix button[aria-pressed="true"] { background: var(--encre); color: var(--mer); }
 
-/* Le carillon : une lame par voix, de la plus longue à la plus courte. Elle se remplit pendant que la voix parle. */
+/* Le carillon : une lame par voix, de la plus longue à la plus courte, sur deux rangs au-delà de sept. Elle se remplit pendant que la voix parle. */
 .carillon { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; margin: 0; padding: 0; list-style: none; }
-.lame { position: relative; width: 100%; height: calc(172px - var(--n) * 9px); padding: 0; border: 0; border-radius: 9px 9px 5px 5px; overflow: hidden; background: var(--couleur); color: #FFFFFF; font: 700 25px/1 "Baloo 2", system-ui, sans-serif; }
+.lame { position: relative; width: 100%; height: calc(var(--haut, 172px) - var(--n) * var(--pas, 9px)); padding: 0; border: 0; border-radius: 9px 9px 5px 5px; overflow: hidden; background: var(--couleur); color: #FFFFFF; font: 700 25px/1 "Baloo 2", system-ui, sans-serif; }
 .lame::before { content: ""; position: absolute; left: 50%; top: 13px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: rgba(255, 255, 255, .55); }
 .lame::after { content: ""; position: absolute; inset: 0; background: rgba(8, 20, 34, .34); transform: scaleY(var(--avance, 0)); transform-origin: bottom; }
 .lame span { position: absolute; left: 0; right: 0; bottom: 14px; z-index: 1; }
+.deux-rangs .carillon { --haut: 112px; --pas: 3px; grid-template-columns: repeat(6, 1fr); }
+.lame.muette { background: none; color: var(--encre); box-shadow: inset 0 0 0 3px var(--couleur); }
+.lame.muette::before { background: var(--couleur); }
 .lame.joue { box-shadow: 0 0 0 3px var(--mer), 0 0 0 6px var(--couleur); }
 .lame:disabled { cursor: default; }
 .prises { position: absolute; z-index: 1; left: 0; right: 0; top: 34px; display: grid; gap: 5px; justify-items: center; }
@@ -61,6 +65,7 @@ nav button:disabled { opacity: .4; cursor: default; }
 
 h2 { margin: 0 0 4px; font: 700 23px/1.2 "Baloo 2", system-ui, sans-serif; }
 .bilan .lame { height: calc(44px + var(--part) * 130px); }
+.deux-rangs .bilan .lame { height: calc(40px + var(--part) * 80px); }
 .bilan .lame::before { display: none; }
 .bilan .nombre { display: block; text-align: center; font: 700 20px/1.6 "Baloo 2", system-ui, sans-serif; }
 textarea { width: 100%; min-height: 104px; margin: 6px 0 14px; padding: 12px; border: 2px solid var(--trait); border-radius: 10px; background: transparent; }
@@ -75,14 +80,15 @@ label { display: block; margin-top: 22px; }
 <body>
 <main class="page">
   <header><img src="data:image/webp;base64,%PLUME%" alt=""><h1>Quelle voix pour Plume ?</h1></header>
-  <p class="mode-d-emploi" id="mode">Sept voix mélangées, dont celle d'aujourd'hui. Touche une lame pour l'écouter, et donne un cœur à toutes celles qui te plaisent.</p>
+  <p class="mode-d-emploi" id="mode">%INTRO% Touche une lame pour l'écouter, et donne un cœur à toutes celles qui te plaisent. Quand une phrase a deux versions, chacune a ses cœurs.</p>
 
   <section class="scene" id="ecoute" aria-live="polite">
     <p class="repere"><span id="groupe"></span><span id="ou"></span></p>
     <p class="phrase" id="phrase"></p>
     <div class="choix" id="choix" hidden><button type="button" data-d="0">Texte normal</button><button type="button" data-d="1">Prononciation dictée</button></div>
     <ul class="carillon" id="carillon"></ul>
-    <button type="button" class="a-la-suite" id="tout">Écouter les sept à la suite</button>
+    <p class="mode-d-emploi" id="muettes" hidden></p>
+    <button type="button" class="a-la-suite" id="tout">Écouter toutes les voix à la suite</button>
   </section>
 
   <section class="scene bilan" id="notes" hidden>
@@ -100,9 +106,10 @@ label { display: block; margin-top: 22px; }
 </main>
 <script>
 const D = /*DONNEES*/null;
-const COULEURS = ["#236EC5", "#BB4816", "#12737B", "#7959C6", "#007D4B", "#976100", "#BC3C77"];
+const COULEURS = ["#236EC5", "#BB4816", "#12737B", "#7959C6", "#007D4B", "#976100", "#BC3C77", "#4B5F8A", "#8A4B2D", "#8E3FA3", "#4F6F1E", "#A23B4A"];
 const COEUR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.6 3.5 9.4A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.5c0 6.2-8.5 11.1-8.5 11.1Z"/></svg>';
 const $ = (id) => document.getElementById(id);
+document.querySelector(".page").classList.toggle("deux-rangs", D.lettres.length > 7);
 const ECRANS = [...D.phrases.map((p) => ({ ...p, prises: false })), ...D.prises.map((p) => ({ groupe: "La même phrase, quatre fois", texte: p.texte, sons: p.sons, prises: true }))];
 const CLE = `banc-plume-${D.banc}`;
 let etat = { i: 0, coeurs: {}, mot: "" }, dictee = false, aux = false;
@@ -159,8 +166,11 @@ async function toutes() {
 }
 
 // ---------- Écrans ----------
-const aimees = (i) => etat.coeurs[i] ?? [];
-const totaux = () => Object.fromEntries(D.lettres.map((l) => [l, Object.values(etat.coeurs).filter((x) => x.includes(l)).length]));
+// Les cœurs vont à ce qu'on entend : « 4 » pour le texte normal du cinquième écran, « 4d » pour sa prononciation dictée.
+const ici = () => `${etat.i}${dictee && ECRANS[etat.i].dictee ? "d" : ""}`;
+const aimees = (k) => etat.coeurs[k] ?? [];
+const versions = (i) => new Set([...aimees(i), ...aimees(`${i}d`)]);  // au total, une phrase compte une fois par voix
+const totaux = () => Object.fromEntries(D.lettres.map((l) => [l, ECRANS.filter((_, i) => versions(i).has(l)).length]));
 function lame(l, n, dedans = "") { return `<button type="button" class="lame" data-l="${l}" style="--n:${n};--couleur:${COULEURS[n]}">${dedans}<span>${l}</span></button>`; }
 function montrer() {
   taire();
@@ -174,20 +184,25 @@ function montrer() {
   for (const b of $("choix").children) b.setAttribute("aria-pressed", String((b.dataset.d === "1") === dictee));
   $("carillon").innerHTML = D.lettres.map((l, n) => {
     const sons = sonsDe(e, l), coups = e.prises ? `<div class="prises">${sons.map(() => "<i></i>").join("")}</div>` : "";
-    return `<li>${lame(l, n, coups).replace("<button", `<button aria-label="Écouter la voix ${l}"`)}<button type="button" class="coeur" data-c="${l}" aria-label="J'aime la voix ${l}" aria-pressed="${aimees(etat.i).includes(l)}">${COEUR}</button></li>`;
+    return `<li>${lame(l, n, coups).replace("<button", `<button aria-label="Écouter la voix ${l}"`)}<button type="button" class="coeur" data-c="${l}" aria-label="J'aime la voix ${l}" aria-pressed="${aimees(ici()).includes(l)}">${COEUR}</button></li>`;
   }).join("");
+  const m = e.muettes?.[dictee && e.dictee ? 1 : 0] ?? [];
+  for (const l of m) document.querySelector(`#carillon .lame[data-l="${l}"]`).classList.add("muette");
+  $("muettes").hidden = !m.length;
+  $("muettes").textContent = `${m.join(", ").replace(/, (?=[^,]*$)/, " et ")} ${m.length > 1 ? "n'ont" : "n'a"} rien dit, même après plusieurs essais.${e.dictee && !dictee ? " Écoute la prononciation dictée." : ""}`;
   $("avant").disabled = etat.i === 0;
   $("apres").textContent = etat.i === ECRANS.length - 1 ? "Mes notes" : "Phrase suivante";
 }
 function bilan() {
-  const t = totaux(), max = Math.max(1, ...Object.values(t)), vues = Object.values(etat.coeurs).filter((x) => x.length).length;
+  const t = totaux(), max = Math.max(1, ...Object.values(t)), vues = ECRANS.filter((_, i) => versions(i).size).length;
   $("resume").textContent = vues ? `Cœurs donnés sur ${vues} phrase${vues > 1 ? "s" : ""}, sur ${ECRANS.length}.` : "Aucun cœur pour l'instant : reviens aux phrases et touche les cœurs sous les lames.";
   $("barres").innerHTML = D.lettres.map((l, n) => `<li><span class="nombre">${t[l]}</span>${lame(l, n).replace("<button", '<button tabindex="-1" disabled').replace("--n:", `--part:${t[l] / max};--n:`)}</li>`).join("");
   $("mot").value = etat.mot; $("dit").textContent = "";
 }
 function aller(i) { etat.i = Math.max(0, Math.min(ECRANS.length - 1, i)); dictee = false; garder(); montrer(); }
 function texteDesNotes() {
-  const t = totaux(), par = Object.entries(etat.coeurs).filter(([, x]) => x.length).map(([i, x]) => `- ${ECRANS[i].texte}${ECRANS[i].prises ? " (quatre fois)" : ""} : ${[...x].sort().join(", ")}`);
+  const t = totaux(), liste = (k) => [...aimees(k)].sort().join(", ") || "aucune";
+  const par = ECRANS.map((e, i) => versions(i).size && `- ${e.texte}${e.prises ? " (quatre fois)" : ""} : ${liste(i)}${e.dictee ? ` ; dictée : ${liste(`${i}d`)}` : ""}`).filter(Boolean);
   return [`Banc d'écoute de Plume. Cœurs : ${D.lettres.map((l) => `${l} ${t[l]}`).join(", ")}.`, etat.mot.trim() && `Remarques : ${etat.mot.trim()}`, par.length && `Par phrase :\n${par.join("\n")}`].filter(Boolean).join("\n");
 }
 
@@ -195,8 +210,8 @@ $("carillon").addEventListener("click", (ev) => {
   const l = ev.target.closest(".lame"), c = ev.target.closest(".coeur");
   if (l) { const encore = l.classList.contains("joue"); preparer(); taire(); if (!encore) void jouer(l.dataset.l, tour); }
   if (c) {
-    const x = new Set(aimees(etat.i)); x.has(c.dataset.c) ? x.delete(c.dataset.c) : x.add(c.dataset.c);
-    etat.coeurs[etat.i] = [...x]; c.setAttribute("aria-pressed", String(x.has(c.dataset.c))); garder();
+    const x = new Set(aimees(ici())); x.has(c.dataset.c) ? x.delete(c.dataset.c) : x.add(c.dataset.c);
+    etat.coeurs[ici()] = [...x]; c.setAttribute("aria-pressed", String(x.has(c.dataset.c))); garder();
   }
 });
 $("choix").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) { dictee = b.dataset.d === "1"; montrer(); } });

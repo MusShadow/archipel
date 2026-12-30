@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Le banc d'écoute : 26 phrases de l'appli, dites par six voix de Google et par la voix actuelle, à écouter à l'aveugle (de A à G).
-# Sortie, hors du dépôt (VOIX_BANC, sinon /home/claude/voix/banc) :
+# VOIX_TOUR=2 : la deuxième écoute, plus courte (12 phrases) : la préférée de la première contre les onze autres voix de femme de sa famille.
+# Sortie, hors du dépôt (VOIX_BANC, sinon /home/claude/voix/banc, ou banc-2) :
 #   page.html     la page d'écoute, un seul fichier, à montrer au propriétaire (page privée) ; aucun nom de voix dedans
 #   mesures.json  ce que la reconnaissance vocale a entendu, lettre par lettre ; aucun nom non plus
 #   cle.json      quelle voix se cache derrière chaque lettre, et tout ce qui la trahirait : à n'ouvrir qu'après son choix (il voit ce
@@ -11,13 +12,15 @@
 #   python3 scripts/voix/banc.py --cle        → après son choix : les noms, les débits, la régularité, l'effet de la prononciation dictée
 #   python3 scripts/voix/banc.py --cle=page.html → la même chose si la machine a été effacée : la clé voyage, illisible, dans la page publiée
 # Répétition sans Google : scripts/voix/faux_google.py.
-import base64, hashlib, json, os, random, re, statistics, subprocess, sys, time, zlib
+import base64, hashlib, json, os, random, re, statistics, string, subprocess, sys, time, zlib
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ["VOIX_MOTEUR"] = "supertonic"  # generer.py sert ici à la voix actuelle et au contrôle ; Google passe par voix_google.py
 import compteur, generer as g, voix_google as vg
 
-BANC = os.environ.get("VOIX_BANC", "/home/claude/voix/banc" + ("-repetition" if vg.REPETITION else ""))
+TOUR = os.environ.get("VOIX_TOUR", "1")
+if TOUR not in ("1", "2"): sys.exit("Arrêt. VOIX_TOUR vaut 1 (la première écoute) ou 2 (la deuxième).")
+BANC = os.environ.get("VOIX_BANC", "/home/claude/voix/banc" + ("-2" if TOUR == "2" else "") + ("-repetition" if vg.REPETITION else ""))
 TRAVAIL = "banc"
 VOIX = ["fr-FR-Chirp3-HD-Leda", "fr-FR-Chirp3-HD-Sulafat", "fr-FR-Chirp3-HD-Erinome", "fr-FR-Studio-A", "fr-FR-Neural2-F", "fr-FR-Wavenet-F"]
 ACTUELLE = "Supertonic 3 · F1 (la voix actuelle)"
@@ -54,29 +57,54 @@ PHRASES = [
 # Dites quatre fois, pour voir si la voix reste la même d'une fois à l'autre.
 REPETEES = ["ba", "an", "pu !", "mo.", "vé !", "sept", "cent", "soixante-dix-sept", "Ça, c'est Vénus.", "Les coquilles d'œuf.", "Tu n'as rien lâché, et tu as trouvé !"]
 PRISES = 4
+A_REPETER = set(VOIX)
 ETALONS = [PHRASES[0][1], PHRASES[5][1]]  # dites d'abord au débit normal, pour régler chaque voix sur le débit de la voix actuelle
+ESSAIS, RESERVE = 10, 1000  # un son muet (generer.py, « muet ») se redemande : dix prises au plus, et 1 000 caractères de plus en tout
 SON_RECOLLE, BLANC_SON = "m", 0.12        # comme dans l'appli : 120 ms entre la phrase et le son (src/voix.ts, GAP_SON)
+
+INTRO = "Sept voix mélangées, dont celle d'aujourd'hui."
+if TOUR == "2":
+    # La préférée du 30 décembre, et les voix que la première écoute avait laissées de côté. Surtout des syllabes : l'appli apprend à lire.
+    # Seule la préférée est redite quatre fois, pour la mesurer : à l'écran, cela la trahirait. Ses sons de la première écoute resservent.
+    PREFEREE = "fr-FR-Chirp3-HD-Sulafat"
+    VOIX = [PREFEREE] + [f"fr-FR-Chirp3-HD-{n}" for n in "Achernar Aoede Autonoe Callirrhoe Despina Gacrux Kore Laomedeia Pulcherrima Vindemiatrix Zephyr".split()]
+    ACTUELLE, A_REPETER, INTRO = None, {PREFEREE}, "Douze voix mélangées, dont ta préférée de la première écoute."
+    COURTES = ["Mets dix oranges dans le panier, puis touche la coche.", "Tu n'as rien lâché, et tu as trouvé !",
+               "À ton avis, qu'est-ce qui est le plus lourd : le grand ballon, ou le petit œuf ?", "ba", "an", "pu !", "mo.", "vé !", "cent",
+               "Les coquilles d'œuf.", "Touche la petite aiguille.", "Mouton commence par :"]
+    PHRASES = [next(p for p in PHRASES if p[1] == t) for t in COURTES]
 
 CLIPS = {c["say"]: c for c in json.load(open(os.path.join(g.ROOT, "voix/clips.json"), encoding="utf-8")) if not c["say"].startswith("⟨")}
 absentes = [t for _, t, _ in PHRASES if t not in CLIPS]
 if absentes: sys.exit(f"Ces phrases ne sont plus dans l'appli (voix/clips.json) : {absentes}")
 
 
-def demandes():
+def demandes(voix):
     """Tout ce qu'on demande à une voix, une fois son débit réglé : (contenu, phrase d'origine, prise)."""
     out = [(vg.PORTEUSE, vg.PORTEUSE, 0)]
     out += [(t, t, 0) for _, t, _ in PHRASES]
     out += [(vg.dicter(t, d), t, 0) for _, t, d in PHRASES if d]
-    out += [(t, t, p) for p in range(1, PRISES) for t in REPETEES]
+    if voix in A_REPETER: out += [(t, t, p) for p in range(1, PRISES) for t in REPETEES]
     return out
 
 
 def besoins():
-    """Caractères par famille, au plus : une voix toujours pareille s'arrête à la deuxième prise."""
-    par_voix = sum(len(c) for c, *_ in demandes()) + sum(map(len, ETALONS))
-    out = {}
-    for v in VOIX: out[compteur.famille(v)] = out.get(compteur.famille(v), 0) + par_voix
+    """Au plus, par voix : (appels, caractères), et les caractères par famille. Ce qui est déjà dans le cache ne repart pas."""
+    par_voix, out = {v: (len(demandes(v)) + len(ETALONS), sum(len(c) for c, *_ in demandes(v)) + sum(map(len, ETALONS))) for v in VOIX}, {}
+    for v in VOIX: out[compteur.famille(v)] = out.get(compteur.famille(v), 0) + par_voix[v][1]
+    if "chirp3-hd" in out: out["chirp3-hd"] += RESERVE  # la seule famille qui rend des silences
     return par_voix, out
+
+
+def parlante(voix, contenu, origine, reserve):
+    """La première prise qui n'est pas un silence : (son, silences entendus avant elle). Comme dans le pack, un silence se redemande."""
+    for prise in range(ESSAIS):
+        if prise and not voix.deja_fait(contenu, prise):
+            if reserve["reste"] < len(contenu): return x, prise
+            reserve["reste"] -= len(contenu)
+        x = flottants(voix.dire(contenu, origine, prise)[0])
+        if not g.muet(x): return x, prise
+    return x, ESSAIS
 
 
 def flottants(pcm): return np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768
@@ -116,35 +144,38 @@ def hauteur(x, sr=24000):
     return statistics.median(notes) if len(notes) >= 3 else None
 
 
-def controle(x, clip):
-    """Part de sons faux selon la reconnaissance vocale, et ce qu'elle a entendu."""
-    per, entendu = g.check(x, 24000, clip["say"], clip["words"] <= 2, g.expected_of(clip["say"]))
-    return round(per, 3), entendu
+def controle(x, clip, muette):
+    """Part de sons faux selon la reconnaissance vocale, et ce qu'elle a entendu. Un silence, ou rien d'entendu : tout est faux, comme pour le pack."""
+    if muette: return 1.0, ""
+    court = clip["words"] <= 2; per, entendu = g.check(x, 24000, clip["say"], court, g.expected_of(clip["say"]))
+    return 1.0 if g.rien_entendu(entendu, court) else round(per, 3), entendu
 
 
 def suspect(per, clip): return per > (0.2 if clip["words"] <= 2 else 0.15)
 
 
-def mesurer_voix(dire, publie=None):
+def mesurer_voix(dire, publie=None, repeter=True, muette=lambda contenu: False):
     """Les sons d'une voix pour la page, ses mesures, et ce qui la trahirait. dire(contenu, origine, prise) rend le son prêt à jouer, ou
-    None si Google refuse une balise. publie(phrase) : pour la voix actuelle, le clip du pack tel quel. Ses corrections sont déjà dedans : le
-    même son est mis des deux côtés (texte normal, prononciation dictée), pour ne pas la trahir."""
-    g._carrier = (dire(vg.PORTEUSE, vg.PORTEUSE, 0), 24000)
+    None si Google refuse une balise ; sans numéro de prise, la première qui n'est pas un silence. publie(phrase) : pour la voix actuelle,
+    le clip du pack tel quel. Ses corrections sont déjà dedans : le même son est mis des deux côtés (texte normal, prononciation dictée),
+    pour ne pas la trahir."""
+    g._carrier = (dire(vg.PORTEUSE, vg.PORTEUSE), 24000)
     page, mesure, secret = {"sons": [], "dictees": [], "prises": []}, {"phrases": []}, {"dictees": []}
     son_m = decoder(mp3_du_pack()(f"⟨{SON_RECOLLE}⟩|."))
     for groupe, t, d in PHRASES:
-        clip, x = CLIPS[t], dire(t, t, 0)
-        per, entendu = controle(x, clip)
+        clip, x = CLIPS[t], dire(t, t)
+        per, entendu = controle(x, clip, muette(t))
         mesure["phrases"].append({"phrase": t, "ms": round(len(x) / 24), "erreur": per, "entendu": entendu, "suspect": suspect(per, clip)})
         if groupe.startswith("Recollée"): son = encoder(np.concatenate([x, np.zeros(int(24000 * BLANC_SON), np.float32), son_m]))
         else: son = publie(t) if publie else encoder(x)
         page["sons"].append(son)
         if not d: page["dictees"].append(None); continue
         if publie: page["dictees"].append(son); continue
-        y = dire(vg.dicter(t, d), t, 0); dictee, entendu = (None, "(refusée par Google)") if y is None else controle(y, clip)
+        y = dire(vg.dicter(t, d), t); dictee, entendu = (None, "(refusée par Google)") if y is None else controle(y, clip, muette(vg.dicter(t, d)))
         # Une balise refusée ne se voit pas dans la page (elle désignerait la voix) : le texte normal est rejoué.
         page["dictees"].append(encoder(y) if y is not None else son)
         secret["dictees"].append({"phrase": t, "normale": per, "dictee": dictee, "entendu": entendu})
+    if not repeter: secret["variation"] = None; return page, mesure, secret
     durees, hauteurs = [], []
     for t in REPETEES:
         prises = [dire(t, t, p) for p in range(PRISES)]
@@ -166,30 +197,42 @@ def regler_debit(voix, actuel):
 def lancer(c):
     os.makedirs(BANC, exist_ok=True)
     pack = mp3_du_pack(); actuel = lambda t: decoder(pack(CLIPS[t]["key"]))
-    # Un seul compteur, une seule cadence et une seule fin de série pour les six voix.
+    # Un seul compteur, une seule cadence et une seule fin de série pour toutes les voix.
     commun = {"envoyer": True, "compteur": c, "cadence": vg.cadence_en_cours(), "fin": time.monotonic() + 60 * float(os.environ.get("VOIX_MINUTES", "9"))}
-    pages, mesures, secrets, prets = {}, {}, {}, {}
+    pages, mesures, secrets, prets, reserve, restent = {}, {}, {}, {}, {"reste": RESERVE}, set()
     for nom in VOIX:
         debit = regler_debit(vg.ouvrir(nom, TRAVAIL, 1.0, **commun), actuel)
         v = vg.ouvrir(nom, TRAVAIL, debit, **commun)
-        # La deuxième prise d'abord : si elle est identique à la première, les suivantes ne partent pas.
-        v.precharger([d for d in demandes() if d[2] == 0]); v.precharger([d for d in demandes() if d[2] == 1][:1])
-        v.precharger([d for d in demandes() if d[2] > 0])
+        # Quelques phrases redites d'abord : si toutes sont identiques à la première prise, les suivantes ne partent pas.
+        reprises = [d for d in demandes(nom) if d[2] > 0]
+        for suite in ([d for d in demandes(nom) if d[2] == 0], reprises[:vg.PREUVES], reprises[vg.PREUVES:]): v.precharger(suite)
         prets[nom] = v; print(f"{nom} : débit {debit}, sons reçus", flush=True)
     for nom, v in prets.items():
-        def dire(contenu, origine, prise):
-            try: return g.post(flottants(v.dire(contenu, origine, prise)[0]), 24000)
+        silences = {}
+        def dire(contenu, origine, prise=None):
+            try:
+                if prise is not None: return g.post(flottants(v.dire(contenu, origine, prise)[0]), 24000)
+                x, n = parlante(v, contenu, origine, reserve)
             except vg.TexteRefuse: return None  # noté dans cle.json, rien à l'écran
-        pages[nom], mesures[nom], secrets[nom] = mesurer_voix(dire)
-        secrets[nom].update({"debit": v.debit, "toujours_pareille": v.toujours_pareil()}); print(f"{nom} : mesurée", flush=True)
-    # La voix actuelle : ses clips publiés ; ses autres prises demandent le modèle Supertonic (installer.sh sans « controle »).
-    def dire(contenu, origine, prise):
+            if n: silences[vg.texte_dit(contenu) + (" (dictée)" if contenu != origine else "")] = n
+            if g.muet(x): restent.add((v.voix, contenu))
+            return g.post(x, 24000)
+        pages[nom], mesures[nom], secrets[nom] = mesurer_voix(dire, repeter=nom in A_REPETER, muette=lambda contenu: (nom, contenu) in restent)
+        secrets[nom].update({"silences": silences, "debit": v.debit, "toujours_pareille": v.toujours_pareil()}); print(f"{nom} : mesurée", flush=True)
+    if ACTUELLE: mesurer_l_actuelle(actuel, pack, pages, mesures, secrets)
+    # Dans la deuxième écoute, toutes les voix sont de la même famille : la page peut écrire lesquelles n'ont rien dit. Dans la première, cela la trahirait.
+    ecrire(pages, mesures, secrets, restent if TOUR == "2" else set())
+    if restent: print(f"Jamais dites par au moins une voix, même redemandées (le dire avec la page) : {', '.join(sorted({vg.texte_dit(c) + (' (dictée)' if c.startswith('<') else '') for _, c in restent}))}")
+
+
+def mesurer_l_actuelle(actuel, pack, pages, mesures, secrets):
+    """La voix actuelle : ses clips publiés ; ses autres prises demandent le modèle Supertonic (installer.sh sans « controle »)."""
+    def dire(contenu, origine, prise=0):
         if contenu != vg.PORTEUSE and prise == 0: return actuel(origine)
         x, sr = g.synth(g.fix_text(contenu)); y = g.post(x, sr)
         return np.interp(np.linspace(0, len(y) - 1, int(len(y) * 24000 / sr)), np.arange(len(y)), y).astype(np.float32)
     g._carrier = None
     pages[ACTUELLE], mesures[ACTUELLE], secrets[ACTUELLE] = mesurer_voix(dire, publie=lambda t: pack(CLIPS[t]["key"]))
-    ecrire(pages, mesures, secrets)
 
 
 def lire_cle(): return json.loads(compteur.lire_texte(os.path.join(BANC, "cle.json")))
@@ -207,20 +250,23 @@ def deballer(page):
         with open(os.path.join(BANC, nom), "w", encoding="utf-8") as f: json.dump(d, f, ensure_ascii=False, indent=1)
 
 
-def ecrire(pages, mesures, secrets):
+def ecrire(pages, mesures, secrets, muettes):
+    """La page, les mesures et la clé. muettes : les (voix, contenu) où Google n'a jamais rien dit. La page l'écrit, sinon on croirait à une panne."""
     # Les lettres sont tirées une fois pour toutes : relancer ne les change pas.
     if os.path.exists(os.path.join(BANC, "cle.json")): cle = {l: c["voix"] for l, c in lire_cle().items()}
-    else: noms = list(pages); random.SystemRandom().shuffle(noms); cle = dict(zip("ABCDEFG", noms))
+    else: noms = list(pages); random.SystemRandom().shuffle(noms); cle = dict(zip(string.ascii_uppercase, noms))
     with open(os.path.join(BANC, "cle.json"), "w", encoding="utf-8") as f: json.dump({l: {"voix": nom, **secrets[nom]} for l, nom in cle.items()}, f, ensure_ascii=False, indent=1)
     b64 = lambda m: base64.b64encode(m).decode()
     # Un autre tirage de lettres est un autre banc : les cœurs du premier n'y comptent pas.
     donnees = {"banc": hashlib.sha1(json.dumps(cle).encode()).hexdigest()[:8], "lettres": list(cle), "phrases": [{"groupe": gr, "texte": t, "dictee": bool(d), "sons": {l: b64(pages[v]["sons"][i]) for l, v in cle.items()},
-                                                  "dictees": {l: b64(pages[v]["dictees"][i]) for l, v in cle.items()} if d else {}} for i, (gr, t, d) in enumerate(PHRASES)],
-               "prises": [{"texte": t, "sons": {l: [b64(m) for m in pages[v]["prises"][i]] for l, v in cle.items()}} for i, t in enumerate(REPETEES)]}
+                                                  "dictees": {l: b64(pages[v]["dictees"][i]) for l, v in cle.items()} if d else {},
+                                                  "muettes": [[l for l, v in cle.items() if c and (v, c) in muettes] for c in (t, d and vg.dicter(t, d))]} for i, (gr, t, d) in enumerate(PHRASES)],
+               "prises": [{"texte": t, "sons": {l: [b64(m) for m in pages[v]["prises"][i]] for l, v in cle.items()}} for i, t in enumerate(REPETEES)] if TOUR == "1" else []}
     page = compteur.lire_texte(os.path.join(os.path.dirname(os.path.abspath(__file__)), "banc.html"))
     pieces = {f"%{nom}%": b64(open(os.path.join(g.ROOT, "public", f), "rb").read()) for nom, f in
               (("BALOO", "polices/baloo-2-latin-700-normal.woff2"), ("ANDIKA", "polices/andika-latin-400-normal.woff2"), ("PLUME", "illustrations/personnages/plume-pense.webp"))}
     # La clé suit la page, au cas où la machine serait effacée avant son choix ; rien n'y est lisible à l'œil nu.
+    pieces["%INTRO%"] = INTRO
     pieces["%SECRET%"] = emballer(lire_cle(), {l: mesures[nom] for l, nom in cle.items()})
     pieces["/*DONNEES*/null"] = json.dumps(donnees, ensure_ascii=False).replace("</", "<\\/")
     for repere, valeur in pieces.items():
@@ -233,15 +279,15 @@ def ecrire(pages, mesures, secrets):
         ph = mesures[nom]["phrases"]
         print(f"| {l} | {sum(p['suspect'] for p in ph)} sur {len(ph)} | {100 * statistics.mean(p['erreur'] for p in ph):.1f} % |")
     print(f"\nPage d'écoute : {BANC}/page.html ({os.path.getsize(os.path.join(BANC, 'page.html')) / 1e6:.1f} Mo), à publier en page privée. Détail phrase par phrase : {BANC}/mesures.json.\n"
-          "Les noms restent dans cle.json : « banc.py --cle », seulement après son choix.")
+          f"Les noms restent dans cle.json : « {'VOIX_TOUR=2 ' if TOUR == '2' else ''}banc.py --cle », seulement après son choix.")
 
 
 def montrer_cle():
     for l, c in lire_cle().items():
         dic, va = c["dictees"], c["variation"]; ok = [p for p in dic if p["dictee"] is not None]
-        haut = "inconnue" if va["hauteur_demi_tons"] is None else f"± {va['hauteur_demi_tons']} demi-ton"
-        print(f"{l} = {c['voix']} ; d'une prise à l'autre : durée ± {va['duree_pourcent']} %, hauteur {haut}"
-              + (f" ; débit {c['debit']}{', toujours pareille' if c['toujours_pareille'] else ''} ; prononciation dictée : "
+        haut = "inconnue" if not va or va["hauteur_demi_tons"] is None else f"± {va['hauteur_demi_tons']} demi-ton"
+        print(f"{l} = {c['voix']} ; " + (f"d'une prise à l'autre : durée ± {va['duree_pourcent']} %, hauteur {haut}" if va else "une seule prise")
+              + (f" ; débit {c['debit']}{', toujours pareille' if c['toujours_pareille'] else ''} ; silences redemandés {sum(c.get('silences', {}).values())} ; prononciation dictée : "
               f"mieux reconnue {sum(p['dictee'] < p['normale'] - 1e-9 for p in ok)}, moins bien {sum(p['dictee'] > p['normale'] + 1e-9 for p in ok)}, refusée {len(dic) - len(ok)}" if dic else ""))
 
 
@@ -252,8 +298,8 @@ def main():
     if page: deballer(page)
     if page or "--cle" in demandees: return montrer_cle()
     par_voix, total = besoins()
-    n = compteur.nombre
-    print(f"{vg.MODE}\n{len(VOIX)} voix, {len(PHRASES)} phrases, {len(demandes()) + len(ETALONS)} appels et {n(par_voix)} caractères par voix au plus, {n(sum(total.values()))} en tout.")
+    n = compteur.nombre; appels, caracteres = (max(x) for x in zip(*par_voix.values()))
+    print(f"{vg.MODE}\n{len(VOIX)} voix, {len(PHRASES)} phrases, {appels} appels et {n(caracteres)} caractères par voix au plus, {n(sum(total.values()))} en tout.")
     c = compteur.courant(); restes = c.restes(); manque = [f for f, k in total.items() if k > restes[f]]
     if manque: raise compteur.Refus(f"Il ne reste pas assez de gratuit ce mois-ci pour {', '.join(manque)}. Attendre le mois suivant.")
     # Rien de plus ici sur le compteur, ni à la fin : ce que chaque famille a consommé dirait lesquelles se répètent à l'identique.

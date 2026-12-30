@@ -19,6 +19,7 @@ URL = "https://texttospeech.googleapis.com/v1"
 SR = 24000
 PAR_MINUTE = 90      # sous le quota de 100 requêtes par minute réglé dans la console
 ESSAIS = 3           # par phrase, en cas de panne passagère ; chaque essai est compté
+PREUVES = 10         # phrases différentes redites à l'identique avant de croire qu'une voix l'est toujours : Chirp retombe parfois sur le même son
 LONGUEUR_MAX = 1000  # nos phrases font 164 caractères au plus, balises en plus : au-delà, c'est une erreur du script
 PORTEUSE = "Je dis"  # phrase porteuse des syllabes, dans generer.py
 MODE = f"RÉPÉTITION avec le faux serveur {REPETITION} : rien ne sort de cette machine" if REPETITION else "Vrai Google, vrai compteur"
@@ -150,11 +151,18 @@ class Google:
     def _refus(self, contenu): return self.chemin(contenu) + ".refus"
 
     @property
-    def _pareil(self): return os.path.join(self.brut, f"{self.voix}-{self.debit}.toujours-pareil")
+    def _reprises(self): return os.path.join(self.brut, f"{self.voix}-{self.debit}.reprises")
+
+    def _noter_reprise(self, contenu, pareille):
+        """Une ligne par phrase refaite : « = » ou « ≠ » devant l'empreinte de la phrase."""
+        with self._verrou, open(self._reprises, "a", encoding="utf-8") as f: f.write(f"{'=' if pareille else '≠'} {hashlib.sha1(contenu.encode()).hexdigest()[:12]}\n")
 
     def toujours_pareil(self):
-        """Cette voix redonne-t-elle exactement le même son d'une prise à l'autre ? Alors refaire une phrase telle quelle ne sert à rien."""
-        return os.path.exists(self._pareil)
+        """Cette voix redonne-t-elle exactement le même son d'une prise à l'autre ? Alors refaire une phrase telle quelle ne sert à rien.
+        Une coïncidence ne prouve rien : il faut PREUVES phrases différentes, toutes pareilles. Une seule différence dit non, pour de bon."""
+        if not os.path.exists(self._reprises): return False
+        lignes = set(cpt.lire_texte(self._reprises).splitlines())
+        return len(lignes) >= PREUVES and all(l.startswith("=") for l in lignes)
 
     def deja_fait(self, contenu, prise=0):
         """A-t-on déjà la réponse de Google, le son ou le refus d'une balise ?"""
@@ -235,7 +243,7 @@ class Google:
             os.remove(tmp); raise Panne(f"Réponse illisible de Google : {e}") from None
         os.replace(tmp, ou)
         premiere = self.chemin(contenu)
-        if prise > 0 and os.path.exists(premiere) and lire_wav(premiere)[0] == resultat[0]: open(self._pareil, "w").close()
+        if prise > 0 and os.path.exists(premiere): self._noter_reprise(contenu, lire_wav(premiere)[0] == resultat[0])
         return resultat
 
     def precharger(self, demandes, fils=4):

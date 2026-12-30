@@ -449,12 +449,23 @@ class LAppel(Base):
         self.voix("fr-FR-Chirp3-HD-Kore").dire("Bravo !"); self.assertEqual(len(self.google.recus), 3)
 
     def test_voix_toujours_pareille(self):
-        v = self.voix(WAVENET); v.dire("Bravo !")
-        for p in (1, 2, 3): v.dire("Bravo !", prise=p)
-        self.voix(WAVENET).dire("Bravo !", prise=4)
-        self.assertEqual(len(self.google.recus), 2)
-        c = self.voix(); [c.dire("Bravo !", prise=p) for p in range(3)]
-        self.assertEqual(len(self.google.recus), 5)
+        """Il faut plusieurs phrases refaites à l'identique, et aucune différente, pour ne plus rien redemander."""
+        with unittest.mock.patch.object(vg, "PREUVES", 3):
+            v = self.voix(WAVENET)
+            for t in ("Bravo !", "ba", "Je dis"): self.assertFalse(v.toujours_pareil(), t); [v.dire(t, prise=p) for p in (0, 1)]
+            self.assertTrue(v.toujours_pareil()); self.assertEqual(len(self.google.recus), 6)
+            for t in ("Bravo !", "ba"): self.voix(WAVENET).dire(t, prise=4)
+            v.dire("Il fait beau."); v.dire("Il fait beau.", prise=1); self.assertEqual(len(self.google.recus), 7)
+            c = self.voix(); [c.dire("Bravo !", prise=p) for p in range(3)]
+            self.assertEqual(len(self.google.recus), 10)
+
+    def test_une_coincidence_ne_suffit_pas(self):
+        """Le banc du 30 décembre : « ba » redit une fois à l'identique, et toute la voix passait pour toujours pareille."""
+        self.google.parler = lambda voix, contenu, debit: b"\1\0" * (2400 if contenu == "ba" else 2400 + len(self.google.recus))
+        v = self.voix(); [v.dire("ba", prise=p) for p in range(vg.PREUVES + 2)]
+        self.assertFalse(v.toujours_pareil(), "la même phrase, même dix fois, ne prouve rien sur les autres")
+        a, b = (v.dire("Bravo !", prise=p) for p in (0, 1)); self.assertNotEqual(a, b)
+        with unittest.mock.patch.object(vg, "PREUVES", 1): self.assertFalse(self.voix().toujours_pareil(), "une seule différence suffit, même après un redémarrage")
 
     def test_pannes_passageres_comptees(self):
         self.google.pannes = [503, 429]

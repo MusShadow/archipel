@@ -165,7 +165,7 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 558 clips en 10 fichiers (107,3 Mo) ;
 1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
 
-Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 64 tests en Python, et 8 de
+Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 65 tests en Python, et 10 de
 plus quand les outils de la voix sont installés), types vérifiés. Aucun écran, aucune image, aucune phrase, aucun son ne change : les parcours de
 bout en bout n'ont pas été rejoués.
 
@@ -257,8 +257,8 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 ### 2.3 Envisagé, pas fait
 
 - L'essai complet avec l'enfant sur l'iPad (section 8.1).
-- Une voix de Google Cloud pour Plume (D42) : les outils sont prêts, rien n'a été envoyé à Google. Reste : le compte du propriétaire, le banc
-  d'écoute, son choix (`docs/voix-google.md`).
+- Une voix de Google Cloud pour Plume (D42) : première écoute faite, la deuxième attend ses cœurs. Restent son choix, puis le pack
+  (`docs/voix-google.md`).
 - Un récapitulatif en images à la fin de la séance (noté dans `audit-visuel.md`, jamais priorisé).
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
@@ -1030,7 +1030,9 @@ Puis les outils de l'essai de la voix de Google (30 décembre 2026, D42 ; mode d
 - Le compteur vit sur GitHub, branche `compteur-google`, à l'écart du code. Une série y réserve 20 000 caractères avant d'envoyer, et rend le reste
   à la fin ; tout est automatique.
 - `tests/voix_google.test.ts` lance ces tests, refuse une clé de Google dans un fichier du dépôt, et une adresse de Google dans l'appli.
-- Répété avec un faux Google (`faux_google.py`) : le banc entier, puis le pack entier. Rien n'est encore parti chez le vrai.
+- Répété avec un faux Google (`faux_google.py`) : le banc entier, puis le pack entier. Au vrai, deux écoutes : la seconde (`VOIX_TOUR=2`) compare la
+  préférée de la première aux onze autres voix de femme de sa famille. Elles ont montré deux défauts, corrigés avec leurs tests : une syllabe muette
+  pouvait entrer dans le pack, et une voix passait pour « toujours pareille » après un seul son identique.
 - Relecture indépendante, en trois passages : vingt-quatre constats, dont huit façons de dépasser le gratuit, presque toutes pour la même raison : le
   compteur était un fichier du projet, et git pouvait le faire reculer (annuler un pack, régler un conflit d'un seul côté…). D'où sa propre
   branche, et des tranches assez petites pour qu'une machine perdue ne bloque rien. Cette dernière version, écrite après le troisième passage, est
@@ -1224,8 +1226,8 @@ Dette connue (rien de bloquant) :
 
 Les sept lots sont faits, et la **validation finale** aussi (29 décembre, avec cinq retours du propriétaire).
 
-**Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : les outils sont prêts. Restent, chacun avec
-son accord : le banc d'écoute, son choix, puis tout le pack (`docs/voix-google.md`).
+**Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : la première écoute est faite, la deuxième attend
+ses cœurs. Restent, chacun avec son accord : son choix, puis tout le pack (`docs/voix-google.md`).
 
 Après la livraison 6, ordre proposé [proposition] :
 
@@ -1375,8 +1377,8 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - Les alternatives étudiées pour la v1 (D1) : dans la proposition de la v1 (document externe), pas dans le dépôt.
 - La raison exacte du choix des marionnettes plutôt que des vidéos (D17) : non écrite.
 - Les tolérances du tracé sur le doigt d'un enfant (8.7).
-- La voix de Google (D42) : aucune n'a encore été écoutée. Pas vérifié non plus, faute d'appel réel : la clé dans le coffre de Claude, la
-  prononciation dictée, et que le gratuit du mois passe avant le crédit d'essai (`docs/voix-google.md`).
+- La voix de Google (D42) : la clé et la prononciation dictée marchent (30 décembre). Pas vérifié : que le gratuit du mois passe avant le crédit
+  d'essai. Cela se lit sur la facture du propriétaire, avant le pack (`docs/voix-google.md`).
 
 ---
 

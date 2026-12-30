@@ -2,7 +2,7 @@
 # Tests du moteur Google de generer.py et du banc d'écoute (banc.py), de bout en bout : un petit dépôt, un « GitHub » local, un faux Google,
 # une fausse reconnaissance vocale. Rien ne sort de la machine : aucune requête ne peut partir vers le vrai Google (voir LANCEUR).
 # Il leur faut les outils de la voix (installer.sh) ; sans eux, comme dans la CI, ils le disent et s'arrêtent là.
-#   python3 scripts/voix/test_moteur.py        (une minute ; à lancer avant toute vraie génération)
+#   python3 scripts/voix/test_moteur.py        (une minute et demie ; à lancer avant toute vraie génération)
 import base64, datetime, json, os, re, shutil, subprocess, sys, tempfile, threading, unittest, zlib
 sys.dont_write_bytecode = True
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.abspath(os.path.join(ICI, "../..")); sys.path.insert(0, ICI)
@@ -45,12 +45,12 @@ s.OfflineTts = Tts
 class Asr:
     @classmethod
     def from_transducer(cls, **k): return cls()
-    def create_stream(self): return types.SimpleNamespace(accept_waveform=lambda sr, y: None, result=types.SimpleNamespace(text=""))
+    def create_stream(self): return types.SimpleNamespace(accept_waveform=lambda sr, y: None, result=types.SimpleNamespace(text=os.environ.get("ESSAI_ENTENDU", "")))
     def decode_stream(self, flux): pass
 s.OfflineRecognizer = Asr
 if script == "banc.py":
     import banc
-    banc.VOIX = [banc.VOIX[0], banc.VOIX[3], banc.VOIX[5]]
+    if banc.TOUR == "1": banc.VOIX = [banc.VOIX[0], banc.VOIX[3], banc.VOIX[5]]
     try: banc.main()
     except (compteur.Refus, vg.Panne) as e: sys.exit(f"Arrêt. {e}")
 else: runpy.run_path(f"{racine}/scripts/voix/{script}", run_name="__main__")
@@ -164,9 +164,23 @@ class LePack(Atelier):
         self.assertEqual(len(self.lire(f"{a}/voix/rapport.json")["a_revoir"]), 3)
         self.google.recus.clear(); self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertEqual(self.google.recus, [])
 
+    def test_un_silence_ou_une_syllabe_jamais_entendue_se_redemande(self):
+        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] == "an"]); vides = []
+        self.google.parler = lambda voix, contenu, debit: vides.append(contenu) or (b"\x20\x02" * 4000 if contenu == "an" and len(vides) < 3 else son(voix, contenu, debit))  # un souffle, à 0,017
+        self.lancer(a, "generer.py", "--envoyer"); self.assertEqual([c for _v, c, _code in self.google.recus], ["an"] * 3, "deux silences, puis la voix")
+        self.assertEqual((next(iter(self.lire(f"{a}/voix/pack.json").values()))["per"], self.lire(f"{a}/voix/rapport.json")["a_revoir"]), (0.0, []))
+        # La reconnaissance vocale n'entend que « Je dis » : trois prises, puis trois avec la prononciation dictée, et le clip est à revoir.
+        b = self.session("b"); self.ecrire(f"{b}/voix/clips.json", [c for c in self.clips() if c["say"] == "an"]); self.google.recus.clear(); self.google.parler = son
+        self.lancer(b, "generer.py", "--envoyer", VOIX_CONTROLE="1", ESSAI_ENTENDU="Je dis")
+        self.assertEqual([c for _v, c, _code in self.google.recus if c != "Je dis"], ["an"] * 3 + ['<speak><phoneme alphabet="ipa" ph="ɑ̃">an</phoneme></speak>'] * 3)
+        self.assertEqual(len(self.lire(f"{b}/voix/rapport.json")["a_revoir"]), 1)
+
     def test_une_voix_toujours_pareille_n_est_pas_redemandee(self):
-        a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [c for c in self.clips() if c["say"] == "Touche la petite aiguille."])
-        self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1", VOIX_GOOGLE="fr-FR-Wavenet-F"); self.assertEqual(len(self.google.recus), 2)
+        # Rien n'est entendu : chaque clip est refait. Dix phrases redites à l'identique, et les suivantes ne sont plus demandées qu'une fois.
+        a = f"{self.dossier}/a"; clips = [c for c in self.clips() if c["words"] > 3][:14]; self.ecrire(f"{a}/voix/clips.json", clips)
+        self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1", VOIX_GOOGLE="fr-FR-Wavenet-F")
+        self.assertGreaterEqual(len(self.google.recus), 14 + 10); self.assertLess(len(self.google.recus), 3 * 14)
+        self.google.recus.clear(); self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertEqual(len(self.google.recus), 3 * 14, "Chirp, lui, change : toujours trois prises")
 
     def test_sans_github(self):
         a = f"{self.dossier}/a"; self.git("a", "remote", "set-url", "origin", f"{self.dossier}/nulle-part.git")
@@ -219,6 +233,35 @@ class LeBanc(Atelier):
         montree = self.lancer(a, "banc.py", "--cle"); self.assertRegex(montree, rf"{leda} = {self.VOIX} .*refusée 18"); self.assertRegex(montree, rf"{lettre['fr-FR-Wavenet-F']} = fr-FR-Wavenet-F .*± 0.0 %.*toujours pareille")
         self.assertEqual(self.lancer(a, "banc.py", f"--cle={a}-banc/page.html", VOIX_BANC=f"{self.dossier}/ailleurs"), montree)
         self.assertIn("Arrêt. Options", self.lancer(a, "banc.py", "--envoyer", "--cle", code=1))
+
+    def test_la_deuxieme_ecoute(self):
+        a, preferee = f"{self.dossier}/a", "fr-FR-Chirp3-HD-Sulafat"
+        self.assertRegex(self.lancer(a, "banc.py", VOIX_TOUR="2"), "(?s)12 voix, 12 phrases, .*Essai à blanc"); self.assertEqual(self.google.entetes, [])
+        self.assertIn("VOIX_TOUR vaut 1", self.lancer(a, "banc.py", code=1, VOIX_TOUR="3"))
+        # Chaque voix souffle d'abord au lieu de dire « ba » ; Kore ne dit jamais « pu ! ».
+        souffle, vus = b"\x20\x02" * 4000, set()
+        def parler(voix, contenu, debit):
+            muette = (contenu == "ba" and (voix, contenu) not in vus) or (contenu == "pu !" and voix.endswith("Kore")); vus.add((voix, contenu))
+            return souffle if muette else son(voix, contenu, debit)
+        self.google.parler = parler
+        sortie = self.lancer(a, "banc.py", "--envoyer", VOIX_TOUR="2"); self.assertEqual(self.compte(), (1, 0, *self.recu()))
+        self.assertLessEqual(self.recu()[0], int(re.search(r"([\d ]+) en tout", sortie).group(1).replace(" ", "")))
+        self.assertIn("Jamais dites par au moins une voix, même redemandées (le dire avec la page) : pu !\n", sortie)
+        self.assertNotRegex(sortie[sortie.index("À donner avec la page"):], "(?i)chirp|sulafat|zephyr|kore|google cloud"); self.assertIn("VOIX_TOUR=2 banc.py --cle", sortie)
+        page, cle = open_texte(f"{a}-banc/page.html"), self.lire(f"{a}-banc/cle.json"); self.assertIn("Douze voix mélangées", page)
+        self.assertNotRegex(re.sub(r"[A-Za-z0-9+/=]{40,}", "", page), "(?i)fr-FR|sulafat|achernar|chirp")
+        d = json.loads(re.search(r"^const D = (.*);$", page, re.M).group(1).replace("<\\/", "</"))
+        self.assertEqual(("".join(d["lettres"]), len(d["phrases"]), d["prises"]), ("ABCDEFGHIJKL", 12, []))
+        self.assertEqual((sorted(cle), len({c["voix"] for c in cle.values()})), (list("ABCDEFGHIJKL"), 12))
+        kore = next(l for l, c in cle.items() if c["voix"].endswith("Kore"))  # la page écrit qui n'a rien dit : toutes ces voix sont de la même famille
+        self.assertEqual({p["texte"]: p["muettes"] for p in d["phrases"] if any(p["muettes"])}, {"pu !": [[kore], []]})
+        self.assertEqual([l for l, m in self.lire(f"{a}-banc/mesures.json").items() for p in m["phrases"] if p["suspect"]], [kore], "un silence n'est jamais bien reconnu")
+        # Seule la préférée est redite, et cela ne se voit que dans la clé.
+        self.assertEqual(sorted(json.dumps(c["silences"]) for c in cle.values()), ['{"ba": 1, "pu !": 10}'] + ['{"ba": 1}'] * 11)
+        demandes = [json.dumps(q, sort_keys=True) for q in self.google.corps if q["input"].get("text") not in ("ba", "pu !")]
+        self.assertEqual({json.loads(q)["voice"]["name"] for q in demandes if demandes.count(q) > 1}, {preferee})
+        self.assertEqual([c["voix"] for c in cle.values() if c["variation"]], [preferee])
+        montree = self.lancer(a, "banc.py", "--cle", VOIX_TOUR="2"); self.assertEqual((montree.count("une seule prise"), montree.count("d'une prise à l'autre")), (11, 1))
 
 
 def open_texte(chemin):
