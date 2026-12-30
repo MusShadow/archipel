@@ -351,15 +351,19 @@ def empreinte_google(clip):
 # en 2,2. Hors de ces bornes (1 : l'allure habituelle de la voix choisie), la prise est redemandée comme si elle était mal dite. Un blanc trop long
 # (en millisecondes) au milieu d'une phrase sans ponctuation aussi : « C'est l'après… midi. »
 VITE, LENT, BLANC = 0.75, 1.3, 350
+def corps(clip):
+    """Le texte d'un clip, sans la ponctuation de la fin : le silence qui la suit est coupé, « L'orange : » n'a pas de pause."""
+    return clip["say"].rstrip(" .,:;!?…")
+
 def allure(clip, ms, attendus=None):
     """Durée d'un clip, comparée à l'habitude de la voix choisie : 0,5 pour deux fois trop vite. 1 quand cela n'a pas de sens (syllabe, autre voix)."""
     if MOTEUR != "google" or (VOICE["voix"], VOICE["debit"]) != (CHOISIE, DEBIT) or son_de(clip) or se_dicte(clip): return 1.0
-    dit = clip["say"].rstrip(" .!?…"); ca, virgules, pauses = dit.startswith("Ça,"), dit.count(","), len(re.findall(r"[:;.!?…]", dit))
+    dit = corps(clip); ca, virgules, pauses = dit.startswith(("Ça,", "Là,")), dit.count(","), len(re.findall(r"[:;.!?…]", dit))
     return ms / (ALLURE["depart"] + ALLURE["son"] * len(canon(attendus or expected_of(clip["say"]))) + ALLURE["Ça,"] * ca + ALLURE[","] * (virgules - ca) + ALLURE["pause"] * pauses)
 
 def blanc(clip, x, sr):
     """Le plus long blanc d'une phrase dite d'un trait, en millisecondes. 0 quand elle a une virgule ou une autre pause : il est normal."""
-    if MOTEUR != "google" or re.search(r"[,:;.!?…–—]", clip["say"].rstrip(" .!?…")): return 0
+    if MOTEUR != "google" or re.search(r"[,:;.!?…–—]", corps(clip)): return 0
     f = int(sr * 0.01); n = len(x) // f
     db = 20 * np.log10(np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1)) + 1e-9)
     return 10 * int(np.diff(np.where(db > db.max() - 30)[0]).max(initial=1) - 1)

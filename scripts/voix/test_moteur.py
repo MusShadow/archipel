@@ -229,6 +229,12 @@ class LePack(Atelier):
         ms, revoir = self.le_clip(b); self.assertAlmostEqual(ms, 800, delta=40); self.assertEqual(len(revoir), 1); self.assertTrue(0.55 < revoir[0] < 0.7)
         self.durer(0.6); self.lancer(c, "generer.py", "--envoyer"); self.assertEqual(self.demandes(), [dite])
 
+    def test_les_pauses_qui_ne_s_entendent_pas(self):
+        # Le silence de la fin est coupé : les deux points de « Je te conseille : » ne durent rien. « Là, », comme « Ça, », est dit d'un trait.
+        for nom, dite, secondes in (("a", "Je te conseille :", 0.9), ("b", "Là, il fait jour.", 0.95)):
+            ou = f"{self.dossier}/a" if nom == "a" else self.session(nom); self.ecrire(f"{ou}/voix/clips.json", [x for x in self.lire(f"{RACINE}/voix/clips.json") if x["say"] == dite])
+            self.durer(secondes, secondes, secondes); self.lancer(ou, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite])
+
     def test_un_blanc_en_pleine_phrase_se_redemande(self):
         # « Touche la petite… aiguille. » : une demi-seconde de blanc sans virgule. Dans « Ça, c'est la guitare électrique. », le blanc de la virgule est normal.
         ton = lambda secondes: 9000 * np.sin(np.arange(int(SR * secondes)) * 0.06); coupee = lambda blanc: np.concatenate([ton(0.6), np.zeros(int(SR * blanc)), ton(0.4)]).astype("<i2").tobytes()
