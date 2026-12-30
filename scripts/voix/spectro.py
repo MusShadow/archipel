@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
 # Voir ce que dit la voix : un spectrogramme par phrase, l'un sous l'autre (livraison 6, lot 4). La reconnaissance vocale devine le
 # bon mot même quand il est mal dit (« aiguille » dite comme « béquille ») : on compare le mot et la même chose réécrite.
-#   python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille." "Une béguille."
+#   python3 scripts/voix/spectro.py sortie.png "Touche la petite aiguille." "Les coquilles d'œuf."       # des phrases du pack, telles qu'il les dit
+#   VOIX_MOTEUR=supertonic python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille."   # n'importe quel texte, avec la voix d'avant
 # Repères : une voyelle, des bandes étagées ; une consonne sonore (v, z), un trait noir en bas ; une sourde (f, s), pas de trait ;
 # un [s], du gris jusqu'en haut ; une consonne qui claque (p, t, k), un blanc puis un trait vertical. À gauche, de 1 à 4 kHz.
-import os, sys
+import json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(__file__))
 
+def son(texte, g):
+    if g.MOTEUR != "google": x, sr = g.synth(texte); return g.post(x, sr), sr
+    # Google ne dit que les phrases de l'appli, et une seule fois : on regarde le clip du pack.
+    clip = next((c for c in json.load(open(os.path.join(g.ROOT, "voix/clips.json"), encoding="utf-8")) if c["say"] == texte and g.cached(c, None)), None)
+    if not clip: sys.exit(f"« {texte} » n'est pas une phrase du pack, mot pour mot. Pour essayer un autre texte : VOIX_MOTEUR=supertonic.")
+    return g.temoins.lire_mp3(f"{g.CACHE}/{g.empreinte_google(clip)}.mp3"), g.SR_OUT
+
 def image(texte, g):
-    x, sr = g.synth(texte); y = g.post(x, sr); y = np.append(y[0], y[1:] - 0.95 * y[:-1])
+    y, sr = son(texte, g); y = np.append(y[0], y[1:] - 0.95 * y[:-1])
     w, pas, n = int(sr * 0.012), int(sr * 0.002), 2048
     s = np.array([np.abs(np.fft.rfft(y[i:i + w] * np.hanning(w), n)) for i in range(0, len(y) - w, pas)]).T[: int(4500 / (sr / n))]
     d = 20 * np.log10(s + 1e-6); d = np.clip((d - d.max() + 55) / 55, 0, 1)
@@ -24,6 +32,7 @@ if __name__ == "__main__":
     sortie, textes = sys.argv[1], sys.argv[2:]
     sys.argv = sys.argv[:1]
     import generer as g
+    g.graine()
     ims = [image(t, g) for t in textes]
     page = Image.new("L", (max(i.width for i in ims), 350 * len(ims)), 255)
     for k, i in enumerate(ims): page.paste(i, (0, 350 * k))

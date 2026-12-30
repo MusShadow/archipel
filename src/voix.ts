@@ -176,6 +176,9 @@ export interface VoixIndex {
   clips: Record<string, [number, number, number, number]>;
 }
 
+// Le nom de la voix, comme le pack l'écrit (« Google Cloud · Chirp3-HD-Sulafat »), pour l'espace parent : « Google Cloud, « Sulafat » ».
+export const nomDeVoix = (voix: string) => voix.replace(/ · (?:.*-)?([^-]+)$/, ", « $1 »");
+
 // Plan de lecture d'un texte (null : la voix naturelle ne peut pas le dire en entier).
 export function planText(text: string, index: VoixIndex, name?: string | readonly string[] | null): Seg[] | null {
   const toks = finalize(tokenize(elideName(text, name)));

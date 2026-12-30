@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 # Génère le pack de voix naturelle de Plume à partir de voix/clips.json (voir README, « Voix naturelle de Plume »).
 #
-# Voix : Supertonic 3 (Supertone, modèle OpenRAIL-M), style F1, vitesse 0,9, en français, via sherpa-onnx 1.13.x.
+# Voix : Google Cloud Text-to-Speech, Chirp 3 HD « Sulafat », débit 0,96 (docs/voix-google.md, à lire avant : 0 €, seulement le gratuit du mois).
+#   sans option : essai à blanc (caractères à dépenser, ce qui reste ce mois-ci) ; rien n'est envoyé
+#   --envoyer   : fabrique, par séries de VOIX_MINUTES (9) minutes ; relancer jusqu'à « Pack de Google terminé »
+#   --reprise   : seconde chance pour les clips faits, pas encore publiés, mal entendus ou dits à une drôle d'allure (seule : essai à blanc)
+#   --abri      : envoie sur GitHub les clips faits et pas encore publiés (sauvegarde.py)
 # Chaque clip est contrôlé par une reconnaissance vocale (Parakeet TDT 0.6B v3) : on compare les sons attendus et
 # entendus (phonèmes eSpeak) ; un clip raté est refait (trois essais au plus, on garde le meilleur).
 # Les syllabes et morceaux de mots isolés sont dits dans une phrase porteuse (« Je dis … ») pour ce contrôle, et
@@ -13,12 +17,9 @@
 # Les sons isolés des lettres (« ⟨m⟩ », livraison 6, lot 2) ne passent pas par la synthèse, qui ne sait pas tenir un « m »
 # seul : ce sont de vrais enregistrements (voix/sons/, corpus SIWIS, licence CC BY 4.0), encodés comme les autres clips.
 #
-# Autre moteur possible, à l'étude : une voix de Google Cloud (docs/voix-google.md). La voix actuelle reste celle du pack.
-#   VOIX_MOTEUR=google VOIX_GOOGLE=fr-FR-Chirp3-HD-Leda VOIX_DEBIT=0.95 python3 scripts/voix/generer.py
-#   Les trois variables devant chaque commande : la voix et son débit font partie de l'empreinte des clips.
-#   sans option : essai à blanc (caractères à dépenser, ce qui reste ce mois-ci) ; rien n'est envoyé
-#   --envoyer   : fabrique, par séries de VOIX_MINUTES (9) minutes ; relancer jusqu'à « Pack de Google terminé »
-#   --abri      : avant un long arrêt, envoie sur GitHub les clips déjà faits (sauvegarde.py)
+# Autre moteur : VOIX_MOTEUR=supertonic, la voix d'avant (Supertonic 3, Supertone, modèle OpenRAIL-M, style F1, vitesse 0,9, via sherpa-onnx
+# 1.13.x), sans Internet et sans limite. Elle a ses mots mal dits à elle, et les écritures qui les corrigent (voix/prononciation.json).
+# Une autre voix de Google : VOIX_GOOGLE=fr-FR-… et VOIX_DEBIT=…, les mêmes à chaque commande (elles font partie de l'empreinte des clips).
 #
 # Prérequis : bash scripts/voix/installer.sh, c'est-à-dire "sherpa-onnx==1.13.8" numpy soundfile espeakng-loader phonemizer-fork ; ffmpeg ;
 # modèles (VOIX_MODELES) depuis https://github.com/k2-fsa/sherpa-onnx/releases :
@@ -36,17 +37,20 @@ PART = os.environ.get("VOIX_PART")
 THREADS = int(os.environ.get("VOIX_FILS", "1" if PART else "2"))
 VOICE = {"engine": "supertonic-3-int8", "sid": 0, "speed": 0.9, "steps": 8, "lang": "fr", "post": 2}
 NOM_VOIX = "Supertonic 3 · F1"
-MOTEUR = os.environ.get("VOIX_MOTEUR", "supertonic")
+# La voix de Plume (décision D42) et son débit, puis son allure : la durée habituelle d'un clip, en millisecondes, mesurée sur le pack. Un départ,
+# tant par son, tant par virgule (celle de « Ça, c'est… » s'entend à peine), tant par autre pause. Les trois se changent ensemble.
+CHOISIE, DEBIT, ALLURE = "fr-FR-Chirp3-HD-Sulafat", 0.96, {"depart": 490, "son": 73.5, "Ça,": 160, ",": 340, "pause": 585}
+MOTEUR = os.environ.get("VOIX_MOTEUR", "google")
 if MOTEUR == "google":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import compteur, sauvegarde, voix_google
-    if not os.environ.get("VOIX_GOOGLE") or not os.environ.get("VOIX_DEBIT"):
-        sys.exit("Arrêt. Il manque la voix ou son débit : VOIX_GOOGLE=fr-FR-… et VOIX_DEBIT=…, les mêmes à chaque commande (sinon tout serait redemandé).")
-    try: compteur.famille(os.environ["VOIX_GOOGLE"])  # une voix sans gratuit est refusée tout de suite
+    import compteur, sauvegarde, temoins, voix_google
+    if bool(os.environ.get("VOIX_GOOGLE")) != bool(os.environ.get("VOIX_DEBIT")):
+        sys.exit("Arrêt. VOIX_GOOGLE et VOIX_DEBIT vont ensemble, les mêmes à chaque commande (sinon tout serait redemandé). Sans eux : la voix de Plume.")
+    VOICE = {"engine": "google", "voix": os.environ.get("VOIX_GOOGLE") or CHOISIE, "debit": float(os.environ.get("VOIX_DEBIT") or DEBIT), "post": 3}
+    try: compteur.famille(VOICE["voix"])  # une voix sans gratuit est refusée tout de suite
     except compteur.Refus as e: sys.exit(f"Arrêt. {e}")
-    VOICE = {"engine": "google", "voix": os.environ["VOIX_GOOGLE"], "debit": float(os.environ["VOIX_DEBIT"]), "post": 2}
     NOM_VOIX = "Google Cloud · " + VOICE["voix"].removeprefix("fr-FR-")
-    TRAVAIL, OPTIONS = "pack", {"--envoyer", "--abri"}
+    TRAVAIL, OPTIONS = "pack", [set(), {"--envoyer"}, {"--reprise"}, {"--reprise", "--envoyer"}, {"--abri"}]
     if voix_google.REPETITION:  # les sons d'une répétition ne se mélangent jamais aux vrais
         VOICE["repetition"] = True; NOM_VOIX = "RÉPÉTITION · " + NOM_VOIX
 elif MOTEUR != "supertonic": sys.exit(f"Moteur inconnu : {MOTEUR}")
@@ -96,6 +100,18 @@ def synth(text, origine=None, prise=0):
     a = tts().generate(text, gc)
     return np.array(a.samples, dtype=np.float32), a.sample_rate
 
+def bords(db, th):
+    """La première et la dernière trame de voix (trames de 10 ms). Une fois sur deux, Chirp 3 HD inspire avant de parler : un souffle très faible, puis
+    un blanc, jusqu'à 0,6 seconde. Gardé, il ferait répondre Plume en retard, et traîner les phrases recollées. À la fin, un petit bruit tout proche
+    est la consonne de « sept » ou de « droite » : il reste."""
+    on = np.where(db > th)[0]
+    if MOTEUR != "google" or not len(on): return on[[0, -1]] if len(on) else None
+    bouts = np.split(on, np.where(np.diff(on) > 8)[0] + 1)
+    faible = lambda bout: db[bout].max() < db.max() - 25
+    while len(bouts) > 1 and faible(bouts[0]): del bouts[0]
+    while len(bouts) > 1 and faible(bouts[-1]) and bouts[-1][0] - bouts[-2][-1] > 20: del bouts[-1]
+    return bouts[0][0], bouts[-1][-1]
+
 def post(x, sr):
     # Silences coupés au début et à la fin, niveau sonore égal d'un clip à l'autre.
     if not len(x): return x
@@ -104,11 +120,12 @@ def post(x, sr):
     rms = np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1) + 1e-12)
     db = 20 * np.log10(rms)
     th = max(-48.0, db.max() - 38.0)
-    on = np.where(db > th)[0]
-    if not len(on): return x
-    a, b = max(0, on[0] * f - int(sr * 0.015)), min(len(x), (on[-1] + 1) * f + int(sr * 0.04))
+    limites = bords(db, th)
+    if limites is None: return x
+    debut, fin = limites
+    a, b = max(0, debut * f - int(sr * 0.015)), min(len(x), (fin + 1) * f + int(sr * 0.04))
     y = x[a:b].copy()
-    active = rms[on[0]: on[-1] + 1]
+    active = rms[debut: fin + 1]
     level = 20 * np.log10(np.sqrt(np.mean(active[active > 10 ** (th / 20)] ** 2)) + 1e-12)
     y *= 10 ** ((-19.0 - level) / 20)
     peak = np.max(np.abs(y))
@@ -319,13 +336,31 @@ def ecritures_google(clip):
 def empreinte_google(clip):
     return hashlib.sha1(json.dumps([VOICE, texte_google(clip), se_dicte(clip)], ensure_ascii=False).encode()).hexdigest()[:16]
 
-def make_google(clip, prises=3):
-    """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal."""
+# Chirp 3 HD ne dit pas toutes ses phrases à la même allure : « Ça, c'est la guitare électrique. » en 1,2 seconde, puis « Voici la trompette. »
+# en 2,2. Hors de ces bornes (1 : l'allure habituelle de la voix choisie), la prise est redemandée comme si elle était mal dite.
+VITE, LENT = 0.75, 1.3
+def allure(clip, ms, attendus=None):
+    """Durée d'un clip, comparée à l'habitude de la voix choisie : 0,5 pour deux fois trop vite. 1 quand cela n'a pas de sens (syllabe, autre voix)."""
+    if MOTEUR != "google" or (VOICE["voix"], VOICE["debit"]) != (CHOISIE, DEBIT) or son_de(clip) or se_dicte(clip): return 1.0
+    dit = clip["say"].rstrip(" .!?…"); ca, virgules, pauses = dit.startswith("Ça,"), dit.count(","), len(re.findall(r"[:;.!?…]", dit))
+    return ms / (ALLURE["depart"] + ALLURE["son"] * len(canon(attendus or expected_of(clip["say"]))) + ALLURE["Ça,"] * ca + ALLURE[","] * (virgules - ca) + ALLURE["pause"] * pauses)
+
+def ecart_d_allure(clip, ms, attendus=None):
+    a = allure(clip, ms, attendus)
+    return max(0.0, VITE - a, a - LENT)
+
+def mal_entendu(clip, per): return per > (0.2 if clip["words"] <= 2 else 0.15)
+
+def make_google(clip, prises=3, refaire=False):
+    """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal ou trouve trop rapide
+    ou trop lent. Bien dite d'abord, à la bonne allure ensuite. « refaire » : repartir d'un clip déjà fait, avec plus de prises (--reprise)."""
     h = empreinte_google(clip)
     meta_path, mp3 = f"{CACHE}/{h}.json", f"{CACHE}/{h}.mp3"
-    if os.path.exists(meta_path) and os.path.exists(mp3): return json.load(open(meta_path, encoding="utf-8"))
+    ancien = json.load(open(meta_path, encoding="utf-8")) if os.path.exists(meta_path) and os.path.exists(mp3) else None
+    if ancien and not refaire: return ancien
     expected, short = expected_of(clip["say"]), clip["words"] <= 2
     assez, best = 0.3 if est_syllabe(clip) else 0.15 if short else 0.08, None
+    note = lambda score, rang, ms: (max(score + 0.1 * rang, assez), ecart_d_allure(clip, ms, expected), score)
     for rang, texte in enumerate(ecritures_google(clip)):
         for prise in range(prises):
             if prise and google().toujours_pareil(): break
@@ -334,13 +369,17 @@ def make_google(clip, prises=3):
             y = post(x, sr)
             score, heard = (1.0, "(silence)") if muet(x) else check(y, sr, clip["say"], short, expected)
             if rien_entendu(heard, short): score = 1.0
-            if best is None or score + 0.1 * rang < best[0] + 0.1 * best[5] - 1e-9: best = (score, heard, y, sr, texte, rang)
-            if score <= assez: break
+            sa_note = note(score, rang, 1000 * len(y) / sr)
+            if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte)
+            if score <= assez and not sa_note[1]: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
-        if best and (best[0] <= assez or not se_dicte(clip)): break
-    score, heard, y, sr, texte, rang = best
+        if best and (best[1] <= assez or not se_dicte(clip)): break
+    sa_note, score, heard, y, sr, texte = best
+    if ancien and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"]) <= sa_note:
+        json.dump({**ancien, "prises": prises}, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
+        return ancien
     encode(y, sr, mp3)
-    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None}
+    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises}
     json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
     return meta
 
@@ -353,34 +392,66 @@ def plan_google(clips):
     delicats = sum(len(c["say"]) <= 4 or any(rx.search(c["say"]) for rx, _ in FIXES) for c in a_faire)
     return a_faire, base, int((base + delicats / 4 * BALISE) * 1.1), int((base + delicats * BALISE) * 1.3) + MARGE if a_faire else 0
 
+REPRISES = 6  # prises en tout d'un clip repris, les trois premières comprises ; elles sont dans le cache si la machine n'a pas changé
+def publies():
+    """Empreintes des clips du dernier pack committé. Un pack assemblé ici, mais pas encore committé, n'est à l'abri nulle part."""
+    r = subprocess.run(["git", "-C", ROOT, "show", "HEAD:voix/pack.json"], capture_output=True)
+    return {m["h"] for m in json.loads(r.stdout).values()} if not r.returncode else set()
+
+def plan_reprise(clips):
+    """Les clips à reprendre, et ce que cela coûte : une prise de plus chacun, deux probables, toutes au pire."""
+    deja, a_faire, base, pire = publies(), [], 0, 0
+    for c in clips:
+        m = None if son_de(c) else cached(c, None)
+        if not m or m["h"] in deja or m.get("prises", 0) >= REPRISES or not (mal_entendu(c, m["per"]) or ecart_d_allure(c, m["ms"])): continue
+        a_faire.append(c); base += len(texte_google(c))
+        pire += sum(len(t) for t in ecritures_google(c)[:2 if se_dicte(c) else 1] for p in range(REPRISES) if not google().deja_fait(t, p))
+    return a_faire, base, min(2 * base, pire), pire + MARGE if a_faire else 0
+
 def abri_google():
     """La sauvegarde des clips sur GitHub (aucune en répétition)."""
     return None if voix_google.REPETITION else sauvegarde.Sauvegarde(CACHE)
 
+def verifier_la_voix(clips, deja):
+    """Des phrases du pack publié, redites une fois par mois : si leur timbre n'est plus le même, Google a changé sa voix, et rien d'autre ne part."""
+    phrases = temoins.choisir([c for c in clips if not son_de(c) and empreinte_google(c) in deja])
+    if len(phrases) < temoins.COMBIEN: return
+    mois, essai = int(f"{google().compteur.maintenant():%Y%m}"), f"{CACHE}/temoin.mp3"
+    google().precharger([(texte_google(c), c["say"], mois) for c in phrases])
+    avant, apres = [], []
+    for c in phrases:
+        encode(post(*synth(texte_google(c), c["say"], mois)), voix_google.SR, essai)
+        avant.append(temoins.lire_mp3(f"{CACHE}/{empreinte_google(c)}.mp3")); apres.append(temoins.lire_mp3(essai))
+    e = temoins.ecart(avant, apres); lu = f"{e:.1f} dB d'écart, {temoins.LIMITE:.0f} au plus".replace(".", ",")
+    if e > temoins.LIMITE: raise compteur.Refus(f"La voix de Google a changé : {len(phrases)} phrases du pack, redites, n'ont plus le même timbre ({lu}). Ne rien fabriquer, et le dire au propriétaire.")
+    print(f"Même voix que le pack : {len(phrases)} phrases redites ({lu}).", flush=True)
+
 def main_google(clips):
-    demandees = sys.argv[1:]
-    if len(demandees) > 1 or not set(demandees) <= OPTIONS: sys.exit(f"Arrêt. Options : une seule à la fois parmi {', '.join(sorted(OPTIONS))}.")
-    n, g, abri, a_blanc = compteur.nombre, google(), abri_google(), not demandees
+    demandees = set(sys.argv[1:])
+    if demandees not in OPTIONS: sys.exit("Arrêt. Options : --envoyer, --reprise, --reprise --envoyer ou --abri.")
+    n, g, abri, reprise = compteur.nombre, google(), abri_google(), "--reprise" in demandees
     if PART: sys.exit("VOIX_PART ne va pas avec la voix de Google : le débit est limité pour tout le monde, un seul programme suffit.")
     # Les clips du pack publié, puis ceux d'une génération interrompue : rien de tout cela n'est redemandé.
     graine()
     repris = abri.reprendre() if abri else 0
     if repris: print(f"{n(repris)} clips repris de la branche {sauvegarde.NOM}")
     if "--abri" in demandees: return mettre_a_l_abri(clips, abri)
-    a_faire, base, probable, pire = plan_google(clips)
-    print(f"{voix_google.MODE}\n{VOICE['voix']}, débit {VOICE['debit']} : {n(len(a_faire))} clips à faire sur {n(len(clips))}, {n(base)} caractères pour une prise de chacun\n"
+    a_faire, base, probable, pire = plan_reprise(clips) if reprise else plan_google(clips)
+    print(f"{voix_google.MODE}\n{VOICE['voix']}, débit {VOICE['debit']} : {n(len(a_faire))} clips à {'reprendre' if reprise else 'faire'} sur {n(len(clips))}, {n(base)} caractères pour une prise de chacun\n"
           f"  avec les reprises : {n(probable)} probables, {n(pire)} au pire ; environ {len(a_faire) * 1.1 / voix_google.PAR_MINUTE / 60:.1f} h d'envoi"
           + "".join(f"\n  « {m} » dicté dans {sum(m in voix_google.mots_dictes(c['say'], {m: p}) for c in clips)} clips" for m, p in DICTEES.items()) + f"\n{g.compteur.bilan()}", flush=True)
-    if a_blanc: print("\nEssai à blanc : rien n'est envoyé. Ensuite : --envoyer."); return
+    if "--envoyer" not in demandees: print(f"\nEssai à blanc : rien n'est envoyé. Ensuite : {'--reprise ' if reprise else ''}--envoyer."); return
     # Tout le pack dans un seul mois : si le pire ne tient pas sous le plafond, on ne commence pas.
     reste = g.compteur.restes()[g.famille] if pire else 0
     if pire > reste: raise compteur.Refus(f"Il faudrait {n(pire)} caractères au pire, il en reste {n(max(0, reste))} ce mois-ci ({g.famille}). Attendre le mois suivant.")
     t0, faits = time.time(), 0
     try:
+        if a_faire: verifier_la_voix(clips, publies())
         for i in range(0, len(a_faire), 40):
             lot = a_faire[i:i + 40]
-            g.precharger([(texte_google(c), c["say"], 0) for c in lot])
-            for c in lot: make_google(c); faits += 1
+            # La première prise qui manque, à plusieurs ; les suivantes, s'il en faut, une par une.
+            g.precharger([(texte_google(c), c["say"], next((p for p in range(REPRISES if reprise else 1) if not g.deja_fait(texte_google(c), p)), 0)) for c in lot])
+            for c in lot: make_google(c, REPRISES if reprise else 3, refaire=reprise); faits += 1
             print(f"{faits}/{len(a_faire)} clips ({(time.time() - t0) / 60:.1f} min)", flush=True)
     except voix_google.FinDeSerie:
         print(f"Série finie : {faits} clips de plus, il en reste {len(a_faire) - faits}. Relancer la même commande.", flush=True); sys.exit(3)
@@ -392,8 +463,7 @@ def mettre_a_l_abri(clips, abri):
     """Avant un long arrêt d'une grande génération : les clips faits et pas encore publiés partent sur GitHub. Ils pèsent dans le dépôt : pas à
     chaque série. Une machine effacée ne fait alors plus rien perdre."""
     if not abri: sys.exit("Rien à mettre à l'abri : c'est une répétition.")
-    publies = {m["h"] for m in json.load(open(os.path.join(ROOT, "voix/pack.json"), encoding="utf-8")).values()}
-    envoyes = abri.envoyer({empreinte_google(c) for c in clips if not son_de(c)} - publies)
+    envoyes = abri.envoyer({empreinte_google(c) for c in clips if not son_de(c)} - publies())
     print(f"{compteur.nombre(envoyes)} clips mis à l'abri (branche {sauvegarde.NOM}, à effacer une fois le pack publié). Pour reprendre, ici ou sur une autre machine : --envoyer.")
 
 REAL_WORDS = set("a i o u é la ma sa ta va pa ra si ni du tu vu nu lu pu le me te de ne lit riz nid on rat ré dé né fa mes les ces thé fée".split())
@@ -482,8 +552,8 @@ def improve(clip, chosen, takes=4):
 def main():
     clips = json.load(open(os.path.join(ROOT, "voix/clips.json"), encoding="utf-8"))
     if MOTEUR == "google": return main_google(clips)
-    if {"--envoyer", "--abri"} & set(sys.argv[1:]):
-        sys.exit("Arrêt. Ces options sont celles de la voix de Google : il manque VOIX_MOTEUR=google VOIX_GOOGLE=… VOIX_DEBIT=… devant la commande.")
+    if any(o.startswith("--") for o in sys.argv[1:]):
+        sys.exit("Arrêt. Ces options sont celles de la voix de Google : enlever VOIX_MOTEUR=supertonic devant la commande.")
     only = sys.argv[1] if len(sys.argv) > 1 else None
     seeded = graine() if only != "partiel" else 0
     if seeded: print(f"{seeded} clips repris du pack publié", flush=True)
@@ -549,7 +619,8 @@ def build(clips, metas):
             data = open(f"{CACHE}/{m['h']}.mp3", "rb").read()
             index["clips"][c["key"]] = [pi, len(blob), len(data), m["ms"]]
             blob += data; total_ms += m["ms"]
-            if m["per"] > (0.2 if c["words"] <= 2 else 0.15): flagged.append({"key": c["key"], "say": m["say"], "heard": m["heard"], "per": m["per"]})
+            vite = ecart_d_allure(c, m["ms"])
+            if vite or mal_entendu(c, m["per"]): flagged.append({"key": c["key"], "say": m["say"], "heard": m["heard"], "per": m["per"], **({"allure": round(allure(c, m["ms"]), 2)} if vite else {})})
         # Un paquet est une suite de MP3 complets, mis bout à bout : c'est encore un flux MP3 valable.
         name = f"{p}-{hashlib.sha1(bytes(blob)).hexdigest()[:10]}.mp3"
         open(os.path.join(out, name), "wb").write(bytes(blob))

@@ -165,7 +165,7 @@ Deux parcours (`src/parcours.ts`) : « Explorateur » (tout), et « Premiers pas
 Chiffres : 133 compétences dans 8 domaines (`src/core.ts`) ; pack de voix de 14 558 clips en 10 fichiers (107,3 Mo) ;
 1 651 images embarquées (23,8 Mo) ; 90 sons d'instruments (2,7 Mo) ; `dist/index.html` d'environ 1,9 Mo.
 
-Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 65 tests en Python, et 10 de
+Avec les outils de l'essai de la voix de Google (30 décembre) : 1 190 tests unitaires (58 fichiers ; l'un d'eux lance 66 tests en Python, et 16 de
 plus quand les outils de la voix sont installés), types vérifiés. Aucun écran, aucune image, aucune phrase, aucun son ne change : les parcours de
 bout en bout n'ont pas été rejoués.
 
@@ -431,8 +431,8 @@ Installer, dans un environnement neuf :
 - Voix : `bash scripts/voix/installer.sh` (sherpa-onnx 1.13.8, ffmpeg et les deux modèles nommés en tête de
   `scripts/voix/generer.py`, pris dans les versions publiées de sherpa-onnx sur GitHub ; 2 minutes, relançable). Modèles et cache
   des clips sont dans `/home/claude/voix/` (variables `VOIX_MODELES` et `VOIX_CACHE` pour un autre endroit) ; `finales.py` reprend
-  les mêmes réglages. La voix de Google (D42), elle, ne se fabrique que dans une session Claude Code ouverte dans l'environnement
-  « Archipel » : `docs/voix-google.md`.
+  les mêmes réglages. La voix de Plume (D42), elle, ne se fabrique que dans une session Claude Code ouverte dans l'environnement
+  « Archipel » : `docs/voix-google.md`. Celle d'avant, partout : `VOIX_MOTEUR=supertonic`.
 - Illustrations : `pip install "numpy==2.5.3" "opencv-python-headless==5.0.0.*" "pillow==12.3.0" playwright`, et Chrome.
 
 Dans l'environnement cloud de Claude (constaté pendant le projet) : le site publié n'est pas joignable (le proxy le
@@ -1023,8 +1023,7 @@ cinq retours du propriétaire :
 
 Puis les outils de l'essai de la voix de Google (30 décembre 2026, D42 ; mode d'emploi : `docs/voix-google.md`) :
 
-- `scripts/voix/generer.py` a un deuxième moteur, choisi par `VOIX_MOTEUR=google` ; sans cette variable, rien ne change (le pack publié,
-  réassemblé, est le même octet pour octet). `compteur.py`, `branche.py`, `voix_google.py` et `sauvegarde.py` n'utilisent que la bibliothèque
+- `scripts/voix/generer.py` fabrique avec Google (`CHOISIE`, `DEBIT`) ; `VOIX_MOTEUR=supertonic` rend la voix d'avant, octet pour octet. `compteur.py`, `branche.py`, `voix_google.py` et `sauvegarde.py` n'utilisent que la bibliothèque
   standard de Python : leurs tests (`test_google.py`) tournent dans la CI. `banc.py` et `banc.html` : le banc d'écoute. `installer.sh` installe tout
   ce que demande la voix, empreintes vérifiées ; avec ces outils, `test_moteur.py` essaie le moteur et le banc de bout en bout.
 - Le compteur vit sur GitHub, branche `compteur-google`, à l'écart du code. Une série y réserve 20 000 caractères avant d'envoyer, et rend le reste
@@ -1033,6 +1032,10 @@ Puis les outils de l'essai de la voix de Google (30 décembre 2026, D42 ; mode d
 - Répété avec un faux Google (`faux_google.py`) : le banc entier, puis le pack entier. Au vrai, deux écoutes : la seconde (`VOIX_TOUR=2`) compare la
   préférée de la première aux onze autres voix de femme de sa famille. Elles ont montré deux défauts, corrigés avec leurs tests : une syllabe muette
   pouvait entrer dans le pack, et une voix passait pour « toujours pareille » après un seul son identique.
+- La fabrication du pack en a montré trois autres, corrigés de même : l'allure change d'une prise à l'autre (`allure`, `--reprise`), la voix inspire une fois sur
+  deux avant de parler (`bords`), et un clip refait ne remplaçait pas l'ancien dans la sauvegarde.
+- `temoins.py` : avant chaque lot, vingt phrases du pack sont redites, et leur timbre comparé, pour savoir si Google a changé sa voix.
+- Dans l'appli, seul le nom de la voix change (espace parent, `nomDeVoix`) : il vient du pack.
 - Relecture indépendante, en trois passages : vingt-quatre constats, dont huit façons de dépasser le gratuit, presque toutes pour la même raison : le
   compteur était un fichier du projet, et git pouvait le faire reculer (annuler un pack, régler un conflit d'un seul côté…). D'où sa propre
   branche, et des tranches assez petites pour qu'une machine perdue ne bloque rien. Cette dernière version, écrite après le troisième passage, est
@@ -1297,7 +1300,7 @@ Procédure complète : README, « Refaire le pack de voix », et `docs/reprise-v
 ```sh
 bun scripts/voix/inventaire.ts       # tout ce que dit Plume → voix/inventaire.json
 bun scripts/voix/clips.ts            # clips à enregistrer → voix/clips.json
-python3 scripts/voix/generer.py      # ne fabrique que les clips nouveaux (reprend le pack publié) → public/voix/
+python3 scripts/voix/generer.py --envoyer   # ne fabrique que les clips nouveaux (reprend le pack publié) → public/voix/ ; code 3 : relancer
 bun run build
 SEED=42 ITEMS=40 OUT=/tmp/inv42.json bun scripts/voix/inventaire.ts
 bun scripts/voix/couverture.ts /tmp/inv42.json   # doit donner 100 %
@@ -1306,7 +1309,8 @@ python3 scripts/voix/finales.py      # consonnes finales prononcées par erreur
 
 Puis committer `dist/`, `public/voix/` et `voix/` avec le code (`docs/reprise-voix.md`, étape 7).
 
-Tant que l'essai de la voix de Google (D42) n'est pas tranché, ces commandes fabriquent la voix actuelle, Supertonic, sans rien envoyer nulle part.
+La voix vient de Google : lire `docs/voix-google.md` d'abord, dans une session de l'environnement « Archipel ». Sans `--envoyer`, `generer.py` ne fait
+qu'un essai à blanc.
 
 L'inventaire joue au hasard : il ne suffit pas. Chaque activité écrit la liste **complète** de ses phrases (`voiceLines()`), déclarée dans
 `COMPLETE` (`scripts/voix/clips.ts`) : une phrase nouvelle s'y ajoute avec le code, surtout celles qui dépendent de l'état du jeu (la dernière
@@ -1314,7 +1318,7 @@ bande d'un drapeau, le dernier objet, la deuxième erreur). `bun scripts/voix/pa
 phrase sans enregistrement.
 
 `tests/voix.test.ts` échoue si une consigne, un indice, une réussite ou une réponse lue n'a pas sa voix. Un mot mal
-prononcé se corrige dans `voix/prononciation.json`. Chaque clip est contrôlé par une reconnaissance vocale ; les clips
+prononcé se corrige dans `voix/prononciation-google.json` (sa prononciation, en alphabet phonétique). Chaque clip est contrôlé par une reconnaissance vocale ; les clips
 douteux sont listés dans `voix/rapport.json` : les réécouter.
 
 ### 10.5 Changer une image

@@ -1186,7 +1186,7 @@ Cinq retours du propriétaire (29 décembre), puis un dernier passage sur toute 
 Le propriétaire veut essayer une voix de Google Cloud, à 0 €. **Rien ne change dans l'appli** : même voix, même pack, et l'iPad n'appelle
 jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
 
-- **Un deuxième moteur** pour `scripts/voix/generer.py` (`VOIX_MOTEUR=google`), à côté de Supertonic, qui reste celui par défaut. Même contrôle par
+- **Un deuxième moteur** pour `scripts/voix/generer.py`, devenu celui par défaut (`VOIX_MOTEUR=supertonic` pour l'autre). Même contrôle par
   reconnaissance vocale, même pack, même découpage par île ; les clips déjà publiés avec la même voix sont repris, jamais redemandés.
 - **Un compteur de caractères** (`scripts/voix/compteur.py`) : jamais plus de 90 % du gratuit du mois, et rien ne part sans une tranche déjà
   réservée sur GitHub. Il a sa propre branche, `compteur-google`, à l'écart du code : aucune commande git sur le projet ne le fait reculer. **Ne pas
@@ -1196,7 +1196,7 @@ jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs
 - **Une syllabe muette ne passe plus pour bonne** : au vrai, Chirp 3 HD ne dit souvent rien quand une syllabe est seule. Un tel son est reconnu,
   redemandé, et signalé « à revoir » s'il reste muet.
 - **Aucune clé** dans le dépôt ni dans la session qui fabrique la voix, et seules les phrases de `voix/clips.json` peuvent partir.
-- **Vérifié** : 65 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 10 tests de bout en bout du
+- **Vérifié** : 66 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 16 tests de bout en bout du
   moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
   moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
   vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. Au vrai, deux écoutes : la clé
@@ -1290,10 +1290,10 @@ bash scripts/e2e.sh               # tous les parcours fonctionnels l'un après l
 ```sh
 bun scripts/voix/inventaire.ts    # tout ce que dit Plume → voix/inventaire.json (activités jouées dans un DOM simulé)
 bun scripts/voix/clips.ts         # clips à enregistrer, par paquet → voix/clips.json
-python3 scripts/voix/generer.py   # synthèse, contrôle, paquets → public/voix/ (puis bun run build)
+python3 scripts/voix/generer.py --envoyer   # Google, contrôle, paquets → public/voix/ (puis bun run build) ; lire d'abord docs/voix-google.md
 bun scripts/voix/couverture.ts /tmp/inv.json   # part des phrases dites en entier, sur un inventaire tiré avec SEED=42
 python3 scripts/voix/finales.py   # consonnes finales muettes prononcées par erreur (souffle aigu en fin de clip), [s] final avalé
-python3 scripts/voix/spectro.py sortie.png "Une aiguille." "Une aigu-ille."   # voir ce que dit la voix, comparer deux écritures
+python3 scripts/voix/spectro.py sortie.png "Touche la petite aiguille."   # voir ce que dit la voix, dans une phrase du pack
 ```
 
 L'inventaire tire les exercices au hasard, et le hasard oublie : chaque activité donne donc la liste complète de ce qu'elle peut
@@ -1314,8 +1314,9 @@ python3 tests/e2e/voix_ecrans.py            # tout le reste : les écrans hors d
 Prérequis et modèles : `bash scripts/voix/installer.sh` les installe (sherpa-onnx 1.13, ffmpeg, modèles téléchargés depuis les
 versions publiées de sherpa-onnx sur GitHub, empreintes vérifiées). Chaque clip est contrôlé par une reconnaissance vocale qui compare les sons attendus et
 entendus ; un clip raté est refait, et ceux qui restent douteux sont listés dans `voix/rapport.json`.
-Les écritures des syllabes dites seules (« pu », « sue »…) sont dans `voix/prononciation.json`.
-L'essai d'une voix de Google Cloud a son mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
+La voix de Google ne se fabrique que dans une session Claude Code ouverte dans l'environnement « Archipel », et a son mode d'emploi :
+[docs/voix-google.md](docs/voix-google.md). Ses mots mal dits se corrigent dans `voix/prononciation-google.json` ; `voix/prononciation.json` est celui de la
+voix d'avant (`VOIX_MOTEUR=supertonic`), avec ses écritures des syllabes dites seules (« pu », « sue »…).
 
 ### Illustrations, imagier et vitrine (v2)
 

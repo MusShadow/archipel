@@ -148,16 +148,23 @@ D'abord, les mots que la voix choisie dit mal : leur prononciation dictée va da
 `voix/prononciation.json` sont celles de Supertonic : Google reçoit le texte normal, et elles ne servent plus qu'à savoir quels sons attendre. Puis :
 
 ```sh
-# Devant chaque commande de generer.py, toujours les mêmes : VOIX_MOTEUR=google VOIX_GOOGLE=fr-FR-… VOIX_DEBIT=…
-python3 scripts/voix/generer.py              # essai à blanc
-python3 scripts/voix/generer.py --envoyer    # délai de 10 minutes ; code 3 : relancer, jusqu'à « Pack de Google terminé » (une vingtaine de fois)
+# Sans rien devant : la voix de Plume (CHOISIE et DEBIT, dans generer.py). Une autre : VOIX_GOOGLE=fr-FR-… VOIX_DEBIT=…, les mêmes à chaque commande.
+python3 scripts/voix/generer.py                       # essai à blanc
+python3 scripts/voix/generer.py --envoyer             # délai de 10 minutes ; code 3 : relancer, jusqu'à « Pack de Google terminé » (une vingtaine de fois)
+python3 scripts/voix/generer.py --reprise             # essai à blanc de la seconde chance : les clips encore mal entendus, ou à une drôle d'allure
+python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pour ceux-là, et la meilleure des six reste ; code 3 : relancer
 ```
+
+- **Chaque prise est jugée deux fois** : par la reconnaissance vocale, et à sa durée. Plus d'un quart trop rapide ou presque un tiers trop lente pour
+  autant de sons et de pauses (`ALLURE`, `VITE`, `LENT`), elle est redemandée, trois prises au plus. Bien dite d'abord, à la bonne allure ensuite.
+- **Le souffle d'avant la phrase est coupé** (`bords`) : une fois sur deux, Sulafat inspire avant de parler, et Plume répondrait avec un temps de retard.
 
 - Si le pire ne tient pas dans ce qu'il reste du mois, il refuse de commencer.
 - Enchaîner les séries : une session sans activité est mise en pause au bout de quelques minutes, et sa machine peut ensuite être effacée.
 - **Avant un long arrêt en pleine génération** : `generer.py --abri` envoie les clips déjà faits sur la branche `voix-google-en-cours`. Pour
   reprendre, sur cette machine ou une autre : `--envoyer`, les clips reviennent tout seuls. Ces sons pèsent autant que le pack : seulement si
-  c'est utile. Le propriétaire efface cette branche-là une fois le pack publié (surtout pas `compteur-google`).
+  c'est utile. Le propriétaire efface cette branche-là une fois le pack publié (surtout pas `compteur-google`). Un pack assemblé mais pas encore
+  committé n'est à l'abri nulle part : `--abri` le met aussi. Un clip refait depuis y remplace l'ancien.
 - Ensuite, comme pour un pack de Supertonic : `voix/rapport.json` (clips « à revoir »), `finales.py`, la couverture à 100 %, les tests
   (`PROJECT_CONTEXT.md`, 10.4).
 - Le pack fera environ 130 Mo d'un coup, au lieu de 107 : Sulafat parle plus lentement sur les petites phrases (estimé sur 48 prises). Si l'envoi
@@ -166,19 +173,19 @@ python3 scripts/voix/generer.py --envoyer    # délai de 10 minutes ; code 3 : r
 
 ## Étape 3 : le jour où la voix change
 
-- `generer.py` : Google devient le moteur par défaut, avec la voix et le débit choisis ; Supertonic reste, avec `VOIX_MOTEUR=supertonic`.
-- `tests/retours-essai-g.test.ts` vérifie l'écriture de Supertonic (« touche-leu ») dans le pack : à adapter. C'est le seul test de l'appli que
-  le pack de Google fait échouer (essayé sur un pack entier, avec le faux Google).
-- `src/screens/parent.ts` et le README (« Licences et crédits ») nomment Supertonic. Citer Google ; ajouter que ces clips ne sont pas libres de
-  droits et ne doivent servir ni à entraîner ni à imiter un modèle (conditions de Google, §17).
-- `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2.3, 7, 9 et 10.4. `docs/reprise-voix.md`.
-- Écrire le contrôle des phrases témoins : à chaque lot, une vingtaine de phrases refaites et comparées au pack, pour voir si Google a changé sa voix.
+Fait : Google est le moteur par défaut (`VOIX_MOTEUR=supertonic` pour l'autre) ; les phrases témoins ; les tests et l'espace parent acceptent les deux
+voix. Reste, dans le même commit que le pack et avec l'accord du propriétaire :
+
+- le README (« Voix naturelle », « Licences et crédits ») : citer Google, et dire que ces clips ne sont pas libres de droits et ne doivent servir ni à
+  créer un modèle semblable aux siens, ni à un produit concurrent (conditions de Google, §17) ;
+- `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2, 7 et 9. `docs/reprise-voix.md` ;
 - iPad : il télécharge le pack une fois (environ 130 Mo), à faire hors d'une séance de jeu.
 
 ## Étape 4 : les lots suivants
 
 Une session dans l'environnement « Archipel », et rien de plus à faire pour le propriétaire. `inventaire.ts` et `clips.ts` comme d'habitude, puis
-les deux mêmes commandes. Les clips déjà publiés sont repris tels quels : un lot récent, c'est 3 000 à 57 000 caractères, donc une à trois séries.
+les mêmes commandes : `generer.py`, `--envoyer`, puis `--reprise --envoyer`. Les clips déjà publiés sont repris tels quels : un lot récent, c'est 3 000 à
+57 000 caractères, donc une à trois séries. Vingt phrases du pack partent d'abord, une fois par mois : si leur timbre a changé, rien d'autre ne part.
 
 ## Quand le script dit non
 
@@ -189,6 +196,7 @@ Ne rien contourner : à part Google et GitHub, tout se passe sur la machine, et 
 | « il faudrait… il en reste… ce mois-ci » | le gratuit du mois est trop entamé : le dire au propriétaire, et attendre le 2 du mois suivant |
 | « Le mois de facturation change » | attendre le 2 à 9 h, heure de Paris |
 | « GitHub ne répond pas ou refuse » | relancer dans quelques minutes. Si cela dure, montrer le message au propriétaire : sans GitHub, rien ne part |
+| « La voix de Google a changé » | ne rien fabriquer : les nouveaux clips jureraient avec le pack. Le dire au propriétaire : choisir une voix, et refaire tout le pack |
 | « Compteur pas à jour sur GitHub » | rien : la prochaine série s'en charge, et en attendant il compte trop |
 | « Une autre série tourne déjà » | une commande arrêtée par son délai continue parfois en arrière-plan : attendre qu'elle finisse, puis relancer |
 | « L'horloge de cette machine n'est pas à l'heure » | attendre quelques minutes, ou ouvrir une autre session |
@@ -213,6 +221,8 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
   duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme change. À côté de la voix actuelle, Sulafat n'est
   presque jamais plus rapide (deux prises sur 31, de 12 % au plus). Elle est plus lente sur les petites phrases (× 1,4 à 1,6 sous deux secondes), et au même
   rythme au-delà de trois.
+- **Une fois sur deux, elle inspire avant de parler** : un souffle à 35 décibels sous la voix, puis un blanc, un tiers de seconde en tout et jusqu'à
+  0,8 (mesuré sur 2 215 prises). `generer.py` coupe cela, et garde les consonnes finales, faibles elles aussi mais toutes proches (« sept »).
 - Elle retombe aussi, parfois, sur exactement le même son. `voix_google.py` ne croit donc une voix toujours pareille (et ne cesse de lui redemander un
   clip raté) qu'après dix phrases différentes redites à l'identique.
 - Google change ses voix : le 27 janvier 2025, les voix françaises A à E sont devenues F et G. Les clips déjà faits ne bougent pas.
@@ -227,6 +237,7 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 | `scripts/voix/voix_google.py` | l'appel à Google, son cache, le débit, la prononciation dictée |
 | `scripts/voix/generer.py` | le pack, avec l'un ou l'autre moteur |
 | `scripts/voix/sauvegarde.py` | les clips mis à l'abri (`generer.py --abri`) |
+| `scripts/voix/temoins.py` | les phrases témoins : Google a-t-il changé sa voix depuis le pack ? |
 | `scripts/voix/banc.py`, `banc.html` | le banc d'écoute et sa page ; `VOIX_TOUR=2`, la deuxième écoute |
 | `scripts/voix/faux_google.py` | un faux Google, pour les tests et les répétitions |
 | `scripts/voix/test_google.py` | les tests du compteur, de l'appel et de la sauvegarde, dont des centaines de séries tirées au hasard ; lancés aussi par `bun test` (`tests/voix_google.test.ts`) et par la CI |

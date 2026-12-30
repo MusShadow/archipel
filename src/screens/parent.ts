@@ -9,7 +9,7 @@ import { appliquerReglages, defaultData, derniereActivite, frenchVoiceLabel, nat
 import { CLES } from "../identite";
 import { COMPETENCES_PREMIERS_PAS, MINUTES_PREMIERS_PAS, activiteOuverte, minutesDeSeance, niveauMax, parcoursPropose, premiersPas, type Parcours } from "../parcours";
 import { accepterSon, etatSon, refuserSon, reglerConnus, sonPropose, type EtatSon } from "../sons";
-import { sansSons, son } from "../voix";
+import { nomDeVoix, sansSons, son } from "../voix";
 import { apiKey } from "../stories";
 import { h, plumeSVG } from "../ui";
 import { COMPAGNONS, NOM_COMPAGNON, compagnonLibre } from "../compagnons";
@@ -487,7 +487,7 @@ function parentSpace(tab?: string) {
       const ix = natural.index;
       if (st.voix === "appareil") status.textContent = "Plume parle avec la synthèse vocale de l'appareil.";
       else if (natural.state === "prête" && ix) status.textContent = natural.complete
-        ? `Voix naturelle prête : ${Object.keys(ix.clips).length} phrases et mots enregistrés (${mo(ix.octets)}), gardés sur l'appareil pour jouer sans Internet. C'est une voix de synthèse (Supertonic 3), générée par ordinateur à l'avance. Les histoires sur mesure et les rares phrases non enregistrées sont lues par la voix de l'appareil.`
+        ? `Voix naturelle prête : ${Object.keys(ix.clips).length} phrases et mots enregistrés (${mo(ix.octets)}), gardés sur l'appareil pour jouer sans Internet. C'est une voix de synthèse (${nomDeVoix(ix.voix)}), générée par ordinateur à l'avance. Les histoires sur mesure et les rares phrases non enregistrées sont lues par la voix de l'appareil.`
         : `Voix naturelle prête, le reste se télécharge (${mo(natural.loadedBytes)} sur ${mo(ix.octets)}). Gardez l'appli ouverte en Wi-Fi quelques minutes la première fois.`;
       else if (natural.state === "chargement") status.textContent = "Chargement de la voix naturelle…";
       else status.textContent = "Voix naturelle indisponible ici (pas encore téléchargée, ou appli ouverte hors de son adresse) : Plume utilise la voix de l'appareil.";

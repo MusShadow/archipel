@@ -27,7 +27,12 @@ class Branche:
             self._git("fetch", "--quiet", "--no-tags", "--no-write-fetch-head", "origin", version)
         return version
 
-    def noms(self, version): return {f.decode() for f in self._git("ls-tree", "-r", "--name-only", "-z", version).split(b"\0") if f}
+    def contenu(self, version):
+        """Les fichiers d'une version, sans les lire : {nom: objet}."""
+        lignes = (l.split("\t", 1) for l in self._git("ls-tree", "-r", "-z", version).decode().split("\0") if l)
+        return {nom: infos.split()[2] for infos, nom in lignes}
+
+    def noms(self, version): return set(self.contenu(version))
 
     def lire(self, version, voulu=lambda nom: True):
         """Les fichiers d'une version : {nom: octets}."""

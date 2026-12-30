@@ -10,7 +10,7 @@ import { FLAGS, cap } from "../src/flags";
 import { CRATES } from "../src/activities/dechets";
 import { binsFor } from "../src/activities/tri";
 import { optionText, type Ctx } from "../src/host";
-import { elideName, finalize, keyOf, plan, planText, stretch, textKey, tokenize, type VoixIndex } from "../src/voix";
+import { elideName, finalize, keyOf, nomDeVoix, plan, planText, stretch, textKey, tokenize, type VoixIndex } from "../src/voix";
 import { bouts } from "../src/musique";
 
 // Petit index fictif : chaque clé connue renvoie un clip.
@@ -68,6 +68,13 @@ describe("voix naturelle : plan de lecture", () => {
   test("pauses selon la ponctuation", () => {
     const segs = plan(finalize(tokenize("Qu'est-ce qui rime avec chat : rat, lapin ou main ?")), lookupOf(keys))!;
     expect(segs.map((s) => s.gapMs)).toEqual([170, 170, 40, 0]);
+  });
+});
+
+describe("voix naturelle : son nom, dans l'espace parent", () => {
+  test("la marque et le prénom de la voix, quel que soit le pack", () => {
+    expect(nomDeVoix("Google Cloud · Chirp3-HD-Sulafat")).toBe("Google Cloud, « Sulafat »");
+    expect(nomDeVoix("Supertonic 3 · F1")).toBe("Supertonic 3, « F1 »");
   });
 });
 

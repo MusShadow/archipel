@@ -34,13 +34,14 @@ class Sauvegarde:
         return repris
 
     def envoyer(self, empreintes):
-        """Envoie sur la branche les clips de cette liste qui n'y sont pas encore. Rend leur nombre."""
+        """Envoie sur la branche les clips de cette liste qui n'y sont pas encore, ou qu'on a refaits depuis. Rend leur nombre."""
         version = self.branche.derniere()
-        deja = self.branche.noms(version) if version else set()
-        nouveaux = sorted(h for h in set(empreintes) if self._complet(h) and not {f"{h}.mp3", f"{h}.json"} <= deja)
+        deja = self.branche.contenu(version) if version else {}
+        fichiers = [f"{h}.{ext}" for h in sorted(set(empreintes)) if self._complet(h) for ext in ("mp3", "json")]
+        objets = zip(fichiers, self.branche.objets([os.path.join(os.path.abspath(self.cache), f) for f in fichiers]), strict=True) if fichiers else ()
+        nouveaux = {f: o for f, o in objets if deja.get(f) != o}
         if not nouveaux: return 0
-        fichiers = [f"{h}.{ext}" for h in nouveaux for ext in ("mp3", "json")]
-        objets = self.branche.objets([os.path.join(os.path.abspath(self.cache), f) for f in fichiers])
-        if not self.branche.ecrire(version, dict(zip(fichiers, objets, strict=True)), f"Voix de Google en cours : {len(nouveaux)} clips de plus mis à l'abri"):
+        combien = len({f[:16] for f in nouveaux})
+        if not self.branche.ecrire(version, nouveaux, f"Voix de Google en cours : {combien} clips de plus mis à l'abri"):
             raise Refus(f"Une autre session vient d'écrire sur la branche « {NOM} ». Relancer la même commande.")
-        return len(nouveaux)
+        return combien

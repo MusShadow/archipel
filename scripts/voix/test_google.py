@@ -349,6 +349,11 @@ class LaSauvegarde(Base):
         noms.append(self.clip(b, 5))
         self.assertEqual((b.envoyer(noms), a.reprendre()), (1, 1))
 
+    def test_un_clip_refait_remplace_celui_qui_etait_a_l_abri(self):
+        a, b = self.abri("a"), self.abri("b"); noms = [self.clip(a, n) for n in (1, 2)]; self.assertEqual(a.envoyer(noms), 2)
+        with open(f"{a.cache}/{noms[0]}.mp3", "wb") as f: f.write(b"une meilleure prise")
+        self.assertEqual((a.envoyer(noms), a.envoyer(noms), b.reprendre()), (1, 0, 2)); self.assertEqual(self.contenu(b), self.contenu(a))
+
     def test_deux_envois_en_meme_temps_ne_s_ecrasent_pas(self):
         a, b = self.abri("a"), self.abri("b")
         a.envoyer([self.clip(a, 1)]); avant = a.branche.derniere(); b.envoyer([self.clip(b, 2)]); apres = a.branche.derniere()

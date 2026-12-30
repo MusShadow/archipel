@@ -27,7 +27,7 @@ describe("la voix de Google : 0 €, et aucune clé dans le dépôt", () => {
   test("le moteur et le banc d'écoute, de bout en bout (si les outils de la voix sont installés ; la CI ne les a pas)", () => {
     const { code, sortie, erreurs } = lancer("python3", "scripts/voix/test_moteur.py");
     expect(code === 0 ? "" : erreurs.slice(-4000)).toBe("");
-    expect(/Ran 10 tests/.test(erreurs) || /Outils de la voix absents/.test(sortie)).toBe(true);
+    expect(/Ran 16 tests/.test(erreurs) || /Outils de la voix absents/.test(sortie)).toBe(true);
   }, 300_000);
 
   test("ni clé d'API, ni clé de compte de service, dans aucun fichier du dépôt", () => {

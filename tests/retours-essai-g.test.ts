@@ -1,5 +1,5 @@
 import { afterAll, describe, expect, test } from "bun:test";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 // Retours de l'essai sur l'iPad (décembre 2026), lot G : dans le volcan, « on ne peut pas cliquer sur la glace » (la
@@ -191,10 +191,17 @@ describe("la voix : « le » après un verbe (touche-le, trouve-le, fais-le…)"
     expect(restent).toEqual([]);
   });
 
-  test("le pack de voix est refait avec cette écriture (le volcan, la goutte, l'atelier)", () => {
-    const pack: Record<string, { say: string }> = JSON.parse(readFileSync(join(root, "voix/pack.json"), "utf8"));
-    expect(Object.entries(pack).filter(([, m]) => avale.test(m.say)).map(([k]) => k)).toEqual([]);
-    expect(pack["touche-le|."].say).toBe("Touche-leu.");
-    expect(pack["trouve-le et touche-le|."].say).toBe("Trouve-leu, et touche-leu !");
+  // Cette écriture est celle de Supertonic. La voix de Google lit « Touche-le. » tel quel, et le dit en entier : le contrôle l'entend (docs/voix-google.md).
+  test("dans le pack de voix, « le » s'entend (le volcan, la goutte, l'atelier)", () => {
+    const pack: Record<string, { say: string; per: number }> = JSON.parse(readFileSync(join(root, "voix/pack.json"), "utf8"));
+    const voix: string = JSON.parse(readFileSync(join(root, "public/voix", readdirSync(join(root, "public/voix")).find((f) => /^index-.*\.json$/.test(f))!), "utf8")).voix;
+    const [touche, trouve] = [pack["touche-le|."], pack["trouve-le et touche-le|."]];
+    if (voix.startsWith("Supertonic")) {
+      expect(Object.entries(pack).filter(([, m]) => avale.test(m.say)).map(([k]) => k)).toEqual([]);
+      expect([touche.say, trouve.say]).toEqual(["Touche-leu.", "Trouve-leu, et touche-leu !"]);
+    } else {
+      expect([touche.say, trouve.say]).toEqual(["Touche-le.", "Trouve-le, et touche-le !"]);
+      expect(Object.entries(pack).filter(([, m]) => avale.test(m.say) && m.per > 0.2).map(([k]) => k)).toEqual([]);
+    }
   });
 });

@@ -130,13 +130,24 @@ class LePack(Atelier):
         self.assertEqual(sorted(faits), sorted(set(faits)), "chaque phrase n'est demandée qu'une fois")
         self.assertEqual(self.compte(), (2, 0, *self.recu())); self.assertGreaterEqual(self.recu()[0], caracteres)
         index = self.index(a); self.assertEqual((index["voix"], index["vitesse"], len(index["clips"])), ("Google Cloud · Chirp3-HD-Leda", 0.95, n + 1))
-        self.assertIn("0 clips mis à l'abri", self.lancer(a, "generer.py", "--abri"))  # le pack les porte déjà
+        self.assertIn(f"{n} clips mis à l'abri", self.lancer(a, "generer.py", "--abri"))  # assemblé, mais pas encore committé : une machine effacée perdrait tout
+        self.pousser(a); self.git("distant.git", "branch", "-D", "voix-google-en-cours"); self.assertIn("0 clips mis à l'abri", self.lancer(a, "generer.py", "--abri"))  # le pack les porte
         # Une machine neuve, au lot suivant : les clips publiés sont repris tels quels, seuls les nouveaux partent.
-        self.pousser(a); b = self.session("b"); nouveaux = [c for c in self.lire(f"{RACINE}/voix/clips.json") if c["words"] > 3][300:303]
+        b = self.session("b"); nouveaux = [c for c in self.lire(f"{RACINE}/voix/clips.json") if c["words"] > 3][300:303]
         self.ecrire(f"{b}/voix/clips.json", self.clips() + nouveaux); avant = len(self.google.recus)
-        self.lancer(b, "generer.py", "--envoyer"); self.assertEqual(sorted(c for _v, c, _code in self.google.recus[avant:]), sorted(c["say"] for c in nouveaux))
+        # D'abord vingt phrases du pack, redites pour savoir si Google a changé sa voix ; une fois par mois, pas à chaque série.
+        self.assertIn("Série finie : 0 clips", self.lancer(b, "generer.py", "--envoyer", code=3, VOIX_MINUTES="0"))
+        self.assertIn("Même voix que le pack : 20 phrases redites", self.lancer(b, "generer.py", "--envoyer")); lot = [c for _v, c, _code in self.google.recus[avant:]]
+        self.assertEqual(sorted(lot[20:]), sorted(c["say"] for c in nouveaux)); self.assertLessEqual(set(lot[:20]), {c["say"] for c in self.clips()}); self.assertEqual(len(set(lot)), 23)
         self.assertEqual(self.compte(), (3, 0, *self.recu()))
         self.assertEqual([k for k in index["clips"] if self.octets(a, index, k) != self.octets(b, self.index(b), k)], [])
+
+    def test_google_a_change_sa_voix(self):
+        a = f"{self.dossier}/a"; self.lancer(a, "generer.py", "--envoyer"); self.pousser(a); nouveaux = [c for c in self.lire(f"{RACINE}/voix/clips.json") if c["words"] > 3][300:303]
+        b = self.session("b"); self.ecrire(f"{b}/voix/clips.json", self.clips() + nouveaux); avant = len(self.google.recus)
+        self.google.parler = lambda voix, contenu, debit: son(f"{voix}, refaite", contenu, debit)
+        for _ in range(2): self.assertRegex(self.lancer(b, "generer.py", "--envoyer", code=1), r"Arrêt\. La voix de Google a changé")
+        self.assertEqual(len(self.google.recus) - avant, 20, "rien d'autre ne part, et les témoins ne sont pas redemandés"); self.assertEqual(self.index(b), self.index(a))
 
     def octets(self, ou, index, cle):
         paquet, debut, longueur, _ms = index["clips"][cle]
@@ -175,12 +186,67 @@ class LePack(Atelier):
         self.assertEqual([c for _v, c, _code in self.google.recus if c != "Je dis"], ["an"] * 3 + ['<speak><phoneme alphabet="ipa" ph="ɑ̃">an</phoneme></speak>'] * 3)
         self.assertEqual(len(self.lire(f"{b}/voix/rapport.json")["a_revoir"]), 1)
 
+    def test_elle_inspire_avant_de_parler(self):
+        # Un souffle très faible, un blanc, la phrase, puis le « t » de « sept », faible lui aussi, juste après sa petite coupure : seul le souffle part.
+        # Un bruit perdu loin après la phrase part aussi.
+        ton = lambda secondes, force: force * np.sin(np.arange(int(SR * secondes)) * 0.06); blanc = lambda secondes: np.zeros(int(SR * secondes))
+        for nom, fin, attendu in (("a", [blanc(0.1), ton(0.03, 400)], 1130), ("b", [blanc(0.3), ton(0.05, 200)], 1000)):
+            ou = f"{self.dossier}/a" if nom == "a" else self.session(nom); self.ecrire(f"{ou}/voix/clips.json", [c for c in self.clips() if c["say"] == "Touche la petite aiguille."])
+            x = np.concatenate([ton(0.15, 200), blanc(0.25), ton(1.0, 9000), *fin]).astype("<i2").tobytes(); self.google.parler = lambda voix, contenu, debit: x
+            self.lancer(ou, "generer.py", "--envoyer"); self.assertAlmostEqual(self.le_clip(ou)[0], attendu, delta=70)
+
     def test_une_voix_toujours_pareille_n_est_pas_redemandee(self):
         # Rien n'est entendu : chaque clip est refait. Dix phrases redites à l'identique, et les suivantes ne sont plus demandées qu'une fois.
         a = f"{self.dossier}/a"; clips = [c for c in self.clips() if c["words"] > 3][:14]; self.ecrire(f"{a}/voix/clips.json", clips)
         self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1", VOIX_GOOGLE="fr-FR-Wavenet-F")
         self.assertGreaterEqual(len(self.google.recus), 14 + 10); self.assertLess(len(self.google.recus), 3 * 14)
         self.google.recus.clear(); self.lancer(a, "generer.py", "--envoyer", VOIX_CONTROLE="1"); self.assertEqual(len(self.google.recus), 3 * 14, "Chirp, lui, change : toujours trois prises")
+
+    LA_SIENNE = {"VOIX_MOTEUR": None, "VOIX_GOOGLE": None, "VOIX_DEBIT": None}  # sans variable devant la commande : la voix de Plume
+    def durer(self, *secondes):
+        """Le faux Google rend des sons de ces durées, dans l'ordre."""
+        suite = list(secondes); self.google.parler = lambda voix, contenu, debit: (8000 * np.sin(np.arange(int(SR * suite.pop(0))) * 0.06)).astype("<i2").tobytes()
+    def demandes(self): r = [c for _v, c, _code in self.google.recus]; self.google.recus.clear(); return r
+    def le_clip(self, ou): return next(iter(self.index(ou)["clips"].values()))[3], [f.get("allure") for f in self.lire(f"{ou}/voix/rapport.json")["a_revoir"]]
+
+    def test_une_allure_trop_rapide_ou_trop_lente_se_redemande(self):
+        # « Touche la petite aiguille. » prend d'habitude 1,8 seconde à la voix de Plume.
+        dite = "Touche la petite aiguille."; a, b, c = f"{self.dossier}/a", self.session("b"), self.session("c")
+        for ou in (a, b, c): self.ecrire(f"{ou}/voix/clips.json", [x for x in self.clips() if x["say"] == dite])
+        self.durer(0.9, 3.2, 1.7); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
+        ms, revoir = self.le_clip(a); self.assertAlmostEqual(ms, 1700, delta=40); self.assertEqual(revoir, []); self.assertEqual(self.index(a)["voix"], "Google Cloud · Chirp3-HD-Sulafat")
+        # Trois prises hors des bornes : la moins loin reste, et le clip est à revoir. Une autre voix n'a pas d'allure connue : une prise suffit.
+        self.durer(0.6, 1.0, 0.8); self.lancer(b, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 3)
+        ms, revoir = self.le_clip(b); self.assertAlmostEqual(ms, 1000, delta=40); self.assertEqual(len(revoir), 1); self.assertTrue(0.5 < revoir[0] < 0.65)
+        self.durer(0.6); self.lancer(c, "generer.py", "--envoyer"); self.assertEqual(self.demandes(), [dite])
+
+    def test_la_reprise_donne_une_seconde_chance(self):
+        dite = "Touche la petite aiguille."; a = f"{self.dossier}/a"; reprise = lambda *o, **env: self.lancer(a, "generer.py", "--reprise", *o, **{**self.LA_SIENNE, **env})
+        self.ecrire(f"{a}/voix/clips.json", [x for x in self.clips() if x["say"] in (dite, "Les coquilles d'œuf.")])
+        self.google.parler = lambda voix, contenu, debit, suite=[0.6, 1.0, 0.8]: (8000 * np.sin(np.arange(int(SR * (suite.pop(0) if contenu == dite else 1.4))) * 0.06)).astype("<i2").tobytes()
+        self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(sorted(self.demandes()), ["Les coquilles d'œuf."] + [dite] * 3)
+        sortie = reprise(); self.assertIn("1 clips à reprendre sur 2", sortie); self.assertIn("Essai à blanc", sortie); self.assertEqual(self.demandes(), [])
+        # Le clip mis à l'abri avant la reprise est remplacé par le nouveau, pas seulement ajouté.
+        self.assertIn("2 clips mis à l'abri", self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE))
+        self.durer(4, 1.7); self.assertIn("Pack de Google terminé", reprise("--envoyer")); self.assertEqual(self.demandes(), [dite] * 2, "les trois premières prises sont déjà là")
+        ms = {k: v[3] for k, v in self.index(a)["clips"].items()}; self.assertAlmostEqual(ms["touche la petite aiguille|."], 1700, delta=40); self.assertEqual(self.lire(f"{a}/voix/rapport.json")["a_revoir"], [])
+        self.assertIn("1 clips mis à l'abri", self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE)); self.assertEqual(self.compte()[:2], (2, 0))
+
+    def test_la_reprise_s_arrete_a_six_prises_et_ne_touche_pas_au_pack_publie(self):
+        dite = "Touche la petite aiguille."; a = f"{self.dossier}/a"; self.ecrire(f"{a}/voix/clips.json", [x for x in self.clips() if x["say"] == dite])
+        lancer = lambda *o, **env: self.lancer(a, "generer.py", *o, **{**self.LA_SIENNE, **env})
+        self.durer(0.6, 0.6, 0.6); lancer("--envoyer"); self.demandes()
+        self.assertIn("Attendre le mois suivant", lancer("--reprise", "--envoyer", code=1, ESSAI_PLAFOND="1500")); self.assertEqual(self.demandes(), [])
+        self.durer(0.6, 0.9, 0.6); lancer("--reprise", "--envoyer"); self.assertEqual(self.demandes(), [dite] * 3); self.assertAlmostEqual(self.le_clip(a)[0], 900, delta=40)
+        self.assertIn("0 clips à reprendre", lancer("--reprise", "--envoyer")); self.assertEqual(self.demandes(), [], "six prises, pas une de plus")
+        self.pousser(a); b = self.session("b"); self.assertIn("0 clips à reprendre", self.lancer(b, "generer.py", "--reprise", **self.LA_SIENNE))
+
+    def test_la_reprise_sur_une_autre_machine_garde_l_ancien_clip_s_il_est_meilleur(self):
+        dite = "Touche la petite aiguille."; a, seul = f"{self.dossier}/a", [x for x in self.clips() if x["say"] == dite]; self.ecrire(f"{a}/voix/clips.json", seul)
+        self.durer(0.6, 1.1, 0.8); self.lancer(a, "generer.py", "--envoyer", **self.LA_SIENNE); self.lancer(a, "generer.py", "--abri", **self.LA_SIENNE)
+        b = self.session("b"); self.ecrire(f"{b}/voix/clips.json", seul); self.demandes()  # les prises de la première machine n'y sont pas
+        self.durer(*[0.6] * 6); self.lancer(b, "generer.py", "--reprise", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * 6); self.assertAlmostEqual(self.le_clip(b)[0], 1100, delta=40)
+        self.assertIn("0 clips à reprendre", self.lancer(b, "generer.py", "--reprise", "--envoyer", **self.LA_SIENNE)); self.assertEqual(self.demandes(), [])
 
     def test_sans_github(self):
         a = f"{self.dossier}/a"; self.git("a", "remote", "set-url", "origin", f"{self.dossier}/nulle-part.git")
@@ -196,10 +262,10 @@ class LePack(Atelier):
 
     def test_les_oublis(self):
         a = f"{self.dossier}/a"
-        self.assertIn("il manque VOIX_MOTEUR=google", self.lancer(a, "generer.py", "--envoyer", code=1, VOIX_MOTEUR=None))
-        for oubli in ("VOIX_GOOGLE", "VOIX_DEBIT"): self.assertIn("Il manque la voix ou son débit", self.lancer(a, "generer.py", "--envoyer", code=1, **{oubli: None}))
+        self.assertIn("enlever VOIX_MOTEUR=supertonic", self.lancer(a, "generer.py", "--envoyer", code=1, VOIX_MOTEUR="supertonic"))
+        for oubli in ("VOIX_GOOGLE", "VOIX_DEBIT"): self.assertIn("VOIX_GOOGLE et VOIX_DEBIT vont ensemble", self.lancer(a, "generer.py", "--envoyer", code=1, **{oubli: None}))
         self.assertIn("Voix refusée", self.lancer(a, "generer.py", code=1, VOIX_GOOGLE="fr-FR-Polyglot-1"))
-        for options in (("--envoie",), ("--abri", "--envoyer")): self.assertIn("Arrêt. Options", self.lancer(a, "generer.py", *options, code=1))
+        for options in (("--envoie",), ("--abri", "--envoyer"), ("--abri", "--reprise")): self.assertIn("Arrêt. Options", self.lancer(a, "generer.py", *options, code=1))
         self.assertEqual((self.google.recus, os.path.exists(f"{a}/public")), ([], False))
 
 
