@@ -278,6 +278,14 @@ class LePack(Atelier):
         self.deux_phrases(b, *[1.5] * 6); self.outil(b, "--envoyer"); self.outil(b, "--ecoute"); self.outil(b, "--reprise", "--envoyer"); self.assertEqual(self.demandes().count(dite), 6)
         revoir = self.lire(f"{b}/voix/rapport.json")["a_revoir"]; self.assertEqual([(f["key"], f["fautes"] > 1) for f in revoir], [(dite, True)]); self.assertTrue(revoir[0]["lu"].endswith("touche la tetite anguille"))
 
+    def test_les_fautes_de_la_deuxieme_oreille(self):
+        # Les sons d'un texte sont ici ses lettres, une consonne finale restant muette. Un nombre, qu'elle n'écrit pas, n'est jamais une faute.
+        import oreille
+        muette = lambda t: re.sub(r"[^\w•]", "", re.sub(r"[dtnsx]\b", "", t.lower()))
+        for dit, lu, n in (("La grande oreille.", "la grand oreille", 0), ("Le chat.", "le tchat", 1), ("La sanza.", "", 7), ("C'est le vingt et un.", "c'est le", 0), ("Vingt-huit.", "", 0),
+                           ("Il est trois heures et quart.", "il est toi heures et quar", 0), ("Il est trois heures et quart.", "il est trois eures et car", 3), ("Une boule.", "une poule", 1), ("Le onzième.", "le", 7)):
+            self.assertEqual(oreille.fautes(oreille.attendus(dit, muette), lu, muette), n, (dit, lu, oreille.attendus(dit, muette)))
+
     def test_la_liste_refusee_par_le_proprietaire(self):
         a, (_, dite), liste = f"{self.dossier}/a", self.DITES, f"{self.dossier}/liste.txt"
         self.deux_phrases(a, 1.3, 1.25, 1.35); self.outil(a, "--envoyer"); self.demandes()

@@ -7,18 +7,32 @@ import numpy as np
 
 MODELE = "sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12"
 
+# Elle n'écrit pas les nombres (« C'est le vingt et un. » → « c'est le ») : dans les sons attendus, NOMBRE vaut pour n'importe quoi, même rien.
+NOMBRE = "•"
+_N = "zéro|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|quatre-vingts?|cent|mille"
+NOMBRES = re.compile(rf"(?<![\w-])(?:{_N})(?:[ -](?:et[ -])?(?:une?|{_N}))*(?![\w-])", re.I)
+
+def attendus(texte, sons_de):
+    """Les sons d'un texte, ses nombres mis à part."""
+    return NOMBRE.join(sons_de(bout) if bout.strip() else "" for bout in NOMBRES.split(texte))
+
 
 def _avance(rang, attendus, sons):
     for s in sons:
         n = [rang[0] + 1]
-        for i, a in enumerate(attendus, 1): n.append(min(rang[i] + 1, n[i - 1] + 1, rang[i - 1] + (a != s)))
+        for i, a in enumerate(attendus, 1): n.append(min(rang[i], n[i - 1], rang[i - 1]) if a == NOMBRE else min(rang[i] + 1, n[i - 1] + 1, rang[i - 1] + (a != s)))
         rang = n
+    return rang
+
+def _depart(attendus):
+    rang = [0]
+    for a in attendus: rang.append(rang[-1] + (a != NOMBRE))
     return rang
 
 def fautes(attendus, entendu, sons_de):
     """Le moins de sons ajoutés, perdus ou changés entre ce qu'on attend et ce qui est écrit, lu d'un trait (avec ses liaisons) ou mot à mot,
     chaque mot avec ou sans sa dernière consonne : « l'autre grand oreille », « le saxophon »."""
-    depart = mots = list(range(len(attendus) + 1))
+    depart = mots = _depart(attendus)
     for mot in entendu.split():
         lus = {sons_de(mot)} | ({sons_de(mot + "e")} if re.search(r"[bcdfgklmnprstvxz]$", mot) else set())
         mots = [min(x) for x in zip(*(_avance(mots, attendus, s) for s in lus))]

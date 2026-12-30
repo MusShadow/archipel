@@ -385,12 +385,17 @@ def deuxieme_ecoute(clip, mp3):
     global _oreille2
     if se_dicte(clip): return 0, None
     if _oreille2 is None:
-        try: _oreille2 = oreille.Oreille(sherpa(), MODELS, THREADS, lambda t: canon(phon(relue(t))))
+        try: _oreille2 = oreille.Oreille(sherpa(), MODELS, THREADS, sons_ecrits)
         except FileNotFoundError: raise compteur.Refus("Il manque la deuxième oreille : bash scripts/voix/installer.sh, puis relancer la même commande.") from None
         for c in json.load(open(os.path.join(ROOT, "voix/clips.json"), encoding="utf-8")):
             m = None if son_de(c) or not 4 <= c["words"] <= 7 else cached(c, None)
-            if m and not m["per"] and 1000 < m["ms"] < 1800 and _oreille2.commencer_par(_oreille2.lire(f"{CACHE}/{m['h']}.mp3"), canon(expected_of(c["say"]))): break
-    return _oreille2.ecouter(_oreille2.lire(mp3), canon(expected_of(clip["say"])))
+            if m and not m["per"] and 1000 < m["ms"] < 1800 and _oreille2.commencer_par(_oreille2.lire(f"{CACHE}/{m['h']}.mp3"), attendus_ecrits(c)): break
+    return _oreille2.ecouter(_oreille2.lire(mp3), attendus_ecrits(clip))
+
+def sons_ecrits(t): return canon(phon(relue(t)))
+def attendus_ecrits(clip):
+    seul = IPA.get(clip["say"].strip(" .,!?…").lower())
+    return canon(seul) if seul else oreille.attendus(clip["say"], lambda t: canon(phon(fix_text(t))))
 
 def permises(clip): return int(len(canon(expected_of(clip["say"]))) > 8)  # fautes que la deuxième oreille fait toute seule : une dans une phrase, aucune dans un petit clip
 
