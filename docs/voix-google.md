@@ -1,8 +1,8 @@
 # La voix de Plume avec Google Cloud : mode d'emploi
 
-> **Au 30 décembre 2026 : à l'essai.** La clé marche. Deux écoutes à l'aveugle, et deux fois la même préférée : **Chirp 3 HD Sulafat**, débit 0,96
-> (`VOIX_GOOGLE=fr-FR-Chirp3-HD-Sulafat VOIX_DEBIT=0.96`). La voix de l'appli reste Supertonic (décision D4) jusqu'à ce que le propriétaire confirme son
-> choix, puis donne son accord pour le pack.
+> **Au 30 décembre 2026 : la voix est choisie, le pack est en fabrication.** Deux écoutes à l'aveugle, et deux fois la même préférée : **Chirp 3 HD
+> Sulafat**, débit 0,96 (`VOIX_GOOGLE=fr-FR-Chirp3-HD-Sulafat VOIX_DEBIT=0.96`). Le propriétaire a confirmé ce choix et lancé la fabrication. La voix de
+> l'appli reste Supertonic (décision D4) tant que le pack n'est pas écouté, corrigé et publié avec son accord.
 > L'étude (compte, tarifs, licence, risques) et ses réponses sont dans un document privé du compte claude.ai du propriétaire :
 > https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 
@@ -14,9 +14,9 @@ Google y est ajoutée aux requêtes après leur départ, sans que la session la 
 
 - **0 €** : seulement le gratuit de chaque mois. Ni le crédit d'essai, ni un centime facturé.
 - La voix ne change que si elle le convainc à l'écoute, à l'aveugle. D'ici là, Supertonic reste.
-- **Chirp 3 HD : au banc, pas dans l'appli pour l'instant.** Les conditions de Google interdisent son IA générative dans une appli que
-  des mineurs utilisent, et ne disent pas si un son fabriqué à l'avance est concerné. Si elle gagne, lui redemander : attendre une réponse
-  écrite de Google, assumer le risque, ou prendre la meilleure des autres.
+- **Chirp 3 HD Sulafat est choisie**, après deux écoutes. Les conditions de Google interdisent son IA générative dans une appli que des mineurs
+  utilisent, et ne disent pas si un son fabriqué à l'avance est concerné : la question reste à poser à Google. Si l'usage de l'appli change, revoir ce
+  point avec lui d'abord.
 - Tout le pack d'un coup, une seule voix, dans un seul mois gratuit. Des voix de femme au banc.
 - La génération se lance depuis la session, sans étape manuelle à chaque lot, avec une clé limitée à l'API Text-to-Speech.
 - Après les 90 jours d'essai du compte Google : passer en payant, avec le plafond du script, les quotas abaissés, et la facturation
@@ -133,7 +133,7 @@ VOIX_TOUR=2 python3 scripts/voix/banc.py --cle       # après son choix
 
 **Avant l'étape 2, la facture.** Le propriétaire regarde Facturation › Rapports, chez Google, jusqu'à y voir les 26 000 caractères des deux écoutes :
 cela peut prendre plus d'un jour, et un coût de 0,00 sans ces caractères ne prouve rien. Le coût doit être de 0,00 et le crédit d'essai intact.
-Sinon, on s'arrête là.
+Sinon, on s'arrête là. Le 30 décembre, il a choisi de lancer la fabrication sans attendre ce détail.
 
 Si la machine de la session a été effacée avant son choix, rien n'est perdu : la page publiée contient la clé, illisible à l'œil nu. Enregistrer sa
 source dans un fichier, puis `banc.py --cle=page.html`.
