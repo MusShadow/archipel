@@ -17,7 +17,7 @@ from faux_google import FauxGoogle, SR, texte_dit
 # Lance generer.py ou banc.py comme en vrai, à quatre choses près : la date est fixe, toute requête va au faux Google, le débit n'attend
 # pas, et sherpa_onnx est remplacé. Une reconnaissance vocale sourde (rien d'entendu) fait refaire chaque clip autant qu'il est permis.
 LANCEUR = r'''
-import datetime, hashlib, os, runpy, sys, types, urllib.request
+import datetime, hashlib, json, os, runpy, sys, types, urllib.request
 sys.dont_write_bytecode = True
 racine, faux, script = sys.argv[1:4]; sys.argv = [script, *sys.argv[4:]]; sys.path.insert(0, f"{racine}/scripts/voix")
 import numpy as np, compteur, voix_google as vg
@@ -47,6 +47,17 @@ class Asr:
     def from_transducer(cls, **k): return cls()
     def create_stream(self): return types.SimpleNamespace(accept_waveform=lambda sr, y: None, result=types.SimpleNamespace(text=os.environ.get("ESSAI_ENTENDU", "")))
     def decode_stream(self, flux): pass
+    # La deuxième oreille : ESSAI_LU donne des [texte, de telle durée, à telle durée] ; les sons qu'on lui donne sont séparés par des blancs.
+    # Sinon, elle entend toujours la phrase des essais.
+    @classmethod
+    def from_omnilingual_asr_ctc(cls, **k): return Lettres()
+class Lettres:
+    lus = json.loads(os.environ.get("ESSAI_LU", "[]"))
+    def create_stream(self):
+        f = types.SimpleNamespace(result=types.SimpleNamespace(text="")); f.accept_waveform = lambda sr, y: setattr(f, "y", y); return f
+    def decode_stream(self, f):
+        plein = np.flatnonzero(np.abs(f.y) > 1e-3)
+        f.result.text = " ".join(next((t for t, a, b in self.lus if a <= len(x) / 16000 < b), "touche la petite aiguille") for x in np.split(plein, np.flatnonzero(np.diff(plein) > 2400) + 1))
 s.OfflineRecognizer = Asr
 if script == "banc.py":
     import banc
@@ -244,6 +255,41 @@ class LePack(Atelier):
             self.lancer(ou, "generer.py", "--envoyer", **self.LA_SIENNE); self.assertEqual(self.demandes(), [dite] * prises)
             index, revoir = self.index(ou)["clips"], self.lire(f"{ou}/voix/rapport.json")["a_revoir"]; self.assertAlmostEqual(next(iter(index.values()))[3], garde, delta=40)
             self.assertEqual([(400 < f["blanc"] < 500, "allure" in f) for f in revoir], [(True, False)] if nom == "b" else [])
+
+    # Deux phrases, et ce que la deuxième oreille écrit selon leur durée : la première est toujours bien dite, la seconde seulement en 1,3 seconde.
+    DITES = ("Regarde bien : c'est un sapin.", "Touche la petite aiguille.")
+    LUES = json.dumps([[DITES[1].lower(), 1.2, 1.38], ["touche la tetite anguille", 1.38, 1.7], [DITES[0].lower(), 1.7, 3]])
+    def deux_phrases(self, ou, *secondes):
+        """Un pack de deux clips. La seconde phrase dure tant à chaque nouvelle prise."""
+        self.ecrire(f"{ou}/voix/clips.json", [{"key": t, "say": t, "text": t, "words": n, "pack": "commun", "fams": []} for t, n in zip(self.DITES, (6, 4))]); suite = list(secondes)
+        self.google.parler = lambda voix, contenu, debit: (8000 * np.sin(np.arange(int(SR * (1.9 if contenu == self.DITES[0] else suite.pop(0)))) * 0.06)).astype("<i2").tobytes()
+        os.makedirs(f"{self.dossier}/modeles/sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12", exist_ok=True)
+    def outil(self, ou, *options, **env): return self.lancer(ou, "generer.py", *options, **{**self.LA_SIENNE, "ESSAI_LU": self.LUES, "VOIX_MODELES": f"{self.dossier}/modeles", **env})
+    def duree(self, ou, dite): return self.index(ou)["clips"][dite][3]
+
+    def test_la_deuxieme_oreille(self):
+        a, b, (_, dite) = f"{self.dossier}/a", self.session("b"), self.DITES
+        self.deux_phrases(a, 1.5, 1.3); self.outil(a, "--envoyer"); self.assertEqual(sorted(self.demandes()), sorted(self.DITES)); self.assertAlmostEqual(self.duree(a, dite), 1500, delta=40)
+        # La reconnaissance vocale n'a rien vu ; la deuxième oreille lit « tetite anguille ». Écouter ne demande rien à Google.
+        self.assertIn("1 clips à reprendre", self.outil(a, "--ecoute") + self.outil(a, "--reprise")); self.assertEqual(self.demandes(), [])
+        self.outil(a, "--reprise", "--envoyer"); self.assertEqual(self.demandes(), [dite]); self.assertAlmostEqual(self.duree(a, dite), 1300, delta=40); self.assertEqual(self.lire(f"{a}/voix/rapport.json")["a_revoir"], [])
+        self.assertIn("0 clips à reprendre", self.outil(a, "--reprise"))
+        # Mal dite six fois : le clip est à revoir, avec ce qui a été entendu.
+        self.deux_phrases(b, *[1.5] * 6); self.outil(b, "--envoyer"); self.outil(b, "--ecoute"); self.outil(b, "--reprise", "--envoyer"); self.assertEqual(self.demandes().count(dite), 6)
+        revoir = self.lire(f"{b}/voix/rapport.json")["a_revoir"]; self.assertEqual([(f["key"], f["fautes"] > 1) for f in revoir], [(dite, True)]); self.assertTrue(revoir[0]["lu"].endswith("touche la tetite anguille"))
+
+    def test_la_liste_refusee_par_le_proprietaire(self):
+        a, (_, dite), liste = f"{self.dossier}/a", self.DITES, f"{self.dossier}/liste.txt"
+        self.deux_phrases(a, 1.3, 1.25, 1.35); self.outil(a, "--envoyer"); self.demandes()
+        with open(liste, "w", encoding="utf-8") as f: f.write(f"À refaire :\n- {dite}  [{dite}]\n")
+        self.assertIn("À refaire", self.outil(a, f"--refaire={liste}", code=1)); self.outil(a, "--refaire", code=1)
+        with open(liste, "w", encoding="utf-8") as f: f.write(f"- {dite}  [{dite}]\n")
+        self.assertIn("1 clips à refaire", self.outil(a, f"--refaire={liste}")); self.assertEqual(self.demandes(), [])
+        # Une autre prise la remplace, même si le contrôle préférait la première. La même liste ne la refait pas deux fois, une autre liste si.
+        for _ in range(2): self.outil(a, f"--refaire={liste}", "--envoyer")
+        self.assertEqual(self.demandes(), [dite]); self.assertAlmostEqual(self.duree(a, dite), 1250, delta=20); self.outil(a, "--reprise", "--envoyer")
+        with open(liste, "w", encoding="utf-8") as f: f.write(f"{dite}\n")
+        self.outil(a, f"--refaire={liste}", "--envoyer"); self.assertEqual(self.demandes(), [dite]); self.assertAlmostEqual(self.duree(a, dite), 1350, delta=20)
 
     def test_la_reprise_donne_une_seconde_chance(self):
         dite = "Touche la petite aiguille."; a = f"{self.dossier}/a"; reprise = lambda *o, **env: self.lancer(a, "generer.py", "--reprise", *o, **{**self.LA_SIENNE, **env})

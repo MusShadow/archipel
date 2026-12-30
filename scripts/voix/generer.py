@@ -4,7 +4,9 @@
 # Voix : Google Cloud Text-to-Speech, Chirp 3 HD « Sulafat », débit 0,96 (docs/voix-google.md, à lire avant : 0 €, seulement le gratuit du mois).
 #   sans option : essai à blanc (caractères à dépenser, ce qui reste ce mois-ci) ; rien n'est envoyé
 #   --envoyer   : fabrique, par séries de VOIX_MINUTES (9) minutes ; relancer jusqu'à « Pack de Google terminé »
-#   --reprise   : seconde chance pour les clips faits, pas encore publiés, mal entendus ou dits à une drôle d'allure (seule : essai à blanc)
+#   --ecoute    : fait écouter les clips faits, pas encore publiés, à une deuxième oreille qui ne devine pas les mots (oreille.py) ; rien n'est envoyé
+#   --reprise   : seconde chance pour ceux qui sont mal entendus, mal écrits par la deuxième oreille, ou dits à une drôle d'allure (seule : essai à blanc)
+#   --refaire=… : d'autres prises pour les phrases d'une liste, refusées par le propriétaire (seule : essai à blanc)
 #   --abri      : envoie sur GitHub les clips faits et pas encore publiés (sauvegarde.py)
 # Chaque clip est contrôlé par une reconnaissance vocale (Parakeet TDT 0.6B v3) : on compare les sons attendus et
 # entendus (phonèmes eSpeak) ; un clip raté est refait (trois essais au plus, on garde le meilleur).
@@ -25,7 +27,7 @@
 # modèles (VOIX_MODELES) depuis https://github.com/k2-fsa/sherpa-onnx/releases :
 #   tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2
 #   asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2   (contrôle, facultatif : VOIX_CONTROLE=0)
-import hashlib, json, os, re, subprocess, sys, time, wave
+import collections, hashlib, json, os, re, subprocess, sys, time, wave
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
@@ -43,14 +45,14 @@ CHOISIE, DEBIT, ALLURE = "fr-FR-Chirp3-HD-Sulafat", 0.96, {"depart": 232, "son":
 MOTEUR = os.environ.get("VOIX_MOTEUR", "google")
 if MOTEUR == "google":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import compteur, sauvegarde, temoins, voix_google
+    import compteur, oreille, sauvegarde, temoins, voix_google
     if bool(os.environ.get("VOIX_GOOGLE")) != bool(os.environ.get("VOIX_DEBIT")):
         sys.exit("Arrêt. VOIX_GOOGLE et VOIX_DEBIT vont ensemble, les mêmes à chaque commande (sinon tout serait redemandé). Sans eux : la voix de Plume.")
     VOICE = {"engine": "google", "voix": os.environ.get("VOIX_GOOGLE") or CHOISIE, "debit": float(os.environ.get("VOIX_DEBIT") or DEBIT), "post": 4}
     try: compteur.famille(VOICE["voix"])  # une voix sans gratuit est refusée tout de suite
     except compteur.Refus as e: sys.exit(f"Arrêt. {e}")
     NOM_VOIX = "Google Cloud · " + VOICE["voix"].removeprefix("fr-FR-")
-    TRAVAIL, OPTIONS = "pack", [set(), {"--envoyer"}, {"--reprise"}, {"--reprise", "--envoyer"}, {"--abri"}]
+    TRAVAIL, OPTIONS = "pack", [set(), {"--envoyer"}, {"--ecoute"}, {"--reprise"}, {"--reprise", "--envoyer"}, {"--refaire"}, {"--refaire", "--envoyer"}, {"--abri"}]
     if voix_google.REPETITION:  # les sons d'une répétition ne se mélangent jamais aux vrais
         VOICE["repetition"] = True; NOM_VOIX = "RÉPÉTITION · " + NOM_VOIX
 elif MOTEUR != "supertonic": sys.exit(f"Moteur inconnu : {MOTEUR}")
@@ -145,10 +147,13 @@ def muet(x):
     Un souffle n'y dépassait pas 0,03 ; une voix, jamais moins de 0,24. À mesurer sur le son brut : post() monterait le souffle au niveau d'une voix."""
     return not len(x) or float(np.max(np.abs(x))) < 0.1
 
-def encode(x, sr, path):
+def encode(x, sr, path=None):
+    """Écrit le MP3, ou en rend les octets quand il n'y a pas de chemin."""
     p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
-                        "-af", f"aresample={SR_OUT}", "-ac", "1", "-c:a", "libmp3lame", "-b:a", BITRATE, path], input=x.astype(np.float32).tobytes())
+                        "-af", f"aresample={SR_OUT}", "-ac", "1", "-c:a", "libmp3lame", "-b:a", BITRATE, *([path] if path else ["-f", "mp3", "-"])],
+                       input=x.astype(np.float32).tobytes(), stdout=None if path else subprocess.PIPE)
     if p.returncode: raise RuntimeError(f"ffmpeg {path}")
+    return p.stdout
 
 # ---------- Contrôle ----------
 _asr = None
@@ -374,35 +379,55 @@ def ecart_d_allure(clip, ms, trou, attendus=None):
 
 def mal_entendu(clip, per): return per > (0.2 if clip["words"] <= 2 else 0.15)
 
-def make_google(clip, prises=3, refaire=False):
+_oreille2 = None
+def deuxieme_ecoute(clip, mp3):
+    """(nombre de fautes, ce que la deuxième oreille a écrit) ; (0, None) pour une syllabe : seule, elle ne lui dit rien."""
+    global _oreille2
+    if se_dicte(clip): return 0, None
+    if _oreille2 is None:
+        try: _oreille2 = oreille.Oreille(sherpa(), MODELS, THREADS, lambda t: canon(phon(relue(t))))
+        except FileNotFoundError: raise compteur.Refus("Il manque la deuxième oreille : bash scripts/voix/installer.sh, puis relancer la même commande.") from None
+        for c in json.load(open(os.path.join(ROOT, "voix/clips.json"), encoding="utf-8")):
+            m = None if son_de(c) or not 4 <= c["words"] <= 7 else cached(c, None)
+            if m and not m["per"] and 1000 < m["ms"] < 1800 and _oreille2.commencer_par(_oreille2.lire(f"{CACHE}/{m['h']}.mp3"), canon(expected_of(c["say"]))): break
+    return _oreille2.ecouter(_oreille2.lire(mp3), canon(expected_of(clip["say"])))
+
+def permises(clip): return int(len(canon(expected_of(clip["say"]))) > 8)  # fautes que la deuxième oreille fait toute seule : une dans une phrase, aucune dans un petit clip
+
+def make_google(clip, prises=3, refaire=False, refuse=None):
     """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal ou trouve trop rapide
-    ou trop lent. Bien dite d'abord, à la bonne allure ensuite. « refaire » : repartir d'un clip déjà fait, avec plus de prises (--reprise)."""
+    ou trop lent. Bien dite d'abord, à la bonne allure ensuite. « refaire » : repartir d'un clip déjà fait, avec plus de prises, jugées aussi par la
+    deuxième oreille (--reprise). « refuse » : la prise d'avant ne plaît pas, seules les nouvelles comptent (--refaire)."""
     h = empreinte_google(clip)
     meta_path, mp3 = f"{CACHE}/{h}.json", f"{CACHE}/{h}.mp3"
     ancien = json.load(open(meta_path, encoding="utf-8")) if os.path.exists(meta_path) and os.path.exists(mp3) else None
     if ancien and not refaire: return ancien
     expected, short = expected_of(clip["say"]), clip["words"] <= 2
     assez, best = 0.3 if est_syllabe(clip) else 0.15 if short else 0.08, None
-    note = lambda score, rang, ms, trou: (max(score + 0.1 * rang, assez), ecart_d_allure(clip, ms, trou, expected), score)
+    sons, tolere = max(1, len(canon(expected))), permises(clip)
+    note = lambda score, rang, ms, trou, fautes: (max(score + 0.1 * rang, assez) + max(0, fautes - tolere) / sons, ecart_d_allure(clip, ms, trou, expected), score + fautes / sons)
     for rang, texte in enumerate(ecritures_google(clip)):
-        for prise in range(prises):
+        premiere = next(p for p in range(100) if not google().deja_fait(texte, p)) if refuse else 0
+        for prise in range(premiere, premiere + prises):
             if prise and google().toujours_pareil(): break
             try: x, sr = synth(texte, clip["say"], prise)
             except voix_google.TexteRefuse as e: print(f"refusé par Google : {e}", flush=True); break
             y = post(x, sr)
             score, heard = (1.0, "(silence)") if muet(x) else check(y, sr, clip["say"], short, expected)
             if rien_entendu(heard, short): score = 1.0
-            trou = blanc(clip, y, sr); sa_note = note(score, rang, 1000 * len(y) / sr, trou)
-            if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte, trou)
-            if score <= assez and not sa_note[1]: break
+            fautes, lu = deuxieme_ecoute(clip, encode(y, sr)) if refaire else (0, None)
+            trou = blanc(clip, y, sr); sa_note = note(score, rang, 1000 * len(y) / sr, trou, fautes)
+            if best is None or sa_note < best[0]: best = (sa_note, score, heard, y, sr, texte, trou, fautes, lu)
+            if score <= assez and not sa_note[1] and fautes <= tolere: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
         if best and (best[1] <= assez or not se_dicte(clip)): break
-    sa_note, score, heard, y, sr, texte, trou = best
-    if ancien and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"], ancien.get("blanc", 0)) <= sa_note:
+    sa_note, score, heard, y, sr, texte, trou, fautes, lu = best
+    if ancien and not refuse and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"], ancien.get("blanc", 0), ancien.get("fautes", 0)) <= sa_note:
         json.dump({**ancien, "prises": prises}, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
         return ancien
     encode(y, sr, mp3)
-    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises, "blanc": trou}
+    meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises, "blanc": trou,
+            **({"fautes": fautes, "lu": lu} if refaire else {}), **({"refus": refuse} if refuse else {})}
     json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
     return meta
 
@@ -427,10 +452,42 @@ def plan_reprise(clips):
     deja, a_faire, base, pire = publies(), [], 0, 0
     for c in clips:
         m = None if son_de(c) else cached(c, None)
-        if not m or m["h"] in deja or m.get("prises", 0) >= REPRISES or not (mal_entendu(c, m["per"]) or ecart_d_allure(c, m["ms"], m.get("blanc", 0))): continue
+        if not m or m["h"] in deja or m.get("refus") or m.get("prises", 0) >= REPRISES or not (mal_entendu(c, m["per"]) or ecart_d_allure(c, m["ms"], m.get("blanc", 0)) or m.get("fautes", 0) > permises(c)): continue
         a_faire.append(c); base += len(texte_google(c))
         pire += sum(len(t) for t in ecritures_google(c)[:2 if se_dicte(c) else 1] for p in range(REPRISES) if not google().deja_fait(t, p))
     return a_faire, base, min(2 * base, pire), pire + MARGE if a_faire else 0
+
+def plan_refaire(clips, fichier):
+    """Les clips d'une liste refusée par le propriétaire (« - Le texte  [sa clé] », comme la page d'écoute la donne ; ou le texte, ou la clé), et ce
+    que coûtent trois prises de plus. La même liste, relancée, ne reprend que ce qui n'a pas encore été refait."""
+    lignes = [l.strip(" -\t\r\n") for l in open(fichier, encoding="utf-8")]; lignes = [l for l in lignes if l]
+    signe = hashlib.sha1("\n".join(lignes).encode()).hexdigest()[:8]; voulus, inconnues = {}, []
+    for l in lignes:
+        cle = re.search(r"\[(.+)\]$", l); trouves = [c for c in clips if not son_de(c) and (c["key"] == cle[1] if cle else l in (c["key"], c["say"], c["text"]))]
+        voulus.update({c["key"]: c for c in trouves}); inconnues += [] if trouves else [l]
+    if inconnues: raise compteur.Refus(f"{len(inconnues)} lignes ne sont pas des phrases du pack : {' ; '.join(inconnues[:5])}")
+    a_faire = [c for c in voulus.values() if (cached(c, None) or {}).get("refus") != signe]; base = sum(len(texte_google(c)) for c in a_faire)
+    pire = sum(3 * len(t) for c in a_faire for t in ecritures_google(c)[:2 if se_dicte(c) else 1])
+    return a_faire, base, min(3 * base, pire), pire + MARGE if a_faire else 0, signe
+
+def ecouter(clips):
+    """La deuxième oreille écoute les clips faits, pas encore publiés, une fois chacun : deux heures pour tout un pack (VOIX_PART=0/2 et 1/2 : une).
+    Elle dit ensuite quels mots elle n'entend jamais comme il faut : à faire écouter au propriétaire avant de dicter leur prononciation."""
+    deja, faits, t0 = publies(), [], time.time(); i, n = map(int, (PART or "0/1").split("/"))
+    for k, c in enumerate(clips):
+        m = None if son_de(c) or k % n != i else cached(c, None)
+        if not m or m["h"] in deja: continue
+        if "fautes" not in m:
+            m["fautes"], m["lu"] = deuxieme_ecoute(c, f"{CACHE}/{m['h']}.mp3")
+            json.dump(m, open(f"{CACHE}/{m['h']}.json", "w", encoding="utf-8"), ensure_ascii=False)
+        faits.append((c, m))
+        if len(faits) % 200 == 0: print(f"{len(faits)} clips écoutés ({(time.time() - t0) / 60:.1f} min)", flush=True)
+    mots = collections.defaultdict(list)
+    for c, m in faits:
+        for mot in set(re.findall(r"[\w-]{3,}", c["say"].lower())): mots[mot].append(m["fautes"] > 0)
+    toujours = sorted((m for m, l in mots.items() if len(l) > 2 and sum(l) >= 0.8 * len(l)), key=lambda m: -len(mots[m]))
+    print(f"{len(faits)} clips écoutés, {sum(m['fautes'] > permises(c) for c, m in faits)} à reprendre (--reprise)."
+          + (f"\nMots à faire écouter, entendus de travers presque à chaque fois : {', '.join(f'{m} ({sum(mots[m])} sur {len(mots[m])})' for m in toujours)}" if toujours else ""))
 
 def abri_google():
     """La sauvegarde des clips sur GitHub (aucune en répétition)."""
@@ -451,20 +508,24 @@ def verifier_la_voix(clips, deja):
     print(f"Même voix que le pack : {len(phrases)} phrases redites ({lu}).", flush=True)
 
 def main_google(clips):
-    demandees = set(sys.argv[1:])
-    if demandees not in OPTIONS: sys.exit("Arrêt. Options : --envoyer, --reprise, --reprise --envoyer ou --abri.")
+    liste = next((o.partition("=")[2] for o in sys.argv[1:] if o.startswith("--refaire=")), None)
+    demandees = {o.partition("=")[0] for o in sys.argv[1:]}
+    if demandees not in OPTIONS or ("--refaire" in demandees) != bool(liste): sys.exit("Arrêt. Options : --envoyer, --ecoute, --reprise, --refaire=liste.txt (ces deux-là seules, ou avec --envoyer) ou --abri.")
     n, g, abri, reprise = compteur.nombre, google(), abri_google(), "--reprise" in demandees
-    if PART: sys.exit("VOIX_PART ne va pas avec la voix de Google : le débit est limité pour tout le monde, un seul programme suffit.")
+    if PART and "--ecoute" not in demandees: sys.exit("VOIX_PART ne va pas avec la voix de Google : le débit est limité pour tout le monde, un seul programme suffit.")
     # Les clips du pack publié, puis ceux d'une génération interrompue : rien de tout cela n'est redemandé.
     graine()
     repris = abri.reprendre() if abri else 0
     if repris: print(f"{n(repris)} clips repris de la branche {sauvegarde.NOM}")
     if "--abri" in demandees: return mettre_a_l_abri(clips, abri)
-    a_faire, base, probable, pire = plan_reprise(clips) if reprise else plan_google(clips)
-    print(f"{voix_google.MODE}\n{VOICE['voix']}, débit {VOICE['debit']} : {n(len(a_faire))} clips à {'reprendre' if reprise else 'faire'} sur {n(len(clips))}, {n(base)} caractères pour une prise de chacun\n"
+    if "--ecoute" in demandees: return ecouter(clips)
+    signe = None
+    if liste: a_faire, base, probable, pire, signe = plan_refaire(clips, liste)
+    else: a_faire, base, probable, pire = plan_reprise(clips) if reprise else plan_google(clips)
+    print(f"{voix_google.MODE}\n{VOICE['voix']}, débit {VOICE['debit']} : {n(len(a_faire))} clips à {'reprendre' if reprise else 'refaire' if liste else 'faire'} sur {n(len(clips))}, {n(base)} caractères pour une prise de chacun\n"
           f"  avec les reprises : {n(probable)} probables, {n(pire)} au pire ; environ {len(a_faire) * 1.1 / voix_google.PAR_MINUTE / 60:.1f} h d'envoi"
           + "".join(f"\n  « {m} » dicté dans {sum(m in voix_google.mots_dictes(c['say'], {m: p}) for c in clips)} clips" for m, p in DICTEES.items()) + f"\n{g.compteur.bilan()}", flush=True)
-    if "--envoyer" not in demandees: print(f"\nEssai à blanc : rien n'est envoyé. Ensuite : {'--reprise ' if reprise else ''}--envoyer."); return
+    if "--envoyer" not in demandees: print(f"\nEssai à blanc : rien n'est envoyé. Ensuite : {'--reprise ' if reprise else f'--refaire={liste} ' if liste else ''}--envoyer."); return
     # Tout le pack dans un seul mois : si le pire ne tient pas sous le plafond, on ne commence pas.
     reste = g.compteur.restes()[g.famille] if pire else 0
     if pire > reste: raise compteur.Refus(f"Il faudrait {n(pire)} caractères au pire, il en reste {n(max(0, reste))} ce mois-ci ({g.famille}). Attendre le mois suivant.")
@@ -474,8 +535,8 @@ def main_google(clips):
         for i in range(0, len(a_faire), 40):
             lot = a_faire[i:i + 40]
             # La première prise qui manque, à plusieurs ; les suivantes, s'il en faut, une par une.
-            g.precharger([(texte_google(c), c["say"], next((p for p in range(REPRISES if reprise else 1) if not g.deja_fait(texte_google(c), p)), 0)) for c in lot])
-            for c in lot: make_google(c, REPRISES if reprise else 3, refaire=reprise); faits += 1
+            if not liste: g.precharger([(texte_google(c), c["say"], next((p for p in range(REPRISES if reprise else 1) if not g.deja_fait(texte_google(c), p)), 0)) for c in lot])
+            for c in lot: make_google(c, REPRISES if reprise else 3, refaire=bool(reprise or liste), refuse=signe); faits += 1
             print(f"{faits}/{len(a_faire)} clips ({(time.time() - t0) / 60:.1f} min)", flush=True)
     except voix_google.FinDeSerie:
         print(f"Série finie : {faits} clips de plus, il en reste {len(a_faire) - faits}. Relancer la même commande.", flush=True); sys.exit(3)
@@ -644,6 +705,7 @@ def build(clips, metas):
             index["clips"][c["key"]] = [pi, len(blob), len(data), m["ms"]]
             blob += data; total_ms += m["ms"]
             a, trou = allure(c, m["ms"]), m.get("blanc", 0); rythme = {**({} if VITE <= a <= LENT else {"allure": round(a, 2)}), **({"blanc": trou} if trou > BLANC else {})}
+            if m.get("fautes", 0) and m["fautes"] > permises(c): rythme.update({"fautes": m["fautes"], "lu": m["lu"]})
             if rythme or mal_entendu(c, m["per"]): flagged.append({"key": c["key"], "say": m["say"], "heard": m["heard"], "per": m["per"], **rythme})
         # Un paquet est une suite de MP3 complets, mis bout à bout : c'est encore un flux MP3 valable.
         name = f"{p}-{hashlib.sha1(bytes(blob)).hexdigest()[:10]}.mp3"

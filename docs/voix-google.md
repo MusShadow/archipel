@@ -151,15 +151,21 @@ D'abord, les mots que la voix choisie dit mal : leur prononciation dictée va da
 # Sans rien devant : la voix de Plume (CHOISIE et DEBIT, dans generer.py). Une autre : VOIX_GOOGLE=fr-FR-… VOIX_DEBIT=…, les mêmes à chaque commande.
 python3 scripts/voix/generer.py                       # essai à blanc
 python3 scripts/voix/generer.py --envoyer             # délai de 10 minutes ; code 3 : relancer, jusqu'à « Pack de Google terminé » (une vingtaine de fois)
-python3 scripts/voix/generer.py --reprise             # essai à blanc de la seconde chance : les clips encore mal entendus, ou à une drôle d'allure
+python3 scripts/voix/generer.py --ecoute              # une deuxième oreille écoute tout, sans rien demander à Google ; deux à la fois : VOIX_PART=0/2 et 1/2 devant
+python3 scripts/voix/generer.py --reprise             # essai à blanc de la seconde chance : les clips encore mal entendus, mal écrits, ou à une drôle d'allure
 python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pour ceux-là, et la meilleure des six reste ; code 3 : relancer
 ```
 
 - **Chaque prise est jugée deux fois** : par la reconnaissance vocale, et à son rythme. Un quart trop rapide ou presque un tiers trop lente pour
   autant de sons et de pauses (`ALLURE`, `VITE`, `LENT`), ou coupée d'un blanc en pleine phrase (`BLANC`), elle est redemandée, trois prises au plus.
   Bien dite d'abord, au bon rythme ensuite.
+- **La deuxième oreille** (`oreille.py`) écrit lettre à lettre ce qu'elle entend, là où la première devine : « tchat » pour « chat », que la première
+  écrivait « chat ». Elle se trompe un peu : une faute dans une phrase ne compte pas, deux la font redemander. Les mots qu'elle entend de travers presque à
+  chaque fois sont listés à la fin de `--ecoute` : les faire entendre au propriétaire, et dicter ceux que la voix dit vraiment mal.
 - **Le ronflement est enlevé** (`sans_grondement`), pour couper le silence au bon endroit.
-
+- **Les phrases que le propriétaire refuse** : sa page d'écoute les donne (« - Le texte  [sa clé] »). Les mettre dans un fichier, une par ligne, puis
+  `generer.py --refaire=liste.txt`, et `--envoyer` après son accord : une autre prise remplace celle qu'il a refusée, même si l'ordinateur préférait la
+  première. Lui faire écouter les nouvelles.
 - Si le pire ne tient pas dans ce qu'il reste du mois, il refuse de commencer.
 - Enchaîner les séries : une session sans activité est mise en pause au bout de quelques minutes, et sa machine peut ensuite être effacée.
 - **Avant un long arrêt en pleine génération** : `generer.py --abri` envoie les clips déjà faits sur la branche `voix-google-en-cours`. Pour
@@ -185,7 +191,7 @@ voix. Reste, dans le même commit que le pack et avec l'accord du propriétaire 
 ## Étape 4 : les lots suivants
 
 Une session dans l'environnement « Archipel », et rien de plus à faire pour le propriétaire. `inventaire.ts` et `clips.ts` comme d'habitude, puis
-les mêmes commandes : `generer.py`, `--envoyer`, puis `--reprise --envoyer`. Les clips déjà publiés sont repris tels quels : un lot récent, c'est 3 000 à
+les mêmes commandes : `generer.py`, `--envoyer`, `--ecoute`, puis `--reprise --envoyer`. Les clips déjà publiés sont repris tels quels : un lot récent, c'est 3 000 à
 57 000 caractères, donc une à trois séries. Vingt phrases du pack partent d'abord, une fois par mois : si leur timbre a changé, rien d'autre ne part.
 
 ## Quand le script dit non
@@ -240,6 +246,7 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
 | `scripts/voix/branche.py` | lire et écrire une branche de GitHub sans toucher aux fichiers du projet |
 | `scripts/voix/voix_google.py` | l'appel à Google, son cache, le débit, la prononciation dictée |
 | `scripts/voix/generer.py` | le pack, avec l'un ou l'autre moteur |
+| `scripts/voix/oreille.py` | la deuxième oreille du contrôle, qui ne devine pas les mots |
 | `scripts/voix/sauvegarde.py` | les clips mis à l'abri (`generer.py --abri`) |
 | `scripts/voix/temoins.py` | les phrases témoins : Google a-t-il changé sa voix depuis le pack ? |
 | `scripts/voix/banc.py`, `banc.html` | le banc d'écoute et sa page ; `VOIX_TOUR=2`, la deuxième écoute |
