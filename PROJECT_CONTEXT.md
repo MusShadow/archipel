@@ -257,8 +257,8 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 ### 2.3 Envisagé, pas fait
 
 - L'essai complet avec l'enfant sur l'iPad (section 8.1).
-- Une voix de Google Cloud pour Plume (D42) : première écoute faite, la deuxième attend ses cœurs. Restent son choix, puis le pack
-  (`docs/voix-google.md`).
+- Une voix de Google Cloud pour Plume (D42) : deux écoutes à l'aveugle, et deux fois la même préférée, Chirp 3 HD Sulafat. Restent sa
+  confirmation, puis le pack (`docs/voix-google.md`).
 - Un récapitulatif en images à la fin de la séance (noté dans `audit-visuel.md`, jamais priorisé).
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
@@ -1226,8 +1226,8 @@ Dette connue (rien de bloquant) :
 
 Les sept lots sont faits, et la **validation finale** aussi (29 décembre, avec cinq retours du propriétaire).
 
-**Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : la première écoute est faite, la deuxième attend
-ses cœurs. Restent, chacun avec son accord : son choix, puis tout le pack (`docs/voix-google.md`).
+**Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : deux écoutes à l'aveugle, et deux
+fois la même préférée, Chirp 3 HD Sulafat. Restent, chacun avec son accord : confirmer ce choix, puis fabriquer tout le pack (`docs/voix-google.md`).
 
 Après la livraison 6, ordre proposé [proposition] :
 

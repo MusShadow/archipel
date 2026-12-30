@@ -1,8 +1,8 @@
 # La voix de Plume avec Google Cloud : mode d'emploi
 
-> **Au 30 décembre 2026 : à l'essai.** La clé marche. La première écoute est faite : sa préférée est Chirp 3 HD Sulafat. La deuxième la compare aux
-> onze autres voix de femme de Chirp 3 HD, et attend ses cœurs (page privée : https://claude.ai/artifact/EWLcJ8gG1goRx54SpBkHvo). La voix de l'appli
-> reste Supertonic (décision D4) jusqu'à son choix, puis son accord pour le pack.
+> **Au 30 décembre 2026 : à l'essai.** La clé marche. Deux écoutes à l'aveugle, et deux fois la même préférée : **Chirp 3 HD Sulafat**, débit 0,96
+> (`VOIX_GOOGLE=fr-FR-Chirp3-HD-Sulafat VOIX_DEBIT=0.96`). La voix de l'appli reste Supertonic (décision D4) jusqu'à ce que le propriétaire confirme son
+> choix, puis donne son accord pour le pack.
 > L'étude (compte, tarifs, licence, risques) et ses réponses sont dans un document privé du compte claude.ai du propriétaire :
 > https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 
@@ -116,6 +116,8 @@ Dire avec le tableau :
 
 La première ne comparait que trois des quatorze voix de femme de Chirp 3 HD. `VOIX_TOUR=2` compare la préférée (`PREFEREE`, dans `banc.py`) aux onze
 autres, sur douze phrases, surtout des syllabes : l'appli apprend à lire. Mêmes règles, même aveugle, un dossier à part (`banc-2`).
+**Faite le 30 décembre** : Sulafat a eu un cœur chaque fois qu'elle a parlé (19 sons sur 19, « ba » en texte normal étant resté muet), devant Achernar.
+Aucun mot n'a donc besoin d'une prononciation dictée avant le pack.
 
 ```sh
 VOIX_TOUR=2 python3 scripts/voix/banc.py             # 13 363 caractères au plus, moins ce que la première écoute a déjà fait
@@ -158,9 +160,9 @@ python3 scripts/voix/generer.py --envoyer    # délai de 10 minutes ; code 3 : r
   c'est utile. Le propriétaire efface cette branche-là une fois le pack publié (surtout pas `compteur-google`).
 - Ensuite, comme pour un pack de Supertonic : `voix/rapport.json` (clips « à revoir »), `finales.py`, la couverture à 100 %, les tests
   (`PROJECT_CONTEXT.md`, 10.4).
-- Le pack fait environ 107 Mo d'un coup. Si l'envoi est refusé parce qu'il est trop gros, le faire en plusieurs commits, `[skip ci]` sauf le
-  dernier. **Un seul pack complet dans l'historique** : le dépôt pèse déjà près de 800 Mo, et GitHub conseille 1 Go au plus pour un site publié.
-  Écouter et corriger avant de committer.
+- Le pack fera environ 130 Mo d'un coup, au lieu de 107 : Sulafat parle plus lentement sur les petites phrases (estimé sur 48 prises). Si l'envoi
+  est refusé parce qu'il est trop gros, le faire en plusieurs commits, `[skip ci]` sauf le dernier. **Un seul pack complet dans l'historique** : le
+  dépôt pèse déjà près de 800 Mo, et GitHub conseille 1 Go au plus pour un site publié. Écouter et corriger avant de committer.
 
 ## Étape 3 : le jour où la voix change
 
@@ -171,7 +173,7 @@ python3 scripts/voix/generer.py --envoyer    # délai de 10 minutes ; code 3 : r
   droits et ne doivent servir ni à entraîner ni à imiter un modèle (conditions de Google, §17).
 - `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2.3, 7, 9 et 10.4. `docs/reprise-voix.md`.
 - Écrire le contrôle des phrases témoins : à chaque lot, une vingtaine de phrases refaites et comparées au pack, pour voir si Google a changé sa voix.
-- iPad : il télécharge environ 107 Mo une fois, à faire hors d'une séance de jeu.
+- iPad : il télécharge le pack une fois (environ 130 Mo), à faire hors d'une séance de jeu.
 
 ## Étape 4 : les lots suivants
 
@@ -208,7 +210,9 @@ Si une machine est effacée en pleine série, sa tranche reste comptée en entie
   dira ce qu'elle en fait. Son « g » est la lettre ordinaire, pas le `ɡ` phonétique : le script s'en charge.
 - Chirp 3 HD : un utilisateur a signalé « c'est » lu « cé, est », et 28 % de nos clips ont une apostrophe.
 - Chirp 3 HD change à chaque prise, la préférée autant que les autres : ± 19 % de durée en moyenne, silences mis à part. « Ça, c'est Vénus. » a
-  duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme peut donc surprendre.
+  duré de 0,8 à 1,7 seconde. Un clip n'est fait qu'une fois, mais d'une phrase à l'autre le rythme change. À côté de la voix actuelle, Sulafat n'est
+  presque jamais plus rapide (une prise sur 31, de 12 %). Elle est plus lente sur les petites phrases (× 1,4 à 1,6 sous deux secondes), et au même
+  rythme au-delà de trois.
 - Elle retombe aussi, parfois, sur exactement le même son. `voix_google.py` ne croit donc une voix toujours pareille (et ne cesse de lui redemander un
   clip raté) qu'après dix phrases différentes redites à l'identique.
 - Google change ses voix : le 27 janvier 2025, les voix françaises A à E sont devenues F et G. Les clips déjà faits ne bougent pas.
