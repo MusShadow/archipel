@@ -1200,7 +1200,7 @@ jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs
   moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
   moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
   vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. Au vrai, deux écoutes : la clé
-  et la prononciation dictée marchent. **Pas encore vérifié** : la facture de Google, à 0 €, que le propriétaire regarde avant le pack.
+  et la prononciation dictée marchent. **Pas encore vérifié** : la facture de Google, à 0 €, que le propriétaire regarde.
 
 ## Retours de test sur iPad (novembre 2026)
 

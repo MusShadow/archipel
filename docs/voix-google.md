@@ -1,8 +1,11 @@
 # La voix de Plume avec Google Cloud : mode d'emploi
 
-> **Au 30 décembre 2026 : la voix est choisie, le pack est en fabrication.** Deux écoutes à l'aveugle, et deux fois la même préférée : **Chirp 3 HD
-> Sulafat**, débit 0,96 (`VOIX_GOOGLE=fr-FR-Chirp3-HD-Sulafat VOIX_DEBIT=0.96`). Le propriétaire a confirmé ce choix et lancé la fabrication. La voix de
-> l'appli reste Supertonic (décision D4) tant que le pack n'est pas écouté, corrigé et publié avec son accord.
+> **Au 31 décembre 2026 : la voix est choisie, le pack est fabriqué, il attend l'oreille du propriétaire.** Deux écoutes à l'aveugle, et deux fois la même
+> préférée : **Chirp 3 HD Sulafat**, débit 0,96. Le pack (14 558 clips, 540 491 caractères) a passé tous les contrôles, et 527 clips ont été redits. La voix de
+> l'appli reste Supertonic (décision D4) tant qu'il n'est pas écouté, corrigé et publié avec son accord (étape 3).
+> En attendant, les clips sont à l'abri sur la branche `voix-google-en-cours` : `generer.py --envoyer` les reprend et assemble le même pack, octet pour
+> octet, sans rien redemander à Google (vérifié sur une copie neuve). Sa page d'écoute est un document privé de son compte claude.ai, « La nouvelle voix
+> de Plume » ; à côté d'elle, `outils.json` garde les scripts qui l'ont faite et ceux qui écrivent les documents du jour où la voix change (`docs/finir.py`).
 > L'étude (compte, tarifs, licence, risques) et ses réponses sont dans un document privé du compte claude.ai du propriétaire :
 > https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 
@@ -188,7 +191,7 @@ voix. Reste, dans le même commit que le pack et avec l'accord du propriétaire 
 - le README (« Voix naturelle », « Licences et crédits ») : citer Google, et dire que ces clips ne sont pas libres de droits et ne doivent servir ni à
   créer un modèle semblable aux siens, ni à un produit concurrent (conditions de Google, §17) ;
 - `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2, 7 et 9. `docs/reprise-voix.md` ;
-- iPad : il télécharge le pack une fois (environ 105 Mo), à faire hors d'une séance de jeu.
+- iPad : il télécharge le pack une fois (103 Mo), à faire hors d'une séance de jeu.
 
 ## Étape 4 : les lots suivants
 

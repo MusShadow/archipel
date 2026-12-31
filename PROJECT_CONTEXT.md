@@ -257,8 +257,8 @@ Chrome sans carte graphique) ; couverture de la voix 100 % (16 361 phrases sur 1
 ### 2.3 Envisagé, pas fait
 
 - L'essai complet avec l'enfant sur l'iPad (section 8.1).
-- Une voix de Google Cloud pour Plume (D42) : Chirp 3 HD Sulafat est choisie, après deux écoutes à l'aveugle, et le pack est en fabrication. Restent
-  son écoute, puis sa publication (`docs/voix-google.md`).
+- Une voix de Google Cloud pour Plume (D42) : Chirp 3 HD Sulafat est choisie, après deux écoutes à l'aveugle, et le pack est fabriqué (31 décembre).
+  Restent son écoute par le propriétaire, puis sa publication (`docs/voix-google.md`).
 - Un récapitulatif en images à la fin de la séance (noté dans `audit-visuel.md`, jamais priorisé).
 - Le tambour des chants de Mona garde son dessin simple (pas repeint dans la finition album).
 - La décision sur la v1 après la livraison 5 est **proposée, pas confirmée** (décision D20).
@@ -489,7 +489,7 @@ y a une bonne raison ; **proposée** = pas encore tranchée.
 | D39 | L'ordre et le sens des traits suivent la planche de l'Éducation nationale (DGESCO, 2013, p. 21) : le N, le M, le V, le W et le Z sans lever le doigt aux coins, les deux obliques du K d'un seul geste | l'ordre du lot 1 (un trait droit descend toujours, le doigt se lève à chaque coin) | demande du propriétaire le 29 déc. 2026 (« je trouve par exemple contreintuitif l'ordre d'écriture de N ») | là où l'école montre plusieurs façons, le choix du lot 1 reste (A, E, H ; le 5 garde son chapeau à la fin, la planche met la barre d'abord) [proposition] ; l'ordre reste montré, jamais exigé (D26) | active |
 | D40 | Un bouton « Recommencer » près de la planche où l'on trace (à côté en paysage, dessous en portrait) : la feuille redevient blanche et l'hôte remontre ; ni une erreur, ni une aide | s'en tenir à la feuille qui s'efface après un essai raté | demande du propriétaire le 29 déc. 2026 | `src/activities/trace_commun.ts` ; « J'écris avec Mona », « Les chiffres de Basile », la leçon des sons | active |
 | D41 | Plus d'objets à trier : de quatre à sept déchets au grand tri, six emballages sur le tapis du centre de tri | trois à cinq, et quatre | demande du propriétaire le 29 déc. 2026 | une partie montre plus de la moitié des soixante déchets : ils reviennent plus vite d'une partie à l'autre ; si l'enfant s'en lasse, en dessiner de nouveaux | active |
-| D42 | Essayer une voix de Google Cloud, à 0 € : seulement le gratuit de chaque mois, 90 % au plus. Banc d'écoute à l'aveugle d'abord ; tout le pack d'un coup ensuite. Fabrication dans une session Claude Code, environnement « Archipel », dont la clé est limitée à Text-to-Speech et jamais visible | rester à Supertonic sans comparer ; GitHub Actions sans clé (secours) ; la clé dans une conversation (elle y resterait) ; le PC du propriétaire ; la coupure automatique de la facturation (elle agit trop tard) | demande du propriétaire le 30 déc. 2026, qui lève D4 pour l'essai | `docs/voix-google.md` ; le compteur de caractères vit sur sa propre branche de GitHub, `compteur-google`, à ne jamais effacer ; Chirp 3 HD Sulafat est choisie, après deux écoutes à l'aveugle ; la question de licence (IA générative et mineurs) reste à poser à Google ; D42 remplacera D4 quand le pack sera écouté et publié | voix choisie, pack en fabrication |
+| D42 | Essayer une voix de Google Cloud, à 0 € : seulement le gratuit de chaque mois, 90 % au plus. Banc d'écoute à l'aveugle d'abord ; tout le pack d'un coup ensuite. Fabrication dans une session Claude Code, environnement « Archipel », dont la clé est limitée à Text-to-Speech et jamais visible | rester à Supertonic sans comparer ; GitHub Actions sans clé (secours) ; la clé dans une conversation (elle y resterait) ; le PC du propriétaire ; la coupure automatique de la facturation (elle agit trop tard) | demande du propriétaire le 30 déc. 2026, qui lève D4 pour l'essai | `docs/voix-google.md` ; le compteur de caractères vit sur sa propre branche de GitHub, `compteur-google`, à ne jamais effacer ; Chirp 3 HD Sulafat est choisie, après deux écoutes à l'aveugle ; la question de licence (IA générative et mineurs) reste à poser à Google ; D42 remplacera D4 quand le pack sera écouté et publié | voix choisie, pack fabriqué, à écouter |
 
 ---
 
@@ -1230,7 +1230,7 @@ Dette connue (rien de bloquant) :
 Les sept lots sont faits, et la **validation finale** aussi (29 décembre, avec cinq retours du propriétaire).
 
 **Une autre voix pour Plume** (D42, à l'essai depuis le 30 décembre), à la demande du propriétaire : Chirp 3 HD Sulafat est choisie, après deux
-écoutes à l'aveugle, et le pack est en fabrication. Restent, avec son accord : l'écouter, le corriger, puis le publier (`docs/voix-google.md`).
+écoutes à l'aveugle, et le pack est fabriqué. Restent, avec son accord : l'écouter, le corriger, puis le publier (`docs/voix-google.md`).
 
 Après la livraison 6, ordre proposé [proposition] :
 
@@ -1382,7 +1382,7 @@ douteux sont listés dans `voix/rapport.json` : les réécouter.
 - La raison exacte du choix des marionnettes plutôt que des vidéos (D17) : non écrite.
 - Les tolérances du tracé sur le doigt d'un enfant (8.7).
 - La voix de Google (D42) : la clé et la prononciation dictée marchent (30 décembre). Pas vérifié : que le gratuit du mois passe avant le crédit
-  d'essai. Cela se lit sur la facture du propriétaire, avant le pack (`docs/voix-google.md`).
+  d'essai. Cela se lit sur la facture du propriétaire (`docs/voix-google.md`).
 
 ---
 
