@@ -167,7 +167,7 @@ python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pou
 - **Le ronflement est enlevé** (`sans_grondement`), pour couper le silence au bon endroit.
 - **Les phrases que le propriétaire refuse** : sa page d'écoute les donne (« - Le texte  [sa clé] »). Les mettre dans un fichier, une par ligne, puis
   `generer.py --refaire=liste.txt`, et `--envoyer` après son accord : une autre prise remplace celle qu'il a refusée, même si l'ordinateur préférait la
-  première. Lui faire écouter les nouvelles.
+  première. Une fois sur quatre, Google redonne exactement le même son : l'outil le voit, et en demande un autre. Lui faire écouter les nouvelles.
 - Si le pire ne tient pas dans ce qu'il reste du mois, il refuse de commencer.
 - Enchaîner les séries : une session sans activité est mise en pause au bout de quelques minutes, et sa machine peut ensuite être effacée.
 - **Avant un long arrêt en pleine génération** : `generer.py --abri` envoie les clips déjà faits sur la branche `voix-google-en-cours`. Pour

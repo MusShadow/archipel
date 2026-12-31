@@ -308,6 +308,18 @@ class LePack(Atelier):
         with open(liste, "w", encoding="utf-8") as f: f.write(f"{dite}\n")
         self.outil(a, f"--refaire={liste}", "--envoyer"); self.assertEqual(self.demandes(), [dite]); self.assertAlmostEqual(self.duree(a, dite), 1350, delta=20)
 
+    def test_une_prise_refusee_ne_revient_pas(self):
+        """Google redonne une fois sur quatre exactement le même son : ce n'est pas une autre prise."""
+        a, (_, dite), liste = f"{self.dossier}/a", self.DITES, f"{self.dossier}/liste.txt"
+        def refaire(ligne):
+            with open(liste, "w", encoding="utf-8") as f: f.write(f"{ligne}\n")
+            return self.outil(a, f"--refaire={liste}", "--envoyer")
+        self.deux_phrases(a, 1.3, 1.3, 1.25, 1.25, 1.3, 1.25, 1.35); self.outil(a, "--envoyer"); self.demandes()
+        refaire(f"- {dite}  [{dite}]"); self.assertEqual(self.demandes(), [dite] * 2); self.assertAlmostEqual(self.duree(a, dite), 1250, delta=20)
+        # Refusée une seconde fois : ni cette prise, ni la toute première. Trois demandes pour rien, l'outil le dit ; relancé, il en demande d'autres.
+        self.assertIn("Google redonne", refaire(dite)); self.assertEqual(self.demandes(), [dite] * 3); self.assertAlmostEqual(self.duree(a, dite), 1250, delta=20)
+        self.assertNotIn("Google redonne", refaire(dite)); self.assertEqual(self.demandes(), [dite]); self.assertAlmostEqual(self.duree(a, dite), 1350, delta=20)
+
     def test_la_reprise_donne_une_seconde_chance(self):
         dite = "Touche la petite aiguille."; a = f"{self.dossier}/a"; reprise = lambda *o, **env: self.lancer(a, "generer.py", "--reprise", *o, **{**self.LA_SIENNE, **env})
         self.ecrire(f"{a}/voix/clips.json", [x for x in self.clips() if x["say"] in (dite, "Les coquilles d'œuf.")])

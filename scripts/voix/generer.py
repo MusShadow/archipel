@@ -407,7 +407,8 @@ def permises(clip):
 def make_google(clip, prises=3, refaire=False, refuse=None):
     """Comme make(), pour la voix de Google : on garde la meilleure prise, et on ne refait que ce que le contrôle entend mal ou trouve trop rapide
     ou trop lent. Bien dite d'abord, à la bonne allure ensuite. « refaire » : repartir d'un clip déjà fait, avec plus de prises, jugées aussi par la
-    deuxième oreille (--reprise). « refuse » : la prise d'avant ne plaît pas, seules les nouvelles comptent (--refaire)."""
+    deuxième oreille (--reprise). « refuse » : la prise d'avant ne plaît pas, seules les nouvelles comptent (--refaire), et jamais une prise déjà
+    refusée : une fois sur quatre, Google redonne exactement le même son. On la reconnaît à sa durée."""
     h = empreinte_google(clip)
     meta_path, mp3 = f"{CACHE}/{h}.json", f"{CACHE}/{h}.mp3"
     ancien = json.load(open(meta_path, encoding="utf-8")) if os.path.exists(meta_path) and os.path.exists(mp3) else None
@@ -415,6 +416,7 @@ def make_google(clip, prises=3, refaire=False, refuse=None):
     expected, short = expected_of(clip["say"]), clip["words"] <= 2
     assez, best = 0.3 if est_syllabe(clip) else 0.15 if short else 0.08, None
     sons, tolere = max(1, len(canon(expected))), permises(clip)
+    refusees = {*ancien.get("refusees", []), ancien["ms"]} if refuse and ancien else set()
     note = lambda score, rang, ms, trou, fautes: (max(score + 0.1 * rang, assez) + max(0, fautes - tolere) / sons, ecart_d_allure(clip, ms, trou, expected), score + fautes / sons)
     for rang, texte in enumerate(ecritures_google(clip)):
         premiere = next(p for p in range(100) if not google().deja_fait(texte, p)) if refuse else 0
@@ -423,6 +425,7 @@ def make_google(clip, prises=3, refaire=False, refuse=None):
             try: x, sr = synth(texte, clip["say"], prise)
             except voix_google.TexteRefuse as e: print(f"refusé par Google : {e}", flush=True); break
             y = post(x, sr)
+            if int(round(len(y) / sr * 1000)) in refusees: continue
             score, heard = (1.0, "(silence)") if muet(x) else check(y, sr, clip["say"], short, expected)
             if rien_entendu(heard, short): score = 1.0
             fautes, lu = deuxieme_ecoute(clip, encode(y, sr)) if refaire else (0, None)
@@ -431,13 +434,16 @@ def make_google(clip, prises=3, refaire=False, refuse=None):
             if score <= assez and not sa_note[1] and fautes <= tolere: break
         # Une phrase dictée ne revient au texte normal que si Google refuse la balise, jamais parce que le contrôle l'entend mieux : il devine.
         if best and (best[1] <= assez and best[7] <= tolere or not se_dicte(clip)): break
+    if not best and refusees:
+        print(f"« {clip['say']} » : Google redonne les prises refusées. Relancer la même commande pour en demander d'autres.", flush=True)
+        return ancien
     sa_note, score, heard, y, sr, texte, trou, fautes, lu = best
     if ancien and not refuse and note(ancien["per"], int(se_dicte(clip) and bool(ancien["spelling"])), ancien["ms"], ancien.get("blanc", 0), ancien.get("fautes", 0)) <= sa_note:
         json.dump({**ancien, "prises": prises}, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
         return ancien
     encode(y, sr, mp3)
     meta = {"h": h, "say": texte, "per": round(score, 3), "heard": heard, "ms": int(round(len(y) / sr * 1000)), "spelling": "dictée" if texte.startswith("<speak>") else None, "prises": prises, "blanc": trou,
-            **({"fautes": fautes, "lu": lu} if refaire else {}), **({"refus": refuse} if refuse else {})}
+            **({"fautes": fautes, "lu": lu} if refaire else {}), **({"refus": refuse, "refusees": sorted(refusees)} if refuse else {})}
     json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False)
     return meta
 
