@@ -1,11 +1,7 @@
 # La voix de Plume avec Google Cloud : mode d'emploi
 
-> **Au 31 décembre 2026 : la voix est choisie, le pack est fabriqué, il attend l'oreille du propriétaire.** Deux écoutes à l'aveugle, et deux fois la même
-> préférée : **Chirp 3 HD Sulafat**, débit 0,96. Le pack (14 558 clips, 540 491 caractères) a passé tous les contrôles, et 527 clips ont été redits. La voix de
-> l'appli reste Supertonic (décision D4) tant qu'il n'est pas écouté, corrigé et publié avec son accord (étape 3).
-> En attendant, les clips sont à l'abri sur la branche `voix-google-en-cours` : `generer.py --envoyer` les reprend et assemble le même pack, octet pour
-> octet, sans rien redemander à Google (vérifié sur une copie neuve). Sa page d'écoute est un document privé de son compte claude.ai, « La nouvelle voix
-> de Plume » ; à côté d'elle, `outils.json` garde les scripts qui l'ont faite et ceux qui écrivent les documents du jour où la voix change (`docs/finir.py`).
+> **Le 31 décembre 2026 : c'est la voix de l'appli.** Google Cloud, **Chirp 3 HD Sulafat**, débit 0,96, choisie par le propriétaire après deux écoutes à l'aveugle. Le pack
+> (14 558 clips, 540 491 caractères) est fabriqué, écouté par lui, et publié (décision D42, qui remplace D4). Pour ajouter des phrases : étape 4.
 > L'étude (compte, tarifs, licence, risques) et ses réponses sont dans un document privé du compte claude.ai du propriétaire :
 > https://claude.ai/artifact/RWRtHWfkZ21cBoHmnLcYfR
 
@@ -16,7 +12,7 @@ Google y est ajoutée aux requêtes après leur départ, sans que la session la 
 ## Ce que le propriétaire a décidé (30 décembre 2026)
 
 - **0 €** : seulement le gratuit de chaque mois. Ni le crédit d'essai, ni un centime facturé.
-- La voix ne change que si elle le convainc à l'écoute, à l'aveugle. D'ici là, Supertonic reste.
+- La voix ne changeait que si elle le convainquait à l'écoute, à l'aveugle : c'est fait.
 - **Chirp 3 HD Sulafat est choisie**, après deux écoutes. Les conditions de Google interdisent son IA générative dans une appli que des mineurs
   utilisent, et ne disent pas si un son fabriqué à l'avance est concerné : la question reste à poser à Google. Si l'usage de l'appli change, revoir ce
   point avec lui d'abord.
@@ -179,19 +175,14 @@ python3 scripts/voix/generer.py --reprise --envoyer   # trois prises de plus pou
   committé n'est à l'abri nulle part : `--abri` le met aussi. Un clip refait depuis y remplace l'ancien.
 - Ensuite, comme pour un pack de Supertonic : `voix/rapport.json` (clips « à revoir »), `finales.py`, la couverture à 100 %, les tests
   (`PROJECT_CONTEXT.md`, 10.4).
-- Le pack fera environ 105 Mo d'un coup, comme celui de Supertonic (estimé sur 3 842 phrases). Si l'envoi est refusé parce qu'il est trop gros, le
+- Un pack entier pèse 103 Mo d'un coup. Si l'envoi est refusé parce qu'il est trop gros, le
   faire en plusieurs commits, `[skip ci]` sauf le dernier. **Un seul pack complet dans l'historique** : le dépôt pèse déjà
   près de 800 Mo, et GitHub conseille 1 Go au plus pour un site publié. Écouter et corriger avant de committer.
 
 ## Étape 3 : le jour où la voix change
 
-Fait : Google est le moteur par défaut (`VOIX_MOTEUR=supertonic` pour l'autre) ; les phrases témoins ; les tests et l'espace parent acceptent les deux
-voix. Reste, dans le même commit que le pack et avec l'accord du propriétaire :
-
-- le README (« Voix naturelle », « Licences et crédits ») : citer Google, et dire que ces clips ne sont pas libres de droits et ne doivent servir ni à
-  créer un modèle semblable aux siens, ni à un produit concurrent (conditions de Google, §17) ;
-- `PROJECT_CONTEXT.md` : D42 remplace D4 ; sections 2, 7 et 9. `docs/reprise-voix.md` ;
-- iPad : il télécharge le pack une fois (103 Mo), à faire hors d'une séance de jeu.
+**Faite le 31 déc. 2026.** Le pack : 14 558 clips, 103 Mo, 6,6 heures de parole, 540 491 caractères en 17 563 appels, dans le gratuit de décembre. Pour revenir à la
+voix d'avant : remettre `public/voix/` et `voix/` du commit précédent, et fabriquer avec `VOIX_MOTEUR=supertonic`.
 
 ## Étape 4 : les lots suivants
 

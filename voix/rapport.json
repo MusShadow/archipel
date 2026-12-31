@@ -1,127 +1,1025 @@
 {
  "clips": 14558,
- "octets": 107287398,
- "minutes": 418.1,
+ "octets": 102603366,
+ "minutes": 398.6,
  "a_revoir": [
+  {
+   "key": "bane|.",
+   "say": "bane",
+   "heard": "Je dis Ben.",
+   "per": 0.143,
+   "allure": 1.37
+  },
+  {
+   "key": "blé|.",
+   "say": "blé !",
+   "heard": "Jeudi blé.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki bla"
+  },
+  {
+   "key": "cameroun|.",
+   "say": "Cameroun",
+   "heard": "Jeudi Cameroun.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki kamrun"
+  },
+  {
+   "key": "chili|.",
+   "say": "Chili",
+   "heard": "Jeudi chili.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki shily"
+  },
+  {
+   "key": "danemark|.",
+   "say": "Danemark",
+   "heard": "Jeudi Danemark.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki danmark"
+  },
   {
    "key": "dos|.",
    "say": "dos !",
-   "heard": "",
+   "heard": "Je dis dos.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki do"
+  },
+  {
+   "key": "en lettres attachées on part du point vert|.",
+   "say": "En lettres attachées, on part du point vert.",
+   "heard": "En lettres attachées, on part du point vert.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki en l'ettre attaché on part du point vert"
+  },
+  {
+   "key": "hmm regarde encore|.",
+   "say": "Hmm, regarde encore.",
+   "heard": "Hum, regarde encore.",
+   "per": 0.154,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki hm regarde encore"
+  },
+  {
+   "key": "ils s'éloignent avec les adultes|.",
+   "say": "Ils s'éloignent avec les adultes.",
+   "heard": "Il s'éloigne avec les adultes.",
+   "per": 0.095,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki il s'éloigne avec les adultes"
+  },
+  {
+   "key": "la poubelle|.",
+   "say": "La poubelle.",
+   "heard": "Jeudi, la poubelle.",
+   "per": 0.0,
+   "allure": 0.75
+  },
+  {
+   "key": "la tchéquie|.",
+   "say": "la Tchéquie",
+   "heard": "Je dis la Tchéquie.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki la tcheki"
+  },
+  {
+   "key": "le danemark|.",
+   "say": "le Danemark",
+   "heard": "Jeudi, le Danemark.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki le dane marq"
+  },
+  {
+   "key": "le didgeridoo|.",
+   "say": "Le didgeridoo.",
+   "heard": "Je dis le DJ Ridou.",
+   "per": 0.067,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki le dijeridou"
+  },
+  {
+   "key": "lèye|.",
+   "say": "lèye.",
+   "heard": "Je dis lai.",
+   "per": 0.143,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki lay"
+  },
+  {
+   "key": "marteau|.",
+   "say": "marteau.",
+   "heard": "Jeudi marteau.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "sa commence par martou"
+  },
+  {
+   "key": "nane|.",
+   "say": "nane",
+   "heard": "Je dis NAN.",
    "per": 0.286
+  },
+  {
+   "key": "note|.",
+   "say": "note.",
+   "heard": "Je dis note.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki"
   },
   {
    "key": "papi|.",
    "say": "papi !",
-   "heard": "",
+   "heard": "Je dis papy.",
    "per": 0.25
   },
   {
-   "key": "regarde un phare et une poignée|.",
-   "say": "Regarde : un phare et une poignée.",
-   "heard": "",
-   "per": 0.158
+   "key": "parapluie|.",
+   "say": "parapluie.",
+   "heard": "Je dis parapluie.",
+   "per": 0.0,
+   "allure": 0.72
   },
   {
-   "key": "un phare et une poignée|.",
-   "say": "Un phare et une poignée.",
-   "heard": "",
-   "per": 0.231
+   "key": "pied|.",
+   "say": "pied.",
+   "heard": "Je dis pied.",
+   "per": 0.0,
+   "allure": 0.68
   },
   {
-   "key": "c'est le onze|.",
-   "say": "C'est le honnze.",
-   "heard": "C'est le onze.",
-   "per": 0.286
+   "key": "plan|.",
+   "say": "plan.",
+   "heard": "Je dis plan.",
+   "per": 0.0,
+   "allure": 0.73
   },
   {
-   "key": "cherche le onze|.",
-   "say": "Cherche le honnze.",
-   "heard": "Cherche le 11.",
-   "per": 0.222
+   "key": "pluie|.",
+   "say": "pluie.",
+   "heard": "Je dis pluie.",
+   "per": 0.0,
+   "allure": 0.71
   },
   {
-   "key": "regarde le onze|.",
-   "say": "Regarde le honnze.",
-   "heard": "Regarde le 11.",
-   "per": 0.182
+   "key": "plume|.",
+   "say": "plume.",
+   "heard": "Je dis plume.",
+   "per": 0.0,
+   "allure": 0.74
   },
   {
-   "key": "touche le onze|.",
-   "say": "Touche le honnze.",
-   "heard": "Touche le 11.",
-   "per": 0.25
+   "key": "poi|.",
+   "say": "poi.",
+   "heard": "Je dis poids.",
+   "per": 0.0,
+   "allure": 0.64
   },
   {
-   "key": "octave répond soigne-toi bien avec un sourire|.",
-   "say": "Octave répond soigne-toi bien avec un sourire.",
-   "heard": "Octave répond<unk> Soigne-toi bien avec un sourire.<unk>",
-   "per": 0.207
+   "key": "pois|.",
+   "say": "pois",
+   "heard": "Je dis poids.",
+   "per": 0.0,
+   "allure": 0.64
+  },
+  {
+   "key": "raisin|.",
+   "say": "raisin.",
+   "heard": "Je dis raisin.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki resin"
+  },
+  {
+   "key": "sol|.",
+   "say": "sol",
+   "heard": "Jeudi Sol.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki seul"
+  },
+  {
+   "key": "tchad|.",
+   "say": "Tchad",
+   "heard": "Jeudi Tchad.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki chad"
+  },
+  {
+   "key": "tchéquie|.",
+   "say": "Tchéquie",
+   "heard": "Je dis Tchéki.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki tchiki"
+  },
+  {
+   "key": "thé|.",
+   "say": "<speak><phoneme alphabet=\"ipa\" ph=\"te\">thé</phoneme> !</speak>",
+   "heard": "Je dis T.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki te"
+  },
+  {
+   "key": "ton défi pour la maison avec un adulte fabrique un volcan du bicarbonate dans un verre une goutte de colorant rouge puis du vinaigre et regarde l'éruption|.",
+   "say": "Ton défi pour la maison : Avec un adulte, fabrique un volcan : du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre… et regarde l'éruption !",
+   "heard": "Ton défi pour la maison. Avec un adulte, fabrique un volcan, du bicarbonate dans un verre, une goutte de colorant rouge, puis du vinaigre, et regarde l'éruption.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "ça commence par ton défi pour la maison avec un adulte fabrique un volcan du bicarbonade dans un vers une goutte de colorent rouge puis du vinaigre et regarde l'éruption"
+  },
+  {
+   "key": "ton défi pour la maison mets la table avec un adulte autant de fourchettes que d'assiettes autant de verres aussi|.",
+   "say": "Ton défi pour la maison : Mets la table avec un adulte : autant de fourchettes que d'assiettes, autant de verres aussi.",
+   "heard": "Ton défi pour la maison. Mets la table avec un adulte. Autant de fourchettes que d'assiettes. Autant de verres aussi.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par ton défi pour la maison mais la table avec un adulte autant de fourchette que d'assiette autant de verre aussi"
+  },
+  {
+   "key": "tournesol|.",
+   "say": "tournesol !",
+   "heard": "Jeudi, tournesol.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki tourne sol"
+  },
+  {
+   "key": "train|.",
+   "say": "train.",
+   "heard": "Je dis train.",
+   "per": 0.0,
+   "allure": 0.66
+  },
+  {
+   "key": "tronc|.",
+   "say": "tronc.",
+   "heard": "Je dis tronc.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "vé|.",
+   "say": "vé !",
+   "heard": "Je dis V.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ve"
+  },
+  {
+   "key": "vélo|.",
+   "say": "vélo !",
+   "heard": "Je dis vélo.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki velo"
+  },
+  {
+   "key": "volcan gris|.",
+   "say": "Volcan gris.",
+   "heard": "Jeudi, volcan gris.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki volcandry"
+  },
+  {
+   "key": "zée|.",
+   "say": "zée.",
+   "heard": "Je dis Z.",
+   "per": 0.167,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ze"
+  },
+  {
+   "key": "bravo tu as fini le sac à dos|.",
+   "say": "Bravo, tu as fini le sac à dos !",
+   "heard": "Bravo! Tu as fini le sac à dos?",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki bravo tu as fini le sacado"
+  },
+  {
+   "key": "ça c'est la moitié du sac à dos|.",
+   "say": "Ça, c'est la moitié du sac à dos.",
+   "heard": "Ça, c'est la moitié du sac à dos.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki ça c'est la moitié du sacado"
+  },
+  {
+   "key": "dessine l'autre moitié du sac à dos|.",
+   "say": "Dessine l'autre moitié du sac à dos.",
+   "heard": "Dessine l'autre moitié du sac à dos.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki descine l'autre moitié du sacado"
+  },
+  {
+   "key": "ils jouent ensemble c'est un orchestre|.",
+   "say": "Ils jouent ensemble : c'est un orchestre !",
+   "heard": "Ils jouent ensemble. C'est un orchestre.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki il joue ensemble c'est un orchestre"
+  },
+  {
+   "key": "on frotte ses rainures avec un petit bâton|.",
+   "say": "On frotte ses rainures avec un petit bâton.",
+   "heard": "On frotte ses rainures avec un petit bâton.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki on frode ses régnures avec un petit bâton"
+  },
+  {
+   "key": "où est le didgeridoo|?",
+   "say": "Où est le didgeridoo ?",
+   "heard": "Où est le DJ Ridou?",
+   "per": 0.077,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki où est le dit jeridou"
+  },
+  {
+   "key": "regarde quand tu plies et déplies il bat des ailes|.",
+   "say": "Regarde : quand tu plies et déplies, il bat des ailes !",
+   "heard": "Regarde, quand tu plies et dépli, il bat des ailes.",
+   "per": 0.033,
+   "fautes": 5,
+   "lu": "bienvenu dans le miroir de kiki regardes quand tu plies des pis y bas des ailes"
+  },
+  {
+   "key": "voici la moitié du sac à dos|.",
+   "say": "Voici la moitié du sac à dos.",
+   "heard": "Voici la moitié du sac à dos.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voici la moitié du sacado"
+  },
+  {
+   "key": "voici le didgeridoo|.",
+   "say": "Voici le didgeridoo.",
+   "heard": "Voici le DJ Ridou.",
+   "per": 0.062,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voici le ditjeridou"
+  },
+  {
+   "key": "voilà le didgeridoo|.",
+   "say": "Voilà le didgeridoo.",
+   "heard": "Voilà le Didier Rideau.",
+   "per": 0.125,
+   "fautes": 2,
+   "lu": "ça commence par voilà le dit geridou"
+  },
+  {
+   "key": "voilà le sac à dos en entier|.",
+   "say": "Voilà le sac à dos en entier.",
+   "heard": "Voilà le sac à dos en entier.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voilà le sacadau en entier"
+  },
+  {
+   "key": "voilà le tournesol en entier|.",
+   "say": "Voilà le tournesol en entier.",
+   "heard": "Voilà le tournesol en entier.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voilà le tourne seul en entier"
+  },
+  {
+   "key": "c'est jupiter|.",
+   "say": "C'est Jupiter.",
+   "heard": "Jeudi, c'est Jupiter.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki c'est jupitère"
+  },
+  {
+   "key": "ça c'est huit heures huit|.",
+   "say": "Ça, c'est huit heures huit.",
+   "heard": "Ça, c'est 8h08.",
+   "per": 0.0,
+   "allure": 1.41
+  },
+  {
+   "key": "ça c'est onze heures|.",
+   "say": "Ça, c'est onze heures.",
+   "heard": "Ça, c'est 11 heures.",
+   "per": 0.0,
+   "allure": 1.61
+  },
+  {
+   "key": "ça c'est seize heures|.",
+   "say": "Ça, c'est seize heures.",
+   "heard": "Ça, c'est 16 heures.",
+   "per": 0.0,
+   "allure": 1.39
+  },
+  {
+   "key": "ça c'est six heures dix|.",
+   "say": "Ça, c'est six heures dix.",
+   "heard": "Ça, c'est 6h10.",
+   "per": 0.0,
+   "allure": 1.4
+  },
+  {
+   "key": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre|.",
+   "say": "Janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.",
+   "heard": "Janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.",
+   "per": 0.0,
+   "allure": 1.44
+  },
+  {
+   "key": "laquelle est-ce|?",
+   "say": "Laquelle est-ce ?",
+   "heard": "Je dis, laquelle est-ce?",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "ça commence par la calesse"
+  },
+  {
+   "key": "les tournesols sont en fleurs et le blé est tout doré|.",
+   "say": "Les tournesols sont en fleurs, et le blé est tout doré.",
+   "heard": "Les tournesols sont en fleurs, et le blé est tout doré.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "ça commence par les tourne seuls sont en fleur et le blé est tout doré"
+  },
+  {
+   "key": "on décore des citrouilles pour halloween|.",
+   "say": "On décore des citrouilles pour Halloween.",
+   "heard": "On décore des citrouilles pour Halloween.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki ont décord des citerouilles pour aloïne"
+  },
+  {
+   "key": "un mois manque entre juin et août|.",
+   "say": "Un mois manque, entre juin et août.",
+   "heard": "Un mois manque, entre juin et août.",
+   "per": 0.0,
+   "allure": 1.32
+  },
+  {
+   "key": "un mois manque entre mars et mai|.",
+   "say": "Un mois manque, entre mars et mai.",
+   "heard": "Un mois manque, entre mars et mai.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki un mois manque entre marseme"
+  },
+  {
+   "key": "cette bulle dit le dos|.",
+   "say": "Cette bulle dit… le dos.",
+   "heard": "Cette bulle dit le dos.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "comment ça s'appelle ici|?",
+   "say": "Comment ça s'appelle, ici ?",
+   "heard": "Comment ça s'appelle ici?",
+   "per": 0.0,
+   "allure": 0.69
+  },
+  {
+   "key": "kiki ouvre une boîte et un clown en sort d'un coup boing|.",
+   "say": "Kiki ouvre une boîte… et un clown en sort d'un coup : boing !",
+   "heard": "Kiki ouvre une boîte et un clown en sort d'un coup. Bouingue!",
+   "per": 0.097,
+   "fautes": 3,
+   "lu": "ça commence par kiki ouvrun boite et un clune en sort d'un coup bwing"
+  },
+  {
+   "key": "on regarde dedans surprise ce sont des pièces de puzzle|.",
+   "say": "On regarde dedans… surprise : ce sont des pièces de puzzle !",
+   "heard": "On regarde dedans. Surprise. Ce sont des pièces de puzzle.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par on regarde dodans surprise ce sont des pièces de pezeul"
+  },
+  {
+   "key": "une hanche|.",
+   "say": "Une hanche.",
+   "heard": "J'ai dit une hanche.",
+   "per": 0.125,
+   "allure": 1.4
+  },
+  {
+   "key": "à yellowstone aux états-unis la chaleur du volcan fait jaillir des geysers d'eau chaude|.",
+   "say": "À Yellowstone, aux États-Unis, la chaleur du volcan fait jaillir des geysers d'eau chaude.",
+   "heard": "A Yellowstone aux États-Unis, la chaleur du volcan fait jaillir des geysers d'eau chaude.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki à yeloston aux états-unis la chaleur du volcan fait jaillir des gésers d'eauchaude"
+  },
+  {
+   "key": "après il y a l'éruption|.",
+   "say": "Après, il y a l'éruption.",
+   "heard": "Après il y a l'éruption.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "après il y a la mer|.",
+   "say": "Après, il y a la mer.",
+   "heard": "Après il y a la mer.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "après il y a la pluie|.",
+   "say": "Après, il y a la pluie.",
+   "heard": "Après il y a la pluie.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "après il y a la vapeur qui monte|.",
+   "say": "Après, il y a la vapeur qui monte.",
+   "heard": "Après il y a la vapeur qui monte.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "après il y a le bain|.",
+   "say": "Après, il y a le bain.",
+   "heard": "Après, il y a le bain.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "après il y a le robinet|.",
+   "say": "Après, il y a le robinet.",
+   "heard": "Après il y a le robinet.",
+   "per": 0.0,
+   "allure": 0.63,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki après y à l'heurobinet"
+  },
+  {
+   "key": "après il y a les égouts|.",
+   "say": "Après, il y a les égouts.",
+   "heard": "Après il y a les égouts.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "avant il y a la pluie|.",
+   "say": "Avant, il y a la pluie.",
+   "heard": "Avant, il y a la pluie.",
+   "per": 0.0,
+   "allure": 0.74
   },
   {
    "key": "beurk surtout pas|.",
    "say": "Beurk, surtout pas !",
-   "heard": "",
-   "per": 0.25
+   "heard": "Burke, surtout pas?",
+   "per": 0.25,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki burk surtout pas"
   },
   {
-   "key": "et maintenant assieds-toi|.",
-   "say": "Et maintenant, assié-toi !",
-   "heard": "Et maintenant, assieds-toi.",
-   "per": 0.308
+   "key": "bravo volcanologue|.",
+   "say": "Bravo, volcanologue !",
+   "heard": "Jeudi, bravo aux volcanologues.",
+   "per": 0.053,
+   "allure": 0.74
   },
   {
-   "key": "ça se lit|,",
-   "say": "Ça se li :",
-   "heard": "",
-   "per": 0.333
+   "key": "c'est le drapeau des états-unis des rayures rouges et blanches et des étoiles blanches sur du bleu|.",
+   "say": "C'est le drapeau des États-Unis : des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
+   "heard": "C'est le drapeau des Etats-Unis. Des rayures rouges et blanches et des étoiles blanches sur du bleu.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki c'est le drapeau des états-unis des rayeux rouges et blanches et des étoiles blanches sur du bleu"
+  },
+  {
+   "key": "épluchures|.",
+   "say": "Épluchures.",
+   "heard": "Je dis et plus sûr.",
+   "per": 0.091,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki et plus sûr"
+  },
+  {
+   "key": "glisse le bac blanc jusqu'au camion|.",
+   "say": "Glisse le bac blanc jusqu'au camion.",
+   "heard": "Glisse le bac blanc jusqu'au camion.",
+   "per": 0.0,
+   "fautes": 4,
+   "lu": "bienvenu dans le miroir de kiki glisse le bac blanch jusqu'aux camion"
+  },
+  {
+   "key": "là le nuage|.",
+   "say": "Là, le nuage !",
+   "heard": "Là, le nuage.",
+   "per": 0.0,
+   "allure": 1.31
+  },
+  {
+   "key": "la pastèque|,",
+   "say": "La pastèque :",
+   "heard": "Je dis, la pastèque.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki la pasteque"
+  },
+  {
+   "key": "la télé va à la déchetterie on récupère le métal et le plastique qu'il y a dedans|.",
+   "say": "La télé va à la déchetterie : on récupère le métal et le plastique qu'il y a dedans.",
+   "heard": "La télé va à la déchèterie. On récupère le métal et le plastique qu'il y a dedans.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par la téléva la déchaterie on récupère le métal et le plastique qu'il y a dedans"
+  },
+  {
+   "key": "le bac vert c'est pour le verre les bouteilles les pots et les bocaux|.",
+   "say": "Le bac vert, c'est pour le verre : les bouteilles, les pots et les bocaux.",
+   "heard": "Le bac vert, c'est pour le verre. Les bouteilles, les pots et les bocaux.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par le bagvere c'est pour le verre les bouteilles les paux et les boco"
+  },
+  {
+   "key": "le numéro qui marche dans toute l'europe c'est le 112|.",
+   "say": "Le numéro qui marche dans toute l'Europe, c'est le 112.",
+   "heard": "Le numéro qui marche dans toute l'Europe, c'est le 112.",
+   "per": 0.0,
+   "fautes": 5,
+   "lu": "bienvenu dans le miroir de kiki le numéro qui marche dans toute l'europe c'est le"
+  },
+  {
+   "key": "le stéthoscope sert à écouter le cœur|.",
+   "say": "Le stéthoscope sert à écouter le cœur.",
+   "heard": "Le stéthoscope sert à écouter le cœur.",
+   "per": 0.0,
+   "fautes": 5,
+   "lu": "bienvenu dans le miroir de kiki le stétoscope sert à écouter le cœur"
+  },
+  {
+   "key": "le stéthoscope|.",
+   "say": "Le stéthoscope.",
+   "heard": "Jeudi, le stéthoscope.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "pense à la scie et au marteau|.",
+   "say": "Pense à la scie, et au marteau.",
+   "heard": "Pense à la scie et au marteau.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "ça commence par pense à lassis et au marthau"
+  },
+  {
+   "key": "pense au stéthoscope pour écouter ton cœur|.",
+   "say": "Pense au stéthoscope, pour écouter ton cœur.",
+   "heard": "Pense au stéthoscope pour écouter ton cœur.",
+   "per": 0.0,
+   "fautes": 5,
+   "lu": "bienvenu dans le miroir de kiki pense au stétoscope pour écouter ton cœur"
+  },
+  {
+   "key": "pour l'instant elle est liquide|.",
+   "say": "Pour l'instant, elle est liquide.",
+   "heard": "Pour l'instant elle est liquide.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "pourquoi|?",
+   "say": "Pourquoi ?",
+   "heard": "Je dis, pourquoi?",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "pull|.",
+   "say": "Pull.",
+   "heard": "Je dis pulle.",
+   "per": 0.143,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki pule"
+  },
+  {
+   "key": "puzzle|.",
+   "say": "Puzzle.",
+   "heard": "Je dis puzzle.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "ça commence par peu zeul"
+  },
+  {
+   "key": "tchou tchou|.",
+   "say": "Tchou, tchou !",
+   "heard": "Je dis chou, chou.",
+   "per": 0.2,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki chou chou"
+  },
+  {
+   "key": "tu es en vacances en espagne|.",
+   "say": "Tu es en vacances en Espagne.",
+   "heard": "Tu es en vacances en Espagne.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki tu es en vacant son espagne"
+  },
+  {
+   "key": "une fois triés nos déchets ont une nouvelle vie une bouteille peut devenir un pull une canette un vélo|.",
+   "say": "Une fois triés, nos déchets ont une nouvelle vie : une bouteille peut devenir un pull, une canette un vélo !",
+   "heard": "Une fois triés, nos déchets ont une nouvelle vie. Une bouteille peut devenir un pull, une canette, un vélo.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki une fois triée nos déchets ont une nouvelle vie une bouteille peut devenir impule une canette un velot"
+  },
+  {
+   "key": "voici le marteau|.",
+   "say": "Voici le marteau.",
+   "heard": "Voici le marteau.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki voici le martheau"
+  },
+  {
+   "key": "voici un volcan d'hawaï où la lave coule jusqu'à la mer|.",
+   "say": "Voici un volcan d'Hawaï, où la lave coule jusqu'à la mer.",
+   "heard": "Voici un volcan d'Hawaï, où la lave coule jusqu'à la mer.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voici un volcan d'awai où la lave coule jusqu'à la mer"
+  },
+  {
+   "key": "à ton avis qu'est-ce qui est le plus lourd le grand cerf-volant ou le petit marteau|?",
+   "say": "À ton avis, qu'est-ce qui est le plus lourd : le grand cerf-volant, ou le petit marteau ?",
+   "heard": "A ton avis, qu'est-ce qui est le plus lourd? Le grand cerf volant? Ou le petit marteau?",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki à ton avis qu'est-ce qui est le plus lourd le grand servolant ou le petit martho"
+  },
+  {
+   "key": "à ton avis qu'est-ce qui est le plus lourd les grandes chaussettes ou le petit marteau|?",
+   "say": "À ton avis, qu'est-ce qui est le plus lourd : les grandes chaussettes, ou le petit marteau ?",
+   "heard": "A ton avis, qu'est-ce qui est le plus lourd? Les grandes chaussettes ou le petit marteau?",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki a ton avis qu'est-ce qui est le plus lourd les grandes chaussettes ou le petit marthau"
+  },
+  {
+   "key": "carré vert|?",
+   "say": "carré vert ?",
+   "heard": "Je dis carré vert.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki car éver"
+  },
+  {
+   "key": "le saxophone est un instrument de musique|.",
+   "say": "Le saxophone est un instrument de musique.",
+   "heard": "Le saxophone est un instrument de musique.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki le saxophon est un instrument de musique"
+  },
+  {
+   "key": "qu'est-ce qui est le plus lourd la feuille ou le marteau|?",
+   "say": "Qu'est-ce qui est le plus lourd : la feuille, ou le marteau ?",
+   "heard": "Qu'est-ce qui est le plus lourd, la feuille ou le marteau?",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki qu'est-ce qui est le plus lourd la feuille ou le martheau"
+  },
+  {
+   "key": "arc|.",
+   "say": "arc !",
+   "heard": "Jeudi Arc!",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ark"
+  },
+  {
+   "key": "cadeau|,",
+   "say": "cadeau…",
+   "heard": "Je dis cadeau.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "ce n'est pas marteau|.",
+   "say": "Ce n'est pas marteau.",
+   "heard": "Ce n'est pas marteau.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki ce n'est pas martha"
+  },
+  {
+   "key": "clé|",
+   "say": "clé",
+   "heard": "Je dis clé.",
+   "per": 0.0,
+   "allure": 0.73
   },
   {
    "key": "dans|,",
    "say": "dans,",
-   "heard": "",
+   "heard": "Je dis donc.",
+   "per": 0.333
+  },
+  {
+   "key": "deux tournesols|.",
+   "say": "deux tournesols.",
+   "heard": "Je dis, deux tournesols.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki deux tournes seules"
+  },
+  {
+   "key": "deux vis|.",
+   "say": "deux vis.",
+   "heard": "Jeudi, device.",
    "per": 0.333
   },
   {
    "key": "dos|,",
    "say": "dos,",
-   "heard": "",
-   "per": 0.286
+   "heard": "Je dis dos.",
+   "per": 0.0,
+   "allure": 0.7,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki d'eau"
+  },
+  {
+   "key": "est sous le tournesol|.",
+   "say": "est sous le tournesol.",
+   "heard": "Et sous le tournesol.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki et sous le tourne seul"
   },
   {
    "key": "est sous papi|.",
    "say": "est sous papi.",
-   "heard": "",
+   "heard": "Et sous papy.",
    "per": 0.286
+  },
+  {
+   "key": "est sur le tournesol|.",
+   "say": "est sur le tournesol.",
+   "heard": "Et sur le tournesol.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki et sur le tourne seul"
   },
   {
    "key": "est sur papi|.",
    "say": "est sur papi.",
-   "heard": "",
+   "heard": "Et sur papy.",
    "per": 0.25
   },
   {
-   "key": "et la fée|.",
-   "say": "et la fée.",
-   "heard": "",
-   "per": 0.2
+   "key": "et le tournesol|.",
+   "say": "et le tournesol.",
+   "heard": "Et le tournesol.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki et le tourne seul"
   },
   {
-   "key": "et la vis|.",
-   "say": "et la visse.",
-   "heard": "",
-   "per": 0.167
+   "key": "et marteau|.",
+   "say": "et marteau.",
+   "heard": "Jeudi et marteau.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki et martho"
   },
   {
    "key": "et papi|.",
    "say": "et papi.",
-   "heard": "",
+   "heard": "Jeudi et papy.",
    "per": 0.222
   },
   {
-   "key": "ou beurre|?",
-   "say": "ou beurre ?",
-   "heard": "",
-   "per": 0.375
+   "key": "fabrique ces avec deux lettres|.",
+   "say": "Fabrique ces avec deux lettres.",
+   "heard": "Fabrique C avec deux lettres.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "ça commence par fabrixé avec deux lettres"
+  },
+  {
+   "key": "fabrique dos avec deux lettres|.",
+   "say": "Fabrique dos avec deux lettres.",
+   "heard": "Fabrique d'eau avec deux lettres.",
+   "per": 0.105,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki fabrique d'eau avec deux lettres"
+  },
+  {
+   "key": "fabrique faux avec deux lettres|.",
+   "say": "Fabrique faux avec deux lettres.",
+   "heard": "Fabrique faux avec deux lettres.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki fabrique faux avec deux lettres"
+  },
+  {
+   "key": "fabrique les avec deux lettres|.",
+   "say": "Fabrique les avec deux lettres.",
+   "heard": "Fabrique-les avec deux lettres.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki fabrique leit avec deux lettres"
+  },
+  {
+   "key": "fabrique nos avec deux lettres|.",
+   "say": "Fabrique nos avec deux lettres.",
+   "heard": "Fabrique-no, avec deux lettres.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "ça commence par fabrique no avec deux lettres"
+  },
+  {
+   "key": "gant|.",
+   "say": "gant.",
+   "heard": "Jeudi Gant.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki gan"
+  },
+  {
+   "key": "gâteau commence par|,",
+   "say": "Gâteau commence par :",
+   "heard": "Gâteau commence par",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki gâtho commence par"
+  },
+  {
+   "key": "kiwi|",
+   "say": "kiwi",
+   "heard": "Je dis kiwi.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "ça commence par qui oui"
+  },
+  {
+   "key": "kiwi|,",
+   "say": "kiwi,",
+   "heard": "Je dis kiwi.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ki oui"
+  },
+  {
+   "key": "marteau commence par|,",
+   "say": "Marteau commence par :",
+   "heard": "Marteau commence par",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki martho commence par"
+  },
+  {
+   "key": "ou marteau|?",
+   "say": "ou marteau ?",
+   "heard": "Jeudi, ou marteau.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki ou martho"
+  },
+  {
+   "key": "ou nez|?",
+   "say": "ou nez ?",
+   "heard": "Je dis ouné.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ou nes"
+  },
+  {
+   "key": "oui piano|.",
+   "say": "Oui, piano !",
+   "heard": "Je dis oui piano.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "oui vélo|.",
+   "say": "Oui, vélo !",
+   "heard": "Je dis, oui vélo.",
+   "per": 0.0,
+   "allure": 0.74,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki oui velo"
   },
   {
    "key": "papi commence par|,",
@@ -132,80 +1030,341 @@
   {
    "key": "papi|",
    "say": "papi",
-   "heard": "",
+   "heard": "Jeudi, papy.",
    "per": 0.25
   },
   {
-   "key": "1 et 6 ça fait 7|.",
-   "say": "un et sisse, ça fait sept.",
-   "heard": "1 et 6, ça fait 7.",
-   "per": 0.154
+   "key": "pois|,",
+   "say": "pois…",
+   "heard": "Je dis poids.",
+   "per": 0.0,
+   "allure": 0.73
   },
   {
-   "key": "1 et 8 ça fait 9|.",
-   "say": "un et huite, ça fait neuf.",
-   "heard": "1 et 8, ça fait 9.",
-   "per": 0.154
+   "key": "qu'est-ce qui commence par le même son que marteau|,",
+   "say": "Qu'est-ce qui commence par le même son que marteau :",
+   "heard": "Qu'est-ce qui commence par le même son que Marteau?",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki qu'est-ce qui commence par le même son que martho"
   },
   {
-   "key": "basile voudrait 11 poires|.",
-   "say": "Basile voudrait onze poires.",
-   "heard": "",
-   "per": 0.188
+   "key": "raie|,",
+   "say": "raie…",
+   "heard": "Je dis RE.",
+   "per": 0.333
   },
   {
-   "key": "le 11|.",
-   "say": "Le honnze.",
-   "heard": "Jeudi, le 11.",
-   "per": 0.222
+   "key": "raisin|,",
+   "say": "raisin,",
+   "heard": "Je dis raisin.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki resin"
   },
   {
-   "key": "le double de 10 c'est 20|.",
-   "say": "Le double de disse, c'est vin.",
-   "heard": "Le double dix, c' vingt.",
-   "per": 0.2
+   "key": "tournesol commence par|,",
+   "say": "Tournesol commence par :",
+   "heard": "Tournesol commence par",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki tourne seul commence par"
   },
   {
-   "key": "oui 10 oranges|.",
-   "say": "Oui, dize oranges !",
-   "heard": "Oui 10 oranges.",
-   "per": 0.2
+   "key": "trois bébés|.",
+   "say": "trois bébés.",
+   "heard": "Jeudi, trois bébés.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "trois clés|.",
+   "say": "trois clés.",
+   "heard": "Je dis trois clés.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "trois loups|.",
+   "say": "trois loups.",
+   "heard": "Je dis trois loups.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "trois nids|.",
+   "say": "trois nids.",
+   "heard": "Je dis trois nids.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "trois radios|.",
+   "say": "trois radios.",
+   "heard": "Jeudi, 3 radios.",
+   "per": 0.0,
+   "allure": 0.75
+  },
+  {
+   "key": "trois savons|.",
+   "say": "trois savons.",
+   "heard": "Je dis trois savons.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki trois savants"
+  },
+  {
+   "key": "trois vélos|.",
+   "say": "trois vélos.",
+   "heard": "Je dis trois vélos.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "trois violons|.",
+   "say": "trois violons.",
+   "heard": "Je dis trois violons.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "trois vis|.",
+   "say": "trois vis.",
+   "heard": "Je dis 3 vis.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki trois vice"
+  },
+  {
+   "key": "vé|,",
+   "say": "vé,",
+   "heard": "Je dis V.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ve"
+  },
+  {
+   "key": "vélo|",
+   "say": "vélo",
+   "heard": "Je dis vélo.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki velo"
+  },
+  {
+   "key": "vélo|,",
+   "say": "vélo,",
+   "heard": "Je dis vélo.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki velo"
+  },
+  {
+   "key": "zée|,",
+   "say": "<speak><phoneme alphabet=\"ipa\" ph=\"ze\">zée</phoneme> :</speak>",
+   "heard": "Je dis Zé.",
+   "per": 0.0,
+   "fautes": 1,
+   "lu": "bienvenu dans le miroir de kiki ze"
+  },
+  {
+   "key": "1 et 1 ça fait 2|.",
+   "say": "un et un, ça fait deux.",
+   "heard": "1 et 1. Ça fait deux.",
+   "per": 0.0,
+   "allure": 1.45
+  },
+  {
+   "key": "2 et 2 et 2 et 2 et 2 ça fait 10|.",
+   "say": "deux et deux et deux et deux et deux, ça fait dix.",
+   "heard": "Deux et deux et deux, et deux, et deux, ça fait dix.",
+   "per": 0.0,
+   "allure": 1.77
+  },
+  {
+   "key": "3|?",
+   "say": "trois ?",
+   "heard": "Je dis 3.",
+   "per": 0.0,
+   "allure": 0.67
+  },
+  {
+   "key": "4|?",
+   "say": "quatre ?",
+   "heard": "Jeudi 4.",
+   "per": 0.0,
+   "allure": 0.73
+  },
+  {
+   "key": "combien de grenouilles y a-t-il en tout|?",
+   "say": "Combien de grenouilles y a-t-il en tout ?",
+   "heard": "Combien de grenouilles y a-t-il en tout?",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par combien de grenou y a-til en tout"
+  },
+  {
+   "key": "combien de grenouilles y a-t-il maintenant|?",
+   "say": "Combien de grenouilles y a-t-il maintenant ?",
+   "heard": "Combien de grenouilles y a-t-il maintenant?",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki combien de grenou y a-t-il maintenant"
+  },
+  {
+   "key": "dans le panier bleu il y en a une|.",
+   "say": "Dans le panier bleu, il y en a une.",
+   "heard": "Dans le panier bleu il y en a une.",
+   "per": 0.0,
+   "allure": 0.74
+  },
+  {
+   "key": "de 2 en 2 0 2 4|.",
+   "say": "De deux en deux : zéro, deux, quatre…",
+   "heard": "De deux en deux. 0, 2, 4.",
+   "per": 0.0,
+   "allure": 1.38
+  },
+  {
+   "key": "il y a autant de fraises que de citrons|.",
+   "say": "Il y a autant de fraises que de citrons.",
+   "heard": "Il y a autant de fraises que de citrons.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki il y a autant de fresques de citron"
+  },
+  {
+   "key": "il y a autant de fraises que de poires|.",
+   "say": "Il y a autant de fraises que de poires.",
+   "heard": "Il y a autant de fraises que de poire.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki il y a autant de fresques de poire"
+  },
+  {
+   "key": "je glisse un gâteau vers l'assiette qui en a le moins|.",
+   "say": "Je glisse un gâteau vers l'assiette qui en a le moins.",
+   "heard": "Je glisse un gâteau vers l'assiette qui en a le moins.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki je glisse un gâthau vers la siette qui en a le moins"
+  },
+  {
+   "key": "mets autant de fraises que de pommes|.",
+   "say": "Mets autant de fraises que de pommes.",
+   "heard": "Mais autant de fraises que de pommes.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki mais autant de fresques de pomme"
   },
   {
    "key": "oui 11 poires|.",
    "say": "Oui, onze poires !",
-   "heard": "",
+   "heard": "Oui, on se poire.",
    "per": 0.25
+  },
+  {
+   "key": "oui 13 poires|.",
+   "say": "Oui, treize poires !",
+   "heard": "Oui, prespoir.",
+   "per": 0.2
   },
   {
    "key": "oui 16 poires|.",
    "say": "Oui, seize poires !",
-   "heard": "",
+   "heard": "Oui c'estpoir.",
    "per": 0.222
   },
   {
-   "key": "oui 21 oranges|.",
-   "say": "Oui, vinté une oranges !",
-   "heard": "Oui, 21 oranges.",
-   "per": 0.167
-  },
-  {
    "key": "oui 21 poires|.",
-   "say": "Oui, vinté une poires !",
+   "say": "Oui, vingt et une poires !",
    "heard": "Oui, 21 poires.",
    "per": 0.167
   },
   {
-   "key": "ça se lit chili|.",
-   "say": "Ça se li Chili.",
-   "heard": "",
-   "per": 0.3
+   "key": "oui 31 poires|.",
+   "say": "Oui, trente et une poires !",
+   "heard": "Oui, 31 poires.",
+   "per": 0.154
   },
   {
-   "key": "ça se lit togo|.",
-   "say": "Ça se li Togo.",
-   "heard": "",
-   "per": 0.2
+   "key": "oui 31 pommes|.",
+   "say": "Oui, trente et une pommes !",
+   "heard": "Oui, 31 pommes!",
+   "per": 0.167
+  },
+  {
+   "key": "oui 51 pommes|.",
+   "say": "Oui, cinquante et une pommes !",
+   "heard": "Oui, 51 pommes.",
+   "per": 0.154
+  },
+  {
+   "key": "oui il y a deux oranges|.",
+   "say": "Oui, il y a deux oranges !",
+   "heard": "Oui, il y a deux oranges.",
+   "per": 0.0,
+   "allure": 0.72
+  },
+  {
+   "key": "partage 8 bonbons entre octave|,",
+   "say": "Partage huit bonbons entre Octave,",
+   "heard": "Partage 8 bonbons entre octaves.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "ça commence par partage huit bon bon entre eux ctave"
+  },
+  {
+   "key": "partage 8 gâteaux entre kiki|,",
+   "say": "Partage huit gâteaux entre Kiki,",
+   "heard": "Partage 8 gâteaux entre Kiki.",
+   "per": 0.0,
+   "fautes": 3,
+   "lu": "bienvenu dans le miroir de kiki partage huit gâthou entre kiki"
+  },
+  {
+   "key": "quand il y a 15 poires|,",
+   "say": "Quand il y a quinze poires,",
+   "heard": "Quand il n'y a qu'un espoir.",
+   "per": 0.286
+  },
+  {
+   "key": "blanc en haut rouge en bas|.",
+   "say": "Blanc en haut, rouge en bas.",
+   "heard": "Blanc en haut, rouge en bas.",
+   "per": 0.0,
+   "allure": 1.32
+  },
+  {
+   "key": "des rayures rouges et blanches et des étoiles blanches sur du bleu|.",
+   "say": "Des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
+   "heard": "Des rayures rouges et blanches, et des étoiles blanches sur du bleu.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki des rayeux rouges et blanches et des étoiles blanches sur du bleu"
+  },
+  {
+   "key": "le drapeau du viêt nam|,",
+   "say": "Le drapeau du Viêt Nam,",
+   "heard": "Le drapeau du Vietnam",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki le drapeau du vienam"
+  },
+  {
+   "key": "oui c'est le drapeau du danemark|.",
+   "say": "Oui, c'est le drapeau du Danemark !",
+   "heard": "Oui, c'est le drapeau du Danemark.",
+   "per": 0.0,
+   "allure": 0.75
+  },
+  {
+   "key": "voici le drapeau du danemark|.",
+   "say": "Voici le drapeau du Danemark.",
+   "heard": "Voici le drapeau du Danemark.",
+   "per": 0.0,
+   "fautes": 2,
+   "lu": "bienvenu dans le miroir de kiki voici le drapeau du danmark"
   }
  ]
 }

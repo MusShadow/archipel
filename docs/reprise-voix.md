@@ -7,8 +7,9 @@ Ce document permet de reprendre le projet dans une nouvelle conversation, sans r
 > (`src/identite.ts`), la publication passe par la branche `v2` puis `main`, et l'état du projet est dans
 > `PROJECT_CONTEXT.md`, à la racine.
 >
-> Une voix de Google Cloud est à l'essai depuis le 30 décembre 2026 : voir `voix-google.md`. Tant que le propriétaire n'a pas
-> choisi, la voix de l'appli reste celle décrite ici.
+> **Depuis le 31 déc. 2026, la voix de Plume vient de Google Cloud** (Chirp 3 HD « Sulafat ») : pour la fabriquer et corriger ses mots, voir
+> `voix-google.md`. Les listes de phrases, l'inventaire, la couverture et les sons des lettres marchent comme ici. Les mots mal dits et leurs
+> écritures (`voix/prononciation.json`), eux, sont ceux de la voix d'avant, Supertonic, que `VOIX_MOTEUR=supertonic` fabrique encore.
 
 Le README décrit l'appli, les îles, l'organisation du code et les tests ; ici, seulement la voix de Plume.
 

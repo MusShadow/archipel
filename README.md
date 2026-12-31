@@ -71,7 +71,8 @@ Plume parle avec une voix naturelle enregistrée à l'avance (voix de synthèse 
 ## Livraison 2 bis : la voix naturelle de Plume
 
 - **Voix naturelle** : tout ce que dit Plume a été enregistré à l'avance avec une voix française neuronale libre,
-  *Supertonic 3* (voix « F1 », débit posé), choisie à l'écoute parmi trois. Environ 4 700 clips (près de 2 heures de parole) : phrases entières,
+  *Supertonic 3* (voix « F1 », débit posé), choisie à l'écoute parmi trois ; remplacée fin décembre 2026 (« La nouvelle voix de Plume »,
+  plus bas). Environ 4 700 clips (près de 2 heures de parole) : phrases entières,
   et pour les phrases à trous très variées (listes de mots, programmes de Bip, suites de motifs), des morceaux coupés
   à la ponctuation et aux fins de liste, que la lecture recolle avec les pauses de la ponctuation. Jamais de lecture
   mot à mot sans ponctuation : ce que la voix naturelle ne peut pas dire en entier (histoires sur mesure, phrase
@@ -1181,26 +1182,28 @@ Cinq retours du propriétaire (29 décembre), puis un dernier passage sur toute 
 - Relecture indépendante, deux passages : huit défauts vérifiés dans Chrome, tous corrigés, avec un test chacun.
 - Pas vérifié : un vrai iPad, et l'écoute des nouveaux enregistrements par une oreille humaine.
 
-## Une autre voix pour Plume ? Les outils de l'essai (30 décembre 2026)
+## La nouvelle voix de Plume (31 décembre 2026)
 
-Le propriétaire veut essayer une voix de Google Cloud, à 0 €. **Rien ne change dans l'appli** : même voix, même pack, et l'iPad n'appelle
-jamais Google. Seuls des outils de fabrication s'ajoutent. Mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
+Plume parle avec une autre voix : **Google Cloud, Chirp 3 HD « Sulafat »**, choisie à l'aveugle par le propriétaire, deux fois de suite, parmi quinze voix
+de Google et celle d'avant. Les phrases, les activités et les sons des lettres ne changent pas, et **l'iPad n'appelle jamais Google** : comme avant, tout est
+enregistré à l'avance et embarqué. À la première ouverture, il télécharge les nouveaux enregistrements (103 Mo) : à faire en Wi-Fi, avant une séance.
+Mode d'emploi : [docs/voix-google.md](docs/voix-google.md).
 
-- **Un deuxième moteur** pour `scripts/voix/generer.py`, devenu celui par défaut (`VOIX_MOTEUR=supertonic` pour l'autre). Même contrôle par
-  reconnaissance vocale, même pack, même découpage par île ; les clips déjà publiés avec la même voix sont repris, jamais redemandés.
-- **Un compteur de caractères** (`scripts/voix/compteur.py`) : jamais plus de 90 % du gratuit du mois, et rien ne part sans une tranche déjà
-  réservée sur GitHub. Il a sa propre branche, `compteur-google`, à l'écart du code : aucune commande git sur le projet ne le fait reculer. **Ne pas
-  l'effacer.** Il se tient à jour tout seul. Sans l'option `--envoyer`, tout est un essai à blanc.
-- **Un banc d'écoute à l'aveugle** (`scripts/voix/banc.py`) : 26 phrases de l'appli, six voix de Google et la voix actuelle, de A à G. Une deuxième
-  écoute (`VOIX_TOUR=2`) compare la préférée aux onze autres voix de femme de sa famille.
-- **Une syllabe muette ne passe plus pour bonne** : au vrai, Chirp 3 HD ne dit souvent rien quand une syllabe est seule. Un tel son est reconnu,
-  redemandé, et signalé « à revoir » s'il reste muet.
+- **14 558 phrases et mots**, 6,6 heures de parole. En tout, elle prend 5 % de temps en moins que la voix d'avant : des pauses plus longues, et des mots dits
+  un peu plus vite. Dans l'espace parent, le débit se règle toujours.
+- **Chaque prise est jugée** par une reconnaissance vocale, à son rythme, puis par une deuxième oreille, qui écrit lettre à lettre sans deviner les mots.
+  Mal dite, trop rapide, trop lente ou coupée d'un blanc, elle est redemandée, jusqu'à six prises (`--ecoute`, `--reprise`). Il en reste 181 à
+  surveiller, dans `voix/rapport.json`.
+- **Ni retard ni silence** : un ronflement à 18 Hz, qu'on n'entend pas, cachait où la phrase commence, et Plume aurait répondu avec un temps de retard ; il est
+  enlevé. Une syllabe rendue muette est reconnue et redemandée.
+- **0 €** : `scripts/voix/compteur.py` ne laisse partir que 90 % du gratuit du mois, sur sa propre branche de GitHub, `compteur-google`. **Ne pas l'effacer.**
+  Sans l'option `--envoyer`, tout est un essai à blanc.
+- **Si Google change sa voix**, l'outil le voit avant de fabriquer un lot : vingt phrases du pack sont redites, et leur timbre comparé.
 - **Aucune clé** dans le dépôt ni dans la session qui fabrique la voix, et seules les phrases de `voix/clips.json` peuvent partir.
-- **Vérifié** : 66 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 24 tests de bout en bout du
-  moteur et du banc, que la CI n'a pas les outils de lancer ; le banc entier, puis le pack entier (14 532 clips), répétés avec ce faux Google ; le
-  moteur de Supertonic inchangé (le pack publié, réassemblé, est le même octet pour octet). Une relecture indépendante, en trois passages, a trouvé
-  vingt-quatre défauts, dont huit façons de dépasser le gratuit : le compteur a été refait pour les rendre impossibles. Au vrai, deux écoutes : la clé
-  et la prononciation dictée marchent. **Pas encore vérifié** : la facture de Google, à 0 €, que le propriétaire regarde.
+- **L'ancienne voix** se fabrique toujours, sans Internet : `VOIX_MOTEUR=supertonic python3 scripts/voix/generer.py`.
+- **Vérifié** : 66 tests en Python contre un faux Google, lancés par `bun test` et la CI (`tests/voix_google.test.ts`), et 24 tests de bout en bout
+  du moteur et du banc d'écoute, que la CI n'a pas les outils de lancer. Une relecture indépendante du compteur, en trois passages, avait trouvé
+  vingt-quatre défauts, dont huit façons de dépasser le gratuit : il a été refait pour les rendre impossibles.
 
 ## Retours de test sur iPad (novembre 2026)
 
@@ -1416,10 +1419,11 @@ Le mode d'emploi complet (installation d'Archipel 2 sur l'écran d'accueil, repr
 
 ## Licences et crédits
 
-- **Voix de Plume** : clips générés avec *Supertonic 3* © Supertone Inc. (style F1). Le modèle est sous licence
-  [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE), qui interdit certains usages
-  (Attachment A) et demande d'indiquer qu'un contenu est généré par une machine : l'espace parent précise que c'est
-  une voix de synthèse. Le modèle lui-même n'est pas distribué avec l'appli, seulement les clips.
+- **Voix de Plume** : clips générés avec *Google Cloud Text-to-Speech*, voix Chirp 3 HD « Sulafat ». L'espace parent précise que c'est une voix de
+  synthèse. **Ces clips ne sont pas libres de droits** : ils sont faits pour cette appli, et les [conditions de Google
+  Cloud](https://cloud.google.com/terms/service-terms) (article 17) interdisent de s'en servir pour créer ou améliorer un modèle semblable aux siens,
+  ou pour un produit concurrent de ses services. Jusqu'en décembre 2026, la voix
+  était *Supertonic 3* © Supertone Inc. (style F1), sous licence [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE).
 - **Sons des lettres** (« Les sons de Mona ») : extraits de *The SIWIS French Speech Synthesis Database* (Pierre-Edouard
   Honnet, Alexandros Lazaridis, Philip N. Garner, Junichi Yamagishi, 2017, https://datashare.ed.ac.uk/handle/10283/2353),
   sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) ; modifiés : un court extrait de chaque
